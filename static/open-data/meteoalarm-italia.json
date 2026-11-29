@@ -1,11 +1,11 @@
 {
  "_snapshot": {
-  "generato": "2026-11-28T20:06:43+00:00",
+  "generato": "2026-11-29T01:17:33+00:00",
   "fonte": "MeteoAlarm — EUMETNET, feed ufficiale per l'Italia",
   "fonte_url": "https://meteoalarm.org/",
-  "avvisi": 16,
-  "scaduti_scartati": 6,
-  "in_corso": 15,
+  "avvisi": 13,
+  "scaduti_scartati": 9,
+  "in_corso": 11,
   "avvertenza": "Quadro nazionale, non sostituisce il bollettino di criticità del Dipartimento della Protezione Civile: per Genzano di Roma fa fede la Zona F del bollettino DPC."
  },
  "avvisi": [
@@ -62,30 +62,17 @@
    "identificativo": "2.49.0.0.380.3.IT.261128101255.054"
   },
   {
-   "in_corso": true,
-   "regione": "Emilia e Romagna",
-   "fenomeno": "Vento",
-   "livello": "gialla",
-   "evento_originale": "Yellow Wind Warning",
-   "severita": "Moderate",
-   "certezza": "Likely",
-   "inizio": "2026-11-28T09:00:00+00:00",
-   "fine": "2026-11-28T23:59:00+00:00",
-   "emesso": "2026-11-28T09:12:55+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.261128101255.046"
-  },
-  {
-   "in_corso": true,
+   "in_corso": false,
    "regione": "Friuli Venezia Giulia",
    "fenomeno": "Vento",
    "livello": "gialla",
    "evento_originale": "Yellow Wind Warning",
    "severita": "Moderate",
    "certezza": "Likely",
-   "inizio": "2026-11-28T09:00:00+00:00",
-   "fine": "2026-11-28T23:59:00+00:00",
+   "inizio": "2026-11-30T00:00:00+00:00",
+   "fine": "2026-11-30T22:59:00+00:00",
    "emesso": "2026-11-28T09:12:55+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.261128101255.044"
+   "identificativo": "2.49.0.0.380.3.IT.261128101255.047"
   },
   {
    "in_corso": true,
@@ -99,19 +86,6 @@
    "fine": "2026-11-29T05:59:00+00:00",
    "emesso": "2026-11-28T09:12:55+00:00",
    "identificativo": "2.49.0.0.380.3.IT.261128101255.051"
-  },
-  {
-   "in_corso": true,
-   "regione": "Marche",
-   "fenomeno": "Vento",
-   "livello": "gialla",
-   "evento_originale": "Yellow Wind Warning",
-   "severita": "Moderate",
-   "certezza": "Likely",
-   "inizio": "2026-11-28T09:00:00+00:00",
-   "fine": "2026-11-28T23:59:00+00:00",
-   "emesso": "2026-11-28T09:12:55+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.261128101255.052"
   },
   {
    "in_corso": true,
@@ -153,7 +127,7 @@
    "identificativo": "2.49.0.0.380.3.IT.261128101255.062"
   },
   {
-   "in_corso": false,
+   "in_corso": true,
    "regione": "Sicilia",
    "fenomeno": "Vento",
    "livello": "gialla",
@@ -164,19 +138,6 @@
    "fine": "2026-11-29T17:59:00+00:00",
    "emesso": "2026-11-28T09:12:55+00:00",
    "identificativo": "2.49.0.0.380.3.IT.261128101255.061"
-  },
-  {
-   "in_corso": true,
-   "regione": "Sicilia",
-   "fenomeno": "Temporali",
-   "livello": "gialla",
-   "evento_originale": "Yellow Thunderstorm Warning",
-   "severita": "Moderate",
-   "certezza": "Likely",
-   "inizio": "2026-11-28T09:00:00+00:00",
-   "fine": "2026-11-28T23:59:00+00:00",
-   "emesso": "2026-11-28T09:12:55+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.261128101255.060"
   },
   {
    "in_corso": true,
@@ -205,17 +166,17 @@
    "identificativo": "2.49.0.0.380.3.IT.261128101255.050"
   },
   {
-   "in_corso": true,
+   "in_corso": false,
    "regione": "Veneto",
    "fenomeno": "Vento",
    "livello": "gialla",
    "evento_originale": "Yellow Wind Warning",
    "severita": "Moderate",
    "certezza": "Likely",
-   "inizio": "2026-11-28T09:00:00+00:00",
-   "fine": "2026-11-28T23:59:00+00:00",
+   "inizio": "2026-11-30T00:00:00+00:00",
+   "fine": "2026-11-30T22:59:00+00:00",
    "emesso": "2026-11-28T09:12:55+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.261128101255.045"
+   "identificativo": "2.49.0.0.380.3.IT.261128101255.048"
   }
  ]
 }

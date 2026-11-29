@@ -5,11 +5,77 @@
    "https://www.ansa.it/sito/notizie/cronaca/cronaca_rss.xml",
    "https://www.adnkronos.com/RSS_PrimaPagina.xml"
   ],
-  "generato": "2026-11-28T20:05:12+00:00",
+  "generato": "2026-11-29T01:17:25+00:00",
   "nota": "Titoli e link dai feed RSS pubblici delle agenzie, con attribuzione. Copia locale per lettura same-origin dalla Sala situazioni."
  },
  "count": 30,
  "notizie": [
+  {
+   "data": "2026-11-29T00:48:34+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Ballando, Noemi Bocchi vince la nona puntata. Moreno e Diaz eliminati: la classifica",
+   "url": "https://www.adnkronos.com/spettacoli/ballando-classifica-nona-puntata-coppie-eliminate_7A9FtFgPIXD2lqIZkeiA55"
+  },
+  {
+   "data": "2026-11-28T23:17:00+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Ballando, pace (non) fatta tra Ventura e d'Urso: Matano invita al confronto, ma fallisce",
+   "url": "https://www.adnkronos.com/spettacoli/durso-ventura-ballando-con-le-stelle_7KxeP3Q8h2UEHBjm1NR0eL"
+  },
+  {
+   "data": "2026-11-28T22:58:43+00:00",
+   "fonte": "ANSA",
+   "titolo": "Frasi shock su marito di Roccella, è bufera sul corteo femminista",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/11/28/frasi-shock-su-marito-di-roccella-e-bufera-sul-corteo-femminista_545a55d2-603f-4aa4-bef5-baed169341da.html"
+  },
+  {
+   "data": "2026-11-28T22:53:35+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Ballando, il 9 di Mariotto per Bocchi scatena il caos: Fialdini litiga con Pernice, il cast si divide",
+   "url": "https://www.adnkronos.com/spettacoli/pernice-mariotto-bocchi-ballando-con-le-stelle_6bbGnmGtQVn30kNJMi6L5V"
+  },
+  {
+   "data": "2026-11-28T22:29:18+00:00",
+   "fonte": "ANSA",
+   "titolo": "Serie A: La Lazio non si ferma, ma l'Inter non molla. Bene il Frosinone",
+   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/11/28/serie-a-la-lazio-non-si-ferma-ma-linter-non-molla.-bene-il-frosinone_9366552e-ff93-459a-87c5-a2b5199cff8c.html"
+  },
+  {
+   "data": "2026-11-28T22:26:36+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Ballando, Mariotto non si arrende e attacca (anche) Sara Di Vaira: \"Tu guardi un altro programma\"",
+   "url": "https://www.adnkronos.com/spettacoli/mariotto-sara-di-vaira-ballando-scontro-cosa-e-successo_2evplvBm2rL7Pi3XX6tu0b"
+  },
+  {
+   "data": "2026-11-28T21:04:09+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Affari Tuoi, colpo di scena: Daniele accetta l'offerta, ma il suo pacco aveva 300mila euro",
+   "url": "https://www.adnkronos.com/spettacoli/affari-tuoi-stasera-daniele-pacco-cosa-e-successo_2m52G9DoombmoHcTZpeBRN"
+  },
+  {
+   "data": "2026-11-28T20:54:00+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Ballando, Ornella Muti assente per problemi di salute. Il confronto con d'Urso in 'videochiamata': \"Sei prevenuta\"",
+   "url": "https://www.adnkronos.com/spettacoli/ornella-muti-broncopolmonite-come-sta-ornella-muti_7CjnNFlYfVoKzeHxVsQGyT"
+  },
+  {
+   "data": "2026-11-28T20:24:56+00:00",
+   "fonte": "ANSA",
+   "titolo": "'Un dovere essere qui', l'omaggio di colleghi e amici a De Gennaro",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/11/28/un-dovere-essere-qui-lomaggio-di-colleghi-e-amici-a-de-gennaro_4976f56b-4782-4af8-8c5e-af5a1d4bc036.html"
+  },
+  {
+   "data": "2026-11-28T20:20:23+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "SuperEnalotto, numeri combinazione vincente di oggi 28 novembre",
+   "url": "https://www.adnkronos.com/cronaca/superenalotto-estrazione-oggi-28-novembre-vincite_6mPqa6sUyPXnbTr9q0mtxF"
+  },
+  {
+   "data": "2026-11-28T20:13:45+00:00",
+   "fonte": "ANSA",
+   "titolo": "Colpo mortale di Kiev all'unità di droni russa, '30 uccisi a Berdyansk'",
+   "url": "https://www.ansa.it/sito/notizie/mondo/2026/11/28/kiev-colpita-ununita-di-elite-russa-a-berdyansk-30-morti-e-70-feriti_6d0d4f1f-9046-4db7-abeb-242f01753138.html"
+  },
   {
    "data": "2026-11-28T20:00:54+00:00",
    "fonte": "ANSA",
@@ -19,7 +85,7 @@
   {
    "data": "2026-11-28T19:57:00+00:00",
    "fonte": "ADNKRONOS",
-   "titolo": "Cori choc al corteo femminista contro Roccella sulla morte del marito. La ministra: \"Non una parola di meno\"",
+   "titolo": "Cori choc al corteo femminista contro ministra Roccella sulla morte del marito. Meloni: \"Gesto incivile e inumano\"",
    "url": "https://www.adnkronos.com/politica/roccella-cori-choc-corteo-femminista-marito_2nPX6Sg61BrSfs1adSU39N"
   },
   {
@@ -29,15 +95,9 @@
    "url": "https://www.ansa.it/sito/notizie/politica/2026/11/28/nordio-allanm-stiamo-superando-i-dissidi-lavoriamo-insieme_af50b19d-d167-46af-aa7b-f48854eaa83f.html"
   },
   {
-   "data": "2026-11-28T19:42:51+00:00",
-   "fonte": "ANSA",
-   "titolo": "Serie A: Inter-Genoa 0-0 DIRETTA e FOTO",
-   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/11/28/serie-a-inter-genoa-0-0-diretta-e-foto_9366552e-ff93-459a-87c5-a2b5199cff8c.html"
-  },
-  {
-   "data": "2026-11-28T19:35:23+00:00",
+   "data": "2026-11-28T19:35:00+00:00",
    "fonte": "ADNKRONOS",
-   "titolo": "Antonelli sbotta via radio in Qatar, Wolff lo gela: \"Non dovevamo farti uscire per primo\"",
+   "titolo": "Antonelli sbotta via radio con il box: \"Se vi chiedo una cosa fatela\", poi Wolff spiega",
    "url": "https://www.adnkronos.com/sport/f1-gp-qatar-tensione-tra-antonelli-e-il-box-mercedes_7ADxCuHXWdtV4HtA6ANuiv"
   },
   {
@@ -47,22 +107,10 @@
    "url": "https://www.ansa.it/sito/notizie/mondo/2026/11/28/netanyahu-accetto-che-eisenkot-sia-primo-premier-in-governo-di-unita-a-rotazione_f66fb446-f34a-4fca-b267-58afa8d2a79d.html"
   },
   {
-   "data": "2026-11-28T19:31:46+00:00",
-   "fonte": "ANSA",
-   "titolo": "'Un dovere essere qui', l'omaggio di colleghi e amici a De Gennaro",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/11/28/un-dovere-essere-qui-lomaggio-di-colleghi-e-amici-a-de-gennaro_4976f56b-4782-4af8-8c5e-af5a1d4bc036.html"
-  },
-  {
    "data": "2026-11-28T19:28:34+00:00",
    "fonte": "ANSA CRONACA",
    "titolo": "Sparatoria con vittima nel Veneziano, in fuga un pregiudicato",
    "url": "https://www.ansa.it/sito/notizie/cronaca/2026/11/28/sparatoria-con-vittima-nel-veneziano-in-fuga-un-pregiudicato_de6fcddc-6bbf-4398-a23a-3df73f47b33b.html"
-  },
-  {
-   "data": "2026-11-28T19:25:41+00:00",
-   "fonte": "ANSA",
-   "titolo": "Kiev: 'Colpita un'unità di élite russa a Berdyansk, 30 morti e 70 feriti'",
-   "url": "https://www.ansa.it/sito/notizie/mondo/2026/11/28/kiev-colpita-ununita-di-elite-russa-a-berdyansk-30-morti-e-70-feriti_6d0d4f1f-9046-4db7-abeb-242f01753138.html"
   },
   {
    "data": "2026-11-28T19:17:17+00:00",
@@ -73,20 +121,14 @@
   {
    "data": "2026-11-28T19:16:00+00:00",
    "fonte": "ADNKRONOS",
-   "titolo": "Serie A, oggi Inter-Genoa 0-0 - Diretta",
-   "url": "https://www.adnkronos.com/sport/serie-a-inter-genoa-diretta_6RwOQWJhBGZPBWp3cYKwu7"
+   "titolo": "Serie A, Inter-Genoa 4-0. I nerazzurri calano il poker e tornano a -3 dalla Lazio",
+   "url": "https://www.adnkronos.com/sport/serie-a-inter-poker-genoa-classifica_6RwOQWJhBGZPBWp3cYKwu7"
   },
   {
    "data": "2026-11-28T19:13:01+00:00",
    "fonte": "ANSA",
    "titolo": "Trovato il cadavere di una giovane in strada a Roma",
    "url": "https://www.ansa.it/sito/notizie/cronaca/2026/11/28/trovato-il-cadavere-di-una-giovane-in-strada-a-roma_848127ac-94e0-4218-9465-68a358640aa2.html"
-  },
-  {
-   "data": "2026-11-28T19:06:39+00:00",
-   "fonte": "ANSA",
-   "titolo": "Torna in piazza Non una di meno: 'Dal governo Meloni solo dichiarazioni di propaganda'",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/11/28/torna-in-piazza-non-una-di-meno-rivendichiamo-il-futuro_545a55d2-603f-4aa4-bef5-baed169341da.html"
   },
   {
    "data": "2026-11-28T19:06:23+00:00",
@@ -109,8 +151,8 @@
   {
    "data": "2026-11-28T18:58:00+00:00",
    "fonte": "ADNKRONOS",
-   "titolo": "Israele, Netanyahu apre a governo di unità nazionale: domani l'incontro con Eisenkot",
-   "url": "https://www.adnkronos.com/internazionale/esteri/governo-unita-israele-netanyahu-eisenkot-oggi_11EnxFrnNxyLFwzaNztkoz"
+   "titolo": "Israele, Netanyahu apre a governo di unità nazionale: domenica l'incontro con Eisenkot",
+   "url": "https://www.adnkronos.com/internazionale/esteri/governo-unita-israele-netanyahu-eisenkot-oggi-ultime-notizie_11EnxFrnNxyLFwzaNztkoz"
   },
   {
    "data": "2026-11-28T18:47:59+00:00",
@@ -147,48 +189,6 @@
    "fonte": "ANSA",
    "titolo": "Turni fiume e pochi diritti, i medici specializzandi sono 42mila",
    "url": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/11/28/specializzandi-turni-fino-a-250-ore-al-mese-serve-contratto-di-lavoro_57d56ba5-9277-4a8d-9067-b542c7ea0415.html"
-  },
-  {
-   "data": "2026-11-28T18:13:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Terremoto oggi a Los Angeles, scossa di magnitudo 5.0",
-   "url": "https://www.adnkronos.com/internazionale/esteri/terremoto-los-angeles-oggi-california_5lStpdqN4gagjA0x2Z02eL"
-  },
-  {
-   "data": "2026-11-28T18:04:55+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Morto Peter Hajek, il papà della serie tv 'Il commissario Rex' aveva 85 anni",
-   "url": "https://www.adnkronos.com/spettacoli/peter-hajek-morto-commissario-rex_6hayYNzbpbNQTEJbD5bJCH"
-  },
-  {
-   "data": "2026-11-28T17:51:46+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "#AccadeOggi",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/11/28/accadeoggi_dd38a7d3-309c-4e12-a6b9-d7b1590e0cf6.html"
-  },
-  {
-   "data": "2026-11-28T17:50:39+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Spagna al voto, domani le elezioni: sfida Sanchez-Feijòo, il premier cerca il 'miracolo'",
-   "url": "https://www.adnkronos.com/internazionale/esteri/spagna-elezioni-sanchez-sfida_4386DaOaMhsf8vd4uZi3N"
-  },
-  {
-   "data": "2026-11-28T17:35:41+00:00",
-   "fonte": "ANSA",
-   "titolo": "MotoGP: a Valencia ultimo giro per Marc Marquez, la sua Ducati brucia al via della Sprint",
-   "url": "https://www.ansa.it/sito/notizie/sport/moto/2026/11/28/motogp-a-valencia-ultimo-giro-per-marc-marquez-la-sua-ducati-brucia_74c694ac-121b-40a7-b269-12bb02aebc21.html"
-  },
-  {
-   "data": "2026-11-28T17:35:41+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Sindacati base proclamano sciopero generale il 4 dicembre",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/11/28/sindacati-base-proclamano-sciopero-generale-il-4-dicembre_f7dd3b14-00b9-4139-a5c7-4b9ec1853f0d.html"
-  },
-  {
-   "data": "2026-11-28T17:29:37+00:00",
-   "fonte": "ANSA",
-   "titolo": "Icona di una tradizione di Natale, i 100 anni di Macy's Thanksgiving Day Parade",
-   "url": "https://www.ansa.it/canale_lifestyle/notizie/tempo_libero/2026/11/28/icona-di-una-tradizione-di-natale-i-100-anni-di-macys-thanksgiving-day-parade_678952a9-712c-4082-8e48-c02cceb7aa04.html"
   }
  ]
 }
