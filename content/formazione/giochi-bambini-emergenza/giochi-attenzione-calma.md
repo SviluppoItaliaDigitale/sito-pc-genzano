@@ -1,6 +1,6 @@
 ---
 title: "Giochi di attenzione e di calma"
-description: "Giochi tranquilli da fare con uno o più bambini in un'area di accoglienza: il gioco di Kim con la vista, il tatto e l'udito, il re del silenzio, lo specchio, il racconto a catena, la caccia ai colori e il mimo. Materiale, età e adattamenti."
+description: "Giochi tranquilli per i bambini in un'area di accoglienza: Kim, re del silenzio, specchio, racconto a catena, diario, origami. Materiale, età e adattamenti."
 layout: "single"
 tts: true
 dataUltimaRevisione: "2026-11-29"
@@ -84,6 +84,31 @@ L'adulto chiede: «Trova tre cose verdi», «trova una cosa rotonda», «trova q
 
 Un bambino pesca un bigliettino e mima ciò che c'è scritto o disegnato, senza parlare: un animale, un mestiere, uno sport, un gesto di tutti i giorni. Gli altri indovinano. Si scelgono parole allegre e si lasciano fuori l'emergenza, i soccorsi e le cose che fanno paura.
 
+## Il diario dei giorni al campo
+
+**Età:** da 5-6 anni · **Bambini:** da 1 a 10 · **Materiale:** un quaderno o fogli pinzati, pastelli, matite.
+
+Ogni bambino ha il suo quaderno. Ogni giorno, alla stessa ora, disegna o scrive **una cosa bella** che ha visto o fatto: un pasto buono, un amico nuovo, un cane incontrato, un gioco. Il quaderno è suo e lo porta a casa.
+
+Si chiede solo di disegnare la cosa bella, mai di raccontare l'evento. Se un bambino disegna lo stesso l'evento, non si commenta e non si corregge: si guarda il disegno con lui e, se ne vuole parlare, si ascolta. A fine attività lo si dice al responsabile dell'area, che può parlarne con i genitori.
+
+## Origami e aeroplanini
+
+**Età:** da 5 anni · **Bambini:** da 1 a 10 · **Materiale:** fogli A4 o quadrati di carta, anche di recupero.
+
+Piegare la carta si fa seduti, con calma, e alla fine resta in mano un oggetto. Si comincia da figure facili e si fa tutti insieme, un passo alla volta, con l'adulto che mostra ogni piega.
+
+**L'aeroplanino:**
+
+1. Piega un foglio A4 a metà per il lungo e riaprilo: la piega fa da guida.
+2. Porta i due angoli in alto verso la piega centrale, formando una punta.
+3. Porta di nuovo verso il centro i due bordi obliqui appena piegati.
+4. Chiudi il foglio a metà lungo la piega centrale, con le pieghe all'esterno.
+5. Ripiega ogni lato verso il basso, parallelo al bordo inferiore: sono le ali.
+6. Ripiega di un centimetro la punta, così l'aereo non punge.
+
+Gli aeroplanini si lanciano in uno spazio aperto, **mai verso il viso** di qualcuno e mai verso tende, cucine o persone che lavorano. Con i più piccoli si fanno figure semplici: una barchetta, un cappello, un ventaglio a fisarmonica.
+
 ## Come tenere il gruppo tranquillo
 
 - **Stesso posto, stessa ora, stesso inizio:** un canto o una frase che apre e chiude sempre l'attività.
@@ -101,6 +126,6 @@ Consultate il 29 novembre 2026.
 ## Vedi anche
 
 - [Giochi con i bambini in emergenza](/formazione/giochi-bambini-emergenza/): le regole per i volontari e le altre schede.
-- [Giochi della tradizione scout](/formazione/giochi-bambini-emergenza/giochi-scout/): segni di pista, nodi, messaggi in Morse, canti mimati, rubabandiera.
+- [Giochi della tradizione scout](/formazione/giochi-bambini-emergenza/giochi-scout/): segni di pista, nodi, messaggi in Morse, canti mimati, rubabandiera, giochi di fiducia.
 - [Bolle di sapone in tutte le forme](/formazione/giochi-bambini-emergenza/bolle-di-sapone/).
 - [Psicologia dell'emergenza](/formazione/psicologia-emergenza/#bambini-e-adolescenti): le reazioni dei bambini dopo un evento.

@@ -1,6 +1,6 @@
 ---
 title: "Bolle di sapone in tutte le forme"
-description: "Come preparare bolle di sapone che durano, bolle che rimbalzano sui guanti, bolle giganti e bolle piene di nebbia da proporre ai bambini in emergenza: ricette con le dosi, attrezzi fatti in casa, giochi e regole di sicurezza."
+description: "Ricette per bolle che durano, che rimbalzano, giganti e piene di nebbia, attrezzi di casa, giochi e regole di sicurezza per i volontari in emergenza."
 layout: "single"
 tts: true
 dataUltimaRevisione: "2026-11-29"

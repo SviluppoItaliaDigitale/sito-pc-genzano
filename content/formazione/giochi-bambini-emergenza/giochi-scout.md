@@ -1,6 +1,6 @@
 ---
 title: "Giochi della tradizione scout"
-description: "Giochi presi dalla tradizione scout da proporre ai bambini in un'area di accoglienza: segni di pista, nodi, messaggi in Morse con la torcia, canti mimati, rubabandiera senza contatto e piccole capanne. Materiale, età, regole di sicurezza."
+description: "Giochi della tradizione scout per i bambini in un'area di accoglienza: segni di pista, nodi, Morse, canti mimati, rubabandiera, fiducia, capanne."
 layout: "single"
 tts: true
 dataUltimaRevisione: "2026-11-29"
@@ -69,20 +69,24 @@ Il codice Morse scrive ogni lettera con punti (segnali brevi) e linee (segnali l
 
 <div class="table-responsive">
 <table>
-<caption>Alfabeto Morse internazionale: lettere dalla A alla Z (il punto è un segnale breve, il trattino uno lungo)</caption>
+<caption>Alfabeto Morse internazionale, lettere dalla A alla Z: il punto (•) è un segnale breve, la linea (–) un segnale lungo</caption>
 <thead>
-<tr><th scope="col">Lettera</th><th scope="col">Codice</th><th scope="col">Lettera</th><th scope="col">Codice</th><th scope="col">Lettera</th><th scope="col">Codice</th></tr>
+<tr><th scope="col">Lettera</th><th scope="col">Codice</th><th scope="col">Lettera</th><th scope="col">Codice</th></tr>
 </thead>
 <tbody>
-<tr><td>A</td><td>· –</td><td>J</td><td>· – – –</td><td>S</td><td>· · ·</td></tr>
-<tr><td>B</td><td>– · · ·</td><td>K</td><td>– · –</td><td>T</td><td>–</td></tr>
-<tr><td>C</td><td>– · – ·</td><td>L</td><td>· – · ·</td><td>U</td><td>· · –</td></tr>
-<tr><td>D</td><td>– · ·</td><td>M</td><td>– –</td><td>V</td><td>· · · –</td></tr>
-<tr><td>E</td><td>·</td><td>N</td><td>– ·</td><td>W</td><td>· – –</td></tr>
-<tr><td>F</td><td>· · – ·</td><td>O</td><td>– – –</td><td>X</td><td>– · · –</td></tr>
-<tr><td>G</td><td>– – ·</td><td>P</td><td>· – – ·</td><td>Y</td><td>– · – –</td></tr>
-<tr><td>H</td><td>· · · ·</td><td>Q</td><td>– – · –</td><td>Z</td><td>– – · ·</td></tr>
-<tr><td>I</td><td>· ·</td><td>R</td><td>· – ·</td><td></td><td></td></tr>
+<tr><td>A</td><td>•&nbsp;–</td><td>N</td><td>–&nbsp;•</td></tr>
+<tr><td>B</td><td>–&nbsp;•&nbsp;•&nbsp;•</td><td>O</td><td>–&nbsp;–&nbsp;–</td></tr>
+<tr><td>C</td><td>–&nbsp;•&nbsp;–&nbsp;•</td><td>P</td><td>•&nbsp;–&nbsp;–&nbsp;•</td></tr>
+<tr><td>D</td><td>–&nbsp;•&nbsp;•</td><td>Q</td><td>–&nbsp;–&nbsp;•&nbsp;–</td></tr>
+<tr><td>E</td><td>•</td><td>R</td><td>•&nbsp;–&nbsp;•</td></tr>
+<tr><td>F</td><td>•&nbsp;•&nbsp;–&nbsp;•</td><td>S</td><td>•&nbsp;•&nbsp;•</td></tr>
+<tr><td>G</td><td>–&nbsp;–&nbsp;•</td><td>T</td><td>–</td></tr>
+<tr><td>H</td><td>•&nbsp;•&nbsp;•&nbsp;•</td><td>U</td><td>•&nbsp;•&nbsp;–</td></tr>
+<tr><td>I</td><td>•&nbsp;•</td><td>V</td><td>•&nbsp;•&nbsp;•&nbsp;–</td></tr>
+<tr><td>J</td><td>•&nbsp;–&nbsp;–&nbsp;–</td><td>W</td><td>•&nbsp;–&nbsp;–</td></tr>
+<tr><td>K</td><td>–&nbsp;•&nbsp;–</td><td>X</td><td>–&nbsp;•&nbsp;•&nbsp;–</td></tr>
+<tr><td>L</td><td>•&nbsp;–&nbsp;•&nbsp;•</td><td>Y</td><td>–&nbsp;•&nbsp;–&nbsp;–</td></tr>
+<tr><td>M</td><td>–&nbsp;–</td><td>Z</td><td>–&nbsp;–&nbsp;•&nbsp;•</td></tr>
 </tbody>
 </table>
 </div>
@@ -109,14 +113,41 @@ Nei gruppi scout i «bans» sono brevi canti o filastrocche ritmate con i gesti,
 1. Due squadre si mettono in fila su due linee parallele, una di fronte all'altra, e ogni bambino ha un numero.
 2. In mezzo, sulla linea centrale, sta il «portabandiera», di solito un adulto, con il fazzoletto in mano e il braccio teso.
 3. Il portabandiera chiama un numero: i due bambini con quel numero corrono a prendere il fazzoletto.
-4. Chi lo prende torna alla sua linea; l'altro prova a raggiungerlo prima che ci arrivi, senza toccarlo.
+4. Chi lo prende torna di corsa alla sua linea; l'altro lo insegue e, se lo raggiunge prima della linea, gli dice «preso!» a voce, senza toccarlo. Poi il fazzoletto torna al portabandiera.
 
 **Le nostre regole in un'area di accoglienza:**
 
 - nessun contatto fisico: niente tocchi, spinte, sgambetti o prese;
 - niente varianti con un bambino sulle spalle di un altro;
 - si gioca **senza contare i punti**, nessuno viene eliminato e si cambiano spesso le squadre;
-- chi preferisce non correre fa il portabandiera, chiama i numeri o tiene il conto delle manche.
+- chi preferisce non correre fa il portabandiera o chiama i numeri.
+
+## Giochi di fiducia
+
+Sono giochi in cui ci si affida a un compagno. Si propongono solo a un gruppo che si conosce già un po', e mai il primo giorno.
+
+### La guida e il cieco
+
+**Età:** da 8 anni · **Bambini:** a coppie · **Materiale:** un foulard, solo per chi lo vuole · **Spazio:** piano, senza ostacoli duri né gradini.
+
+Uno dei due chiude gli occhi, o mette la benda se lo vuole; l'altro lo guida lungo un percorso breve tenendolo per mano o solo con la voce («tre passi avanti, gira a destra»). Gli ostacoli, se ci sono, sono morbidi: un cuscino da scavalcare, una corda a terra da seguire con i piedi. Dopo un giro ci si scambia. La guida cammina piano e non lascia mai la mano senza avvisare. Chi a occhi chiusi si sente a disagio li riapre e continua a occhi aperti, facendo da guida.
+
+### Passa la stretta di mano
+
+**Età:** da 4 anni · **Bambini:** da 6 in su, in cerchio · **Materiale:** nessuno.
+
+Tutti si tengono per mano in cerchio. L'adulto stringe piano la mano del vicino, che passa la stretta al successivo, e così via finché torna al punto di partenza. Si prova a farla girare più veloce, poi al contrario, poi con due strette insieme in direzioni opposte. Chi non vuole dare la mano tiene in mano un capo di una corda che fa il giro del cerchio, e la stretta diventa un piccolo strattone sulla corda.
+
+### Il vento e il salice
+
+**Età:** da 10 anni · **Bambini:** gruppi di 6-8, con un adulto nel cerchio · **Materiale:** nessuno.
+
+Un ragazzo sta al centro, rigido come un albero, piedi uniti e fermi, braccia incrociate sul petto. Gli altri formano un cerchio stretto, spalla a spalla, con le mani alzate davanti a sé. Il ragazzo al centro dice «pronto?», il cerchio risponde «pronti!», e lui si lascia andare piano: il cerchio lo accompagna e lo passa di mano in mano come un salice mosso dal vento.
+
+- Le oscillazioni sono **piccole**: il cerchio resta stretto e nessuno si sposta indietro.
+- Un adulto fa parte del cerchio e ferma il gioco al primo segno di disattenzione.
+- Chi sta al centro può dire «basta» in qualunque momento, e nessuno deve per forza andarci.
+- Niente spinte forti, niente scherzi, niente lasci all'improvviso.
 
 ## Piccole capanne
 
@@ -137,6 +168,6 @@ Consultate il 29 novembre 2026.
 ## Vedi anche
 
 - [Giochi con i bambini in emergenza](/formazione/giochi-bambini-emergenza/): le regole per i volontari e le altre schede.
-- [Giochi di attenzione e di calma](/formazione/giochi-bambini-emergenza/giochi-attenzione-calma/): il gioco di Kim, il re del silenzio, lo specchio.
+- [Giochi di attenzione e di calma](/formazione/giochi-bambini-emergenza/giochi-attenzione-calma/): il gioco di Kim, il re del silenzio, lo specchio, il diario, gli origami.
 - [Bolle di sapone in tutte le forme](/formazione/giochi-bambini-emergenza/bolle-di-sapone/).
 - [Radiocomunicazioni di emergenza](/formazione/radiocomunicazioni-emergenza/): come comunicano i volontari in emergenza.

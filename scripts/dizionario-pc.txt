@@ -2198,3 +2198,7 @@ supercalcolo
 eFlows
 # --- Giochi con i bambini in emergenza 29/11/2026: farina di guar (addensante E412) ---
 guar
+# Giochi scout 29/11/2026: termini dello scautismo
+scautismo
+rubabandiera
+bans
