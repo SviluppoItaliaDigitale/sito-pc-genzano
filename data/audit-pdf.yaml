@@ -824,7 +824,7 @@ documenti:
 - path: /manuali/presentazione-struttura-sito.pdf
   file: presentazione-struttura-sito.pdf
   size_kb: 2517.1
-  sha256: 1a3fa58d1aa5285fd03011558f0672522a81810c63afbb3927535f942ee65c10
+  sha256: e857d9e81eed7fc30bd419473e5742681c39988281c77b3240ca46e075d0ba1f
   searchable: true
   tagged: true
   language: en-US
