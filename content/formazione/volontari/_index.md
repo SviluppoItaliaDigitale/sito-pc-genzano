@@ -47,7 +47,7 @@ Testi delle presentazioni con licenza [CC BY-NC-SA 4.0](/note-legali/#licenza-de
 - [Radiocomunicazioni di emergenza](/formazione/radiocomunicazioni-emergenza/): reti, gestione dei messaggi, equipaggiamento.
 - [Primo soccorso e rianimazione](/formazione/primo-soccorso/): le Linee guida IRC 2025 spiegate passo per passo.
 - [Kit per i volontari di protezione civile](/formazione/kit-calamita-volontari-pc/): schede da stampare per chi opera sul campo.
-- [Giochi con i bambini in emergenza](/formazione/giochi-bambini-emergenza/): attività da proporre ai bambini in un'area di accoglienza, con le regole di sicurezza, a partire dalle bolle di sapone.
+- [Giochi con i bambini in emergenza](/formazione/giochi-bambini-emergenza/): attività da proporre ai bambini in un'area di accoglienza, con le regole di sicurezza: bolle di sapone, giochi di attenzione e di calma, giochi della tradizione scout.
 - [Manuale di Protezione Civile](/manuale/): il manuale completo, da leggere online o in PDF.
 - [Il volontariato nel Codice della protezione civile](/normativa/testo-unico-protezione-civile/capo-5-volontariato/): il Capo V del D.Lgs. 1/2018 commentato.
 - [Eventi a rilevante impatto locale](/comunicazioni/2026-11-20-eventi-rilevante-impatto-locale-volontariato/): quando il Comune attiva la protezione civile per una festa, e che cosa può fare il volontario.

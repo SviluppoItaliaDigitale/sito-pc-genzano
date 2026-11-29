@@ -543,7 +543,7 @@ In questa pagina trovi **tutte le sezioni del sito** organizzate per tema. Se sa
 <a class="ms-card ms-edu" href="/formazione/giochi-bambini-emergenza/">
   <div class="ms-card-icon"><i class="bi bi-balloon"></i></div>
   <p class="ms-card-title">Giochi con i bambini in emergenza</p>
-  <p class="ms-card-desc">Attività che i volontari possono proporre ai bambini nelle aree di accoglienza: regole di sicurezza e schede pratiche, a partire dalle bolle di sapone (ricette, bolle giganti, bolle che rimbalzano, bolle di nebbia).</p>
+  <p class="ms-card-desc">Attività che i volontari possono proporre ai bambini nelle aree di accoglienza: regole di sicurezza e schede pratiche, bolle di sapone in tutte le forme, giochi di attenzione e di calma, giochi della tradizione scout.</p>
 </a>
 <a class="ms-card ms-edu" href="/stampa-3d/">
   <div class="ms-card-icon"><i class="bi bi-printer"></i></div>

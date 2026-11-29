@@ -850,7 +850,7 @@ content("Per gli enti e le scuole", [
 content("Giochi con i bambini in emergenza", [
     "Attività che i volontari possono proporre ai bambini nelle aree di accoglienza, d'accordo con chi coordina l'area.",
     "Regole per chi gioca: genitori informati, volontari in coppia e in spazi visibili, nessun bambino riconoscibile nelle foto.",
-    "Prima scheda: bolle di sapone, con ricette, attrezzi di casa e regole di sicurezza, ghiaccio secco compreso.",
+    "Schede pratiche: bolle di sapone, giochi di attenzione e di calma, giochi della tradizione scout.",
 ], N())
 
 content("Affiliazioni e riconoscimenti europei", [
