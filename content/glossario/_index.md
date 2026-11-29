@@ -7,7 +7,7 @@ sitemap:
   changefreq: monthly
 toc: true
 tts: true
-dataUltimaRevisione: "2026-10-13"
+dataUltimaRevisione: "2026-11-29"
 ---
 
 Le sigle della protezione civile possono sembrare difficili. Questo glossario le spiega in modo semplice, con esempi collegati al territorio quando utile.
@@ -91,11 +91,17 @@ Agenzia Spaziale Italiana. Gestisce la costellazione radar COSMO-SkyMed ed è ce
 ### ASL {#asl}
 Azienda Sanitaria Locale. Ente che eroga i servizi sanitari sul territorio; in emergenza coordina ospedali, emergenza sanitaria e medici di base.
 
+### ASPP {#aspp}
+Addetto al Servizio di Prevenzione e Protezione. Persona con i requisiti professionali previsti dal D.Lgs. 81/2008 che aiuta il datore di lavoro, anche in una scuola, a valutare i rischi e a organizzare la sicurezza.
+
 ### ATO {#ato}
 Ambito Territoriale Ottimale. L'area su cui è organizzato il servizio idrico integrato (acquedotti, fognature, depurazione). Per Genzano di Roma il gestore è Acea ATO 2, anche per i guasti e le crisi idriche.
 
 ### Attivazione
 Richiesta formale di impiego dei volontari da parte dell'autorità competente. Solo l'attivazione formale consente l'applicazione dei benefici previsti dalla normativa, quando ricorrono le condizioni.
+
+### AWS {#aws}
+Amazon Web Services. Servizio di archiviazione e calcolo in rete di Amazon. Il programma «AWS Open Data» ospita archivi pubblici, per esempio dati satellitari e di rilievo del terreno usati dalle mappe del sito.
 
 ## B
 
@@ -152,6 +158,12 @@ Centro Allerta Tsunami dell'INGV. Dal 2017 sorveglia 24 ore su 24 i maremoti nel
 ### CCS {#ccs}
 Centro Coordinamento Soccorsi. Centro provinciale dei soccorsi attivato dalla Prefettura: coordina forze dell'ordine, sanità, Vigili del Fuoco e volontariato.
 *Approfondisci: [Il modello di intervento](/conoscere/le-quattro-fasi/modello-di-intervento/).*
+
+### CDC {#cdc}
+Centers for Disease Control and Prevention. Agenzia federale degli Stati Uniti per il controllo e la prevenzione delle malattie. Le sue illustrazioni e le sue linee guida sono pubbliche.
+
+### CEI {#cei}
+Comitato Elettrotecnico Italiano. Ente che pubblica le norme tecniche italiane per impianti e apparecchi elettrici, per esempio quelli di un gruppo elettrogeno. Nei testi sull'assistenza religiosa ai volontari la stessa sigla indica la Conferenza Episcopale Italiana.
 
 ### Cell Broadcast {#cell-broadcast}
 Tecnologia che invia un messaggio a tutti i cellulari collegati alle antenne di una zona, senza usare la rubrica. È la base tecnica di IT-alert.
@@ -230,6 +242,9 @@ Comma-Separated Values: formato di file di testo con valori separati da virgola,
 
 ### DAE {#dae}
 Defibrillatore Automatico Esterno. Apparecchio salvavita che riconosce un arresto cardiaco e somministra una scarica per riavviare il battito. Usabile anche da chi non è personale sanitario.
+
+### DEM {#dem}
+Digital Elevation Model, in italiano modello digitale di elevazione. Mappa a griglia che dà la quota del terreno in ogni punto. Serve a studiare pendenze, bacini e aree allagabili.
 
 ### DEP {#dep}
 Dipartimento di Epidemiologia del Lazio (ASL Roma 1). Ente di sanità pubblica che pubblica studi e linee guida su rischi sanitari come le ondate di calore, citati anche dagli articoli di questo sito.
@@ -312,6 +327,9 @@ Situazione in cui un evento è in corso o imminente e richiede interventi immedi
 ### Epicentro e ipocentro {#epicentro-e-ipocentro}
 L'ipocentro è il punto in profondità dove si genera il terremoto; l'epicentro è il punto in superficie sulla sua verticale, di norma l'area di maggiore danno.
 *Approfondisci: [Il rischio sismico](/conoscere/catalogo-dei-rischi/rischio-sismico/).*
+
+### ERC {#erc}
+European Resuscitation Council. Consiglio europeo di rianimazione, che pubblica le linee guida sulla rianimazione cardiopolmonare. In Italia le traduce l'Italian Resuscitation Council (IRC). Non va confuso con ERCC, il centro europeo di coordinamento della risposta alle emergenze.
 
 ### ERCC {#ercc}
 Emergency Response Coordination Centre (Centro di coordinamento della risposta alle emergenze). Centro della Commissione europea che coordina 24 ore su 24 gli aiuti tra i Paesi durante le grandi emergenze, nell'ambito del Meccanismo unionale di protezione civile.
@@ -548,6 +566,9 @@ Presidenza del Consiglio dei Ministri. Il DPC è una sua struttura e da essa der
 ### PCTO
 Percorsi per le Competenze Trasversali e l'Orientamento. Sono attività formative per studenti della scuola secondaria di secondo grado. Possono essere svolti anche con organizzazioni di protezione civile, se ci sono progetto formativo, coperture e disponibilità operative.
 
+### PEC {#pec}
+Posta Elettronica Certificata. Posta elettronica con ricevuta di invio e di consegna, che ha valore legale. Gli enti pubblici la usano per le comunicazioni ufficiali.
+
 ### PEE {#pee}
 Piano di Emergenza Esterno. Redatto dal Prefetto per gli stabilimenti a rischio di incidente rilevante (Seveso): definisce le misure di protezione per il territorio e la popolazione circostanti.
 *Approfondisci: [Il rischio industriale](/rischi-prevenzione/rischio-industriale/).*
@@ -581,6 +602,9 @@ Piano Nazionale di Adattamento ai Cambiamenti Climatici. Individua le misure con
 
 ### PNRR {#pnrr}
 Piano Nazionale di Ripresa e Resilienza. Programma di investimenti pubblici finanziato dall'Unione Europea. Sostiene anche opere di prevenzione del rischio, la sicurezza delle scuole e la costellazione satellitare IRIDE.
+
+### PTOF {#ptof}
+Piano Triennale dell'Offerta Formativa. Documento con cui ogni scuola dichiara le proprie attività didattiche e i progetti, per tre anni. Le attività di educazione al rischio e di protezione civile si possono inserire nel PTOF.
 
 ### PTT {#ptt}
 Push-To-Talk. Il pulsante della radio che si tiene premuto per trasmettere: rilasciandolo si torna in ascolto. Non è possibile parlare e ricevere contemporaneamente.
@@ -681,6 +705,9 @@ Sala Operativa Unificata Permanente. Sala regionale antincendio boschivo, attiva
 ### SOUR {#sour}
 Sala Operativa Unificata Regionale: denominazione usata in passato per la Sala Operativa Regionale (SOR) della Protezione Civile del Lazio, attiva 24 ore su 24 per coordinare le emergenze regionali (numero verde 803 555). Dal 15 giugno al 30 settembre la stessa sala assume la configurazione SOUP, con Vigili del Fuoco e Carabinieri Forestali, per la campagna incendi boschivi.
 
+### SRTM {#srtm}
+Shuttle Radar Topography Mission. Missione dello Space Shuttle della NASA che nel 2000 ha misurato la quota del terreno con un radar. I suoi dati sono alla base di molti modelli digitali di elevazione (DEM).
+
 ### Stato di emergenza {#stato-di-emergenza}
 Atto del Consiglio dei Ministri (art. 24 del Codice della protezione civile) che dichiara un'emergenza di rilievo nazionale: sblocca poteri straordinari e ordinanze.
 *Approfondisci: [Dopo l'emergenza](/conoscere/le-quattro-fasi/dopo-l-emergenza/).*
@@ -688,6 +715,9 @@ Atto del Consiglio dei Ministri (art. 24 del Codice della protezione civile) che
 ### Sussidiarietà
 Principio secondo cui le istituzioni favoriscono l'iniziativa dei cittadini, singoli o associati, per attività di interesse generale. È importante anche per il volontariato.
 *Approfondisci: [Il Servizio Nazionale](/conoscere/servizio-nazionale/).*
+
+### SWD {#swd}
+Staff Working Document. Documento di lavoro dei servizi della Commissione europea. Accompagna le proposte e le relazioni ufficiali con analisi e dati. Si cita con un numero, per esempio SWD(2026) 825.
 
 ## T
 
