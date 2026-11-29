@@ -2196,3 +2196,5 @@ kilojoule
 apribottiglia
 supercalcolo
 eFlows
+# --- Giochi con i bambini in emergenza 29/11/2026: farina di guar (addensante E412) ---
+guar

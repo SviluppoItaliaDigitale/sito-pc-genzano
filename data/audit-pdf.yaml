@@ -1,4 +1,4 @@
-ultimo_audit: '2026-11-26'
+ultimo_audit: '2026-11-29'
 totale: 153
 riepilogo:
   ACCESSIBILE: 86
@@ -823,13 +823,13 @@ documenti:
   verdict: TERZO
 - path: /manuali/presentazione-struttura-sito.pdf
   file: presentazione-struttura-sito.pdf
-  size_kb: 2496.2
-  sha256: a5cf3456ec838ce861ca5580b92d238ed283a36827f95c8400d6fb0f3f1657da
+  size_kb: 2517.1
+  sha256: 1a3fa58d1aa5285fd03011558f0672522a81810c63afbb3927535f942ee65c10
   searchable: true
   tagged: true
   language: en-US
   title: null
-  pages: 72
+  pages: 73
   errors: []
   text_chars_sample: 1002
   origine: GRUPPO

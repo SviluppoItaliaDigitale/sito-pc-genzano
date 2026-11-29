@@ -540,6 +540,11 @@ In questa pagina trovi **tutte le sezioni del sito** organizzate per tema. Se sa
   <p class="ms-card-title">Formazione dei volontari</p>
   <p class="ms-card-desc">Simulatore d'esame a tempo con attestato, quiz di allenamento con le spiegazioni, scenari guidati e presentazioni del corso base per gli istruttori, in PDF e PowerPoint.</p>
 </a>
+<a class="ms-card ms-edu" href="/formazione/giochi-bambini-emergenza/">
+  <div class="ms-card-icon"><i class="bi bi-balloon"></i></div>
+  <p class="ms-card-title">Giochi con i bambini in emergenza</p>
+  <p class="ms-card-desc">Attività che i volontari possono proporre ai bambini nelle aree di accoglienza: regole di sicurezza e schede pratiche, a partire dalle bolle di sapone (ricette, bolle giganti, bolle che rimbalzano, bolle di nebbia).</p>
+</a>
 <a class="ms-card ms-edu" href="/stampa-3d/">
   <div class="ms-card-icon"><i class="bi bi-printer"></i></div>
   <p class="ms-card-title">Stampa 3D</p>

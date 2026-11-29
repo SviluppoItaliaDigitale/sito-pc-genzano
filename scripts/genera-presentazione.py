@@ -847,6 +847,12 @@ content("Per gli enti e le scuole", [
     "Collaborazione con il Comune e con la rete del volontariato del territorio.",
 ], N())
 
+content("Giochi con i bambini in emergenza", [
+    "Attività che i volontari possono proporre ai bambini nelle aree di accoglienza, d'accordo con chi coordina l'area.",
+    "Regole per chi gioca: genitori informati, volontari in coppia e in spazi visibili, nessun bambino riconoscibile nelle foto.",
+    "Prima scheda: bolle di sapone, con ricette, attrezzi di casa e regole di sicurezza, ghiaccio secco compreso.",
+], N())
+
 content("Affiliazioni e riconoscimenti europei", [
     "Quality Label del Corpo europeo di solidarietà (European Solidarity Corps) — Commissione europea.",
     "Codice di accreditamento dell'organizzazione: E10435833 (sempre accanto al logo, Reg. UE 2021/888).",
