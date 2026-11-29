@@ -1,40 +1,14 @@
 {
  "_snapshot": {
-  "generato": "2026-11-29T17:29:46+00:00",
+  "generato": "2026-11-29T23:18:33+00:00",
   "fonte": "MeteoAlarm — EUMETNET, feed ufficiale per l'Italia",
   "fonte_url": "https://meteoalarm.org/",
-  "avvisi": 10,
-  "scaduti_scartati": 10,
-  "in_corso": 8,
+  "avvisi": 3,
+  "scaduti_scartati": 13,
+  "in_corso": 1,
   "avvertenza": "Quadro nazionale, non sostituisce il bollettino di criticità del Dipartimento della Protezione Civile: per Genzano di Roma fa fede la Zona F del bollettino DPC."
  },
  "avvisi": [
-  {
-   "in_corso": true,
-   "regione": "Abruzzo",
-   "fenomeno": "Vento",
-   "livello": "gialla",
-   "evento_originale": "Yellow Wind Warning",
-   "severita": "Moderate",
-   "certezza": "Likely",
-   "inizio": "2026-11-29T10:00:00+00:00",
-   "fine": "2026-11-29T17:59:00+00:00",
-   "emesso": "2026-11-29T10:11:45+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.261129111145.020"
-  },
-  {
-   "in_corso": true,
-   "regione": "Basilicata",
-   "fenomeno": "Vento",
-   "livello": "gialla",
-   "evento_originale": "Yellow Wind Warning",
-   "severita": "Moderate",
-   "certezza": "Likely",
-   "inizio": "2026-11-29T10:00:00+00:00",
-   "fine": "2026-11-29T17:59:00+00:00",
-   "emesso": "2026-11-29T10:11:45+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.261129111145.024"
-  },
   {
    "in_corso": true,
    "regione": "Calabria",
@@ -49,19 +23,6 @@
    "identificativo": "2.49.0.0.380.3.IT.261129111145.026"
   },
   {
-   "in_corso": true,
-   "regione": "Campania",
-   "fenomeno": "Vento",
-   "livello": "gialla",
-   "evento_originale": "Yellow Wind Warning",
-   "severita": "Moderate",
-   "certezza": "Likely",
-   "inizio": "2026-11-29T10:00:00+00:00",
-   "fine": "2026-11-29T17:59:00+00:00",
-   "emesso": "2026-11-29T10:11:45+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.261129111145.022"
-  },
-  {
    "in_corso": false,
    "regione": "Friuli Venezia Giulia",
    "fenomeno": "Vento",
@@ -73,58 +34,6 @@
    "fine": "2026-11-30T23:59:00+00:00",
    "emesso": "2026-11-29T10:11:45+00:00",
    "identificativo": "2.49.0.0.380.3.IT.261129111145.017"
-  },
-  {
-   "in_corso": true,
-   "regione": "Lazio",
-   "fenomeno": "Vento",
-   "livello": "gialla",
-   "evento_originale": "Yellow Wind Warning",
-   "severita": "Moderate",
-   "certezza": "Likely",
-   "inizio": "2026-11-29T10:00:00+00:00",
-   "fine": "2026-11-29T17:59:00+00:00",
-   "emesso": "2026-11-29T10:11:45+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.261129111145.019"
-  },
-  {
-   "in_corso": true,
-   "regione": "Molise",
-   "fenomeno": "Vento",
-   "livello": "gialla",
-   "evento_originale": "Yellow Wind Warning",
-   "severita": "Moderate",
-   "certezza": "Likely",
-   "inizio": "2026-11-29T10:00:00+00:00",
-   "fine": "2026-11-29T17:59:00+00:00",
-   "emesso": "2026-11-29T10:11:45+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.261129111145.021"
-  },
-  {
-   "in_corso": true,
-   "regione": "Puglia",
-   "fenomeno": "Vento",
-   "livello": "gialla",
-   "evento_originale": "Yellow Wind Warning",
-   "severita": "Moderate",
-   "certezza": "Likely",
-   "inizio": "2026-11-29T10:00:00+00:00",
-   "fine": "2026-11-29T17:59:00+00:00",
-   "emesso": "2026-11-29T10:11:45+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.261129111145.023"
-  },
-  {
-   "in_corso": true,
-   "regione": "Sicilia",
-   "fenomeno": "Vento",
-   "livello": "gialla",
-   "evento_originale": "Yellow Wind Warning",
-   "severita": "Moderate",
-   "certezza": "Likely",
-   "inizio": "2026-11-29T10:00:00+00:00",
-   "fine": "2026-11-29T17:59:00+00:00",
-   "emesso": "2026-11-29T10:11:45+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.261129111145.025"
   },
   {
    "in_corso": false,
