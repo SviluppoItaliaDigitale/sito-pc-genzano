@@ -38,7 +38,7 @@ Chiedi tre cose:
 ## Le schede
 
 <div class="consulta-rapida">
-{{< link-card url="/formazione/giochi-bambini-emergenza/bolle-di-sapone/" icon="bi-circle" titolo="Bolle di sapone in tutte le forme" desc="Ricette per bolle che durano, bolle che rimbalzano sui guanti, bolle giganti e bolle piene di nebbia, con gli attrezzi che trovi in casa e le regole di sicurezza." >}}
+{{< link-card url="/formazione/giochi-bambini-emergenza/bolle-di-sapone/" icon="bi-circle" titolo="Bolle di sapone in tutte le forme" desc="Ricette per bolle che durano, bolle che rimbalzano sui guanti, bolla nella bolla, bolle giganti e bolle piene di nebbia, con gli attrezzi che trovi in casa e le regole di sicurezza." >}}
 {{< link-card url="/formazione/giochi-bambini-emergenza/giochi-attenzione-calma/" icon="bi-eye" titolo="Giochi di attenzione e di calma" desc="Il gioco di Kim con la vista, il tatto e l'udito, il re del silenzio, lo specchio, il racconto a catena, la caccia ai colori, il mimo, il diario dei giorni al campo e gli origami." >}}
 {{< link-card url="/formazione/giochi-bambini-emergenza/giochi-scout/" icon="bi-compass" titolo="Giochi della tradizione scout" desc="Segni di pista, nodi, messaggi in Morse con la torcia, canti mimati, rubabandiera senza contatto, giochi di fiducia e piccole capanne, con le regole di sicurezza." >}}
 </div>

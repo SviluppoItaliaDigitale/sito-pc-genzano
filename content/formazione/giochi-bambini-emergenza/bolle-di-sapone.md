@@ -1,6 +1,6 @@
 ---
 title: "Bolle di sapone in tutte le forme"
-description: "Ricette per bolle che durano, che rimbalzano, giganti e piene di nebbia, attrezzi di casa, giochi e regole di sicurezza per i volontari in emergenza."
+description: "Ricette per bolle che durano, che rimbalzano, bolla nella bolla, giganti e piene di nebbia, attrezzi di casa e regole di sicurezza per i volontari."
 layout: "single"
 tts: true
 dataUltimaRevisione: "2026-11-29"
@@ -13,7 +13,9 @@ Le dosi vengono da ricette pubblicate da musei della scienza ed enti di ricerca,
 {{< callout tipo="avviso" titolo="Sicurezza prima di tutto" >}}
 - Si gioca **all'aperto** o in uno spazio ampio, lontano da strade, mezzi in movimento, generatori e cavi elettrici.
 - Il sapone a terra **rende il pavimento scivoloso**: niente bolle su piastrelle, pedane o vicino alle scale.
-- Se la soluzione va negli occhi, **sciacqua con molta acqua pulita**. Se il bruciore non passa, fai controllare il bambino dal personale sanitario.
+- Se la soluzione va negli occhi, **sciacqua con acqua fresca e pulita per 10 minuti**, versandola piano sull'occhio aperto. Se il bruciore non passa, fai controllare il bambino dal personale sanitario.
+- I bambini allergici o molto sensibili al sapone e ai detersivi non giocano con la soluzione: possono guardare, o fare le bolle con una macchina a pile.
+- Alla fine del gioco **tutti si lavano le mani**.
 - La soluzione **non si beve**. Con la cannuccia capita che un bambino aspiri invece di soffiare: ai più piccoli, che non distinguono ancora i due gesti, niente cannucce: usa un anello, da muovere nell'aria o in cui soffiare. Se un bambino ne beve, avvisa subito il personale sanitario del campo; nel dubbio chiama il **112**.
 - **Ogni bambino ha la sua cannuccia o il suo anello**: non si soffia dove ha già soffiato un altro.
 - Conserva la soluzione in una bottiglia chiusa con scritto «Sapone per bolle - non bere», lontano da cibo e acqua potabile.
@@ -64,6 +66,21 @@ Esempio: 300 millilitri d'acqua, 100 di detersivo e 100 di glicerina.
 **Senza glicerina:** sciogli 2 cucchiai di zucchero in 60 millilitri di acqua tiepida e aggiungi 1 cucchiaio di detersivo. Le bolle saranno appiccicose: tieni a portata di mano acqua e uno straccio.
 
 Nessuna bolla è indistruttibile. Su un guanto pulito rimbalza; sulla pelle nuda, su un tessuto sporco o su una superficie asciutta e ruvida scoppia. Lo sporco è il primo nemico delle bolle: anche i guanti vanno tenuti puliti.
+
+## Bolla nella bolla
+
+**Età:** da 6 anni, per i bambini che sanno soffiare senza aspirare · **Materiale:** un bicchiere e una cannuccia a testa, acqua tiepida, zucchero, detersivo per piatti, un piano liscio.
+
+Si fa su un tavolo e la bolla resta ferma dove l'hai messa. È l'attività che la CLEAPSS, il servizio britannico di consulenza per le attività scientifiche nelle scuole, propone per i bambini della primaria.
+
+1. In un bicchiere metti 2 cucchiai e 2 cucchiaini di acqua tiepida, aggiungi mezzo cucchiaino di zucchero e mescola finché si scioglie.
+2. Aggiungi 1 cucchiaino di detersivo per piatti e mescola bene.
+3. Bagna con le dita un tratto di tavolo di circa 10 centimetri. Il piano deve essere liscio: va bene anche un cartoncino plastificato o una tovaglia di plastica.
+4. Immergi un'estremità della cannuccia nella soluzione, appoggiala dritta sul tratto bagnato e soffia piano dall'altra estremità: si forma una mezza bolla grande.
+5. Bagna di nuovo la cannuccia, infilala con delicatezza al centro della prima bolla e soffia ancora piano: nasce una seconda bolla dentro la prima.
+6. Prova con una terza bolla dentro la seconda, e magari con una quarta.
+
+La cannuccia bagnata di soluzione entra nella bolla senza romperla; una cannuccia asciutta la fa scoppiare. Se l'acqua di casa è molto calcarea, l'acqua demineralizzata funziona meglio.
 
 ## Bolle giganti
 
@@ -119,6 +136,16 @@ Se l'emergenza è stata un incendio, un'esplosione o un'evacuazione per il fumo,
 6. Bagna l'estremità del tubo nella soluzione: la nebbia gonfia una bolla che si stacca e scende piano.
 7. I bambini con i **guanti di lana** possono prenderla al volo e farla rimbalzare. Quando scoppia, la nebbia si sparge a terra.
 
+### Le bolle di nebbia che restano a terra
+
+Le bolle piene di nebbia sono più pesanti dell'aria e scendono piano. Se cadono su un tessuto morbido e pulito, come un asciugamano steso su un tavolo o a terra, spesso non scoppiano: rimbalzano e restano appoggiate come palline bianche. Non tutti i tessuti funzionano allo stesso modo, quindi prova prima con quello che hai. Per farne una fila:
+
+- stendi un asciugamano pulito, meglio se scuro, così la nebbia si vede, in un punto riparato dal vento;
+- fai scendere le bolle sull'asciugamano una alla volta, tenendo il tubo poco sopra;
+- i bambini guardano da vicino, in piedi, e possono toccarle piano con i guanti di lana.
+
+Durano finché la pellicola non si asciuga o non tocca qualcosa di ruvido o sporco: per questo la soluzione con più glicerina tiene più a lungo. Restano valide tutte le regole del ghiaccio secco: all'aperto, un adulto preparato, mai le mani nude sul ghiaccio.
+
 ### Se qualcosa va storto
 
 - **Contatto con la pelle:** non strofinare. Sciacqua la parte con acqua tiepida, non calda, per almeno 15 minuti, poi coprila con una garza pulita (sterile, se c'è) e fai controllare la persona dal personale sanitario. Se non c'è personale sanitario sul posto, chiama il **112**.
@@ -133,6 +160,7 @@ Esistono macchine giocattolo che riempiono le bolle di nebbia con un liquido app
 
 {{< cosa-non-fare titolo="Cosa non fare con le bolle di nebbia" >}}
 - **Non riempire le bolle con fumo vero**: niente sigarette, incenso, fiammiferi, candele o fumo di un fuoco.
+- **Non riempire le bolle con il vapore della sigaretta elettronica**, anche se si vede fare nei video. Secondo l'Organizzazione mondiale della sanità l'aerosol delle sigarette elettroniche di solito contiene nicotina e altre sostanze tossiche, dannose anche per chi lo respira senza fumare, e il liquido è pericoloso se un bambino lo tocca o lo ingerisce. Davanti ai bambini, e in servizio, non si fuma e non si svapa.
 - **Non far toccare il ghiaccio secco ai bambini**, nemmeno con i guanti di lana.
 - **Non usarlo sotto una tenda o al chiuso**, neanche per poco.
 - **Non chiudere il contenitore** in cui c'è il ghiaccio secco.
@@ -181,8 +209,9 @@ Ricette e indicazioni consultate il 29 novembre 2026.
 - Imagination Station (Toledo, Stati Uniti), [«Bubbles»](https://www.imaginationstationtoledo.org/educators/resources/resources/bubbles): ricetta delle bolle giganti con farina di guar e lievito.
 - Scheda «Bouncing Bubbles» pubblicata dall'emittente WMDT (Maryland, Stati Uniti): proporzioni delle bolle che rimbalzano sul guanto di cotone e versione con lo zucchero.
 - University of California Davis, [«Fun with Dry Ice»](https://chem.libretexts.org/Courses/University_of_California_Davis/UCDemos/Fun_with_Dry_Ice): temperatura del ghiaccio secco, contenitori mai chiusi, acqua tiepida e non bollente, soluzione per le bolle di nebbia.
-- CLEAPSS (Regno Unito), [scheda sulle bolle per le attività a casa](https://primary.cleapss.org.uk/resource-file/p077-double-bubble-home-learning.pdf) (PDF, 2 pagine): con la cannuccia alcuni bambini aspirano per sbaglio invece di soffiare.
-- Steve Spangler Science, [«Boo Bubbles»](https://stevespangler.com/experiments/boo-bubbles-dry-ice-science/): composizione della nebbia, bolle che cadono, guanti di lana per prenderle, guanti spessi o pinze per il ghiaccio secco.
+- CLEAPSS (Regno Unito), [scheda sulla bolla nella bolla per le attività a casa](https://primary.cleapss.org.uk/resource-file/p077-double-bubble-home-learning.pdf) (PDF, 2 pagine, marzo 2019): ricetta e procedura, età della primaria, occhi sciacquati con acqua fresca per 10 minuti, bambini allergici al detersivo, mani lavate alla fine, aspirazione accidentale con la cannuccia.
+- Organizzazione mondiale della sanità, [domande e risposte sulle sigarette elettroniche](https://www.who.int/news-room/questions-and-answers/item/tobacco-e-cigarettes) (in inglese): l'aerosol delle sigarette elettroniche contiene di solito nicotina e altre sostanze tossiche, dannose anche per chi lo respira senza fumare; rischi per i bambini che toccano o ingeriscono il liquido.
+- Steve Spangler Science, [«Boo Bubbles»](https://stevespangler.com/experiments/boo-bubbles-dry-ice-science/): composizione della nebbia, bolle che cadono e che non scoppiano su un tessuto morbido, guanti di lana per prenderle, guanti spessi o pinze per il ghiaccio secco.
 - Università di Camerino, [Linee guida operative per l'uso del ghiaccio secco in laboratorio](https://www.unicam.it/sites/default/files/documenti-pag/2026/Linee%20Guida%20Uso%20Ghiaccio%20secco%20laboratori.pdf) (PDF, 6 pagine): rischi, protezioni, conservazione, ventilazione, procedure di emergenza. Il documento riguarda i laboratori: la dimostrazione di questa scheda resta facoltativa e si fa solo con l'autorizzazione del responsabile dell'area.
 - Air Liquide Italia, [Scheda di dati di sicurezza del diossido di carbonio solido](https://it.airliquide.com/statics/2021-06/sds_al_018c.pdf) (PDF, 11 pagine): gas più pesante dell'aria che si accumula in basso, asfissia ad alte concentrazioni, primo soccorso (pelle: acqua per almeno 15 minuti e garza sterile; occhi: acqua per almeno 15 minuti; inalazione e ingestione: assistenza medica), uso sconsigliato per l'effetto nebbia nelle bevande.
 
