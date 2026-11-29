@@ -5,34 +5,130 @@
    "https://www.ansa.it/sito/notizie/cronaca/cronaca_rss.xml",
    "https://www.adnkronos.com/RSS_PrimaPagina.xml"
   ],
-  "generato": "2026-11-29T01:17:25+00:00",
+  "generato": "2026-11-29T08:51:19+00:00",
   "nota": "Titoli e link dai feed RSS pubblici delle agenzie, con attribuzione. Copia locale per lettura same-origin dalla Sala situazioni."
  },
  "count": 30,
  "notizie": [
   {
-   "data": "2026-11-29T00:48:34+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Ballando, Noemi Bocchi vince la nona puntata. Moreno e Diaz eliminati: la classifica",
-   "url": "https://www.adnkronos.com/spettacoli/ballando-classifica-nona-puntata-coppie-eliminate_7A9FtFgPIXD2lqIZkeiA55"
+   "data": "2026-11-29T08:27:03+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "Auto ribaltata sull'autostrada Torino-Milano, feriti quattro giovani",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/11/29/auto-ribaltata-sullautostrada-torino-milano-feriti-quattro-giovani_c98fc358-a6df-425f-b348-d4e083768d97.html"
   },
   {
-   "data": "2026-11-28T23:17:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Ballando, pace (non) fatta tra Ventura e d'Urso: Matano invita al confronto, ma fallisce",
-   "url": "https://www.adnkronos.com/spettacoli/durso-ventura-ballando-con-le-stelle_7KxeP3Q8h2UEHBjm1NR0eL"
-  },
-  {
-   "data": "2026-11-28T22:58:43+00:00",
+   "data": "2026-11-29T08:26:38+00:00",
    "fonte": "ANSA",
    "titolo": "Frasi shock su marito di Roccella, è bufera sul corteo femminista",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/11/28/frasi-shock-su-marito-di-roccella-e-bufera-sul-corteo-femminista_545a55d2-603f-4aa4-bef5-baed169341da.html"
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/11/29/frasi-shock-su-marito-di-roccella-e-bufera-sul-corteo-femminista_545a55d2-603f-4aa4-bef5-baed169341da.html"
   },
   {
-   "data": "2026-11-28T22:53:35+00:00",
+   "data": "2026-11-29T08:22:12+00:00",
+   "fonte": "ANSA",
+   "titolo": "In Spagna seggi aperti per le elezioni politiche",
+   "url": "https://www.ansa.it/sito/notizie/mondo/2026/11/29/in-spagna-seggi-aperti-per-le-elezioni-politiche_ad0e153d-a7d0-4876-8e0e-da8e2e5fca05.html"
+  },
+  {
+   "data": "2026-11-29T08:19:17+00:00",
+   "fonte": "ANSA",
+   "titolo": "Addio a Mike Love, cofondatore dei Beach Boys",
+   "url": "https://www.ansa.it/sito/notizie/cultura/musica/2026/11/29/e-morto-mike-love-cofondatore-dei-beach-boys_c91f9251-10a4-4833-9705-6a2a088be071.html"
+  },
+  {
+   "data": "2026-11-29T08:18:37+00:00",
    "fonte": "ADNKRONOS",
-   "titolo": "Ballando, il 9 di Mariotto per Bocchi scatena il caos: Fialdini litiga con Pernice, il cast si divide",
-   "url": "https://www.adnkronos.com/spettacoli/pernice-mariotto-bocchi-ballando-con-le-stelle_6bbGnmGtQVn30kNJMi6L5V"
+   "titolo": "Incidente sulla Torino-Milano, scontro tra auto: feriti 4 ragazzi",
+   "url": "https://www.adnkronos.com/cronaca/incidente-settimo-torinese-scontro-feriti_3CJ4w3UbG5Ah8tVOTcdBx"
+  },
+  {
+   "data": "2026-11-29T08:12:54+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Ballando, Barbara d'Urso: \"Vado a dormire serena. Noemi Bocchi strepitosa, magari Ornella Muti...\"",
+   "url": "https://www.adnkronos.com/spettacoli/ballando-barbara-durso-28-novembre-noemi-bocchi-ornella-muti_5NtvuBBn43USEMBIAl5der"
+  },
+  {
+   "data": "2026-11-29T07:57:35+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Meteo, freddo in arrivo: da lunedì gelate e crollo delle temperature, le previsioni",
+   "url": "https://www.adnkronos.com/cronaca/previsioni-meteo-29-novembre-freddo-nebbia_5CCSGvfJ8HQq86iSCJHXJ"
+  },
+  {
+   "data": "2026-11-29T07:45:06+00:00",
+   "fonte": "ANSA",
+   "titolo": "Nordio apre alle toghe sugli arretrati: 'Rateizziamoli'",
+   "url": "https://www.ansa.it/sito/notizie/politica/2026/11/28/nordio-allanm-stiamo-superando-i-dissidi-lavoriamo-insieme_af50b19d-d167-46af-aa7b-f48854eaa83f.html"
+  },
+  {
+   "data": "2026-11-29T07:45:00+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Napoli, 14enne muore dopo serata in pizzeria con la famiglia: in corso indagini",
+   "url": "https://www.adnkronos.com/cronaca/ragazza-14-anni-morta-napoli-pizzeria_1WcUj3ZjQYVK7DFtsweI9J"
+  },
+  {
+   "data": "2026-11-29T07:43:01+00:00",
+   "fonte": "ANSA",
+   "titolo": "Processo Netanyahu, Herzog invita le parti ad un'intesa per concludere il dibattimento",
+   "url": "https://www.ansa.it/sito/notizie/mondo/2026/11/29/processo-netanyahu-herzog-invita-le-parti-ad-unintesa-per-concludere-il-dibattimento_c58334e0-9c88-4987-b686-06a4a6ad0e3c.html"
+  },
+  {
+   "data": "2026-11-29T07:19:00+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Ucraina, raid russo su Zaporizhzhia e Odessa: uccise due donne",
+   "url": "https://www.adnkronos.com/internazionale/esteri/guerra-ucraina-29-novembre-ultime-notizie_6IgJPopXATSQLzaKGQp4cH"
+  },
+  {
+   "data": "2026-11-29T07:18:03+00:00",
+   "fonte": "ANSA",
+   "titolo": "Da dicembre è possibile cambiare il fornitore elettrico con procedura rapida",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/11/28/da-dicembre-e-possibile-cambiare-il-fornitore-elettrico-con-procedura-rapida_a62941c5-8f60-4842-a7c1-cbaf6db85c56.html"
+  },
+  {
+   "data": "2026-11-29T07:07:56+00:00",
+   "fonte": "ANSA",
+   "titolo": "Instagram svela quanto ci si sente soli anche se i profili sembrano perfetti",
+   "url": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/11/28/ansa-instagram-svela-quanto-ci-si-sente-soli-anche-se-i-profili-sembrano-perfetti_876f158c-8dda-4b0a-8c06-43ef97919f20.html"
+  },
+  {
+   "data": "2026-11-29T07:06:56+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Ballando, il messaggio di Pasquale La Rocca per Ornella Muti: \"La priorità è la salute, ci riproveremo la settimana prossima\"",
+   "url": "https://www.adnkronos.com/spettacoli/ballando-pasquale-la-rocca-messaggio-ornella-muti_76WXbJ2COLQEtdxNCMqwxJ"
+  },
+  {
+   "data": "2026-11-29T06:44:45+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Morto Mike Love, voce e cofondatore dei Beach Boys: aveva 85 anni",
+   "url": "https://www.adnkronos.com/spettacoli/morto-mike-love-voce-beach-boys_27ZQpRS1aKYC63aUj8jw1B"
+  },
+  {
+   "data": "2026-11-29T06:27:11+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Coppa Davis, come cambia il palinsesto di Rai1 di oggi domenica 29 novembre",
+   "url": "https://www.adnkronos.com/spettacoli/domenica-in-rai1-coppa-davis-cambia-palinsesto_52f6frhhd4XKYYZEqW48ZR"
+  },
+  {
+   "data": "2026-11-29T06:26:36+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "'Che Tempo che Fa', oggi 29 novembre: tra gli ospiti De Martino e Nanni Moretti",
+   "url": "https://www.adnkronos.com/spettacoli/che-tempo-che-fa-ospiti-stasera-de-martino-nanni-moretti_5Vi7FTflvRjX6j78JcX2kP"
+  },
+  {
+   "data": "2026-11-29T06:26:03+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Domenica In, domenica 29 novembre: gli ospiti di oggi di Mara Venier",
+   "url": "https://www.adnkronos.com/spettacoli/domenica-in-ospiti-oggi-mara-venier-ballando_jkrLURIdEMUACrvr7Tooj"
+  },
+  {
+   "data": "2026-11-29T06:25:17+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Verissimo, domenica 29 novembre: gli ospiti e le interviste di oggi",
+   "url": "https://www.adnkronos.com/spettacoli/silvia-toffanin-verissimo-ospiti-oggi-appuntamento-canale-5_6VCSy6DTkWkSVFbA9Spenp"
+  },
+  {
+   "data": "2026-11-29T06:24:46+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Perché il cuore non si ripara da solo? La risposta della scienza è nei battiti",
+   "url": "https://www.adnkronos.com/cronaca/cuore-non-si-ripara-da-solo-ricerca-studio_3feGP0zRihvic0hQlsmAT9"
   },
   {
    "data": "2026-11-28T22:29:18+00:00",
@@ -41,70 +137,16 @@
    "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/11/28/serie-a-la-lazio-non-si-ferma-ma-linter-non-molla.-bene-il-frosinone_9366552e-ff93-459a-87c5-a2b5199cff8c.html"
   },
   {
-   "data": "2026-11-28T22:26:36+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Ballando, Mariotto non si arrende e attacca (anche) Sara Di Vaira: \"Tu guardi un altro programma\"",
-   "url": "https://www.adnkronos.com/spettacoli/mariotto-sara-di-vaira-ballando-scontro-cosa-e-successo_2evplvBm2rL7Pi3XX6tu0b"
-  },
-  {
-   "data": "2026-11-28T21:04:09+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Affari Tuoi, colpo di scena: Daniele accetta l'offerta, ma il suo pacco aveva 300mila euro",
-   "url": "https://www.adnkronos.com/spettacoli/affari-tuoi-stasera-daniele-pacco-cosa-e-successo_2m52G9DoombmoHcTZpeBRN"
-  },
-  {
-   "data": "2026-11-28T20:54:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Ballando, Ornella Muti assente per problemi di salute. Il confronto con d'Urso in 'videochiamata': \"Sei prevenuta\"",
-   "url": "https://www.adnkronos.com/spettacoli/ornella-muti-broncopolmonite-come-sta-ornella-muti_7CjnNFlYfVoKzeHxVsQGyT"
-  },
-  {
    "data": "2026-11-28T20:24:56+00:00",
    "fonte": "ANSA",
    "titolo": "'Un dovere essere qui', l'omaggio di colleghi e amici a De Gennaro",
    "url": "https://www.ansa.it/sito/notizie/cronaca/2026/11/28/un-dovere-essere-qui-lomaggio-di-colleghi-e-amici-a-de-gennaro_4976f56b-4782-4af8-8c5e-af5a1d4bc036.html"
   },
   {
-   "data": "2026-11-28T20:20:23+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "SuperEnalotto, numeri combinazione vincente di oggi 28 novembre",
-   "url": "https://www.adnkronos.com/cronaca/superenalotto-estrazione-oggi-28-novembre-vincite_6mPqa6sUyPXnbTr9q0mtxF"
-  },
-  {
    "data": "2026-11-28T20:13:45+00:00",
    "fonte": "ANSA",
    "titolo": "Colpo mortale di Kiev all'unità di droni russa, '30 uccisi a Berdyansk'",
    "url": "https://www.ansa.it/sito/notizie/mondo/2026/11/28/kiev-colpita-ununita-di-elite-russa-a-berdyansk-30-morti-e-70-feriti_6d0d4f1f-9046-4db7-abeb-242f01753138.html"
-  },
-  {
-   "data": "2026-11-28T20:00:54+00:00",
-   "fonte": "ANSA",
-   "titolo": "Spagna: Destre all'assalto della Moncloa, ma Sanchez crede nella remontada",
-   "url": "https://www.ansa.it/sito/notizie/mondo/2026/11/28/giornata-di-riflessione-in-famiglia-per-i-candidati-alle-elezioni-politiche-in-spagna_c1fed763-2de7-4c1a-8320-0dadf7a8ca3b.html"
-  },
-  {
-   "data": "2026-11-28T19:57:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Cori choc al corteo femminista contro ministra Roccella sulla morte del marito. Meloni: \"Gesto incivile e inumano\"",
-   "url": "https://www.adnkronos.com/politica/roccella-cori-choc-corteo-femminista-marito_2nPX6Sg61BrSfs1adSU39N"
-  },
-  {
-   "data": "2026-11-28T19:52:18+00:00",
-   "fonte": "ANSA",
-   "titolo": "Nordio apre alle toghe sugli arretrati: 'Rateizziamoli'",
-   "url": "https://www.ansa.it/sito/notizie/politica/2026/11/28/nordio-allanm-stiamo-superando-i-dissidi-lavoriamo-insieme_af50b19d-d167-46af-aa7b-f48854eaa83f.html"
-  },
-  {
-   "data": "2026-11-28T19:35:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Antonelli sbotta via radio con il box: \"Se vi chiedo una cosa fatela\", poi Wolff spiega",
-   "url": "https://www.adnkronos.com/sport/f1-gp-qatar-tensione-tra-antonelli-e-il-box-mercedes_7ADxCuHXWdtV4HtA6ANuiv"
-  },
-  {
-   "data": "2026-11-28T19:34:50+00:00",
-   "fonte": "ANSA",
-   "titolo": "L'ultima mossa di Netanyahu, apre a Eisenkot premier a rotazione",
-   "url": "https://www.ansa.it/sito/notizie/mondo/2026/11/28/netanyahu-accetto-che-eisenkot-sia-primo-premier-in-governo-di-unita-a-rotazione_f66fb446-f34a-4fca-b267-58afa8d2a79d.html"
   },
   {
    "data": "2026-11-28T19:28:34+00:00",
@@ -119,14 +161,8 @@
    "url": "https://www.ansa.it/sito/notizie/politica/2026/11/28/schlein-attacca-la-russa-inaccettabile-intimidazione-basta-affronti-ai-giudici_e6901f62-1455-4688-8e67-f225f4840ba2.html"
   },
   {
-   "data": "2026-11-28T19:16:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Serie A, Inter-Genoa 4-0. I nerazzurri calano il poker e tornano a -3 dalla Lazio",
-   "url": "https://www.adnkronos.com/sport/serie-a-inter-poker-genoa-classifica_6RwOQWJhBGZPBWp3cYKwu7"
-  },
-  {
    "data": "2026-11-28T19:13:01+00:00",
-   "fonte": "ANSA",
+   "fonte": "ANSA CRONACA",
    "titolo": "Trovato il cadavere di una giovane in strada a Roma",
    "url": "https://www.ansa.it/sito/notizie/cronaca/2026/11/28/trovato-il-cadavere-di-una-giovane-in-strada-a-roma_848127ac-94e0-4218-9465-68a358640aa2.html"
   },
@@ -149,46 +185,10 @@
    "url": "https://www.ansa.it/sito/notizie/cronaca/2026/11/28/fine-settimana-nero-in-liguria-e-emilia-romagna-per-gli-incidenti-sul_b9d815b9-95fc-47b8-8932-2880dd2cac93.html"
   },
   {
-   "data": "2026-11-28T18:58:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Israele, Netanyahu apre a governo di unità nazionale: domenica l'incontro con Eisenkot",
-   "url": "https://www.adnkronos.com/internazionale/esteri/governo-unita-israele-netanyahu-eisenkot-oggi-ultime-notizie_11EnxFrnNxyLFwzaNztkoz"
-  },
-  {
    "data": "2026-11-28T18:47:59+00:00",
    "fonte": "ANSA",
    "titolo": "La famiglia nel bosco, 'bimbi a casa per le feste di Natale'",
    "url": "https://www.ansa.it/sito/notizie/cronaca/2026/11/28/famiglia-del-bosco-sospesa-assistente-sociale-solo-rilievi-marginali_058bcc71-d6d5-4a28-8a9f-28b5f2046463.html"
-  },
-  {
-   "data": "2026-11-28T18:46:00+00:00",
-   "fonte": "ANSA",
-   "titolo": "Il Memorial per Augias, i ricordi di famiglia e i Beatles suonati da Piovani",
-   "url": "https://www.ansa.it/sito/notizie/cultura/tv/2026/11/28/augias-il-ricordo-dei-familiari-al-memoriale-fino-allultimo-ha-fatto-progetti_72dccf87-a050-4fe8-89ac-22d6f110d0fd.html"
-  },
-  {
-   "data": "2026-11-28T18:44:56+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Gip convalida arrestato per uomo che ha ucciso il padre",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/11/28/gip-convalida-arrestato-per-uomo-che-ha-ucciso-il-padre_dd28b2b8-56e8-4fd1-b438-205d08cd0fb1.html"
-  },
-  {
-   "data": "2026-11-28T18:44:50+00:00",
-   "fonte": "ANSA",
-   "titolo": "Francesca Albanese respinta dal Costa Rica: 'Tornerò quando sarà un Paese libero'",
-   "url": "https://www.ansa.it/sito/notizie/mondo/2026/11/28/albanese-trattenuta-in-costa-rica-finalmente-fuori-dallaeroporto_595b3245-2da6-4c1f-879b-14d9dda01a6c.html"
-  },
-  {
-   "data": "2026-11-28T18:17:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Sostenibilità, dai borghi alle grandi città: ecco i vincitori di Cresco Award 2026",
-   "url": "https://www.adnkronos.com/sostenibilita/sostenibilita-dai-borghi-alle-grandi-citta-ecco-i-vincitori-di-cresco-award-2026_ZtuJkj8GBditppHnBSpab"
-  },
-  {
-   "data": "2026-11-28T18:16:13+00:00",
-   "fonte": "ANSA",
-   "titolo": "Turni fiume e pochi diritti, i medici specializzandi sono 42mila",
-   "url": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/11/28/specializzandi-turni-fino-a-250-ore-al-mese-serve-contratto-di-lavoro_57d56ba5-9277-4a8d-9067-b542c7ea0415.html"
   }
  ]
 }

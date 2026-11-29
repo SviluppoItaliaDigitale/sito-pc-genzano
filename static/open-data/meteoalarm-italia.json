@@ -1,11 +1,11 @@
 {
  "_snapshot": {
-  "generato": "2026-11-29T01:17:33+00:00",
+  "generato": "2026-11-29T08:51:29+00:00",
   "fonte": "MeteoAlarm — EUMETNET, feed ufficiale per l'Italia",
   "fonte_url": "https://meteoalarm.org/",
-  "avvisi": 13,
-  "scaduti_scartati": 9,
-  "in_corso": 11,
+  "avvisi": 9,
+  "scaduti_scartati": 13,
+  "in_corso": 7,
   "avvertenza": "Quadro nazionale, non sostituisce il bollettino di criticità del Dipartimento della Protezione Civile: per Genzano di Roma fa fede la Zona F del bollettino DPC."
  },
  "avvisi": [
@@ -76,19 +76,6 @@
   },
   {
    "in_corso": true,
-   "regione": "Lazio",
-   "fenomeno": "Vento",
-   "livello": "gialla",
-   "evento_originale": "Yellow Wind Warning",
-   "severita": "Moderate",
-   "certezza": "Likely",
-   "inizio": "2026-11-28T09:00:00+00:00",
-   "fine": "2026-11-29T05:59:00+00:00",
-   "emesso": "2026-11-28T09:12:55+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.261128101255.051"
-  },
-  {
-   "in_corso": true,
    "regione": "Molise",
    "fenomeno": "Vento",
    "livello": "gialla",
@@ -115,19 +102,6 @@
   },
   {
    "in_corso": true,
-   "regione": "Sardegna",
-   "fenomeno": "Vento",
-   "livello": "gialla",
-   "evento_originale": "Yellow Wind Warning",
-   "severita": "Moderate",
-   "certezza": "Likely",
-   "inizio": "2026-11-28T09:00:00+00:00",
-   "fine": "2026-11-29T05:59:00+00:00",
-   "emesso": "2026-11-28T09:12:55+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.261128101255.062"
-  },
-  {
-   "in_corso": true,
    "regione": "Sicilia",
    "fenomeno": "Vento",
    "livello": "gialla",
@@ -138,32 +112,6 @@
    "fine": "2026-11-29T17:59:00+00:00",
    "emesso": "2026-11-28T09:12:55+00:00",
    "identificativo": "2.49.0.0.380.3.IT.261128101255.061"
-  },
-  {
-   "in_corso": true,
-   "regione": "Toscana",
-   "fenomeno": "Vento",
-   "livello": "gialla",
-   "evento_originale": "Yellow Wind Warning",
-   "severita": "Moderate",
-   "certezza": "Likely",
-   "inizio": "2026-11-28T09:00:00+00:00",
-   "fine": "2026-11-29T05:59:00+00:00",
-   "emesso": "2026-11-28T09:12:55+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.261128101255.049"
-  },
-  {
-   "in_corso": true,
-   "regione": "Umbria",
-   "fenomeno": "Vento",
-   "livello": "gialla",
-   "evento_originale": "Yellow Wind Warning",
-   "severita": "Moderate",
-   "certezza": "Likely",
-   "inizio": "2026-11-28T09:00:00+00:00",
-   "fine": "2026-11-29T05:59:00+00:00",
-   "emesso": "2026-11-28T09:12:55+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.261128101255.050"
   },
   {
    "in_corso": false,
