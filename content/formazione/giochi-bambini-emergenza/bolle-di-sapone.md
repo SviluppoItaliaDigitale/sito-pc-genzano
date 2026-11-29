@@ -14,7 +14,7 @@ Le dosi vengono da ricette pubblicate da musei della scienza ed enti di ricerca,
 - Si gioca **all'aperto** o in uno spazio ampio, lontano da strade, mezzi in movimento, generatori e cavi elettrici.
 - Il sapone a terra **rende il pavimento scivoloso**: niente bolle su piastrelle, pedane o vicino alle scale.
 - Se la soluzione va negli occhi, **sciacqua con molta acqua pulita**. Se il bruciore non passa, fai controllare il bambino dal personale sanitario.
-- La soluzione **non si beve**. Ai più piccoli dai cannucce con un taglietto vicino alla punta: se aspirano, entra aria e non liquido. Se un bambino ne beve, avvisa subito il personale sanitario del campo; nel dubbio chiama il **112**.
+- La soluzione **non si beve**. Con la cannuccia capita che un bambino aspiri invece di soffiare: ai più piccoli, che non distinguono ancora i due gesti, niente cannucce: usa un anello, da muovere nell'aria o in cui soffiare. Se un bambino ne beve, avvisa subito il personale sanitario del campo; nel dubbio chiama il **112**.
 - **Ogni bambino ha la sua cannuccia o il suo anello**: non si soffia dove ha già soffiato un altro.
 - Conserva la soluzione in una bottiglia chiusa con scritto «Sapone per bolle - non bere», lontano da cibo e acqua potabile.
 {{< /callout >}}
@@ -142,7 +142,7 @@ Esistono macchine giocattolo che riempiono le bolle di nebbia con un liquido app
 ## Gli attrezzi che trovi in casa
 
 - **Le mani:** unisci pollice e indice a cerchio, immergili e soffia piano.
-- **Cannucce:** per bolle piccole e tante bolline insieme. Ai più piccoli dai cannucce con il taglietto vicino alla punta.
+- **Cannucce:** per bolle piccole e tante bolline insieme, solo ai bambini che sanno già soffiare senza aspirare.
 - **Bicchiere di plastica senza fondo:** taglia via il fondo, immergi il bordo largo e soffia dal lato stretto.
 - **Gruccia di metallo:** piegala ad anello per una bacchetta grande. Avvolgi l'anello con filo di cotone, che trattiene più soluzione, e copri le punte tagliate con il nastro adesivo.
 - **Vecchia racchetta da tennis:** passata nella soluzione e mossa nell'aria fa tante bolle in una volta.
@@ -181,6 +181,7 @@ Ricette e indicazioni consultate il 29 novembre 2026.
 - Imagination Station (Toledo, Stati Uniti), [«Bubbles»](https://www.imaginationstationtoledo.org/educators/resources/resources/bubbles): ricetta delle bolle giganti con farina di guar e lievito.
 - Scheda «Bouncing Bubbles» pubblicata dall'emittente WMDT (Maryland, Stati Uniti): proporzioni delle bolle che rimbalzano sul guanto di cotone e versione con lo zucchero.
 - University of California Davis, [«Fun with Dry Ice»](https://chem.libretexts.org/Courses/University_of_California_Davis/UCDemos/Fun_with_Dry_Ice): temperatura del ghiaccio secco, contenitori mai chiusi, acqua tiepida e non bollente, soluzione per le bolle di nebbia.
+- CLEAPSS (Regno Unito), [scheda sulle bolle per le attività a casa](https://primary.cleapss.org.uk/resource-file/p077-double-bubble-home-learning.pdf) (PDF, 2 pagine): con la cannuccia alcuni bambini aspirano per sbaglio invece di soffiare.
 - Steve Spangler Science, [«Boo Bubbles»](https://stevespangler.com/experiments/boo-bubbles-dry-ice-science/): composizione della nebbia, bolle che cadono, guanti di lana per prenderle, guanti spessi o pinze per il ghiaccio secco.
 - Università di Camerino, [Linee guida operative per l'uso del ghiaccio secco in laboratorio](https://www.unicam.it/sites/default/files/documenti-pag/2026/Linee%20Guida%20Uso%20Ghiaccio%20secco%20laboratori.pdf) (PDF, 6 pagine): rischi, protezioni, conservazione, ventilazione, procedure di emergenza. Il documento riguarda i laboratori: la dimostrazione di questa scheda resta facoltativa e si fa solo con l'autorizzazione del responsabile dell'area.
 - Air Liquide Italia, [Scheda di dati di sicurezza del diossido di carbonio solido](https://it.airliquide.com/statics/2021-06/sds_al_018c.pdf) (PDF, 11 pagine): gas più pesante dell'aria che si accumula in basso, asfissia ad alte concentrazioni, primo soccorso (pelle: acqua per almeno 15 minuti e garza sterile; occhi: acqua per almeno 15 minuti; inalazione e ingestione: assistenza medica), uso sconsigliato per l'effetto nebbia nelle bevande.
