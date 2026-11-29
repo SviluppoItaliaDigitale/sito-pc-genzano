@@ -1,6 +1,6 @@
 ---
 title: "Giochi della tradizione scout"
-description: "Giochi della tradizione scout per i bambini in un'area di accoglienza: segni di pista, nodi, Morse, canti mimati, rubabandiera, fiducia, capanne."
+description: "Giochi della tradizione scout per i bambini in un'area di accoglienza: segni di pista, nodi, Morse, canti mimati, rubabandiera, giochi di fiducia, capanne."
 layout: "single"
 tts: true
 dataUltimaRevisione: "2026-11-29"
@@ -137,17 +137,6 @@ Uno dei due chiude gli occhi, o mette la benda se lo vuole; l'altro lo guida lun
 **Età:** da 4 anni · **Bambini:** da 6 in su, in cerchio · **Materiale:** nessuno.
 
 Tutti si tengono per mano in cerchio. L'adulto stringe piano la mano del vicino, che passa la stretta al successivo, e così via finché torna al punto di partenza. Si prova a farla girare più veloce, poi al contrario, poi con due strette insieme in direzioni opposte. Chi non vuole dare la mano tiene in mano un capo di una corda che fa il giro del cerchio, e la stretta diventa un piccolo strattone sulla corda.
-
-### Il vento e il salice
-
-**Età:** da 10 anni · **Bambini:** gruppi di 6-8, con un adulto nel cerchio · **Materiale:** nessuno.
-
-Un ragazzo sta al centro, rigido come un albero, piedi uniti e fermi, braccia incrociate sul petto. Gli altri formano un cerchio stretto, spalla a spalla, con le mani alzate davanti a sé. Il ragazzo al centro dice «pronto?», il cerchio risponde «pronti!», e lui si lascia andare piano: il cerchio lo accompagna e lo passa di mano in mano come un salice mosso dal vento.
-
-- Le oscillazioni sono **piccole**: il cerchio resta stretto e nessuno si sposta indietro.
-- Un adulto fa parte del cerchio e ferma il gioco al primo segno di disattenzione.
-- Chi sta al centro può dire «basta» in qualunque momento, e nessuno deve per forza andarci.
-- Niente spinte forti, niente scherzi, niente lasci all'improvviso.
 
 ## Piccole capanne
 

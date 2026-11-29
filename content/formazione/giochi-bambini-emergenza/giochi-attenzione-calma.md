@@ -68,7 +68,7 @@ Si fa anche seduti o sdraiati, ed è adatto a un bambino che usa la carrozzina: 
 
 L'adulto comincia: «C'era una volta un gatto che voleva imparare a volare…». Ognuno aggiunge una frase e passa la parola, o l'oggetto, a chi sta accanto. Chi non vuole parlare può passare.
 
-L'adulto guida la storia verso temi leggeri: animali, viaggi, magie, cibo. Se un bambino porta nella storia l'evento appena vissuto, o la storia diventa spaventosa, l'adulto non lo zittisce né lo rimprovera: ascolta, riconosce con una frase semplice («è una cosa che è successa davvero») e propone con calma di continuare su un'altra strada («e allora il gatto trovò una nuvola morbida…»). Non fa domande per approfondire e, a fine attività, riferisce al responsabile dell'area ciò che il bambino ha detto, perché possa parlarne con i genitori.
+L'adulto guida la storia verso temi leggeri: animali, viaggi, magie, cibo. Se un bambino porta nella storia l'evento appena vissuto, l'adulto segue le indicazioni dell'Organizzazione mondiale della sanità sul primo soccorso psicologico: ascolta senza interrompere, non spinge a raccontare di più e non fa false promesse («adesso è tutto finito»). Poi lascia che la storia vada avanti con il turno del bambino successivo. Se ciò che il bambino ha detto preoccupa, lo si riferisce al responsabile dell'area, come per ogni altro gioco.
 
 Per i più piccoli si usano immagini o disegni: ognuno pesca un disegno e lo mette nella storia.
 
@@ -90,7 +90,7 @@ Un bambino pesca un bigliettino e mima ciò che c'è scritto o disegnato, senza 
 
 Ogni bambino ha il suo quaderno. Ogni giorno, alla stessa ora, disegna o scrive **una cosa bella** che ha visto o fatto: un pasto buono, un amico nuovo, un cane incontrato, un gioco. Il quaderno è suo e lo porta a casa.
 
-Si chiede solo di disegnare la cosa bella, mai di raccontare l'evento. Se un bambino disegna lo stesso l'evento, non si commenta e non si corregge: si guarda il disegno con lui e, se ne vuole parlare, si ascolta. A fine attività lo si dice al responsabile dell'area, che può parlarne con i genitori.
+Si chiede solo di disegnare la cosa bella, mai di raccontare l'evento. Se un bambino disegna lo stesso l'evento, non si commenta e non si corregge: si guarda il disegno con lui e, se ne vuole parlare, si ascolta senza fare domande. Se il disegno preoccupa, lo si dice al responsabile dell'area, che può parlarne con i genitori.
 
 ## Origami e aeroplanini
 
@@ -121,6 +121,7 @@ Gli aeroplanini si lanciano in uno spazio aperto, **mai verso il viso** di qualc
 
 Consultate il 29 novembre 2026.
 
+- Organizzazione mondiale della sanità, War Trauma Foundation e World Vision International, [«Psychological first aid: Guide for field workers»](https://www.who.int/publications/i/item/9789241548205) (2011): non spingere a raccontare la propria storia e non interrompere (pagine 21-22 del PDF), niente false promesse o false rassicurazioni (pagina 22), per i bambini routine regolari e occasioni per giocare (pagina 39).
 - Wikipedia, voce [«Kim's Game»](https://en.wikipedia.org/wiki/Kim%27s_Game): origine dal romanzo «Kim» di Rudyard Kipling (1901) e regola del gioco scout tratta da «Scouting Games» di Robert Baden-Powell; la versione con l'oggetto mancante per i bambini più piccoli.
 
 ## Vedi anche

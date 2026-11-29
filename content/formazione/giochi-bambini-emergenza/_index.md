@@ -43,6 +43,12 @@ Chiedi tre cose:
 {{< link-card url="/formazione/giochi-bambini-emergenza/giochi-scout/" icon="bi-compass" titolo="Giochi della tradizione scout" desc="Segni di pista, nodi, messaggi in Morse con la torcia, canti mimati, rubabandiera senza contatto, giochi di fiducia e piccole capanne, con le regole di sicurezza." >}}
 </div>
 
+## Fonti
+
+Consultate il 29 novembre 2026.
+
+- Organizzazione mondiale della sanità, War Trauma Foundation e World Vision International, [«Psychological first aid: Guide for field workers»](https://www.who.int/publications/i/item/9789241548205) (2011): non spingere a raccontare, non interrompere, non fare false promesse, per i bambini routine regolari e occasioni per giocare.
+
 ## Vedi anche
 
 - [Psicologia dell'emergenza](/formazione/psicologia-emergenza/): reazioni normali e segnali da non trascurare, per età.
