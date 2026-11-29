@@ -74,7 +74,7 @@ I quattro fogli della nuova Carta geologica d'Italia che coprono i Castelli Roma
 
 | Documento | Formato |
 |---|---|
-| [Il sito istituzionale: struttura e contenuti (presentazione)](/manuali/presentazione-struttura-sito.pdf) | PDF · 2,4 MB |
+| [Il sito istituzionale: struttura e contenuti (presentazione)](/manuali/presentazione-struttura-sito.pdf) | PDF · 2,5 MB |
 
 <p class="small text-muted mb-4">Slide di presentazione della struttura, dei contenuti, dell'accessibilità e delle fonti del portale del Gruppo Comunale, pensate per cittadini, scuole ed enti. Aggiornata a ogni evoluzione del sito.</p>
 

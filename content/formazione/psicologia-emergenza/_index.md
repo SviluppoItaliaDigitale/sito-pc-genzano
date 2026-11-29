@@ -219,4 +219,5 @@ Per numeri aggiornati e servizi locali consulta sempre i siti ufficiali degli en
 - [Piano di emergenza familiare](/piano-familiare/) — prepararsi riduce il senso di impotenza
 - [Educazione civica](/formazione/educazione-civica/) — protezione civile a scuola
 - [Percorsi didattici pronti](/formazione/percorsi-didattici/) — attività per docenti
+- [Giochi con i bambini in emergenza](/formazione/giochi-bambini-emergenza/) — attività per i volontari nelle aree di accoglienza
 - [Facile da leggere](/facile-da-leggere/) — istruzioni essenziali in linguaggio semplice

@@ -121,6 +121,7 @@ Le storie aiutano bambini e bambine ad avvicinarsi alla protezione civile senza 
 | Area | Contenuto principale | Link |
 |---|---|---|
 | Psicologia dell'emergenza | Ansia, paura, primo soccorso psicologico, scuola e famiglia | [Apri l'area](/formazione/psicologia-emergenza/) |
+| Giochi con i bambini in emergenza | Attività per i volontari nelle aree di accoglienza: regole, sicurezza, bolle di sapone | [Apri l'area](/formazione/giochi-bambini-emergenza/) |
 | Primo soccorso e RCP | Arresto cardiaco, DAE, disostruzione, emorragie, ustioni | [Apri l'area](/formazione/primo-soccorso/) |
 | Manuale da campo | Catena di comando, logistica, comunicazioni, kit personale, aree e messaggi radio | [Apri il manuale](/formazione/manuale-campo/) |
 | Rischio incendio | Combustione, classi di fuoco, estinguenti e procedure di emergenza | [Apri l'area](/formazione/rischio-incendio/) |
