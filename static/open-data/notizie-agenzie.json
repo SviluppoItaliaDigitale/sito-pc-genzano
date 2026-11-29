@@ -5,190 +5,190 @@
    "https://www.ansa.it/sito/notizie/cronaca/cronaca_rss.xml",
    "https://www.adnkronos.com/RSS_PrimaPagina.xml"
   ],
-  "generato": "2026-11-29T08:51:19+00:00",
+  "generato": "2026-11-29T17:29:30+00:00",
   "nota": "Titoli e link dai feed RSS pubblici delle agenzie, con attribuzione. Copia locale per lettura same-origin dalla Sala situazioni."
  },
  "count": 30,
  "notizie": [
   {
-   "data": "2026-11-29T08:27:03+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Auto ribaltata sull'autostrada Torino-Milano, feriti quattro giovani",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/11/29/auto-ribaltata-sullautostrada-torino-milano-feriti-quattro-giovani_c98fc358-a6df-425f-b348-d4e083768d97.html"
-  },
-  {
-   "data": "2026-11-29T08:26:38+00:00",
+   "data": "2026-11-29T17:23:00+00:00",
    "fonte": "ANSA",
-   "titolo": "Frasi shock su marito di Roccella, è bufera sul corteo femminista",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/11/29/frasi-shock-su-marito-di-roccella-e-bufera-sul-corteo-femminista_545a55d2-603f-4aa4-bef5-baed169341da.html"
+   "titolo": "Parte la finale di Coppa Davis, in campo Musetti e Jodar Sinner assente",
+   "url": "https://www.ansa.it/sito/notizie/sport/tennis/speciali/coppa-davis/2026/11/29/coppa-davis-in-finale-cobolli-schierato-contro-alcaraz-nel-secondo-match_7dd75615-d982-4935-8e0d-81d0135ef0b0.html"
   },
   {
-   "data": "2026-11-29T08:22:12+00:00",
+   "data": "2026-11-29T17:18:17+00:00",
    "fonte": "ANSA",
-   "titolo": "In Spagna seggi aperti per le elezioni politiche",
-   "url": "https://www.ansa.it/sito/notizie/mondo/2026/11/29/in-spagna-seggi-aperti-per-le-elezioni-politiche_ad0e153d-a7d0-4876-8e0e-da8e2e5fca05.html"
+   "titolo": "Serie A: Roma-Monza 1-0 DIRETTA e FOTO",
+   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/11/29/serie-a-roma-monza-1-0-diretta-e-foto_879e0784-2c33-49cf-9cfa-b93639cfb39c.html"
   },
   {
-   "data": "2026-11-29T08:19:17+00:00",
+   "data": "2026-11-29T17:14:45+00:00",
    "fonte": "ANSA",
-   "titolo": "Addio a Mike Love, cofondatore dei Beach Boys",
-   "url": "https://www.ansa.it/sito/notizie/cultura/musica/2026/11/29/e-morto-mike-love-cofondatore-dei-beach-boys_c91f9251-10a4-4833-9705-6a2a088be071.html"
-  },
-  {
-   "data": "2026-11-29T08:18:37+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Incidente sulla Torino-Milano, scontro tra auto: feriti 4 ragazzi",
-   "url": "https://www.adnkronos.com/cronaca/incidente-settimo-torinese-scontro-feriti_3CJ4w3UbG5Ah8tVOTcdBx"
-  },
-  {
-   "data": "2026-11-29T08:12:54+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Ballando, Barbara d'Urso: \"Vado a dormire serena. Noemi Bocchi strepitosa, magari Ornella Muti...\"",
-   "url": "https://www.adnkronos.com/spettacoli/ballando-barbara-durso-28-novembre-noemi-bocchi-ornella-muti_5NtvuBBn43USEMBIAl5der"
-  },
-  {
-   "data": "2026-11-29T07:57:35+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Meteo, freddo in arrivo: da lunedì gelate e crollo delle temperature, le previsioni",
-   "url": "https://www.adnkronos.com/cronaca/previsioni-meteo-29-novembre-freddo-nebbia_5CCSGvfJ8HQq86iSCJHXJ"
-  },
-  {
-   "data": "2026-11-29T07:45:06+00:00",
-   "fonte": "ANSA",
-   "titolo": "Nordio apre alle toghe sugli arretrati: 'Rateizziamoli'",
-   "url": "https://www.ansa.it/sito/notizie/politica/2026/11/28/nordio-allanm-stiamo-superando-i-dissidi-lavoriamo-insieme_af50b19d-d167-46af-aa7b-f48854eaa83f.html"
-  },
-  {
-   "data": "2026-11-29T07:45:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Napoli, 14enne muore dopo serata in pizzeria con la famiglia: in corso indagini",
-   "url": "https://www.adnkronos.com/cronaca/ragazza-14-anni-morta-napoli-pizzeria_1WcUj3ZjQYVK7DFtsweI9J"
-  },
-  {
-   "data": "2026-11-29T07:43:01+00:00",
-   "fonte": "ANSA",
-   "titolo": "Processo Netanyahu, Herzog invita le parti ad un'intesa per concludere il dibattimento",
+   "titolo": "Prove di dialogo tra Eisenkot e Netanyahu, il leader di Change bloc invita a creare un governo di unità nazionale",
    "url": "https://www.ansa.it/sito/notizie/mondo/2026/11/29/processo-netanyahu-herzog-invita-le-parti-ad-unintesa-per-concludere-il-dibattimento_c58334e0-9c88-4987-b686-06a4a6ad0e3c.html"
   },
   {
-   "data": "2026-11-29T07:19:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Ucraina, raid russo su Zaporizhzhia e Odessa: uccise due donne",
-   "url": "https://www.adnkronos.com/internazionale/esteri/guerra-ucraina-29-novembre-ultime-notizie_6IgJPopXATSQLzaKGQp4cH"
-  },
-  {
-   "data": "2026-11-29T07:18:03+00:00",
-   "fonte": "ANSA",
-   "titolo": "Da dicembre è possibile cambiare il fornitore elettrico con procedura rapida",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/11/28/da-dicembre-e-possibile-cambiare-il-fornitore-elettrico-con-procedura-rapida_a62941c5-8f60-4842-a7c1-cbaf6db85c56.html"
-  },
-  {
-   "data": "2026-11-29T07:07:56+00:00",
-   "fonte": "ANSA",
-   "titolo": "Instagram svela quanto ci si sente soli anche se i profili sembrano perfetti",
-   "url": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/11/28/ansa-instagram-svela-quanto-ci-si-sente-soli-anche-se-i-profili-sembrano-perfetti_876f158c-8dda-4b0a-8c06-43ef97919f20.html"
-  },
-  {
-   "data": "2026-11-29T07:06:56+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Ballando, il messaggio di Pasquale La Rocca per Ornella Muti: \"La priorità è la salute, ci riproveremo la settimana prossima\"",
-   "url": "https://www.adnkronos.com/spettacoli/ballando-pasquale-la-rocca-messaggio-ornella-muti_76WXbJ2COLQEtdxNCMqwxJ"
-  },
-  {
-   "data": "2026-11-29T06:44:45+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Morto Mike Love, voce e cofondatore dei Beach Boys: aveva 85 anni",
-   "url": "https://www.adnkronos.com/spettacoli/morto-mike-love-voce-beach-boys_27ZQpRS1aKYC63aUj8jw1B"
-  },
-  {
-   "data": "2026-11-29T06:27:11+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Coppa Davis, come cambia il palinsesto di Rai1 di oggi domenica 29 novembre",
-   "url": "https://www.adnkronos.com/spettacoli/domenica-in-rai1-coppa-davis-cambia-palinsesto_52f6frhhd4XKYYZEqW48ZR"
-  },
-  {
-   "data": "2026-11-29T06:26:36+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "'Che Tempo che Fa', oggi 29 novembre: tra gli ospiti De Martino e Nanni Moretti",
-   "url": "https://www.adnkronos.com/spettacoli/che-tempo-che-fa-ospiti-stasera-de-martino-nanni-moretti_5Vi7FTflvRjX6j78JcX2kP"
-  },
-  {
-   "data": "2026-11-29T06:26:03+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Domenica In, domenica 29 novembre: gli ospiti di oggi di Mara Venier",
-   "url": "https://www.adnkronos.com/spettacoli/domenica-in-ospiti-oggi-mara-venier-ballando_jkrLURIdEMUACrvr7Tooj"
-  },
-  {
-   "data": "2026-11-29T06:25:17+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Verissimo, domenica 29 novembre: gli ospiti e le interviste di oggi",
-   "url": "https://www.adnkronos.com/spettacoli/silvia-toffanin-verissimo-ospiti-oggi-appuntamento-canale-5_6VCSy6DTkWkSVFbA9Spenp"
-  },
-  {
-   "data": "2026-11-29T06:24:46+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Perché il cuore non si ripara da solo? La risposta della scienza è nei battiti",
-   "url": "https://www.adnkronos.com/cronaca/cuore-non-si-ripara-da-solo-ricerca-studio_3feGP0zRihvic0hQlsmAT9"
-  },
-  {
-   "data": "2026-11-28T22:29:18+00:00",
-   "fonte": "ANSA",
-   "titolo": "Serie A: La Lazio non si ferma, ma l'Inter non molla. Bene il Frosinone",
-   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/11/28/serie-a-la-lazio-non-si-ferma-ma-linter-non-molla.-bene-il-frosinone_9366552e-ff93-459a-87c5-a2b5199cff8c.html"
-  },
-  {
-   "data": "2026-11-28T20:24:56+00:00",
-   "fonte": "ANSA",
-   "titolo": "'Un dovere essere qui', l'omaggio di colleghi e amici a De Gennaro",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/11/28/un-dovere-essere-qui-lomaggio-di-colleghi-e-amici-a-de-gennaro_4976f56b-4782-4af8-8c5e-af5a1d4bc036.html"
-  },
-  {
-   "data": "2026-11-28T20:13:45+00:00",
-   "fonte": "ANSA",
-   "titolo": "Colpo mortale di Kiev all'unità di droni russa, '30 uccisi a Berdyansk'",
-   "url": "https://www.ansa.it/sito/notizie/mondo/2026/11/28/kiev-colpita-ununita-di-elite-russa-a-berdyansk-30-morti-e-70-feriti_6d0d4f1f-9046-4db7-abeb-242f01753138.html"
-  },
-  {
-   "data": "2026-11-28T19:28:34+00:00",
+   "data": "2026-11-29T17:12:18+00:00",
    "fonte": "ANSA CRONACA",
-   "titolo": "Sparatoria con vittima nel Veneziano, in fuga un pregiudicato",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/11/28/sparatoria-con-vittima-nel-veneziano-in-fuga-un-pregiudicato_de6fcddc-6bbf-4398-a23a-3df73f47b33b.html"
+   "titolo": "Donna accoltellata in casa, arrestato il compagno",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/11/29/donna-accoltellata-in-casa-arrestato-il-compagno_a5a50f28-f7c8-4acd-bdfb-9a77298ad45b.html"
   },
   {
-   "data": "2026-11-28T19:17:17+00:00",
-   "fonte": "ANSA",
-   "titolo": "Schlein attacca La Russa: 'Inaccettabile intimidazione, basta affronti ai giudici'",
-   "url": "https://www.ansa.it/sito/notizie/politica/2026/11/28/schlein-attacca-la-russa-inaccettabile-intimidazione-basta-affronti-ai-giudici_e6901f62-1455-4688-8e67-f225f4840ba2.html"
-  },
-  {
-   "data": "2026-11-28T19:13:01+00:00",
+   "data": "2026-11-29T17:01:58+00:00",
    "fonte": "ANSA CRONACA",
-   "titolo": "Trovato il cadavere di una giovane in strada a Roma",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/11/28/trovato-il-cadavere-di-una-giovane-in-strada-a-roma_848127ac-94e0-4218-9465-68a358640aa2.html"
+   "titolo": "Testimoni e video, ancora senza nome la ragazza morta a Roma",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/11/29/trovata-morta-a-roma-ascoltati-i-residenti-in-settimana-lautopsia_8df45ffb-3a79-408f-804a-0a722d59c5d7.html"
   },
   {
-   "data": "2026-11-28T19:06:23+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Vicenda De Gennaro, un vertice per coordinare il lavoro delle procure",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/11/28/vicenda-de-gennaro-un-vertice-per-coordinare-il-lavoro-delle-procure_5ae5648f-c76d-468b-b3a5-a0f70b381e4a.html"
+   "data": "2026-11-29T16:46:59+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Re Carlo e Harry, l'incontro segreto a Balmoral: il faccia a faccia per ripartire",
+   "url": "https://www.adnkronos.com/internazionale/esteri/re-carlo-harry-incontro-news_6Kp5kfie5lBVCoPFzCsysX"
   },
   {
-   "data": "2026-11-28T19:03:07+00:00",
+   "data": "2026-11-29T16:46:54+00:00",
    "fonte": "ANSA",
-   "titolo": "'La manovra definanzia la sanità', De Pascale ricorre alla Consulta",
-   "url": "https://www.ansa.it/sito/notizie/politica/2026/11/28/la-manovra-definanzia-la-sanita-de-pascale-ricorre-alla-consulta_f9870514-452f-4eb6-add3-ccb4f5ee5af5.html"
+   "titolo": "I Tazenda perdono un altro loro fondatore, addio a Gigi Camedda",
+   "url": "https://www.ansa.it/sito/notizie/cultura/musica/2026/11/29/addio-a-gigi-camedda-uno-dei-fondatori-dei-tazenda-aveva-66-anni_9150e165-cc76-4348-ac6a-71f721f630f2.html"
   },
   {
-   "data": "2026-11-28T18:59:33+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Fine settimana nero in Liguria e Emilia Romagna per gli incidenti sul lavoro, 3 feriti gravi",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/11/28/fine-settimana-nero-in-liguria-e-emilia-romagna-per-gli-incidenti-sul_b9d815b9-95fc-47b8-8932-2880dd2cac93.html"
+   "data": "2026-11-29T16:29:00+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Serie A, oggi Roma-Monza 1-0 - Diretta",
+   "url": "https://www.adnkronos.com/sport/serie-a-roma-monza_3EFklQ7bSmhbAr8jat0u0j"
   },
   {
-   "data": "2026-11-28T18:47:59+00:00",
+   "data": "2026-11-29T16:26:32+00:00",
    "fonte": "ANSA",
-   "titolo": "La famiglia nel bosco, 'bimbi a casa per le feste di Natale'",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/11/28/famiglia-del-bosco-sospesa-assistente-sociale-solo-rilievi-marginali_058bcc71-d6d5-4a28-8a9f-28b5f2046463.html"
+   "titolo": "L'Anm: 'Non si può avere paura delle indagini, anche quando gli effetti sono devastanti'",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/11/29/la-mozione-dellanm-no-ai-giudizi-anticipati-si-rifiuti-il-protagonismo_3387b0fe-aca4-4126-932a-90914bfb3866.html"
+  },
+  {
+   "data": "2026-11-29T16:24:38+00:00",
+   "fonte": "ANSA",
+   "titolo": "Suor Palmarita da sola nel convento, vende presepi per 'salvarlo'",
+   "url": "https://www.ansa.it/puglia/notizie/2026/11/29/ansa-la-storia-suor-palmarita-da-sola-nel-convento-vende-presepi-per_294d87ba-5567-4782-b7c9-790a3a27770a.html"
+  },
+  {
+   "data": "2026-11-29T16:22:49+00:00",
+   "fonte": "ANSA",
+   "titolo": "'Harry e Carlo si sono visti in segreto a ottobre, è la prima volta dal rientro in Gran Bretagna'",
+   "url": "https://www.ansa.it/sito/notizie/mondo/2026/11/29/harry-e-carlo-si-sono-visti-in-segreto-a-ottobre-e-la-prima-volta-dal-rientro_1767fd32-7a53-4674-8478-6ed9bfd2b94c.html"
+  },
+  {
+   "data": "2026-11-29T16:20:36+00:00",
+   "fonte": "ANSA",
+   "titolo": "In Spagna affluenza al 45,54% alle 14.00, in serata i risultati provvisori del voto",
+   "url": "https://www.ansa.it/sito/notizie/mondo/2026/11/29/in-spagna-seggi-aperti-per-le-elezioni-politiche_ad0e153d-a7d0-4876-8e0e-da8e2e5fca05.html"
+  },
+  {
+   "data": "2026-11-29T16:20:06+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Sassuolo-Napoli, rigore non concesso alla squadra di Allegri. Cosa è successo",
+   "url": "https://www.adnkronos.com/sport/sassuolo-napoli-rigore-non-concesso-guida_PGv0yCLtNe97sX0VjY4b1"
+  },
+  {
+   "data": "2026-11-29T16:19:16+00:00",
+   "fonte": "ANSA",
+   "titolo": "Muore a 14 anni dopo una cena in pizzeria in seguito ad una reazione allergica",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/11/29/14enne-muore-nel-napoletano-dopo-una-cena-in-pizzeria_82ba7160-0052-41ad-9ba3-8d95509690b0.html"
+  },
+  {
+   "data": "2026-11-29T16:11:00+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Israele, procura militare chiederà pena di morte per palestinese che ha ucciso colono",
+   "url": "https://www.adnkronos.com/internazionale/esteri/israele-pena-di-morte-palestinese_2R0M3qhDdWbITrcYanl37B"
+  },
+  {
+   "data": "2026-11-29T15:55:41+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Cresco Award, Germani (Fondazione Sodalitas): \"ltre 120 enti e 140 progetti, record di partecipazione\"",
+   "url": "https://www.adnkronos.com/cronaca/cresco-award-germani-fondazione-sodalitas-ltre-120-enti-e-140-progetti-record-di-partecipazione_64kaV6HTFfP3BUoBEu8scP"
+  },
+  {
+   "data": "2026-11-29T15:54:00+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Manovra, Savino (Mef): \"Priorità pensioni ed enti locali. Sul condono serve realismo\"",
+   "url": "https://www.adnkronos.com/economia/savino-manovra-mef-intervista-adnkronos_2WcdCCuiL3u19tgp1sGxMD"
+  },
+  {
+   "data": "2026-11-29T15:53:01+00:00",
+   "fonte": "ANSA",
+   "titolo": "Black Friday positivo negli Usa, stime in rialzo anche per Cyber Monday",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/11/29/black-friday-positivo-negli-usa-stime-in-rialzo-anche-per-cyber_a978dcbb-fcf7-4d4f-ad55-505aba3df49b.html"
+  },
+  {
+   "data": "2026-11-29T15:41:54+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Coppa Davis, paura per Jodar contro Musetti: problema al piede destro e gioco interrotto",
+   "url": "https://www.adnkronos.com/sport/coppa-davis-jodar-musetti_7mejOzCyZ6YVejKXpfTbo7"
+  },
+  {
+   "data": "2026-11-29T15:27:00+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Papa Leone XIV a Acilia, l'accoglienza festosa dei fedeli e la battuta in romanesco",
+   "url": "https://www.adnkronos.com/cronaca/papa-leone-xiv-a-acilia-laccoglienza-festosa-dei-fedeli_6sCxUOWUddRDDfU7qOcoBW"
+  },
+  {
+   "data": "2026-11-29T15:25:33+00:00",
+   "fonte": "ANSA",
+   "titolo": "MotoGP: Marquez saluta tra le lacrime, all'Aprilia il titolo costruttori",
+   "url": "https://www.ansa.it/sito/notizie/sport/moto/2026/11/29/a-raul-fernandez-il-gp-di-valencia-secondo-marc-marquez_fb3c66ab-667c-4e2a-9a66-6e346a14ab10.html"
+  },
+  {
+   "data": "2026-11-29T15:19:46+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "Unicef, nel 2025 ogni giorno 170 bambini under 14 morti a causa dell'Aids",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/11/29/unicef-nel-2025-ogni-giorno-170-bambini-under-14-morti-a-causa_f1da46b2-25dc-4dc0-873f-0f6c6c0afe47.html"
+  },
+  {
+   "data": "2026-11-29T15:17:06+00:00",
+   "fonte": "ANSA",
+   "titolo": "Nel cuore dell'Umbria uno dei più grandi anfiteatri romani del centro Italia",
+   "url": "https://www.ansa.it/umbria/notizie/2026/11/29/nel-cuore-dellumbria-uno-dei-piu-grandi-anfiteatri-romani-del_e5b06e47-587c-42d6-850b-cf5dd62cc9d9.html"
+  },
+  {
+   "data": "2026-11-29T15:16:48+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Formula 1, oggi Gp Qatar - Diretta",
+   "url": "https://www.adnkronos.com/sport/formula-1-gp-qatar-antonelli_7bY2UINuy1Ih8umV2bS0k3"
+  },
+  {
+   "data": "2026-11-29T14:47:01+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "In centinaia per l'ultimo saluto a Yago, cane da 2 milioni di follower",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/11/29/in-centinaia-per-lultimo-saluto-a-yago-cane-da-2-milioni-di-follower_1a7bb55b-f7f6-4cba-a637-ed5077df2c34.html"
+  },
+  {
+   "data": "2026-11-29T14:45:09+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "Furto al museo del duomo di Piacenza, bottino da un milione",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/11/28/furto-al-museo-del-duomo-di-piacenza-bottino-da-un-milione_8f7a3e10-15ea-40ea-9969-c5c1653479eb.html"
+  },
+  {
+   "data": "2026-11-29T14:37:32+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "Giovane ferito da colpo di pistola, a Catania 30 sparatorie in 10 mesi",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/11/29/giovane-ferito-da-colpo-di-pistola-a-catania-30-sparatorie-in-10-mesi_3b858556-8dd6-4d6d-a163-02f5069e4c3f.html"
+  },
+  {
+   "data": "2026-11-29T14:26:48+00:00",
+   "fonte": "ANSA",
+   "titolo": "Salvatore Esposito: 'Sono un attore che non vuole mai lasciare indifferenti'",
+   "url": "https://www.ansa.it/sito/notizie/cultura/tv/2026/11/29/salvatore-esposito-sono-un-attore-che-non-vuole-mai-lasciare-indifferenti_9c3d7190-2710-47b5-a675-1ce940f19058.html"
+  },
+  {
+   "data": "2026-11-29T14:15:37+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "MotoGp, ordine d'arrivo Gp Valencia e classifica Piloti",
+   "url": "https://www.adnkronos.com/sport/motogp-gp-valencia_4TmQq4OFo02VJBTIfB5esj"
+  },
+  {
+   "data": "2026-11-29T14:04:00+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Genova, incidente durante regata: 70enne muore annegato",
+   "url": "https://www.adnkronos.com/cronaca/incidente-regata-genova-morto_7BvKaHkck1nMzDjtiHTZCM"
   }
  ]
 }
