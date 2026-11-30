@@ -5,11 +5,29 @@
    "https://www.ansa.it/sito/notizie/cronaca/cronaca_rss.xml",
    "https://www.adnkronos.com/RSS_PrimaPagina.xml"
   ],
-  "generato": "2026-11-29T23:18:25+00:00",
+  "generato": "2026-11-30T04:18:43+00:00",
   "nota": "Titoli e link dai feed RSS pubblici delle agenzie, con attribuzione. Copia locale per lettura same-origin dalla Sala situazioni."
  },
  "count": 30,
  "notizie": [
+  {
+   "data": "2026-11-29T23:30:02+00:00",
+   "fonte": "ANSA",
+   "titolo": "L'Italia batte la Spagna e vince la quarta Coppa Davis di fila FOTO Sinner sui social: 'Incredibile'",
+   "url": "https://www.ansa.it/sito/notizie/sport/tennis/speciali/coppa-davis/2026/11/29/litalia-batte-la-spagna-e-vince-la-coppa-davis-le-foto_7dd75615-d982-4935-8e0d-81d0135ef0b0.html"
+  },
+  {
+   "data": "2026-11-29T23:25:54+00:00",
+   "fonte": "ANSA",
+   "titolo": "La Spagna vira a destra, Vox vola e porta il Partito popolare alla Moncloa",
+   "url": "https://www.ansa.it/sito/notizie/mondo/2026/11/29/la-spagna-in-massa-al-voto.-esulta-il-pp-vinceremo-le-elezioni-e-feijoo-sara-premier_ad0e153d-a7d0-4876-8e0e-da8e2e5fca05.html"
+  },
+  {
+   "data": "2026-11-29T23:18:06+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Sinner e il trionfo in Coppa Davis, il messaggio agli azzurri: \"Incredibile\"",
+   "url": "https://www.adnkronos.com/sport/sinner-coppa-davis-italia-spagna_41UUnAYW1w6SszyWDGTXwT"
+  },
   {
    "data": "2026-11-29T23:04:42+00:00",
    "fonte": "ANSA",
@@ -27,18 +45,6 @@
    "fonte": "ANSA",
    "titolo": "Alta pressione della Roma sulla Lazio, la Juve travolta dal Como",
    "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/11/30/alta-pressione-della-roma-sulla-lazio-la-juve-travolta-dal-como_61b5e626-26bb-44e6-8437-d589d94cf27f.html"
-  },
-  {
-   "data": "2026-11-29T22:45:05+00:00",
-   "fonte": "ANSA",
-   "titolo": "La Spagna vira a destra, Vox vola e porta il Partito popolare alla Moncloa",
-   "url": "https://www.ansa.it/sito/notizie/mondo/2026/11/29/la-spagna-in-massa-al-voto.-esulta-il-pp-vinceremo-le-elezioni-e-feijoo-sara-premier_ad0e153d-a7d0-4876-8e0e-da8e2e5fca05.html"
-  },
-  {
-   "data": "2026-11-29T22:41:21+00:00",
-   "fonte": "ANSA",
-   "titolo": "L'Italia batte la Spagna e vince la Coppa Davis LE FOTO",
-   "url": "https://www.ansa.it/sito/notizie/sport/tennis/speciali/coppa-davis/2026/11/29/litalia-batte-la-spagna-e-vince-la-coppa-davis-le-foto_7dd75615-d982-4935-8e0d-81d0135ef0b0.html"
   },
   {
    "data": "2026-11-29T22:40:37+00:00",
@@ -121,7 +127,7 @@
   {
    "data": "2026-11-29T19:23:00+00:00",
    "fonte": "ADNKRONOS",
-   "titolo": "Elezioni Spagna, Popolari vincono: maggioranza assoluta con Vox. Finisce l'era di Sanchez",
+   "titolo": "Elezioni Spagna, Popolari vincono: maggioranza assoluta con Vox. Feijóo: \"Il paese ha parlato\". Sanchez: \"Notte triste\"",
    "url": "https://www.adnkronos.com/internazionale/esteri/elezioni-spagna-2026-risultati-news-diretta_5jmXUvhFUchJkwmbsO3X51"
   },
   {
@@ -183,12 +189,6 @@
    "fonte": "ADNKRONOS",
    "titolo": "Formula 1, ordine d'arrivo Gp Qatar e classifica Piloti",
    "url": "https://www.adnkronos.com/sport/formula-1-gp-qatar-antonelli_3FYNi2zKmXOVkDBFR0IqE3"
-  },
-  {
-   "data": "2026-11-29T17:48:17+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Furto al museo del duomo di Piacenza, bottino da un milione",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/11/28/furto-al-museo-del-duomo-di-piacenza-bottino-da-un-milione_8f7a3e10-15ea-40ea-9969-c5c1653479eb.html"
   }
  ]
 }
