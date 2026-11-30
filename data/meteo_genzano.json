@@ -1,17 +1,17 @@
 {
-  "aggiornato": "2026-11-30T12:05",
+  "aggiornato": "2026-11-30T13:05",
   "data_lunga": "lunedì 30 novembre 2026",
-  "aggiornato_label": "lunedì 30 novembre 2026, ore 12:05",
+  "aggiornato_label": "lunedì 30 novembre 2026, ore 13:05",
   "alba": "07:15",
   "tramonto": "16:39",
   "corrente": {
-    "temp": 10.8,
+    "temp": 10.6,
     "percepita": 9.7,
     "cielo": "Coperto",
     "icona": "<g><g><ellipse cx=\"28.0\" cy=\"33.6\" rx=\"25.8\" ry=\"12.5\" fill=\"#cfd8e0\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><circle cx=\"16.8\" cy=\"28.0\" r=\"11.5\" fill=\"#cfd8e0\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><circle cx=\"36.8\" cy=\"25.6\" r=\"9.9\" fill=\"#cfd8e0\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><circle cx=\"28.0\" cy=\"20.8\" r=\"11.5\" fill=\"#cfd8e0\" stroke=\"#9aa7b4\" stroke-width=\"1\"/></g></g>",
-    "umidita": 75,
-    "vento": 2,
-    "raffiche": 11
+    "umidita": 79,
+    "vento": 1,
+    "raffiche": 6
   },
   "giorni": [
     {
@@ -73,15 +73,15 @@
     },
     {
       "nome": "Rieti",
-      "tmax": 9,
+      "tmax": 10,
       "tmin": 2,
       "cielo": "Coperto"
     },
     {
       "nome": "Roma",
-      "tmax": 11,
+      "tmax": 12,
       "tmin": 4,
-      "cielo": "Rovesci"
+      "cielo": "Coperto"
     },
     {
       "nome": "Latina",
