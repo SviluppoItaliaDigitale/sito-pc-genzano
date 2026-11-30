@@ -11,7 +11,8 @@ Public Model License (coqui.ai/cpml).» va nella descrizione del video sul sito 
 Installazione, una volta per sessione, in un ambiente virtuale fuori dal repository:
   python3 -m venv V && V/bin/pip install --extra-index-url https://download.pytorch.org/whl/cpu torch torchaudio
   V/bin/pip install "coqui-tts[codec]" six
-Legge motion/voce/<nome>/testi.txt (una frase per riga). Le riprese si scelgono poi con voce.py della skill
+Legge motion/voce/<nome>/testi.txt (una frase per riga), senza il punto finale: XTTS lo legge «punto».
+Dopo la sintesi: scripts/controlla-voce-video.py sul video finito (parole e fonemi) prima di pubblicare. Le riprese si scelgono poi con voce.py della skill
 colonna-sonora («scegli»), che tiene la più fedele al testo, e si portano in motion/voce/<nome>/line_<k>.wav.
 """
 import argparse, os, sys, time
@@ -35,6 +36,8 @@ def main():
     out.mkdir(parents=True, exist_ok=True)
     righe = (RADICE / "motion" / "voce" / a.nome / "testi.txt").read_text(encoding="utf-8").strip().splitlines()
     for k, riga in enumerate(righe, 1):
+        # Il punto finale la voce lo legge «punto» (code «puntolo», «pun»: 30/11/2026): si toglie prima della sintesi.
+        riga = riga.rstrip().rstrip(".")
         for r in range(1, a.riprese + 1):
             f = out / f"line_{k}_take_{r}.wav"
             if f.exists():
