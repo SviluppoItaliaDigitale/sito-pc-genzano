@@ -1,17 +1,17 @@
 {
-  "aggiornato": "2026-11-30T11:04",
+  "aggiornato": "2026-11-30T12:05",
   "data_lunga": "lunedì 30 novembre 2026",
-  "aggiornato_label": "lunedì 30 novembre 2026, ore 11:04",
+  "aggiornato_label": "lunedì 30 novembre 2026, ore 12:05",
   "alba": "07:15",
   "tramonto": "16:39",
   "corrente": {
-    "temp": 10.5,
-    "percepita": 9.2,
+    "temp": 10.8,
+    "percepita": 9.7,
     "cielo": "Coperto",
     "icona": "<g><g><ellipse cx=\"28.0\" cy=\"33.6\" rx=\"25.8\" ry=\"12.5\" fill=\"#cfd8e0\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><circle cx=\"16.8\" cy=\"28.0\" r=\"11.5\" fill=\"#cfd8e0\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><circle cx=\"36.8\" cy=\"25.6\" r=\"9.9\" fill=\"#cfd8e0\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><circle cx=\"28.0\" cy=\"20.8\" r=\"11.5\" fill=\"#cfd8e0\" stroke=\"#9aa7b4\" stroke-width=\"1\"/></g></g>",
-    "umidita": 76,
-    "vento": 3,
-    "raffiche": 14
+    "umidita": 75,
+    "vento": 2,
+    "raffiche": 11
   },
   "giorni": [
     {
@@ -20,7 +20,7 @@
       "cielo": "Coperto",
       "tmax": 11,
       "tmin": 6,
-      "pioggia": 13,
+      "pioggia": 5,
       "pioggia_mm": 0.1,
       "raffiche": 19,
       "uv": 2,
@@ -32,7 +32,7 @@
       "cielo": "Coperto",
       "tmax": 10,
       "tmin": 5,
-      "pioggia": 18,
+      "pioggia": 20,
       "pioggia_mm": 0,
       "raffiche": 17,
       "uv": 2,
