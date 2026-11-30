@@ -3,7 +3,7 @@
 # Aggiornato periodicamente; usato da scripts/genera-video-correlati.py
 # per il cross-match con i contenuti del sito.
 #
-# Totale: 9210 video (18 canali).
+# Totale: 9245 video (18 canali).
 
 canali:
   abili-a-proteggere:
@@ -15,7 +15,7 @@ canali:
     nome: CICAP — Comitato Italiano per il Controllo delle Affermazioni sulle Pseudoscienze
     tematico_pc: false
     url: https://www.youtube.com/@CICAP_it/videos
-    video_count: 638
+    video_count: 639
   cima-foundation:
     nome: CIMA Research Foundation
     tematico_pc: true
@@ -25,7 +25,7 @@ canali:
     nome: CMCC — Centro Euro-Mediterraneo sui Cambiamenti Climatici
     tematico_pc: false
     url: https://www.youtube.com/@CMCCvideo/videos
-    video_count: 976
+    video_count: 981
   cnsas:
     nome: CNSAS — Corpo Nazionale Soccorso Alpino e Speleologico
     tematico_pc: true
@@ -35,7 +35,7 @@ canali:
     nome: Dario Bressanini — chimica e scienza dell'alimentazione
     tematico_pc: false
     url: https://www.youtube.com/@dariobressanini/videos
-    video_count: 144
+    video_count: 145
   dpc-gov:
     nome: Dipartimento della Protezione Civile (PCM)
     tematico_pc: true
@@ -45,12 +45,12 @@ canali:
     nome: Geopop — divulgazione scientifica
     tematico_pc: false
     url: https://www.youtube.com/@geopop/videos
-    video_count: 1368
+    video_count: 1378
   ingv-terremoti:
     nome: INGV — Istituto Nazionale di Geofisica e Vulcanologia
     tematico_pc: true
     url: https://www.youtube.com/@INGVterremoti/videos
-    video_count: 166
+    video_count: 167
   ingv-vulcani:
     nome: INGVvulcani — Osservatorio Vesuviano e Vulcani INGV
     tematico_pc: true
@@ -75,7 +75,7 @@ canali:
     nome: National Geographic Italia
     tematico_pc: false
     url: https://www.youtube.com/@natgeoit/videos
-    video_count: 648
+    video_count: 649
   rai-cultura:
     nome: Rai Cultura (documentari)
     tematico_pc: false
@@ -85,12 +85,12 @@ canali:
     nome: Rai News
     tematico_pc: false
     url: https://www.youtube.com/@RaiNews/videos
-    video_count: 2099
+    video_count: 2114
   solarino-sismologo:
     nome: Stefano Solarino — sismologo INGV (divulgazione sismica)
     tematico_pc: true
     url: https://www.youtube.com/@solarinosismologo/videos
-    video_count: 124
+    video_count: 125
   wired-italia:
     nome: Wired Italia
     tematico_pc: false
@@ -3907,6 +3907,11 @@ video:
     id: ySyNQwcmXFY
     titolo: '#pensoCICAP - Massimo Polidoro'
     url: https://youtu.be/ySyNQwcmXFY
+  cicap-yWy0E8Raivc:
+    canale: cicap
+    id: yWy0E8Raivc
+    titolo: Troppo bello per essere vero - con Roberta Lippi
+    url: https://youtu.be/yWy0E8Raivc
   cicap-yYWikG9CxCI:
     canale: cicap
     id: yYWikG9CxCI
@@ -4552,6 +4557,11 @@ video:
     id: 01HwCYoXQb8
     titolo: Stepping up international action for climate resilience
     url: https://youtu.be/01HwCYoXQb8
+  cmcc-01cSxdfWzPg:
+    canale: cmcc
+    id: 01cSxdfWzPg
+    titolo: IPCC Open Hour Webinar on the CDR/CCUS Methodology Report FOD review
+    url: https://youtu.be/01cSxdfWzPg
   cmcc-0253I1r_9O4:
     canale: cmcc
     id: 0253I1r_9O4
@@ -5377,6 +5387,16 @@ video:
     id: BW0naazFt4g
     titolo: 'OFIDIA2: a cross-border operational fire danger prevention system, DAEWM - Epirus, Greece'
     url: https://youtu.be/BW0naazFt4g
+  cmcc-BYj3SV7xp-4:
+    canale: cmcc
+    id: BYj3SV7xp-4
+    titolo: 'Climate Risk Across Europe: Knowledge, Tools and Pathways to Resilience - Part 2'
+    url: https://youtu.be/BYj3SV7xp-4
+  cmcc-BaBMvYYyNVA:
+    canale: cmcc
+    id: BaBMvYYyNVA
+    titolo: 'The EU’s bumpy road to net-zero: Assessing impacts of EU’s climate policy rollback'
+    url: https://youtu.be/BaBMvYYyNVA
   cmcc-BcpAAh7UXZs:
     canale: cmcc
     id: BcpAAh7UXZs
@@ -6262,6 +6282,11 @@ video:
     id: MCzWkT2l0fU
     titolo: Foresight Dialogues 2023. Special mention to "Bello Mondo"
     url: https://youtu.be/MCzWkT2l0fU
+  cmcc-MEJ3GYl0hFI:
+    canale: cmcc
+    id: MEJ3GYl0hFI
+    titolo: 'Climate Risk Across Europe: Knowledge, Tools and Pathways to Resilience - Part 1'
+    url: https://youtu.be/MEJ3GYl0hFI
   cmcc-MH9ql4unwyU:
     canale: cmcc
     id: MH9ql4unwyU
@@ -7247,6 +7272,11 @@ video:
     id: ZuUmG1ifbRY
     titolo: LOCALISED Webinar | Energy justice for vulnerable households.
     url: https://youtu.be/ZuUmG1ifbRY
+  cmcc-Zy3ME4S6oFU:
+    canale: cmcc
+    id: Zy3ME4S6oFU
+    titolo: COP31 Briefing
+    url: https://youtu.be/Zy3ME4S6oFU
   cmcc-ZyWba7ryla4:
     canale: cmcc
     id: ZyWba7ryla4
@@ -9612,6 +9642,11 @@ video:
     id: -wkKLrkQ4uo
     titolo: NO MORE junk articles!!!
     url: https://youtu.be/-wkKLrkQ4uo
+  dario-bressanini-0YIz9baQfwM:
+    canale: dario-bressanini
+    id: 0YIz9baQfwM
+    titolo: I segreti del Sale Maldon
+    url: https://youtu.be/0YIz9baQfwM
   dario-bressanini-0ap6aEvKKXY:
     canale: dario-bressanini
     id: 0ap6aEvKKXY
@@ -14877,6 +14912,11 @@ video:
     id: NZ44-eJSABc
     titolo: 7.4 Earthquake in Colombia - The Geological Explanation
     url: https://youtu.be/NZ44-eJSABc
+  geopop-NekEugV3ZSI:
+    canale: geopop
+    id: NekEugV3ZSI
+    titolo: Una TV al microscopio… l’avete mai vista? Ecco cosa c’è dietro lo schermo
+    url: https://youtu.be/NekEugV3ZSI
   geopop-Nr0Tiej5dBQ:
     canale: geopop
     id: Nr0Tiej5dBQ
@@ -14972,6 +15012,11 @@ video:
     id: OZaloA_4euY
     titolo: I asked Luisa Ranieri to cry on command
     url: https://youtu.be/OZaloA_4euY
+  geopop-Om2FOYZ7X9c:
+    canale: geopop
+    id: Om2FOYZ7X9c
+    titolo: Abbiamo fatto l'unboxing di "Pausa Libro 2"! Attenzione alle pillola 178! 😂
+    url: https://youtu.be/Om2FOYZ7X9c
   geopop-OpcwnIhsvP0:
     canale: geopop
     id: OpcwnIhsvP0
@@ -16267,6 +16312,11 @@ video:
     id: _kuPzNXF91U
     titolo: Will AI kill us all? What does it mean and why the real danger is humans.
     url: https://youtu.be/_kuPzNXF91U
+  geopop-_lforYG0Lr4:
+    canale: geopop
+    id: _lforYG0Lr4
+    titolo: Questo è l'aspetto che dovrebbe avere un essere umano per resistere agli incidenti stradali.
+    url: https://youtu.be/_lforYG0Lr4
   geopop-_nJktGT9pk4:
     canale: geopop
     id: _nJktGT9pk4
@@ -16292,6 +16342,11 @@ video:
     id: a0KLaUFyDMU
     titolo: What is the difference between 00, 0, 1, 2, and whole wheat flour? The science of dough
     url: https://youtu.be/a0KLaUFyDMU
+  geopop-a3wHhKpDVyM:
+    canale: geopop
+    id: a3wHhKpDVyM
+    titolo: Se sei nato il 30 novembre 1999, allora sei nato con il cronometro. Ma in che senso?
+    url: https://youtu.be/a3wHhKpDVyM
   geopop-a9Hi26yjlkM:
     canale: geopop
     id: a9Hi26yjlkM
@@ -16712,6 +16767,11 @@ video:
     id: dm0HED18JEQ
     titolo: 'È vero che il mondo finirà il 13 novembre? No, si tratta di una bufala: ecco da dove arriva'
     url: https://youtu.be/dm0HED18JEQ
+  geopop-doZ5ug3NirU:
+    canale: geopop
+    id: doZ5ug3NirU
+    titolo: La storia geologica della Calabria [spoiler, era attaccata a Francia e Spagna]
+    url: https://youtu.be/doZ5ug3NirU
   geopop-dtikahfhEzY:
     canale: geopop
     id: dtikahfhEzY
@@ -16917,6 +16977,11 @@ video:
     id: fkRWjhgE038
     titolo: What is happening to glaciers around the world and what we can do
     url: https://youtu.be/fkRWjhgE038
+  geopop-flHY7ju-kkM:
+    canale: geopop
+    id: flHY7ju-kkM
+    titolo: Cosa faccio dopo il diploma? Le alternative a lavoro e università per gli amanti della scienza
+    url: https://youtu.be/flHY7ju-kkM
   geopop-fm-mAPr_zUo:
     canale: geopop
     id: fm-mAPr_zUo
@@ -17392,6 +17457,11 @@ video:
     id: kTeEKFc1zoM
     titolo: 'Carbon capture and storage: how to reduce carbon dioxide emissions from the air?'
     url: https://youtu.be/kTeEKFc1zoM
+  geopop-kVOes3Vzcn0:
+    canale: geopop
+    id: kVOes3Vzcn0
+    titolo: Incendio a Notre-Dame di Parigi, l'inedita ricostruzione 3D del disastro che bruciò la cattedrale
+    url: https://youtu.be/kVOes3Vzcn0
   geopop-kVer35LhCTM:
     canale: geopop
     id: kVer35LhCTM
@@ -18127,6 +18197,11 @@ video:
     id: qkWEcUcfliQ
     titolo: 'Your Boss Is AI: How the Algorithm Became the Manager of Millions of People'
     url: https://youtu.be/qkWEcUcfliQ
+  geopop-qxfbj1VTxII:
+    canale: geopop
+    id: qxfbj1VTxII
+    titolo: 25 novembre, i dati Istat delle violenze sulle donne prima dei 16 anni
+    url: https://youtu.be/qxfbj1VTxII
   geopop-qzPFfS1_2FA:
     canale: geopop
     id: qzPFfS1_2FA
@@ -18692,6 +18767,11 @@ video:
     id: w9PZXMt00QE
     titolo: Give Geopop with a gift card
     url: https://youtu.be/w9PZXMt00QE
+  geopop-wBUWHs8x34A:
+    canale: geopop
+    id: wBUWHs8x34A
+    titolo: Pausa Libro 2 è finalmente qui! Con altre 101 pillole di lettura!
+    url: https://youtu.be/wBUWHs8x34A
   geopop-wFCSe0PXEcM:
     canale: geopop
     id: wFCSe0PXEcM
@@ -19047,6 +19127,11 @@ video:
     id: zDIbAY7Br5k
     titolo: I'll show you what's buried beneath the Strait of Messina - the geology between Calabria and Sicily.
     url: https://youtu.be/zDIbAY7Br5k
+  geopop-zJYXyvVZpsk:
+    canale: geopop
+    id: zJYXyvVZpsk
+    titolo: Il 24 novembre 1974 avvenne il ritrovamento di Lucy, la famosissima femmina di Australopiteco
+    url: https://youtu.be/zJYXyvVZpsk
   geopop-zMNdRzWw3jA:
     canale: geopop
     id: zMNdRzWw3jA
@@ -19412,6 +19497,11 @@ video:
     id: LSiBlERfjF8
     titolo: 11maggio2011-sala-sismica-ore 01
     url: https://youtu.be/LSiBlERfjF8
+  ingv-terremoti-MYsJPEQznTQ:
+    canale: ingv-terremoti
+    id: MYsJPEQznTQ
+    titolo: EP. 3 - INSIDE Speciale 10 anni sequenza sismica in Italia centrale | Gli effetti del terremoto
+    url: https://youtu.be/MYsJPEQznTQ
   ingv-terremoti-MedZ9-Riftc:
     canale: ingv-terremoti
     id: MedZ9-Riftc
@@ -30522,6 +30612,11 @@ video:
     id: rxo9JgkMYYA
     titolo: Il Cocco Di Nonna
     url: https://youtu.be/rxo9JgkMYYA
+  natgeo-italia-s4mKoxfcaKo:
+    canale: natgeo-italia
+    id: s4mKoxfcaKo
+    titolo: Un improbabile cacciatore di fossili ha scoperto il percorso di un tirannosauro
+    url: https://youtu.be/s4mKoxfcaKo
   natgeo-italia-s9ecZ1Izqho:
     canale: natgeo-italia
     id: s9ecZ1Izqho
@@ -31247,6 +31342,11 @@ video:
     id: 0FXyWhYom4c
     titolo: 'Trump: 20-Point Peace Plan for Gaza'
     url: https://youtu.be/0FXyWhYom4c
+  rai-news-0Hpx64TEi0s:
+    canale: rai-news
+    id: 0Hpx64TEi0s
+    titolo: Treccani, “coraggio” è la parola del 2026
+    url: https://youtu.be/0Hpx64TEi0s
   rai-news-0Hv69CqoO1k:
     canale: rai-news
     id: 0Hv69CqoO1k
@@ -34492,6 +34592,11 @@ video:
     id: KAFqGhz8mdw
     titolo: 'Garlasco Case, the plot twist: Andrea Sempio''s footprint next to Chiara Poggi''s body'
     url: https://youtu.be/KAFqGhz8mdw
+  rai-news-KBjdPIIDhjA:
+    canale: rai-news
+    id: KBjdPIIDhjA
+    titolo: 'Processo Stasi, la difesa: i pedali della bicicletta al centro della richiesta di revisione'
+    url: https://youtu.be/KBjdPIIDhjA
   rai-news-KGEHLYWj6K4:
     canale: rai-news
     id: KGEHLYWj6K4
@@ -34857,6 +34962,16 @@ video:
     id: MMG_HdsFsoM
     titolo: Drowning, advice for children and parents
     url: https://youtu.be/MMG_HdsFsoM
+  rai-news-MMX_VmoLeto:
+    canale: rai-news
+    id: MMX_VmoLeto
+    titolo: La capsula della missione cinese Shenzhou-23 è atterrata nel nord del Paese
+    url: https://youtu.be/MMX_VmoLeto
+  rai-news-MOg0VT69wEk:
+    canale: rai-news
+    id: MOg0VT69wEk
+    titolo: 'Caccia al Grinch, il drone della polizia lo scova sui binari: "Vuole rovinarci il Natale"'
+    url: https://youtu.be/MOg0VT69wEk
   rai-news-MSkQc3vFimM:
     canale: rai-news
     id: MSkQc3vFimM
@@ -37507,6 +37622,11 @@ video:
     id: bkrKnwFUADU
     titolo: 'Summer sales start July 4th, except in Trento and Bolzano: 3 billion in business'
     url: https://youtu.be/bkrKnwFUADU
+  rai-news-bnL5XtrMbfE:
+    canale: rai-news
+    id: bnL5XtrMbfE
+    titolo: 'Allergia al lattosio, 14enne si sente male dopo aver mangiato una pizza: non ce l''ha fatta'
+    url: https://youtu.be/bnL5XtrMbfE
   rai-news-boYcljMQtus:
     canale: rai-news
     id: boYcljMQtus
@@ -38342,6 +38462,11 @@ video:
     id: gz7BQZKVUGY
     titolo: Sanremo 2026 - Nicolò Filippucci rehearses with the orchestra
     url: https://youtu.be/gz7BQZKVUGY
+  rai-news-h0E5BHmpk34:
+    canale: rai-news
+    id: h0E5BHmpk34
+    titolo: 'Dalla stazione spaziale Tiangong alla Terra: il viaggio di rientro della capsula cinese Shenzhou'
+    url: https://youtu.be/h0E5BHmpk34
   rai-news-h0Z44DJMNKA:
     canale: rai-news
     id: h0Z44DJMNKA
@@ -38517,6 +38642,11 @@ video:
     id: hted0W83p78
     titolo: Nuovo raid USA su una barca di "narcos", tensioni con il Venezuela
     url: https://youtu.be/hted0W83p78
+  rai-news-hva8hm-9mn0:
+    canale: rai-news
+    id: hva8hm-9mn0
+    titolo: 'Sui pedali della bici di Stasi non c''era il dna di Chiara Poggi: le analisi mai comunicate ai pm'
+    url: https://youtu.be/hva8hm-9mn0
   rai-news-hy4uU16ociQ:
     canale: rai-news
     id: hy4uU16ociQ
@@ -38867,6 +38997,11 @@ video:
     id: kPV7nYjRvfA
     titolo: 'Thomas Markle arrested: Meghan had already banned him from seeing little Archie and Lilibet a yea...'
     url: https://youtu.be/kPV7nYjRvfA
+  rai-news-kQ5iDanAXEI:
+    canale: rai-news
+    id: kQ5iDanAXEI
+    titolo: 'Coppa Davis: Musetti, l''uomo in più dell''Italia'
+    url: https://youtu.be/kQ5iDanAXEI
   rai-news-kT9jr-Fqk5Q:
     canale: rai-news
     id: kT9jr-Fqk5Q
@@ -38892,6 +39027,11 @@ video:
     id: kXL6ExAkUWE
     titolo: In addition to Andrea Sempio, the Cappa twins and Marco Poggi, Chiara's brother, will be questioned.
     url: https://youtu.be/kXL6ExAkUWE
+  rai-news-kXLploP-O-Y:
+    canale: rai-news
+    id: kXLploP-O-Y
+    titolo: Italian News in English - 26/11/2026
+    url: https://youtu.be/kXLploP-O-Y
   rai-news-kXSuEuUF1gQ:
     canale: rai-news
     id: kXSuEuUF1gQ
@@ -39087,6 +39227,11 @@ video:
     id: lrvxAPSnRXk
     titolo: 'Problemi al cuore in un ragazzo su dieci alla visita sportiva. L''esperto: "Screening salvano vite"'
     url: https://youtu.be/lrvxAPSnRXk
+  rai-news-luXmsQSruBE:
+    canale: rai-news
+    id: luXmsQSruBE
+    titolo: Scontri tra tifosi di Fiorentina e Napoli
+    url: https://youtu.be/luXmsQSruBE
   rai-news-lw7dXykP34o:
     canale: rai-news
     id: lw7dXykP34o
@@ -39492,6 +39637,11 @@ video:
     id: nssLnkNoDFY
     titolo: Briciola parades for its last June 2nd
     url: https://youtu.be/nssLnkNoDFY
+  rai-news-nxg23sPl7xc:
+    canale: rai-news
+    id: nxg23sPl7xc
+    titolo: 'Sfida un''onda di 15 metri: l''impresa della surfista Domi Charrier: "Mai avuto tanta paura"'
+    url: https://youtu.be/nxg23sPl7xc
   rai-news-ny5jBbVa0pI:
     canale: rai-news
     id: ny5jBbVa0pI
@@ -40172,6 +40322,11 @@ video:
     id: rY5afI1tGeA
     titolo: Between selfies and hugs, everyone's crazy about Kate
     url: https://youtu.be/rY5afI1tGeA
+  rai-news-rcNjtwpRqJE:
+    canale: rai-news
+    id: rcNjtwpRqJE
+    titolo: 'Narva: vite divise al confine tra Estonia e Russia'
+    url: https://youtu.be/rcNjtwpRqJE
   rai-news-rcsZpj-OkIE:
     canale: rai-news
     id: rcsZpj-OkIE
@@ -40337,6 +40492,11 @@ video:
     id: sbXLHiopsJ0
     titolo: 'Maturità 2024, i dubbi e i riti degli studenti: “La paura più diffusa? Fare scena muta”'
     url: https://youtu.be/sbXLHiopsJ0
+  rai-news-seajPWPSc8s:
+    canale: rai-news
+    id: seajPWPSc8s
+    titolo: 'I funerali di Gianni De Gennaro: l''omaggio dello Stato al suo servitore'
+    url: https://youtu.be/seajPWPSc8s
   rai-news-sfoTynodIws:
     canale: rai-news
     id: sfoTynodIws
@@ -40442,6 +40602,11 @@ video:
     id: t4eVvFJ-0rI
     titolo: 'Youth Jubilee: One million pilgrims'
     url: https://youtu.be/t4eVvFJ-0rI
+  rai-news-t5Hblb8DVKQ:
+    canale: rai-news
+    id: t5Hblb8DVKQ
+    titolo: 'Messico: terremoto di magnitudo 6.8 fa ribaltare gli scaffali dei supermercati'
+    url: https://youtu.be/t5Hblb8DVKQ
   rai-news-t63FX2J90gY:
     canale: rai-news
     id: t63FX2J90gY
@@ -41322,6 +41487,11 @@ video:
     id: ydFIjRS_Bgw
     titolo: '"By my Domenico''s side until the end," said mother Patrizia after her child''s death.'
     url: https://youtu.be/ydFIjRS_Bgw
+  rai-news-yepCJOcPMjE:
+    canale: rai-news
+    id: yepCJOcPMjE
+    titolo: I funerali solenni di De Gennaro
+    url: https://youtu.be/yepCJOcPMjE
   rai-news-ykzOs8FeL6U:
     canale: rai-news
     id: ykzOs8FeL6U
@@ -41742,6 +41912,11 @@ video:
     id: IV-RWg4a_-E
     titolo: 'Terra: il pianeta in 5 sensi'
     url: https://youtu.be/IV-RWg4a_-E
+  solarino-sismologo-JHkESw67tE8:
+    canale: solarino-sismologo
+    id: JHkESw67tE8
+    titolo: Questione di elettronica
+    url: https://youtu.be/JHkESw67tE8
   solarino-sismologo-JXZd7j1Ab-E:
     canale: solarino-sismologo
     id: JXZd7j1Ab-E

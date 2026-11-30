@@ -5,8 +5,8 @@
 # Usato dal partial Hugo `video-correlati.html` per renderizzare la
 # sezione 'Approfondimenti video' in fondo agli articoli pertinenti.
 #
-# Pagine coperte: 408 / Video unici usati: 315 /
-# Link totali: 1390 (max 5 per pagina,
+# Pagine coperte: 415 / Video unici usati: 317 /
+# Link totali: 1464 (max 5 per pagina,
 # soglia score >= 2.0).
 
 canali:
@@ -19,7 +19,7 @@ canali:
     nome: CICAP — Comitato Italiano per il Controllo delle Affermazioni sulle Pseudoscienze
     tematico_pc: false
     url: https://www.youtube.com/@CICAP_it/videos
-    video_count: 638
+    video_count: 639
   cima-foundation:
     nome: CIMA Research Foundation
     tematico_pc: true
@@ -29,7 +29,7 @@ canali:
     nome: CMCC — Centro Euro-Mediterraneo sui Cambiamenti Climatici
     tematico_pc: false
     url: https://www.youtube.com/@CMCCvideo/videos
-    video_count: 976
+    video_count: 981
   cnsas:
     nome: CNSAS — Corpo Nazionale Soccorso Alpino e Speleologico
     tematico_pc: true
@@ -39,7 +39,7 @@ canali:
     nome: Dario Bressanini — chimica e scienza dell'alimentazione
     tematico_pc: false
     url: https://www.youtube.com/@dariobressanini/videos
-    video_count: 144
+    video_count: 145
   dpc-gov:
     nome: Dipartimento della Protezione Civile (PCM)
     tematico_pc: true
@@ -49,12 +49,12 @@ canali:
     nome: Geopop — divulgazione scientifica
     tematico_pc: false
     url: https://www.youtube.com/@geopop/videos
-    video_count: 1368
+    video_count: 1378
   ingv-terremoti:
     nome: INGV — Istituto Nazionale di Geofisica e Vulcanologia
     tematico_pc: true
     url: https://www.youtube.com/@INGVterremoti/videos
-    video_count: 166
+    video_count: 167
   ingv-vulcani:
     nome: INGVvulcani — Osservatorio Vesuviano e Vulcani INGV
     tematico_pc: true
@@ -79,7 +79,7 @@ canali:
     nome: National Geographic Italia
     tematico_pc: false
     url: https://www.youtube.com/@natgeoit/videos
-    video_count: 648
+    video_count: 649
   rai-cultura:
     nome: Rai Cultura (documentari)
     tematico_pc: false
@@ -89,12 +89,12 @@ canali:
     nome: Rai News
     tematico_pc: false
     url: https://www.youtube.com/@RaiNews/videos
-    video_count: 2099
+    video_count: 2114
   solarino-sismologo:
     nome: Stefano Solarino — sismologo INGV (divulgazione sismica)
     tematico_pc: true
     url: https://www.youtube.com/@solarinosismologo/videos
-    video_count: 124
+    video_count: 125
   wired-italia:
     nome: Wired Italia
     tematico_pc: false
@@ -113,9 +113,52 @@ pagine:
       overlap:
       - disabilità
       - evacuazione
-      score: 2.2
+      score: 3.0
       titolo: Esercitazione TWIST 2013 - Evacuazione di una persona con disabilità motoria - Procedure SAF
       url: https://youtu.be/Ia_Uf9i6BTk
+    - anchored:
+      - evacuazione
+      canale: abili-a-proteggere
+      id: jy4kGt-eFWg
+      is_lis: false
+      overlap:
+      - comunale
+      - evacuazione
+      score: 2.4
+      titolo: Esercitazione TWIST 2013 - Evacuazione di un disabile uditivo dagli uffici comunali
+      url: https://youtu.be/jy4kGt-eFWg
+    - anchored:
+      - evacuazione
+      canale: geopop
+      id: HjhnA7sC1OU
+      is_lis: false
+      overlap:
+      - evacuazione
+      - piano
+      score: 2.4
+      titolo: PIANO DI EVACUAZIONE DEI CAMPI FLEGREI E VESUVIO - Intervista a chi li progetta
+      url: https://youtu.be/HjhnA7sC1OU
+    - anchored:
+      - evacuazione
+      canale: geopop
+      id: xwXlvUH1sa0
+      is_lis: false
+      overlap:
+      - evacuazione
+      - piano
+      score: 2.4
+      titolo: Vesuvio - piano d'evacuazione pronto? Non è quello che dice la protezione civile. Facciamo chiarezza
+      url: https://youtu.be/xwXlvUH1sa0
+    - anchored:
+      - evacuazione
+      canale: rai-news
+      id: Qobk6sTXalY
+      is_lis: false
+      overlap:
+      - evacuazione
+      score: 2.0
+      titolo: 'Grecia, Creta in fiamme: maxi incendio vicino a hotel, evacuazioni di massa'
+      url: https://youtu.be/Qobk6sTXalY
   catalogo-giochi/codice-arancione:
     title: 'Gioco: Codice Arancione'
     url: /catalogo-giochi/codice-arancione/
@@ -173,6 +216,64 @@ pagine:
       score: 2.6
       titolo: 'Incendi boschivi Sardegna: Curcio fa il punto della situazione'
       url: https://youtu.be/FPLoljB20QA
+  catalogo-giochi/labirinto-evacuazione:
+    title: 'Gioco: Il Labirinto di Evacuazione'
+    url: /catalogo-giochi/labirinto-evacuazione/
+    video:
+    - anchored:
+      - evacuazione
+      canale: abili-a-proteggere
+      id: jy4kGt-eFWg
+      is_lis: false
+      overlap:
+      - comunale
+      - evacuazione
+      score: 6.2
+      titolo: Esercitazione TWIST 2013 - Evacuazione di un disabile uditivo dagli uffici comunali
+      url: https://youtu.be/jy4kGt-eFWg
+    - anchored:
+      - evacuazione
+      canale: geopop
+      id: HjhnA7sC1OU
+      is_lis: false
+      overlap:
+      - evacuazione
+      - piano
+      score: 6.2
+      titolo: PIANO DI EVACUAZIONE DEI CAMPI FLEGREI E VESUVIO - Intervista a chi li progetta
+      url: https://youtu.be/HjhnA7sC1OU
+    - anchored:
+      - evacuazione
+      canale: geopop
+      id: xwXlvUH1sa0
+      is_lis: false
+      overlap:
+      - evacuazione
+      - piano
+      score: 6.2
+      titolo: Vesuvio - piano d'evacuazione pronto? Non è quello che dice la protezione civile. Facciamo chiarezza
+      url: https://youtu.be/xwXlvUH1sa0
+    - anchored:
+      - evacuazione
+      canale: rai-news
+      id: Qobk6sTXalY
+      is_lis: false
+      overlap:
+      - evacuazione
+      - incendio
+      score: 6.2
+      titolo: 'Grecia, Creta in fiamme: maxi incendio vicino a hotel, evacuazioni di massa'
+      url: https://youtu.be/Qobk6sTXalY
+    - anchored:
+      - evacuazione
+      canale: abili-a-proteggere
+      id: Ia_Uf9i6BTk
+      is_lis: false
+      overlap:
+      - evacuazione
+      score: 6.0
+      titolo: Esercitazione TWIST 2013 - Evacuazione di una persona con disabilità motoria - Procedure SAF
+      url: https://youtu.be/Ia_Uf9i6BTk
   catalogo-giochi/simulatore-coc:
     title: 'Gioco: Simulatore COC'
     url: /catalogo-giochi/simulatore-coc/
@@ -440,6 +541,17 @@ pagine:
       url: https://youtu.be/RiIOiejhOHc
     - anchored:
       - magnitudo
+      canale: rai-news
+      id: t5Hblb8DVKQ
+      is_lis: false
+      overlap:
+      - magnitudo
+      - terremoto
+      score: 6.6
+      titolo: 'Messico: terremoto di magnitudo 6.8 fa ribaltare gli scaffali dei supermercati'
+      url: https://youtu.be/t5Hblb8DVKQ
+    - anchored:
+      - magnitudo
       canale: solarino-sismologo
       id: DCI9q2IzFtM
       is_lis: false
@@ -449,17 +561,6 @@ pagine:
       score: 6.6
       titolo: 5 terremoti di magnitudo superiore a 3 nello stesso giorno. Ci sono precedenti?
       url: https://youtu.be/DCI9q2IzFtM
-    - anchored:
-      - magnitudo
-      canale: solarino-sismologo
-      id: F6809gcJmXQ
-      is_lis: false
-      overlap:
-      - magnitudo
-      - terremoto
-      score: 6.6
-      titolo: Terremoti in pillole 14. Richter e la sua magnitudo
-      url: https://youtu.be/F6809gcJmXQ
   comunicazioni/2026-01-15-maltempo-gennaio-richiesta-stato-calamita:
     title: 'Maltempo del 5 e 6 gennaio: il Comune chiede lo stato di calamità naturale'
     url: /comunicazioni/2026-01-15-maltempo-gennaio-richiesta-stato-calamita/
@@ -957,6 +1058,17 @@ pagine:
       url: https://youtu.be/RiIOiejhOHc
     - anchored:
       - magnitudo
+      canale: rai-news
+      id: t5Hblb8DVKQ
+      is_lis: false
+      overlap:
+      - magnitudo
+      - terremoto
+      score: 6.6
+      titolo: 'Messico: terremoto di magnitudo 6.8 fa ribaltare gli scaffali dei supermercati'
+      url: https://youtu.be/t5Hblb8DVKQ
+    - anchored:
+      - magnitudo
       canale: solarino-sismologo
       id: 0ZIMo5GmkTM
       is_lis: false
@@ -966,17 +1078,6 @@ pagine:
       score: 6.6
       titolo: Terremoti di magnitudo 4 non sono forti. Lo dicono Mercalli e una convenzione tra scienziati
       url: https://youtu.be/0ZIMo5GmkTM
-    - anchored:
-      - magnitudo
-      canale: solarino-sismologo
-      id: F6809gcJmXQ
-      is_lis: false
-      overlap:
-      - magnitudo
-      - terremoto
-      score: 6.6
-      titolo: Terremoti in pillole 14. Richter e la sua magnitudo
-      url: https://youtu.be/F6809gcJmXQ
   comunicazioni/2026-03-11-tohoku-fukushima-2011-tsunami-emergenze-multiple:
     title: 'Tōhoku, 11 marzo 2011: il terremoto, lo tsunami e Fukushima — quindici anni dopo l''emergenza tripla che ha cambiato
       il mondo'
@@ -1374,9 +1475,21 @@ pagine:
       - esercitazione
       - evacuazione
       - procedure
-      score: 7.6
+      score: 8.0
       titolo: Esercitazione TWIST 2013 - Evacuazione di una persona con disabilità motoria - Procedure SAF
       url: https://youtu.be/Ia_Uf9i6BTk
+    - anchored:
+      - esercitazione
+      canale: abili-a-proteggere
+      id: jy4kGt-eFWg
+      is_lis: false
+      overlap:
+      - comunale
+      - esercitazione
+      - evacuazione
+      score: 7.2
+      titolo: Esercitazione TWIST 2013 - Evacuazione di un disabile uditivo dagli uffici comunali
+      url: https://youtu.be/jy4kGt-eFWg
     - anchored:
       - esercitazione
       canale: dpc-gov
@@ -1399,18 +1512,6 @@ pagine:
       score: 7.0
       titolo: Esercitazione “Verso una pianificazione di protezione civile inclusiva”
       url: https://youtu.be/OkEoPVutZr4
-    - anchored:
-      - esercitazione
-      canale: abili-a-proteggere
-      id: jy4kGt-eFWg
-      is_lis: false
-      overlap:
-      - comunale
-      - esercitazione
-      - evacuazione
-      score: 6.8
-      titolo: Esercitazione TWIST 2013 - Evacuazione di un disabile uditivo dagli uffici comunali
-      url: https://youtu.be/jy4kGt-eFWg
     - anchored:
       - esercitazione
       canale: ingv-terremoti
@@ -2743,7 +2844,7 @@ pagine:
       - esercitazione
       - evacuazione
       - procedure
-      score: 7.6
+      score: 8.0
       titolo: Esercitazione TWIST 2013 - Evacuazione di una persona con disabilità motoria - Procedure SAF
       url: https://youtu.be/Ia_Uf9i6BTk
     - anchored:
@@ -2754,7 +2855,7 @@ pagine:
       overlap:
       - esercitazione
       - evacuazione
-      score: 6.6
+      score: 7.0
       titolo: Esercitazione TWIST 2013 - Evacuazione di un disabile uditivo dagli uffici comunali
       url: https://youtu.be/jy4kGt-eFWg
     - anchored:
@@ -2938,6 +3039,17 @@ pagine:
     video:
     - anchored:
       - disabilità
+      canale: abili-a-proteggere
+      id: Ia_Uf9i6BTk
+      is_lis: false
+      overlap:
+      - disabilità
+      - evacuazione
+      score: 3.0
+      titolo: Esercitazione TWIST 2013 - Evacuazione di una persona con disabilità motoria - Procedure SAF
+      url: https://youtu.be/Ia_Uf9i6BTk
+    - anchored:
+      - disabilità
       canale: dpc-gov
       id: ZTDrRHbiR3M
       is_lis: false
@@ -2947,17 +3059,6 @@ pagine:
       score: 3.0
       titolo: 'Giornata internazionale delle persone con disabilità: il messaggio di Borrelli'
       url: https://youtu.be/ZTDrRHbiR3M
-    - anchored:
-      - disabilità
-      canale: abili-a-proteggere
-      id: Ia_Uf9i6BTk
-      is_lis: false
-      overlap:
-      - disabilità
-      - evacuazione
-      score: 2.6
-      titolo: Esercitazione TWIST 2013 - Evacuazione di una persona con disabilità motoria - Procedure SAF
-      url: https://youtu.be/Ia_Uf9i6BTk
     - anchored:
       - disabilità
       canale: abili-a-proteggere
@@ -4729,9 +4830,21 @@ pagine:
       - esercitazione
       - evacuazione
       - procedure
-      score: 7.6
+      score: 8.0
       titolo: Esercitazione TWIST 2013 - Evacuazione di una persona con disabilità motoria - Procedure SAF
       url: https://youtu.be/Ia_Uf9i6BTk
+    - anchored:
+      - esercitazione
+      canale: abili-a-proteggere
+      id: jy4kGt-eFWg
+      is_lis: false
+      overlap:
+      - comunale
+      - esercitazione
+      - evacuazione
+      score: 7.2
+      titolo: Esercitazione TWIST 2013 - Evacuazione di un disabile uditivo dagli uffici comunali
+      url: https://youtu.be/jy4kGt-eFWg
     - anchored:
       - esercitazione
       canale: dpc-gov
@@ -4754,17 +4867,6 @@ pagine:
       score: 7.0
       titolo: Sorvolo di Vulcano – Esercitazione VULCANO 2022
       url: https://youtu.be/Q8S0OHxOYtQ
-    - anchored:
-      - esercitazione
-      canale: dpc-gov
-      id: _AYUUv69F3U
-      is_lis: false
-      overlap:
-      - esercitazione
-      - vulcano
-      score: 7.0
-      titolo: L'esercitazione nazionale di protezione civile sul rischio vulcanico – Esercitazione VULCANO 2022
-      url: https://youtu.be/_AYUUv69F3U
   comunicazioni/2026-07-10-seveso-1976-cinquant-anni-direttiva-europea:
     title: 'Seveso, 10 luglio 1976: cinquant''anni dal disastro chimico che ha generato le direttive europee sui rischi industriali'
     url: /comunicazioni/2026-07-10-seveso-1976-cinquant-anni-direttiva-europea/
@@ -5253,7 +5355,7 @@ pagine:
       - evacuazione
       - motoria
       - procedure
-      score: 9.6
+      score: 10.0
       titolo: Esercitazione TWIST 2013 - Evacuazione di una persona con disabilità motoria - Procedure SAF
       url: https://youtu.be/Ia_Uf9i6BTk
     - anchored:
@@ -5414,19 +5516,16 @@ pagine:
     video:
     - anchored:
       - evacuazione
-      canale: abili-a-proteggere
-      id: Ia_Uf9i6BTk
+      canale: geopop
+      id: xwXlvUH1sa0
       is_lis: false
       overlap:
-      - disabilità
       - evacuazione
-      score: 2.8
-      titolo: Esercitazione TWIST 2013 - Evacuazione di una persona con disabilità motoria - Procedure SAF
-      url: https://youtu.be/Ia_Uf9i6BTk
-  comunicazioni/2026-07-29-piano-evacuazione-familiare-preparazione-facile:
-    title: Il piano di evacuazione familiare
-    url: /comunicazioni/2026-07-29-piano-evacuazione-familiare-preparazione-facile/
-    video:
+      - piano
+      - pronto
+      score: 7.6
+      titolo: Vesuvio - piano d'evacuazione pronto? Non è quello che dice la protezione civile. Facciamo chiarezza
+      url: https://youtu.be/xwXlvUH1sa0
     - anchored:
       - evacuazione
       canale: abili-a-proteggere
@@ -5435,9 +5534,101 @@ pagine:
       overlap:
       - disabilità
       - evacuazione
-      score: 2.8
+      score: 7.0
       titolo: Esercitazione TWIST 2013 - Evacuazione di una persona con disabilità motoria - Procedure SAF
       url: https://youtu.be/Ia_Uf9i6BTk
+    - anchored:
+      - evacuazione
+      canale: geopop
+      id: HjhnA7sC1OU
+      is_lis: false
+      overlap:
+      - evacuazione
+      - piano
+      score: 6.6
+      titolo: PIANO DI EVACUAZIONE DEI CAMPI FLEGREI E VESUVIO - Intervista a chi li progetta
+      url: https://youtu.be/HjhnA7sC1OU
+    - anchored:
+      - evacuazione
+      canale: rai-news
+      id: Qobk6sTXalY
+      is_lis: false
+      overlap:
+      - evacuazione
+      - incendio
+      score: 6.2
+      titolo: 'Grecia, Creta in fiamme: maxi incendio vicino a hotel, evacuazioni di massa'
+      url: https://youtu.be/Qobk6sTXalY
+    - anchored:
+      - evacuazione
+      canale: abili-a-proteggere
+      id: jy4kGt-eFWg
+      is_lis: false
+      overlap:
+      - evacuazione
+      score: 6.0
+      titolo: Esercitazione TWIST 2013 - Evacuazione di un disabile uditivo dagli uffici comunali
+      url: https://youtu.be/jy4kGt-eFWg
+  comunicazioni/2026-07-29-piano-evacuazione-familiare-preparazione-facile:
+    title: Il piano di evacuazione familiare
+    url: /comunicazioni/2026-07-29-piano-evacuazione-familiare-preparazione-facile/
+    video:
+    - anchored:
+      - evacuazione
+      canale: geopop
+      id: xwXlvUH1sa0
+      is_lis: false
+      overlap:
+      - dice
+      - evacuazione
+      - piano
+      score: 7.2
+      titolo: Vesuvio - piano d'evacuazione pronto? Non è quello che dice la protezione civile. Facciamo chiarezza
+      url: https://youtu.be/xwXlvUH1sa0
+    - anchored:
+      - evacuazione
+      canale: abili-a-proteggere
+      id: Ia_Uf9i6BTk
+      is_lis: false
+      overlap:
+      - disabilità
+      - evacuazione
+      score: 7.0
+      titolo: Esercitazione TWIST 2013 - Evacuazione di una persona con disabilità motoria - Procedure SAF
+      url: https://youtu.be/Ia_Uf9i6BTk
+    - anchored:
+      - evacuazione
+      canale: geopop
+      id: HjhnA7sC1OU
+      is_lis: false
+      overlap:
+      - evacuazione
+      - piano
+      score: 6.6
+      titolo: PIANO DI EVACUAZIONE DEI CAMPI FLEGREI E VESUVIO - Intervista a chi li progetta
+      url: https://youtu.be/HjhnA7sC1OU
+    - anchored:
+      - evacuazione
+      canale: rai-news
+      id: Qobk6sTXalY
+      is_lis: false
+      overlap:
+      - evacuazione
+      - incendio
+      - vicino
+      score: 6.4
+      titolo: 'Grecia, Creta in fiamme: maxi incendio vicino a hotel, evacuazioni di massa'
+      url: https://youtu.be/Qobk6sTXalY
+    - anchored:
+      - evacuazione
+      canale: abili-a-proteggere
+      id: jy4kGt-eFWg
+      is_lis: false
+      overlap:
+      - evacuazione
+      score: 6.0
+      titolo: Esercitazione TWIST 2013 - Evacuazione di un disabile uditivo dagli uffici comunali
+      url: https://youtu.be/jy4kGt-eFWg
   comunicazioni/2026-07-29-regione-lazio-programma-protezione-civile-proroga-piano-aib:
     title: 'Protezione civile e incendi boschivi: via libera della XII Commissione del Lazio a due provvedimenti'
     url: /comunicazioni/2026-07-29-regione-lazio-programma-protezione-civile-proroga-piano-aib/
@@ -6599,7 +6790,7 @@ pagine:
       - comunale
       - esercitazione
       - evacuazione
-      score: 2.4
+      score: 3.2
       titolo: Esercitazione TWIST 2013 - Evacuazione di un disabile uditivo dagli uffici comunali
       url: https://youtu.be/jy4kGt-eFWg
     - anchored:
@@ -6610,9 +6801,42 @@ pagine:
       overlap:
       - esercitazione
       - evacuazione
-      score: 2.2
+      score: 3.0
       titolo: Esercitazione TWIST 2013 - Evacuazione di una persona con disabilità motoria - Procedure SAF
       url: https://youtu.be/Ia_Uf9i6BTk
+    - anchored:
+      - evacuazione
+      canale: geopop
+      id: HjhnA7sC1OU
+      is_lis: false
+      overlap:
+      - evacuazione
+      - piano
+      score: 2.6
+      titolo: PIANO DI EVACUAZIONE DEI CAMPI FLEGREI E VESUVIO - Intervista a chi li progetta
+      url: https://youtu.be/HjhnA7sC1OU
+    - anchored:
+      - evacuazione
+      canale: geopop
+      id: xwXlvUH1sa0
+      is_lis: false
+      overlap:
+      - evacuazione
+      - piano
+      score: 2.6
+      titolo: Vesuvio - piano d'evacuazione pronto? Non è quello che dice la protezione civile. Facciamo chiarezza
+      url: https://youtu.be/xwXlvUH1sa0
+    - anchored:
+      - evacuazione
+      canale: rai-news
+      id: Qobk6sTXalY
+      is_lis: false
+      overlap:
+      - evacuazione
+      - incendio
+      score: 2.2
+      titolo: 'Grecia, Creta in fiamme: maxi incendio vicino a hotel, evacuazioni di massa'
+      url: https://youtu.be/Qobk6sTXalY
   comunicazioni/2026-08-27-nepal-tibet-colata-detritica-bhote-koshi:
     title: 'Nepal e Tibet, il ghiacciaio che crolla e la valle spazzata: cosa è successo e cosa insegna'
     url: /comunicazioni/2026-08-27-nepal-tibet-colata-detritica-bhote-koshi/
@@ -6762,9 +6986,21 @@ pagine:
       - esercitazione
       - evacuazione
       - procedure
-      score: 3.6
+      score: 4.0
       titolo: Esercitazione TWIST 2013 - Evacuazione di una persona con disabilità motoria - Procedure SAF
       url: https://youtu.be/Ia_Uf9i6BTk
+    - anchored:
+      - esercitazione
+      canale: abili-a-proteggere
+      id: jy4kGt-eFWg
+      is_lis: false
+      overlap:
+      - comunale
+      - esercitazione
+      - evacuazione
+      score: 3.2
+      titolo: Esercitazione TWIST 2013 - Evacuazione di un disabile uditivo dagli uffici comunali
+      url: https://youtu.be/jy4kGt-eFWg
     - anchored:
       - esercitazione
       canale: dpc-gov
@@ -6776,18 +7012,6 @@ pagine:
       score: 3.0
       titolo: Attivazione e operatività del Nucleo Tecnico Nazionale – Esercitazione EXE PO 2026
       url: https://youtu.be/3kA8XEf2u6I
-    - anchored:
-      - esercitazione
-      canale: abili-a-proteggere
-      id: jy4kGt-eFWg
-      is_lis: false
-      overlap:
-      - comunale
-      - esercitazione
-      - evacuazione
-      score: 2.8
-      titolo: Esercitazione TWIST 2013 - Evacuazione di un disabile uditivo dagli uffici comunali
-      url: https://youtu.be/jy4kGt-eFWg
     - anchored:
       - esercitazione
       canale: dpc-gov
@@ -7074,9 +7298,21 @@ pagine:
       - comunale
       - esercitazione
       - evacuazione
-      score: 3.0
+      score: 7.2
       titolo: Esercitazione TWIST 2013 - Evacuazione di un disabile uditivo dagli uffici comunali
       url: https://youtu.be/jy4kGt-eFWg
+    - anchored:
+      - evacuazione
+      canale: geopop
+      id: xwXlvUH1sa0
+      is_lis: false
+      overlap:
+      - chiarezza
+      - evacuazione
+      - piano
+      score: 7.2
+      titolo: Vesuvio - piano d'evacuazione pronto? Non è quello che dice la protezione civile. Facciamo chiarezza
+      url: https://youtu.be/xwXlvUH1sa0
     - anchored:
       - evacuazione
       canale: abili-a-proteggere
@@ -7085,9 +7321,31 @@ pagine:
       overlap:
       - esercitazione
       - evacuazione
-      score: 2.8
+      score: 7.0
       titolo: Esercitazione TWIST 2013 - Evacuazione di una persona con disabilità motoria - Procedure SAF
       url: https://youtu.be/Ia_Uf9i6BTk
+    - anchored:
+      - evacuazione
+      canale: rai-news
+      id: Qobk6sTXalY
+      is_lis: false
+      overlap:
+      - evacuazione
+      - massa
+      score: 7.0
+      titolo: 'Grecia, Creta in fiamme: maxi incendio vicino a hotel, evacuazioni di massa'
+      url: https://youtu.be/Qobk6sTXalY
+    - anchored:
+      - evacuazione
+      canale: geopop
+      id: HjhnA7sC1OU
+      is_lis: false
+      overlap:
+      - evacuazione
+      - piano
+      score: 6.2
+      titolo: PIANO DI EVACUAZIONE DEI CAMPI FLEGREI E VESUVIO - Intervista a chi li progetta
+      url: https://youtu.be/HjhnA7sC1OU
   comunicazioni/2026-09-06-rientro-scuola-prove-evacuazione-facile:
     title: 'Prove di evacuazione a scuola: cosa fare'
     url: /comunicazioni/2026-09-06-rientro-scuola-prove-evacuazione-facile/
@@ -7101,9 +7359,49 @@ pagine:
       - comunale
       - dagli
       - evacuazione
-      score: 3.0
+      score: 7.2
       titolo: Esercitazione TWIST 2013 - Evacuazione di un disabile uditivo dagli uffici comunali
       url: https://youtu.be/jy4kGt-eFWg
+    - anchored:
+      - evacuazione
+      canale: abili-a-proteggere
+      id: Ia_Uf9i6BTk
+      is_lis: false
+      overlap:
+      - evacuazione
+      score: 6.0
+      titolo: Esercitazione TWIST 2013 - Evacuazione di una persona con disabilità motoria - Procedure SAF
+      url: https://youtu.be/Ia_Uf9i6BTk
+    - anchored:
+      - evacuazione
+      canale: geopop
+      id: HjhnA7sC1OU
+      is_lis: false
+      overlap:
+      - evacuazione
+      score: 6.0
+      titolo: PIANO DI EVACUAZIONE DEI CAMPI FLEGREI E VESUVIO - Intervista a chi li progetta
+      url: https://youtu.be/HjhnA7sC1OU
+    - anchored:
+      - evacuazione
+      canale: geopop
+      id: xwXlvUH1sa0
+      is_lis: false
+      overlap:
+      - evacuazione
+      score: 6.0
+      titolo: Vesuvio - piano d'evacuazione pronto? Non è quello che dice la protezione civile. Facciamo chiarezza
+      url: https://youtu.be/xwXlvUH1sa0
+    - anchored:
+      - evacuazione
+      canale: rai-news
+      id: Qobk6sTXalY
+      is_lis: false
+      overlap:
+      - evacuazione
+      score: 6.0
+      titolo: 'Grecia, Creta in fiamme: maxi incendio vicino a hotel, evacuazioni di massa'
+      url: https://youtu.be/Qobk6sTXalY
   comunicazioni/2026-09-07-lariano-incendio-bosco-quattro-ore:
     title: Quattro ore nel bosco di Lariano con l'autobotte
     url: /comunicazioni/2026-09-07-lariano-incendio-bosco-quattro-ore/
@@ -7349,7 +7647,7 @@ pagine:
       - esercitazione
       - evacuazione
       - procedure
-      score: 7.6
+      score: 8.0
       titolo: Esercitazione TWIST 2013 - Evacuazione di una persona con disabilità motoria - Procedure SAF
       url: https://youtu.be/Ia_Uf9i6BTk
     - anchored:
@@ -7365,6 +7663,18 @@ pagine:
       score: 7.4
       titolo: NEAMWave 2023 - Esercitazione per rischio tsunami nell'area Euro-Mediterranea. INGV-Alessandro Amato
       url: https://youtu.be/qKfP_mrgJdc
+    - anchored:
+      - esercitazione
+      canale: abili-a-proteggere
+      id: jy4kGt-eFWg
+      is_lis: false
+      overlap:
+      - comunale
+      - esercitazione
+      - evacuazione
+      score: 7.2
+      titolo: Esercitazione TWIST 2013 - Evacuazione di un disabile uditivo dagli uffici comunali
+      url: https://youtu.be/jy4kGt-eFWg
     - anchored:
       - esercitazione
       canale: dpc-gov
@@ -7389,18 +7699,6 @@ pagine:
       score: 7.2
       titolo: 'NEIFLEX 2018: esercitazione internazionale sul rischio idraulico'
       url: https://youtu.be/Qdr1TEgicd8
-    - anchored:
-      - esercitazione
-      canale: dpc-gov
-      id: UIpzlwhK2ik
-      is_lis: false
-      overlap:
-      - esercitazione
-      - rischio
-      - sismico
-      score: 7.2
-      titolo: 'CALABRIA 2011: esercitazione nazionale sul rischio sismico'
-      url: https://youtu.be/UIpzlwhK2ik
   comunicazioni/2026-09-19-giornata-aggiornamento-volontari:
     title: Giornata di aggiornamento per i volontari attivi
     url: /comunicazioni/2026-09-19-giornata-aggiornamento-volontari/
@@ -8352,17 +8650,6 @@ pagine:
       url: https://youtu.be/qKfP_mrgJdc
     - anchored:
       - esercitazione
-      canale: dpc-gov
-      id: 3kA8XEf2u6I
-      is_lis: false
-      overlap:
-      - esercitazione
-      - tecnico
-      score: 7.0
-      titolo: Attivazione e operatività del Nucleo Tecnico Nazionale – Esercitazione EXE PO 2026
-      url: https://youtu.be/3kA8XEf2u6I
-    - anchored:
-      - esercitazione
       canale: abili-a-proteggere
       id: jy4kGt-eFWg
       is_lis: false
@@ -8370,7 +8657,7 @@ pagine:
       - comunale
       - esercitazione
       - evacuazione
-      score: 6.8
+      score: 7.2
       titolo: Esercitazione TWIST 2013 - Evacuazione di un disabile uditivo dagli uffici comunali
       url: https://youtu.be/jy4kGt-eFWg
     - anchored:
@@ -8381,9 +8668,20 @@ pagine:
       overlap:
       - esercitazione
       - evacuazione
-      score: 6.6
+      score: 7.0
       titolo: Esercitazione TWIST 2013 - Evacuazione di una persona con disabilità motoria - Procedure SAF
       url: https://youtu.be/Ia_Uf9i6BTk
+    - anchored:
+      - esercitazione
+      canale: dpc-gov
+      id: 3kA8XEf2u6I
+      is_lis: false
+      overlap:
+      - esercitazione
+      - tecnico
+      score: 7.0
+      titolo: Attivazione e operatività del Nucleo Tecnico Nazionale – Esercitazione EXE PO 2026
+      url: https://youtu.be/3kA8XEf2u6I
     - anchored:
       - esercitazione
       canale: abili-a-proteggere
@@ -9996,7 +10294,7 @@ pagine:
       - dagli
       - esercitazione
       - evacuazione
-      score: 7.8
+      score: 8.2
       titolo: Esercitazione TWIST 2013 - Evacuazione di un disabile uditivo dagli uffici comunali
       url: https://youtu.be/jy4kGt-eFWg
     - anchored:
@@ -10007,7 +10305,7 @@ pagine:
       overlap:
       - esercitazione
       - evacuazione
-      score: 6.6
+      score: 7.0
       titolo: Esercitazione TWIST 2013 - Evacuazione di una persona con disabilità motoria - Procedure SAF
       url: https://youtu.be/Ia_Uf9i6BTk
     - anchored:
@@ -10497,9 +10795,52 @@ pagine:
       overlap:
       - disabilità
       - evacuazione
-      score: 2.2
+      score: 3.0
       titolo: Esercitazione TWIST 2013 - Evacuazione di una persona con disabilità motoria - Procedure SAF
       url: https://youtu.be/Ia_Uf9i6BTk
+    - anchored:
+      - evacuazione
+      canale: geopop
+      id: xwXlvUH1sa0
+      is_lis: false
+      overlap:
+      - dice
+      - evacuazione
+      - piano
+      score: 2.8
+      titolo: Vesuvio - piano d'evacuazione pronto? Non è quello che dice la protezione civile. Facciamo chiarezza
+      url: https://youtu.be/xwXlvUH1sa0
+    - anchored:
+      - evacuazione
+      canale: geopop
+      id: HjhnA7sC1OU
+      is_lis: false
+      overlap:
+      - evacuazione
+      - piano
+      score: 2.2
+      titolo: PIANO DI EVACUAZIONE DEI CAMPI FLEGREI E VESUVIO - Intervista a chi li progetta
+      url: https://youtu.be/HjhnA7sC1OU
+    - anchored:
+      - evacuazione
+      canale: abili-a-proteggere
+      id: jy4kGt-eFWg
+      is_lis: false
+      overlap:
+      - evacuazione
+      score: 2.0
+      titolo: Esercitazione TWIST 2013 - Evacuazione di un disabile uditivo dagli uffici comunali
+      url: https://youtu.be/jy4kGt-eFWg
+    - anchored:
+      - evacuazione
+      canale: rai-news
+      id: Qobk6sTXalY
+      is_lis: false
+      overlap:
+      - evacuazione
+      score: 2.0
+      titolo: 'Grecia, Creta in fiamme: maxi incendio vicino a hotel, evacuazioni di massa'
+      url: https://youtu.be/Qobk6sTXalY
   comunicazioni/2026-11-21-evacuare-chi-non-puo-muoversi:
     title: 'Chi non può uscire da solo: la sicurezza in ospedali, residenze e carceri'
     url: /comunicazioni/2026-11-21-evacuare-chi-non-puo-muoversi/
@@ -10514,7 +10855,7 @@ pagine:
       - esercitazione
       - evacuazione
       - procedure
-      score: 4.6
+      score: 5.0
       titolo: Esercitazione TWIST 2013 - Evacuazione di una persona con disabilità motoria - Procedure SAF
       url: https://youtu.be/Ia_Uf9i6BTk
     - anchored:
@@ -10676,6 +11017,66 @@ pagine:
       score: 2.0
       titolo: Le attività operative in corso – Frana Niscemi 2026
       url: https://youtu.be/6eeYoCoFn5M
+  comunicazioni/2026-11-24-regione-lazio-protocollo-geologi-protezione-civile:
+    title: 'Regione Lazio e Ordine dei Geologi: nuovo protocollo per l''emergenza e la prevenzione'
+    url: /comunicazioni/2026-11-24-regione-lazio-protocollo-geologi-protezione-civile/
+    video:
+    - anchored:
+      - esercitazione
+      canale: ingv-terremoti
+      id: qKfP_mrgJdc
+      is_lis: false
+      overlap:
+      - esercitazione
+      - euro
+      - rischio
+      score: 3.2
+      titolo: NEAMWave 2023 - Esercitazione per rischio tsunami nell'area Euro-Mediterranea. INGV-Alessandro Amato
+      url: https://youtu.be/qKfP_mrgJdc
+    - anchored:
+      - esercitazione
+      canale: dpc-gov
+      id: 3kA8XEf2u6I
+      is_lis: false
+      overlap:
+      - esercitazione
+      - tecnico
+      score: 3.0
+      titolo: Attivazione e operatività del Nucleo Tecnico Nazionale – Esercitazione EXE PO 2026
+      url: https://youtu.be/3kA8XEf2u6I
+    - anchored:
+      - esercitazione
+      canale: dpc-gov
+      id: gA5H_FuzG-c
+      is_lis: false
+      overlap:
+      - emergenza
+      - esercitazione
+      score: 2.4
+      titolo: 'JFWEDROP 2015: esercitazione europea sulle emergenze in mare'
+      url: https://youtu.be/gA5H_FuzG-c
+    - anchored:
+      - esercitazione
+      canale: abili-a-proteggere
+      id: jy4kGt-eFWg
+      is_lis: false
+      overlap:
+      - comunale
+      - esercitazione
+      score: 2.2
+      titolo: Esercitazione TWIST 2013 - Evacuazione di un disabile uditivo dagli uffici comunali
+      url: https://youtu.be/jy4kGt-eFWg
+    - anchored:
+      - esercitazione
+      canale: dpc-gov
+      id: 6ImZj3WaeQY
+      is_lis: false
+      overlap:
+      - esercitazione
+      - rischio
+      score: 2.2
+      titolo: 'MODEX SICILY 2019: esercitazione internazionale sul rischio sismico'
+      url: https://youtu.be/6ImZj3WaeQY
   comunicazioni/2026-11-26-friuli-1976-memoria-terremoto:
     title: 'Friuli 1976: la ricostruzione che divenne modello nazionale'
     url: /comunicazioni/2026-11-26-friuli-1976-memoria-terremoto/
@@ -10703,6 +11104,77 @@ pagine:
       score: 7.0
       titolo: 'Friuli, cinquant’anni dopo: quanto siamo preparati a gestire la prossima emergenza sismica?'
       url: https://youtu.be/l1L-etpluYY
+  comunicazioni/2026-11-26-ingv-previsione-probabilistica-maremoti-premio:
+    title: 'Maremoti nel Mediterraneo: l''INGV ha un nuovo metodo di previsione, premiato negli Stati Uniti'
+    url: /comunicazioni/2026-11-26-ingv-previsione-probabilistica-maremoti-premio/
+    video:
+    - anchored:
+      - ingv
+      - maremoto
+      - tsunami
+      canale: ingv-terremoti
+      id: k7R6ei2sGqQ
+      is_lis: false
+      overlap:
+      - ingv
+      - maremoto
+      - tsunami
+      score: 14.0
+      titolo: Il rischio maremoto - Io Non Rischio 2023 | Tsunami risk (Italian Civil Protection and INGV)
+      url: https://youtu.be/k7R6ei2sGqQ
+    - anchored:
+      - maremoto
+      - mediterraneo
+      canale: ingv-terremoti
+      id: 1CnpbVOIQLA
+      is_lis: false
+      overlap:
+      - maremoto
+      - mediterraneo
+      score: 12.0
+      titolo: COMEN-Conferenza Mediterranea, presentazione sui maremoti nel mar Mediterraneo e in Italia 2022
+      url: https://youtu.be/1CnpbVOIQLA
+    - anchored:
+      - mediterraneo
+      - tsunami
+      canale: ingv-terremoti
+      id: 1gKy6q4g_M8
+      is_lis: false
+      overlap:
+      - mare
+      - mediterraneo
+      - prime
+      - tsunami
+      score: 10.0
+      titolo: Le prime boe di mare profondo per il monitoraggio degli tsunami nel Mar Mediterraneo
+      url: https://youtu.be/1gKy6q4g_M8
+    - anchored:
+      - maremoto
+      - tsunami
+      canale: ingv-terremoti
+      id: UgAcbTC4rbA
+      is_lis: false
+      overlap:
+      - maremoto
+      - simulazione
+      - tsunami
+      score: 9.0
+      titolo: 1908 Messina and Reggio Calabria Tsunami propagation- Simulazione propagazione del maremoto del 1908
+      url: https://youtu.be/UgAcbTC4rbA
+    - anchored:
+      - ingv
+      - tsunami
+      canale: abili-a-proteggere
+      id: yhCLcmFNZaI
+      is_lis: false
+      overlap:
+      - allerta
+      - centro
+      - ingv
+      - tsunami
+      score: 8.8
+      titolo: Il Centro Allerta Tsunami - Alessandro Amato (responsabile del Centro Allerta Tsunami - Ingv)
+      url: https://youtu.be/yhCLcmFNZaI
   comunicazioni/2026-11-26-ischia-2022-frana-casamicciola:
     title: 'Casamicciola, 26 novembre 2022: la frana all''alba sull''isola d''Ischia'
     url: /comunicazioni/2026-11-26-ischia-2022-frana-casamicciola/
@@ -10884,7 +11356,7 @@ pagine:
       - disabilità
       - evacuazione
       - motoria
-      score: 7.6
+      score: 8.0
       titolo: Esercitazione TWIST 2013 - Evacuazione di una persona con disabilità motoria - Procedure SAF
       url: https://youtu.be/Ia_Uf9i6BTk
     - anchored:
@@ -11452,9 +11924,34 @@ pagine:
       - disabilità
       - esercitazione
       - evacuazione
-      score: 3.2
+      score: 4.0
       titolo: Esercitazione TWIST 2013 - Evacuazione di una persona con disabilità motoria - Procedure SAF
       url: https://youtu.be/Ia_Uf9i6BTk
+    - anchored:
+      - evacuazione
+      canale: rai-news
+      id: Qobk6sTXalY
+      is_lis: false
+      overlap:
+      - evacuazione
+      - incendio
+      - massa
+      - vicino
+      score: 3.4
+      titolo: 'Grecia, Creta in fiamme: maxi incendio vicino a hotel, evacuazioni di massa'
+      url: https://youtu.be/Qobk6sTXalY
+    - anchored:
+      - evacuazione
+      canale: geopop
+      id: xwXlvUH1sa0
+      is_lis: false
+      overlap:
+      - dice
+      - evacuazione
+      - piano
+      score: 3.2
+      titolo: Vesuvio - piano d'evacuazione pronto? Non è quello che dice la protezione civile. Facciamo chiarezza
+      url: https://youtu.be/xwXlvUH1sa0
     - anchored:
       - evacuazione
       canale: abili-a-proteggere
@@ -11463,9 +11960,20 @@ pagine:
       overlap:
       - esercitazione
       - evacuazione
-      score: 2.2
+      score: 3.0
       titolo: Esercitazione TWIST 2013 - Evacuazione di un disabile uditivo dagli uffici comunali
       url: https://youtu.be/jy4kGt-eFWg
+    - anchored:
+      - evacuazione
+      canale: geopop
+      id: HjhnA7sC1OU
+      is_lis: false
+      overlap:
+      - evacuazione
+      - piano
+      score: 2.6
+      titolo: PIANO DI EVACUAZIONE DEI CAMPI FLEGREI E VESUVIO - Intervista a chi li progetta
+      url: https://youtu.be/HjhnA7sC1OU
   comunicazioni/2027-01-10-2027-del-gruppo-appuntamenti-anno:
     title: 'Il 2027 del Gruppo: gli appuntamenti già in calendario'
     url: /comunicazioni/2027-01-10-2027-del-gruppo-appuntamenti-anno/
@@ -13181,6 +13689,17 @@ pagine:
       url: https://youtu.be/RiIOiejhOHc
     - anchored:
       - magnitudo
+      canale: rai-news
+      id: t5Hblb8DVKQ
+      is_lis: false
+      overlap:
+      - magnitudo
+      - terremoto
+      score: 2.6
+      titolo: 'Messico: terremoto di magnitudo 6.8 fa ribaltare gli scaffali dei supermercati'
+      url: https://youtu.be/t5Hblb8DVKQ
+    - anchored:
+      - magnitudo
       canale: solarino-sismologo
       id: 0ZIMo5GmkTM
       is_lis: false
@@ -13201,17 +13720,6 @@ pagine:
       score: 2.6
       titolo: 5 terremoti di magnitudo superiore a 3 nello stesso giorno. Ci sono precedenti?
       url: https://youtu.be/DCI9q2IzFtM
-    - anchored:
-      - magnitudo
-      canale: solarino-sismologo
-      id: F6809gcJmXQ
-      is_lis: false
-      overlap:
-      - magnitudo
-      - terremoto
-      score: 2.6
-      titolo: Terremoti in pillole 14. Richter e la sua magnitudo
-      url: https://youtu.be/F6809gcJmXQ
   dossier/campi-flegrei-la-terra-che-respira:
     title: 'La terra che respira: i Campi Flegrei'
     url: /dossier/campi-flegrei-la-terra-che-respira/
@@ -14616,7 +15124,7 @@ pagine:
       - esercitazione
       - evacuazione
       - procedure
-      score: 3.6
+      score: 4.0
       titolo: Esercitazione TWIST 2013 - Evacuazione di una persona con disabilità motoria - Procedure SAF
       url: https://youtu.be/Ia_Uf9i6BTk
     - anchored:
@@ -14628,7 +15136,7 @@ pagine:
       - comunale
       - esercitazione
       - evacuazione
-      score: 2.8
+      score: 3.2
       titolo: Esercitazione TWIST 2013 - Evacuazione di un disabile uditivo dagli uffici comunali
       url: https://youtu.be/jy4kGt-eFWg
     - anchored:
@@ -14749,6 +15257,30 @@ pagine:
     url: /formazione/cosa-fare-in-caso-di/
     video:
     - anchored:
+      - evacuazione
+      canale: rai-news
+      id: Qobk6sTXalY
+      is_lis: false
+      overlap:
+      - evacuazione
+      - fiamme
+      - incendio
+      - vicino
+      score: 3.6
+      titolo: 'Grecia, Creta in fiamme: maxi incendio vicino a hotel, evacuazioni di massa'
+      url: https://youtu.be/Qobk6sTXalY
+    - anchored:
+      - evacuazione
+      canale: abili-a-proteggere
+      id: Ia_Uf9i6BTk
+      is_lis: false
+      overlap:
+      - disabilità
+      - evacuazione
+      score: 3.0
+      titolo: Esercitazione TWIST 2013 - Evacuazione di una persona con disabilità motoria - Procedure SAF
+      url: https://youtu.be/Ia_Uf9i6BTk
+    - anchored:
       - neve
       canale: cnsas
       id: CyIq3dZGscc
@@ -14762,44 +15294,25 @@ pagine:
     - anchored:
       - evacuazione
       canale: abili-a-proteggere
-      id: Ia_Uf9i6BTk
+      id: jy4kGt-eFWg
       is_lis: false
       overlap:
-      - disabilità
+      - comunale
       - evacuazione
       score: 2.2
-      titolo: Esercitazione TWIST 2013 - Evacuazione di una persona con disabilità motoria - Procedure SAF
-      url: https://youtu.be/Ia_Uf9i6BTk
+      titolo: Esercitazione TWIST 2013 - Evacuazione di un disabile uditivo dagli uffici comunali
+      url: https://youtu.be/jy4kGt-eFWg
     - anchored:
-      - neve
-      canale: cnsas
-      id: _eRFm4JSkYs
+      - evacuazione
+      canale: geopop
+      id: HjhnA7sC1OU
       is_lis: false
       overlap:
-      - neve
-      score: 2.0
-      titolo: 'Sicuri in Montagna - Racchette da neve: istruzioni per l''uso'
-      url: https://youtu.be/_eRFm4JSkYs
-    - anchored:
-      - temporali
-      canale: io-non-rischio
-      id: kT-m1l4haIQ
-      is_lis: false
-      overlap:
-      - temporali
-      score: 2.0
-      titolo: Chi ha paura dei temporali?
-      url: https://youtu.be/kT-m1l4haIQ
-    - anchored:
-      - blackout
-      canale: rai-news
-      id: aG-JNELt430
-      is_lis: false
-      overlap:
-      - blackout
-      score: 2.0
-      titolo: 'Blackout a Mosca: la città senza internet'
-      url: https://youtu.be/aG-JNELt430
+      - evacuazione
+      - piano
+      score: 2.2
+      titolo: PIANO DI EVACUAZIONE DEI CAMPI FLEGREI E VESUVIO - Intervista a chi li progetta
+      url: https://youtu.be/HjhnA7sC1OU
   formazione/easy-to-read-scuola:
     title: Easy-to-Read per le scuole
     url: /formazione/easy-to-read-scuola/
@@ -14823,7 +15336,7 @@ pagine:
       overlap:
       - disabilità
       - evacuazione
-      score: 2.6
+      score: 3.0
       titolo: Esercitazione TWIST 2013 - Evacuazione di una persona con disabilità motoria - Procedure SAF
       url: https://youtu.be/Ia_Uf9i6BTk
     - anchored:
@@ -14872,7 +15385,7 @@ pagine:
       - disabilità
       - esercitazione
       - evacuazione
-      score: 3.2
+      score: 4.0
       titolo: Esercitazione TWIST 2013 - Evacuazione di una persona con disabilità motoria - Procedure SAF
       url: https://youtu.be/Ia_Uf9i6BTk
     - anchored:
@@ -14884,9 +15397,42 @@ pagine:
       - comunale
       - esercitazione
       - evacuazione
-      score: 2.4
+      score: 3.2
       titolo: Esercitazione TWIST 2013 - Evacuazione di un disabile uditivo dagli uffici comunali
       url: https://youtu.be/jy4kGt-eFWg
+    - anchored:
+      - evacuazione
+      canale: geopop
+      id: xwXlvUH1sa0
+      is_lis: false
+      overlap:
+      - evacuazione
+      - facciamo
+      - piano
+      score: 3.2
+      titolo: Vesuvio - piano d'evacuazione pronto? Non è quello che dice la protezione civile. Facciamo chiarezza
+      url: https://youtu.be/xwXlvUH1sa0
+    - anchored:
+      - evacuazione
+      canale: geopop
+      id: HjhnA7sC1OU
+      is_lis: false
+      overlap:
+      - evacuazione
+      - piano
+      score: 2.2
+      titolo: PIANO DI EVACUAZIONE DEI CAMPI FLEGREI E VESUVIO - Intervista a chi li progetta
+      url: https://youtu.be/HjhnA7sC1OU
+    - anchored:
+      - evacuazione
+      canale: rai-news
+      id: Qobk6sTXalY
+      is_lis: false
+      overlap:
+      - evacuazione
+      score: 2.0
+      titolo: 'Grecia, Creta in fiamme: maxi incendio vicino a hotel, evacuazioni di massa'
+      url: https://youtu.be/Qobk6sTXalY
   formazione/kit-calamita:
     title: Kit Calamità — schede stampabili per emergenza
     url: /formazione/kit-calamita/
@@ -14899,7 +15445,7 @@ pagine:
       overlap:
       - disabilità
       - evacuazione
-      score: 2.6
+      score: 3.0
       titolo: Esercitazione TWIST 2013 - Evacuazione di una persona con disabilità motoria - Procedure SAF
       url: https://youtu.be/Ia_Uf9i6BTk
     - anchored:
@@ -14942,6 +15488,114 @@ pagine:
       score: 2.0
       titolo: Disabilità e campi scuola "Anch'io sono la protezione civile"
       url: https://youtu.be/e_bwJY-3fh8
+  formazione/kit-calamita-animali:
+    title: Kit Calamità per animali domestici in evacuazione
+    url: /formazione/kit-calamita-animali/
+    video:
+    - anchored:
+      - evacuazione
+      canale: abili-a-proteggere
+      id: Ia_Uf9i6BTk
+      is_lis: false
+      overlap:
+      - evacuazione
+      score: 6.0
+      titolo: Esercitazione TWIST 2013 - Evacuazione di una persona con disabilità motoria - Procedure SAF
+      url: https://youtu.be/Ia_Uf9i6BTk
+    - anchored:
+      - evacuazione
+      canale: abili-a-proteggere
+      id: jy4kGt-eFWg
+      is_lis: false
+      overlap:
+      - evacuazione
+      score: 6.0
+      titolo: Esercitazione TWIST 2013 - Evacuazione di un disabile uditivo dagli uffici comunali
+      url: https://youtu.be/jy4kGt-eFWg
+    - anchored:
+      - evacuazione
+      canale: geopop
+      id: HjhnA7sC1OU
+      is_lis: false
+      overlap:
+      - evacuazione
+      score: 6.0
+      titolo: PIANO DI EVACUAZIONE DEI CAMPI FLEGREI E VESUVIO - Intervista a chi li progetta
+      url: https://youtu.be/HjhnA7sC1OU
+    - anchored:
+      - evacuazione
+      canale: geopop
+      id: xwXlvUH1sa0
+      is_lis: false
+      overlap:
+      - evacuazione
+      score: 6.0
+      titolo: Vesuvio - piano d'evacuazione pronto? Non è quello che dice la protezione civile. Facciamo chiarezza
+      url: https://youtu.be/xwXlvUH1sa0
+    - anchored:
+      - evacuazione
+      canale: rai-news
+      id: Qobk6sTXalY
+      is_lis: false
+      overlap:
+      - evacuazione
+      score: 6.0
+      titolo: 'Grecia, Creta in fiamme: maxi incendio vicino a hotel, evacuazioni di massa'
+      url: https://youtu.be/Qobk6sTXalY
+  formazione/kit-calamita-animali-domestici:
+    title: Kit Calamità per animali domestici
+    url: /formazione/kit-calamita-animali-domestici/
+    video:
+    - anchored:
+      - evacuazione
+      canale: abili-a-proteggere
+      id: Ia_Uf9i6BTk
+      is_lis: false
+      overlap:
+      - evacuazione
+      score: 2.0
+      titolo: Esercitazione TWIST 2013 - Evacuazione di una persona con disabilità motoria - Procedure SAF
+      url: https://youtu.be/Ia_Uf9i6BTk
+    - anchored:
+      - evacuazione
+      canale: abili-a-proteggere
+      id: jy4kGt-eFWg
+      is_lis: false
+      overlap:
+      - evacuazione
+      score: 2.0
+      titolo: Esercitazione TWIST 2013 - Evacuazione di un disabile uditivo dagli uffici comunali
+      url: https://youtu.be/jy4kGt-eFWg
+    - anchored:
+      - evacuazione
+      canale: geopop
+      id: HjhnA7sC1OU
+      is_lis: false
+      overlap:
+      - evacuazione
+      score: 2.0
+      titolo: PIANO DI EVACUAZIONE DEI CAMPI FLEGREI E VESUVIO - Intervista a chi li progetta
+      url: https://youtu.be/HjhnA7sC1OU
+    - anchored:
+      - evacuazione
+      canale: geopop
+      id: xwXlvUH1sa0
+      is_lis: false
+      overlap:
+      - evacuazione
+      score: 2.0
+      titolo: Vesuvio - piano d'evacuazione pronto? Non è quello che dice la protezione civile. Facciamo chiarezza
+      url: https://youtu.be/xwXlvUH1sa0
+    - anchored:
+      - evacuazione
+      canale: rai-news
+      id: Qobk6sTXalY
+      is_lis: false
+      overlap:
+      - evacuazione
+      score: 2.0
+      titolo: 'Grecia, Creta in fiamme: maxi incendio vicino a hotel, evacuazioni di massa'
+      url: https://youtu.be/Qobk6sTXalY
   formazione/kit-calamita-bambini:
     title: Kit Calamità per Bambini — schede stampabili
     url: /formazione/kit-calamita-bambini/
@@ -14982,7 +15636,7 @@ pagine:
       - evacuazione
       - motoria
       - procedure
-      score: 9.2
+      score: 10.0
       titolo: Esercitazione TWIST 2013 - Evacuazione di una persona con disabilità motoria - Procedure SAF
       url: https://youtu.be/Ia_Uf9i6BTk
     - anchored:
@@ -15027,6 +15681,60 @@ pagine:
       score: 6.0
       titolo: Giornata internazionale delle persone con disabilità
       url: https://youtu.be/b5W1-Cj7eu0
+  formazione/kit-calamita-gravidanza:
+    title: Kit Calamità per gravidanza e neomamme
+    url: /formazione/kit-calamita-gravidanza/
+    video:
+    - anchored:
+      - evacuazione
+      canale: abili-a-proteggere
+      id: Ia_Uf9i6BTk
+      is_lis: false
+      overlap:
+      - evacuazione
+      score: 2.0
+      titolo: Esercitazione TWIST 2013 - Evacuazione di una persona con disabilità motoria - Procedure SAF
+      url: https://youtu.be/Ia_Uf9i6BTk
+    - anchored:
+      - evacuazione
+      canale: abili-a-proteggere
+      id: jy4kGt-eFWg
+      is_lis: false
+      overlap:
+      - evacuazione
+      score: 2.0
+      titolo: Esercitazione TWIST 2013 - Evacuazione di un disabile uditivo dagli uffici comunali
+      url: https://youtu.be/jy4kGt-eFWg
+    - anchored:
+      - evacuazione
+      canale: geopop
+      id: HjhnA7sC1OU
+      is_lis: false
+      overlap:
+      - evacuazione
+      score: 2.0
+      titolo: PIANO DI EVACUAZIONE DEI CAMPI FLEGREI E VESUVIO - Intervista a chi li progetta
+      url: https://youtu.be/HjhnA7sC1OU
+    - anchored:
+      - evacuazione
+      canale: geopop
+      id: xwXlvUH1sa0
+      is_lis: false
+      overlap:
+      - evacuazione
+      score: 2.0
+      titolo: Vesuvio - piano d'evacuazione pronto? Non è quello che dice la protezione civile. Facciamo chiarezza
+      url: https://youtu.be/xwXlvUH1sa0
+    - anchored:
+      - evacuazione
+      canale: rai-news
+      id: Qobk6sTXalY
+      is_lis: false
+      overlap:
+      - evacuazione
+      score: 2.0
+      titolo: 'Grecia, Creta in fiamme: maxi incendio vicino a hotel, evacuazioni di massa'
+      url: https://youtu.be/Qobk6sTXalY
   formazione/kit-fragilita-vulnerabilita:
     title: Kit per persone fragili e bisogni specifici
     url: /formazione/kit-fragilita-vulnerabilita/
@@ -15041,7 +15749,7 @@ pagine:
       - evacuazione
       - motoria
       - procedure
-      score: 4.6
+      score: 5.0
       titolo: Esercitazione TWIST 2013 - Evacuazione di una persona con disabilità motoria - Procedure SAF
       url: https://youtu.be/Ia_Uf9i6BTk
     - anchored:
@@ -15256,7 +15964,7 @@ pagine:
       - evacuazione
       - motoria
       - procedure
-      score: 10.2
+      score: 11.0
       titolo: Esercitazione TWIST 2013 - Evacuazione di una persona con disabilità motoria - Procedure SAF
       url: https://youtu.be/Ia_Uf9i6BTk
     - anchored:
@@ -15267,9 +15975,43 @@ pagine:
       overlap:
       - esercitazione
       - evacuazione
-      score: 2.2
+      score: 3.0
       titolo: Esercitazione TWIST 2013 - Evacuazione di un disabile uditivo dagli uffici comunali
       url: https://youtu.be/jy4kGt-eFWg
+    - anchored:
+      - evacuazione
+      canale: geopop
+      id: HjhnA7sC1OU
+      is_lis: false
+      overlap:
+      - evacuazione
+      - piano
+      score: 2.4
+      titolo: PIANO DI EVACUAZIONE DEI CAMPI FLEGREI E VESUVIO - Intervista a chi li progetta
+      url: https://youtu.be/HjhnA7sC1OU
+    - anchored:
+      - evacuazione
+      canale: geopop
+      id: xwXlvUH1sa0
+      is_lis: false
+      overlap:
+      - evacuazione
+      - piano
+      score: 2.4
+      titolo: Vesuvio - piano d'evacuazione pronto? Non è quello che dice la protezione civile. Facciamo chiarezza
+      url: https://youtu.be/xwXlvUH1sa0
+    - anchored:
+      - evacuazione
+      canale: rai-news
+      id: Qobk6sTXalY
+      is_lis: false
+      overlap:
+      - evacuazione
+      - incendio
+      - vicino
+      score: 2.4
+      titolo: 'Grecia, Creta in fiamme: maxi incendio vicino a hotel, evacuazioni di massa'
+      url: https://youtu.be/Qobk6sTXalY
   formazione/scatola-delle-esercitazioni:
     title: Scatola delle esercitazioni per la classe
     url: /formazione/scatola-delle-esercitazioni/
@@ -15282,7 +16024,7 @@ pagine:
       overlap:
       - esercitazione
       - evacuazione
-      score: 6.6
+      score: 7.0
       titolo: Esercitazione TWIST 2013 - Evacuazione di una persona con disabilità motoria - Procedure SAF
       url: https://youtu.be/Ia_Uf9i6BTk
     - anchored:
@@ -15293,7 +16035,7 @@ pagine:
       overlap:
       - esercitazione
       - evacuazione
-      score: 6.6
+      score: 7.0
       titolo: Esercitazione TWIST 2013 - Evacuazione di un disabile uditivo dagli uffici comunali
       url: https://youtu.be/jy4kGt-eFWg
     - anchored:
@@ -15340,9 +16082,51 @@ pagine:
       - evacuazione
       - piano
       - pronto
-      score: 3.4
+      score: 4.2
       titolo: Vesuvio - piano d'evacuazione pronto? Non è quello che dice la protezione civile. Facciamo chiarezza
       url: https://youtu.be/xwXlvUH1sa0
+    - anchored:
+      - evacuazione
+      canale: abili-a-proteggere
+      id: jy4kGt-eFWg
+      is_lis: false
+      overlap:
+      - comunale
+      - evacuazione
+      score: 2.2
+      titolo: Esercitazione TWIST 2013 - Evacuazione di un disabile uditivo dagli uffici comunali
+      url: https://youtu.be/jy4kGt-eFWg
+    - anchored:
+      - evacuazione
+      canale: geopop
+      id: HjhnA7sC1OU
+      is_lis: false
+      overlap:
+      - evacuazione
+      - piano
+      score: 2.2
+      titolo: PIANO DI EVACUAZIONE DEI CAMPI FLEGREI E VESUVIO - Intervista a chi li progetta
+      url: https://youtu.be/HjhnA7sC1OU
+    - anchored:
+      - evacuazione
+      canale: abili-a-proteggere
+      id: Ia_Uf9i6BTk
+      is_lis: false
+      overlap:
+      - evacuazione
+      score: 2.0
+      titolo: Esercitazione TWIST 2013 - Evacuazione di una persona con disabilità motoria - Procedure SAF
+      url: https://youtu.be/Ia_Uf9i6BTk
+    - anchored:
+      - evacuazione
+      canale: rai-news
+      id: Qobk6sTXalY
+      is_lis: false
+      overlap:
+      - evacuazione
+      score: 2.0
+      titolo: 'Grecia, Creta in fiamme: maxi incendio vicino a hotel, evacuazioni di massa'
+      url: https://youtu.be/Qobk6sTXalY
   glossario:
     title: Glossario di protezione civile
     url: /glossario/
@@ -16281,6 +17065,63 @@ pagine:
       score: 2.0
       titolo: 'Blackout a Mosca: la città senza internet'
       url: https://youtu.be/aG-JNELt430
+  rischi-prevenzione/kit-emergenza:
+    title: 'Kit di emergenza: casa, evacuazione e auto'
+    url: /rischi-prevenzione/kit-emergenza/
+    video:
+    - anchored:
+      - evacuazione
+      canale: geopop
+      id: xwXlvUH1sa0
+      is_lis: false
+      overlap:
+      - evacuazione
+      - pronto
+      score: 7.0
+      titolo: Vesuvio - piano d'evacuazione pronto? Non è quello che dice la protezione civile. Facciamo chiarezza
+      url: https://youtu.be/xwXlvUH1sa0
+    - anchored:
+      - evacuazione
+      canale: rai-news
+      id: Qobk6sTXalY
+      is_lis: false
+      overlap:
+      - evacuazione
+      - incendio
+      - vicino
+      score: 6.4
+      titolo: 'Grecia, Creta in fiamme: maxi incendio vicino a hotel, evacuazioni di massa'
+      url: https://youtu.be/Qobk6sTXalY
+    - anchored:
+      - evacuazione
+      canale: abili-a-proteggere
+      id: Ia_Uf9i6BTk
+      is_lis: false
+      overlap:
+      - evacuazione
+      score: 6.0
+      titolo: Esercitazione TWIST 2013 - Evacuazione di una persona con disabilità motoria - Procedure SAF
+      url: https://youtu.be/Ia_Uf9i6BTk
+    - anchored:
+      - evacuazione
+      canale: abili-a-proteggere
+      id: jy4kGt-eFWg
+      is_lis: false
+      overlap:
+      - evacuazione
+      score: 6.0
+      titolo: Esercitazione TWIST 2013 - Evacuazione di un disabile uditivo dagli uffici comunali
+      url: https://youtu.be/jy4kGt-eFWg
+    - anchored:
+      - evacuazione
+      canale: geopop
+      id: HjhnA7sC1OU
+      is_lis: false
+      overlap:
+      - evacuazione
+      score: 6.0
+      titolo: PIANO DI EVACUAZIONE DEI CAMPI FLEGREI E VESUVIO - Intervista a chi li progetta
+      url: https://youtu.be/HjhnA7sC1OU
   rischi-prevenzione/maremoto:
     title: 'Maremoto: Cosa Fare al Mare'
     url: /rischi-prevenzione/maremoto/
@@ -16357,7 +17198,7 @@ pagine:
       - disabilità
       - evacuazione
       - motoria
-      score: 3.6
+      score: 4.0
       titolo: Esercitazione TWIST 2013 - Evacuazione di una persona con disabilità motoria - Procedure SAF
       url: https://youtu.be/Ia_Uf9i6BTk
     - anchored:
@@ -17427,7 +18268,7 @@ pagine:
       overlap:
       - disabilità
       - evacuazione
-      score: 2.6
+      score: 3.0
       titolo: Esercitazione TWIST 2013 - Evacuazione di una persona con disabilità motoria - Procedure SAF
       url: https://youtu.be/Ia_Uf9i6BTk
     - anchored:
