@@ -15,7 +15,8 @@ misure, tipologie, fasce orarie e automezzi (vedi la sezione GRAFICI sotto).
 
 Uso:  python3 scripts/genera-open-data-interventi.py [percorso.xlsx]
 
-Senza argomento prende automaticamente l'export PIÙ RECENTE in ~/Scrivania
+Senza argomento prende automaticamente l'export PIÙ RECENTE fra ~/Scaricati, ~/Scrivania e l'archivio
+~/Documenti/Archivio-desktop/Protezione Civile Genzano
 (file `gcpc-genzano-di-roma_global_reports_*.xlsx`): il nome cambia a ogni
 esportazione, quindi basta scaricare il nuovo file e rilanciare lo script.
 
@@ -41,7 +42,11 @@ try:
 except ImportError:
     sys.exit("Serve openpyxl:  pip install --break-system-packages openpyxl")
 
-GLOB = os.path.expanduser("~/Scrivania/gcpc-genzano-di-roma_global_reports_*.xlsx")
+# Dove si cerca l'export (30/11/2026: il desktop è stato riordinato e gli export vecchi stanno nell'archivio).
+NOME_EXPORT = "gcpc-genzano-di-roma_global_reports_*.xlsx"
+CARTELLE_EXPORT = ("~/Scaricati", "~/Downloads", "~/Scrivania",
+                   "~/Documenti/Archivio-desktop/Protezione Civile Genzano")
+GLOB = [os.path.join(os.path.expanduser(c), NOME_EXPORT) for c in CARTELLE_EXPORT]
 OUT = "static/open-data"
 
 # Etichette con refuso nel menu del gestionale: si pubblica la forma corretta
@@ -89,7 +94,7 @@ def indice_colonne(hdr):
 
 def trova_export():
     """Ritorna l'export più recente che corrisponde al pattern, o None."""
-    cand = glob.glob(GLOB)
+    cand = [f for g in GLOB for f in glob.glob(g)]
     return max(cand, key=os.path.getmtime) if cand else None
 
 MESI = {"gennaio": 1, "febbraio": 2, "marzo": 3, "aprile": 4, "maggio": 5,
@@ -452,7 +457,7 @@ def main():
     src = sys.argv[1] if len(sys.argv) > 1 else trova_export()
     if not src or not os.path.exists(src):
         sys.exit("Export non trovato. Passa il percorso del .xlsx come argomento, "
-                 "oppure mettilo in ~/Scrivania col nome gcpc-...global_reports_*.xlsx")
+                 "oppure mettilo in ~/Scaricati col nome gcpc-...global_reports_*.xlsx")
     print(f"Export: {os.path.basename(src)}")
     os.makedirs(OUT, exist_ok=True)
     wb = openpyxl.load_workbook(src, read_only=True, data_only=True)
