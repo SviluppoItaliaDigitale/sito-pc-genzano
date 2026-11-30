@@ -1,5 +1,5 @@
 {
- "aggiornato_il": "23/11/2026 18:40",
+ "aggiornato_il": "30/11/2026 19:43",
  "fonti": {
   "lg-design": {
    "repo": "https://github.com/italia/lg-design-servizi-web",
@@ -10,8 +10,8 @@
   "designers": {
    "repo": "https://github.com/italia/designers.italia.it",
    "ramo": "main",
-   "commit": "03d02aacf9948a35edccc3c905266cad16e9818d",
-   "data": "2026-11-23T16:21:45+01:00"
+   "commit": "ef30ce042af584d7a061083ced03ad2c02f5d580",
+   "data": "2026-11-28T17:29:27+01:00"
   },
   "parole-pa": {
    "repo": "https://github.com/italia/writing-toolkit",
