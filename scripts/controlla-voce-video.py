@@ -90,8 +90,8 @@ def confronta_fonemi(testo, sentiti):
             w = parole[chi[i1 - 1]] if i1 > 0 else parole[0]
         else:
             w = parole[chi[i1]]
-        if op == "delete" and i2 - i1 == 1:
-            continue  # un suono perso è quasi sempre una fusione fra parole
+        if op == "delete" and i2 - i1 == 1 and (i1 == 0 or i2 >= len(chi) or chi[i1 - 1] != chi[i1] or chi[i2] != chi[i1]):
+            continue  # un suono perso al confine fra due parole è quasi sempre una fusione; dentro la parola no («radiomatori»)
         problemi.append(f"{w}: {''.join(exp[i1:i2]) or '∅'}→{''.join(sentiti[j1:j2]) or '∅'}")
     return sm.ratio(), problemi
 
