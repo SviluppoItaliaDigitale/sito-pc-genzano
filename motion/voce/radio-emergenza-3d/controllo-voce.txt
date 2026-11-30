@@ -1,0 +1,31 @@
+# Esito di scripts/controlla-voce-video.py sul file pubblicato (30/11/2026 19:28)
+
+sha256 b5f993a753d374c5a95ffc561f92c50a3a98207eb75362f52a692f5b813bbd9a 2026-11-30-radio-emergenza-video-3d.mp4
+sha256 6a81504df359888fa6fe479371af95c2d257116435aab656e92359394a238538 2026-11-30-radio-emergenza-video-3d-16x9.mp4
+
+== 2026-11-30-radio-emergenza-video-3d.mp4
+OK    0.45 parole 1.00 fonemi 1.00 | Se i telefoni non funzionano, come si resta in contatto in un'emergenza?
+OK    5.93 parole 1.00 fonemi 0.99 | Dopo un evento grave, troppe chiamate o linee interrotte possono bloccare la rete.
+DA RIASCOLTARE  12.15 parole 1.00 fonemi 0.98 | Per questo la protezione civile ha anche sistemi radio e satellitari.
+      fonemi: e: E→I
+DA RIASCOLTARE  17.17 parole 0.86 fonemi 0.99 | Poi ci sono i radioamatori, con patente e nominativo del Ministero.
+      sentito: Poi, ci sono i radioamatori, compatente e nominativo del ministero.
+      differenze: [(['con', 'patente'], ['compatente'])]
+DA RIASCOLTARE  22.30 parole 1.00 fonemi 0.97 | Con la Rete Zamberletti collegano via radio le Prefetture: a maggio 2026, la 500ª prova.
+      fonemi: Con: ∅→O; Prefetture: ∅→k; duemilaventisei: E→O
+OK   30.20 parole 1.00 fonemi 1.00 | E tu? Nel kit tieni una radio a pile o a manovella, per le notizie.
+DA RIASCOLTARE  37.35 parole 1.00 fonemi 0.97 | Usa il telefono solo se serve: le linee libere aiutano i soccorsi.
+      fonemi: il: I→E
+DA RIASCOLTARE  43.02 parole 0.67 fonemi 0.95 | Con i familiari, meglio un SMS breve.
+      sentito: Con i familiari meglio un S, M, S, breve.
+      differenze: [(['esse', 'emme', 'esse'], ['s', 'm', 's'])]
+      fonemi: meglio: ʎ→l
+DA RIASCOLTARE  48.34 parole 0.89 fonemi 0.95 | Chiama il 112 solo per le emergenze.
+      sentito: Chiamala l '1 -1 -2 solo per le emergenze
+      differenze: [(['chiama'], ['chiamala'])]
+      fonemi: l: EU→∅
+DA RIASCOLTARE  53.17 parole 0.85 fonemi 0.97 | Senza patente e nominativo, non trasmettere sulle frequenze dei radioamatori o dei soccorsi.
+      sentito: Senza patente nominativo, non trasmettere sulle frequenze dei radio amatori o dei soccorsi.
+      differenze: [(['e'], []), (['radioamatori'], ['radio', 'amatori'])]
+      fonemi: trasmettere: E→I; soccorsi: O→U
+OK   60.03 parole 1.00 fonemi 1.00 | Quando i telefoni non bastano: radio nel kit, messaggi brevi. In emergenza, 112.

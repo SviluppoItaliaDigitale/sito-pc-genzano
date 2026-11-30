@@ -1,0 +1,27 @@
+# Esito di scripts/controlla-voce-video.py sul file pubblicato (30/11/2026 19:24)
+
+sha256 988cc288865e0c7c55ea45ff6c433003ebba255139b4636e149a791215658839 2026-11-27-idee-sbagliate-emergenze-video-3d.mp4
+sha256 b0bba5b0a778163e6c72591ffe54638db5ffe48c0d53fad41cbc75fd98beb621 2026-11-27-idee-sbagliate-emergenze-video-3d-16x9.mp4
+
+== 2026-11-27-idee-sbagliate-emergenze-video-3d.mp4
+DA RIASCOLTARE   0.45 parole 1.00 fonemi 0.97 | Cinque idee sbagliate sulle emergenze, e che cosa fare invece.
+      fonemi: Cinque: E→O; invece: ∅→b
+OK    6.16 parole 1.00 fonemi 1.00 | «Tanto qui il terremoto non arriva.»
+DA RIASCOLTARE   9.94 parole 0.91 fonemi 0.94 | Genzano è in zona sismica 2: qui forti terremoti sono possibili.
+      sentito: Gensano è in zona sismica 2, qui forti terremoti sono possibili.
+      differenze: [(['genzano'], ['gensano'])]
+      fonemi: Genzano: ʦ→S; zona: ʣ→S; terremoti: O→a
+OK   15.32 parole 1.00 fonemi 1.00 | «Alla prima scossa corro fuori.»
+OK   18.46 parole 1.00 fonemi 1.00 | Riparati sotto un tavolo resistente o vicino a un muro portante, finché la scossa finisce.
+OK   25.29 parole 1.00 fonemi 0.96 | «Per fare prima, prendo l'ascensore.»
+OK   28.86 parole 1.00 fonemi 0.99 | Usa le scale, con attenzione: l'ascensore si può bloccare.
+DA RIASCOLTARE  34.06 parole 1.00 fonemi 0.97 | «Sono pochi centimetri d'acqua: il sottopasso lo passo.»
+      fonemi: d: ̪I→∅
+DA RIASCOLTARE  38.68 parole 1.00 fonemi 0.99 | Evita il sottopasso: pochi centimetri d'acqua possono spegnere il motore o farti perdere il controllo.
+      fonemi: d: ̪I→∅
+OK   46.09 parole 1.00 fonemi 0.97 | «L'acqua sale: scendo a salvare la macchina.»
+DA RIASCOLTARE  50.09 parole 0.93 fonemi 1.00 | Non scendere in cantina o nei seminterrati: rischi la vita. Sali ai piani alti.
+      sentito: Non scendere in cantina o nei sementerrati, rischi la vita, sali ai piani alti
+      differenze: [(['seminterrati'], ['sementerrati'])]
+DA RIASCOLTARE  58.21 parole 1.00 fonemi 0.99 | Ripassa le 5 risposte su protezionecivilegenzano.it. In emergenza chiama il numero 112.
+      fonemi: Genzano: ʦ→S
