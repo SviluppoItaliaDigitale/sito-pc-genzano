@@ -102,6 +102,15 @@ Le grafiche già aggiornate seguono questo schema: cover articoli, slide social,
 
 ---
 
+## Voce dei video: revisione della pronuncia obbligatoria, prima di tutto
+
+🔴 **Decisione di Alessandro del 30/11/2026**, dopo cinque video 3D usciti con pronunce sbagliate e rifatti due volte: *«Non deve mai più accadere questo lavoro extra! L'audio e le pronunce devono essere perfette e riviste dall'agente che abbiamo assunto!»*.
+
+1. **Prima della sintesi**: il testo della voce passa dall'agente `controllo-pronuncia` (DiPI parola per parola, grafie accentate, sigle e numeri in lettere). Il testo non ha punti: la voce Damien legge il punto «punto», anche a metà frase; le frasi con più periodi si generano a pezzi separati.
+2. **Dopo il montaggio**: `scripts/controlla-voce-video.py FILE.mp4 --testi motion/voce/NOME/testi.txt` (parole e fonemi) sul file finito; ogni frase segnalata si riascolta o si rifà. Il riconoscitore delle parole da solo non basta: corregge da sé e scrive «pile» quando la voce dice «paile».
+3. **Revisione finale dell'agente** sull'esito del punto 2, scritta in `motion/voce/NOME/verifica-voce.md` con la riga «APPROVATO PRONUNCIA» e l'impronta `sha256` di ogni file pubblicato. `scripts/check-verifica-voce.py` in `validate-pr.yml` blocca la PR se manca o se l'audio è cambiato dopo l'approvazione.
+4. **Ascolto di Alessandro** prima di programmare i social (`comunicazione-social.md`): il video si manda in chat e i post si programmano solo dopo il suo via libera.
+
 ## Video del Gruppo — sempre per uso non commerciale
 
 🟢 **Decisione dell'utente del 24/10/2026**: *«Tutti i nostri video sono per uso non commerciale!»*. Ogni video del Gruppo (motion graphic, video in 3D, montaggi, Reel, video degli articoli, puntate e podcast video) serve a informare e formare i cittadini: niente pubblicità, sponsor, vendite o monetizzazione dei canali, su nessuna piattaforma.

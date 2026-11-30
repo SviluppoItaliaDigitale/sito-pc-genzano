@@ -23,6 +23,13 @@ jobs:
         with:
           fetch-depth: 0
 
+      - name: "🗣️ Video con voce: revisione della pronuncia presente e legata al file"
+        # 30/11/2026: cinque video 3D usciti con pronunce sbagliate senza la revisione
+        # dell'agente controllo-pronuncia. Ogni video con voce cambiato nella PR deve avere
+        # motion/voce/<nome>/verifica-voce.md con «APPROVATO PRONUNCIA» e l'impronta sha256
+        # di quel file esatto.
+        run: python3 scripts/check-verifica-voce.py --da-git "origin/${{ github.base_ref }}"
+
       - name: "⚙️ Setup Hugo"
         uses: peaceiris/actions-hugo@2752ce1d29631191ea3f27c23495fa06139a5b78 # v3.2.1
         with:
