@@ -1,0 +1,30 @@
+# Esito di scripts/controlla-voce-video.py sul file pubblicato (30/11/2026 19:26)
+
+sha256 307b793a42ed892183347dc5add70c472f4813fabe4716ce20191de73ad2ab64 2026-11-29-coc-chi-coordina-video-3d.mp4
+sha256 943870565333b901bdfc78f9805103c76529c2967e6de124fd58a3cfa169f3ba 2026-11-29-coc-chi-coordina-video-3d-16x9.mp4
+
+== 2026-11-29-coc-chi-coordina-video-3d.mp4
+DA RIASCOLTARE   0.45 parole 1.00 fonemi 0.93 | In un'emergenza a Genzano, chi coordina?
+      fonemi: emergenza: E→a; Genzano: ʦ→S
+DA RIASCOLTARE   4.35 parole 1.00 fonemi 0.98 | Per legge, il Sindaco è l'autorità di protezione civile del Comune.
+      fonemi: protezione: ∅→k
+OK    9.55 parole 1.00 fonemi 1.00 | Il Piano comunale di protezione civile dice chi fa cosa.
+OK   13.94 parole 1.00 fonemi 1.00 | Quando serve, il Sindaco attiva con un'ordinanza il Centro Operativo Comunale: il COC.
+DA RIASCOLTARE  21.80 parole 1.00 fonemi 0.94 | Il COC segue la situazione e organizza soccorsi e assistenza.
+      fonemi: segue: G→b; situazione: ∅→hE; soccorsi: O→U
+DA RIASCOLTARE  27.91 parole 1.00 fonemi 0.94 | È diviso in funzioni di supporto, dalla sanità al volontariato.
+      fonemi: funzioni: ʦ→θ; volontariato: O→U; volontariato: t→N
+DA RIASCOLTARE  32.70 parole 0.92 fonemi 1.00 | Il Gruppo comunale di volontari lavora in questo sistema, coordinato dal Comune.
+      sentito: Il gruppo comunale di volontari lavora in questo sistema, coordinato dal Comunen.
+      differenze: [(['comune'], ['comunen'])]
+OK   38.41 parole 1.00 fonemi 1.00 | Assiste la popolazione e tiene i collegamenti radio.
+OK   42.68 parole 1.00 fonemi 0.99 | I volontari non regolano il traffico: lo fanno le forze di polizia.
+DA RIASCOLTARE  48.77 parole 1.00 fonemi 0.99 | E non si chiamano direttamente: li attiva il Comune.
+      fonemi: direttamente: ∅→k
+DA RIASCOLTARE  53.55 parole 1.00 fonemi 0.96 | Tu segui solo i canali ufficiali del Comune e le sue indicazioni.
+      fonemi: canali: ∅→O; sue: E→a
+DA RIASCOLTARE  58.54 parole 0.90 fonemi 0.96 | Conosci la tua area di attesa: a Genzano sono 10.
+      sentito: Conosci la tua area di attesa. A Gensano sono dieci.
+      differenze: [(['genzano'], ['gensano'])]
+      fonemi: attesa: ∅→d; Genzano: ʦ→S
+OK   63.79 parole 1.00 fonemi 0.96 | Coordina il Comune. Tu, in pericolo, chiama il 112.

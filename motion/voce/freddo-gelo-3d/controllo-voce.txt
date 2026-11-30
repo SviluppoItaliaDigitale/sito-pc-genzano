@@ -1,0 +1,28 @@
+# Esito di scripts/controlla-voce-video.py sul file pubblicato (30/11/2026 19:27)
+
+sha256 e5b0433f07ba6e9a6518493abb3e088cb2a29063793df29e41cf2ad4270c0468 2026-11-30-freddo-gelo-video-3d.mp4
+sha256 fc59cd8d251fda1e595c41c56d959708114f8a8d6d84ec66498b1f125cad6de0 2026-11-30-freddo-gelo-video-3d-16x9.mp4
+
+== 2026-11-30-freddo-gelo-video-3d.mp4
+OK    0.45 parole 1.00 fonemi 0.99 | Notte sotto zero ai Castelli: chi e che cosa proteggere.
+DA RIASCOLTARE   5.54 parole 1.00 fonemi 0.96 | All'alba e la sera strade e marciapiedi possono ghiacciare.
+      fonemi: e: E→I; ghiacciare: ∅→t
+DA RIASCOLTARE  10.33 parole 1.00 fonemi 0.97 | Esci nelle ore meno fredde, con scarpe antiscivolo, e cammina con cautela.
+      fonemi: Èsci: ∅→S; scarpe: E→I
+OK   16.51 parole 1.00 fonemi 1.00 | Se devi guidare sul ghiaccio: piano, marce basse e nessuna manovra brusca.
+DA RIASCOLTARE  23.30 parole 0.93 fonemi 0.99 | Se il contatore e i tubi esterni gelano, puoi restare senz'acqua o avere perdite.
+      sentito: Se il contatore e i tubi esterni gelano, puoi restare senza acqua o avere perdite.
+      differenze: [(['senz'], ['senza'])]
+      fonemi: puoi: U→∅
+OK   29.77 parole 1.00 fonemi 1.00 | Coprili con polistirolo o neoprene, non con giornali o stracci.
+OK   35.58 parole 1.00 fonemi 0.98 | Scaldati solo con stufe, camini e caldaie controllati: il rischio è il monossido.
+DA RIASCOLTARE  42.00 parole 1.00 fonemi 0.98 | Telefona spesso a chi è anziano o solo: chiedi se ha cibo e medicine.
+      fonemi: chiedi: I→∅; chiedi: ∅→R
+DA RIASCOLTARE  47.85 parole 0.90 fonemi 1.00 | Se vedi una persona senza dimora al gelo, segnalala ai servizi sociali del Comune.
+      sentito: Se vedi una persona senza dimora al gel o segnalala ai servizi sociali del comune
+      differenze: [(['gelo'], ['gel', 'o'])]
+OK   54.49 parole 1.00 fonemi 0.97 | Se è confusa, fatica a parlare o non risponde, chiama il 112.
+DA RIASCOLTARE  62.06 parole 1.00 fonemi 0.96 | Cani e gatti fuori: riparo asciutto, senza spifferi, acqua cambiata spesso.
+      fonemi: spésso: E→I
+DA RIASCOLTARE  68.61 parole 1.00 fonemi 0.96 | Notte sotto zero: proteggi chi hai intorno. In emergenza, 112.
+      fonemi: sotto: Odʦ→ʣ

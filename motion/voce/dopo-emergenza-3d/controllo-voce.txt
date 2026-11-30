@@ -1,0 +1,26 @@
+# Esito di scripts/controlla-voce-video.py sul file pubblicato (30/11/2026 19:25)
+
+sha256 d5e9dd84c7385820b33f6c0dd74f838c26df90182cf4cb172e327d620f14c542 2026-11-28-dopo-emergenza-video-3d.mp4
+sha256 e8b0769b148f2514756dca76803cfe522894ad4a046a033146261af65c346a9d 2026-11-28-dopo-emergenza-video-3d-16x9.mp4
+
+== 2026-11-28-dopo-emergenza-video-3d.mp4
+DA RIASCOLTARE   0.45 parole 1.00 fonemi 0.94 | L'emergenza è passata. Come si torna a casa?
+      fonemi: Come: E→I
+OK    5.27 parole 1.00 fonemi 1.00 | Rientra solo quando le autorità dicono che si può.
+DA RIASCOLTARE   9.32 parole 1.00 fonemi 0.95 | Impianti bagnati? Prima di riaccendere luce e gas, chiedi a un tecnico.
+      fonemi: riaccendere: I→∅; luce: E→aI; gas: ∅→E
+OK   15.96 parole 1.00 fonemi 1.00 | Se senti odore di gas, non accendere luci né fiamme e non telefonare da lì.
+DA RIASCOLTARE  22.65 parole 1.00 fonemi 0.95 | Apri le finestre, chiudi il gas se puoi, esci e chiama da fuori il 112.
+      fonemi: se: ∅→SE; puoi: U→∅; fuòri: U→∅
+DA RIASCOLTARE  30.46 parole 1.00 fonemi 0.97 | Getta via il cibo che è stato a contatto con l'acqua dell'alluvione.
+      fonemi: contatto: ∅→k
+DA RIASCOLTARE  35.57 parole 0.92 fonemi 0.97 | L'acqua del rubinetto si beve solo se il Comune non lo vieta.
+      sentito: L 'acqua del robinetto si beve solo se il comune non lo vieta.
+      differenze: [(['rubinetto'], ['robinetto'])]
+OK   40.35 parole 1.00 fonemi 1.00 | Prima di pulire, fotografa i danni: le foto possono servire al Comune.
+DA RIASCOLTARE  45.69 parole 1.00 fonemi 0.97 | Dopo un evento così, ansia, stanchezza e sonno agitato sono reazioni frequenti.
+      fonemi: e: E→I; reazioni: E→I
+OK   52.66 parole 1.00 fonemi 1.00 | Ai bambini stai vicino e rispondi alle domande con parole semplici.
+DA RIASCOLTARE  57.46 parole 1.00 fonemi 0.99 | Se il malessere è forte o non passa, parlane con il medico di famiglia.
+      fonemi: famiglia: ∅→I
+OK   62.61 parole 1.00 fonemi 0.98 | Con calma, un controllo alla volta. In pericolo chiama il 112.
