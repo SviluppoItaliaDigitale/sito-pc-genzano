@@ -59,13 +59,15 @@ def main():
         pcm = subprocess.run(["ffmpeg", "-v", "error", "-i", str(v), "-vn", "-ac", "1", "-ar", "16000", "-f", "s16le", "-"],
                              capture_output=True, check=True).stdout
         audio = np.frombuffer(pcm, np.int16).astype(np.float32) / 32768
-        segs, _ = m.transcribe(audio, language="it", beam_size=5, word_timestamps=True)
-        parole = [w for s in segs for w in s.words]
         print(f"== {v.name}")
         cs = cues(vtt)
         for i, (t0, t1, testo) in enumerate(cs):
-            fine = cs[i + 1][0] if i + 1 < len(cs) else 1e9
-            sentite = [w for w in parole if t0 - 0.6 <= (w.start + w.end) / 2 < fine - 0.1]
+            # ogni frase si trascrive da sola, dal suo inizio a quello della seguente: sul file intero
+            # il riconoscitore salta parole e sposta i confini
+            fine = cs[i + 1][0] - 0.1 if i + 1 < len(cs) else len(audio) / 16000
+            pezzo = audio[int(max(0, t0 - 0.3) * 16000):int(fine * 16000)]
+            segs, _ = m.transcribe(pezzo, language="it", beam_size=5, word_timestamps=True)
+            sentite = [w for s in segs for w in s.words]
             exp, hyp = norm(testo), norm(" ".join(w.word for w in sentite))
             sm = difflib.SequenceMatcher(None, exp, hyp, autojunk=False)
             diff = [(exp[i1:i2], hyp[j1:j2]) for op, i1, i2, j1, j2 in sm.get_opcodes() if op != "equal"]
