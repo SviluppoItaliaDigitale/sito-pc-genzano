@@ -159,12 +159,24 @@ def chk_sentinel3():
                              "https://view.eumetsat.int/geoserver/wms")
     if not ok:
         return ok, det
-    ok2, det2, _, raw = _get("https://view.eumetsat.int/geoserver/copernicus/"
-                             "daily_sentinel3ab_olci_l1_rgb_fulres/ows?service=WMS"
-                             "&request=GetCapabilities&version=1.3.0")
+    # 30/11/2026: il 27 e il 29/11 la risposta era 200 ma senza la dimensione time
+    # (il server ricostruisce l'elenco dei passaggi e per qualche minuto la omette);
+    # rieseguita pochi minuti dopo, la stessa richiesta la restituiva. Si riprova
+    # tre volte a distanza di 20 secondi: se manca ancora, è un guasto vero.
+    m = None
+    ok2, det2, raw = False, "", None
+    for tentativo in range(3):
+        ok2, det2, _, raw = _get("https://view.eumetsat.int/geoserver/copernicus/"
+                                 "daily_sentinel3ab_olci_l1_rgb_fulres/ows?service=WMS"
+                                 "&request=GetCapabilities&version=1.3.0")
+        if ok2 and raw is not None:
+            m = re.search(rb'<Dimension[^>]*name="time"[^>]*default="([^"]+)"', raw)
+            if m:
+                break
+        if tentativo < 2:
+            time.sleep(20)
     if not ok2 or raw is None:
         return False, "immagine OK, capabilities non leggibili (" + det2 + ")"
-    m = re.search(rb'<Dimension[^>]*name="time"[^>]*default="([^"]+)"', raw)
     if not m:
         return False, "immagine OK, ora dell'ultimo passaggio non trovata"
     try:

@@ -37,6 +37,10 @@
     .scheda-footer { padding-top: 0; padding-bottom: 0; }
     .scheda-page { padding-bottom: 0; }
   }
+      /* In stampa restava un foglio quasi vuoto (4% dell'ultimo foglio, con un
+       Linux senza Arial e Times): un 7% in meno tiene il contenuto sui fogli
+       precedenti. Solo in stampa (controllo fogli di stampa, 30/11/2026). */
+    @media print { html { font-size: 93%; } }
   </style>
 </head>
 <body>
