@@ -1,7 +1,7 @@
 {
  "titolo": "Interventi del Gruppo Comunale Volontari di Protezione Civile di Genzano di Roma",
  "fonte": "Registro interventi del Gruppo Comunale Volontari di Protezione Civile di Genzano di Roma, dati aggregati e anonimi",
- "aggiornato": "2026-11-26",
+ "aggiornato": "2026-11-28",
  "testi": {
   "tutto": "tutto il periodo",
   "rivivi": "Rivivi l'attività del Gruppo giorno per giorno"
@@ -1191,6 +1191,16 @@
    "d": "2026-11-26",
    "n": 2,
    "ore": 2.4
+  },
+  {
+   "d": "2026-11-27",
+   "n": 0,
+   "ore": 0.0
+  },
+  {
+   "d": "2026-11-28",
+   "n": 1,
+   "ore": 3.0
   }
  ],
  "serie": {
@@ -1203,7 +1213,7 @@
     "Agosto",
     "Settembre",
     "Ottobre",
-    "Novembre (fino al 26)"
+    "Novembre (fino al 28)"
    ],
    "chiavi": [
     "2026-04",
@@ -1228,7 +1238,7 @@
       52,
       46,
       48,
-      24
+      25
      ]
     },
     {
@@ -1243,7 +1253,7 @@
       227.2,
       133.6,
       94.9,
-      42.8
+      45.8
      ]
     },
     {
@@ -1258,7 +1268,7 @@
       1495,
       977,
       355,
-      180
+      195
      ]
     }
    ]
@@ -1288,7 +1298,7 @@
      "unita1": "intervento",
      "valori": [
       87,
-      72,
+      73,
       24,
       16,
       13,
@@ -1427,7 +1437,7 @@
     ],
     "2026-11": [
      0,
-     15,
+     16,
      5,
      2,
      0,
@@ -1459,7 +1469,7 @@
      "unita": "interventi",
      "unita1": "intervento",
      "valori": [
-      77,
+      78,
       25,
       48,
       57,
@@ -1526,7 +1536,7 @@
      7
     ],
     "2026-11": [
-     4,
+     5,
      4,
      3,
      11,
@@ -1554,7 +1564,7 @@
      "unita1": "intervento",
      "valori": [
       72,
-      68,
+      69,
       64,
       57,
       13,
@@ -1645,7 +1655,7 @@
     ],
     "2026-11": [
      1,
-     10,
+     11,
      0,
      8,
      4,
