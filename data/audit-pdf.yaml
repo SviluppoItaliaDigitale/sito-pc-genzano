@@ -1,10 +1,10 @@
-ultimo_audit: '2026-11-29'
-totale: 153
+ultimo_audit: '2026-12-01'
+totale: 154
 riepilogo:
   ACCESSIBILE: 86
   PARZIALE: 11
   NON_ACCESSIBILE: 9
-  TERZO: 47
+  TERZO: 48
   ERRORE: 0
 documenti:
 - path: /allegati/2026/2026-05-08-dpc-art-39-rimborsi-volontari-lavoratori-autonomi.pdf
@@ -456,6 +456,20 @@ documenti:
   pages: 3
   errors: []
   text_chars_sample: 6419
+  origine: TERZO
+  origine_descrizione: Regione Lazio (BURL, DGR, determine, regolamenti regionali)
+  verdict: TERZO
+- path: /allegati/2026/regione-lazio-contributo-dpi-aib-volontari-g16666.pdf
+  file: regione-lazio-contributo-dpi-aib-volontari-g16666.pdf
+  size_kb: 257.4
+  sha256: a3433658b7b2a3883f0712fe81046f6eea5b133efcd58a336277d5a3f60f67d7
+  searchable: true
+  tagged: false
+  language: null
+  title: null
+  pages: 11
+  errors: []
+  text_chars_sample: 7180
   origine: TERZO
   origine_descrizione: Regione Lazio (BURL, DGR, determine, regolamenti regionali)
   verdict: TERZO
