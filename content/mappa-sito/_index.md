@@ -643,7 +643,7 @@ In questa pagina trovi **tutte le sezioni del sito** organizzate per tema. Se sa
 <a class="ms-card ms-emerg" href="/formazione/kit-calamita/">
   <div class="ms-card-icon"><i class="bi bi-grid-3x3-gap-fill"></i></div>
   <p class="ms-card-title">Hub Kit Calamità</p>
-  <p class="ms-card-desc">Cruscotto dei kit operativi per categorie vulnerabili: scegli la tua situazione e arrivi alle schede pronte. Standard NCTSN, IFRC, WHO, Sphere, FEANTSA, UNHCR, IOM, IFE, MISP, WSAVA, Eurocarers.</p>
+  <p class="ms-card-desc">Cruscotto dei kit operativi per categorie vulnerabili: scegli la tua situazione e arrivi alle schede pronte. Standard NCTSN, IFRC, WHO, Sphere, FEANTSA, UNHCR, IOM, IFE, MISP, WOAH, Eurocarers.</p>
 </a>
 <a class="ms-card ms-emerg" href="/formazione/kit-calamita-bambini/">
   <div class="ms-card-icon"><i class="bi bi-emoji-smile"></i></div>
@@ -698,7 +698,7 @@ In questa pagina trovi **tutte le sezioni del sito** organizzate per tema. Se sa
 <a class="ms-card ms-emerg" href="/formazione/kit-calamita-animali/">
   <div class="ms-card-icon"><i class="bi bi-piggy-bank"></i></div>
   <p class="ms-card-title">Kit Animali domestici</p>
-  <p class="ms-card-desc">D.Lgs. 1/2018 art. 1 + L. 281/1991 + WSAVA. Lezione Katrina/PETS Act 2006.</p>
+  <p class="ms-card-desc">D.Lgs. 1/2018 art. 1 + L. 281/1991 + WOAH. Lezione Katrina/PETS Act 2006.</p>
 </a>
 <a class="ms-card ms-emerg" href="/formazione/kit-calamita-volontari-pc/">
   <div class="ms-card-icon"><i class="bi bi-shield-shaded"></i></div>

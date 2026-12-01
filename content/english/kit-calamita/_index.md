@@ -110,7 +110,7 @@ The kits draw on institutional, humanitarian, health and inclusion references. T
 
 In case of doubt, the instructions of the competent authorities, the local procedures and the guidance of the professionals in charge always take precedence.
 
-Useful references: the Agency for Digital Italy (AgID) and Designers Italia, the Italian Civil Protection Department, the Regions, the Municipalities, the local health authorities, the competent authorities, the Sphere Standards, WHO, IFRC, UNHCR, IOM, the IFE Core Group, the IAWG, the NCTSN, HelpAge International, the WSAVA, the UN Convention on the Rights of Persons with Disabilities, ARASAAC, augmentative and alternative communication, and ISO 7010.
+Useful references: the Agency for Digital Italy (AgID) and Designers Italia, the Italian Civil Protection Department, the Regions, the Municipalities, the local health authorities, the competent authorities, the Sphere Standards, WHO, IFRC, UNHCR, IOM, the IFE Core Group, the IAWG, the NCTSN, HelpAge International, the WOAH, the UN Convention on the Rights of Persons with Disabilities, ARASAAC, augmentative and alternative communication, and ISO 7010.
 
 ## How to use the kits
 

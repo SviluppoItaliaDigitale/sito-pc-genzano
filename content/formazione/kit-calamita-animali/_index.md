@@ -22,7 +22,7 @@ Il **Codice della Protezione Civile** indica fra gli scopi del Servizio nazional
 
 - Codice della Protezione Civile (D.Lgs. 1/2018) — art. 1, c. 1: tutela anche degli animali
 - L. 281/1991 — legge quadro sugli animali di affezione e la prevenzione del randagismo
-- WSAVA — materiali su gestione degli animali in emergenza
+- WOAH — linee guida su gestione dei disastri, salute e benessere animale (2016)
 - ENPA, OIPA, LAV, LNDC — organizzazioni animaliste e materiali informativi
 - Servizi veterinari territoriali e autorità competenti
 
