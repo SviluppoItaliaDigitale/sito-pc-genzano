@@ -22,7 +22,7 @@ In emergenza è importante preparare in anticipo informazioni, contatti sanitari
 
 Le schede sono ispirate a materiali su servizi sanitari essenziali in emergenza, continuità terapeutica, dispositivi elettromedicali e assistenza alla popolazione fragile. Non sostituiscono valutazioni o prescrizioni sanitarie.
 
-- WHO Health Cluster — Essential Health Services in Emergencies
+- WHO Health Cluster Guide — A practical handbook (2020)
 - Sphere Standards — Health Systems / Essential health services
 - Direttiva PCM 24 giugno 2016 (GU n. 194 del 20/8/2016) — Centrale Remota Operazioni Soccorso Sanitario (CROSS) e referenti sanitari regionali in emergenza nazionale
 - Ministero della Salute — assistenza in emergenza sanitaria
