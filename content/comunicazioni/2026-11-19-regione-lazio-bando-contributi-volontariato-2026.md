@@ -9,6 +9,7 @@ autore: "Gruppo Comunale Volontari PC Genzano"
 image: "/images/2026-11-19-regione-lazio-bando-contributi-volontariato-2026.webp"
 image_alt: "Cover dell'articolo: Regione Lazio, bando 2026 per le organizzazioni di volontariato di protezione civile"
 scadenza: "2026-11-26"
+archiviato: true
 area: ""
 allegati:
   - titolo: "Determinazione regionale G16101 del 17 novembre 2026 con il Bando 2026 per i contributi al volontariato di PC (BURL n. 93, supplemento 1, del 19 novembre 2026)"
