@@ -105,7 +105,7 @@ I kit sono ispirati a riferimenti istituzionali, umanitari, sanitari e inclusivi
 
 In caso di dubbio, fanno sempre fede le disposizioni delle autorità competenti, le procedure locali e le indicazioni dei professionisti responsabili.
 
-Riferimenti utili: Agenzia per l’Italia Digitale e Designers Italia, Dipartimento della Protezione Civile, Regioni, Comuni, aziende sanitarie, autorità competenti, Sphere Standards, WHO/OMS, IFRC, UNHCR, IOM, IFE Core Group, IAWG, NCTSN, HelpAge International, WSAVA, Convenzione ONU sui diritti delle persone con disabilità, ARASAAC, comunicazione aumentativa alternativa e ISO 7010.
+Riferimenti utili: Agenzia per l’Italia Digitale e Designers Italia, Dipartimento della Protezione Civile, Regioni, Comuni, aziende sanitarie, autorità competenti, Sphere Standards, WHO/OMS, IFRC, UNHCR, IOM, IFE Core Group, IAWG, NCTSN, HelpAge International, WOAH, Convenzione ONU sui diritti delle persone con disabilità, ARASAAC, comunicazione aumentativa alternativa e ISO 7010.
 
 ## Come usare i kit
 
