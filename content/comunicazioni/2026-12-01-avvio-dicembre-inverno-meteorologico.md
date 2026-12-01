@@ -1,6 +1,6 @@
 ---
 title: "1 dicembre: avvio dicembre e inverno meteorologico"
-date: 2026-12-01
+date: 2026-12-01T00:01:00+01:00
 description: "Inizia dicembre e, con esso, l'inverno meteorologico. Cosa aspettarsi nel Lazio e come prepararsi in casa, in auto e per le feste."
 badge: "Informazione"
 canale: "approfondimenti"
