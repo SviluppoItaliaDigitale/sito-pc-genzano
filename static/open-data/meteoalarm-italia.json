@@ -1,42 +1,29 @@
 {
  "_snapshot": {
-  "generato": "2026-11-30T15:44:48+00:00",
+  "generato": "2026-12-01T06:10:38+00:00",
   "fonte": "MeteoAlarm — EUMETNET, feed ufficiale per l'Italia",
   "fonte_url": "https://meteoalarm.org/",
-  "avvisi": 4,
-  "scaduti_scartati": 14,
-  "in_corso": 3,
+  "avvisi": 2,
+  "scaduti_scartati": 4,
+  "in_corso": 1,
   "avvertenza": "Quadro nazionale, non sostituisce il bollettino di criticità del Dipartimento della Protezione Civile: per Genzano di Roma fa fede la Zona F del bollettino DPC."
  },
  "avvisi": [
   {
-   "in_corso": true,
-   "regione": "Friuli Venezia Giulia",
-   "fenomeno": "Vento",
-   "livello": "gialla",
-   "evento_originale": "Yellow Wind Warning",
-   "severita": "Moderate",
-   "certezza": "Likely",
-   "inizio": "2026-11-30T08:00:00+00:00",
-   "fine": "2026-11-30T23:59:00+00:00",
-   "emesso": "2026-11-30T08:54:31+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.261130095430.005"
-  },
-  {
-   "in_corso": true,
-   "regione": "Liguria",
-   "fenomeno": "Vento",
-   "livello": "gialla",
-   "evento_originale": "Yellow Wind Warning",
-   "severita": "Moderate",
-   "certezza": "Likely",
-   "inizio": "2026-11-30T08:00:00+00:00",
-   "fine": "2026-11-30T23:59:00+00:00",
-   "emesso": "2026-11-30T08:54:31+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.261130095430.007"
-  },
-  {
    "in_corso": false,
+   "regione": "Sardegna",
+   "fenomeno": "Pioggia",
+   "livello": "gialla",
+   "evento_originale": "Yellow Rain Warning",
+   "severita": "Moderate",
+   "certezza": "Likely",
+   "inizio": "2026-12-02T00:00:00+00:00",
+   "fine": "2026-12-02T17:59:00+00:00",
+   "emesso": "2026-11-30T08:54:31+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.261130095430.009"
+  },
+  {
+   "in_corso": true,
    "regione": "Sicilia",
    "fenomeno": "Pioggia",
    "livello": "gialla",
@@ -47,19 +34,6 @@
    "fine": "2026-12-02T17:59:00+00:00",
    "emesso": "2026-11-30T08:54:31+00:00",
    "identificativo": "2.49.0.0.380.3.IT.261130095430.008"
-  },
-  {
-   "in_corso": true,
-   "regione": "Veneto",
-   "fenomeno": "Vento",
-   "livello": "gialla",
-   "evento_originale": "Yellow Wind Warning",
-   "severita": "Moderate",
-   "certezza": "Likely",
-   "inizio": "2026-11-30T08:00:00+00:00",
-   "fine": "2026-11-30T23:59:00+00:00",
-   "emesso": "2026-11-30T08:54:31+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.261130095430.006"
   }
  ]
 }
