@@ -55,6 +55,12 @@ SIGLE_BLACKLIST = {
     "U.S", "US",  # frammento di crediti fotografici ("U.S. Army", "U.S. Navy")
     # tecnologie di uso comune che non meritano voce di glossario PC
     "SMS", "MMS", "LED", "APP", "QR", "PIN", "SIM", "NFC",
+    # sezione «Elettronica per l'emergenza» e licenze: termini tecnici del materiale
+    # per costruttori, sciolti nel testo dove servono (non sigle di protezione civile)
+    "EUPL", "GPIO", "README", "GND", "STL", "LICENZA",
+    # sigle sciolte per esteso alla prima occorrenza negli articoli (ITU) e nelle
+    # schede della cucina in emergenza (DOP, IGP: marchi europei di qualità)
+    "ITU", "DOP", "IGP",
     # frammenti di sigle puntate già in glossario (DI.COMA.C. → "COMA")
     "COMA",
     # nomi commerciali di mezzi e missioni, non sigle PC da spiegare
