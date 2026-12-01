@@ -122,6 +122,9 @@ Principio della ricostruzione dopo un disastro: non tornare com'era prima, ma ri
 Documento emesso dal Centro Funzionale Regionale. Indica il livello previsto di criticità per rischio idrogeologico, idraulico e temporali nelle diverse zone di allerta.
 *Approfondisci: [La scienza del rischio](/conoscere/scienza-del-rischio/).*
 
+### BURL {#burl}
+Bollettino Ufficiale della Regione Lazio. È la pubblicazione in cui la Regione rende ufficiali leggi, delibere, determinazioni e bandi: la data di uscita sul BURL fa partire i termini di molti atti, per esempio quelli dei bandi per il volontariato.
+
 ### Bradisismo
 Movimento lento del suolo verso l'alto o verso il basso, collegato a fenomeni vulcanici. È noto, per esempio, nell'area dei Campi Flegrei.
 *Approfondisci: [Il vulcanismo dei Colli Albani](/conoscere/rischio-vulcanico-colli-albani/).*
