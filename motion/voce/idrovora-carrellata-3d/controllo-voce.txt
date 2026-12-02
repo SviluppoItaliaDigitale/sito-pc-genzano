@@ -1,0 +1,30 @@
+== 2026-12-02-idrovora-carrellata-video-3d.mp4
+DA RIASCOLTARE   0.45 parole 0.77 fonemi 1.00 | Latina, 22 ottobre: locali interrati allagati.
+      sentito: Latina 22 ottobre, locali interrati alla Gati
+      differenze: [(['allagati'], ['alla', 'gati'])]
+DA RIASCOLTARE   4.73 parole 0.89 fonemi 0.75 | Per svuotarli, la Protezione Civile di Genzano porta l'idrovora carrellata della Regione Lazio.
+      sentito: Per svuotarli, la protezione civile di Genzano porta l 'idrovoracarrellata della Regione Lazio
+      differenze: [(['idrovora', 'carrellata'], ['idrovoracarrellata'])]
+      fonemi: svuotarli: U→∅; lidɾˈɔvoɾa: E→∅; lidɾˈɔvoɾa: ̪IE→∅; lidɾˈɔvoɾa: EUNʧINataʧENt→∅; lidɾˈɔvoɾa: p→vO; lidɾˈɔvoɾa: INaRIOapERtavUOEREUNʧINat→∅; Regione: ∅→I
+DA RIASCOLTARE  10.93 parole 1.00 fonemi 0.87 | Davanti c'è un motore diesel raffreddato ad aria; dietro, collegata da un giunto, una pompa centrifuga che si adesca da sola.
+      fonemi: c: IEU→O; dˈizel: ̪→∅; dˈizel: aʧENtOpRINaRIOIʣEta→S
+DA RIASCOLTARE  18.76 parole 1.00 fonemi 0.88 | Prima di avviarla si apre il tappo e si riempie d'acqua il corpo pompa: senza quell'acqua non parte.
+      fonemi: di: d→ð; avviarla: v→b; d: ̪I→∅; acqua: UaI→OE; acqua: ∅→OEN; acqua: aNO→∅
+OK   25.28 parole 1.00 fonemi 0.99 | Si avvia il motore, e la girante comincia a girare.
+DA RIASCOLTARE  29.39 parole 1.00 fonemi 0.96 | La girante mescola l'aria del tubo con l'acqua della camera e la spinge fuori: nel tubo si crea il vuoto.
+      fonemi: fuori: U→∅; vuoto: U→∅
+DA RIASCOLTARE  36.09 parole 0.94 fonemi 0.97 | E l'acqua sale. Non la tira la pompa: la spinge l'aria che preme sul locale.
+      sentito: E l 'acqua sale, non la tira la pompa, la spinge l 'aria che prene sul locale.
+      differenze: [(['preme'], ['prene'])]
+DA RIASCOLTARE  41.62 parole 0.86 fonemi 0.96 | Per questo, anche con il vuoto perfetto, l'acqua non sale oltre 10,3 metri. In pratica, 7,5 metri.
+      sentito: Per questo, anche con il vuoto perfetto, l 'acqua non sale oltre dieci metri e trenta, in pratica sette metri e mezzo.
+      differenze: [(['tre'], []), ([], ['e', 'trenta']), (['cinque'], []), ([], ['e', 'mezzo'])]
+      fonemi: vuoto: U→∅; sale: ∅→v; e: E→a
+DA RIASCOLTARE  49.55 parole 1.00 fonemi 0.96 | Quando l'aria è uscita, la pompa lavora a regime: quelle di questa classe spostano più di 1000 litri d'acqua al minuto.
+      fonemi: uscita: I→∅; d: ̪I→∅; acqua: U→O
+DA RIASCOLTARE  57.04 parole 1.00 fonemi 0.98 | Attenzione: sempre all'aperto, perché lo scarico contiene monossido di carbonio.
+      fonemi: Attenzione: ʦ→θ; perché: R→∅
+DA RIASCOLTARE  63.05 parole 1.00 fonemi 0.95 | Mai farla girare a secco, il filtro del tubo sempre sott'acqua, e niente getti vicino agli impianti elettrici.
+      fonemi: tubo: b→G; agli: aʎ→l; elettrici: ∅→k
+DA RIASCOLTARE  70.12 parole 1.00 fonemi 0.96 | Spenta, la valvola di non ritorno trattiene l'acqua nella pompa: così è già pronta per il prossimo intervento.
+      fonemi: così: O→U; intervento: ∅→U

@@ -2207,3 +2207,6 @@ svapa
 svapare
 relation
 eliosincrona
+autoadescante
+autoadescanti
+scarrabile

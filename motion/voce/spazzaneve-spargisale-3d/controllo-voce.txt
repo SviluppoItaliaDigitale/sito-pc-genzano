@@ -1,0 +1,49 @@
+== 2026-12-02-spazzaneve-spargisale-video-3d.mp4
+DA RIASCOLTARE   0.45 parole 0.92 fonemi 0.95 | Questo è il mezzo polivalente della Protezione Civile di Genzano: d'estate porta il modulo antincendio da 6000 litri.
+      sentito: Questo è il mezzo polivalente della protezione civile di Genzano, d 'estate porta il modulo antincendio da 6 .000 litri.
+      differenze: [(['seimila'], ['sei', 'zero'])]
+      fonemi: mezzo: ʣ→S; Protezione: ∅→k; d: ̪I→∅; porta: ∅→E; modulo: l→N; seimila: E→∅
+DA RIASCOLTARE   7.79 parole 0.92 fonemi 0.93 | D'inverno il modulo si toglie, e sul telaio si carica lo spargisale.
+      sentito: D 'inverno il moduno si toglie, e sul telaio si carica lo spargisale
+      differenze: [(['modulo'], ['moduno'])]
+      fonemi: D: ̪→∅; inverno: v→b; il: I→E; modulo: l→N
+DA RIASCOLTARE  12.69 parole 0.86 fonemi 0.98 | Il sale lo fornisce la Regione Lazio: a ogni gruppo assegna una scorta prestabilita, da usare quando arrivano neve e ghiaccio.
+      sentito: Il sale lo fornisce la regione Lazio. A ogni gruppo assegna una scorta prestabilita, da usare quando arrivano never di accio.
+      differenze: [(['neve', 'e', 'ghiaccio'], ['never', 'di', 'accio'])]
+      fonemi: assegna: ∅→I; ghiaccio: G→Rd
+DA RIASCOLTARE  20.73 parole 1.00 fonemi 0.90 | Prima di ogni intervento, i nostri volontari caricano il sale dall'alto, attraverso la griglia di sicurezza della vasca.
+      fonemi: di: d→ð; ogni: ɲ→N; volontari: O→U; caricano: R→∅; attraverso: v→β; griglia: ʎ→lI; di: d→ð; della: d→ð; vasca: v→β
+DA RIASCOLTARE  27.93 parole 0.87 fonemi 0.93 | Davanti si aggancia la lama sgombraneve, con un attacco rapido, e si monta sempre obliqua:
+      sentito: Davanti si aggancia la lama sbombraneve, con un attacco rapido, e si monta sempre obiettivamente
+      differenze: [(['sgombraneve'], ['sbombraneve']), (['obliqua'], ['obiettivamente'])]
+      fonemi: aggancia: ʧ→ʤ; sgombraneve: G→b; sgombraneve: N→∅; obliqua: l→∅; obliqua: kUa→∅
+DA RIASCOLTARE  32.58 parole 0.96 fonemi 0.93 | dal centro della strada verso il bordo destro, dove finisce la neve.
+      sentito: obliqua, dal centro della strada verso il bordo destro, dove finisce la neve.
+      differenze: [([], ['obliqua'])]
+      fonemi: dal: ∅→EOblIkUa
+DA RIASCOLTARE  37.86 parole 1.00 fonemi 0.97 | Un pistone alza e abbassa la lama; altri due la girano a destra o a sinistra, per spingere la neve di lato.
+      fonemi: e: E→I; spingere: ʤ→∅
+DA RIASCOLTARE  45.10 parole 0.94 fonemi 0.97 | Un perno centrale la lascia oscillare: così il coltello segue la strada e si consuma in modo regolare.
+      sentito: Un perno centrale la lascio oscillare, così il coltello segue la strada, e si consuma in modo regolare
+      differenze: [(['lascia'], ['lascio'])]
+      fonemi: regolare: O→U
+DA RIASCOLTARE  52.07 parole 1.00 fonemi 0.94 | Dentro la vasca il sale scende verso il fondo, e una coclea lo porta indietro, fino al disco.
+      fonemi: vasca: v→β; il: I→E; verso: v→β; il: I→E
+DA RIASCOLTARE  58.40 parole 1.00 fonemi 0.94 | Poi il disco, girando, lo lancia sulla strada a ventaglio.
+      fonemi: Poi: p→k; Poi: ∅→E; ventaglio: ʎ→I
+DA RIASCOLTARE  62.77 parole 0.88 fonemi 0.96 | Lama e spargisale si comandano dalla cabina: un nostro operatore li gestisce entrambi con un telecomando,
+      sentito: L 'Amar Spargisale si comandano dalla cabina, un nostro operatore li gestisce entrambi con un telecomando
+      differenze: [(['lama', 'e'], ['l', 'amar'])]
+      fonemi: dalla: d→ð; telecomando: NdO→∅
+DA RIASCOLTARE  68.04 parole 1.00 fonemi 0.92 | e può stringere o allargare il ventaglio del sale in base alla larghezza della strada.
+      fonemi: e: ∅→ONaNdO; può: U→∅; ventaglio: ʎ→l
+DA RIASCOLTARE  73.75 parole 0.94 fonemi 0.90 | La lama toglie la neve, il sale aiuta a sciogliere il ghiaccio e a non farlo riformare.
+      sentito: La lama toglie la neve, il sale aiuta a sciogliere il ghiacciole e a non farlo riformare.
+      differenze: [(['ghiaccio'], ['ghiacciole'])]
+      fonemi: aiuta: t→d; sciogliere: ʎ→lI; ghiaccio: G→β; ghiaccio: ∅→l; non: O→U
+DA RIASCOLTARE  79.15 parole 1.00 fonemi 0.94 | Se incontri il mezzo al lavoro, non sorpassarlo e tieni la distanza: il sale viene lanciato anche ai lati.
+      fonemi: incontri: ∅→E; viene: v→ð; lanciato: ʧ→ʤ
+DA RIASCOLTARE  86.17 parole 0.96 fonemi 0.92 | Con la neve, esci solo se serve, con gomme invernali o catene a bordo, e non lasciare l'auto in mezzo alla strada.
+      sentito: Con la nere, esci solo se serve, con gomme invernali o catene a bordo, e non lasciare l 'auto in mezzo alla strada.
+      differenze: [(['neve'], ['nere'])]
+      fonemi: neve: v→R; solo: l→N; catene: E→I; auto: U→∅; strada: ∅→dNp
