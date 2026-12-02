@@ -1,0 +1,36 @@
+<!doctype html>
+<!-- impaginazione.src.html: strato trasparente con l'impaginazione del Gruppo (filigrana, piè di pagina,
+     fascia e sottotitoli) da sovrapporre alle clip della serie di Flavio. Scritto da Claude per Alessandro Cuollo
+     il 02/12/2026. Si costruisce con costruisci.py della skill motion-pc-genzano (--ente pc-genzano) e si fotografa
+     con fotografa_strati.py: una immagine per ogni sottotitolo, più una senza. -->
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<title>Impaginazione della serie di Flavio</title>
+<!--FONT-->
+<style>
+  html, body { margin: 0; padding: 0; background: transparent; overflow: hidden; }
+  #stage { position: relative; overflow: hidden; width: 1080px; height: 1920px; }
+</style>
+</head>
+<body class="render">
+<div id="stage"></div>
+<!--LIBRERIE-->
+<script>
+(function () {
+  'use strict';
+  const stage = document.getElementById('stage');
+  const stato = IMP.monta(stage, { ente: 'pc-genzano', formato: 'verticale', hud: null, nota: null });
+  IMP.anteprima(stage);
+  // mostra un sottotitolo pieno (o nessuno con testo vuoto); il 112 resta parola chiave come negli altri video
+  window.mostra = function (testo) {
+    const frasi = testo ? [{ inizio: 0, fine: 10, testo: testo, chiave: ['112'] }] : [];
+    IMP.aggiorna(stato, 5, {});
+    IMP.sottotitoli(stato, 5, frasi, { modo: 'frase' });
+    return IMP.controlli(stato);
+  };
+  IMP.caricaFont().then(() => { window.mostra(''); window.__ready = true; });
+})();
+</script>
+</body>
+</html>
