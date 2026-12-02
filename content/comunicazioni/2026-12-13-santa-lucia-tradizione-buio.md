@@ -14,7 +14,7 @@ allegati: []
 draft: false
 ---
 
-Il **13 dicembre** è la festa di **Santa Lucia**, martire siciliana vissuta tra il III e IV secolo. Nel detto popolare, "**Santa Lucia, il giorno più corto che ci sia**" (in realtà il solstizio d'inverno cade il 21 dicembre, ma astronomicamente il tramonto è già al suo minimo questi giorni).
+Il **13 dicembre** è la festa di **Santa Lucia**, martire siciliana vissuta tra il III e il IV secolo. Nel detto popolare, "**Santa Lucia, il giorno più corto che ci sia**" (in realtà il solstizio d'inverno cade il 21 dicembre, ma astronomicamente il tramonto è già al suo minimo in questi giorni).
 
 ## Chi era Santa Lucia
 
@@ -132,11 +132,11 @@ La santa è patrona degli occhi. Una bella occasione per parlare di **salute ocu
 - **assistenza**: chiedere sempre prima di offrire aiuto;
 - **app** di mobilità (BlindSquare, Seeing AI).
 
-## Luminarie di Santa Lucia in scandinavia
+## Luminarie di Santa Lucia in Scandinavia
 
 Nei **Paesi nordici** il 13 dicembre è una festa molto sentita:
 - **processioni** di bambine con corone di candele;
-- **colazione** con lussekatter (pane zafferano);
+- **colazione** con lussekatter (pane allo zafferano);
 - **atmosfera** di luce nel buio estremo;
 - **simbolo** di speranza.
 
@@ -152,7 +152,7 @@ Pur senza una tradizione specifica nel Lazio:
 
 ## La sera di Santa Lucia
 
-In molte zone di Italia:
+In molte zone d'Italia:
 - **bambini** scrivono lettera a Santa Lucia (invece/oltre a Babbo Natale);
 - **biscotti e latte** lasciati fuori;
 - **pomeriggio** di veglia aspettando i doni;

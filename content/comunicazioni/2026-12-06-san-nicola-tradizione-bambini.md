@@ -28,7 +28,7 @@ In alcune regioni (Trentino-Alto Adige, Veneto, Emilia) è ancora tradizione che
 
 ## Bambini e sicurezza
 
-Cogliamo l'occasione per ripassare alcuni principi di **sicurezza dei bambini** che la PC considera fondamentali.
+Ripassiamo alcuni principi di **sicurezza dei bambini** che la PC considera fondamentali.
 
 ## A casa
 

@@ -7,7 +7,7 @@ canale: "approfondimenti"
 priorita: "normale"
 autore: "Gruppo Comunale Volontari PC Genzano"
 image: "/images/2026-12-09-rientro-post-ponte-sicurezza-stradale.webp"
-image_alt: "Autostrada italiana con traffico di rientro del martedì post Immacolata e segnaletica per guida sicura in inverno"
+image_alt: "Autostrada italiana con traffico di rientro del mercoledì post Immacolata e segnaletica per guida sicura in inverno"
 scadenza: "2026-12-10"
 area: "Lazio"
 allegati: []
@@ -15,7 +15,7 @@ versione_facile: "2026-12-09-rientro-post-ponte-sicurezza-stradale-facile"
 draft: false
 ---
 
-Oggi **martedì 9 dicembre** è giorno di **rientri** dal ponte dell'Immacolata e **ripresa** della normalità. Traffico in aumento sulle autostrade, scuole e uffici riaperti. Attenzione alla **stanchezza** e alle **condizioni stradali** invernali.
+Oggi **mercoledì 9 dicembre** è giorno di **rientri** dal ponte dell'Immacolata e **ripresa** della normalità. Traffico in aumento sulle autostrade, scuole e uffici riaperti. Attenzione alla **stanchezza** e alle **condizioni stradali** invernali.
 
 ## Il contesto
 
@@ -110,7 +110,7 @@ Fermarsi è sempre meglio che un **incidente**.
 ## Rientro a scuola e lavoro
 
 ### Scuola
-Da martedì:
+Da mercoledì:
 - **scuole** aperte regolarmente;
 - **orari** ordinari;
 - **compiti** e verifiche riprese;
