@@ -214,8 +214,8 @@
    "clip": "c8",
    "durata": 7.98,
    "alto": 0.12,
-   "taglio": 1.5,
-   "lento": 1.22,
+   "taglio": 2.9,
+   "lento": 1.6,
    "audio": [
     [
      "s8-luca.mp3",
@@ -233,7 +233,9 @@
      7.9,
      "Si resta con la classe, finché la maestra non dice che si può rientrare."
     ]
-   ]
+   ],
+   "fermo_fine": 3.0,
+   "avvicina_fermo": 1.04
   },
   {
    "id": "9",
@@ -269,7 +271,7 @@
  ],
  "musica": {
   "file": "musica.mp3",
-  "volume_db": -24,
+  "volume_db": -25.5,
   "dissolvenza_fine": 2.0
  }
 }

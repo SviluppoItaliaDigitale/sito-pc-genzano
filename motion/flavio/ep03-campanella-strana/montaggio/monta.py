@@ -111,8 +111,8 @@ import re
 def misura(f):
     r = subprocess.run(['ffmpeg', '-hide_banner', '-i', str(f), '-af', 'ebur128=peak=true', '-f', 'null', '-'], capture_output=True, text=True).stderr
     return float(re.findall(r'I:\s+(-?[\d.]+) LUFS', r)[-1])
-guadagno = -14.0 - misura(audio)
-if abs(guadagno) > 0.3:
+guadagno = -13.4 - misura(audio)
+if abs(guadagno) > 0.1:
     corretto = OUT / 'audio-14.wav'
     run(['ffmpeg', '-y', '-loglevel', 'error', '-i', str(audio), '-af', f'volume={guadagno:.2f}dB,alimiter=limit=0.84:level=disabled',
          '-ar', '48000', str(corretto)])
