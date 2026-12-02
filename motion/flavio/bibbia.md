@@ -1,0 +1,59 @@
+# Bibbia della serie «Flavio e lo zaino rosso»
+
+Regola di Alessandro (02/12/2026): **i personaggi devono essere omogenei in
+tutte le scene e in tutti gli episodi.** Metodo: skill `continuita-scene`.
+Questa bibbia vale per tutta la serie; ogni episodio ha la sua
+`epNN-…/bibbia-episodio.md` con stagione, luce e stato delle cose scena per scena.
+
+## Come si tiene la coerenza
+
+1. **Ritratti di riferimento approvati** in `personaggi/` (Flavio, Silvia, la
+   maestra; gli altri si aggiungono prima del loro primo episodio). In
+   ElevenLabs sono i nodi «Flavio – riferimento approvato», «Silvia –
+   riferimento approvato» e il ritratto della maestra (generazioni
+   `6PG74ZHVuwWjQ6izSVhf`, `xXxC4DoNJN3jgY1CisT2`, `bNHr84nn3W22VA83lNDn`).
+   Ogni fotogramma di partenza si genera **collegando i ritratti** dei
+   personaggi in scena, mai solo dal testo.
+2. **Blocchi fissi** (sotto, in inglese): si incollano **identici** in ogni
+   prompt di immagine e di video. Non si riscrivono con altre parole.
+3. **Si anima solo da un fotogramma di partenza controllato**: niente video
+   generati dal solo testo.
+4. **La prima inquadratura di ogni luogo** (aula, corridoio, cortile, casa)
+   diventa il riferimento delle altre scene nello stesso luogo.
+5. **Clip di 8 secondi al massimo** (oltre, il modello tende a cambiare i volti).
+6. **Controllo di un agente che non ha generato le scene** (incarico della
+   skill `continuita-scene`, § 3): sui fotogrammi di partenza prima di animare,
+   poi su inizio, metà e fine di ogni clip prima del montaggio. Si rifà ogni
+   scena dove cambiano viso, occhiali, capelli, abiti, colori o proporzioni.
+7. **Foglio di confronto** a ogni episodio: ritratto di riferimento accanto a
+   un fotogramma per scena, conservato nella cartella dell'episodio.
+
+## Personaggi
+
+| Personaggio | Sempre così | Non deve mai |
+|---|---|---|
+| Flavio, circa 7 anni | capelli castano scuro corti a spazzola, occhiali rettangolari a montatura sottile blu notte, occhi castani, lentiggini leggere sul naso; maglia verde acqua a maniche lunghe, jeans blu scuro, scarpe bianche con lacci arancioni | perdere o cambiare gli occhiali; capelli lunghi o mossi; sembrare più grande di 8 anni |
+| Silvia, circa 7 anni, un po' più bassa di Flavio | capelli neri ricci in due codini bassi e voluminosi, occhiali tondi a montatura rossa, occhi scuri, pelle scura; cardigan giallo senape su maglietta bianca, gonna di jeans, calze scure, scarpe rosse | perdere gli occhiali o cambiarne forma e colore; codini alti |
+| La maestra, circa 45 anni | capelli castano scuro mossi alle spalle con qualche filo grigio, occhi nocciola, espressione calma e gentile; cardigan azzurro polvere su camicetta color panna, gonna lunga grigio scuro, scarpe basse marroni; fede all'anulare sinistro | alzare la voce, correre, avere scritte sui vestiti |
+
+Ogni mano ha cinque dita in ogni fotogramma (`qualita.md`, punto 10).
+
+## Blocchi fissi per i prompt (identici ogni volta)
+
+STILE:
+`Style: high-quality stylised 3D animated family film, warm and gentle, soft subsurface skin, slightly enlarged heads and eyes, believable proportions, soft natural light. Stable faces, glasses and clothes in every frame; every hand has exactly five fingers; no text, letters, logos or signs with writing.`
+
+FLAVIO:
+`Flavio: a 7-year-old Italian boy with short dark chestnut-brown crew-cut hair, thin rectangular navy-blue glasses, warm brown eyes, light freckles on the nose; teal-green long-sleeved t-shirt, dark blue jeans, white sneakers with orange laces.`
+
+SILVIA:
+`Silvia: a 7-year-old girl, slightly shorter than Flavio, with curly black hair in two low puffy pigtails, round red-framed glasses, dark eyes, dark skin; mustard-yellow cardigan over a white t-shirt, denim skirt, dark tights, red sneakers.`
+
+MAESTRA:
+`The teacher: a calm, kind Italian woman of about 45 with shoulder-length wavy dark-brown hair with a few grey strands, hazel eyes, light olive skin; dusty-blue knitted cardigan over a cream blouse, long dark-grey skirt, low brown shoes, a thin wedding ring on her left ring finger.`
+
+## Divieti in ogni scena
+
+Niente scritte leggibili, marchi, loghi o persone reali; niente ascensori in
+uso durante un'evacuazione; nessun bambino che corre o resta solo; il terzo
+basso del quadro resta calmo per i sottotitoli.
