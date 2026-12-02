@@ -75,6 +75,10 @@ jobs:
           #                   lato server, i browser la risolvono via AIA), cnr.it (cifrari DHE
           #                   legacy rifiutati da OpenSSL moderno, i browser usano ECDHE).
           #                   Tutti e 4 servono regolarmente i contenuti ai browser reali.
+          #                   + icviapalestroabbiategrasso.edu.it (vademecum di un Piano di
+          #                   emergenza scolastico citato negli articoli sulle prove di evacuazione):
+          #                   il server risponde 410 ai programmi automatici e 200 ai browser
+          #                   (verificato il 02/12/2026 con curl e con il lettore locale leggi-web).
           #                   + /pagefind/: l'indice Pagefind è generato SOLO in deploy.yml
           #                   (artefatto di build, mai committato — rule 10), quindi nella
           #                   build di questo workflow /pagefind/pagefind-ui.css non esiste:
@@ -123,6 +127,7 @@ jobs:
             --exclude "^https://www\.aifa\.gov\.it"
             --exclude "^https://www\.cnr\.it"
             --exclude "^https://www\.parcocastelliromani\.it"
+            --exclude "^https://icviapalestroabbiategrasso\.edu\.it"
             --exclude "/pagefind/"
             --exclude "^https://www\.linkedin\.com/sharing/share-offsite"
             --exclude "^https://x\.com/intent/post"

@@ -70,7 +70,7 @@ Nel video ci sono i gesti di una prova di evacuazione, nello stesso ordine in cu
 6. Si resta con la classe finché la maestra non dice che si può rientrare.
 {{< /passi >}}
 
-Apri-fila e chiudi-fila sono di solito due alunni della classe; l'insegnante porta il registro e fa l'appello. I ruoli e il segnale dell'allarme li stabilisce il Piano di emergenza di ogni scuola: in classe vale sempre quello che dice la maestra.
+Apri-fila e chiudi-fila sono di solito due alunni della classe: il chiudi-fila controlla che nessuno resti in aula e chiude la fila. L'insegnante porta il registro, sorveglia la fila e fa l'appello. I ruoli e il segnale dell'allarme li stabilisce il Piano di emergenza di ogni scuola: in classe vale sempre quello che dice la maestra.
 
 ## Come usarlo in classe o a casa
 
@@ -91,6 +91,7 @@ Apri-fila e chiudi-fila sono di solito due alunni della classe; l'insegnante por
 
 **Fonti istituzionali:**
 
+- [Conoscere e gestire le emergenze](<https://icviapalestroabbiategrasso.edu.it/wp-content/uploads/sites/781/VADEMECUM-CONOSCERE-E-GESTIRE-LE-EMERGENZE.pdf>) (PDF) — vademecum di una scuola lombarda: un esempio di come il Piano di emergenza assegna i compiti di apri-fila, serra-fila e insegnante.
 - [Io non rischio](https://www.iononrischio.gov.it/) — campagna nazionale del Dipartimento della Protezione Civile sulle buone pratiche di protezione civile.
 
 Fonti verificate il 2 dicembre 2026.
