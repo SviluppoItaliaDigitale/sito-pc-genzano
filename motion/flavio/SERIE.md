@@ -23,8 +23,22 @@ Immagini, video, voci, musica ed effetti si fanno nel flusso ElevenLabs
 - **Lo zaino rosso** di emergenza: acqua, torcia, radio, coperta, foglio con
   i numeri importanti; sta vicino alla porta e si controlla ogni sei mesi.
 
-Aspetto dei personaggi: scheda approvata da Alessandro in `personaggi/`
-(da fare). Fino all'approvazione l'aspetto non è fissato.
+Aspetto dei personaggi (scelte di Alessandro del 02/12/2026): Flavio con
+capelli castani corti a spazzola e occhiali; per il resto viso, età e abiti
+della variante A (maglia verde acqua a maniche lunghe, jeans, scarpe bianche
+con lacci arancioni). Silvia come nella variante A (codini ricci neri, occhiali
+tondi rossi, cardigan giallo senape, gonna di jeans, calze scure, scarpe rosse).
+La scheda definitiva, con le mani verificate, va in `personaggi/`.
+
+Riferimento approvato di Flavio: `personaggi/flavio.png` (mani controllate il
+02/12/2026: cinque dita per mano, pollici dal lato giusto).
+
+Voci (ElevenLabs): narratore **Luca – Warm Italian Narrator**
+(`1s5ETcPtsJ9W2cUUQrDb`); Silvia, candidata «Carlotta» (`Z9LM7NBnQ8aOZKIXkd5S`);
+Flavio e la maestra da creare. Ogni voce va approvata da Alessandro.
+
+Formati: ogni episodio in verticale 9:16 (social e articoli) e in orizzontale
+16:9 (LIM e YouTube).
 
 ## Episodi
 

@@ -12,10 +12,11 @@ si controlla sui fotogrammi, uno ogni 0,5 secondi, nelle scene indicate.
 | 5 | Si cammina, nessuno corre o spinge. | 5 | Kit infanzia, punto 3; articolo, punto 3 |
 | 6 | Si sta in silenzio (nessun bambino che parla o grida nel corridoio). | 5 | Libro, cap. 3; articolo, punto 3 |
 | 7 | Si seguono i cartelli verdi dell'uscita di emergenza (omino che corre verso la porta, senza scritte inventate). | 5 | Kit infanzia: cartelli di uscita verdi (D.Lgs. 81/2008, Titolo V) |
-| 8 | Flavio è il chiudi-fila: esce per ultimo dopo aver controllato che nessuno resti in aula. | 6 | Libro, cap. 3. Nota: nell'articolo del 06/09/2026 il chiudi-fila è l'insegnante; nei piani di emergenza delle scuole sono di solito due alunni, con un sostituto, mentre l'insegnante porta il registro (ricerca del 02/12/2026). Da allineare. |
+| 8 | Flavio è il chiudi-fila: cammina in fondo alla fila con gli altri, non resta né rientra in aula; se manca qualcuno avvisa la maestra, che è chi controlla. | 6 | Libro, cap. 3, ridotto su indicazione di `pc-didattica-reviewer` (02/12/2026). I ruoli apri-fila e chiudi-fila li stabilisce il Piano di emergenza di ogni scuola; nei piani consultati il 02/12/2026 sono di solito alunni, con un sostituto, e l'insegnante porta il registro. Fonte nazionale primaria non ancora trovata: da chiudere con `pc-fact-checker`. L'articolo del 06/09/2026 (righe 33 e 49) si contraddice e va allineato. |
 | 9 | La maestra porta il registro e al punto di raccolta fa l'appello per nome. | 3, 7 | Libro, cap. 3; articolo, punto 5 |
 | 10 | Il punto di raccolta è all'aperto, lontano dall'edificio. | 7-8 | Articolo, punto 4 («punto di raccolta esterno») |
 | 11 | Si resta con la classe finché non arriva il via libera; nessuno rientra. | 8 | Kit infanzia, punto 6; articolo, punto 6 |
+| 11-bis | Nessun bambino resta solo o indietro rispetto alla fila. | 5-8 | Kit infanzia, punto 6; articolo, punto 6 |
 | 12 | Niente ascensore, niente persone che corrono, niente fumo o fiamme: è una prova. | tutte | Libro, cap. 3 |
 | 13 | Ogni mano ha cinque dita; volti e vestiti di Flavio, Silvia e della maestra uguali in tutte le scene. | tutte | `qualita.md`, punto 10; scheda dei personaggi approvata |
 
