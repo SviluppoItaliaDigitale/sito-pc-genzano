@@ -5,8 +5,8 @@
 # Usato dal partial Hugo `video-correlati.html` per renderizzare la
 # sezione 'Approfondimenti video' in fondo agli articoli pertinenti.
 #
-# Pagine coperte: 415 / Video unici usati: 317 /
-# Link totali: 1464 (max 5 per pagina,
+# Pagine coperte: 399 / Video unici usati: 305 /
+# Link totali: 1440 (max 5 per pagina,
 # soglia score >= 2.0).
 
 canali:
@@ -24,7 +24,7 @@ canali:
     nome: CIMA Research Foundation
     tematico_pc: true
     url: https://www.youtube.com/@CIMAfondazione/videos
-    video_count: 94
+    video_count: 89
   cmcc:
     nome: CMCC — Centro Euro-Mediterraneo sui Cambiamenti Climatici
     tematico_pc: false
@@ -34,27 +34,27 @@ canali:
     nome: CNSAS — Corpo Nazionale Soccorso Alpino e Speleologico
     tematico_pc: true
     url: https://www.youtube.com/@CnsasCanaleUfficiale/videos
-    video_count: 58
+    video_count: 56
   dario-bressanini:
     nome: Dario Bressanini — chimica e scienza dell'alimentazione
     tematico_pc: false
     url: https://www.youtube.com/@dariobressanini/videos
-    video_count: 145
+    video_count: 138
   dpc-gov:
     nome: Dipartimento della Protezione Civile (PCM)
     tematico_pc: true
     url: https://www.youtube.com/@DPCgov/videos
-    video_count: 394
+    video_count: 392
   geopop:
     nome: Geopop — divulgazione scientifica
     tematico_pc: false
     url: https://www.youtube.com/@geopop/videos
-    video_count: 1378
+    video_count: 1362
   ingv-terremoti:
     nome: INGV — Istituto Nazionale di Geofisica e Vulcanologia
     tematico_pc: true
     url: https://www.youtube.com/@INGVterremoti/videos
-    video_count: 167
+    video_count: 159
   ingv-vulcani:
     nome: INGVvulcani — Osservatorio Vesuviano e Vulcani INGV
     tematico_pc: true
@@ -74,12 +74,12 @@ canali:
     nome: Link4Universe — Adrian Fartade
     tematico_pc: false
     url: https://www.youtube.com/@link4universe/videos
-    video_count: 1232
+    video_count: 1217
   natgeo-italia:
     nome: National Geographic Italia
     tematico_pc: false
     url: https://www.youtube.com/@natgeoit/videos
-    video_count: 649
+    video_count: 637
   rai-cultura:
     nome: Rai Cultura (documentari)
     tematico_pc: false
@@ -89,17 +89,17 @@ canali:
     nome: Rai News
     tematico_pc: false
     url: https://www.youtube.com/@RaiNews/videos
-    video_count: 2114
+    video_count: 2141
   solarino-sismologo:
     nome: Stefano Solarino — sismologo INGV (divulgazione sismica)
     tematico_pc: true
     url: https://www.youtube.com/@solarinosismologo/videos
-    video_count: 125
+    video_count: 120
   wired-italia:
     nome: Wired Italia
     tematico_pc: false
     url: https://www.youtube.com/@WiredItalia/videos
-    video_count: 802
+    video_count: 799
 pagine:
   aree-attesa:
     title: Aree di attesa di Genzano di Roma
@@ -481,6 +481,16 @@ pagine:
     - anchored:
       - vesuvio
       canale: geopop
+      id: XAHnSyWIeOU
+      is_lis: false
+      overlap:
+      - vesuvio
+      score: 2.0
+      titolo: SAI CHE IN QUESTA IMMAGINE DEL VESUVIO CI SONO DUE VULCANI?
+      url: https://youtu.be/XAHnSyWIeOU
+    - anchored:
+      - vesuvio
+      canale: geopop
       id: b1Keep6snGg
       is_lis: false
       overlap:
@@ -488,16 +498,6 @@ pagine:
       score: 2.0
       titolo: VESUVIO - Prima era molto più grande! Uno dei miei primissimi video
       url: https://youtu.be/b1Keep6snGg
-    - anchored:
-      - vesuvio
-      canale: geopop
-      id: kb3-B7bF6HM
-      is_lis: false
-      overlap:
-      - vesuvio
-      score: 2.0
-      titolo: 'Scossa di terremoto a Napoli sul Vesuvio: sintesi della situazione'
-      url: https://youtu.be/kb3-B7bF6HM
   comunicazioni/2026-01-10-terremoto-mar-ionio-costa-calabra-magnitudo-5-1:
     title: Terremoto di magnitudo 5.1 al largo della costa calabra sud-orientale
     url: /comunicazioni/2026-01-10-terremoto-mar-ionio-costa-calabra-magnitudo-5-1/
@@ -541,17 +541,6 @@ pagine:
       url: https://youtu.be/RiIOiejhOHc
     - anchored:
       - magnitudo
-      canale: rai-news
-      id: t5Hblb8DVKQ
-      is_lis: false
-      overlap:
-      - magnitudo
-      - terremoto
-      score: 6.6
-      titolo: 'Messico: terremoto di magnitudo 6.8 fa ribaltare gli scaffali dei supermercati'
-      url: https://youtu.be/t5Hblb8DVKQ
-    - anchored:
-      - magnitudo
       canale: solarino-sismologo
       id: DCI9q2IzFtM
       is_lis: false
@@ -561,6 +550,17 @@ pagine:
       score: 6.6
       titolo: 5 terremoti di magnitudo superiore a 3 nello stesso giorno. Ci sono precedenti?
       url: https://youtu.be/DCI9q2IzFtM
+    - anchored:
+      - magnitudo
+      canale: solarino-sismologo
+      id: F6809gcJmXQ
+      is_lis: false
+      overlap:
+      - magnitudo
+      - terremoto
+      score: 6.6
+      titolo: Terremoti in pillole 14. Richter e la sua magnitudo
+      url: https://youtu.be/F6809gcJmXQ
   comunicazioni/2026-01-15-maltempo-gennaio-richiesta-stato-calamita:
     title: 'Maltempo del 5 e 6 gennaio: il Comune chiede lo stato di calamità naturale'
     url: /comunicazioni/2026-01-15-maltempo-gennaio-richiesta-stato-calamita/
@@ -803,6 +803,16 @@ pagine:
       score: 2.0
       titolo: Sicuri in Montagna - Come chiamare i soccorsi in ambiente impervio
       url: https://youtu.be/-mLtpjwaJVQ
+    - anchored:
+      - montagna
+      canale: cnsas
+      id: 0ntHvTt1IuQ
+      is_lis: false
+      overlap:
+      - montagna
+      score: 2.0
+      titolo: Sicuri in Montagna - Estote parati... Anche in montagna!
+      url: https://youtu.be/0ntHvTt1IuQ
   comunicazioni/2026-01-31-neve-castelli-romani-organizzazione-facile:
     title: 'Neve ai Castelli Romani: cosa fare'
     url: /comunicazioni/2026-01-31-neve-castelli-romani-organizzazione-facile/
@@ -1058,17 +1068,6 @@ pagine:
       url: https://youtu.be/RiIOiejhOHc
     - anchored:
       - magnitudo
-      canale: rai-news
-      id: t5Hblb8DVKQ
-      is_lis: false
-      overlap:
-      - magnitudo
-      - terremoto
-      score: 6.6
-      titolo: 'Messico: terremoto di magnitudo 6.8 fa ribaltare gli scaffali dei supermercati'
-      url: https://youtu.be/t5Hblb8DVKQ
-    - anchored:
-      - magnitudo
       canale: solarino-sismologo
       id: 0ZIMo5GmkTM
       is_lis: false
@@ -1078,6 +1077,17 @@ pagine:
       score: 6.6
       titolo: Terremoti di magnitudo 4 non sono forti. Lo dicono Mercalli e una convenzione tra scienziati
       url: https://youtu.be/0ZIMo5GmkTM
+    - anchored:
+      - magnitudo
+      canale: solarino-sismologo
+      id: F6809gcJmXQ
+      is_lis: false
+      overlap:
+      - magnitudo
+      - terremoto
+      score: 6.6
+      titolo: Terremoti in pillole 14. Richter e la sua magnitudo
+      url: https://youtu.be/F6809gcJmXQ
   comunicazioni/2026-03-11-tohoku-fukushima-2011-tsunami-emergenze-multiple:
     title: 'Tōhoku, 11 marzo 2011: il terremoto, lo tsunami e Fukushima — quindici anni dopo l''emergenza tripla che ha cambiato
       il mondo'
@@ -1189,6 +1199,19 @@ pagine:
       - coronavirus
       - epidemia
       canale: wired-italia
+      id: 56qeUyN2mew
+      is_lis: false
+      overlap:
+      - coronavirus
+      - dell
+      - epidemia
+      score: 12.6
+      titolo: Le tappe dell'epidemia di nuovo coronavirus
+      url: https://youtu.be/56qeUyN2mew
+    - anchored:
+      - coronavirus
+      - epidemia
+      canale: wired-italia
       id: zr6L8DsvNtU
       is_lis: false
       overlap:
@@ -1232,16 +1255,6 @@ pagine:
       score: 6.0
       titolo: Ebola, dentro l’epidemia tra paura e umanità
       url: https://youtu.be/CYjOgc6Ux9s
-    - anchored:
-      - epidemia
-      canale: rai-news
-      id: Oo3Dlj1RPP0
-      is_lis: false
-      overlap:
-      - epidemia
-      score: 6.0
-      titolo: Epidemia di Chikungunya in Cina, scattano le disinfestazioni. Droni e multe contro l'epidemia
-      url: https://youtu.be/Oo3Dlj1RPP0
   comunicazioni/2026-04-06-anniversario-terremoto-abruzzo-2009-fossa:
     title: 'Diciassette anni fa il terremoto dell''Aquila: quando i volontari di Genzano di Roma portarono la speranza a Fossa'
     url: /comunicazioni/2026-04-06-anniversario-terremoto-abruzzo-2009-fossa/
@@ -2238,34 +2251,6 @@ pagine:
       score: 6.0
       titolo: Frana di Arenzano 2016
       url: https://youtu.be/gsBgcnO6qfc
-  comunicazioni/2026-05-06-blackout-interruzione-corrente-cosa-fare:
-    title: 'Blackout: cosa fare quando salta la corrente (anche per ore o giorni)'
-    url: /comunicazioni/2026-05-06-blackout-interruzione-corrente-cosa-fare/
-    video:
-    - anchored:
-      - blackout
-      canale: rai-news
-      id: aG-JNELt430
-      is_lis: false
-      overlap:
-      - blackout
-      score: 6.0
-      titolo: 'Blackout a Mosca: la città senza internet'
-      url: https://youtu.be/aG-JNELt430
-  comunicazioni/2026-05-06-blackout-interruzione-corrente-cosa-fare-facile:
-    title: 'Blackout: cosa fare quando non c''è corrente'
-    url: /comunicazioni/2026-05-06-blackout-interruzione-corrente-cosa-fare-facile/
-    video:
-    - anchored:
-      - blackout
-      canale: rai-news
-      id: aG-JNELt430
-      is_lis: false
-      overlap:
-      - blackout
-      score: 6.0
-      titolo: 'Blackout a Mosca: la città senza internet'
-      url: https://youtu.be/aG-JNELt430
   comunicazioni/2026-05-06-friuli-1976-cinquant-anni-protezione-civile:
     title: 'Friuli 1976, cinquant''anni dopo: il terremoto che ha fatto nascere la protezione civile italiana'
     url: /comunicazioni/2026-05-06-friuli-1976-cinquant-anni-protezione-civile/
@@ -2283,17 +2268,6 @@ pagine:
       score: 13.0
       titolo: 'Friuli, cinquant’anni dopo: quanto siamo preparati a gestire la prossima emergenza sismica?'
       url: https://youtu.be/l1L-etpluYY
-    - anchored:
-      - friuli
-      canale: rai-news
-      id: sn3Mx50QQTQ
-      is_lis: false
-      overlap:
-      - friuli
-      - terremoto
-      score: 6.6
-      titolo: 50 anni fa il devastante terremoto in Friuli
-      url: https://youtu.be/sn3Mx50QQTQ
     - anchored:
       - magnitudo
       - sequenza
@@ -2334,6 +2308,18 @@ pagine:
       score: 3.6
       titolo: Terremoti di magnitudo 4 non sono forti. Lo dicono Mercalli e una convenzione tra scienziati
       url: https://youtu.be/0ZIMo5GmkTM
+    - anchored:
+      - magnitudo
+      canale: solarino-sismologo
+      id: uOeqEtkG4Go
+      is_lis: false
+      overlap:
+      - intensità
+      - magnitudo
+      - terremoto
+      score: 3.6
+      titolo: La "forza" del terremoto. Intensità e magnitudo.
+      url: https://youtu.be/uOeqEtkG4Go
   comunicazioni/2026-05-08-open-day-antincendio-boschivo-aprilia:
     title: I nostri volontari all'Open Day antincendio boschivo del 9 maggio ad Aprilia
     url: /comunicazioni/2026-05-08-open-day-antincendio-boschivo-aprilia/
@@ -2473,16 +2459,6 @@ pagine:
       score: 6.0
       titolo: Etna,  13 giugno 2019, Voragine
       url: https://youtu.be/2uqjdFLU8Jo
-    - anchored:
-      - voragine
-      canale: ingv-vulcani
-      id: SpzLmhWnw38
-      is_lis: false
-      overlap:
-      - voragine
-      score: 6.0
-      titolo: L'attività alla Voragine - giugno 2024
-      url: https://youtu.be/SpzLmhWnw38
     - anchored:
       - voragine
       canale: ingv-vulcani
@@ -3127,20 +3103,6 @@ pagine:
       url: https://youtu.be/7NKVJqnbt8c
     - anchored:
       - montagna
-      - sentiero
-      - sicuri
-      canale: cnsas
-      id: JEhyPLmVrEc
-      is_lis: false
-      overlap:
-      - montagna
-      - sentiero
-      - sicuri
-      score: 10.0
-      titolo: 'Sicuri sul Sentiero 2022 - Quando il Paese fa rete: montagna e sicurezza'
-      url: https://youtu.be/JEhyPLmVrEc
-    - anchored:
-      - montagna
       - sicuri
       canale: cnsas
       id: ka1TVa3ZAUw
@@ -3167,6 +3129,19 @@ pagine:
       score: 9.2
       titolo: 'Sicuri in Montagna - Freeride: free... Ma con delle regole'
       url: https://youtu.be/YMfRmwyiQv4
+    - anchored:
+      - montagna
+      - sicuri
+      canale: cnsas
+      id: IWz8cJyJWsQ
+      is_lis: false
+      overlap:
+      - montagna
+      - salita
+      - sicuri
+      score: 9.0
+      titolo: 'Sicuri in Montagna: scialpinismo, la salita'
+      url: https://youtu.be/IWz8cJyJWsQ
   comunicazioni/2026-05-30-escursioni-estive-sicurezza-montagna-castelli-facile:
     title: 'Escursioni in montagna: come stare al sicuro'
     url: /comunicazioni/2026-05-30-escursioni-estive-sicurezza-montagna-castelli-facile/
@@ -4708,7 +4683,7 @@ pagine:
       is_lis: false
       overlap: []
       score: 10.0
-      titolo: 'The Viareggio train disaster: A 3D reconstruction and investigation of its causes'
+      titolo: We explain the Viareggio train accident and its causes with a 3D reconstruction
       url: https://youtu.be/tnVy7Bl35Wg
   comunicazioni/2026-06-30-bilancio-primo-mese-aib-2026:
     title: 'Le prime settimane di campagna AIB: il punto al 30 giugno'
@@ -4742,20 +4717,6 @@ pagine:
       score: 8.4
       titolo: 'Campagna antincendio boschivo: lo spot del progetto OFIDIA2'
       url: https://youtu.be/qhaxcNNmi-E
-  comunicazioni/2026-07-01-luglio-mese-piu-caldo-statistico:
-    title: 'Luglio: storicamente il mese più caldo dell''anno'
-    url: /comunicazioni/2026-07-01-luglio-mese-piu-caldo-statistico/
-    video:
-    - anchored:
-      - piena
-      canale: natgeo-italia
-      id: 87iroPg26Qk
-      is_lis: false
-      overlap:
-      - piena
-      score: 2.0
-      titolo: Nel crepuscolo artico, la luna piena sorge mentre un orso polare si muove tra le rocce
-      url: https://youtu.be/87iroPg26Qk
   comunicazioni/2026-07-03-iride-costellazione-osservazione-terra-operativa:
     title: 'IRIDE operativa nel 2026: i nuovi occhi italiani sul territorio'
     url: /comunicazioni/2026-07-03-iride-costellazione-osservazione-terra-operativa/
@@ -4871,17 +4832,6 @@ pagine:
     title: 'Seveso, 10 luglio 1976: cinquant''anni dal disastro chimico che ha generato le direttive europee sui rischi industriali'
     url: /comunicazioni/2026-07-10-seveso-1976-cinquant-anni-direttiva-europea/
     video:
-    - anchored:
-      - seveso
-      canale: rai-news
-      id: Zh_2N7Wulus
-      is_lis: false
-      overlap:
-      - case
-      - seveso
-      score: 6.6
-      titolo: 'L''acqua invade le cantine e le case: l''esondazione del Seveso, ondata di maltempo'
-      url: https://youtu.be/Zh_2N7Wulus
     - anchored:
       - diossina
       canale: rai-news
@@ -5173,17 +5123,6 @@ pagine:
     video:
     - anchored:
       - satellite
-      canale: link4universe
-      id: ENiPspSKxXM
-      is_lis: false
-      overlap:
-      - altri
-      - satellite
-      score: 2.2
-      titolo: 'MEV-2 pronto al lancio : il satellite "meccanico" che ripara altri satelliti'
-      url: https://youtu.be/ENiPspSKxXM
-    - anchored:
-      - satellite
       canale: ingv-vulcani
       id: -7lSBNfnToM
       is_lis: false
@@ -5222,6 +5161,16 @@ pagine:
       score: 2.0
       titolo: Etna, 18 febbraio 2021 – L’eruzione vista dal satellite (2)
       url: https://youtu.be/3oFaI9yE7nQ
+    - anchored:
+      - satellite
+      canale: ingv-vulcani
+      id: 5ReEp8UbRmU
+      is_lis: false
+      overlap:
+      - satellite
+      score: 2.0
+      titolo: Etna, 16 febbraio 2021 – L’eruzione vista dal satellite
+      url: https://youtu.be/5ReEp8UbRmU
   comunicazioni/2026-07-18-siccita-gestione-risorsa-idrica:
     title: 'Siccità estiva: gestire la risorsa idrica come cittadini'
     url: /comunicazioni/2026-07-18-siccita-gestione-risorsa-idrica/
@@ -5329,6 +5278,17 @@ pagine:
     title: 'Un fine settimana di fuoco: quattro interventi tra Velletri, Nemi e Aprilia'
     url: /comunicazioni/2026-07-20-fine-settimana-incendi-velletri-nemi-aprilia/
     video:
+    - anchored:
+      - rogo
+      canale: rai-news
+      id: C4LRWz7Cyrk
+      is_lis: false
+      overlap:
+      - alcune
+      - rogo
+      score: 2.6
+      titolo: 'Andalusia, carbonizzati in auto: il dramma di alcune vittime del rogo di Los Gallardos'
+      url: https://youtu.be/C4LRWz7Cyrk
     - anchored:
       - rogo
       canale: rai-news
@@ -6021,34 +5981,6 @@ pagine:
       score: 6.0
       titolo: Chi ha paura dei temporali?
       url: https://youtu.be/kT-m1l4haIQ
-  comunicazioni/2026-08-07-blackout-estivi-come-affrontarli:
-    title: 'Blackout elettrici estivi: perché accadono e come affrontarli'
-    url: /comunicazioni/2026-08-07-blackout-estivi-come-affrontarli/
-    video:
-    - anchored:
-      - blackout
-      canale: rai-news
-      id: aG-JNELt430
-      is_lis: false
-      overlap:
-      - blackout
-      score: 6.0
-      titolo: 'Blackout a Mosca: la città senza internet'
-      url: https://youtu.be/aG-JNELt430
-  comunicazioni/2026-08-07-blackout-estivi-come-affrontarli-facile:
-    title: 'Blackout: cosa fare quando manca la corrente'
-    url: /comunicazioni/2026-08-07-blackout-estivi-come-affrontarli-facile/
-    video:
-    - anchored:
-      - blackout
-      canale: rai-news
-      id: aG-JNELt430
-      is_lis: false
-      overlap:
-      - blackout
-      score: 6.0
-      titolo: 'Blackout a Mosca: la città senza internet'
-      url: https://youtu.be/aG-JNELt430
   comunicazioni/2026-08-09-fulmini-come-proteggersi:
     title: 'Fulmini in estate: come proteggersi all''aperto e in casa'
     url: /comunicazioni/2026-08-09-fulmini-come-proteggersi/
@@ -6326,19 +6258,17 @@ pagine:
       titolo: Ponte Morandi, sette anni fa il crollo che spezzò 43 vite
       url: https://youtu.be/F_mzBvpkzl8
     - anchored:
-      - genova
       - morandi
       - ponte
-      canale: rai-news
-      id: H-IP992uZwc
+      canale: solarino-sismologo
+      id: D6L92HN1xYE
       is_lis: false
       overlap:
-      - genova
       - morandi
       - ponte
-      score: 14.0
-      titolo: 'Genova si ferma: 8 anni fa la tragedia del Ponte Morandi'
-      url: https://youtu.be/H-IP992uZwc
+      score: 12.0
+      titolo: Terremoto a seguito della demolizione del ponte Morandi
+      url: https://youtu.be/D6L92HN1xYE
   comunicazioni/2026-08-15-ferragosto-incendio-marino-valle-dei-preti:
     title: 'Un Ferragosto col mezzo antincendio: sterpaglie e canneto in fiamme a Marino'
     url: /comunicazioni/2026-08-15-ferragosto-incendio-marino-valle-dei-preti/
@@ -6355,21 +6285,6 @@ pagine:
       score: 3.4
       titolo: 'Glossario in LIS: CAMPAGNA ANTINCENDIO BOSCHIVO ESTIVA'
       url: https://youtu.be/GVKQznWv4eE
-  comunicazioni/2026-08-18-maltempo-albero-corso-genzano:
-    title: 'Vento improvviso sul centro di Genzano: albero caduto sul Corso, nessun ferito'
-    url: /comunicazioni/2026-08-18-maltempo-albero-corso-genzano/
-    video:
-    - anchored:
-      - raffica
-      canale: rai-news
-      id: SgK075b5CaY
-      is_lis: false
-      overlap:
-      - raffica
-      - viene
-      score: 3.0
-      titolo: Una raffica di esplosioni e il viadotto viene giù
-      url: https://youtu.be/SgK075b5CaY
   comunicazioni/2026-08-18-siccita-lazio-risorsa-idrica:
     title: 'Siccità nel Lazio: come viene gestita e cosa può fare il cittadino'
     url: /comunicazioni/2026-08-18-siccita-lazio-risorsa-idrica/
@@ -7040,17 +6955,6 @@ pagine:
     video:
     - anchored:
       - satellite
-      canale: link4universe
-      id: ENiPspSKxXM
-      is_lis: false
-      overlap:
-      - satellite
-      - satelliti
-      score: 7.0
-      titolo: 'MEV-2 pronto al lancio : il satellite "meccanico" che ripara altri satelliti'
-      url: https://youtu.be/ENiPspSKxXM
-    - anchored:
-      - satellite
       canale: ingv-vulcani
       id: -7lSBNfnToM
       is_lis: false
@@ -7089,22 +6993,20 @@ pagine:
       score: 6.0
       titolo: Etna, 18 febbraio 2021 – L’eruzione vista dal satellite (2)
       url: https://youtu.be/3oFaI9yE7nQ
+    - anchored:
+      - satellite
+      canale: ingv-vulcani
+      id: 5ReEp8UbRmU
+      is_lis: false
+      overlap:
+      - satellite
+      score: 6.0
+      titolo: Etna, 16 febbraio 2021 – L’eruzione vista dal satellite
+      url: https://youtu.be/5ReEp8UbRmU
   comunicazioni/2026-09-02-cosmo-skymed-frana-niscemi-satelliti-emergenza:
     title: 'Quattrocento immagini in ventiquattro ore: i satelliti italiani dentro un''emergenza'
     url: /comunicazioni/2026-09-02-cosmo-skymed-frana-niscemi-satelliti-emergenza/
     video:
-    - anchored:
-      - satellite
-      - satelliti
-      canale: link4universe
-      id: ENiPspSKxXM
-      is_lis: false
-      overlap:
-      - satellite
-      - satelliti
-      score: 8.0
-      titolo: 'MEV-2 pronto al lancio : il satellite "meccanico" che ripara altri satelliti'
-      url: https://youtu.be/ENiPspSKxXM
     - anchored:
       - frana
       - niscemi
@@ -7153,6 +7055,18 @@ pagine:
       score: 4.0
       titolo: La mensa allestita presso il palazzetto dello sport Pio La Torre – Frana Niscemi 2026
       url: https://youtu.be/YKzuDqox1qE
+    - anchored:
+      - frana
+      - niscemi
+      canale: dpc-gov
+      id: k90I_coJTsA
+      is_lis: false
+      overlap:
+      - frana
+      - niscemi
+      score: 4.0
+      titolo: Operazioni di salvataggio animali – Frana Niscemi 2026
+      url: https://youtu.be/k90I_coJTsA
   comunicazioni/2026-09-03-temporali-settembre-prevenzione:
     title: 'Temporali di settembre: come riconoscerli e proteggersi'
     url: /comunicazioni/2026-09-03-temporali-settembre-prevenzione/
@@ -7187,31 +7101,6 @@ pagine:
     video:
     - anchored:
       - satellite
-      - satelliti
-      canale: link4universe
-      id: ENiPspSKxXM
-      is_lis: false
-      overlap:
-      - altri
-      - lancio
-      - satellite
-      - satelliti
-      score: 9.2
-      titolo: 'MEV-2 pronto al lancio : il satellite "meccanico" che ripara altri satelliti'
-      url: https://youtu.be/ENiPspSKxXM
-    - anchored:
-      - satellite
-      canale: link4universe
-      id: T-wp_8A2eRE
-      is_lis: false
-      overlap:
-      - lancio
-      - satellite
-      score: 7.0
-      titolo: LIVE - Lancio RocketLab - satellite MIKURA-I
-      url: https://youtu.be/T-wp_8A2eRE
-    - anchored:
-      - satellite
       canale: ingv-vulcani
       id: -7lSBNfnToM
       is_lis: false
@@ -7240,6 +7129,26 @@ pagine:
       score: 6.0
       titolo: Etna, 7 marzo 2021 – L’eruzione vista dal satellite (2)
       url: https://youtu.be/1HBw30dCsQU
+    - anchored:
+      - satellite
+      canale: ingv-vulcani
+      id: 3oFaI9yE7nQ
+      is_lis: false
+      overlap:
+      - satellite
+      score: 6.0
+      titolo: Etna, 18 febbraio 2021 – L’eruzione vista dal satellite (2)
+      url: https://youtu.be/3oFaI9yE7nQ
+    - anchored:
+      - satellite
+      canale: ingv-vulcani
+      id: 5ReEp8UbRmU
+      is_lis: false
+      overlap:
+      - satellite
+      score: 6.0
+      titolo: Etna, 16 febbraio 2021 – L’eruzione vista dal satellite
+      url: https://youtu.be/5ReEp8UbRmU
   comunicazioni/2026-09-04-fulmini-protezione-civile-autoprotezione-facile:
     title: 'Fulmini: cosa fare per stare al sicuro'
     url: /comunicazioni/2026-09-04-fulmini-protezione-civile-autoprotezione-facile/
@@ -7446,16 +7355,6 @@ pagine:
       score: 2.2
       titolo: Io non rischio Alluvione – Cosa fare durante un’allerta, durante e dopo un’alluvione
       url: https://youtu.be/DbGSeVbDLCg
-    - anchored:
-      - piena
-      canale: natgeo-italia
-      id: 87iroPg26Qk
-      is_lis: false
-      overlap:
-      - piena
-      score: 2.0
-      titolo: Nel crepuscolo artico, la luna piena sorge mentre un orso polare si muove tra le rocce
-      url: https://youtu.be/87iroPg26Qk
   comunicazioni/2026-09-11-pioggia-alberi-tombini-voragine-otto-interventi:
     title: 'Un giorno di pioggia: otto interventi tra alberi caduti, tombini e una voragine'
     url: /comunicazioni/2026-09-11-pioggia-alberi-tombini-voragine-otto-interventi/
@@ -7480,16 +7379,6 @@ pagine:
       score: 6.0
       titolo: Etna,  13 giugno 2019, Voragine
       url: https://youtu.be/2uqjdFLU8Jo
-    - anchored:
-      - voragine
-      canale: ingv-vulcani
-      id: SpzLmhWnw38
-      is_lis: false
-      overlap:
-      - voragine
-      score: 6.0
-      titolo: L'attività alla Voragine - giugno 2024
-      url: https://youtu.be/SpzLmhWnw38
     - anchored:
       - voragine
       canale: ingv-vulcani
@@ -8086,14 +7975,14 @@ pagine:
     - anchored:
       - vulcano
       canale: geopop
-      id: _6QHp5XkI0Q
+      id: XAHnSyWIeOU
       is_lis: false
       overlap:
-      - stromboli
+      - vesuvio
       - vulcano
       score: 7.0
-      titolo: 'La storia vulcanica di Stromboli: come e quando si è formato il vulcano delle Eolie?'
-      url: https://youtu.be/_6QHp5XkI0Q
+      titolo: SAI CHE IN QUESTA IMMAGINE DEL VESUVIO CI SONO DUE VULCANI?
+      url: https://youtu.be/XAHnSyWIeOU
   comunicazioni/2026-09-26-marche-umbria-1997-basilica-assisi:
     title: 'Marche-Umbria, 26 settembre 1997: il terremoto che fece crollare la volta della Basilica di Assisi'
     url: /comunicazioni/2026-09-26-marche-umbria-1997-basilica-assisi/
@@ -8269,6 +8158,17 @@ pagine:
     video:
     - anchored:
       - messina
+      canale: rai-news
+      id: NSgEFMyBC4c
+      is_lis: false
+      overlap:
+      - area
+      - messina
+      score: 6.6
+      titolo: Hunters killed in Messina area, sole survivor arrested for murder
+      url: https://youtu.be/NSgEFMyBC4c
+    - anchored:
+      - messina
       canale: ingv-terremoti
       id: UgAcbTC4rbA
       is_lis: false
@@ -8279,14 +8179,14 @@ pagine:
       url: https://youtu.be/UgAcbTC4rbA
     - anchored:
       - messina
-      canale: rai-news
-      id: joSbx3t6lhI
+      canale: natgeo-italia
+      id: o4BFEUB_0ak
       is_lis: false
       overlap:
       - messina
       score: 6.0
-      titolo: 'Antonello da Messina, il giallo del MuMe: ritrovate due opere rubate, quattro ancora sparite'
-      url: https://youtu.be/joSbx3t6lhI
+      titolo: 'Nat Geo Italia: nel numero di maggio la vita sullo Stretto di Messina e tanto altro'
+      url: https://youtu.be/o4BFEUB_0ak
   comunicazioni/2026-10-05-geoportali-strumenti-digitali-rischio:
     title: 'Geoportali: come leggere le mappe di rischio del proprio territorio'
     url: /comunicazioni/2026-10-05-geoportali-strumenti-digitali-rischio/
@@ -8361,16 +8261,6 @@ pagine:
       score: 6.6
       titolo: 'Codice rosso - Salvataggi in mare: Genova. Pericolo in fondo al mare'
       url: https://youtu.be/0D9l-vhRadU
-    - anchored:
-      - genova
-      canale: rai-news
-      id: H-IP992uZwc
-      is_lis: false
-      overlap:
-      - genova
-      score: 6.0
-      titolo: 'Genova si ferma: 8 anni fa la tragedia del Ponte Morandi'
-      url: https://youtu.be/H-IP992uZwc
     - anchored:
       - genova
       canale: solarino-sismologo
@@ -8489,20 +8379,6 @@ pagine:
       score: 13.0
       titolo: 'Il disastro del Vajont: l’analisi geologica e la ricostruzione della tragedia del 9 ottobre 1963'
       url: https://youtu.be/xUtCwhN8-pQ
-  comunicazioni/2026-10-10-blackout-nazionale-come-si-prepara-un-paese:
-    title: 'Blackout nazionale: come si prepara un Paese a restare senza corrente'
-    url: /comunicazioni/2026-10-10-blackout-nazionale-come-si-prepara-un-paese/
-    video:
-    - anchored:
-      - blackout
-      canale: rai-news
-      id: aG-JNELt430
-      is_lis: false
-      overlap:
-      - blackout
-      score: 6.0
-      titolo: 'Blackout a Mosca: la città senza internet'
-      url: https://youtu.be/aG-JNELt430
   comunicazioni/2026-10-10-nobel-radio-defibrillatore-kit-emergenza:
     title: 'Dalla radio di Marconi al defibrillatore: i Nobel dentro il soccorso'
     url: /comunicazioni/2026-10-10-nobel-radio-defibrillatore-kit-emergenza/
@@ -8538,32 +8414,6 @@ pagine:
     url: /comunicazioni/2026-10-10-sentinel-3c-prime-immagini-italia/
     video:
     - anchored:
-      - lancio
-      - satellite
-      canale: link4universe
-      id: ENiPspSKxXM
-      is_lis: false
-      overlap:
-      - altri
-      - lancio
-      - satellite
-      - satelliti
-      score: 5.2
-      titolo: 'MEV-2 pronto al lancio : il satellite "meccanico" che ripara altri satelliti'
-      url: https://youtu.be/ENiPspSKxXM
-    - anchored:
-      - lancio
-      - satellite
-      canale: link4universe
-      id: T-wp_8A2eRE
-      is_lis: false
-      overlap:
-      - lancio
-      - satellite
-      score: 4.0
-      titolo: LIVE - Lancio RocketLab - satellite MIKURA-I
-      url: https://youtu.be/T-wp_8A2eRE
-    - anchored:
       - satellite
       canale: ingv-vulcani
       id: -7lSBNfnToM
@@ -8596,6 +8446,28 @@ pagine:
       score: 3.0
       titolo: Etna, 7 marzo 2021 – L’eruzione vista dal satellite (2)
       url: https://youtu.be/1HBw30dCsQU
+    - anchored:
+      - satellite
+      canale: ingv-vulcani
+      id: 3oFaI9yE7nQ
+      is_lis: false
+      overlap:
+      - satellite
+      - vista
+      score: 3.0
+      titolo: Etna, 18 febbraio 2021 – L’eruzione vista dal satellite (2)
+      url: https://youtu.be/3oFaI9yE7nQ
+    - anchored:
+      - satellite
+      canale: ingv-vulcani
+      id: 5ReEp8UbRmU
+      is_lis: false
+      overlap:
+      - satellite
+      - vista
+      score: 3.0
+      titolo: Etna, 16 febbraio 2021 – L’eruzione vista dal satellite
+      url: https://youtu.be/5ReEp8UbRmU
   comunicazioni/2026-10-11-genova-2014-alluvione-bisagno-tre-anni-dopo:
     title: 'Genova, 9 ottobre 2014: il Bisagno esonda di nuovo, tre anni dopo il Fereggiano'
     url: /comunicazioni/2026-10-11-genova-2014-alluvione-bisagno-tre-anni-dopo/
@@ -8612,16 +8484,6 @@ pagine:
       score: 7.2
       titolo: 'Codice rosso - Salvataggi in mare: Genova. Pericolo in fondo al mare'
       url: https://youtu.be/0D9l-vhRadU
-    - anchored:
-      - genova
-      canale: rai-news
-      id: H-IP992uZwc
-      is_lis: false
-      overlap:
-      - genova
-      score: 6.0
-      titolo: 'Genova si ferma: 8 anni fa la tragedia del Ponte Morandi'
-      url: https://youtu.be/H-IP992uZwc
     - anchored:
       - genova
       canale: solarino-sismologo
@@ -9072,7 +8934,7 @@ pagine:
       is_lis: false
       overlap: []
       score: 10.0
-      titolo: 'Esplosione al deposito Eni di Calenzano: le possibili cause del disastro'
+      titolo: 'Explosion at the Eni depot in Calenzano: the possible causes of the disaster'
       url: https://youtu.be/6WMacaxW-ck
     - anchored: []
       canale: geopop
@@ -9101,29 +8963,24 @@ pagine:
       url: https://youtu.be/UgAcbTC4rbA
     - anchored:
       - messina
-      canale: rai-news
-      id: joSbx3t6lhI
+      canale: natgeo-italia
+      id: o4BFEUB_0ak
       is_lis: false
       overlap:
       - messina
-      - quattro
-      score: 2.6
-      titolo: 'Antonello da Messina, il giallo del MuMe: ritrovate due opere rubate, quattro ancora sparite'
-      url: https://youtu.be/joSbx3t6lhI
-  comunicazioni/2026-10-23-strade-allagate-auto-sottopassi-facile:
-    title: 'Strada piena d''acqua: con l''auto non si passa'
-    url: /comunicazioni/2026-10-23-strade-allagate-auto-sottopassi-facile/
-    video:
+      score: 2.0
+      titolo: 'Nat Geo Italia: nel numero di maggio la vita sullo Stretto di Messina e tanto altro'
+      url: https://youtu.be/o4BFEUB_0ak
     - anchored:
-      - piena
-      canale: natgeo-italia
-      id: 87iroPg26Qk
+      - messina
+      canale: rai-news
+      id: NSgEFMyBC4c
       is_lis: false
       overlap:
-      - piena
-      score: 6.0
-      titolo: Nel crepuscolo artico, la luna piena sorge mentre un orso polare si muove tra le rocce
-      url: https://youtu.be/87iroPg26Qk
+      - messina
+      score: 2.0
+      titolo: Hunters killed in Messina area, sole survivor arrested for murder
+      url: https://youtu.be/NSgEFMyBC4c
   comunicazioni/2026-10-24-come-nasce-allerta-meteo-video-3d:
     title: 'Come nasce un''allerta meteo: un video in 3D'
     url: /comunicazioni/2026-10-24-come-nasce-allerta-meteo-video-3d/
@@ -9435,19 +9292,6 @@ pagine:
     video:
     - anchored:
       - satellite
-      canale: link4universe
-      id: ENiPspSKxXM
-      is_lis: false
-      overlap:
-      - altri
-      - pronto
-      - satellite
-      - satelliti
-      score: 8.2
-      titolo: 'MEV-2 pronto al lancio : il satellite "meccanico" che ripara altri satelliti'
-      url: https://youtu.be/ENiPspSKxXM
-    - anchored:
-      - satellite
       canale: ingv-vulcani
       id: -7lSBNfnToM
       is_lis: false
@@ -9486,6 +9330,16 @@ pagine:
       score: 6.0
       titolo: Etna, 18 febbraio 2021 – L’eruzione vista dal satellite (2)
       url: https://youtu.be/3oFaI9yE7nQ
+    - anchored:
+      - satellite
+      canale: ingv-vulcani
+      id: 5ReEp8UbRmU
+      is_lis: false
+      overlap:
+      - satellite
+      score: 6.0
+      titolo: Etna, 16 febbraio 2021 – L’eruzione vista dal satellite
+      url: https://youtu.be/5ReEp8UbRmU
   comunicazioni/2026-10-27-sos-satellite-telefono-senza-campo-facile:
     title: Chiedere aiuto con il satellite quando non c'è campo
     url: /comunicazioni/2026-10-27-sos-satellite-telefono-senza-campo-facile/
@@ -9652,16 +9506,6 @@ pagine:
       score: 6.0
       titolo: Una Super-Tempesta di Meteore in Arrivo?
       url: https://youtu.be/Z51K4zh0APg
-    - anchored:
-      - tempesta
-      canale: link4universe
-      id: dbtYw22YtLU
-      is_lis: false
-      overlap:
-      - tempesta
-      score: 6.0
-      titolo: Il Titanic "affondato" da una tempesta solare ?
-      url: https://youtu.be/dbtYw22YtLU
   comunicazioni/2026-10-29-terremoto-dalla-a-alla-z-video-3d:
     title: 'Il terremoto dalla A alla Z: un video in 3D, da Messina 1908 a oggi'
     url: /comunicazioni/2026-10-29-terremoto-dalla-a-alla-z-video-3d/
@@ -9681,14 +9525,26 @@ pagine:
       url: https://youtu.be/UgAcbTC4rbA
     - anchored:
       - messina
-      canale: rai-news
-      id: joSbx3t6lhI
+      canale: natgeo-italia
+      id: o4BFEUB_0ak
       is_lis: false
       overlap:
       - messina
-      score: 6.0
-      titolo: 'Antonello da Messina, il giallo del MuMe: ritrovate due opere rubate, quattro ancora sparite'
-      url: https://youtu.be/joSbx3t6lhI
+      - stretto
+      score: 7.0
+      titolo: 'Nat Geo Italia: nel numero di maggio la vita sullo Stretto di Messina e tanto altro'
+      url: https://youtu.be/o4BFEUB_0ak
+    - anchored:
+      - messina
+      canale: rai-news
+      id: NSgEFMyBC4c
+      is_lis: false
+      overlap:
+      - area
+      - messina
+      score: 6.6
+      titolo: Hunters killed in Messina area, sole survivor arrested for murder
+      url: https://youtu.be/NSgEFMyBC4c
     - anchored:
       - faglie
       canale: geopop
@@ -9711,16 +9567,6 @@ pagine:
       score: 3.0
       titolo: 'Sequenza sismica in Pianura Padana 2012: Le Faglie Sepolte'
       url: https://youtu.be/vqcZOSupPMg
-    - anchored:
-      - faglie
-      canale: geopop
-      id: gUOcDWN47Ws
-      is_lis: false
-      overlap:
-      - faglie
-      score: 2.0
-      titolo: '#2 FREE WEBINAR - Le faglie inverse, una visione dal mondo dell''industria dell''esplorazione'
-      url: https://youtu.be/gUOcDWN47Ws
   comunicazioni/2026-10-30-norcia-2016-decimo-anniversario-sequenza-centro-italia:
     title: 'Norcia, 30 ottobre 2016: la scossa più forte d''Italia degli ultimi 30 anni'
     url: /comunicazioni/2026-10-30-norcia-2016-decimo-anniversario-sequenza-centro-italia/
@@ -9933,17 +9779,6 @@ pagine:
     title: 'Genova, 4 novembre 2011: l''alluvione del Fereggiano e la lezione dei rii tombati'
     url: /comunicazioni/2026-11-04-genova-2011-alluvione-fereggiano/
     video:
-    - anchored:
-      - genova
-      canale: rai-news
-      id: H-IP992uZwc
-      is_lis: false
-      overlap:
-      - genova
-      - tragedia
-      score: 7.0
-      titolo: 'Genova si ferma: 8 anni fa la tragedia del Ponte Morandi'
-      url: https://youtu.be/H-IP992uZwc
     - anchored:
       - genova
       canale: natgeo-italia
@@ -11083,18 +10918,6 @@ pagine:
     video:
     - anchored:
       - friuli
-      canale: rai-news
-      id: sn3Mx50QQTQ
-      is_lis: false
-      overlap:
-      - devastante
-      - friuli
-      - terremoto
-      score: 7.4
-      titolo: 50 anni fa il devastante terremoto in Friuli
-      url: https://youtu.be/sn3Mx50QQTQ
-    - anchored:
-      - friuli
       canale: ingv-terremoti
       id: l1L-etpluYY
       is_lis: false
@@ -11283,6 +11106,70 @@ pagine:
       score: 2.6
       titolo: 'Glossario in LIS: COC - Centro Operativo Comunale'
       url: https://youtu.be/Q9JaOMzqd1w
+  comunicazioni/2026-12-01-regione-lazio-350mila-euro-dpi-antincendio-boschivo-volontari:
+    title: 'Regione Lazio: 350 mila euro per i dispositivi di protezione dei volontari antincendio boschivo'
+    url: /comunicazioni/2026-12-01-regione-lazio-350mila-euro-dpi-antincendio-boschivo-volontari/
+    video:
+    - anchored:
+      - antincendio
+      - boschivo
+      canale: abili-a-proteggere
+      id: GVKQznWv4eE
+      is_lis: true
+      overlap:
+      - antincendio
+      - boschivo
+      score: 3.6
+      titolo: 'Glossario in LIS: CAMPAGNA ANTINCENDIO BOSCHIVO ESTIVA'
+      url: https://youtu.be/GVKQznWv4eE
+    - anchored:
+      - boschivo
+      canale: dpc-gov
+      id: 4UBxxIfaGL4
+      is_lis: false
+      overlap:
+      - boschivo
+      - incendio
+      - rischio
+      score: 2.2
+      titolo: Spot 2006 sul rischio incendi boschivi
+      url: https://youtu.be/4UBxxIfaGL4
+    - anchored:
+      - boschivo
+      canale: dpc-gov
+      id: 53yYyLsFW3Q
+      is_lis: false
+      overlap:
+      - boschivo
+      - incendio
+      - rischio
+      score: 2.2
+      titolo: Spot 2012 sul rischio incendi boschivi
+      url: https://youtu.be/53yYyLsFW3Q
+    - anchored:
+      - boschivo
+      canale: io-non-rischio
+      id: 9tYSNBQY7OY
+      is_lis: true
+      overlap:
+      - boschivo
+      - incendio
+      - rischio
+      score: 2.2
+      titolo: Io non rischio Incendi Boschivi – Cosa sapere e cosa fare fin da subito
+      url: https://youtu.be/9tYSNBQY7OY
+    - anchored:
+      - boschivo
+      canale: io-non-rischio
+      id: pvk-P_5WBBw
+      is_lis: true
+      overlap:
+      - boschivo
+      - incendio
+      - rischio
+      score: 2.2
+      titolo: Io non rischio Incendi Boschivi – Domande e risposte
+      url: https://youtu.be/pvk-P_5WBBw
   comunicazioni/2026-12-02-neve-e-ghiaccio-preparazione:
     title: 'Neve e ghiaccio: prepararsi per l''inverno rigido'
     url: /comunicazioni/2026-12-02-neve-e-ghiaccio-preparazione/
@@ -11329,6 +11216,30 @@ pagine:
       overlap:
       - neve
       score: 6.0
+      titolo: 'Sicuri in Montagna - Racchette da neve: istruzioni per l''uso'
+      url: https://youtu.be/_eRFm4JSkYs
+  comunicazioni/2026-12-02-spazzaneve-spargisale-mezzo-polivalente-video-3d-facile:
+    title: Lo spazzaneve e lo spargisale del Gruppo
+    url: /comunicazioni/2026-12-02-spazzaneve-spargisale-mezzo-polivalente-video-3d-facile/
+    video:
+    - anchored:
+      - neve
+      canale: cnsas
+      id: CyIq3dZGscc
+      is_lis: false
+      overlap:
+      - neve
+      score: 2.0
+      titolo: 'Covid-19: “Sì allo sport in montagna, ma quest’anno prima la prudenza”. Sicuri sulla Neve 2021'
+      url: https://youtu.be/CyIq3dZGscc
+    - anchored:
+      - neve
+      canale: cnsas
+      id: _eRFm4JSkYs
+      is_lis: false
+      overlap:
+      - neve
+      score: 2.0
       titolo: 'Sicuri in Montagna - Racchette da neve: istruzioni per l''uso'
       url: https://youtu.be/_eRFm4JSkYs
   comunicazioni/2026-12-03-giornata-persone-disabilita:
@@ -11665,14 +11576,25 @@ pagine:
       url: https://youtu.be/UgAcbTC4rbA
     - anchored:
       - messina
+      canale: natgeo-italia
+      id: o4BFEUB_0ak
+      is_lis: false
+      overlap:
+      - messina
+      - stretto
+      score: 7.0
+      titolo: 'Nat Geo Italia: nel numero di maggio la vita sullo Stretto di Messina e tanto altro'
+      url: https://youtu.be/o4BFEUB_0ak
+    - anchored:
+      - messina
       canale: rai-news
-      id: joSbx3t6lhI
+      id: NSgEFMyBC4c
       is_lis: false
       overlap:
       - messina
       score: 6.0
-      titolo: 'Antonello da Messina, il giallo del MuMe: ritrovate due opere rubate, quattro ancora sparite'
-      url: https://youtu.be/joSbx3t6lhI
+      titolo: Hunters killed in Messina area, sole survivor arrested for murder
+      url: https://youtu.be/NSgEFMyBC4c
     - anchored:
       - magnitudo
       canale: ingv-terremoti
@@ -11697,18 +11619,6 @@ pagine:
       score: 3.6
       titolo: 'Sequenza sismica in Pianura Padana 2012: il terremoto di magnitudo 5.1 del 3 giugno'
       url: https://youtu.be/RiIOiejhOHc
-    - anchored:
-      - magnitudo
-      canale: solarino-sismologo
-      id: F6809gcJmXQ
-      is_lis: false
-      overlap:
-      - magnitudo
-      - richter
-      - terremoto
-      score: 3.6
-      titolo: Terremoti in pillole 14. Richter e la sua magnitudo
-      url: https://youtu.be/F6809gcJmXQ
   comunicazioni/2026-12-29-vacanze-in-montagna-valanghe-sicurezza:
     title: 'Vacanze sulla neve: il bollettino valanghe e le regole per chi va in montagna'
     url: /comunicazioni/2026-12-29-vacanze-in-montagna-valanghe-sicurezza/
@@ -12769,32 +12679,15 @@ pagine:
     url: /comunicazioni/2027-05-03-senigallia-2014-alluvione-misa/
     video:
     - anchored:
-      - esondazione
+      - evacuate
       canale: rai-news
-      id: Zh_2N7Wulus
+      id: qxqDOFDc7h0
       is_lis: false
       overlap:
-      - acqua
-      - cantine
-      - case
-      - esondazione
-      score: 7.8
-      titolo: 'L''acqua invade le cantine e le case: l''esondazione del Seveso, ondata di maltempo'
-      url: https://youtu.be/Zh_2N7Wulus
-  comunicazioni/2027-08-20-raganello-2018-piena-torrente:
-    title: 'Gole del Raganello, 20 agosto 2018: la piena improvvisa nella forra di Civita'
-    url: /comunicazioni/2027-08-20-raganello-2018-piena-torrente/
-    video:
-    - anchored:
-      - piena
-      canale: natgeo-italia
-      id: 87iroPg26Qk
-      is_lis: false
-      overlap:
-      - piena
-      score: 6.0
-      titolo: Nel crepuscolo artico, la luna piena sorge mentre un orso polare si muove tra le rocce
-      url: https://youtu.be/87iroPg26Qk
+      - evacuate
+      score: 2.0
+      titolo: 'L''uragano Melissa fa paura: già 600mila persone evacuate a Cuba'
+      url: https://youtu.be/qxqDOFDc7h0
   comunicazioni/2027-10-13-nord-ovest-2000-alluvione-piemonte-valle-d-aosta:
     title: 'Nord-Ovest, 13-16 ottobre 2000: l''alluvione di Piemonte e Valle d''Aosta'
     url: /comunicazioni/2027-10-13-nord-ovest-2000-alluvione-piemonte-valle-d-aosta/
@@ -13034,16 +12927,6 @@ pagine:
       score: 2.0
       titolo: Una Super-Tempesta di Meteore in Arrivo?
       url: https://youtu.be/Z51K4zh0APg
-    - anchored:
-      - tempesta
-      canale: link4universe
-      id: dbtYw22YtLU
-      is_lis: false
-      overlap:
-      - tempesta
-      score: 2.0
-      titolo: Il Titanic "affondato" da una tempesta solare ?
-      url: https://youtu.be/dbtYw22YtLU
   comunicazioni/2027-11-03-biellese-1968-alluvione:
     title: 'Biellese, 2-3 novembre 1968: l''alluvione della Valle Strona e di Valle Mosso'
     url: /comunicazioni/2027-11-03-biellese-1968-alluvione/
@@ -13089,30 +12972,6 @@ pagine:
       score: 4.8
       titolo: '▶️INONDAZIONI, NUBIFRAGI, ALLUVIONI, VITTIME: COSA STA SUCCEDENDO? |GeologiaPOP🌍'
       url: https://youtu.be/cijPrtMm8o0
-    - anchored:
-      - piena
-      canale: natgeo-italia
-      id: 87iroPg26Qk
-      is_lis: false
-      overlap:
-      - piena
-      score: 2.0
-      titolo: Nel crepuscolo artico, la luna piena sorge mentre un orso polare si muove tra le rocce
-      url: https://youtu.be/87iroPg26Qk
-  conoscere/catalogo-dei-rischi/rischio-chimico-industriale:
-    title: Il rischio chimico-industriale e la direttiva Seveso
-    url: /conoscere/catalogo-dei-rischi/rischio-chimico-industriale/
-    video:
-    - anchored:
-      - seveso
-      canale: rai-news
-      id: Zh_2N7Wulus
-      is_lis: false
-      overlap:
-      - seveso
-      score: 6.0
-      titolo: 'L''acqua invade le cantine e le case: l''esondazione del Seveso, ondata di maltempo'
-      url: https://youtu.be/Zh_2N7Wulus
   conoscere/catalogo-dei-rischi/rischio-idrogeologico:
     title: 'Il rischio idrogeologico: frane, alluvioni e dissesto'
     url: /conoscere/catalogo-dei-rischi/rischio-idrogeologico/
@@ -13289,18 +13148,6 @@ pagine:
       titolo: COMEN-Conferenza Mediterranea, presentazione sui maremoti nel mar Mediterraneo e in Italia 2022
       url: https://youtu.be/1CnpbVOIQLA
     - anchored:
-      - mediterraneo
-      - tsunami
-      canale: ingv-terremoti
-      id: 3HwRHV6Z3hY
-      is_lis: false
-      overlap:
-      - mediterraneo
-      - tsunami
-      score: 12.0
-      titolo: Giornate ONT 2026 | Deposizione delle boe per il monitoraggio degli tsunami nel Mar Mediterraneo
-      url: https://youtu.be/3HwRHV6Z3hY
-    - anchored:
       - maremoto
       - tsunami
       canale: ingv-terremoti
@@ -13312,6 +13159,18 @@ pagine:
       score: 12.0
       titolo: Comportamenti pericolosi in caso di Tsunami. Gli effetti del maremoto del mar Egeo del 30.10.2020
       url: https://youtu.be/IFlOYHy5hmQ
+    - anchored:
+      - maremoto
+      - tsunami
+      canale: ingv-terremoti
+      id: UgAcbTC4rbA
+      is_lis: false
+      overlap:
+      - maremoto
+      - tsunami
+      score: 12.0
+      titolo: 1908 Messina and Reggio Calabria Tsunami propagation- Simulazione propagazione del maremoto del 1908
+      url: https://youtu.be/UgAcbTC4rbA
   conoscere/catalogo-dei-rischi/rischio-neve-gelo:
     title: Il rischio da neve e gelo
     url: /conoscere/catalogo-dei-rischi/rischio-neve-gelo/
@@ -13602,6 +13461,17 @@ pagine:
     - anchored:
       - vulcano
       canale: geopop
+      id: XAHnSyWIeOU
+      is_lis: false
+      overlap:
+      - vesuvio
+      - vulcano
+      score: 7.0
+      titolo: SAI CHE IN QUESTA IMMAGINE DEL VESUVIO CI SONO DUE VULCANI?
+      url: https://youtu.be/XAHnSyWIeOU
+    - anchored:
+      - vulcano
+      canale: geopop
       id: _6QHp5XkI0Q
       is_lis: false
       overlap:
@@ -13621,17 +13491,6 @@ pagine:
       score: 7.0
       titolo: Attività di monitoraggio sull'isola di Vulcano, ottobre 2020
       url: https://youtu.be/VXsy3q9Bq3Y
-    - anchored:
-      - vulcano
-      canale: dpc-gov
-      id: 5Cds6O7BFp4
-      is_lis: false
-      overlap:
-      - sotto
-      - vulcano
-      score: 6.2
-      titolo: Marco Rossari a partire da "Sotto il Vulcano" di Malcolm Lowry – SalTo24
-      url: https://youtu.be/5Cds6O7BFp4
   conoscere/storia-della-protezione-civile:
     title: Storia della protezione civile italiana
     url: /conoscere/storia-della-protezione-civile/
@@ -13689,17 +13548,6 @@ pagine:
       url: https://youtu.be/RiIOiejhOHc
     - anchored:
       - magnitudo
-      canale: rai-news
-      id: t5Hblb8DVKQ
-      is_lis: false
-      overlap:
-      - magnitudo
-      - terremoto
-      score: 2.6
-      titolo: 'Messico: terremoto di magnitudo 6.8 fa ribaltare gli scaffali dei supermercati'
-      url: https://youtu.be/t5Hblb8DVKQ
-    - anchored:
-      - magnitudo
       canale: solarino-sismologo
       id: 0ZIMo5GmkTM
       is_lis: false
@@ -13720,6 +13568,17 @@ pagine:
       score: 2.6
       titolo: 5 terremoti di magnitudo superiore a 3 nello stesso giorno. Ci sono precedenti?
       url: https://youtu.be/DCI9q2IzFtM
+    - anchored:
+      - magnitudo
+      canale: solarino-sismologo
+      id: F6809gcJmXQ
+      is_lis: false
+      overlap:
+      - magnitudo
+      - terremoto
+      score: 2.6
+      titolo: Terremoti in pillole 14. Richter e la sua magnitudo
+      url: https://youtu.be/F6809gcJmXQ
   dossier/campi-flegrei-la-terra-che-respira:
     title: 'La terra che respira: i Campi Flegrei'
     url: /dossier/campi-flegrei-la-terra-che-respira/
@@ -13860,16 +13719,17 @@ pagine:
       titolo: Vivere con gas vulcanici  (VolFilm)
       url: https://youtu.be/bX1TRrVkbfo
     - anchored:
-      - cratere
-      canale: link4universe
-      id: fcyLntb8HCk
+      - vulcanico
+      canale: io-non-rischio
+      id: esAjpZQ2C9E
       is_lis: false
       overlap:
-      - bellezza
-      - cratere
-      score: 3.0
-      titolo: 'La bellezza e storia del Cratere Jackson sulla Luna - #AstroCaffè'
-      url: https://youtu.be/fcyLntb8HCk
+      - conoscere
+      - terremoto
+      - vulcanico
+      score: 2.8
+      titolo: Conoscere la caldera - Cosa fare in caso di terremoto, gas vulcanici ed eruzione vulcanica
+      url: https://youtu.be/esAjpZQ2C9E
   dossier/i-nobel-che-ci-proteggono:
     title: I Nobel che ci proteggono
     url: /dossier/i-nobel-che-ci-proteggono/
@@ -14041,18 +13901,6 @@ pagine:
     url: /dossier/la-tempesta-solare/
     video:
     - anchored:
-      - solare
-      - tempesta
-      canale: link4universe
-      id: dbtYw22YtLU
-      is_lis: false
-      overlap:
-      - solare
-      - tempesta
-      score: 12.0
-      titolo: Il Titanic "affondato" da una tempesta solare ?
-      url: https://youtu.be/dbtYw22YtLU
-    - anchored:
       - tempesta
       canale: link4universe
       id: Z51K4zh0APg
@@ -14062,16 +13910,6 @@ pagine:
       score: 6.0
       titolo: Una Super-Tempesta di Meteore in Arrivo?
       url: https://youtu.be/Z51K4zh0APg
-    - anchored:
-      - blackout
-      canale: rai-news
-      id: aG-JNELt430
-      is_lis: false
-      overlap:
-      - blackout
-      score: 2.0
-      titolo: 'Blackout a Mosca: la città senza internet'
-      url: https://youtu.be/aG-JNELt430
   dossier/la-terra-che-scivola:
     title: La terra che scivola
     url: /dossier/la-terra-che-scivola/
@@ -14166,6 +14004,18 @@ pagine:
       titolo: 1908 Messina and Reggio Calabria Tsunami propagation- Simulazione propagazione del maremoto del 1908
       url: https://youtu.be/UgAcbTC4rbA
     - anchored:
+      - messina
+      canale: natgeo-italia
+      id: o4BFEUB_0ak
+      is_lis: false
+      overlap:
+      - altro
+      - messina
+      - stretto
+      score: 4.0
+      titolo: 'Nat Geo Italia: nel numero di maggio la vita sullo Stretto di Messina e tanto altro'
+      url: https://youtu.be/o4BFEUB_0ak
+    - anchored:
       - maremoto
       canale: ingv-terremoti
       id: Hci9uWayRxI
@@ -14198,17 +14048,6 @@ pagine:
       score: 2.4
       titolo: 'Terremoti in pillole 23. L''onda inarrestabile: il maremoto'
       url: https://youtu.be/2w1JaOKE_2M
-    - anchored:
-      - maremoto
-      canale: solarino-sismologo
-      id: FV2yJ7ISMbI
-      is_lis: false
-      overlap:
-      - maremoto
-      - terremoto
-      score: 2.4
-      titolo: Terremoti in pillole 24. Quanti maremoti in Italia?
-      url: https://youtu.be/FV2yJ7ISMbI
   dossier/nascita-protezione-civile-italiana:
     title: Dalle macerie, un sistema
     url: /dossier/nascita-protezione-civile-italiana/
@@ -14250,17 +14089,6 @@ pagine:
       score: 3.2
       titolo: 'SHAKEMOVIE: propagazione onde sismiche del terremoto Mw 6.9 del 23/11/1980 in Irpinia e Basilicata'
       url: https://youtu.be/NfgA9KZ3IWo
-    - anchored:
-      - friuli
-      canale: rai-news
-      id: sn3Mx50QQTQ
-      is_lis: false
-      overlap:
-      - friuli
-      - terremoto
-      score: 2.2
-      titolo: 50 anni fa il devastante terremoto in Friuli
-      url: https://youtu.be/sn3Mx50QQTQ
     - anchored:
       - friuli
       canale: ingv-terremoti
@@ -14564,20 +14392,6 @@ pagine:
       score: 7.2
       titolo: Come si forma un uragano? Il fenomeno visto dall'interno e la differenza con cicloni e tifoni
       url: https://youtu.be/Fio-Z7Urt7s
-  dossier/quando-l-industria-fa-paura:
-    title: Quando l'industria fa paura
-    url: /dossier/quando-l-industria-fa-paura/
-    video:
-    - anchored:
-      - seveso
-      canale: rai-news
-      id: Zh_2N7Wulus
-      is_lis: false
-      overlap:
-      - seveso
-      score: 2.0
-      titolo: 'L''acqua invade le cantine e le case: l''esondazione del Seveso, ondata di maltempo'
-      url: https://youtu.be/Zh_2N7Wulus
   dossier/quando-la-terra-trema:
     title: Quando la terra trema
     url: /dossier/quando-la-terra-trema/
@@ -14688,20 +14502,6 @@ pagine:
       score: 2.0
       titolo: 'Kit siccità: gestori di strutture turistiche IT'
       url: https://youtu.be/d3PnplO-uGI
-  dossier/quando-salta-la-corrente:
-    title: Quando salta la corrente
-    url: /dossier/quando-salta-la-corrente/
-    video:
-    - anchored:
-      - blackout
-      canale: rai-news
-      id: aG-JNELt430
-      is_lis: false
-      overlap:
-      - blackout
-      score: 2.0
-      titolo: 'Blackout a Mosca: la città senza internet'
-      url: https://youtu.be/aG-JNELt430
   dossier/quando-scoppia-il-temporale:
     title: Quando scoppia il temporale
     url: /dossier/quando-scoppia-il-temporale/
@@ -14972,17 +14772,6 @@ pagine:
       titolo: Rilocalizzazioni degli edifici residenziali dalle aree a rischio idrogeologico
       url: https://youtu.be/CiSTPzoI_zs
     - anchored:
-      - piena
-      canale: natgeo-italia
-      id: 87iroPg26Qk
-      is_lis: false
-      overlap:
-      - piena
-      - sorge
-      score: 3.0
-      titolo: Nel crepuscolo artico, la luna piena sorge mentre un orso polare si muove tra le rocce
-      url: https://youtu.be/87iroPg26Qk
-    - anchored:
       - tempesta
       canale: geopop
       id: cmEzpKqaTEU
@@ -15090,6 +14879,18 @@ pagine:
       titolo: 'I vulcani lineari non hanno la forma a "cono": cosa sono, dove si trovano e le caratteristiche'
       url: https://youtu.be/SHl690TWTSo
     - anchored:
+      - vesuvio
+      - vulcano
+      canale: geopop
+      id: XAHnSyWIeOU
+      is_lis: false
+      overlap:
+      - vesuvio
+      - vulcano
+      score: 8.0
+      titolo: SAI CHE IN QUESTA IMMAGINE DEL VESUVIO CI SONO DUE VULCANI?
+      url: https://youtu.be/XAHnSyWIeOU
+    - anchored:
       - vulcano
       canale: dpc-gov
       id: _AYUUv69F3U
@@ -15100,17 +14901,6 @@ pagine:
       score: 7.0
       titolo: L'esercitazione nazionale di protezione civile sul rischio vulcanico – Esercitazione VULCANO 2022
       url: https://youtu.be/_AYUUv69F3U
-    - anchored:
-      - vulcano
-      canale: geopop
-      id: F33a_qlVLAQ
-      is_lis: false
-      overlap:
-      - forma
-      - vulcano
-      score: 7.0
-      titolo: Vulcani a scudo, perché si chiamano così e perché hanno quella forma "corta e chiatta"
-      url: https://youtu.be/F33a_qlVLAQ
   esercitazioni:
     title: Addestramento e buone pratiche
     url: /esercitazioni/
@@ -15187,16 +14977,6 @@ pagine:
       score: 2.0
       titolo: Animazione spazio temporale sequenza sismica in Italia Centrale
       url: https://youtu.be/bIM2mW9y_Ik
-    - anchored:
-      - blackout
-      canale: rai-news
-      id: aG-JNELt430
-      is_lis: false
-      overlap:
-      - blackout
-      score: 2.0
-      titolo: 'Blackout a Mosca: la città senza internet'
-      url: https://youtu.be/aG-JNELt430
   facile-da-leggere/en:
     title: Easy to read — what to do in an emergency
     url: /facile-da-leggere/en/
@@ -15898,28 +15678,6 @@ pagine:
     video:
     - anchored:
       - satellite
-      canale: link4universe
-      id: ENiPspSKxXM
-      is_lis: false
-      overlap:
-      - altri
-      - satellite
-      score: 2.2
-      titolo: 'MEV-2 pronto al lancio : il satellite "meccanico" che ripara altri satelliti'
-      url: https://youtu.be/ENiPspSKxXM
-    - anchored:
-      - satellite
-      canale: link4universe
-      id: br3_vvHHpDY
-      is_lis: false
-      overlap:
-      - pericolo
-      - satellite
-      score: 2.2
-      titolo: 'Russia abbatte un satellite con un missile : pericolo per ISS e CSS'
-      url: https://youtu.be/br3_vvHHpDY
-    - anchored:
-      - satellite
       canale: ingv-vulcani
       id: -7lSBNfnToM
       is_lis: false
@@ -15948,6 +15706,26 @@ pagine:
       score: 2.0
       titolo: Etna, 7 marzo 2021 – L’eruzione vista dal satellite (2)
       url: https://youtu.be/1HBw30dCsQU
+    - anchored:
+      - satellite
+      canale: ingv-vulcani
+      id: 3oFaI9yE7nQ
+      is_lis: false
+      overlap:
+      - satellite
+      score: 2.0
+      titolo: Etna, 18 febbraio 2021 – L’eruzione vista dal satellite (2)
+      url: https://youtu.be/3oFaI9yE7nQ
+    - anchored:
+      - satellite
+      canale: ingv-vulcani
+      id: 5ReEp8UbRmU
+      is_lis: false
+      overlap:
+      - satellite
+      score: 2.0
+      titolo: Etna, 16 febbraio 2021 – L’eruzione vista dal satellite
+      url: https://youtu.be/5ReEp8UbRmU
   formazione/rischio-incendio/procedure-emergenza:
     title: Capitolo 5 — Procedure di emergenza
     url: /formazione/rischio-incendio/procedure-emergenza/
@@ -16155,34 +15933,6 @@ pagine:
       score: 2.0
       titolo: La Protezione Civile racconta il podcast DPC - Dove Parliamo di Clima con Filippo Thiery
       url: https://youtu.be/NukrIN8jnE4
-  kit-organizzazioni/attivita-commerciali:
-    title: Kit di emergenza per le attività commerciali
-    url: /kit-organizzazioni/attivita-commerciali/
-    video:
-    - anchored:
-      - blackout
-      canale: rai-news
-      id: aG-JNELt430
-      is_lis: false
-      overlap:
-      - blackout
-      score: 2.0
-      titolo: 'Blackout a Mosca: la città senza internet'
-      url: https://youtu.be/aG-JNELt430
-  kit-organizzazioni/condominio:
-    title: Kit di emergenza per il condominio
-    url: /kit-organizzazioni/condominio/
-    video:
-    - anchored:
-      - blackout
-      canale: rai-news
-      id: aG-JNELt430
-      is_lis: false
-      overlap:
-      - blackout
-      score: 2.0
-      titolo: 'Blackout a Mosca: la città senza internet'
-      url: https://youtu.be/aG-JNELt430
   laboratorio-meteo:
     title: 'Laboratorio meteo: gioca con i dati del clima'
     url: /laboratorio-meteo/
@@ -16356,14 +16106,14 @@ pagine:
     - anchored:
       - vulcano
       canale: geopop
-      id: pu4kSLGKGLA
+      id: XAHnSyWIeOU
       is_lis: false
       overlap:
-      - fenomeno
+      - vesuvio
       - vulcano
       score: 7.0
-      titolo: 'Il fenomeno del vulcano indonesiano di Kawah Ijen: perché la lava sembra blu?'
-      url: https://youtu.be/pu4kSLGKGLA
+      titolo: SAI CHE IN QUESTA IMMAGINE DEL VESUVIO CI SONO DUE VULCANI?
+      url: https://youtu.be/XAHnSyWIeOU
   manuale/41-modello-del-rischio:
     title: 'Il modello del rischio: pericolosità, vulnerabilità, esposizione'
     url: /manuale/41-modello-del-rischio/
@@ -16806,20 +16556,6 @@ pagine:
       score: 2.2
       titolo: 'Covid-19: intervento in forra (prima parte), il protocollo del Soccorso Alpino e Speleologico'
       url: https://youtu.be/2_cShXyI5xE
-  manuale/718-rischio-industriale:
-    title: Il rischio chimico-industriale (Seveso)
-    url: /manuale/718-rischio-industriale/
-    video:
-    - anchored:
-      - seveso
-      canale: rai-news
-      id: Zh_2N7Wulus
-      is_lis: false
-      overlap:
-      - seveso
-      score: 6.0
-      titolo: 'L''acqua invade le cantine e le case: l''esondazione del Seveso, ondata di maltempo'
-      url: https://youtu.be/Zh_2N7Wulus
   manuale/719-rischio-nucleare-radiologico:
     title: Il rischio nucleare e radiologico
     url: /manuale/719-rischio-nucleare-radiologico/
@@ -17010,20 +16746,6 @@ pagine:
       score: 2.0
       titolo: Disabilità e campi scuola "Anch'io sono la protezione civile"
       url: https://youtu.be/e_bwJY-3fh8
-  rischi-prevenzione/blackout:
-    title: Blackout e Interruzione Servizi
-    url: /rischi-prevenzione/blackout/
-    video:
-    - anchored:
-      - blackout
-      canale: rai-news
-      id: aG-JNELt430
-      is_lis: false
-      overlap:
-      - blackout
-      score: 6.0
-      titolo: 'Blackout a Mosca: la città senza internet'
-      url: https://youtu.be/aG-JNELt430
   rischi-prevenzione/dopo-emergenza:
     title: 'Dopo l''emergenza: cosa fare quando l''evento è passato'
     url: /rischi-prevenzione/dopo-emergenza/
@@ -17041,30 +16763,6 @@ pagine:
       score: 3.4
       titolo: 'Alluvione in Spagna: che cos’è il DANA, quando si verifica e perché è sempre più frequente'
       url: https://youtu.be/_CWX0_o09tY
-    - anchored:
-      - blackout
-      canale: rai-news
-      id: aG-JNELt430
-      is_lis: false
-      overlap:
-      - blackout
-      score: 2.0
-      titolo: 'Blackout a Mosca: la città senza internet'
-      url: https://youtu.be/aG-JNELt430
-  rischi-prevenzione/idee-sbagliate:
-    title: Biblioteca delle idee sbagliate
-    url: /rischi-prevenzione/idee-sbagliate/
-    video:
-    - anchored:
-      - blackout
-      canale: rai-news
-      id: aG-JNELt430
-      is_lis: false
-      overlap:
-      - blackout
-      score: 2.0
-      titolo: 'Blackout a Mosca: la città senza internet'
-      url: https://youtu.be/aG-JNELt430
   rischi-prevenzione/kit-emergenza:
     title: 'Kit di emergenza: casa, evacuazione e auto'
     url: /rischi-prevenzione/kit-emergenza/
@@ -17279,16 +16977,6 @@ pagine:
       score: 2.0
       titolo: Io non rischio Alluvione – Cosa sapere e cosa fare fin da subito
       url: https://youtu.be/pRNdk6d1tWg
-    - anchored:
-      - blackout
-      canale: rai-news
-      id: aG-JNELt430
-      is_lis: false
-      overlap:
-      - blackout
-      score: 2.0
-      titolo: 'Blackout a Mosca: la città senza internet'
-      url: https://youtu.be/aG-JNELt430
   rischi-prevenzione/rischio-idrogeologico:
     title: Rischio Idrogeologico
     url: /rischi-prevenzione/rischio-idrogeologico/
@@ -17472,20 +17160,6 @@ pagine:
       score: 3.0
       titolo: Io non rischio Incendi Boschivi – Domande e risposte
       url: https://youtu.be/pvk-P_5WBBw
-  rischi-prevenzione/rischio-industriale:
-    title: 'Rischio Chimico-Industriale: Cosa Fare'
-    url: /rischi-prevenzione/rischio-industriale/
-    video:
-    - anchored:
-      - seveso
-      canale: rai-news
-      id: Zh_2N7Wulus
-      is_lis: false
-      overlap:
-      - seveso
-      score: 2.0
-      titolo: 'L''acqua invade le cantine e le case: l''esondazione del Seveso, ondata di maltempo'
-      url: https://youtu.be/Zh_2N7Wulus
   rischi-prevenzione/rischio-nucleare-radiologico:
     title: 'Rischio Nucleare e Radiologico: Cosa Fare'
     url: /rischi-prevenzione/rischio-nucleare-radiologico/
@@ -17815,15 +17489,24 @@ pagine:
       url: https://youtu.be/UgAcbTC4rbA
     - anchored:
       - messina
-      canale: rai-news
-      id: joSbx3t6lhI
+      canale: natgeo-italia
+      id: o4BFEUB_0ak
       is_lis: false
       overlap:
       - messina
-      - quattro
-      score: 6.6
-      titolo: 'Antonello da Messina, il giallo del MuMe: ritrovate due opere rubate, quattro ancora sparite'
-      url: https://youtu.be/joSbx3t6lhI
+      score: 6.0
+      titolo: 'Nat Geo Italia: nel numero di maggio la vita sullo Stretto di Messina e tanto altro'
+      url: https://youtu.be/o4BFEUB_0ak
+    - anchored:
+      - messina
+      canale: rai-news
+      id: NSgEFMyBC4c
+      is_lis: false
+      overlap:
+      - messina
+      score: 6.0
+      titolo: Hunters killed in Messina area, sole survivor arrested for murder
+      url: https://youtu.be/NSgEFMyBC4c
   standard-iso:
     title: Standard ISO per la Protezione Civile
     url: /standard-iso/
