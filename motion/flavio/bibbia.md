@@ -28,6 +28,20 @@ Questa bibbia vale per tutta la serie; ogni episodio ha la sua
 7. **Foglio di confronto** a ogni episodio: ritratto di riferimento accanto a
    un fotogramma per scena, conservato nella cartella dell'episodio.
 
+## Lezioni dal pilota (02/12/2026)
+
+- I compagni di classe tendono a diventare **sosia** di Flavio o di Silvia
+  (stessi capelli, occhiali o colori). In ogni scena con la classe si scrive:
+  «exactly one Flavio and one Silvia; no other child wears glasses, a teal-green
+  top or a mustard-yellow cardigan».
+- Gli **oggetti** cambiano colore fra le scene (registro marrone invece che blu
+  notte): si collega come riferimento la scena dove l'oggetto è giusto.
+- Le **modifiche mirate** (`creative_edit_image`) partono in 16:9: prima di
+  lanciarle si imposta `aspect_ratio` 9:16 sul nodo. Per un dettaglio di colore
+  costano poco (127-609 crediti) e lasciano il resto della scena identico.
+- Massimo tre giri di rigenerazione per scena (skill `continuita-scene`); oltre,
+  si corregge il solo dettaglio con una modifica mirata o si chiede ad Alessandro.
+
 ## Personaggi
 
 | Personaggio | Sempre così | Non deve mai |
