@@ -32,7 +32,7 @@ Secondo l'Annuario statistico dell'ISTAT (edizione 2019) la montagna copre il **
 - **frane e colate di detriti**, soprattutto dopo piogge forti o lunghe;
 - **neve e valanghe**, che d'inverno possono isolare paesi e strade;
 - **incendi boschivi**, nelle estati secche;
-- **terremoti**, perché l'Appennino è un'area esposta a terremoti.
+- **terremoti**, perché l'Appennino è un'area sismica.
 
 La cura quotidiana di versanti, boschi e sentieri aiuta a ridurre i danni degli eventi estremi. Quando un paese si svuota, quel lavoro si ferma e il territorio diventa più fragile. Il tema 2026 mette al centro proprio chi quella cura la pratica.
 

@@ -15,7 +15,7 @@ versione_facile: "2026-12-16-pacchi-natalizi-logistica-corriere-facile"
 draft: false
 ---
 
-Nei **giorni precedenti al Natale** arriva il **picco delle consegne** di pacchi. Corrieri sotto pressione, destinatari spesso assenti, truffe approfittatrici del periodo. Qualche consiglio.
+Nei **giorni precedenti al Natale** arriva il **picco delle consegne** di pacchi. Corrieri sotto pressione, destinatari spesso assenti, truffe che approfittano del periodo. Qualche consiglio.
 
 ## Il fenomeno
 
@@ -53,7 +53,7 @@ Nei **giorni precedenti al Natale** arriva il **picco delle consegne** di pacchi
 - **persona** designata se non in casa;
 - **ritiro** in punti dedicati (armadi automatici, negozi convenzionati);
 - **identificazione** del corriere (tesserino, divisa, mezzo);
-- **firma** digitale in atomica con display chiaro.
+- **firma** digitale su dispositivo con display chiaro.
 
 ### Dopo
 - **apertura** immediata per verifica (soprattutto prodotti fragili);
@@ -104,7 +104,7 @@ Molti corrieri chiedono:
 ## Corriere in strada
 
 ### Attenzioni alla guida
-- **furgoni** di corriere stressati: soste improvvise, doppi file, fretta;
+- **furgoni** di corriere stressati: soste improvvise, doppie file, fretta;
 - **pedoni** al posto di passaggio;
 - **ciclisti** di food delivery anche pacchi (in città);
 - **tolleranza** e distanza;
@@ -145,13 +145,13 @@ Molti corrieri chiedono:
 - **taglierini** attenzione (tagli alle dita sono frequenti);
 - **cartone** bagnato: sollevare con cura (rompersi);
 - **parti** di plastica/polistirolo: no in mano ai bambini;
-- **staple** e chiodi: via subito.
+- **graffette** e chiodi: via subito.
 
 ### Smaltimento
 - **cartone** nella raccolta carta;
 - **polistirolo** nel secco (o punti specifici);
 - **imballaggi** plastici nella plastica;
-- **Compattare** per non sprecare spazio nei cassonetti;
+- **compattare** per non sprecare spazio nei cassonetti;
 - **grossi** volumi: isola ecologica comunale.
 
 ## Sicurezza del furto

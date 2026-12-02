@@ -7,7 +7,7 @@ badge: "Prevenzione"
 priorita: "normale"
 autore: "Gruppo Comunale Volontari PC Genzano"
 image: "/images/2026-12-09-rientro-post-ponte-sicurezza-stradale.webp"
-image_alt: "Autostrada italiana con traffico di rientro del martedì post Immacolata e segnaletica per guida sicura in inverno"
+image_alt: "Autostrada italiana con traffico di rientro del mercoledì post Immacolata e segnaletica per guida sicura in inverno"
 scadenza: "2026-12-10"
 area: "Lazio"
 allegati: []
@@ -19,7 +19,7 @@ build:
   publishResources: true
 ---
 
-Oggi è martedì 9 dicembre. Molte persone tornano a casa dopo il ponte dell'Immacolata. Ci sono tante macchine sulle strade. Leggi questi consigli per viaggiare sicuro.
+Oggi è mercoledì 9 dicembre. Molte persone tornano a casa dopo il ponte dell'Immacolata. Ci sono tante macchine sulle strade. Leggi questi consigli per viaggiare sicuro.
 
 ## Il traffico oggi
 

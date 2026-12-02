@@ -36,7 +36,7 @@ La frana danneggiò gravemente la ferrovia adriatica, la via Flaminia, la strada
 
 ## La risposta delle istituzioni
 
-Poche ore dopo l'inizio del movimento, il Comune allestì un primo centro tecnico-operativo di coordinamento a Posatora. Nella notte partirono autobotti dai comuni di Marche, Umbria ed Emilia, perché in città mancava del tutto l'acqua. Nel 1983 il Ministro per il coordinamento della protezione civile emanò due ordinanze sull'evento, la n. 16/FPC del 25 marzo e la n. 82/FPC del 6 dicembre.
+Poche ore dopo l'inizio del movimento, il Comune allestì un primo centro tecnico-operativo di coordinamento a Posatora. Nella notte partirono autobotti dai comuni delle Marche, dell'Umbria e dell'Emilia, perché in città mancava del tutto l'acqua. Nel 1983 il Ministro per il coordinamento della protezione civile emanò due ordinanze sull'evento, la n. 16/FPC del 25 marzo e la n. 82/FPC del 6 dicembre.
 
 Il 2 maggio 1983 la **legge n. 156** assegnò alla Regione Marche un contributo speciale di 213 miliardi di lire per il triennio 1983-1985. I fondi erano destinati ai quartieri di Posatora, Palombella e Borghetto colpiti dalla frana. Tre anni dopo l'evento, 524 famiglie erano ancora assistite, per un totale di 1.348 persone.
 

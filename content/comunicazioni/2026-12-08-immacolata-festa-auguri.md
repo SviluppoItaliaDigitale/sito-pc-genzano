@@ -95,7 +95,7 @@ Dal **Gruppo Comunale Volontari di Protezione Civile di Genzano di Roma**:
 
 ## Domani si riprende
 
-Da martedì **9 dicembre**:
+Da mercoledì **9 dicembre**:
 - **scuole** aperte;
 - **uffici** aperti;
 - **vita** ordinaria;
