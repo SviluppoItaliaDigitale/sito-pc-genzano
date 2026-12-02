@@ -44,7 +44,8 @@ for sc in C['scene']:
     src = CLIP / (sc['clip'] + '.mp4')
     y = round(sc['alto'] * 1931)                       # la clip 1076x1924 scalata a 1080 di larghezza è alta circa 1931
     filtri = []
-    if sc.get('taglio'): filtri.append(f"trim=start={sc['taglio']},setpts=PTS-STARTPTS")
+    if sc.get('taglio') or sc.get('fine_clip'):                 # taglio all'inizio e/o alla fine della clip (secondi)
+        filtri.append(f"trim=start={sc.get('taglio', 0)}" + (f":end={sc['fine_clip']}" if sc.get('fine_clip') else '') + ",setpts=PTS-STARTPTS")
     if sc.get('lento'): filtri.append(f"setpts={sc['lento']}*PTS")
     filtri += ['scale=1080:-2', f'crop=1080:{ZONA}:0:{y}', f'fps={FPS}']
     if sc.get('fermo_inizio'): filtri.append(f"tpad=start_mode=clone:start_duration={sc['fermo_inizio']}")

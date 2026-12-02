@@ -51,7 +51,6 @@
    "clip": "c2b",
    "durata": 6.45,
    "alto": 0.12,
-   "fermo_fine": 0.45,
    "audio": [
     [
      "s2-luca.mp3",
@@ -69,7 +68,9 @@
      6.35,
      "prima respiro. Poi guardo. Poi so cosa fare."
     ]
-   ]
+   ],
+   "fine_clip": 5.0,
+   "lento": 1.3
   },
   {
    "id": "3",

@@ -39,6 +39,26 @@ Questa bibbia vale per tutta la serie; ogni episodio ha la sua
 - Le **modifiche mirate** (`creative_edit_image`) partono in 16:9: prima di
   lanciarle si imposta `aspect_ratio` 9:16 sul nodo. Per un dettaglio di colore
   costano poco (127-609 crediti) e lasciano il resto della scena identico.
+- **Lavagne e oggetti con disegni**: il modello aggiunge da solo segni di gesso che
+  sembrano lettere (scena 4, tre generazioni su tre) o trasforma un disegno (il sole
+  diventato una lampadina nella scena 1). Nel prompt: «the chalk drawings stay exactly
+  the same, nothing new is drawn»; se il segno compare lo stesso, prima si prova a
+  tagliare la clip prima che compaia, poi la pulizia mirata con
+  `strumenti/pulisci_lavagna.py` (solo i pixel di gesso, lontano dai personaggi), che
+  toglie e non aggiunge.
+- **Espressioni**: «speaks calmly» non basta, la maestra rideva a bocca aperta; serve
+  «eyes open, neutral composed expression, mouth never opens wide» e il negativo
+  «laughing, big smile, closed eyes».
+- **Etichette e colori dei compagni nascono già nel fotogramma di partenza**: si
+  correggono lì con una modifica mirata (registro liscio, nessun altro bambino in giallo
+  senape o verde acqua) prima di animare, non dopo.
+- **Crediti**: una clip Kling 3.0 Pro 1080p senza audio costa circa 680 crediti al
+  secondo; il pilota (10 clip più 7 rifacimenti) ha consumato quasi tutto il mese.
+  Per i prossimi episodi: clip più corte e rallentate al montaggio dove la scena è
+  quasi ferma, e un controllo dei crediti prima di ogni rifacimento.
+- **Impaginazione**: i video del Gruppo hanno la fascia dei sottotitoli da y=1290;
+  le clip si ritagliano in una finestra 1080x1290 scelta scena per scena
+  (`montaggio/scene.json`), con le teste fuori dalla filigrana in alto a destra.
 - Massimo tre giri di rigenerazione per scena (skill `continuita-scene`); oltre,
   si corregge il solo dettaglio con una modifica mirata o si chiede ad Alessandro.
 
