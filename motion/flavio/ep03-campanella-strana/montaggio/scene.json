@@ -190,7 +190,7 @@
   {
    "id": "7",
    "clip": "c7",
-   "durata": 6.74,
+   "durata": 5.32,
    "alto": 0.12,
    "audio": [
     [
@@ -228,7 +228,7 @@
     ],
     [
      3.4,
-     4.8,
+     4.6,
      "Presente!"
     ]
    ],
@@ -263,13 +263,14 @@
     ],
     [
      3.65,
-     6.04,
+     4.3,
      0,
      0,
-     0
+     0,
+     1.5
     ]
    ],
-   "nota_labiale": "campo e controcampo: maestra (bocca 4,5-5,25 s della clip), Silvia (0,25-0,5), maestra (0,75-1,0), Flavio con la mano alzata (2,75-3,25), poi campo largo"
+   "nota_labiale": "campo e controcampo: maestra (bocca 4,5-5,25 s della clip), Silvia (0,25-0,5), maestra (0,75-1,0), Flavio con la mano alzata (2,75-3,25), poi campo largo; il campo largo finisce a 4,3 s della clip: da 4,35 la maestra riapre la bocca senza voce (segnalato da Alessandro il 02/12/2026), rallentato 1,5 per non accorciare troppo la scena"
   },
   {
    "id": "8",

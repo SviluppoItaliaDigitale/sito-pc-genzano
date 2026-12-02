@@ -60,10 +60,11 @@ for sc in C['scene']:
     pz = OUT / f"scena-{sc['id']}.mp4"
     if sc.get('inquadrature'):
         # campo e controcampo dentro la stessa clip: ogni inquadratura è [inizio, fine, x, y, larghezza]
-        # (x, y, larghezza in pixel della clip 1076x1924; larghezza 0 = campo largo con la finestra «alto»),
+        # (x, y, larghezza in pixel della clip 1076x1924; larghezza 0 = campo largo con la finestra «alto»;
+        # un sesto valore facoltativo rallenta quel pezzo),
         # scelta dove il personaggio muove davvero la bocca, così la voce è a tempo con il labiale
         parti = []
-        for i, (a, b, ix, iy, iw) in enumerate(sc['inquadrature']):
+        for i, (a, b, ix, iy, iw, *resto) in enumerate(sc['inquadrature']):
             if iw:
                 ih = round(iw * ZONA / 1080)
                 inq = [f'crop={iw}:{ih}:{ix}:{iy}', f'scale=1080:{ZONA}:flags=lanczos']
@@ -71,7 +72,7 @@ for sc in C['scene']:
                 inq = ['scale=1080:-2', f'crop=1080:{ZONA}:0:{y}']
             pp = OUT / f"scena-{sc['id']}-{i}.mp4"
             run(['ffmpeg', '-y', '-loglevel', 'error', '-i', str(src), '-vf',
-                 ','.join([f'trim=start={a}:end={b},setpts=PTS-STARTPTS'] + inq + [f'fps={FPS}']), '-an',
+                 ','.join([f'trim=start={a}:end={b},setpts=PTS-STARTPTS'] + ([f'setpts={resto[0]}*PTS'] if resto else []) + inq + [f'fps={FPS}']), '-an',
                  '-c:v', 'libx264', '-crf', '14', '-pix_fmt', 'yuv420p', str(pp)])
             parti.append(pp)
         li = OUT / f"scena-{sc['id']}.txt"; li.write_text(''.join(f"file '{p}'\n" for p in parti))
