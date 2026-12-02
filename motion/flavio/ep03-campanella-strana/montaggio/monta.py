@@ -58,8 +58,29 @@ for sc in C['scene']:
     if sc.get('fermo_fine'): filtri.append(f"tpad=stop_mode=clone:stop_duration={sc['fermo_fine']}")
     filtri.append(f"trim=duration={sc['durata']},setpts=PTS-STARTPTS")
     pz = OUT / f"scena-{sc['id']}.mp4"
-    run(['ffmpeg', '-y', '-loglevel', 'error', '-i', str(src), '-vf', ','.join(filtri), '-an',
-         '-c:v', 'libx264', '-crf', '14', '-pix_fmt', 'yuv420p', str(pz)])
+    if sc.get('inquadrature'):
+        # campo e controcampo dentro la stessa clip: ogni inquadratura è [inizio, fine, x, y, larghezza]
+        # (x, y, larghezza in pixel della clip 1076x1924; larghezza 0 = campo largo con la finestra «alto»),
+        # scelta dove il personaggio muove davvero la bocca, così la voce è a tempo con il labiale
+        parti = []
+        for i, (a, b, ix, iy, iw) in enumerate(sc['inquadrature']):
+            if iw:
+                ih = round(iw * ZONA / 1080)
+                inq = [f'crop={iw}:{ih}:{ix}:{iy}', f'scale=1080:{ZONA}:flags=lanczos']
+            else:
+                inq = ['scale=1080:-2', f'crop=1080:{ZONA}:0:{y}']
+            pp = OUT / f"scena-{sc['id']}-{i}.mp4"
+            run(['ffmpeg', '-y', '-loglevel', 'error', '-i', str(src), '-vf',
+                 ','.join([f'trim=start={a}:end={b},setpts=PTS-STARTPTS'] + inq + [f'fps={FPS}']), '-an',
+                 '-c:v', 'libx264', '-crf', '14', '-pix_fmt', 'yuv420p', str(pp)])
+            parti.append(pp)
+        li = OUT / f"scena-{sc['id']}.txt"; li.write_text(''.join(f"file '{p}'\n" for p in parti))
+        run(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', str(li),
+             '-vf', f"trim=duration={sc['durata']},setpts=PTS-STARTPTS", '-an',
+             '-c:v', 'libx264', '-crf', '14', '-pix_fmt', 'yuv420p', str(pz)])
+    else:
+        run(['ffmpeg', '-y', '-loglevel', 'error', '-i', str(src), '-vf', ','.join(filtri), '-an',
+             '-c:v', 'libx264', '-crf', '14', '-pix_fmt', 'yuv420p', str(pz)])
     if sc.get('avvicina_fermo'):                         # fermo finale con un avvicinamento lento, per non avere un fermo morto
         d0 = sc['durata'] - sc['fermo_fine']; z = sc['avvicina_fermo']
         tmp = OUT / f"scena-{sc['id']}-z.mp4"

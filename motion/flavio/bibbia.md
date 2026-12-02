@@ -63,6 +63,13 @@ Questa bibbia vale per tutta la serie; ogni episodio ha la sua
 - **Impaginazione**: i video del Gruppo hanno la fascia dei sottotitoli da y=1290;
   le clip si ritagliano in una finestra 1080x1290 scelta scena per scena
   (`montaggio/scene.json`), con le teste fuori dalla filigrana in alto a destra.
+- **Voci a tempo con il labiale** (Alessandro, 02/12/2026: «La voce non è sincronizzata
+  con il video»): prima di posare una battuta si guarda la clip a 4 fotogrammi al secondo e
+  si segna quando ogni personaggio muove la bocca; la voce parte lì. Se il modello fa
+  parlare i personaggi in un ordine diverso dal copione si rimonta a campo e controcampo
+  (`inquadrature` in `montaggio/scene.json`); una battuta senza labiale nella clip si
+  toglie, non si posa su una bocca chiusa. Nei prompt dei dialoghi: chi parla, in che
+  ordine e per quanti secondi.
 - Massimo tre giri di rigenerazione per scena (skill `continuita-scene`); oltre,
   si corregge il solo dettaglio con una modifica mirata o si chiede ad Alessandro.
 
