@@ -19,7 +19,7 @@ Controllo del 02/12/2026 con `controlla_pronuncia.py` (DiPI) e riscontro a mano 
 | 7 | Maestra | Flavio? |
 | 7 | Flavio | Presènte! |
 | 8 | Luca | Durante la pròva nessuno tórna indiètro a prèndere niènte. Si rèsta con la classe, finché la maèstra non dice che si può rientrare. |
-| 9 | Luca | Prima respiro. Poi guardo. Poi so còsa fare. E in una véra emergènza chièdi aiuto a un adulto: il nùmero da chiamare è il uno, uno, due. |
+| 9 | Luca | Prima respiro. Poi guardo. Poi so còsa fare. E in una véra emergènza chièdi aiuto a un adulto: il nùmero da chiamare è l'uno, uno, due. |
 
 ## Parole controllate
 
