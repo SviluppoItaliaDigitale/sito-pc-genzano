@@ -1,0 +1,43 @@
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 11474.27it/s]
+== 2026-12-02-flavio-campanella-strana-video.mp4
+DA RIASCOLTARE   0.25 parole 1.00 fonemi 0.85 | A scuola, un giorno, suonò una campanella diversa.
+      fonemi: giórno: O→U; suonò: U→∅; una: a→ɐ; campanèlla: ad→ɐð; divèrsa: a→ɐ
+DA RIASCOLTARE   5.64 parole 1.00 fonemi 0.80 | È il suono dell'allarme. Ascolto la maestra.
+      fonemi: È: EIl→ta; suòno: ON→Rd; Ascólto: O→U; la: l→N
+DA RIASCOLTARE   9.28 parole 1.00 fonemi 0.95 | Anche se il cuore batte forte:
+      fonemi: cuòre: U→∅
+DA RIASCOLTARE  11.68 parole 1.00 fonemi 0.99 | prima respiro. Poi guardo. Poi so cosa fare.
+      fonemi: Poi: O→∅
+DA RIASCOLTARE  16.18 parole 0.77 fonemi 0.94 | Lasciate qui zaini e giacche. In fila!
+      sentito: Lasciate qui zaini e giacche. Infila!
+      differenze: [(['in', 'fila'], ['infila'])]
+      fonemi: qui: U→∅; giacche: ʤ→S
+DA RIASCOLTARE  21.97 parole 1.00 fonemi 0.95 | Lo zaino resta qui, come ha detto la maestra.
+      fonemi: zaino: ʣ→S; qui: U→∅
+DA RIASCOLTARE  26.57 parole 1.00 fonemi 0.92 | Si cammina, non si corre. E si sta in silenzio, per sentire la maestra.
+      fonemi: cammina: k→G; non: O→U; si: S→ʦ; córre: O→U
+DA RIASCOLTARE  32.66 parole 0.77 fonemi 1.00 | Quel mese Flavio era chiudi-fila:
+      sentito: Quel mese Flavio era chiù di fila.
+      differenze: [(['chiudi'], ['chiu', 'di'])]
+DA RIASCOLTARE  35.01 parole 1.00 fonemi 0.94 | sta in fondo alla fila.
+      fonemi: fóndo: O→U
+DA RIASCOLTARE  36.61 parole 1.00 fonemi 0.90 | Se vede che manca qualcuno,
+      fonemi: véde: E→I; qualcuno: N→l
+DA RIASCOLTARE  38.16 parole 1.00 fonemi 0.87 | lo dice subito alla maestra.
+      fonemi: lo: ∅→NO; dice: E→a; sùbito: O→U
+OK   40.55 parole 1.00 fonemi 1.00 | Silvia?
+OK   41.60 parole 1.00 fonemi 1.00 | Presente!
+OK   42.80 parole 1.00 fonemi 1.00 | Flavio?
+OK   43.80 parole 1.00 fonemi 1.00 | Presente!
+DA RIASCOLTARE  45.92 parole 1.00 fonemi 0.96 | Durante la prova nessuno torna indietro a prendere niente.
+      fonemi: indiètro: t→d; niènte: N→ɲ
+DA RIASCOLTARE  49.52 parole 1.00 fonemi 0.99 | Si resta con la classe, finché la maestra non dice che si può rientrare.
+      fonemi: può: U→∅
+DA RIASCOLTARE  54.00 parole 1.00 fonemi 0.97 | Prima respiro. Poi guardo. Poi so cosa fare.
+      fonemi: Poi: OI→∅
+DA RIASCOLTARE  58.80 parole 1.00 fonemi 0.98 | E in una vera emergenza chiedi aiuto a un adulto: il numero da chiamare è il 112.
+      fonemi: chièdi: I→∅; l: EU→∅
+DA RIASCOLTARE  65.00 parole 0.00 fonemi 0.00 | protezionecivilegenzano.it
+      sentito: Sottotitoli creati dalla comunità Amara .org
+      differenze: [(['protezione', 'civile', 'genzano', 'punto', 'it'], ['sottotitoli', 'creati', 'dalla', 'comunita', 'amara', 'org'])]
+      fonemi: protezionecivilegenzano: pROtEʦIONEʧIvIlEʤENʦaNOIt→∅

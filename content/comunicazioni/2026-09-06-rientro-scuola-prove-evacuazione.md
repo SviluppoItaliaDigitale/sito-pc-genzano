@@ -30,7 +30,7 @@ La prova di evacuazione è prevista dal **D.Lgs. 81/2008** e dal **DM 26 agosto 
 ## Come funziona una prova
 
 1. Parte il **segnale di allarme** (campanella prolungata, sirena, annuncio vocale, secondo il Piano della scuola);
-2. l'**insegnante** interrompe la lezione, fa uscire i bambini in **ordine** (prima gli alunni "apri-fila", poi gli altri, poi l'insegnante "chiudi-fila");
+2. l'**insegnante** interrompe la lezione, prende il registro e fa uscire i bambini in **ordine**: prima l'alunno "apri-fila", poi i compagni, in fondo l'alunno "chiudi-fila" (detto anche "serra-fila"), che controlla che nessuno resti indietro; i ruoli li stabilisce il Piano di emergenza di ogni scuola;
 3. si esce in **silenzio**, **senza correre**, seguendo le frecce;
 4. si raggiunge il **punto di raccolta esterno** assegnato alla classe;
 5. l'insegnante fa l'**appello** e verifica la presenza di tutti;
