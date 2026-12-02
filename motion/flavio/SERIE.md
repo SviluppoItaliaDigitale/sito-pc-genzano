@@ -33,9 +33,10 @@ La scheda definitiva, con le mani verificate, va in `personaggi/`.
 Riferimento approvato di Flavio: `personaggi/flavio.png` (mani controllate il
 02/12/2026: cinque dita per mano, pollici dal lato giusto).
 
-Voci (ElevenLabs): narratore **Luca – Warm Italian Narrator**
-(`1s5ETcPtsJ9W2cUUQrDb`); Silvia, candidata «Carlotta» (`Z9LM7NBnQ8aOZKIXkd5S`);
-Flavio e la maestra da creare. Ogni voce va approvata da Alessandro.
+Voci (ElevenLabs, approvate da Alessandro il 02/12/2026): narratore **Luca – Warm Italian Narrator**
+(`1s5ETcPtsJ9W2cUUQrDb`); Flavio «Peter – 4 characters» (`vBBkmUl7lc8Vg5dwYUma`);
+Silvia «Carlotta» (`Z9LM7NBnQ8aOZKIXkd5S`); la maestra «Argilla» (`RwNrIYvbXiLDTmx3WOmY`).
+Le stesse voci in tutti gli episodi.
 
 Formati: ogni episodio in verticale 9:16 (social e articoli) e in orizzontale
 16:9 (LIM e YouTube).
