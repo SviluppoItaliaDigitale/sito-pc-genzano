@@ -1,0 +1,340 @@
+{
+ "nota": "Montaggio dell'episodio 3 (9:16). Per ogni scena: clip, taglio iniziale, rallentamento, fermo immagine all'inizio e alla fine, durata, finestra (alto della clip mostrato nei 1290 px sopra la fascia, in frazione dell'altezza), audio con istante di partenza nella scena, sottotitoli [inizio, fine, testo] nella scena. Testi uguali al copione; nei sottotitoli il 112 resta scritto in cifre.",
+ "voce": "../../../voce/flavio-ep03",
+ "clip": "../clip",
+ "scene": [
+  {
+   "id": "1",
+   "clip": "c8",
+   "durata": 4.04,
+   "audio": [
+    [
+     "s1-luca.mp3",
+     0.25
+    ]
+   ],
+   "sub": [
+    [
+     0.25,
+     3.95,
+     "A scuola, un giorno, suonò una campanella diversa."
+    ]
+   ],
+   "taglio": 2.9,
+   "lento": 1.3,
+   "ritaglio": [
+    0,
+    0,
+    700
+   ],
+   "nota_inquadratura": "apertura: la scuola dal cortile, senza persone"
+  },
+  {
+   "id": "2a",
+   "clip": "c2a",
+   "durata": 5.04,
+   "alto": 0.12,
+   "audio": [
+    [
+     "bell1.mp3",
+     0.0,
+     -9
+    ],
+    [
+     "s2-flavio.mp3",
+     1.6
+    ]
+   ],
+   "sub": [
+    [
+     1.6,
+     5.04,
+     "È il suono dell'allarme. Ascolto la maestra."
+    ]
+   ],
+   "ritaglio": [
+    60,
+    250,
+    700
+   ],
+   "specchio": true,
+   "nota_inquadratura": "primo piano di Flavio senza lavagna, specchiato: finestre a destra come vuole la pianta"
+  },
+  {
+   "id": "2b",
+   "clip": "c2b",
+   "durata": 6.65,
+   "alto": 0.12,
+   "audio": [
+    [
+     "s2-luca.mp3",
+     0.35
+    ]
+   ],
+   "sub": [
+    [
+     0.2,
+     2.3,
+     "Anche se il cuore batte forte:"
+    ],
+    [
+     2.6,
+     6.55,
+     "prima respiro. Poi guardo. Poi so cosa fare."
+    ]
+   ],
+   "fine_clip": 5.0,
+   "lento": 1.33,
+   "ritaglio": [
+    60,
+    250,
+    700
+   ],
+   "specchio": true,
+   "nota_inquadratura": "primo piano di Flavio senza lavagna, specchiato: finestre a destra come vuole la pianta"
+  },
+  {
+   "id": "3",
+   "clip": "c3",
+   "durata": 4.04,
+   "alto": 0.06,
+   "audio": [
+    [
+     "s3-maestra.mp3",
+     0.45
+    ]
+   ],
+   "sub": [
+    [
+     0.45,
+     3.8,
+     "Lasciate qui zaini e giacche. In fila!"
+    ]
+   ]
+  },
+  {
+   "id": "4",
+   "clip": "c4",
+   "durata": 6.55,
+   "alto": 0.12,
+   "audio": [
+    [
+     "s4-flavio.mp3",
+     2.2
+    ]
+   ],
+   "sub": [
+    [
+     2.2,
+     5.5,
+     "Lo zaino resta qui, come ha detto la maestra."
+    ]
+   ],
+   "nota_inquadratura": "figura intera dalla lavagna verso il fondo: parete con attaccapanni e disegni, Flavio a destra, Silvia a sinistra, finestre a destra",
+   "lento": 1.3,
+   "nota_labiale": "Flavio muove la bocca da 1,75 a 3,9 s della clip (rallentata 1,3: da 2,3 a 5,1 s); Silvia nella clip non parla, annuisce: il suo «Giusto!» è tolto"
+  },
+  {
+   "id": "5",
+   "clip": "c5",
+   "durata": 6.04,
+   "alto": 0.22,
+   "audio": [
+    [
+     "s5-luca.mp3",
+     0.25
+    ]
+   ],
+   "sub": [
+    [
+     0.25,
+     5.9,
+     "Si cammina, non si corre. E si sta in silenzio, per sentire la maestra."
+    ]
+   ]
+  },
+  {
+   "id": "6",
+   "clip": "c6",
+   "durata": 8.04,
+   "alto": 0.22,
+   "audio": [
+    [
+     "s6-luca.mp3",
+     0.3
+    ]
+   ],
+   "sub": [
+    [
+     0.3,
+     2.4,
+     "Quel mese Flavio era chiudi-fila:"
+    ],
+    [
+     2.65,
+     3.95,
+     "sta in fondo alla fila."
+    ],
+    [
+     4.25,
+     5.75,
+     "Se vede che manca qualcuno,"
+    ],
+    [
+     5.8,
+     7.75,
+     "lo dice subito alla maestra."
+    ]
+   ]
+  },
+  {
+   "id": "7",
+   "clip": "c7",
+   "durata": 5.32,
+   "alto": 0.12,
+   "audio": [
+    [
+     "s7-maestra-silvia.mp3",
+     0.15
+    ],
+    [
+     "s7-silvia.mp3",
+     1.2
+    ],
+    [
+     "s7-maestra-flavio.mp3",
+     2.4
+    ],
+    [
+     "s7-flavio.mp3",
+     3.4
+    ]
+   ],
+   "sub": [
+    [
+     0.15,
+     1.2,
+     "Silvia?"
+    ],
+    [
+     1.2,
+     2.2,
+     "Presente!"
+    ],
+    [
+     2.4,
+     3.35,
+     "Flavio?"
+    ],
+    [
+     3.4,
+     4.6,
+     "Presente!"
+    ]
+   ],
+   "inquadrature": [
+    [
+     4.35,
+     5.4,
+     516,
+     520,
+     560
+    ],
+    [
+     0.0,
+     1.2,
+     130,
+     820,
+     560
+    ],
+    [
+     0.55,
+     1.45,
+     516,
+     520,
+     560
+    ],
+    [
+     2.45,
+     3.65,
+     0,
+     700,
+     560
+    ],
+    [
+     3.65,
+     4.3,
+     0,
+     0,
+     0,
+     1.5
+    ]
+   ],
+   "nota_labiale": "campo e controcampo: maestra (bocca 4,5-5,25 s della clip), Silvia (0,25-0,5), maestra (0,75-1,0), Flavio con la mano alzata (2,75-3,25), poi campo largo; il campo largo finisce a 4,3 s della clip: da 4,35 la maestra riapre la bocca senza voce (segnalato da Alessandro il 02/12/2026), rallentato 1,5 per non accorciare troppo la scena"
+  },
+  {
+   "id": "8",
+   "clip": "c8",
+   "durata": 7.98,
+   "alto": 0.12,
+   "taglio": 2.9,
+   "lento": 1.6,
+   "audio": [
+    [
+     "s8-luca.mp3",
+     0.2
+    ]
+   ],
+   "sub": [
+    [
+     0.2,
+     3.5,
+     "Durante la prova nessuno torna indietro a prendere niente."
+    ],
+    [
+     3.8,
+     7.9,
+     "Si resta con la classe, finché la maestra non dice che si può rientrare."
+    ]
+   ],
+   "fermo_fine": 3.0,
+   "avvicina_fermo": 1.04
+  },
+  {
+   "id": "9",
+   "clip": "c9",
+   "durata": 13.0,
+   "alto": 0.26,
+   "fermo_fine": 6.96,
+   "avvicina_fermo": 1.06,
+   "audio": [
+    [
+     "s9-luca.mp3",
+     0.3
+    ]
+   ],
+   "sub": [
+    [
+     0.3,
+     4.75,
+     "Prima respiro. Poi guardo. Poi so cosa fare."
+    ],
+    [
+     5.1,
+     11.1,
+     "E in una vera emergenza chiedi aiuto a un adulto: il numero da chiamare è il 112."
+    ],
+    [
+     11.3,
+     13.0,
+     "protezionecivilegenzano.it"
+    ]
+   ]
+  }
+ ],
+ "musica": {
+  "file": "musica.mp3",
+  "volume_db": -25.5,
+  "dissolvenza_fine": 2.0
+ }
+}

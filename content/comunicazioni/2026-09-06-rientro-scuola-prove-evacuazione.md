@@ -30,7 +30,7 @@ La prova di evacuazione è prevista dal **D.Lgs. 81/2008** e dal **DM 26 agosto 
 ## Come funziona una prova
 
 1. Parte il **segnale di allarme** (campanella prolungata, sirena, annuncio vocale, secondo il Piano della scuola);
-2. l'**insegnante** interrompe la lezione, fa uscire i bambini in **ordine** (prima gli alunni "apri-fila", poi gli altri, poi l'insegnante "chiudi-fila");
+2. l'**insegnante** interrompe la lezione, prende il registro e fa uscire i bambini in **ordine**: prima l'alunno "apri-fila", poi i compagni, in fondo l'alunno "chiudi-fila" (detto anche "serra-fila"), che controlla che nessuno resti in aula; l'insegnante sorveglia la fila e controlla che apri-fila e chiudi-fila facciano il loro compito. I ruoli li stabilisce il Piano di emergenza di ogni scuola;
 3. si esce in **silenzio**, **senza correre**, seguendo le frecce;
 4. si raggiunge il **punto di raccolta esterno** assegnato alla classe;
 5. l'insegnante fa l'**appello** e verifica la presenza di tutti;
@@ -85,5 +85,6 @@ Il Gruppo Comunale Volontari di PC di Genzano di Roma collabora con le scuole ch
 - [Ministero dell'Istruzione e del Merito](https://www.mim.gov.it/)
 - [INAIL — Sicurezza nelle scuole](https://www.inail.it/)
 - [Scuole: prepararsi a settembre](/comunicazioni/2026-08-26-scuole-ripresa-settembre-prepararsi/)
+- [Conoscere e gestire le emergenze](<https://icviapalestroabbiategrasso.edu.it/wp-content/uploads/sites/781/VADEMECUM-CONOSCERE-E-GESTIRE-LE-EMERGENZE.pdf>) (PDF) — vademecum dell'Istituto comprensivo di via Palestro di Abbiategrasso, esempio di come un Piano di emergenza scolastico assegna i compiti di apri-fila, serra-fila e insegnante.
 
 In emergenza: **112**.

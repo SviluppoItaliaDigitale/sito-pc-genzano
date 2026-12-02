@@ -1,0 +1,14 @@
+s1-luca.mp3 3.631020
+s2-flavio.mp3 3.631020
+s2-luca.mp3 6.191020
+s3-maestra.mp3 3.160816
+s4-flavio.mp3 3.160816
+s4-silvia.mp3 0.835918
+s5-luca.mp3 5.564082
+s6-luca.mp3 7.314286
+s7-flavio.mp3 1.149388
+s7-maestra-flavio.mp3 1.149388
+s7-maestra-silvia.mp3 1.149388
+s7-silvia.mp3 1.149388
+s8-luca.mp3 7.627755
+s9-luca.mp3 10.684082
