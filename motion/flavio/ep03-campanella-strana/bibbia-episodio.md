@@ -17,6 +17,32 @@ cadute, pini domestici sempreverdi; niente addobbi natalizi.
 - **Cortile / punto di raccolta**: all'aperto, lontano dall'edificio, la
   facciata della scuola sullo sfondo, alberi del cortile come sopra.
 
+## Pianta dell'aula e inquadrature (02/12/2026, dopo la segnalazione di Alessandro)
+
+Alessandro: «La maestra è di spalle con la lavagna, mentre i bambini hanno la visuale
+frontale e dopo qualche scena c'è lo stesso sfondo ma con le parti invertite dei
+personaggi. Sii coerente con gli spazi e le inquadrature».
+
+Pianta fissa (vista dall'alto, i bambini seduti guardano la lavagna):
+- **parete della lavagna** = davanti ai bambini (lavagna verde, sole e albero di gesso,
+  cattedra); la maestra insegna da qui, di fronte alla classe;
+- **finestre** = alla **sinistra** dei bambini;
+- **parete di fondo** = dietro ai bambini: attaccapanni con le giacche, armadietti bassi,
+  disegni dei bambini; **porta** sulla parete di destra, verso il fondo;
+- Flavio siede a sinistra e Silvia a destra nello stesso banco (visti dal fondo).
+
+Inquadrature ammesse:
+- **dal fondo verso la lavagna** (come la scena 3): bambini di spalle, lavagna e maestra
+  di fronte, finestre a **sinistra** del quadro;
+- **dalla lavagna verso i bambini** (visi di fronte): dietro ai bambini si vede la parete
+  di fondo con attaccapanni e disegni, **mai la lavagna**; finestre a **destra** del
+  quadro, luce da destra; Flavio appare a **destra** e Silvia a **sinistra**;
+- **di lato** (dalla parete delle finestre o dalla porta): lavagna a un lato del quadro,
+  bambini di profilo che la guardano.
+
+Errore del pilota da non ripetere: scene 1, 2 e 4 con i bambini di fronte e la lavagna
+alle loro spalle, finestre a sinistra; la scena 3 dal fondo mostrava l'aula al contrario.
+
 ## Giornata, meteo e luce
 
 | Scena | Ora | Meteo | Luce |

@@ -42,12 +42,18 @@ if problemi:
 pezzi = []
 for sc in C['scene']:
     src = CLIP / (sc['clip'] + '.mp4')
-    y = round(sc['alto'] * 1931)                       # la clip 1076x1924 scalata a 1080 di larghezza è alta circa 1931
+    y = round(sc.get('alto', 0) * 1931)                       # la clip 1076x1924 scalata a 1080 di larghezza è alta circa 1931
     filtri = []
     if sc.get('taglio') or sc.get('fine_clip'):                 # taglio all'inizio e/o alla fine della clip (secondi)
         filtri.append(f"trim=start={sc.get('taglio', 0)}" + (f":end={sc['fine_clip']}" if sc.get('fine_clip') else '') + ",setpts=PTS-STARTPTS")
     if sc.get('lento'): filtri.append(f"setpts={sc['lento']}*PTS")
-    filtri += ['scale=1080:-2', f'crop=1080:{ZONA}:0:{y}', f'fps={FPS}']
+    if sc.get('ritaglio'):                              # [x, y, larghezza] in pixel della clip 1076x1924: primo piano o dettaglio
+        rx, ry, rw = sc['ritaglio']; rh = round(rw * ZONA / 1080)
+        filtri += [f'crop={rw}:{rh}:{rx}:{ry}', f'scale=1080:{ZONA}:flags=lanczos']
+    else:
+        filtri += ['scale=1080:-2', f'crop=1080:{ZONA}:0:{y}']
+    if sc.get('specchio'): filtri.append('hflip')       # inquadratura specchiata per rispettare la pianta del luogo
+    filtri.append(f'fps={FPS}')
     if sc.get('fermo_inizio'): filtri.append(f"tpad=start_mode=clone:start_duration={sc['fermo_inizio']}")
     if sc.get('fermo_fine'): filtri.append(f"tpad=stop_mode=clone:stop_duration={sc['fermo_fine']}")
     filtri.append(f"trim=duration={sc['durata']},setpts=PTS-STARTPTS")

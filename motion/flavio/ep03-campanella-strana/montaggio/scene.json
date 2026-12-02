@@ -5,9 +5,8 @@
  "scene": [
   {
    "id": "1",
-   "clip": "c1",
+   "clip": "c8",
    "durata": 4.04,
-   "alto": 0.08,
    "audio": [
     [
      "s1-luca.mp3",
@@ -20,7 +19,15 @@
      3.95,
      "A scuola, un giorno, suonò una campanella diversa."
     ]
-   ]
+   ],
+   "taglio": 2.9,
+   "lento": 1.3,
+   "ritaglio": [
+    0,
+    0,
+    700
+   ],
+   "nota_inquadratura": "apertura: la scuola dal cortile, senza persone"
   },
   {
    "id": "2a",
@@ -44,7 +51,14 @@
      4.9,
      "È il suono dell'allarme. Ascolto la maestra."
     ]
-   ]
+   ],
+   "ritaglio": [
+    60,
+    250,
+    700
+   ],
+   "specchio": true,
+   "nota_inquadratura": "primo piano di Flavio senza lavagna, specchiato: finestre a destra come vuole la pianta"
   },
   {
    "id": "2b",
@@ -70,7 +84,14 @@
     ]
    ],
    "fine_clip": 5.0,
-   "lento": 1.3
+   "lento": 1.3,
+   "ritaglio": [
+    60,
+    250,
+    700
+   ],
+   "specchio": true,
+   "nota_inquadratura": "primo piano di Flavio senza lavagna, specchiato: finestre a destra come vuole la pianta"
   },
   {
    "id": "3",
@@ -117,7 +138,13 @@
      4.95,
      "Giusto!"
     ]
-   ]
+   ],
+   "ritaglio": [
+    120,
+    1010,
+    760
+   ],
+   "nota_inquadratura": "dettaglio di zaini e mani, la lavagna resta fuori"
   },
   {
    "id": "5",

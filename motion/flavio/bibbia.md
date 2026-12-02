@@ -18,14 +18,18 @@ Questa bibbia vale per tutta la serie; ogni episodio ha la sua
    prompt di immagine e di video. Non si riscrivono con altre parole.
 3. **Si anima solo da un fotogramma di partenza controllato**: niente video
    generati dal solo testo.
-4. **La prima inquadratura di ogni luogo** (aula, corridoio, cortile, casa)
+4. **Pianta di ogni luogo prima delle inquadrature**: per ogni ambiente la bibbia
+   dell'episodio disegna a parole dove stanno pareti, lavagna, finestre, porta e
+   persone, e quali punti di vista sono ammessi; ogni fotogramma si controlla anche su
+   questo (chi guarda dove, che cosa si vede alle spalle, da che lato entra la luce).
+5. **La prima inquadratura di ogni luogo** (aula, corridoio, cortile, casa)
    diventa il riferimento delle altre scene nello stesso luogo.
-5. **Clip di 8 secondi al massimo** (oltre, il modello tende a cambiare i volti).
-6. **Controllo di un agente che non ha generato le scene** (incarico della
+6. **Clip di 8 secondi al massimo** (oltre, il modello tende a cambiare i volti).
+7. **Controllo di un agente che non ha generato le scene** (incarico della
    skill `continuita-scene`, § 3): sui fotogrammi di partenza prima di animare,
    poi su inizio, metà e fine di ogni clip prima del montaggio. Si rifà ogni
    scena dove cambiano viso, occhiali, capelli, abiti, colori o proporzioni.
-7. **Foglio di confronto** a ogni episodio: ritratto di riferimento accanto a
+8. **Foglio di confronto** a ogni episodio: ritratto di riferimento accanto a
    un fotogramma per scena, conservato nella cartella dell'episodio.
 
 ## Lezioni dal pilota (02/12/2026)
