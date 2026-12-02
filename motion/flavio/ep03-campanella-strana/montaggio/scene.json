@@ -116,7 +116,7 @@
    "id": "4",
    "clip": "c4",
    "durata": 5.04,
-   "alto": 0.2,
+   "alto": 0.12,
    "audio": [
     [
      "s4-flavio.mp3",
@@ -139,13 +139,7 @@
      "Giusto!"
     ]
    ],
-   "ritaglio": [
-    120,
-    1010,
-    760
-   ],
-   "nota_inquadratura": "dettaglio di zaini e mani, specchiato: Flavio a destra e Silvia a sinistra come nel primo piano della scena 2, la lavagna resta fuori",
-   "specchio": true
+   "nota_inquadratura": "figura intera dalla lavagna verso il fondo: parete con attaccapanni e disegni, Flavio a destra, Silvia a sinistra, finestre a destra"
   },
   {
    "id": "5",
