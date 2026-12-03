@@ -60,7 +60,7 @@ Nel 1996 il piano di emergenza era un **documento**. Oggi, per effetto della Dir
 - **basato su scenari** di rischio aggiornati
 - **integrato** con il sistema di allertamento (Centro Funzionale)
 - **testato** attraverso esercitazioni periodiche
-- **comunicato** alla popolazione (art. 8 D.Lgs. 1/2018: diritto all'informazione)
+- **comunicato** alla popolazione (art. 31, comma 2, e art. 2, comma 4, lett. f, D.Lgs. 1/2018: informazione ai cittadini)
 - **revisionato** con cadenza stabilita (almeno triennale)
 
 Il piano che sta in un cassetto non è un piano: è un insieme di fogli.
@@ -75,9 +75,9 @@ Nel 1996 la classificazione era quella della L. 225/1992 (tre tipi). La D.Lgs. 1
 
 La grande novità non sta nelle lettere, ma nelle **procedure**: oggi la dichiarazione dello stato di emergenza di rilievo nazionale (tipo C) segue un iter preciso, con tempi certi e trasparenza verso il Parlamento.
 
-### 4. Ruolo del volontariato: da "ausiliario" a "componente"
+### 4. Ruolo del volontariato: da "ausiliario" a struttura operativa
 
-Nel 1996 il volontariato era citato come **supporto** o **ausiliario** del sistema. Il Codice del 2018 (art. 3, e tutto il Capo V) classifica le **organizzazioni di volontariato** come **componente** a pieno titolo del Servizio Nazionale. Non ospiti, ma **parte dell'organismo**.
+Nel 1996 il volontariato era citato come **supporto** o **ausiliario** del sistema. Il Codice del 2018 (art. 13, comma 1, lett. e, art. 32 e tutto il Capo V) inserisce il **volontariato organizzato** iscritto nell'elenco nazionale tra le **strutture operative** del Servizio nazionale e ne disciplina l'integrazione. Non ospiti, ma **parte dell'organismo**.
 
 Questa evoluzione si riflette anche nelle tutele: assicurazioni, permessi retribuiti, rimborsi, formazione strutturata (cfr. [Capo V — Volontariato](/normativa/testo-unico-protezione-civile/capo-5-volontariato/)).
 
@@ -95,7 +95,7 @@ La velocità di propagazione dell'informazione si è **accorciata da ore a secon
 
 ### 6. Rapporti con la popolazione: l'informazione come diritto
 
-Nel 1996 l'informazione alla popolazione era una **facoltà**. Nel 2018 diventa un **diritto** del cittadino (art. 8 del Codice) e un **obbligo** delle autorità. Oggi:
+Nel 1996 l'informazione alla popolazione era una **facoltà**. Nel 2018 diventa un **diritto** del cittadino (art. 31, comma 2, del Codice: le componenti del Servizio nazionale forniscono ai cittadini informazioni sugli scenari di rischio) e un **obbligo** delle autorità. Oggi:
 
 - i piani comunali devono avere **sintesi divulgative** comprensibili
 - le campagne nazionali ("Io non rischio", "Famiglie sicure") fanno parte della routine

@@ -155,7 +155,7 @@ Una **chiamata** o **visita** a un familiare anziano nei prossimi giorni è un g
 Tra il 9 e il 24 dicembre:
 - **settimane** lavorative piene;
 - **preparativi** di Natale;
-- **scuole** in attività fino al 22-23 dicembre;
+- **scuole** in attività fino al 22 dicembre (vacanze natalizie nel Lazio dal 23 dicembre 2026 al 6 gennaio 2027, [Regione Lazio](https://regione.lazio.it/notizie/scuola-e-universita/comunicato-calendario-scolastico-2026-2027));
 - **mercatini** e iniziative intensificati;
 - **temperature** in calo progressivo.
 

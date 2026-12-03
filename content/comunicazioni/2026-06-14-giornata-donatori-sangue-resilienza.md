@@ -68,7 +68,7 @@ Una donazione di sangue intero richiede:
 - **5-10 minuti** per il prelievo vero e proprio.
 - **30-60 minuti totali** considerando anamnesi, colazione, visita medica.
 
-Si può donare **ogni 3 mesi** per gli uomini, ogni 6 mesi per le donne in età fertile (quantità diverse di ferritina consentite).
+Si può donare **ogni 3 mesi** per gli uomini, al massimo 2 volte l'anno per le donne in età fertile (4 per uomini e donne non in età fertile; DM 2 novembre 2015, allegato IV).
 
 ## Dove donare nei Castelli Romani
 

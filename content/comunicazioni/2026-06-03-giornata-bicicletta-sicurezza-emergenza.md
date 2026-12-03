@@ -23,7 +23,7 @@ Genzano di Roma è un territorio collinare, con dislivelli importanti e strade s
 
 ## Sicurezza ordinaria: i principi base
 
-- **Casco sempre**, anche per tragitti brevi. Obbligatorio per minori di 12 anni dal 2025.
+- **Casco sempre**, anche per tragitti brevi. In bicicletta non è obbligatorio per legge (art. 182 del Codice della Strada non lo prevede), ma è fortemente raccomandato, soprattutto ai minorenni.
 - **Abbigliamento visibile** nelle ore di scarsa luce (gilet ad alta visibilità, catarifrangenti).
 - **Illuminazione funzionante** davanti e dietro. Luce bianca davanti, rossa dietro.
 - **Manutenzione**: freni, pneumatici, catena controllati regolarmente.

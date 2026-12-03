@@ -52,9 +52,9 @@ Il sistema trasfusionale italiano è coordinato dal **Centro Nazionale Sangue** 
 - **patologie** escludenti (da valutare caso per caso).
 
 ### Tipi di donazione
-- **sangue intero**: 450 ml, uomini ogni 3 mesi, donne non in fertilità ogni 6 mesi;
-- **plasma**: ogni 30 giorni, max 13 all'anno;
-- **piastrine**: ogni 30 giorni, max 6 all'anno;
+- **sangue intero**: intervallo minimo di 90 giorni; al massimo 4 donazioni all'anno per gli uomini e per le donne non in età fertile, 2 per le donne in età fertile;
+- **plasma**: intervallo minimo di 14 giorni tra due donazioni di plasma; 30 giorni dopo una donazione di sangue intero o di cellule da aferesi;
+- **piastrine**: intervallo minimo di 14 giorni tra due donazioni di piastrine, di 30 giorni tra una donazione di sangue intero e una di piastrine; al massimo 6 donazioni all'anno;
 - **multicomponente**: raccolta selettiva.
 
 ## Come si fa
@@ -164,6 +164,7 @@ Sul nostro sito:
 Fonti istituzionali:
 
 - [Centro Nazionale Sangue (CNS)](https://www.centronazionalesangue.it/).
+- [Gazzetta Ufficiale — Decreto del Ministro della salute 2 novembre 2015, allegato IV: requisiti fisici e frequenza delle donazioni](https://www.gazzettaufficiale.it/eli/id/2015/12/28/15A09709/sg).
 - [Ministero della Salute — Sangue](https://www.salute.gov.it/).
 - [ASL Roma 6](https://www.aslroma6.it/).
 - [AVIS Italia](https://www.avis.it/).

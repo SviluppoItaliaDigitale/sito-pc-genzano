@@ -1910,13 +1910,15 @@
     if (idx || loading) return;
     loading = true;
     fetch(jsonURL)
-      .then(function (r) { return r.json(); })
+      .then(function (r) { if (!r.ok) { throw new Error(r.status); } return r.json(); })
       .then(function (data) {
         idx = data;
         cnt.textContent = idx.length + ' pagine indicizzate. Digita almeno 3 caratteri.';
       })
       .catch(function () {
+        loading = false;
         cnt.textContent = 'Errore caricamento indice di ricerca.';
+        box.innerHTML = '<p class="small text-muted">Ricerca non disponibile al momento: usa un percorso guidato qui sotto.</p>';
       });
   }
 

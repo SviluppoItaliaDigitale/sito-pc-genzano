@@ -48,7 +48,7 @@ Ricevi un SMS o una email. Il messaggio dice che il tuo pacco è bloccato. Il me
 
 Non cliccare il link. Non inserire i dati della carta. Nessun corriere vero chiede soldi via SMS.
 
-Se ricevi un SMS sospetto, segnalalo al numero 1520. Il 1520 è il numero dell'Autorità per le Comunicazioni.
+Se ricevi un SMS sospetto, segnalalo alla Polizia Postale sul sito commissariatodips.it.
 
 ## Se il tuo pacco viene rubato
 

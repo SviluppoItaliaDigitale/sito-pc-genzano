@@ -18,7 +18,7 @@ draft: false
 
 ## Un giorno di festa
 
-L'Immacolata è **festività nazionale** in Italia dal 1933. È giornata di:
+L'Immacolata è **festività nazionale** in Italia ([legge 27 maggio 1949, n. 260](https://www.normattiva.it/eli/id/1949/05/31/049U0260/CONSOLIDATED)). È giornata di:
 - **celebrazioni religiose** nelle parrocchie;
 - **riposo** dal lavoro e dalla scuola;
 - **inizio** formale del **periodo natalizio**;

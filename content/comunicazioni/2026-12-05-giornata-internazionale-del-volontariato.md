@@ -13,7 +13,7 @@ area: ""
 allegati: []
 draft: false
 tts: true
-social_citazione: "Il volontario di protezione civile non è un cittadino di buona volontà: è una componente del Servizio nazionale, con regole e tutele scritte."
+social_citazione: "Il volontario di protezione civile non è un cittadino di buona volontà: opera dentro il Servizio nazionale, con regole e tutele scritte."
 social_punti:
   - "Il 5 dicembre è la Giornata internazionale del volontariato, istituita dall'Assemblea generale delle Nazioni Unite nel 1985."
   - "Il 2026 è l'Anno internazionale dei volontari per lo sviluppo sostenibile proclamato dall'ONU."
@@ -29,7 +29,7 @@ Secondo le stime delle Nazioni Unite, nel mondo circa un miliardo di persone fa 
 
 ## In Italia: il Codice della protezione civile
 
-Il volontariato organizzato di protezione civile è una **componente del Servizio nazionale**, come le Regioni, i Comuni, i Vigili del Fuoco. Lo stabilisce il **Codice della protezione civile**, il decreto legislativo n. 1 del 2018, che dedica al volontariato gli **articoli da 31 a 42**.
+Il volontariato organizzato di protezione civile è una **struttura operativa del Servizio nazionale**, accanto ai Vigili del Fuoco, alle Forze armate e alle Forze di polizia (le componenti in senso stretto sono Stato, Regioni ed enti locali). Lo stabilisce il **Codice della protezione civile**, il decreto legislativo n. 1 del 2018, che all'articolo 13 elenca il volontariato tra le strutture operative e gli dedica gli **articoli da 31 a 42**.
 
 Alcuni punti che riguardano da vicino ogni volontario:
 

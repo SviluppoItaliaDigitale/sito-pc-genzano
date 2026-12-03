@@ -135,6 +135,15 @@ RedirectMatch 301 ^/formazione/schede-stampabili/casa-nina-e-la-pentola-infanzia
 RedirectMatch 301 ^/(volontariato|volontari|volontario)/?$ https://www.protezionecivilegenzano.it/diventa-volontario/
 RedirectMatch 301 ^/(piano-di-emergenza|piano-emergenza-comunale)/?$ https://www.protezionecivilegenzano.it/piano-emergenza/
 RedirectMatch 301 ^/(allerta|allerte|meteo)/?$ https://www.protezionecivilegenzano.it/allerte-meteo/
+# Aggiunti dall'audit interno del 03/12/2026 (visitatore reale: 404 su indirizzi ovvi).
+RedirectMatch 301 ^/112/?$ https://www.protezionecivilegenzano.it/emergenza/
+RedirectMatch 301 ^/(terremoto|terremoti|sisma)/?$ https://www.protezionecivilegenzano.it/rischi-prevenzione/rischio-sismico/
+RedirectMatch 301 ^/(incendi|incendio)/?$ https://www.protezionecivilegenzano.it/rischi-prevenzione/rischio-incendio/
+RedirectMatch 301 ^/(alluvione|alluvioni|frane)/?$ https://www.protezionecivilegenzano.it/rischi-prevenzione/rischio-idrogeologico/
+RedirectMatch 301 ^/kit/?$ https://www.protezionecivilegenzano.it/rischi-prevenzione/kit-emergenza/
+RedirectMatch 301 ^/rischi/?$ https://www.protezionecivilegenzano.it/rischi-prevenzione/
+RedirectMatch 301 ^/dati-aperti/?$ https://www.protezionecivilegenzano.it/open-data/
+RedirectMatch 301 ^/comunicati/?$ https://www.protezionecivilegenzano.it/sala-stampa/comunicati/
 RedirectMatch 301 ^/emergenze/?$ https://www.protezionecivilegenzano.it/emergenza/
 RedirectMatch 301 ^/contatto/?$ https://www.protezionecivilegenzano.it/contatti/
 RedirectMatch 301 ^/(numeri|numeri-emergenza)/?$ https://www.protezionecivilegenzano.it/numeri-utili/

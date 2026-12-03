@@ -238,7 +238,7 @@ Scaricate un bollettino di allerta reale dal sito dell'[Agenzia di Protezione Ci
 **Prima**: individua i punti più sicuri della casa (sotto tavoli robusti, vicino a muri portanti, lontano da finestre e mobili pesanti). Fissa scaffali e librerie al muro.
 
 **Durante**:
-- In edificio: riparati sotto un tavolo o nel vano di una porta portante. Non uscire durante la scossa, non usare l'ascensore
+- In edificio: riparati sotto un tavolo o nel vano di una porta inserita in un muro portante. Non uscire durante la scossa, non usare l'ascensore
 - All'aperto: allontanati da edifici, cornicioni, linee elettriche. Vai in uno spazio aperto
 - In auto: accosta e resta in macchina lontano da ponti, cavalcavia e edifici
 
