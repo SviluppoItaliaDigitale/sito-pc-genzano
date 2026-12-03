@@ -86,7 +86,7 @@ In occasione di eventi affollati:
 - **ombrello** se previste piogge.
 
 ### Guida
-- **visibilità** ridotta dopo il tramonto (17:00 circa a Genzano);
+- **visibilità** ridotta dopo il tramonto (il sole tramonta verso le 16:40 a Genzano);
 - **luci** anabbaglianti obbligatorie dopo il tramonto;
 - **attenzione** a pedoni scuri;
 - **pazienza** in aree con mercatini e folla.

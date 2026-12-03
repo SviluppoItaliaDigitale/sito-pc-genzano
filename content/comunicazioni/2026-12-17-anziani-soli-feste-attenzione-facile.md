@@ -27,7 +27,7 @@ Puoi fare qualcosa. Anche un piccolo gesto aiuta.
 
 Il Natale è un periodo di famiglia. Chi è solo si sente ancora più solo. La tristezza cresce. A volte la salute peggiora.
 
-In Italia oltre 4 milioni di anziani vivono da soli.
+In Italia ci sono circa 2,7 milioni di famiglie con una sola persona di 75 anni o più (ISTAT, 2023).
 
 ## Come capire se un anziano è in difficoltà
 

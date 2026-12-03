@@ -20,7 +20,7 @@ Il **Natale** è tempo di **famiglia**, **tavole imbandite**, **calore**. Ma per
 ## Il fenomeno
 
 ### Dati
-- **oltre 4 milioni** di anziani vivono da soli in Italia;
+- **circa 2,7 milioni** di famiglie in Italia sono formate da una sola persona di 75 anni o più (ISTAT, [Condizione abitativa degli anziani, anno 2023](https://www.istat.it/wp-content/uploads/2026/02/Condizione-abitativa-anziani-Anno-2023.pdf));
 - **molti** senza rete familiare locale;
 - **solitudine cronica** associata a: depressione, declino cognitivo, malattie cardiovascolari, riduzione aspettativa di vita;
 - **festività**: effetto amplificatore.
@@ -182,7 +182,7 @@ Se hai un vicino, parente, amico anziano solo, attenzione a:
 
 ### Cadute
 - **112** per serie;
-- **113** ormai sostituito dal 112;
+- **112** è il Numero unico di emergenza: smista la chiamata al soccorso giusto;
 - **guardia medica** per interventi non urgenti;
 - **familiari** immediatamente avvisati.
 

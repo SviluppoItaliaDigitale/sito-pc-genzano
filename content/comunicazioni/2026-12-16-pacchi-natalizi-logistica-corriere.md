@@ -92,7 +92,7 @@ Molti corrieri chiedono:
 - **verificare** sul sito ufficiale del corriere (non dal link);
 - **numero d'ordine** reale richiesto;
 - **nessun corriere** legittimo chiede piccole somme via SMS;
-- **segnalare** SMS sospetti al numero 1520 (Autorità comunicazione).
+- **segnalare** SMS e link sospetti alla Polizia Postale su [commissariatodips.it](https://www.commissariatodips.it/).
 
 ### Falso corriere alla porta
 - **chiedere** pacco specifico atteso;
