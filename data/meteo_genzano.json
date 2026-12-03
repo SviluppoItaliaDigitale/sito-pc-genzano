@@ -1,17 +1,17 @@
 {
-  "aggiornato": "2026-12-03T00:05",
+  "aggiornato": "2026-12-03T01:05",
   "data_lunga": "giovedì 3 dicembre 2026",
-  "aggiornato_label": "giovedì 3 dicembre 2026, ore 00:05",
+  "aggiornato_label": "giovedì 3 dicembre 2026, ore 01:05",
   "alba": "07:18",
   "tramonto": "16:39",
   "corrente": {
-    "temp": 4.6,
-    "percepita": 2.1,
+    "temp": 4.3,
+    "percepita": 1.7,
     "cielo": "Sereno",
     "icona": "<g><line x1=\"44.8\" y1=\"28.0\" x2=\"52.8\" y2=\"28.0\" stroke=\"#f6a800\" stroke-width=\"5.1\" stroke-linecap=\"round\"/><line x1=\"39.9\" y1=\"39.9\" x2=\"45.5\" y2=\"45.5\" stroke=\"#f6a800\" stroke-width=\"5.1\" stroke-linecap=\"round\"/><line x1=\"28.0\" y1=\"44.8\" x2=\"28.0\" y2=\"52.8\" stroke=\"#f6a800\" stroke-width=\"5.1\" stroke-linecap=\"round\"/><line x1=\"16.1\" y1=\"39.9\" x2=\"10.5\" y2=\"45.5\" stroke=\"#f6a800\" stroke-width=\"5.1\" stroke-linecap=\"round\"/><line x1=\"11.2\" y1=\"28.0\" x2=\"3.2\" y2=\"28.0\" stroke=\"#f6a800\" stroke-width=\"5.1\" stroke-linecap=\"round\"/><line x1=\"16.1\" y1=\"16.1\" x2=\"10.5\" y2=\"10.5\" stroke=\"#f6a800\" stroke-width=\"5.1\" stroke-linecap=\"round\"/><line x1=\"28.0\" y1=\"11.2\" x2=\"28.0\" y2=\"3.2\" stroke=\"#f6a800\" stroke-width=\"5.1\" stroke-linecap=\"round\"/><line x1=\"39.9\" y1=\"16.1\" x2=\"45.5\" y2=\"10.5\" stroke=\"#f6a800\" stroke-width=\"5.1\" stroke-linecap=\"round\"/><circle cx=\"28.0\" cy=\"28.0\" r=\"16.0\" fill=\"#f6a800\"/></g>",
-    "umidita": 88,
+    "umidita": 87,
     "vento": 6,
-    "raffiche": 13
+    "raffiche": 12
   },
   "giorni": [
     {
@@ -23,8 +23,8 @@
       "pioggia": 0,
       "pioggia_mm": 0,
       "raffiche": 17,
-      "uv": 3,
-      "uv_label": "moderato"
+      "uv": 2,
+      "uv_label": "basso"
     },
     {
       "label": "Ven 4",
@@ -74,7 +74,7 @@
     {
       "nome": "Rieti",
       "tmax": 10,
-      "tmin": 1,
+      "tmin": 0,
       "cielo": "Coperto"
     },
     {
@@ -91,7 +91,7 @@
     },
     {
       "nome": "Frosinone",
-      "tmax": 12,
+      "tmax": 11,
       "tmin": 1,
       "cielo": "Coperto"
     }
