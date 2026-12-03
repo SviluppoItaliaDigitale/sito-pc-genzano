@@ -156,7 +156,10 @@ echo "## 4-bis. Indirizzi scritti a intuito"
 if echo "$BASE" | grep -q "protezionecivilegenzano.it"; then
   for coppia in volontariato:diventa-volontario volontari:diventa-volontario \
       piano-di-emergenza:piano-emergenza allerta:allerte-meteo meteo:allerte-meteo \
-      emergenze:emergenza contatto:contatti numeri:numeri-utili; do
+      emergenze:emergenza contatto:contatti numeri:numeri-utili \
+      112:emergenza terremoto:rischi-prevenzione/rischio-sismico incendi:rischi-prevenzione/rischio-incendio \
+      alluvione:rischi-prevenzione/rischio-idrogeologico kit:rischi-prevenzione/kit-emergenza \
+      rischi:rischi-prevenzione dati-aperti:open-data comunicati:sala-stampa/comunicati; do
     da="${coppia%%:*}"; a_="${coppia#*:}"
     loc=$(curl -s -o /dev/null -w "%{http_code} %{redirect_url}" --max-time 15 "$BASE/$da/" 2>/dev/null)
     [ "$loc" = "301 $BASE/$a_/" ] && ok "/$da/ → /$a_/" || err "/$da/ non porta a /$a_/ ($loc)"
