@@ -54,7 +54,7 @@ Il sistema trasfusionale italiano è coordinato dal **Centro Nazionale Sangue** 
 ### Tipi di donazione
 - **sangue intero**: intervallo minimo di 90 giorni; al massimo 4 donazioni all'anno per gli uomini e per le donne non in età fertile, 2 per le donne in età fertile;
 - **plasma**: intervallo minimo di 14 giorni tra due donazioni di plasma; 30 giorni dopo una donazione di sangue intero o di cellule da aferesi;
-- **piastrine**: intervallo minimo di 14 giorni, al massimo 6 donazioni all'anno;
+- **piastrine**: intervallo minimo di 14 giorni tra due donazioni di piastrine, di 30 giorni tra una donazione di sangue intero e una di piastrine; al massimo 6 donazioni all'anno;
 - **multicomponente**: raccolta selettiva.
 
 ## Come si fa
