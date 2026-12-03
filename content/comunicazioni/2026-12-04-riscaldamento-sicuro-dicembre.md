@@ -60,7 +60,7 @@ A **dicembre** il **riscaldamento** funziona a pieno regime. È anche il mese di
 
 ### Caldaie a condensazione
 - **più efficienti** delle vecchie a camera aperta;
-- **obbligatorie** per nuove installazioni dal 2015;
+- **diventate lo standard** per le nuove installazioni dopo l'entrata in vigore dei requisiti europei di efficienza (settembre 2015);
 - **sicure**: combustione più controllata;
 - **richiedono** scarico condensa in rete fognaria.
 
@@ -167,7 +167,7 @@ A **dicembre** il **riscaldamento** funziona a pieno regime. È anche il mese di
 In Italia valgono per tutti (D.P.R. 74/2013 e D.Lgs. 102/2014):
 - **fasce orarie** e periodo di accensione stabiliti per zona climatica;
 - **temperatura** massima negli edifici: 20 °C con 2 gradi di tolleranza;
-- **valvole termostatiche** e **contabilizzazione** del calore nei condomini con impianto centralizzato (obbligo dal 2017).
+- **valvole termostatiche** e **contabilizzazione** del calore nei condomini con impianto centralizzato (obbligo entro il 30 giugno 2017, ove tecnicamente possibile e conveniente: art. 9, D.Lgs. 102/2014).
 
 Il Sindaco può modificare orari e periodi con ordinanza: fai riferimento al [sito del Comune](https://www.comune.genzanodiroma.roma.it/).
 
