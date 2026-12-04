@@ -168,11 +168,11 @@ puntate:
   - rischio-idrogeologico-estivo
   - polesine-1951
   - sardegna-2013
-  tentativi: 0
+  tentativi: 1
   nota: '18/11/2026, rimessa in coda per decisione di Alessandro («anche quelle scartate!»):
     terzo tentativo con una sola pagina come fonte (niente parole, niente pagine ufficiali),
     lunghezza Breve e le istruzioni_extra già scritte.'
-  istruzioni_extra: 'ATTENZIONE, regole aggiuntive: ripeti i numeri e i tempi esattamente
+  istruzioni_extra: 'ATTENZIONE, regole aggiuntive: sull''auto parla solo di strade allagate e di alluvione, mai di strade bagnate: di'' "in un''alluvione non usare l''auto". ripeti i numeri e i tempi esattamente
     come sono scritti ("anche di uno o due metri in pochi minuti", non "pochissimi";
     "15 cm", "30-50 cm"). Non chiudere con un "ultimo pensiero" o con frasi riassuntive:
     l''ultima frase è l''invito al sito. Non dire quali luoghi si allagano per primi:
@@ -184,6 +184,8 @@ puntate:
     commenti aggiunti («da non sottovalutare affatto», «la situazione possa mutare
     drasticamente», «dinamica naturale complessa»). Comportamenti e numeri combaciavano
     con le pagine.'
+  motivo_precedente: '04/12/2026, primo tentativo (1 fonte, Breve; audio 2:24) non superato: dice «l''uso dell''automobile nelle strade bagnate» e risponde «non usare l''auto» (la pagina lo dice per l''alluvione e le strade allagate, non per le strade bagnate). Il resto combaciava con la pagina.'
+
 - id: piano-familiare
   titolo: Il piano di emergenza della famiglia
   fonti:
