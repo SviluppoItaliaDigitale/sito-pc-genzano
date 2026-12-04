@@ -85,8 +85,8 @@ puntate:
   - vulcani-colli-albani
   - ondate-calore
   - caldo-salute
-  stato: da-fare
-  tentativi: 0
+  stato: scartata
+  tentativi: 2
   nota: '18/11/2026, rimessa in coda per decisione di Alessandro («anche quelle scartate!»):
     terzo tentativo con una sola pagina come fonte (niente parole, niente pagine ufficiali),
     lunghezza Breve e le istruzioni_extra già scritte.'
@@ -96,9 +96,17 @@ puntate:
     della fonte: "segui le indicazioni delle autorità", senza "sempre". Non usare
     "importantissimo", "fondamentale", "salvavita". Non spiegare il motivo dei consigli
     e non chiudere con riflessioni: riporta per ogni colore quello che le fonti dicono,
-    nell''ordine verde, giallo, arancione, rosso. Non usare la parola "fonti": di''
-    "canali non ufficiali".'
-  motivo_precedente: '18/11/2026, secondo tentativo (stesse 30 fonti, Breve, istruzioni
+    nell''ordine verde, giallo, arancione, rosso. Non nominare mai i "canali
+    non ufficiali" e non dire da dove vengono le indicazioni: le indicazioni sono
+    della Protezione Civile ("la Protezione Civile consiglia di..."). Non presentare
+    la puntata con frasi sul "focus" o sui contenuti riportati: apri e passa subito
+    al livello verde.'
+  motivo: '04/12/2026, quarto tentativo (1 fonte, Breve; audio 1:44) non superato: al livello verde dice «la Protezione Civile consiglia di non fare azioni specifiche», mentre la pagina dice «non sono richieste azioni specifiche» (consiglio che la fonte non dà; confermato riascoltando con il modello large-v3). Giallo, arancione e rosso combaciavano parola per parola con la pagina.'
+  motivo_precedente: '04/12/2026, terzo tentativo (1 fonte, Breve; audio 2:20) non superato:
+    in apertura dice che i comportamenti «vengono riportati dai canali non ufficiali»
+    (falso: sono della pagina del Gruppo), effetto dell''istruzione sulla parola «fonti».
+    I comportamenti colore per colore combaciavano parola per parola con la pagina.
+    Precedente: 18/11/2026, secondo tentativo (stesse 30 fonti, Breve, istruzioni
     rafforzate; audio 2:52) non superato: per l''allerta arancione dice «allagamenti
     di aree più ampie» e «piccole esondazioni dei fiumi e dei canali», che le fonti
     non contengono (le pagine parlano di allagamenti rapidi nelle zone basse e lungo
