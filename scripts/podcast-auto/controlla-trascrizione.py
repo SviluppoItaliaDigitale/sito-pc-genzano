@@ -28,6 +28,11 @@ VIETATE = [
 ]
 # Parole assolute: ammesse solo se presenti anche nelle fonti.
 ASSOLUTE = [r"\bsempre\b", r"\bmai\b", r"\bcertamente\b", r"\binevitabilmente\b", r"\bsalvavit"]
+# Numeri in lettere e unità per il controllo delle quantità (04/12/2026).
+NUMERI = {"due": 2, "tre": 3, "quattro": 4, "cinque": 5, "sei": 6, "sette": 7, "otto": 8,
+          "nove": 9, "dieci": 10, "dodici": 12, "quindici": 15, "venti": 20, "trenta": 30}
+UNITA = (r"giorni|litri|ore|minuti|settimane|mesi|anni|metri|centimetri|chilometri|"
+         r"gradi|persone|volte")
 
 
 def norm(s: str) -> str:
@@ -64,7 +69,10 @@ def main() -> int:
             # gelo, ammesso solo se la frase sta anche nelle pagine (25/11/2026).
             if "font" in pat and testo[m.end():m.end() + 10].startswith(" di calore") and "di calore" in fonte:
                 continue
-            if "manual" in pat and testo[max(0, m.start() - 12):m.start()].endswith("apriscatole "):
+            # Anche le storpiature del riconoscimento vocale («priscatola», «prescatola»,
+            # 04/12/2026) se la pagina dice «apriscatole manuale».
+            if "manual" in pat and re.search(r"scatol[ae] $", testo[max(0, m.start() - 12):m.start()]) \
+                    and "apriscatole manuale" in fonte:
                 continue
             problemi.append(f"parola vietata «{m.group(0)}»: …{contesto(m)}…")
     for pat in ASSOLUTE:
@@ -79,6 +87,17 @@ def main() -> int:
         if re.fullmatch(r"(112)+", num) or num in cifre_fonte:
             continue
         problemi.append(f"numero assente dalle fonti «{m.group(0).strip()}»: …{contesto(m)}…")
+    # Quantità con numero in lettere o di una cifra («sette giorni», «7 giorni»):
+    # la stessa quantità, in cifre o in lettere, deve stare nelle fonti. Nato dal
+    # kit di emergenza del 04/12/2026 («farmaci per almeno sette giorni», la pagina
+    # dice «per alcuni giorni»), che il controllo dei soli numeri a due cifre non vedeva.
+    for m in re.finditer(r"\b(" + "|".join(NUMERI) + r"|\d)\s+(" + UNITA + r")\b", testo):
+        n, unita = m.group(1), m.group(2)
+        cifra = n if n.isdigit() else str(NUMERI[n])
+        parola = n if not n.isdigit() else next((k for k, v in NUMERI.items() if str(v) == n), n)
+        if re.search(rf"\b({cifra}|{parola})\s+{unita}\b", fonte):
+            continue
+        problemi.append(f"quantità assente dalle fonti «{m.group(0)}»: …{contesto(m)}…")
 
     if problemi:
         print(f"{len(problemi)} problemi nella trascrizione di {sys.argv[1]}:")
