@@ -227,7 +227,7 @@ puntate:
   - kit-emergenza-auto
   - kit-emergenza-vacanze
   - giornata-mondiale-radio
-  tentativi: 0
+  tentativi: 1
   nota: '18/11/2026, rimessa in coda per decisione di Alessandro («anche quelle scartate!»):
     terzo tentativo con una sola pagina come fonte (niente parole, niente pagine ufficiali),
     lunghezza Breve e le istruzioni_extra già scritte.'
@@ -235,9 +235,12 @@ puntate:
     e non chiedere "cosa dicono" le pagine: chiedi direttamente "cosa si mette nello
     zaino?". Apri dicendo che la puntata parla dello zaino di emergenza, senza parlare
     di esplorazione e senza "spunti da esplorare". Riporta le quantità esattamente
-    come sono scritte ("circa 4 litri a persona al giorno per 3 giorni", "farmaci
-    per almeno 7 giorni").'
-  motivo_precedente: '18/11/2026, secondo tentativo (9 fonti, Breve, istruzioni rafforzate;
+    come sono scritte: i farmaci sono "farmaci salvavita o abituali per alcuni giorni,
+    secondo indicazione medica", senza un numero di giorni; il peso dello zaino è
+    "tendenzialmente non oltre il 15-20% del peso corporeo", con la parola tendenzialmente;
+    per l''acqua di casa "circa 4 litri per persona al giorno". Per i documenti di''
+    "copie dei documenti".'
+  motivo_precedente: '04/12/2026, terzo tentativo (1 fonte, Breve; audio 3:14) non superato: «farmaci per almeno sette giorni» (la pagina dice «per alcuni giorni, secondo indicazione medica»; il dato veniva dalla vecchia istruzione) e «non deve superare il 15-20%» senza «tendenzialmente». Precedente: 18/11/2026, secondo tentativo (9 fonti, Breve, istruzioni rafforzate;
     audio 2:31) non superato: «Mai chiamare direttamente» (assoluto aggiunto) e una
     voce legge ad alta voce le istruzioni («Il numero di emergenza si pronuncia uno,
     uno, due»). Quantità e contenuti dello zaino combaciavano con le pagine.'
