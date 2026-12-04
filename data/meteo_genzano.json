@@ -1,17 +1,17 @@
 {
-  "aggiornato": "2026-12-04T12:05",
+  "aggiornato": "2026-12-04T13:06",
   "data_lunga": "venerdì 4 dicembre 2026",
-  "aggiornato_label": "venerdì 4 dicembre 2026, ore 12:05",
+  "aggiornato_label": "venerdì 4 dicembre 2026, ore 13:06",
   "alba": "07:19",
   "tramonto": "16:38",
   "corrente": {
-    "temp": 12.0,
-    "percepita": 9.6,
+    "temp": 12.1,
+    "percepita": 9.5,
     "cielo": "Sereno",
     "icona": "<g><line x1=\"44.8\" y1=\"28.0\" x2=\"52.8\" y2=\"28.0\" stroke=\"#f6a800\" stroke-width=\"5.1\" stroke-linecap=\"round\"/><line x1=\"39.9\" y1=\"39.9\" x2=\"45.5\" y2=\"45.5\" stroke=\"#f6a800\" stroke-width=\"5.1\" stroke-linecap=\"round\"/><line x1=\"28.0\" y1=\"44.8\" x2=\"28.0\" y2=\"52.8\" stroke=\"#f6a800\" stroke-width=\"5.1\" stroke-linecap=\"round\"/><line x1=\"16.1\" y1=\"39.9\" x2=\"10.5\" y2=\"45.5\" stroke=\"#f6a800\" stroke-width=\"5.1\" stroke-linecap=\"round\"/><line x1=\"11.2\" y1=\"28.0\" x2=\"3.2\" y2=\"28.0\" stroke=\"#f6a800\" stroke-width=\"5.1\" stroke-linecap=\"round\"/><line x1=\"16.1\" y1=\"16.1\" x2=\"10.5\" y2=\"10.5\" stroke=\"#f6a800\" stroke-width=\"5.1\" stroke-linecap=\"round\"/><line x1=\"28.0\" y1=\"11.2\" x2=\"28.0\" y2=\"3.2\" stroke=\"#f6a800\" stroke-width=\"5.1\" stroke-linecap=\"round\"/><line x1=\"39.9\" y1=\"16.1\" x2=\"45.5\" y2=\"10.5\" stroke=\"#f6a800\" stroke-width=\"5.1\" stroke-linecap=\"round\"/><circle cx=\"28.0\" cy=\"28.0\" r=\"16.0\" fill=\"#f6a800\"/></g>",
-    "umidita": 52,
-    "vento": 5,
-    "raffiche": 18
+    "umidita": 50,
+    "vento": 6,
+    "raffiche": 22
   },
   "giorni": [
     {
@@ -22,7 +22,7 @@
       "tmin": 4,
       "pioggia": 0,
       "pioggia_mm": 0,
-      "raffiche": 21,
+      "raffiche": 24,
       "uv": 3,
       "uv_label": "moderato"
     },
@@ -74,12 +74,12 @@
     {
       "nome": "Rieti",
       "tmax": 10,
-      "tmin": 1,
+      "tmin": 0,
       "cielo": "Coperto"
     },
     {
       "nome": "Roma",
-      "tmax": 11,
+      "tmax": 10,
       "tmin": -1,
       "cielo": "Nebbia"
     },
@@ -91,7 +91,7 @@
     },
     {
       "nome": "Frosinone",
-      "tmax": 11,
+      "tmax": 12,
       "tmin": 0,
       "cielo": "Coperto"
     }
