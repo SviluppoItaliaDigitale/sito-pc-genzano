@@ -69,7 +69,10 @@ def main() -> int:
             # gelo, ammesso solo se la frase sta anche nelle pagine (25/11/2026).
             if "font" in pat and testo[m.end():m.end() + 10].startswith(" di calore") and "di calore" in fonte:
                 continue
-            if "manual" in pat and testo[max(0, m.start() - 12):m.start()].endswith("apriscatole "):
+            # Anche le storpiature del riconoscimento vocale («priscatola», «prescatola»,
+            # 04/12/2026) se la pagina dice «apriscatole manuale».
+            if "manual" in pat and re.search(r"scatol[ae] $", testo[max(0, m.start() - 12):m.start()]) \
+                    and "apriscatole manuale" in fonte:
                 continue
             problemi.append(f"parola vietata «{m.group(0)}»: …{contesto(m)}…")
     for pat in ASSOLUTE:

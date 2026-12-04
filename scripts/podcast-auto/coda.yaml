@@ -213,7 +213,7 @@ puntate:
   fonti:
   - content/rischi-prevenzione/kit-emergenza/_index.md
   parole: []
-  stato: da-fare
+  stato: programmata
   escludi:
   - kit-calamita
   - kit-scuola
@@ -240,10 +240,16 @@ puntate:
     "tendenzialmente non oltre il 15-20% del peso corporeo", con la parola tendenzialmente;
     per l''acqua di casa "circa 4 litri per persona al giorno". Per i documenti di''
     "copie dei documenti".'
-  motivo_precedente: '04/12/2026, terzo tentativo (1 fonte, Breve; audio 3:14) non superato: «farmaci per almeno sette giorni» (la pagina dice «per alcuni giorni, secondo indicazione medica»; il dato veniva dalla vecchia istruzione) e «non deve superare il 15-20%» senza «tendenzialmente». Precedente: 18/11/2026, secondo tentativo (9 fonti, Breve, istruzioni rafforzate;
-    audio 2:31) non superato: «Mai chiamare direttamente» (assoluto aggiunto) e una
-    voce legge ad alta voce le istruzioni («Il numero di emergenza si pronuncia uno,
-    uno, due»). Quantità e contenuti dello zaino combaciavano con le pagine.'
+  motivo_precedente: '04/12/2026, terzo tentativo (1 fonte, Breve; audio 3:14) non
+    superato: «farmaci per almeno sette giorni» (la pagina dice «per alcuni giorni,
+    secondo indicazione medica»; il dato veniva dalla vecchia istruzione) e «non deve
+    superare il 15-20%» senza «tendenzialmente». Precedente: 18/11/2026, secondo tentativo
+    (9 fonti, Breve, istruzioni rafforzate; audio 2:31) non superato: «Mai chiamare
+    direttamente» (assoluto aggiunto) e una voce legge ad alta voce le istruzioni
+    («Il numero di emergenza si pronuncia uno, uno, due»). Quantità e contenuti dello
+    zaino combaciavano con le pagine.'
+  file: content/podcast/2027-01-08-kit-emergenza.md
+  data: '2027-01-08'
 - id: aree-emergenza
   titolo: Le aree di attesa di Genzano di Roma
   fonti:
