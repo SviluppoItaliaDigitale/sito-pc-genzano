@@ -121,6 +121,7 @@ jobs:
             --exclude "^mailto:"
             --exclude "^#"
             --exclude "github\.io/sito-pc-genzano"
+            --exclude "^https?://rs\.local"
             --exclude "localhost"
             --exclude "127\.0\.0\.1"
             --exclude "^https://form\.agid\.gov\.it"
