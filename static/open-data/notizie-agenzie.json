@@ -5,190 +5,190 @@
    "https://www.ansa.it/sito/notizie/cronaca/cronaca_rss.xml",
    "https://www.adnkronos.com/RSS_PrimaPagina.xml"
   ],
-  "generato": "2026-12-04T13:40:38+00:00",
+  "generato": "2026-12-04T21:41:47+00:00",
   "nota": "Titoli e link dai feed RSS pubblici delle agenzie, con attribuzione. Copia locale per lettura same-origin dalla Sala situazioni."
  },
  "count": 30,
  "notizie": [
   {
-   "data": "2026-12-04T13:36:27+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Corteo degli studenti a Firenze, carica delle forze dell'ordine",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/04/corteo-degli-studenti-a-firenze-carica-delle-forze-dellordine_96b96f08-719a-411a-a993-b795486c0cc7.html"
-  },
-  {
-   "data": "2026-12-04T13:34:15+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Scuola e inclusione, a Torino premiati i vincitori di due concorsi",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/04/scuola-e-inclusione-a-torino-premiati-i-vincitori-di-due-concorsi_5aa634c2-b9dc-41cd-88fa-9f019e2859b1.html"
-  },
-  {
-   "data": "2026-12-04T13:33:27+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Roma, su Quarticciolo Commissione Antimafia sentirà Ciciliano e andrà in missione sul territorio",
-   "url": "https://www.adnkronos.com/cronaca/roma-quarticciolo-commissione-antimafia-ciciliano_7tP1OEvmuNpA9knkQBEp8f"
-  },
-  {
-   "data": "2026-12-04T13:31:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Sanità, Gerosa (Veneto): \"Per longevità un modello basato su medicina generale e tecnologia\"",
-   "url": "https://www.adnkronos.com/cronaca/sanita-gerosa-veneto-per-longevita-un-modello-basato-su-medicina-generale-e-tecnologia_7cKgDcNbRO2TOdne4pMODP"
-  },
-  {
-   "data": "2026-12-04T13:30:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Sanità, Mangiacavalli (Fnopi): \"Agire perché i giovani possano frequentare infermieristica\"",
-   "url": "https://www.adnkronos.com/cronaca/sanita-mangiacavalli-fnopi-agire-perche-i-giovani-possano-frequentare-infermieristica_J9Ysfz9RaMdBSfQVid0BA"
-  },
-  {
-   "data": "2026-12-04T13:29:53+00:00",
+   "data": "2026-12-04T21:36:44+00:00",
    "fonte": "ANSA",
-   "titolo": "Mondiali nuoto 25m, Sara Curtis d'oro nei 50m dorso donne. Quadarella argento nei 1500m",
-   "url": "https://www.ansa.it/sito/notizie/sport/nuoto/2026/12/04/mondiali-nuoto-25-m-50m-dorso-donne-sara-curtis-doro_c77dc191-2f28-4499-8ae1-105089213ad0.html"
+   "titolo": "Serie A, Bologna-Roma 1-0",
+   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/04/serie-a-bologna-roma-1-0_a985800e-ce7e-421f-9afe-da432a06d09f.html"
   },
   {
-   "data": "2026-12-04T13:28:39+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Rocca, 'candidato di FnV a Roma? Non lavorerà più in Regione'",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/04/rocca-candidato-di-fnv-a-roma-non-lavorera-piu-in-regione_a9758d94-bd52-4f49-80a5-ee40925290bc.html"
-  },
-  {
-   "data": "2026-12-04T13:27:32+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Tg1, 'perquisizioni anche presso la sede del Ris di Parma'",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/04/tg1-perquisizioni-anche-presso-la-sede-del-ris-di-parma_0e1ff4b8-2903-4b23-b7a1-96d62d471668.html"
-  },
-  {
-   "data": "2026-12-04T13:26:11+00:00",
+   "data": "2026-12-04T21:24:00+00:00",
    "fonte": "ADNKRONOS",
-   "titolo": "Francesco De Gregori costretto a fermarsi, rinviati due concerti a Milano",
-   "url": "https://www.adnkronos.com/spettacoli/francesco-de-gregori-annullati-concerti-milano_22qLLp8gZsnWXIElHFCrX7"
+   "titolo": "Venezia, catturato l'uomo in fuga dopo sparatoria con polizia: \"Ora il Veneto è più sicuro\"",
+   "url": "https://www.adnkronos.com/cronaca/sparatoria-venezia-preso-uomo-in-fuga-stefani_14C3HJsyIJeoZiHHtNFh6i"
   },
   {
-   "data": "2026-12-04T13:25:59+00:00",
-   "fonte": "ANSA",
-   "titolo": "Ergastolo all'ex marito, all'ex suocero e all'ex cognato di Abby Choi, la modella di Hong Kong assassinata",
-   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/04/ergastolo-a-ex-marito-ex-suocero-ed-ex-cognato-della-modella-di-hong-kong-assassinata_e4ad160e-e137-4475-81c9-4855a8ea60d6.html"
-  },
-  {
-   "data": "2026-12-04T13:24:00+00:00",
+   "data": "2026-12-04T20:49:20+00:00",
    "fonte": "ANSA CRONACA",
-   "titolo": "Il parroco di San Giorgio a Taybeh, 'non accettiamo soldi da Israele'",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/04/il-parroco-di-san-giorgio-a-taybeh-non-accettiamo-soldi-da-israele_61369e73-a0da-40ed-b87e-18a775e0d624.html"
+   "titolo": "Lanciò la monetina con Sinner, Camilla morta di tumore a 14 anni",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/04/lancio-la-monetina-con-sinner-camilla-morta-di-tumore-a-14-anni_72d1f4a7-8374-409b-8d22-72ededa11101.html"
   },
   {
-   "data": "2026-12-04T13:23:00+00:00",
+   "data": "2026-12-04T20:45:33+00:00",
    "fonte": "ADNKRONOS",
-   "titolo": "Medicina generale, modello Veneto integrato operativo da gennaio 2027",
-   "url": "https://www.adnkronos.com/cronaca/medicina-generale-modello-veneto-integrato-operativo-da-gennaio-2027_3UnRB36tQ1THINnTwXsDCt"
+   "titolo": "Paola Di Benedetto è incinta: l'annuncio dell'ex vinitrice del Gf Vip e del marito Raoul Bellanova",
+   "url": "https://www.adnkronos.com/spettacoli/paola-di-benedetto-incinta-annuncio-raoul-bellanova_1xJCEsPAZucBY5IzSIJQbH"
   },
   {
-   "data": "2026-12-04T13:21:44+00:00",
+   "data": "2026-12-04T20:43:07+00:00",
    "fonte": "ANSA",
-   "titolo": "La 'falsa' telefonata Macron-Burnham, scontro aperto tra l'Europa e Mosca",
-   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/04/la-falsa-telefonata-macron-burnham-parigi-convoca-lincaricato-daffari-russo-_088d888d-2e73-4adc-921d-d5279c852ff0.html"
-  },
-  {
-   "data": "2026-12-04T13:09:52+00:00",
-   "fonte": "ANSA",
-   "titolo": "Garlasco, indagato il tenente colonnello del Ris dei Carabinieri Marino",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/04/garlasco-indagato-il-tenente-colonnello-del-ris-dei-carabinieri-marino-_a9bebcab-6e60-4165-9b7e-4955ef519541.html"
-  },
-  {
-   "data": "2026-12-04T13:01:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Tumore polmone Egfr mutato, 'con osimertinib più chemio oltre 40% pazienti vivo a 5 anni'",
-   "url": "https://www.adnkronos.com/cronaca/tumore-polmone-egfr-mutato-con-osimertinib-piu-chemio-oltre-40-pazienti-vivo-a-5-anni_7H7lOOxwgkWAExDbtEziEO"
-  },
-  {
-   "data": "2026-12-04T12:59:08+00:00",
-   "fonte": "ANSA",
-   "titolo": "Incidente al centro nucleare di Sarov, almeno 5 morti nello staff. L'Ue: 'Monitoriamo, in contatto con l'Aiea'",
+   "titolo": "Esplosione nel cuore del nucleare di Putin, cinque morti",
    "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/04/incidente-al-centro-nucleare-di-sarov-almeno-5-morti-nello-staff.-lue-monitoriamo_82847e36-d60e-4565-af03-2e7f164ea46c.html"
   },
   {
-   "data": "2026-12-04T12:58:53+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Forza Italia lancia a Torino un referendum sulla nuova moschea",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/04/forza-italia-lancia-a-torino-un-referendum-sulla-nuova-moschea_a5600882-a4e0-49ce-914d-da489d485e5f.html"
-  },
-  {
-   "data": "2026-12-04T12:57:43+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Corteo studenti a Firenze, carica delle forze dell'ordine",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/04/corteo-studenti-a-firenze-carica-delle-forze-dellordine_ded364a5-4fb5-4fba-a4dd-411ef7fcccf8.html"
-  },
-  {
-   "data": "2026-12-04T12:57:08+00:00",
+   "data": "2026-12-04T20:27:28+00:00",
    "fonte": "ANSA",
-   "titolo": "Bill Gates avverte: 'Nei prossimi anni cyberattacchi tutte le settimane'",
-   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/04/gates-avverte-nei-prossimi-anni-cyberattacchi-tutte-le-settimane_bb58af07-7285-4058-bb22-9e22adbdcd68.html"
+   "titolo": "Lanciò la monetina con Sinner, Camilla morta di tumore a 14 anni",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/04/lancio-la-monetina-con-sinner-camilla-morta-di-tumore-a-14-anni_865a6f9d-4bfb-4efe-beed-50be2ebdc43d.html"
   },
   {
-   "data": "2026-12-04T12:57:04+00:00",
+   "data": "2026-12-04T20:27:23+00:00",
    "fonte": "ANSA",
-   "titolo": "Donna incinta e figlia di un anno travolte da un'auto pirata, identificato l'investitore",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/04/donna-incinta-e-figlia-di-un-anno-travolte-da-unauto-pirata_74686555-6da3-4f62-b2dc-96fa9b39ee18.html"
+   "titolo": "È bufera sullo stop all'incontro con lo scrittore israeliano Nevo",
+   "url": "https://www.ansa.it/sito/notizie/cultura/libri/approfondimenti/2026/12/04/e-bufera-sullo-stop-allincontro-con-nevo-giuli-scelta-incomprensibile_7fa4bb95-35f0-438a-a2ad-7a344919a8e6.html"
   },
   {
-   "data": "2026-12-04T12:53:09+00:00",
+   "data": "2026-12-04T20:15:54+00:00",
    "fonte": "ANSA",
-   "titolo": "Alla scoperta di Maniac, La cronologia dell'acqua e I casi di Teresa Battaglia",
-   "url": "https://www.ansa.it/sito/podcast/siamo_serie/2026/12/04/alla-scoperta-di-maniac-la-cronologia-dellacqua-e-i-casi-di-teresa-battaglia_e9f925ca-2645-415e-b651-763a2fa98405.html"
+   "titolo": "Manovra: maggioranza ancora al lavoro sul condono, emendamento in arrivo a metà settimana",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/04/manovra-maggioranza-ancora-al-lavoro-sul-condono-emendamento-in-arrivo-a-meta-settimana_e8e2df79-6faf-47ba-a1dc-46dd737c8a00.html"
   },
   {
-   "data": "2026-12-04T12:50:37+00:00",
+   "data": "2026-12-04T20:09:55+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Guerra in Ucraina, missili russi su Kiev: danneggiata sede della tv pubblica, 4 feriti",
+   "url": "https://www.adnkronos.com/internazionale/esteri/guerra-ucraina-missili-kiev-danneggiata-sede-tv-feriti_5PKIJ6QY71fDP3l7l1X8gB"
+  },
+  {
+   "data": "2026-12-04T20:04:24+00:00",
+   "fonte": "ANSA",
+   "titolo": "Airbag difettosi, Stellantis e Psa dovranno pagare indennizzi",
+   "url": "https://www.ansa.it/canale_motori/notizie/mondo_motori/2026/12/04/indennizzi-ai-proprietari-di-auto-stellantis-e-psa-per-airbag-difettosi_98f594bb-1c9c-4856-b273-d1439385ea82.html"
+  },
+  {
+   "data": "2026-12-04T20:02:18+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Roma, infortunio per Wesley: si ferma con il Bologna e derby a rischio. Come sta e quando torna",
+   "url": "https://www.adnkronos.com/sport/roma-infortunio-wesley-bologna-derby-come-sta-quando-torna_7bh2iuwGAvdjmEjM7pjaTw"
+  },
+  {
+   "data": "2026-12-04T19:48:42+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Nidal Hasan, la Corte suprema Usa autorizza la fucilazione del killer di Fort Hood",
+   "url": "https://www.adnkronos.com/internazionale/esteri/nidal-hasan-corte-suprema-ok-fucilazione-killer-fort-hood_2z3lYfVvczbG8JiCqEVpvv"
+  },
+  {
+   "data": "2026-12-04T19:44:35+00:00",
+   "fonte": "ANSA",
+   "titolo": "Garlasco, indagato il colonnello del Ris dei Carabinieri Marino",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/04/garlasco-indagato-il-colonnello-del-ris-dei-carabinieri-marino-_a9bebcab-6e60-4165-9b7e-4955ef519541.html"
+  },
+  {
+   "data": "2026-12-04T19:43:24+00:00",
    "fonte": "ANSA CRONACA",
-   "titolo": "Garlasco, indagato il colonnello del Ris Marino",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/04/garlasco-indagato-il-colonnello-del-ris-marino_a9a31226-5318-4747-adde-de1ff6740423.html"
+   "titolo": "Il dna e i dati nascosti, le ombre sul reparto d'eccellenza",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/04/il-dna-e-i-dati-nascosti-le-ombre-sul-reparto-deccellenza_40b4c3d2-d776-45e1-af25-a333fc09b820.html"
   },
   {
-   "data": "2026-12-04T12:46:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Caso Garlasco, indagato il colonnello del Ris Marino: \"False dichiarazioni ai pm\". Perquisita l'abitazione",
-   "url": "https://www.adnkronos.com/cronaca/caso-garlasco-indagato-tenente-colonnello-ris_7JaYc2B13vDzXU3Nxam16G"
-  },
-  {
-   "data": "2026-12-04T12:39:04+00:00",
+   "data": "2026-12-04T19:42:11+00:00",
    "fonte": "ANSA CRONACA",
-   "titolo": "Alta pressione fino all'8 dicembre, freddo notturno e sole prevalente",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/04/alta-pressione-fino-all8-dicembre-freddo-notturno-e-sole-prevalente_644fad19-524e-419b-8838-3bc04ed6fd21.html"
+   "titolo": "Aggressioni ai sanitari al Policlinico di Modena, arrestato un 24enne",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/04/aggressioni-ai-sanitari-al-policlinico-di-modena-arrestato-un-24enne_ccf4d829-4ae2-417c-93a8-dbc2f6dc5e53.html"
   },
   {
-   "data": "2026-12-04T12:36:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Ucraina smantella rete di agenti legati a Russia: \"Preparavano attentati e sabotaggi anche in Ue\"",
-   "url": "https://www.adnkronos.com/internazionale/esteri/guerra-ucraina-russia-news-oggi-4-dicembre-2026_1jY1P2tA6sg9Y3q6RM4HUS"
-  },
-  {
-   "data": "2026-12-04T12:34:53+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Sky, Fabrizio Salini nuovo Executive Vice President Sport, News and Entertainment dall'11 gennaio",
-   "url": "https://www.adnkronos.com/spettacoli/fabrizio-salini-sky-ultime-notizie_6c7tt4cXNjLXeVtLHG45Y1"
-  },
-  {
-   "data": "2026-12-04T12:33:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Energia, transizione e risparmio: Groupama Assicurazioni punta su consulenza e sostenibilità",
-   "url": "https://www.adnkronos.com/economia/energia-transizione-e-risparmio-groupama-assicurazioni-punta-su-consulenza-e-sostenibilita_6aIPh7PY4soER6soPxJV8m"
-  },
-  {
-   "data": "2026-12-04T12:28:29+00:00",
+   "data": "2026-12-04T19:36:56+00:00",
    "fonte": "ANSA CRONACA",
-   "titolo": "Crollo della gru a Torino, cinque condanne per la morte di 3 operai",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/04/crollo-della-gru-a-torino-cinque-condanne-per-la-morte-di-3-operai_5951c781-928e-4c08-bd1a-8210c8ecbaae.html"
+   "titolo": "La Consulta: 'Non si può pagare meno il detenuto che lavora'",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/04/la-consulta-non-si-puo-pagare-meno-il-detenuto-che-lavora_5ad17acf-cbf1-4e39-aa1c-5d57892b9bf7.html"
   },
   {
-   "data": "2026-12-04T12:25:39+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Inaugurata la Scuola interforze per i droni, 'l'uomo rimane al centro'",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/04/inaugurata-la-scuola-interforze-per-i-droni-luomo-rimane-al-centro_c012150c-169e-4ba9-b488-d7740d866ff0.html"
-  },
-  {
-   "data": "2026-12-04T12:24:00+00:00",
+   "data": "2026-12-04T19:31:58+00:00",
    "fonte": "ADNKRONOS",
-   "titolo": "Torino, crollo gru via Genova: tutti condannati i cinque imputati",
-   "url": "https://www.adnkronos.com/cronaca/torino-crollo-gru-via-genova-sentenza_2OWVpJeqOLwOh2VnLmx6aT"
+   "titolo": "Ferrari, alta tensione. Vasseur bacchetta Hamilton: \"Non è lui il team principal\"",
+   "url": "https://www.adnkronos.com/sport/ferrari-vasseur-hamilton-formula-1-gp-abu-dhabi_2bjIxykQnKFwVcUaf3OJ10"
+  },
+  {
+   "data": "2026-12-04T19:29:00+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Palazzo Chigi non esercita il Golden power su Opas di Intesa per Mps",
+   "url": "https://www.adnkronos.com/finanza/intesa-mps-opas-oggi-palazzo-chigi-no-golden-power_6w5RBWr7YBsxu0WkFnEbZM"
+  },
+  {
+   "data": "2026-12-04T19:26:00+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Ex consigliere alla sicurezza di Trump condannato a 6 mesi di carcere. Il presidente: \"Bolton individuo spregevole\"",
+   "url": "https://www.adnkronos.com/internazionale/esteri/john-bolton-condannato-carcere-trump_2bXkajcQDPcSvBwwW6GBQ1"
+  },
+  {
+   "data": "2026-12-04T19:13:00+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "\"Sinner non sa parcheggiare\", lo sparring partner e i problemi di Jannik con la moto",
+   "url": "https://www.adnkronos.com/sport/sinner-parcheggiare-moto-jannik_60ak2LLR5DScB1j5sgwkM2"
+  },
+  {
+   "data": "2026-12-04T19:08:23+00:00",
+   "fonte": "ANSA",
+   "titolo": "Allarme crittografia, corsa di banche e big tech a difendersi",
+   "url": "https://www.ansa.it/canale_tecnologia/notizie/cybersecurity/2026/12/04/lindustria-cripto-sullallarme-crittografia-per-bitcoin-rischio-esistenziale_7b6bb9b1-0869-4f0b-8264-b7a35931cafe.html"
+  },
+  {
+   "data": "2026-12-04T19:07:07+00:00",
+   "fonte": "ANSA",
+   "titolo": "Huang aveva accesso ai principali segreti Usa, anche sul nucleare",
+   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/04/a-jenseng-huang-il-nulla-osta-di-sicurezza-piu-alto-poteva-accedere-anche_b393f035-b73f-4489-bfe9-d977bb620366.html"
+  },
+  {
+   "data": "2026-12-04T18:59:00+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "SuperEnalotto, numeri e combinazione vincente dell'estrazione di oggi venerdì 4 dicembre 2026: nessun 6 né 5+1",
+   "url": "https://www.adnkronos.com/cronaca/supernalotto-estrazione-venerdi-4-dicembre-numeri-vincenti-quote_2yhg6Sxghxa07CoTsjMMX3"
+  },
+  {
+   "data": "2026-12-04T18:58:13+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Cooperante ProTerraSancta da Taybeh: \"Violenza dei coloni incontrollabile, c'è tanta paura\"",
+   "url": "https://www.adnkronos.com/internazionale/esteri/taybeth-violenza-coloni-racconto-cooperante_41z1TVJYZidMg2vJ579O7X"
+  },
+  {
+   "data": "2026-12-04T18:49:49+00:00",
+   "fonte": "ANSA",
+   "titolo": "Eisenkot attende gli ultraortodossi, ma pronto a un governo di minoranza",
+   "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/04/eisenkot-attende-gli-ultraortodossi-ma-pronto-a-un-governo-di-minoranza_50041756-10eb-43ed-b66c-2f2e2e6813e6.html"
+  },
+  {
+   "data": "2026-12-04T18:43:01+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "Oltre cento segnalazioni in città, catturata lupa confidente in Abruzzo",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/04/oltre-cento-segnalazioni-in-citta-catturata-lupa-confidente-in-abruzzo_6f894889-25b2-4866-8168-14a98c6e4acf.html"
+  },
+  {
+   "data": "2026-12-04T18:42:00+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Serie A, Bologna-Roma 1-0: Malen sbaglia un rigore e Pobega affonda Gasperini",
+   "url": "https://www.adnkronos.com/sport/diretta-bologna-roma-oggi-serie-a-risultato-live_79bw83b0OXWqprUhAWbtrI"
+  },
+  {
+   "data": "2026-12-04T18:24:46+00:00",
+   "fonte": "ANSA",
+   "titolo": "Mosca cavalca la falsa telefonata Macron-Burnham, 'europei via dal tavolo'",
+   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/04/la-falsa-telefonata-macron-burnham-parigi-convoca-lincaricato-daffari-russo-_088d888d-2e73-4adc-921d-d5279c852ff0.html"
+  },
+  {
+   "data": "2026-12-04T18:13:01+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "Incendio in garage, morto l'86enne investito dal ritorno di fiamma",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/04/incendio-in-garage-morto-l86enne-investito-dal-ritorno-di-fiamma_cd0067b1-4176-4a95-8f9c-e296d6a65005.html"
+  },
+  {
+   "data": "2026-12-04T18:06:27+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "Crans-Montana, sì al memoriale con le foto delle vittime davanti al Constellation",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/04/crans-montana-si-al-memoriale-con-le-foto-delle-vittime-davanti-al-constellation_58b8c450-6dc6-491c-8ae2-24d023b0571a.html"
   }
  ]
 }
