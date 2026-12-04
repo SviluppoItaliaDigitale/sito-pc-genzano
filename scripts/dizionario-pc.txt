@@ -2210,3 +2210,6 @@ eliosincrona
 autoadescante
 autoadescanti
 scarrabile
+paleosismologiche
+paleositi
+faults

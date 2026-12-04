@@ -1,6 +1,6 @@
 ---
 title: "Riscaldamento sicuro: stufe, camini e caldaie a dicembre"
-date: 2026-12-04
+date: 2026-12-04T00:01:00+01:00
 description: "Dicembre è il mese di picco del riscaldamento. Ricapitoliamo le regole per stufe, camini, caldaie e impianti alternativi."
 badge: "Prevenzione"
 canale: "approfondimenti"
