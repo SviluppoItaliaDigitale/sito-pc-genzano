@@ -5,16 +5,58 @@
    "https://www.ansa.it/sito/notizie/cronaca/cronaca_rss.xml",
    "https://www.adnkronos.com/RSS_PrimaPagina.xml"
   ],
-  "generato": "2026-12-04T21:41:47+00:00",
+  "generato": "2026-12-05T03:08:49+00:00",
   "nota": "Titoli e link dai feed RSS pubblici delle agenzie, con attribuzione. Copia locale per lettura same-origin dalla Sala situazioni."
  },
  "count": 30,
  "notizie": [
   {
-   "data": "2026-12-04T21:36:44+00:00",
+   "data": "2026-12-04T23:10:37+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Meloni-Le Pen, nuova alleanza ad Atreju? Il Telegraph: \"Mettono da parte le differenze per ridisegnare l'Europa\"",
+   "url": "https://www.adnkronos.com/internazionale/esteri/meloni-le-pen-alleanza-atreju-telegraph_1h5fPGTDywr1QU6LxPOXBg"
+  },
+  {
+   "data": "2026-12-04T23:09:26+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Ponte Immacolata, traffico in aumento: oggi possibili criticità",
+   "url": "https://www.adnkronos.com/cronaca/ponte-immacolata-traffico-in-aumento_AjCdIAaMgZD9FIujmlEjw"
+  },
+  {
+   "data": "2026-12-04T23:08:48+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Sviluppo di testate nucleari e non solo: di cosa si occupa il centro russo di Sarov dove un incendio ha ucciso 5 persone",
+   "url": "https://www.adnkronos.com/economia/sviluppo-testate-nucleari-centro-russo-sarov-cosa-si-occupa_G3xunVxQckX4t0oJ3AfDk"
+  },
+  {
+   "data": "2026-12-04T23:06:01+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Mondiali di nuoto, il programma del 5 dicembre: gli azzurri in gara e dove vederli in tv (in chiaro)",
+   "url": "https://www.adnkronos.com/sport/mondiali-nuoto-programma-5-dicembre-azzurri-dove-vederli-tv-in-chiaro_4TXXVB5CUpHwYtqNcrqx8u"
+  },
+  {
+   "data": "2026-12-04T23:02:00+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "L'avvocato della famiglia Poggi in tv: \"Sono ancora convinto della colpevolezza di Stasi\"",
+   "url": "https://www.adnkronos.com/cronaca/garlasco-intervista-avvocato-poggi-stasi-tv_5330jkBdDK7TwecUQkjSkB"
+  },
+  {
+   "data": "2026-12-04T22:19:52+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Donald Trump concede la grazia alla cantante Billie Holiday 70 anni dopo la sua morte: il motivo",
+   "url": "https://www.adnkronos.com/internazionale/esteri/trump-grazia-postuma-billie-holiday_7q5G5ZAjz2weAg0dI5jc2e"
+  },
+  {
+   "data": "2026-12-04T22:17:06+00:00",
    "fonte": "ANSA",
-   "titolo": "Serie A, Bologna-Roma 1-0",
-   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/04/serie-a-bologna-roma-1-0_a985800e-ce7e-421f-9afe-da432a06d09f.html"
+   "titolo": "Serie A: a Bologna il primo tonfo della Roma in campionato, decide Pobega",
+   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/04/serie-a-a-bologna-il-primo-tonfo-della-roma-in-campionato-decide-pobega_a985800e-ce7e-421f-9afe-da432a06d09f.html"
+  },
+  {
+   "data": "2026-12-04T22:09:53+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Roma, Gasperini: \"Abbiamo buttato la partita. Dybala? Qualcosa manca, ma la prestazione c'è\"",
+   "url": "https://www.adnkronos.com/sport/roma-gasperini-bologna-partita-dybala_4aw0ix9iXpMHD7JyVB5Ga"
   },
   {
    "data": "2026-12-04T21:24:00+00:00",
@@ -59,9 +101,9 @@
    "url": "https://www.ansa.it/sito/notizie/economia/2026/12/04/manovra-maggioranza-ancora-al-lavoro-sul-condono-emendamento-in-arrivo-a-meta-settimana_e8e2df79-6faf-47ba-a1dc-46dd737c8a00.html"
   },
   {
-   "data": "2026-12-04T20:09:55+00:00",
+   "data": "2026-12-04T20:09:00+00:00",
    "fonte": "ADNKRONOS",
-   "titolo": "Guerra in Ucraina, missili russi su Kiev: danneggiata sede della tv pubblica, 4 feriti",
+   "titolo": "Guerra in Ucraina, missili su Kiev: danneggiata sede della tv pubblica, 4 feriti. Ue-Nato: \"Russia avvii negoziati senza ritardi\"",
    "url": "https://www.adnkronos.com/internazionale/esteri/guerra-ucraina-missili-kiev-danneggiata-sede-tv-feriti_5PKIJ6QY71fDP3l7l1X8gB"
   },
   {
@@ -107,30 +149,6 @@
    "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/04/la-consulta-non-si-puo-pagare-meno-il-detenuto-che-lavora_5ad17acf-cbf1-4e39-aa1c-5d57892b9bf7.html"
   },
   {
-   "data": "2026-12-04T19:31:58+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Ferrari, alta tensione. Vasseur bacchetta Hamilton: \"Non è lui il team principal\"",
-   "url": "https://www.adnkronos.com/sport/ferrari-vasseur-hamilton-formula-1-gp-abu-dhabi_2bjIxykQnKFwVcUaf3OJ10"
-  },
-  {
-   "data": "2026-12-04T19:29:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Palazzo Chigi non esercita il Golden power su Opas di Intesa per Mps",
-   "url": "https://www.adnkronos.com/finanza/intesa-mps-opas-oggi-palazzo-chigi-no-golden-power_6w5RBWr7YBsxu0WkFnEbZM"
-  },
-  {
-   "data": "2026-12-04T19:26:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Ex consigliere alla sicurezza di Trump condannato a 6 mesi di carcere. Il presidente: \"Bolton individuo spregevole\"",
-   "url": "https://www.adnkronos.com/internazionale/esteri/john-bolton-condannato-carcere-trump_2bXkajcQDPcSvBwwW6GBQ1"
-  },
-  {
-   "data": "2026-12-04T19:13:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "\"Sinner non sa parcheggiare\", lo sparring partner e i problemi di Jannik con la moto",
-   "url": "https://www.adnkronos.com/sport/sinner-parcheggiare-moto-jannik_60ak2LLR5DScB1j5sgwkM2"
-  },
-  {
    "data": "2026-12-04T19:08:23+00:00",
    "fonte": "ANSA",
    "titolo": "Allarme crittografia, corsa di banche e big tech a difendersi",
@@ -143,18 +161,6 @@
    "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/04/a-jenseng-huang-il-nulla-osta-di-sicurezza-piu-alto-poteva-accedere-anche_b393f035-b73f-4489-bfe9-d977bb620366.html"
   },
   {
-   "data": "2026-12-04T18:59:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "SuperEnalotto, numeri e combinazione vincente dell'estrazione di oggi venerdì 4 dicembre 2026: nessun 6 né 5+1",
-   "url": "https://www.adnkronos.com/cronaca/supernalotto-estrazione-venerdi-4-dicembre-numeri-vincenti-quote_2yhg6Sxghxa07CoTsjMMX3"
-  },
-  {
-   "data": "2026-12-04T18:58:13+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Cooperante ProTerraSancta da Taybeh: \"Violenza dei coloni incontrollabile, c'è tanta paura\"",
-   "url": "https://www.adnkronos.com/internazionale/esteri/taybeth-violenza-coloni-racconto-cooperante_41z1TVJYZidMg2vJ579O7X"
-  },
-  {
    "data": "2026-12-04T18:49:49+00:00",
    "fonte": "ANSA",
    "titolo": "Eisenkot attende gli ultraortodossi, ma pronto a un governo di minoranza",
@@ -165,12 +171,6 @@
    "fonte": "ANSA CRONACA",
    "titolo": "Oltre cento segnalazioni in città, catturata lupa confidente in Abruzzo",
    "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/04/oltre-cento-segnalazioni-in-citta-catturata-lupa-confidente-in-abruzzo_6f894889-25b2-4866-8168-14a98c6e4acf.html"
-  },
-  {
-   "data": "2026-12-04T18:42:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Serie A, Bologna-Roma 1-0: Malen sbaglia un rigore e Pobega affonda Gasperini",
-   "url": "https://www.adnkronos.com/sport/diretta-bologna-roma-oggi-serie-a-risultato-live_79bw83b0OXWqprUhAWbtrI"
   },
   {
    "data": "2026-12-04T18:24:46+00:00",
