@@ -5,16 +5,142 @@
    "https://www.ansa.it/sito/notizie/cronaca/cronaca_rss.xml",
    "https://www.adnkronos.com/RSS_PrimaPagina.xml"
   ],
-  "generato": "2026-12-05T20:03:35+00:00",
+  "generato": "2026-12-06T01:38:31+00:00",
   "nota": "Titoli e link dai feed RSS pubblici delle agenzie, con attribuzione. Copia locale per lettura same-origin dalla Sala situazioni."
  },
  "count": 30,
  "notizie": [
   {
-   "data": "2026-12-05T19:58:41+00:00",
+   "data": "2026-12-06T01:02:11+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Ballando, Anna Safroncik vince la puntata (e record tesoretti), Diaz e Moreno ripescati: la classifica",
+   "url": "https://www.adnkronos.com/spettacoli/ballando-con-le-stelle-classifica-eliminati-rispecaggio_5ap7wxxtDODTgReOtIawSp"
+  },
+  {
+   "data": "2026-12-05T23:32:03+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "A Ballando arriva... Totti, la sorpresa a Bocchi e la stoccata a Mariotto: \"Stasera non sbagliare paletta\"",
+   "url": "https://www.adnkronos.com/spettacoli/totti-bocchi-ballando-con-le-stelle-mariotto_2roUAirlLga2BXrQDoYV7D"
+  },
+  {
+   "data": "2026-12-05T23:11:31+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Atreju, Meloni accende il Circo Massimo tra attacchi al centrosinistra e annunci: \"Non mollo, abbiamo dato stabilità a Italia\"",
+   "url": "https://www.adnkronos.com/politica/atreju-2026-meloni-intervento_1fr6N5ys0jvnU2L3HBBEq9"
+  },
+  {
+   "data": "2026-12-05T23:07:00+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Medici e infermieri in piazza per 'salvare' la sanità pubblica contro la Manovra, governo ancora a caccia di fondi",
+   "url": "https://www.adnkronos.com/economia/sanita-manovra-manifestazione-ssn_1EsoUtzsNemH9KxpAAjZlb"
+  },
+  {
+   "data": "2026-12-05T23:03:37+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Mondiali di nuoto, il programma del 6 dicembre: gli azzurri in gara e dove vederli in tv (in chiaro)",
+   "url": "https://www.adnkronos.com/sport/mondiali-nuoto-programma-6-dicembre-azzurri-gara-dove-vederla-tv-in-chiaro_2EouuiF6iSd1XfTOfqnNTk"
+  },
+  {
+   "data": "2026-12-05T22:59:00+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "#AccadeOggi",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/05/accadeoggi_dd38a7d3-309c-4e12-a6b9-d7b1590e0cf6.html"
+  },
+  {
+   "data": "2026-12-05T22:40:37+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Ramazzotti in lacrime a Ballando, il ballo per il suo papà e il videomessaggio a sorpresa: \"Fiero di te\"",
+   "url": "https://www.adnkronos.com/spettacoli/ramazzotti-ballando-con-le-stelle-michelle-hunziker-perotti_6e5R2nh0KNSsvQhCX27iWx"
+  },
+  {
+   "data": "2026-12-05T22:26:33+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Le Pen e la 'proposta' a Italia e Spagna: \"Stop a circolazione migranti in Ue, chi li accoglie se li tenga\"",
+   "url": "https://www.adnkronos.com/internazionale/esteri/le-pen-e-la-proposta-a-italia-e-spagna-stop-a-circolazione-migranti-in-ue-chi-li-accoglie-se-li-tenga_1VzJT72vdKcw8C4icRvXZE"
+  },
+  {
+   "data": "2026-12-05T22:11:00+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Sinner con le stampelle, la prima foto di Jannik dopo l'operazione al ginocchio",
+   "url": "https://www.adnkronos.com/sport/sinner-stampelle-prima-foto-operazione-ginocchio_lYVk0Q7QtzZoafvGGqahs"
+  },
+  {
+   "data": "2026-12-05T22:04:43+00:00",
    "fonte": "ANSA",
-   "titolo": "Serie A: Napoli-Lecce 0-1  DIRETTA e FOTO",
-   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/05/serie-a-napoli-lecce-diretta-e-foto_3d0300b2-24f1-40e8-b1d1-8dc82d65c307.html"
+   "titolo": "Serie A: il Napoli cola a picco, Inter show a Frosinone, cade ancora il Como",
+   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/05/serie-a-il-napoli-cola-a-picco-inter-show-a-frosinone-cade-ancora-il-como_3d0300b2-24f1-40e8-b1d1-8dc82d65c307.html"
+  },
+  {
+   "data": "2026-12-05T21:59:59+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Ballando, i social (e non solo) contro Ornella Muti: \"Il video 'finto' per l'addio\"",
+   "url": "https://www.adnkronos.com/spettacoli/ornella-muti-lascia-ballando-pasquale-la-rocca_yDKEIrJiJx16fv2AlNNsF"
+  },
+  {
+   "data": "2026-12-05T21:48:00+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "\"Allegri out\", tifosi del Napoli chiedono l'esonero dopo la sconfitta con il Lecce",
+   "url": "https://www.adnkronos.com/sport/allegri-out-tifosi-napoli-esonero-sconfitta-lecce_4cyqAUcjqFA3HWfkSGaOm6"
+  },
+  {
+   "data": "2026-12-05T21:45:09+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Ballando, Carolyn Smith sbotta contro Manuela Moreno: \"Quello che dici mi ferisce\"",
+   "url": "https://www.adnkronos.com/spettacoli/manuela-moreno-carolyn-smith-ballando-con-le-stelle_3vYFI2DKqA9P2vz9CyzuTH"
+  },
+  {
+   "data": "2026-12-05T21:07:35+00:00",
+   "fonte": "ANSA",
+   "titolo": "Torna il plotone di esecuzione in Usa, fucilato il killer di Fort Hood",
+   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/05/il-killer-di-fort-hood-e-stato-fucilato-la-corte-suprema-degli-stati-uniti_b75f49dc-94a5-4210-ac6b-aeb5cbede689.html"
+  },
+  {
+   "data": "2026-12-05T21:01:14+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "È morta Marlyne Barrett, attrice di 'Chicago Med': aveva 48 anni",
+   "url": "https://www.adnkronos.com/spettacoli/morta-marlyne-barrett-chicago-med-attrice_3Pwci1G45rrGnIOCfP516i"
+  },
+  {
+   "data": "2026-12-05T20:41:20+00:00",
+   "fonte": "ANSA",
+   "titolo": "Meloni attacca il campo largo e promette 2,5 miliardi contro il caro bollette",
+   "url": "https://www.ansa.it/sito/notizie/politica/2026/12/05/meloni-ad-atreju-fdi-non-si-riposiziona-in-base-agli-ospiti-vuole-influenzarli_29d7e9c7-1986-4f3c-864f-0ba71e1a015f.html"
+  },
+  {
+   "data": "2026-12-05T20:20:26+00:00",
+   "fonte": "ANSA",
+   "titolo": "Da Christie's in mostra un miracolo della natura, la Stella del Botswana",
+   "url": "https://www.ansa.it/sito/notizie/cultura/2026/12/05/da-christies-in-mostra-un-miracolo-della-natura-la-stella-del-botswana_ea218811-cafa-409e-8a30-7a960328ea79.html"
+  },
+  {
+   "data": "2026-12-05T20:14:39+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "Nuovo sbarco a Lampedusa dalla Libia, morto un migrante",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/05/nuovo-sbarco-a-lampedusa-dalla-libia-morto-un-migrante_b9ef7a7c-1b51-44e3-9ed3-1e003b76429c.html"
+  },
+  {
+   "data": "2026-12-05T20:14:07+00:00",
+   "fonte": "ANSA",
+   "titolo": "Colto da malore, il padre di Elon Musk in terapia intensiva a Roma",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/05/colto-da-malore-il-padre-di-elon-musk-in-terapia-intensiva-a-roma_9ca2424a-92d7-442a-8683-c707666036d8.html"
+  },
+  {
+   "data": "2026-12-05T20:11:02+00:00",
+   "fonte": "ANSA",
+   "titolo": "Raid russo sull'albero di Natale a Zaporihzhia, l'Ue evoca crimini di guerra",
+   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/05/ue-attacchi-sistematici-russi-sui-civili-in-ucraina-possibili-crimini-di-guerra_06eb4684-3b3f-4987-85c2-8565bc9faaf9.html"
+  },
+  {
+   "data": "2026-12-05T20:09:01+00:00",
+   "fonte": "ANSA",
+   "titolo": "Verso l'intesa Ue sull'euro digitale, resta il nodo dell'accesso per i sanzionati",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/05/verso-lintesa-ue-sulleuro-digitale-resta-il-nodo-dellaccesso-per-i-sanzionati_a073ffc1-3818-4404-976b-194be67263e6.html"
+  },
+  {
+   "data": "2026-12-05T20:05:08+00:00",
+   "fonte": "ANSA",
+   "titolo": "Migliaia in piazza a Roma per 'La Terra chiamò - Insieme per il clima'",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/05/migliaia-in-piazza-a-roma-per-la-terra-chiamo-insieme-per-il-clima_59c749b1-9de7-4708-a92a-ba83498c2fdd.html"
   },
   {
    "data": "2026-12-05T19:55:18+00:00",
@@ -29,28 +155,10 @@
    "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/05/garlasco-anche-il-generale-garofano-e-indagato-dalla-procura-di-pavia_a762b0fd-8d2b-498b-b7db-8ce50d0e674a.html"
   },
   {
-   "data": "2026-12-05T19:49:34+00:00",
-   "fonte": "ANSA",
-   "titolo": "Ponte dell'8 dicembre, 13.5 milioni gli italiani in viaggio e 9.6 milioni il giro d'affari",
-   "url": "https://www.ansa.it/canale_viaggi/notizie/news/2026/12/03/ponte-8-dicembre-13.5-milioni-italiani-in-viaggio-e-9.6-milioni-giro-daffari_6caa639f-be96-4bef-bc9d-b4227b6d1953.html"
-  },
-  {
    "data": "2026-12-05T19:48:27+00:00",
    "fonte": "ANSA",
    "titolo": "In carcere 32 anni da innocente, chiede 16 milioni allo Stato",
    "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/05/zuncheddu-chiede-i-danni-allo-stato-16-milioni-per-32-anni-di-carcere_8cdd41f0-e77c-427f-b500-00a293aa5e56.html"
-  },
-  {
-   "data": "2026-12-05T19:48:06+00:00",
-   "fonte": "ANSA",
-   "titolo": "Il killer di Fort Hood è stato fucilato, la Corte Suprema degli Stati Uniti aveva respinto il suo ultimo appello",
-   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/05/il-killer-di-fort-hood-e-stato-fucilato-la-corte-suprema-degli-stati-uniti_b75f49dc-94a5-4210-ac6b-aeb5cbede689.html"
-  },
-  {
-   "data": "2026-12-05T19:48:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Nidal Hasan giustiziato, negli Usa torna la fucilazione: ucciso l'autore della strage nella base di Fort Hood",
-   "url": "https://www.adnkronos.com/internazionale/esteri/nidal-hasan-fucilazione-stati-uniti_1DZTPdsCEWHBdhxhcQebnL"
   },
   {
    "data": "2026-12-05T19:44:23+00:00",
@@ -59,22 +167,10 @@
    "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/05/caccia-f-16-usa-precipita-vicino-a-hormuz-pilota-salvato-da-nave-drone-americana_cafde545-e202-47e4-9b41-da6a46105394.html"
   },
   {
-   "data": "2026-12-05T19:41:36+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Ferrari, Hamilton punge Vasseur: \"Mi sento incompreso. Voglio collaborare, lui lo sa?\"",
-   "url": "https://www.adnkronos.com/sport/ferrari-hamilton-vasseur-parole-formula-1-gp-abu-dhabi_7IhZ4GOX3qKeNXop2pcFKW"
-  },
-  {
    "data": "2026-12-05T19:39:13+00:00",
    "fonte": "ANSA CRONACA",
    "titolo": "A Crotone il sudario con oltre 18mila nomi di bambini e ragazzi morti a Gaza",
    "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/05/a-crotone-il-sudario-con-oltre-18mila-nomi-di-bambini-e-ragazzi-morti-a-gaza_d436467e-968e-4366-8573-c3646ddce70d.html"
-  },
-  {
-   "data": "2026-12-05T19:39:02+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Sangiovanni, lo stop dalla musica e la depressione: \"Dopo Sanremo sono andato in ospedale...\"",
-   "url": "https://www.adnkronos.com/spettacoli/sangiovanni-depressione-sanremo-ospedale-cosa-ha-detto_6hR0okjPXyyiSAwptVXWjz"
   },
   {
    "data": "2026-12-05T19:38:57+00:00",
@@ -83,112 +179,16 @@
    "url": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/04/torna-in-piazza-il-mondo-della-sanita-chiediamo-piu-risorse_4926cff4-734a-4198-befc-c8a9cf557628.html"
   },
   {
-   "data": "2026-12-05T19:38:09+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Superenalotto, numeri vincenti oggi 5 dicembre e quote: la combinazione",
-   "url": "https://www.adnkronos.com/cronaca/superenalotto-numeri-vincenti-oggi-5-dicembre-e-quote-la-combinazione_7h9z101zWscxxyme4tAv4e"
-  },
-  {
-   "data": "2026-12-05T19:28:58+00:00",
-   "fonte": "ANSA",
-   "titolo": "Raid russo sull'albero di Natale a Zaporihzhia, l'Ue evoca crimini di guerra",
-   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/05/ue-attacchi-sistematici-russi-sui-civili-in-ucraina-possibili-crimini-di-guerra_06eb4684-3b3f-4987-85c2-8565bc9faaf9.html"
-  },
-  {
    "data": "2026-12-05T19:21:46+00:00",
    "fonte": "ANSA",
    "titolo": "Gaza dichiara 'la catastrofe', migliaia di sfollati senza riparo",
    "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/05/municipi-di-gaza-dichiarano-lo-stato-di-disastro-crisi-senza-precedenti_06ee9f2d-113a-4bd1-85bb-7c134ab4e027.html"
   },
   {
-   "data": "2026-12-05T19:20:42+00:00",
-   "fonte": "ANSA",
-   "titolo": "Colto da malore, il padre di Elon Musk in terapia intensiva a Roma",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/05/colto-da-malore-il-padre-di-elon-musk-in-terapia-intensiva-a-roma_9ca2424a-92d7-442a-8683-c707666036d8.html"
-  },
-  {
    "data": "2026-12-05T19:20:18+00:00",
    "fonte": "ANSA",
    "titolo": "Il dopo Guterres, si tratta all'Onu tra i veti incrociati",
    "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/05/il-dopo-guterres-si-tratta-allonu-tra-i-veti-incrociati_71b2ddf7-ecb2-445b-a21b-63cb5ecc5371.html"
-  },
-  {
-   "data": "2026-12-05T19:20:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Addio a Ice One, morto a 60 anni uno dei pionieri del rap, ha lavorato con Piotta, Jovanotti e Tiromancino",
-   "url": "https://www.adnkronos.com/spettacoli/ice-one-morto-rap-italiano_49LDnmCh4e8O05KyvsNPLI"
-  },
-  {
-   "data": "2026-12-05T19:18:11+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Legali Garofano, decreto di perquisizione Marino diffuso dagli inquirenti",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/05/legali-garofano-decreto-di-perquisizione-marino-diffuso-dagli-inquirenti_e8d1dd24-71b2-4aa6-adba-23e9d9a40ac9.html"
-  },
-  {
-   "data": "2026-12-05T19:15:03+00:00",
-   "fonte": "ANSA",
-   "titolo": "Nuovo sbarco a Lampedusa dalla Libia, morto un migrante",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/05/nuovo-sbarco-a-lampedusa-dalla-libia-morto-un-migrante_b9ef7a7c-1b51-44e3-9ed3-1e003b76429c.html"
-  },
-  {
-   "data": "2026-12-05T19:09:34+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Morto nel blitz della Polizia, alcun segno di colluttazione",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/05/ansa-boxmorto-nel-blitz-della-polizia-niente-segni-di-colluttazione_212f5b96-caa6-4ef2-a766-83ed538967a5.html"
-  },
-  {
-   "data": "2026-12-05T19:08:14+00:00",
-   "fonte": "ANSA",
-   "titolo": "Botte e droga 'per calmare' i minori in una comunità",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/05/aggressioni-e-droga-per-calmare-minori-in-una-comunita-del-brindisino_6e322e21-2a5c-424e-80fe-312026f67e2d.html"
-  },
-  {
-   "data": "2026-12-05T19:03:48+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Da biologo a star della tv, la parabola del generale Garofano",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/05/da-biologo-a-star-della-tv-la-parabola-del-generale-garofano_f4e4b319-ab97-4e4e-993f-d63cbebb643b.html"
-  },
-  {
-   "data": "2026-12-05T18:59:19+00:00",
-   "fonte": "ANSA",
-   "titolo": "L'agenzia cyber: 'Alzare il livello di difesa dei dati contro le minacce IA'",
-   "url": "https://www.ansa.it/canale_tecnologia/notizie/cybersecurity/2026/12/05/il-richiamo-dellagenzia-nazionale-rafforzare-i-sistemi-digitali-protetti-da-crittografia_10c0c52a-9a8a-4d5f-8934-d6c6e021ad2b.html"
-  },
-  {
-   "data": "2026-12-05T18:56:14+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Nel Cuneese fiamme in un condominio accanto alle piste da sci",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/05/nel-cuneese-fiamme-in-un-condominio-accanto-alle-piste-da-sci_e264b78b-135f-478f-9056-4cec7b413a77.html"
-  },
-  {
-   "data": "2026-12-05T18:44:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Serie A, Napoli-Lecce 0-1 - Diretta",
-   "url": "https://www.adnkronos.com/sport/diretta-napoli-lecce-oggi-serie-a-risultato-live_2YulBni5HfstLAn501plo6"
-  },
-  {
-   "data": "2026-12-05T18:37:48+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Nanni Moretti su caso Nevo: \"Sono imbarazzato e stupito\"",
-   "url": "https://www.adnkronos.com/spettacoli/nanni-moretti-caso-nevo_6GLzQDbucHKHBNZZEbupKG"
-  },
-  {
-   "data": "2026-12-05T18:37:01+00:00",
-   "fonte": "ANSA",
-   "titolo": "Osservata per la prima volta la luce riflessa indietro nel tempo",
-   "url": "https://www.ansa.it/canale_scienza/notizie/fisica_matematica/2026/12/05/osservata-per-la-prima-volta-la-riflessione-della-luce-indietro-nel-tempo_c3eb9486-1d51-43c8-b936-722ef0664b89.html"
-  },
-  {
-   "data": "2026-12-05T18:30:37+00:00",
-   "fonte": "ANSA",
-   "titolo": "Meloni ad Atreju: 'In arrivo un nuovo intervento da 2,5 miliardi contro il caro bollette'",
-   "url": "https://www.ansa.it/sito/notizie/politica/2026/12/05/meloni-ad-atreju-fdi-non-si-riposiziona-in-base-agli-ospiti-vuole-influenzarli_29d7e9c7-1986-4f3c-864f-0ba71e1a015f.html"
-  },
-  {
-   "data": "2026-12-05T18:18:18+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Frosinone-Inter, c'era espulsione per Cittadini? Il contatto con Thuram e le proteste di Chivu",
-   "url": "https://www.adnkronos.com/sport/frosinone-inter-espulsione-cittadini-contatto-thuram-proteste-chivu_1rPUua8MvBocZw8NuzusBc"
   }
  ]
 }
