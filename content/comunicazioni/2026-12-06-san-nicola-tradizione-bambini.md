@@ -1,6 +1,6 @@
 ---
 title: "San Nicola: tradizione e sicurezza per i bambini"
-date: 2026-12-06
+date: 2026-12-06T00:01:00+01:00
 description: "Il 6 dicembre è tradizionalmente legato a San Nicola e ai bambini. Cogliamo l'occasione per parlare di sicurezza dei piccoli."
 badge: "Informazione"
 canale: "approfondimenti"
