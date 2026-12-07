@@ -114,8 +114,23 @@
       out.innerHTML = '<p>Si compita così, una parola alla volta:</p><ol class="lr-sillabe">' +
         voci.map(function (v) { return '<li>' + esc(v) + '</li>'; }).join('') + '</ol>';
     }
-    campo.addEventListener('input', aggiorna);
+    var esempi = box.querySelectorAll('[data-parola]');
+    function segnaEsempio() {
+      Array.prototype.forEach.call(esempi, function (b) {
+        b.setAttribute('aria-pressed', b.getAttribute('data-parola') === campo.value ? 'true' : 'false');
+      });
+    }
+    /* Parole d'esempio da toccare: alla LIM non serve la tastiera. */
+    Array.prototype.forEach.call(esempi, function (b) {
+      b.addEventListener('click', function () {
+        campo.value = b.getAttribute('data-parola');
+        aggiorna();
+        segnaEsempio();
+      });
+    });
+    campo.addEventListener('input', function () { aggiorna(); segnaEsempio(); });
     aggiorna();
+    segnaEsempio();
   }
 
   var MODELLI = { orizzonte: orizzonte, rete: rete, alfabeto: alfabeto };

@@ -161,6 +161,12 @@ In questa pagina trovi **tutte le sezioni del sito** organizzate per tema. Se sa
   <p class="ms-card-desc">Le aree di emergenza del Piano Comunale: aree di attesa, ricovero e ammassamento.</p>
   <span class="ms-card-arrow">Consulta →</span>
 </a>
+<a class="ms-card" href="{{< url "/cartografia/genzano-in-3d/" >}}">
+  <div class="ms-card-icon"><i class="bi bi-badge-3d-fill"></i></div>
+  <p class="ms-card-title">Genzano in 3D</p>
+  <p class="ms-card-desc">Il rilievo del territorio, dal Lago di Nemi alla pianura, con le aree di emergenza del Piano.</p>
+  <span class="ms-card-arrow">Esplora →</span>
+</a>
 <a class="ms-card ms-tool" href="/strumenti/">
   <div class="ms-card-icon"><i class="bi bi-broadcast-pin"></i></div>
   <p class="ms-card-title">Strumenti in Tempo Reale</p>
@@ -596,7 +602,7 @@ In questa pagina trovi **tutte le sezioni del sito** organizzate per tema. Se sa
   <p class="ms-card-title">Storia del territorio</p>
   <p class="ms-card-desc">Linea del tempo dei Castelli Romani: natura vulcanica, terremoti storici, evoluzione del sistema di protezione civile. Ogni voce con fonte istituzionale.</p>
 </a>
-<a class="ms-card ms-edu" href="/museo-delle-calamita/">
+<a class="ms-card ms-edu" href="{{< url "/museo-delle-calamita/" >}}">
   <div class="ms-card-icon"><i class="bi bi-bank"></i></div>
   <p class="ms-card-title">Museo digitale delle calamità</p>
   <p class="ms-card-desc">Terremoti, alluvioni, frane, eruzioni e incidenti industriali in sale ordinate per tempo, con i dossier e gli articoli che li raccontano.</p>

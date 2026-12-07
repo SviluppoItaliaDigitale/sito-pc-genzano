@@ -14,3 +14,5 @@
 html.a11y-contrast-invert .lr-sillabe li,html.a11y-contrast-yellow-black .lr-sillabe li{background:transparent}
 @media print{.lr-rete-schema{display:none!important}}
 html.a11y-contrast-invert .lr-nodo text,html.a11y-contrast-yellow-black .lr-nodo text{fill:#fff;stroke:#000}
+/* Parola d'esempio scelta: piena, così si vede quale è attiva anche alla LIM. */
+.lf .lf-btn[aria-pressed="true"]{background-color:#003366;border-color:#003366;color:#fff}
