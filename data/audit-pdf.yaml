@@ -1,10 +1,10 @@
 ultimo_audit: '2026-12-07'
 totale: 154
 riepilogo:
-  ACCESSIBILE: 86
-  PARZIALE: 7
-  NON_ACCESSIBILE: 8
-  TERZO: 53
+  ACCESSIBILE: 95
+  PARZIALE: 3
+  NON_ACCESSIBILE: 0
+  TERZO: 56
   ERRORE: 0
 documenti:
 - path: /allegati/2026/2026-05-08-dpc-art-39-rimborsi-volontari-lavoratori-autonomi.pdf
@@ -367,7 +367,7 @@ documenti:
   size_kb: 132.6
   sha256: 5f93e2473473a7704a426613eb5d0adf59e53b2dd232578ceb33d8955444f872
   searchable: true
-  tagged: false
+  tagged: true
   language: it
   title: '*** ATTO COMPLETO ***'
   pages: 13
@@ -782,18 +782,19 @@ documenti:
   verdict: TERZO
 - path: /manuali/locandine/locandina-diventa-volontario.pdf
   file: locandina-diventa-volontario.pdf
-  size_kb: 104.5
-  sha256: d366c32a6ce33514d5754eac2307c1abfb6e473e911d8fddbd6a5728e1ff555c
+  size_kb: 736.2
+  sha256: 0e7e795d3ebadc2965b58fd2729fd595f9edb7bdfc50989ed6338cf02c8a5437
   searchable: true
-  tagged: false
+  tagged: true
   language: it
-  title: locandina-diventa-volontario
+  title: Diventa volontario — Gruppo Comunale Volontari di Protezione Civile di Genzano
+    di Roma
   pages: 1
   errors: []
-  text_chars_sample: 208
+  text_chars_sample: 425
   origine: GRUPPO
   origine_descrizione: Locandina del Gruppo
-  verdict: PARZIALE
+  verdict: ACCESSIBILE
 - path: /manuali/manuale-protezione-civile.pdf
   file: manuale-protezione-civile.pdf
   size_kb: 705.4
@@ -862,9 +863,10 @@ documenti:
   pages: 4
   errors: []
   text_chars_sample: 932
-  origine: GRUPPO
-  origine_descrizione: Scheda di comunicazione CAA del Gruppo
-  verdict: PARZIALE
+  origine: TERZO
+  origine_descrizione: DPC / Abili a Proteggere (schede CAA realizzate dall'Istituto
+    Leonarda Vaccari)
+  verdict: TERZO
 - path: /manuali/schede-caa/scheda-caa-incendi-boschivi.pdf
   file: scheda-caa-incendi-boschivi.pdf
   size_kb: 1130.6
@@ -876,9 +878,10 @@ documenti:
   pages: 2
   errors: []
   text_chars_sample: 621
-  origine: GRUPPO
-  origine_descrizione: Scheda di comunicazione CAA del Gruppo
-  verdict: PARZIALE
+  origine: TERZO
+  origine_descrizione: DPC / Abili a Proteggere (schede CAA realizzate dall'Istituto
+    Leonarda Vaccari)
+  verdict: TERZO
 - path: /manuali/schede-caa/scheda-caa-terremoto.pdf
   file: scheda-caa-terremoto.pdf
   size_kb: 649.2
@@ -890,121 +893,122 @@ documenti:
   pages: 2
   errors: []
   text_chars_sample: 621
-  origine: GRUPPO
-  origine_descrizione: Scheda di comunicazione CAA del Gruppo
-  verdict: PARZIALE
+  origine: TERZO
+  origine_descrizione: DPC / Abili a Proteggere (schede CAA realizzate dall'Istituto
+    Leonarda Vaccari)
+  verdict: TERZO
 - path: /poster-emergenza-multilingua/poster-emergenza-de.pdf
   file: poster-emergenza-de.pdf
-  size_kb: 451.4
-  sha256: 43cef723d2958cdfe35c9cde99bc0099e3f11ceeabd050f069351ecc384d2f6b
-  searchable: false
-  tagged: false
-  language: null
-  title: poster-emergenza-de
+  size_kb: 490.6
+  sha256: 2fae5016e985e7c08dc5c8d5f854f3e65e899c13700216fea447d75455795a5f
+  searchable: true
+  tagged: true
+  language: de
+  title: Im Notfall die 112 anrufen — Deutsch
   pages: 1
   errors: []
-  text_chars_sample: 0
+  text_chars_sample: 607
   origine: GRUPPO
   origine_descrizione: Poster di emergenza multilingue del Gruppo
-  verdict: NON_ACCESSIBILE
+  verdict: ACCESSIBILE
 - path: /poster-emergenza-multilingua/poster-emergenza-en.pdf
   file: poster-emergenza-en.pdf
-  size_kb: 415.5
-  sha256: 41876204141e8828a030ff857a6ecc9416a685d0c6dd5a8ad2bbcfe8c411b656
-  searchable: false
-  tagged: false
-  language: null
-  title: poster-emergenza-en
+  size_kb: 490.0
+  sha256: 74cc9dff5dc6480674fa68731d9451c3804b2789f79d6487cb897bb5f5feec7c
+  searchable: true
+  tagged: true
+  language: en
+  title: In an emergency, call 112 — English
   pages: 1
   errors: []
-  text_chars_sample: 0
+  text_chars_sample: 515
   origine: GRUPPO
   origine_descrizione: Poster di emergenza multilingue del Gruppo
-  verdict: NON_ACCESSIBILE
+  verdict: ACCESSIBILE
 - path: /poster-emergenza-multilingua/poster-emergenza-eo.pdf
   file: poster-emergenza-eo.pdf
-  size_kb: 410.2
-  sha256: b66b7072ace82c2ee1e6531fce586190fa45da95903170ba96b0a7749086adb3
-  searchable: false
-  tagged: false
-  language: null
-  title: poster-emergenza-eo
+  size_kb: 490.0
+  sha256: 190984231628c01e7bbceedc1b57b2abd323d4a1816a891cdf7e4426607d228d
+  searchable: true
+  tagged: true
+  language: eo
+  title: En krizo voku la 112 — Esperanto
   pages: 1
   errors: []
-  text_chars_sample: 0
+  text_chars_sample: 502
   origine: GRUPPO
   origine_descrizione: Poster di emergenza multilingue del Gruppo
-  verdict: NON_ACCESSIBILE
+  verdict: ACCESSIBILE
 - path: /poster-emergenza-multilingua/poster-emergenza-es.pdf
   file: poster-emergenza-es.pdf
-  size_kb: 434.6
-  sha256: c5763a6328325068ca78ea5dcafa2a9ced137a8990da1643f6691577bf6a06d0
-  searchable: false
-  tagged: false
-  language: null
-  title: poster-emergenza-es
+  size_kb: 490.3
+  sha256: f3ba711c49727f26e7544a4647fbe83f0c769045200ab69a5fe3427c42c30969
+  searchable: true
+  tagged: true
+  language: es
+  title: En una emergencia llama al 112 — Español
   pages: 1
   errors: []
-  text_chars_sample: 0
+  text_chars_sample: 557
   origine: GRUPPO
   origine_descrizione: Poster di emergenza multilingue del Gruppo
-  verdict: NON_ACCESSIBILE
+  verdict: ACCESSIBILE
 - path: /poster-emergenza-multilingua/poster-emergenza-fr.pdf
   file: poster-emergenza-fr.pdf
-  size_kb: 447.1
-  sha256: 1fd0286efe2ef31c1869f4866007279901d58c445bf29f0a4cbd27237d69371a
-  searchable: false
-  tagged: false
-  language: null
-  title: poster-emergenza-fr
+  size_kb: 489.8
+  sha256: f2564b509c832709c4f3665fc7b0400319b6fb28e9694388d533f9f43436b552
+  searchable: true
+  tagged: true
+  language: fr
+  title: En cas d'urgence, appelez le 112 — Français
   pages: 1
   errors: []
-  text_chars_sample: 0
+  text_chars_sample: 601
   origine: GRUPPO
   origine_descrizione: Poster di emergenza multilingue del Gruppo
-  verdict: NON_ACCESSIBILE
+  verdict: ACCESSIBILE
 - path: /poster-emergenza-multilingua/poster-emergenza-it.pdf
   file: poster-emergenza-it.pdf
-  size_kb: 413.6
-  sha256: 771bc7215cb55dbaa1c8e3eb31b92fa97ea820b08694617d990192e68bf65f8c
-  searchable: false
-  tagged: false
-  language: null
-  title: poster-emergenza-it
+  size_kb: 489.7
+  sha256: c1545309b9295fb1cba8bc5c59309cc0af8968e561c6cc5309a319e11066a39d
+  searchable: true
+  tagged: true
+  language: it
+  title: In emergenza chiama il 112 — Italiano
   pages: 1
   errors: []
-  text_chars_sample: 0
+  text_chars_sample: 518
   origine: GRUPPO
   origine_descrizione: Poster di emergenza multilingue del Gruppo
-  verdict: NON_ACCESSIBILE
+  verdict: ACCESSIBILE
 - path: /poster-emergenza-multilingua/poster-emergenza-pt.pdf
   file: poster-emergenza-pt.pdf
-  size_kb: 430.0
-  sha256: affac5c49ae1d026a8e1c47db5bc802d2d587d053c8ccc388d20f9bab0835fe4
-  searchable: false
-  tagged: false
-  language: null
-  title: poster-emergenza-pt
+  size_kb: 490.1
+  sha256: 0fc48f340bfaa24d6ffe09e7f4306de31cafc6b9e2d8124d52e39221a2eabc2f
+  searchable: true
+  tagged: true
+  language: pt
+  title: Em emergência, ligue 112 — Português
   pages: 1
   errors: []
-  text_chars_sample: 0
+  text_chars_sample: 541
   origine: GRUPPO
   origine_descrizione: Poster di emergenza multilingue del Gruppo
-  verdict: NON_ACCESSIBILE
+  verdict: ACCESSIBILE
 - path: /poster-emergenza-multilingua/poster-emergenza-ro.pdf
   file: poster-emergenza-ro.pdf
-  size_kb: 436.5
-  sha256: b33296097c5cfd854db4fcfd1a8cbd7bfe35a716b2d7899ade5101d613736ff5
-  searchable: false
-  tagged: false
-  language: null
-  title: poster-emergenza-ro
+  size_kb: 491.0
+  sha256: f152643c275900e0418d15315fa67aa343a270c1774c07dc2f129e32f716f53a
+  searchable: true
+  tagged: true
+  language: ro
+  title: În caz de urgență sună la 112 — Română
   pages: 1
   errors: []
-  text_chars_sample: 0
+  text_chars_sample: 562
   origine: GRUPPO
   origine_descrizione: Poster di emergenza multilingue del Gruppo
-  verdict: NON_ACCESSIBILE
+  verdict: ACCESSIBILE
 - path: /presentazioni/2026-03-21-rischio-sismico-presentazione-pdf-16x10.pdf
   file: 2026-03-21-rischio-sismico-presentazione-pdf-16x10.pdf
   size_kb: 993.9

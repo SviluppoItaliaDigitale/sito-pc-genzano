@@ -1,0 +1,19 @@
+{{- /*
+  Stato dei PDF per la dichiarazione di accessibilità, calcolato a ogni build
+  da data/audit-pdf.yaml (lo stesso inventario della pagina /accessibilita/audit-pdf/).
+  Nato il 07/12/2026: i numeri scritti a mano nella dichiarazione restavano
+  indietro rispetto all'inventario (audit strategico, rilievo C01).
+  Uso: {{< audit-pdf-stato >}} in un punto elenco Markdown.
+*/ -}}
+{{- $a := site.Data.audit_pdf | default (index site.Data "audit-pdf") -}}
+{{- $doc := $a.documenti -}}
+{{- $tot := len $doc -}}
+{{- $senzaTag := len (where $doc "tagged" false) -}}
+{{- $senzaTesto := len (where $doc "searchable" false) -}}
+{{- $nostri := where $doc "origine" "GRUPPO" -}}
+{{- $nNostri := len $nostri -}}
+{{- $nostriSenzaTag := len (where $nostri "tagged" false) -}}
+{{- $nostriSenzaTesto := len (where $nostri "searchable" false) -}}
+{{- $terzi := len (where $doc "origine" "TERZO") -}}
+{{- $data := (time.AsTime $a.ultimo_audit) | time.Format ":date_long" -}}
+**Stato al {{ $data }}** (controllo automatico su tutti i **{{ $tot }} PDF** del sito, documento per documento, con l'esito pubblicato nella pagina [Audit accessibilità dei PDF](/accessibilita/audit-pdf/)): **{{ $senzaTag }} {{ cond (eq $senzaTag 1) "documento non ha" "documenti non hanno" }} i tag di struttura** (PDF/UA, ISO 14289-1) e **{{ $senzaTesto }} {{ cond (eq $senzaTesto 1) "non contiene" "non contengono" }} testo estraibile** perché {{ cond (eq $senzaTesto 1) "esportato" "esportati" }} come immagine. Di tutti i PDF, **{{ $nNostri }} sono nostri** e su quelli possiamo intervenire: fra questi, {{ if eq $nostriSenzaTag 0 }}nessuno è senza tag{{ else if eq $nostriSenzaTag 1 }}1 non ha i tag{{ else }}{{ $nostriSenzaTag }} non hanno i tag{{ end }} e {{ if eq $nostriSenzaTesto 0 }}nessuno è senza testo estraibile{{ else if eq $nostriSenzaTesto 1 }}1 non ha testo estraibile{{ else }}{{ $nostriSenzaTesto }} non hanno testo estraibile{{ end }}. Gli altri {{ $terzi }} sono documenti di enti terzi (ordinanze del Comune di Genzano di Roma, atti della Regione, del Dipartimento e della Gazzetta Ufficiale, le carte geologiche dell'ISPRA, le schede in Comunicazione Aumentativa Alternativa di «Abili a Proteggere») che ripubblichiamo così come li riceviamo.

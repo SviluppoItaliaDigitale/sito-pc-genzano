@@ -120,6 +120,12 @@ ORIGINE_PATTERNS = [
      ["usgs-"]),
     ("TERZO", "Latium Volcano APS (Carta naturalistica dei Castelli Romani)",
      ["latium-volcano"]),
+    # Schede CAA di «Abili a Proteggere»: promosse dal Dipartimento della
+    # Protezione Civile, realizzate dall'Istituto Leonarda Vaccari con la
+    # validazione di ISAAC Italy (piè di pagina dei PDF, verificato il
+    # 07/12/2026). Fino a quel giorno erano classificate come nostre.
+    ("TERZO", "DPC / Abili a Proteggere (schede CAA realizzate dall'Istituto Leonarda Vaccari)",
+     ["scheda-caa-"]),
     # GRUPPO — documenti prodotti da noi (presentazioni, moduli, locandine)
     ("GRUPPO", "Presentazione tematica generata da scripts/genera-presentazione.py",
      ["-presentazione-pdf", "presentazione-struttura-sito"]),
@@ -131,8 +137,6 @@ ORIGINE_PATTERNS = [
      ["/comunicati/"]),
     ("GRUPPO", "Manuale di Protezione Civile del Gruppo (scripts/genera-manuale-pdf.py)",
      ["manuale-protezione-civile"]),
-    ("GRUPPO", "Scheda di comunicazione CAA del Gruppo",
-     ["scheda-caa-"]),
     ("GRUPPO", "Poster di emergenza multilingue del Gruppo",
      ["poster-emergenza-"]),
 ]
@@ -196,19 +200,19 @@ def analizza_pdf(pdf_path: Path) -> dict:
             # costituzione del Gruppo), che la dichiarazione di accessibilità
             # contava fra i non taggati: 44 invece di 42 (corretto il 14/09/2026).
             albero = "/StructTreeRoot" in xref_str
+            # Dal 07/12/2026 con un'espressione regolare: Chromium scrive
+            # /MarkInfo << /Type /MarkInfo /Marked true >>, e spezzare il
+            # testo a ogni «/MarkInfo» perdeva la dichiarazione (i poster e la
+            # locandina, appena rigenerati con i tag, risultavano non taggati).
             marcato = False
-            for pezzo in xref_str.split("/MarkInfo")[1:]:
-                testa = pezzo.lstrip()
-                if testa.startswith("<<"):
-                    marcato = "Marked true" in testa.split(">>", 1)[0]
-                else:  # riferimento indiretto: /MarkInfo 12 0 R
-                    numero = testa.split()
-                    if numero and numero[0].isdigit():
-                        try:
-                            marcato = "Marked true" in doc.xref_object(int(numero[0]))
-                        except Exception:  # noqa: BLE001
-                            marcato = False
-                break
+            trovato = re.search(r"/MarkInfo\s*(?:(<<.*?>>)|(\d+)\s+\d+\s+R)", xref_str, re.S)
+            if trovato and trovato.group(1):
+                marcato = re.search(r"/Marked\s+true", trovato.group(1)) is not None
+            elif trovato:  # riferimento indiretto: /MarkInfo 12 0 R
+                try:
+                    marcato = re.search(r"/Marked\s+true", doc.xref_object(int(trovato.group(2)))) is not None
+                except Exception:  # noqa: BLE001
+                    marcato = False
             info["tagged"] = albero and marcato
         # Searchable: il testo delle prime 3 pagine lo estrae PyMuPDF, che ha già
         # il documento aperto. Prima si invocava `pdftotext` di poppler: dove il
