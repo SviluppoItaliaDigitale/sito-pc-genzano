@@ -21,7 +21,7 @@ sitemap:
 </style>
 
 <div class="alert alert-info" role="note">
-<p class="mb-0"><i class="bi bi-translate me-2" aria-hidden="true"></i>Cette page résume en français les informations essentielles de la Protection Civile. Pour les détails complets (en italien), visitez la <a href="/">page d'accueil</a>. En cas d'urgence, appelez le <strong>112</strong>.</p>
+<p class="mb-0">Cette page résume en français les informations essentielles de la Protection Civile. Pour les détails complets (en italien), visitez la <a href="/">page d'accueil</a>. En cas d'urgence, appelez le <strong>112</strong>.</p>
 </div>
 
 ## Bienvenue

@@ -11,7 +11,7 @@ dataUltimaRevisione: "2026-05-29"
 La protezione civile non si occupa di un rischio solo. Si occupa di una **famiglia di rischi** — alcuni naturali, altri legati all'attività umana — che possono mettere in pericolo la vita delle persone, i beni, gli insediamenti e l'ambiente. Questa pagina è l'**indice della materia**: presenta ogni rischio per quello che è, e per ognuno rimanda alla pagina operativa che spiega **cosa fare**.
 
 <div class="alert alert-info" role="note">
-<p class="mb-0"><i class="bi bi-info-circle me-2" aria-hidden="true"></i><strong>Una guida divulgativa.</strong> Questa pagina spiega le tipologie di rischio a scopo informativo ed educativo. Il Gruppo Comunale Volontari di Protezione Civile di Genzano di Roma <strong>non parla a nome</strong> del Dipartimento della Protezione Civile né della Regione Lazio. In emergenza il riferimento resta sempre il <strong>numero unico 112</strong> e i canali ufficiali.</p>
+<p class="mb-0"><strong>Una guida divulgativa.</strong> Questa pagina spiega le tipologie di rischio a scopo informativo ed educativo. Il Gruppo Comunale Volontari di Protezione Civile di Genzano di Roma <strong>non parla a nome</strong> del Dipartimento della Protezione Civile né della Regione Lazio. In emergenza il riferimento resta sempre il <strong>numero unico 112</strong> e i canali ufficiali.</p>
 </div>
 
 ## Materia e pratica: due pagine per ogni rischio

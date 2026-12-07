@@ -21,7 +21,7 @@ sitemap:
 </style>
 
 <div class="alert alert-info" role="note">
-<p class="mb-0"><i class="bi bi-translate me-2" aria-hidden="true"></i>Această pagină rezumă în limba română informațiile esențiale ale Protecției Civile. Pentru detalii complete (în italiană), vizitați <a href="/">pagina principală</a>. În caz de urgență, sunați la <strong>112</strong>.</p>
+<p class="mb-0">Această pagină rezumă în limba română informațiile esențiale ale Protecției Civile. Pentru detalii complete (în italiană), vizitați <a href="/">pagina principală</a>. În caz de urgență, sunați la <strong>112</strong>.</p>
 </div>
 
 ## Bun venit

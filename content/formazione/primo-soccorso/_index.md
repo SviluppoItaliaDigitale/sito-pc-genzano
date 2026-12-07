@@ -9,7 +9,7 @@ Il **primo soccorso** è l'insieme dei gesti che chiunque può compiere nei prim
 Questa area raccoglie informazioni divulgative basate sulle **Linee Guida RCP 2025** dell'Italian Resuscitation Council (IRC), l'ente che in Italia traduce e adatta le linee guida europee ERC.
 
 <div class="alert alert-warning mt-4" role="alert">
-  <h2 class="h6 alert-heading"><i class="bi bi-exclamation-triangle-fill me-2" aria-hidden="true"></i>Informa, non sostituisce la formazione</h2>
+  <h2 class="h6 alert-heading">Informa, non sostituisce la formazione</h2>
   <p class="mb-0">Le pagine di quest'area hanno finalità <strong>informativa e divulgativa</strong>. Non sostituiscono un <strong>corso BLSD certificato</strong>, che resta indispensabile per acquisire le competenze pratiche di rianimazione e defibrillazione. Per imparare davvero, iscriviti a un corso IRC o a uno dei corsi organizzati sul territorio.</p>
 </div>
 

@@ -12,7 +12,7 @@ dataUltimaRevisione: "2026-10-08"
 Questa pagina raccoglie i principali riferimenti normativi utili per collaborazioni tra scuole e Gruppo Comunale Volontari di Protezione Civile di Genzano di Roma. È pensata per Dirigenti scolastici, DSGA, DPO, RSPP, ASPP e docenti referenti.
 
 <div class="alert alert-info" role="note">
-<p class="mb-0"><i class="bi bi-info-circle me-2" aria-hidden="true"></i>Questa pagina è un riepilogo informativo. Per il testo vigente consulta sempre Normattiva, Gazzetta Ufficiale, EUR-Lex e i siti istituzionali competenti.</p>
+<p class="mb-0">Questa pagina è un riepilogo informativo. Per il testo vigente consulta sempre Normattiva, Gazzetta Ufficiale, EUR-Lex e i siti istituzionali competenti.</p>
 </div>
 
 ## Educazione civica e protezione civile

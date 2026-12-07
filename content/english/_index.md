@@ -50,7 +50,7 @@ sitemap:
 </style>
 
 <div class="alert alert-info" role="note">
-<p class="mb-0"><i class="bi bi-translate me-2" aria-hidden="true"></i>This page summarizes essential Civil Protection information in English. For full details (in Italian), visit <a href="/">the homepage</a>. If you need urgent help, call <strong>112</strong>.</p>
+<p class="mb-0">This page summarizes essential Civil Protection information in English. For full details (in Italian), visit <a href="/">the homepage</a>. If you need urgent help, call <strong>112</strong>.</p>
 </div>
 
 ## Welcome

@@ -119,7 +119,7 @@ Temperatura massima e cielo previsti **oggi** nelle cinque province del Lazio, c
 La mappa mostra radar, precipitazioni, vento, temperatura e altri parametri meteo centrati su Genzano di Roma. Dal menu del widget puoi cambiare il livello informativo e la scala temporale.
 
 <div class="alert alert-warning" role="note">
-<p class="mb-0"><i class="bi bi-info-circle me-2" aria-hidden="true"></i><strong>Attenzione:</strong> la mappa è un ausilio visivo fornito da <strong>Windy.com</strong>. Non sostituisce il bollettino ufficiale. Per le allerte valide sul territorio consulta sempre il Centro Funzionale della Regione Lazio.</p>
+<p class="mb-0"><strong>Attenzione:</strong> la mappa è un ausilio visivo fornito da <strong>Windy.com</strong>. Non sostituisce il bollettino ufficiale. Per le allerte valide sul territorio consulta sempre il Centro Funzionale della Regione Lazio.</p>
 </div>
 
 {{< external-widget

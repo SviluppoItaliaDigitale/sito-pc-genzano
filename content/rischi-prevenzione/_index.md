@@ -16,7 +16,7 @@ dataUltimaRevisione: "2026-05-06"
 Conoscere i rischi del territorio aiuta a proteggere te, la tua famiglia e chi interviene nei soccorsi. In questa sezione trovi indicazioni pratiche sui principali rischi di Genzano di Roma e sui comportamenti da adottare prima, durante e dopo un'emergenza.
 
 <div class="alert alert-warning" role="note">
-<p class="mb-0"><i class="bi bi-exclamation-triangle me-2" aria-hidden="true"></i>In caso di pericolo immediato, persone ferite, incendio, incidente o rischio per edifici e viabilità, chiama subito il <strong>112</strong>.</p>
+<p class="mb-0">In caso di pericolo immediato, persone ferite, incendio, incidente o rischio per edifici e viabilità, chiama subito il <strong>112</strong>.</p>
 </div>
 
 ## Cosa puoi fare stasera

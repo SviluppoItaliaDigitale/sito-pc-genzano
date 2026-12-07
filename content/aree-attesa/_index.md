@@ -18,7 +18,7 @@ In caso di **evacuazione** o **dopo un evento sismico**, devi raggiungere subito
 Questa pagina elenca le 10 aree di attesa del Comune di Genzano di Roma. Per la **mappa interattiva** e tutte le altre aree (ammassamento soccorritori, ricovero della popolazione) vai a [Cartografia](/cartografia/).
 
 <div class="alert alert-warning" role="note">
-<p class="mb-0"><i class="bi bi-info-circle me-2" aria-hidden="true"></i><strong>Individua adesso la tua area</strong>, non quando l'emergenza è in corso. Memorizza il codice (es. AA1) e il percorso a piedi.</p>
+<p class="mb-0"><strong>Individua adesso la tua area</strong>, non quando l'emergenza è in corso. Memorizza il codice (es. AA1) e il percorso a piedi.</p>
 </div>
 
 {{< area-piu-vicina >}}

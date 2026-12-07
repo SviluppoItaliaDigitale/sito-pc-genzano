@@ -11,7 +11,7 @@ dataUltimaRevisione: "2026-05-29"
 La neve e il gelo non sono catastrofi improvvise, ma possono **paralizzare un territorio** e mettere in difficoltà le persone con fragilità. Questa è la pagina **«materia»**: spiega che cosa rende rischiosi nevicate, gelate e ghiaccio, come il territorio si organizza e perché anche i Castelli Romani devono prepararsi all'inverno.
 
 <div class="alert alert-info" role="note">
-<p class="mb-0"><i class="bi bi-info-circle me-2" aria-hidden="true"></i><strong>Una guida divulgativa.</strong> Questa pagina spiega il rischio da neve e gelo a scopo informativo, sulla base delle fonti di DPC e Regione Lazio. Il Gruppo Comunale Volontari di Protezione Civile di Genzano di Roma <strong>non parla a nome</strong> di questi enti. In emergenza il riferimento resta sempre il <strong>numero unico 112</strong>.</p>
+<p class="mb-0"><strong>Una guida divulgativa.</strong> Questa pagina spiega il rischio da neve e gelo a scopo informativo, sulla base delle fonti di DPC e Regione Lazio. Il Gruppo Comunale Volontari di Protezione Civile di Genzano di Roma <strong>non parla a nome</strong> di questi enti. In emergenza il riferimento resta sempre il <strong>numero unico 112</strong>.</p>
 </div>
 
 ## Perché neve e gelo sono un rischio

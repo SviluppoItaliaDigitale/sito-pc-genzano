@@ -11,7 +11,7 @@ dataUltimaRevisione: "2026-05-29"
 L'esperienza del Covid-19 ha mostrato a tutti che un'emergenza sanitaria può sconvolgere la vita di un intero Paese. Questa è la pagina **«materia»**: spiega che cosa si intende per rischio sanitario, la differenza tra epidemia e pandemia, e come si intrecciano protezione civile e sistema sanitario.
 
 <div class="alert alert-info" role="note">
-<p class="mb-0"><i class="bi bi-info-circle me-2" aria-hidden="true"></i><strong>Una guida divulgativa.</strong> Questa pagina spiega il rischio sanitario a scopo informativo, sulla base delle fonti di Ministero della Salute, ISS, ECDC e DPC. Il Gruppo Comunale Volontari di Protezione Civile di Genzano di Roma <strong>non parla a nome</strong> di questi enti né dell'ASL. Per un'emergenza sanitaria individuale chiama il <strong>112</strong>.</p>
+<p class="mb-0"><strong>Una guida divulgativa.</strong> Questa pagina spiega il rischio sanitario a scopo informativo, sulla base delle fonti di Ministero della Salute, ISS, ECDC e DPC. Il Gruppo Comunale Volontari di Protezione Civile di Genzano di Roma <strong>non parla a nome</strong> di questi enti né dell'ASL. Per un'emergenza sanitaria individuale chiama il <strong>112</strong>.</p>
 </div>
 
 ## Emergenza individuale ed emergenza collettiva

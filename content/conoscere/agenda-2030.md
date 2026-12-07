@@ -11,7 +11,7 @@ dataUltimaRevisione: "2026-09-23"
 L'Agenda 2030 non parla solo di povertà, clima ed energia. Alcuni suoi traguardi chiedono esplicitamente di **ridurre i morti, le persone colpite e i danni causati dai disastri**. È lo stesso lavoro della protezione civile, misurato con gli stessi numeri. Questa pagina spiega quali sono quei traguardi, come si collegano al Quadro di Sendai e che cosa significano per Genzano di Roma.
 
 <div class="alert alert-info" role="note">
-<p class="mb-0"><i class="bi bi-info-circle me-2" aria-hidden="true"></i><strong>Una guida divulgativa.</strong> I testi dei traguardi sono una nostra traduzione dal testo ufficiale in inglese delle Nazioni Unite, riportato nelle fonti in fondo alla pagina. Il Gruppo Comunale Volontari di Protezione Civile di Genzano di Roma <strong>non parla a nome</strong> delle Nazioni Unite né degli enti citati.</p>
+<p class="mb-0"><strong>Una guida divulgativa.</strong> I testi dei traguardi sono una nostra traduzione dal testo ufficiale in inglese delle Nazioni Unite, riportato nelle fonti in fondo alla pagina. Il Gruppo Comunale Volontari di Protezione Civile di Genzano di Roma <strong>non parla a nome</strong> delle Nazioni Unite né degli enti citati.</p>
 </div>
 
 ## Che cos'è l'Agenda 2030

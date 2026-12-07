@@ -11,7 +11,7 @@ tts: true
 Quando i telefoni non funzionano, i soccorritori si parlano via radio. Nel **Laboratorio delle comunicazioni di emergenza** provi tre idee che stanno alla base di ogni collegamento: perché le antenne si mettono in alto, perché una rete deve avere più strade, e perché un nome si compita con parole al posto delle lettere. Sono **modelli semplici**: servono a capire, non a progettare un impianto radio.
 
 <div class="alert alert-warning" role="note">
-<p class="mb-0"><i class="bi bi-exclamation-triangle me-2" aria-hidden="true"></i><strong>In emergenza si chiama il 112.</strong> Le radio dei volontari servono ai soccorritori per coordinarsi fra loro: il cittadino non le usa per chiedere aiuto. Per trasmettere sulle bande dei radioamatori servono la patente di operatore, che si ottiene con un esame, e un nominativo. Ne parla l'area tematica <a href="/formazione/radiocomunicazioni-emergenza/">Radiocomunicazioni di emergenza</a>.</p>
+<p class="mb-0"><strong>In emergenza si chiama il 112.</strong> Le radio dei volontari servono ai soccorritori per coordinarsi fra loro: il cittadino non le usa per chiedere aiuto. Per trasmettere sulle bande dei radioamatori servono la patente di operatore, che si ottiene con un esame, e un nominativo. Ne parla l'area tematica <a href="/formazione/radiocomunicazioni-emergenza/">Radiocomunicazioni di emergenza</a>.</p>
 </div>
 
 **Come si usa.** Ogni modello ha cursori, caselle o un campo di testo, tutti usabili anche da tastiera e col solo tocco. Il risultato è scritto a parole sotto i comandi. Senza JavaScript trovi una tabella con i valori già calcolati con le stesse formule. In classe la pagina si proietta con **Modalità Aula**.

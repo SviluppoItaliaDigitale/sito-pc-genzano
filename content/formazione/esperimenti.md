@@ -12,7 +12,7 @@ tts: true
 Capire un rischio è il primo passo per affrontarlo senza paura. Questi **esperimenti e attività** spiegano in modo concreto come funzionano terremoti, vulcani, frane, alluvioni, incendi, maremoti, caldo, neve, temporali e i rischi legati all'attività dell'uomo, e come ci si prepara. Si fanno **a scuola o a casa**, con materiali che hai già, in pochi minuti. Per ognuno indichiamo l'**età consigliata**, i **materiali**, come si fa e — soprattutto — **cosa si impara** e perché conta per la protezione civile.
 
 <div class="alert alert-warning" role="note">
-<p class="mb-0"><i class="bi bi-exclamation-triangle me-2" aria-hidden="true"></i><strong>Sempre con un adulto.</strong> Le attività vanno fatte sotto la guida di un adulto. Quelle che usano <strong>fuoco, acqua, ghiaccio o oggetti appuntiti</strong> sono indicate solo per le età maggiori e richiedono attenzione. Non lasciare mai bambini piccoli da soli con fiammiferi, candele o stuzzicadenti.</p>
+<p class="mb-0"><strong>Sempre con un adulto.</strong> Le attività vanno fatte sotto la guida di un adulto. Quelle che usano <strong>fuoco, acqua, ghiaccio o oggetti appuntiti</strong> sono indicate solo per le età maggiori e richiedono attenzione. Non lasciare mai bambini piccoli da soli con fiammiferi, candele o stuzzicadenti.</p>
 </div>
 
 **Legenda dell'età consigliata:** 🟢 **Infanzia** (3-6 anni) · 🔵 **Primaria** (6-11 anni) · 🟠 **Ragazzi** (11 anni in su). Molte attività si adattano a più fasce: cambia la profondità della spiegazione, non il gioco.

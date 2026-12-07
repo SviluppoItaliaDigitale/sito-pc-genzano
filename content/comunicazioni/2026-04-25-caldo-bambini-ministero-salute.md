@@ -50,7 +50,7 @@ In caso di **sintomi lievi**: tieni il bambino **all'ombra**, rinfrescalo con ac
 In caso di **sintomi moderati o gravi**: **contatta immediatamente il pediatra o il 112**.
 
 <div class="alert alert-warning" role="alert">
-  <h2 class="h6 alert-heading"><i class="bi bi-exclamation-triangle-fill me-2" aria-hidden="true"></i>Mai lasciare un bambino da solo in auto</h2>
+  <h2 class="h6 alert-heading">Mai lasciare un bambino da solo in auto</h2>
   <p class="mb-0">L'abitacolo raggiunge velocemente temperature molto elevate. <strong>Non lasciare mai i bambini da soli in macchina, nemmeno per brevi soste</strong>, nemmeno con i finestrini socchiusi o il veicolo parcheggiato all'ombra.</p>
 </div>
 
@@ -113,7 +113,7 @@ Indossa indumenti e calzature protettive contro scintille e ceneri, bagnandoli e
 Irritazione agli occhi, infezioni alle vie respiratorie e polmonari, problemi respiratori (tosse, congestione nasale, respiro affannoso), ustioni di vario grado, vertigini o stordimento per intossicazione da fumo, panico e disorientamento.
 
 <div class="alert alert-danger" role="alert">
-  <h2 class="h6 alert-heading"><i class="bi bi-telephone-fill me-2" aria-hidden="true"></i>Numero unico di emergenza</h2>
+  <h2 class="h6 alert-heading">Numero unico di emergenza</h2>
   <p class="mb-0">Per segnalare un incendio o qualsiasi emergenza, nel Lazio <strong>chiama il 112</strong>: la Centrale Unica smista l'intervento ai Vigili del Fuoco, alle squadre antincendio boschivo (AIB) e al soccorso sanitario. Fornisci con chiarezza il <strong>luogo</strong> e la <strong>tua posizione</strong>, tenendo conto della direzione del vento e dell'incendio per identificare una <strong>via di fuga sicura</strong>. Monitora lo stato di salute del bambino e contatta il pediatra in caso di necessità.</p>
 </div>
 

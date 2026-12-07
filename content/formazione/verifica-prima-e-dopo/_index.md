@@ -22,7 +22,7 @@ Questa verifica serve a capire **che cosa è cambiato nella classe**, non a dare
 Non usare la verifica per valutare il singolo alunno e non valutare mai la paura: un alunno spaventato che risponde bene ha imparato. Per alunni con bisogni educativi speciali leggi le domande ad alta voce e accetta risposte a voce, indicando o disegnando.
 
 <div class="alert alert-info" role="note">
-<p class="mb-0"><i class="bi bi-printer me-2" aria-hidden="true"></i>Le risposte per il docente si vedono solo sullo schermo: in stampa escono le domande, senza le soluzioni.</p>
+<p class="mb-0">Le risposte per il docente si vedono solo sullo schermo: in stampa escono le domande, senza le soluzioni.</p>
 </div>
 
 ## Scuola dell'infanzia

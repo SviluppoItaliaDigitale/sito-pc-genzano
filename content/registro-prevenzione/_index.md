@@ -12,7 +12,7 @@ Quando un'alluvione distrugge un paese, restano le foto, gli articoli, gli anniv
 Questo registro rende visibile quel lavoro. Per ogni allerta che ha interessato Genzano di Roma documenta **che cosa era previsto, che cosa abbiamo fatto e come è andata a finire** — con le fonti per verificarlo. L'idea nasce dal dossier [Il disastro che non è successo](/dossier/il-disastro-che-non-e-successo/) e dalla pagina [Oltre il ciclo: le fasi, le persone, la memoria](/conoscere/oltre-il-ciclo/).
 
 <div class="alert alert-warning" role="note">
-<p class="mb-0"><i class="bi bi-exclamation-triangle me-2" aria-hidden="true"></i><strong>Questa pagina non è un bollettino di allerta.</strong> Il registro documenta gli eventi <em>a posteriori</em>, dopo la chiusura dell'allerta. Per le allerte in corso fai riferimento alla pagina <a href="/allerte-meteo/">Allerte meteo</a> e ai canali del Centro Funzionale della Regione Lazio e del Dipartimento della Protezione Civile. In emergenza chiama sempre il <strong>112</strong>. Il Gruppo non parla a nome del Dipartimento né della Regione: riporta i loro bollettini e documenta la propria attività.</p>
+<p class="mb-0"><strong>Questa pagina non è un bollettino di allerta.</strong> Il registro documenta gli eventi <em>a posteriori</em>, dopo la chiusura dell'allerta. Per le allerte in corso fai riferimento alla pagina <a href="/allerte-meteo/">Allerte meteo</a> e ai canali del Centro Funzionale della Regione Lazio e del Dipartimento della Protezione Civile. In emergenza chiama sempre il <strong>112</strong>. Il Gruppo non parla a nome del Dipartimento né della Regione: riporta i loro bollettini e documenta la propria attività.</p>
 </div>
 
 ## Il bilancio

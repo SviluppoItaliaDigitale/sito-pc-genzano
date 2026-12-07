@@ -13,7 +13,7 @@ Che tempo faceva il giorno in cui un albero è caduto sul Corso? Quanta pioggia 
 **Come si legge.** Ogni giorno ha la pioggia caduta, la raffica di vento più forte e le temperature minima e massima. Le barre usano la stessa scala in tutti e tre gli episodi, così si confrontano a colpo d'occhio; i numeri sono sempre scritti accanto. Il livello di allerta è scritto a parole: il colore lo accompagna e basta. In classe la pagina si proietta con **Modalità Aula**.
 
 <div class="alert alert-info" role="note">
-<p class="mb-0"><i class="bi bi-info-circle me-2" aria-hidden="true"></i><strong>Sono dati ricostruiti, non misurati in paese.</strong> Vengono da una <strong>rianalisi</strong>: un modello che ricostruisce il tempo passato su una griglia, con celle di circa dieci chilometri per le temperature e di circa venticinque per pioggia e vento. Un pluviometro o un anemometro a Genzano può segnare valori diversi. Per l'allerta di oggi vale sempre il <a href="https://www.regione.lazio.it/protezione-civile/bollettini-allertamenti">Centro Funzionale della Regione Lazio</a>; in emergenza chiama il <strong>112</strong>.</p>
+<p class="mb-0"><strong>Sono dati ricostruiti, non misurati in paese.</strong> Vengono da una <strong>rianalisi</strong>: un modello che ricostruisce il tempo passato su una griglia, con celle di circa dieci chilometri per le temperature e di circa venticinque per pioggia e vento. Un pluviometro o un anemometro a Genzano può segnare valori diversi. Per l'allerta di oggi vale sempre il <a href="https://www.regione.lazio.it/protezione-civile/bollettini-allertamenti">Centro Funzionale della Regione Lazio</a>; in emergenza chiama il <strong>112</strong>.</p>
 </div>
 
 ## Gennaio 2026: tre giorni di pioggia {#gennaio}

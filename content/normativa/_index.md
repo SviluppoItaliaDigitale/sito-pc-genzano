@@ -9,7 +9,7 @@ dataUltimaRevisione: "2026-05-06"
 Questa pagina aiuta cittadini, volontari e amministratori a orientarsi tra le principali norme di protezione civile. L'obiettivo è spiegare **chi fa cosa**, quali sono i riferimenti principali e dove consultare le fonti ufficiali aggiornate.
 
 <div class="alert alert-info" role="note">
-<p class="mb-0"><i class="bi bi-info-circle me-2" aria-hidden="true"></i>Questa pagina ha finalità informative. Per il testo vigente delle norme consulta sempre <a href="https://www.normattiva.it/" target="_blank" rel="noopener noreferrer">Normattiva</a>, la <a href="https://www.gazzettaufficiale.it/" target="_blank" rel="noopener noreferrer">Gazzetta Ufficiale</a> e i siti istituzionali competenti.</p>
+<p class="mb-0">Questa pagina ha finalità informative. Per il testo vigente delle norme consulta sempre <a href="https://www.normattiva.it/" target="_blank" rel="noopener noreferrer">Normattiva</a>, la <a href="https://www.gazzettaufficiale.it/" target="_blank" rel="noopener noreferrer">Gazzetta Ufficiale</a> e i siti istituzionali competenti.</p>
 </div>
 
 ## Il Codice della protezione civile

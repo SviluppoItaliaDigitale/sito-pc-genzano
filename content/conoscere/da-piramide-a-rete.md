@@ -11,7 +11,7 @@ dataUltimaRevisione: "2026-07-05"
 Chi comanda durante un'emergenza? Per molto tempo la risposta italiana è stata: il centro, cioè lo Stato che arriva da fuori con i suoi apparati. Oggi la risposta è diversa: **nessun nodo comanda tutto**. La protezione civile italiana è una **rete** di livelli — Comune, Regione, Stato — dove ogni anello fa la sua parte e i livelli superiori intervengono a sostegno di quelli inferiori, senza scavalcarli. Questa pagina **«materia»** racconta come si è passati dalla piramide alla rete, e perché una rete regge meglio.
 
 <div class="alert alert-info" role="note">
-<p class="mb-0"><i class="bi bi-info-circle me-2" aria-hidden="true"></i><strong>Una guida divulgativa.</strong> Questa pagina spiega l'evoluzione della governance dell'emergenza a scopo informativo, sulla base della normativa consultabile su Normattiva e delle fonti del Dipartimento della Protezione Civile. Il Gruppo Comunale Volontari di Protezione Civile di Genzano di Roma <strong>non parla a nome</strong> di questi enti. In emergenza il riferimento resta sempre il <strong>numero unico 112</strong>.</p>
+<p class="mb-0"><strong>Una guida divulgativa.</strong> Questa pagina spiega l'evoluzione della governance dell'emergenza a scopo informativo, sulla base della normativa consultabile su Normattiva e delle fonti del Dipartimento della Protezione Civile. Il Gruppo Comunale Volontari di Protezione Civile di Genzano di Roma <strong>non parla a nome</strong> di questi enti. In emergenza il riferimento resta sempre il <strong>numero unico 112</strong>.</p>
 </div>
 
 ## La piramide: lo Stato che arriva da fuori

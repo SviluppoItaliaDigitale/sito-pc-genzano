@@ -9,7 +9,7 @@ Il **DAE** (Defibrillatore Automatico Esterno) è un dispositivo portatile che a
 Le Linee Guida IRC 2025 sono chiare: **chiunque può usare un DAE**. Non serve essere medici, infermieri o volontari. Il dispositivo è progettato per guidarti a voce, passo passo.
 
 <div class="alert alert-warning" role="alert">
-  <h2 class="h6 alert-heading"><i class="bi bi-exclamation-triangle-fill me-2" aria-hidden="true"></i>Attenzione</h2>
+  <h2 class="h6 alert-heading">Attenzione</h2>
   <p class="mb-0">Questa pagina informa. L'uso in emergenza reale è sempre preceduto dal massaggio cardiaco e dalla chiamata al 112. Un <strong>corso BLSD certificato</strong> ti insegna a usare il DAE in modo sicuro ed efficace.</p>
 </div>
 

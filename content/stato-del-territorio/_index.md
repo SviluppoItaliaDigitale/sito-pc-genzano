@@ -15,7 +15,7 @@ Un territorio non è mai "in una fase sola" della protezione civile. Può essere
 L'idea è spiegata nella pagina [Oltre il ciclo: le fasi, le persone, la memoria](/conoscere/oltre-il-ciclo/). Qui la trovi resa reale.
 
 <div class="alert alert-warning" role="note">
-<p class="mb-0"><i class="bi bi-exclamation-triangle me-2" aria-hidden="true"></i><strong>Questa pagina non è un bollettino di allerta.</strong> Per le allerte ufficiali fai riferimento alla pagina <a href="/allerte-meteo/">Allerte meteo</a> e ai canali del Centro Funzionale della Regione Lazio e del Dipartimento della Protezione Civile. In emergenza chiama sempre il <strong>112</strong>.</p>
+<p class="mb-0"><strong>Questa pagina non è un bollettino di allerta.</strong> Per le allerte ufficiali fai riferimento alla pagina <a href="/allerte-meteo/">Allerte meteo</a> e ai canali del Centro Funzionale della Regione Lazio e del Dipartimento della Protezione Civile. In emergenza chiama sempre il <strong>112</strong>.</p>
 </div>
 
 ## La matrice

@@ -11,7 +11,7 @@ dataUltimaRevisione: "2026-10-14"
 La siccità non arriva con un boato come un terremoto né con un fronte d'acqua come un'alluvione: è un **rischio lento**, che si costruisce in settimane e mesi e si fa sentire quando l'acqua comincia a mancare. Questa è la pagina **«materia»**: spiega che cos'è il deficit idrico, come si misura, quali danni provoca e perché il cambiamento climatico lo rende più frequente.
 
 <div class="alert alert-info" role="note">
-<p class="mb-0"><i class="bi bi-info-circle me-2" aria-hidden="true"></i><strong>Una guida divulgativa.</strong> Questa pagina spiega il rischio da deficit idrico a scopo informativo, sulla base delle fonti di ISPRA, CMCC, Autorità di Bacino e DPC. Il Gruppo Comunale Volontari di Protezione Civile di Genzano di Roma <strong>non parla a nome</strong> di questi enti né della Regione Lazio. In emergenza il riferimento resta sempre il <strong>numero unico 112</strong>.</p>
+<p class="mb-0"><strong>Una guida divulgativa.</strong> Questa pagina spiega il rischio da deficit idrico a scopo informativo, sulla base delle fonti di ISPRA, CMCC, Autorità di Bacino e DPC. Il Gruppo Comunale Volontari di Protezione Civile di Genzano di Roma <strong>non parla a nome</strong> di questi enti né della Regione Lazio. In emergenza il riferimento resta sempre il <strong>numero unico 112</strong>.</p>
 </div>
 
 ## Che cos'è il deficit idrico

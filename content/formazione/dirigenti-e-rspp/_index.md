@@ -12,7 +12,7 @@ dataUltimaRevisione: "2026-10-21"
 Questa pagina è rivolta a Dirigenti scolastici, DSGA, RSPP, ASPP, referenti sicurezza e docenti delegati. Spiega cosa può fare il Gruppo Comunale Volontari di Protezione Civile di Genzano di Roma nelle scuole, quali sono i limiti e come coordinare le attività con il piano di emergenza dell'istituto.
 
 <div class="alert alert-warning" role="note">
-<p class="mb-0"><i class="bi bi-shield-exclamation me-2" aria-hidden="true"></i><strong>Il Gruppo affianca, non sostituisce.</strong> Il Dirigente scolastico resta datore di lavoro e responsabile della sicurezza degli alunni durante le attività scolastiche. Il RSPP resta il consulente tecnico del Dirigente. Il DPO resta il riferimento per la privacy.</p>
+<p class="mb-0"><strong>Il Gruppo affianca, non sostituisce.</strong> Il Dirigente scolastico resta datore di lavoro e responsabile della sicurezza degli alunni durante le attività scolastiche. Il RSPP resta il consulente tecnico del Dirigente. Il DPO resta il riferimento per la privacy.</p>
 </div>
 
 ## Chi siamo in breve

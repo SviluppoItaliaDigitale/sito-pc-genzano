@@ -11,7 +11,7 @@ tts: true
 Nel **Laboratorio dei fenomeni** si cambia un valore e si guarda che cosa succede: la magnitudo di un terremoto, la quantità di asfalto sotto la pioggia, la pendenza di un versante, il vento su un bosco, i gas in un magma. Sono **modelli semplici**, costruiti con formule e regole che usano anche i tecnici, ridotte all'essenziale per farle capire. Servono a ragionare su un fenomeno, non a prevedere un evento reale.
 
 <div class="alert alert-warning" role="note">
-<p class="mb-0"><i class="bi bi-exclamation-triangle me-2" aria-hidden="true"></i><strong>Un modello non è una previsione.</strong> Nessuno di questi strumenti dice che cosa succederà davvero a Genzano o altrove. Per le allerte valgono solo i bollettini ufficiali, che trovi in <a href="/allerte-meteo/">Allerte meteo</a>. In caso di emergenza chiama il <strong>112</strong>.</p>
+<p class="mb-0"><strong>Un modello non è una previsione.</strong> Nessuno di questi strumenti dice che cosa succederà davvero a Genzano o altrove. Per le allerte valgono solo i bollettini ufficiali, che trovi in <a href="/allerte-meteo/">Allerte meteo</a>. In caso di emergenza chiama il <strong>112</strong>.</p>
 </div>
 
 **Come si usa.** Ogni modello ha dei comandi: cursori, scelte e pulsanti, tutti usabili anche da tastiera. Il risultato è scritto a parole sotto i comandi. Senza JavaScript, al posto dei comandi trovi una tabella con alcuni valori già calcolati con le stesse formule. In classe la pagina si può proiettare con **Modalità Aula**; per gli esperimenti con le mani c'è la pagina [Esperimenti e attività](/formazione/esperimenti/).

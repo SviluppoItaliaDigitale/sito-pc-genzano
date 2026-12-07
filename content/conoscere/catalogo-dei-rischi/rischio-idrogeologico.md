@@ -11,7 +11,7 @@ dataUltimaRevisione: "2026-10-24"
 Frane e alluvioni sono i fenomeni che in Italia causano più vittime e più danni tra i rischi naturali. Questa è la pagina **«materia»**: spiega che cosa significa "dissesto idrogeologico", come nascono frane e alluvioni e perché riguardano da vicino i Castelli Romani. Per le **istruzioni pratiche di autoprotezione** vai alla pagina operativa [Rischio idrogeologico: cosa fare](/rischi-prevenzione/rischio-idrogeologico/).
 
 <div class="alert alert-info" role="note">
-<p class="mb-0"><i class="bi bi-info-circle me-2" aria-hidden="true"></i><strong>Una guida divulgativa.</strong> Questa pagina spiega il rischio idrogeologico a scopo informativo, sulla base delle fonti di ISPRA, CNR, DPC e delle Autorità di Bacino. Il Gruppo Comunale Volontari di Protezione Civile di Genzano di Roma <strong>non parla a nome</strong> di questi enti né della Regione Lazio. In emergenza il riferimento resta sempre il <strong>numero unico 112</strong> e i canali ufficiali.</p>
+<p class="mb-0"><strong>Una guida divulgativa.</strong> Questa pagina spiega il rischio idrogeologico a scopo informativo, sulla base delle fonti di ISPRA, CNR, DPC e delle Autorità di Bacino. Il Gruppo Comunale Volontari di Protezione Civile di Genzano di Roma <strong>non parla a nome</strong> di questi enti né della Regione Lazio. In emergenza il riferimento resta sempre il <strong>numero unico 112</strong> e i canali ufficiali.</p>
 </div>
 
 ## Che cosa significa "idrogeologico"

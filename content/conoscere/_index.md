@@ -13,7 +13,7 @@ La protezione civile non è solo il numero da chiamare quando succede qualcosa. 
 È **l'enciclopedia divulgativa del sito**: se il [Glossario](/glossario/) ti dice in una riga *cosa significa* una parola, qui trovi *come funziona* e *perché*. Cerchi un concetto preciso? Vai subito all'**[indice A-Z dei concetti](#indice-a-z-dei-concetti)**.
 
 <div class="alert alert-info" role="note">
-<p class="mb-0"><i class="bi bi-info-circle me-2" aria-hidden="true"></i><strong>Una guida divulgativa.</strong> Queste pagine spiegano come funziona il sistema di protezione civile a scopo informativo ed educativo. Il Gruppo Comunale Volontari di Protezione Civile di Genzano di Roma <strong>non parla a nome</strong> del Dipartimento della Protezione Civile né della Regione Lazio. In caso di emergenza il riferimento resta sempre il <strong>numero unico 112</strong> e i <strong>canali ufficiali</strong> del Dipartimento e della Regione.</p>
+<p class="mb-0"><strong>Una guida divulgativa.</strong> Queste pagine spiegano come funziona il sistema di protezione civile a scopo informativo ed educativo. Il Gruppo Comunale Volontari di Protezione Civile di Genzano di Roma <strong>non parla a nome</strong> del Dipartimento della Protezione Civile né della Regione Lazio. In caso di emergenza il riferimento resta sempre il <strong>numero unico 112</strong> e i <strong>canali ufficiali</strong> del Dipartimento e della Regione.</p>
 </div>
 
 ## A chi serve questa sezione

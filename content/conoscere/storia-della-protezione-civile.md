@@ -11,7 +11,7 @@ dataUltimaRevisione: "2026-05-29"
 La protezione civile italiana, così come la conosciamo, è giovane: è nata da una serie di tragedie che hanno costretto lo Stato a cambiare il proprio modo di rispondere ai disastri. Questa è la pagina **«materia»**: ripercorre quel cammino, dalla logica del solo soccorso urgente al sistema permanente di oggi. Per la storia degli eventi sul nostro territorio vai a [Storia del territorio dei Castelli Romani](/storia/).
 
 <div class="alert alert-info" role="note">
-<p class="mb-0"><i class="bi bi-info-circle me-2" aria-hidden="true"></i><strong>Una guida divulgativa.</strong> Questa pagina racconta la storia della protezione civile a scopo informativo, sulla base delle fonti del Dipartimento della Protezione Civile e della normativa consultabile su Normattiva. Il Gruppo Comunale Volontari di Protezione Civile di Genzano di Roma <strong>non parla a nome</strong> di questi enti.</p>
+<p class="mb-0"><strong>Una guida divulgativa.</strong> Questa pagina racconta la storia della protezione civile a scopo informativo, sulla base delle fonti del Dipartimento della Protezione Civile e della normativa consultabile su Normattiva. Il Gruppo Comunale Volontari di Protezione Civile di Genzano di Roma <strong>non parla a nome</strong> di questi enti.</p>
 </div>
 
 ## Prima del sistema: solo soccorso, dopo il disastro

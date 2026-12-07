@@ -9,7 +9,7 @@ L'**arresto cardiaco improvviso** è una delle emergenze più gravi che si possa
 Chi è sul posto, anche senza formazione, può fare la differenza.
 
 <div class="alert alert-warning" role="alert">
-  <h2 class="h6 alert-heading"><i class="bi bi-exclamation-triangle-fill me-2" aria-hidden="true"></i>Attenzione</h2>
+  <h2 class="h6 alert-heading">Attenzione</h2>
   <p class="mb-0">Questa pagina informa. Non sostituisce un <strong>corso BLSD certificato</strong>, che insegna le manovre in modo pratico e sicuro.</p>
 </div>
 

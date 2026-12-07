@@ -13,13 +13,13 @@ dataUltimaRevisione: "2026-11-29"
 Le sigle della protezione civile possono sembrare difficili. Questo glossario le spiega in modo semplice, con esempi collegati al territorio quando utile.
 
 <div class="alert alert-info" role="note">
-<p class="mb-0"><i class="bi bi-book me-2" aria-hidden="true"></i><strong>Vuoi capire come funziona, non solo cosa significa?</strong> Il glossario dà la definizione breve. Per l'approfondimento vai a <a href="/conoscere/">Conoscere la Protezione Civile</a>, l'enciclopedia divulgativa del sito: il ciclo del rischio, il Servizio Nazionale, i rischi spiegati uno per uno. Diverse voci qui sotto hanno il rimando «Approfondisci».</p>
+<p class="mb-0"><strong>Vuoi capire come funziona, non solo cosa significa?</strong> Il glossario dà la definizione breve. Per l'approfondimento vai a <a href="/conoscere/">Conoscere la Protezione Civile</a>, l'enciclopedia divulgativa del sito: il ciclo del rischio, il Servizio Nazionale, i rischi spiegati uno per uno. Diverse voci qui sotto hanno il rimando «Approfondisci».</p>
 </div>
 
 <div id="glossario-strumenti" class="glossario-strumenti"></div>
 <noscript>
 <div class="alert alert-info" role="note">
-<p class="mb-0"><i class="bi bi-search me-2" aria-hidden="true"></i><strong>Suggerimento:</strong> usa la ricerca del browser: <kbd>Ctrl+F</kbd> su Windows e Linux, <kbd>Cmd+F</kbd> su Mac.</p>
+<p class="mb-0"><strong>Suggerimento:</strong> usa la ricerca del browser: <kbd>Ctrl+F</kbd> su Windows e Linux, <kbd>Cmd+F</kbd> su Mac.</p>
 </div>
 </noscript>
 
@@ -806,7 +806,7 @@ Classificazione del territorio in base alla pericolosità sismica. Serve per app
 ---
 
 <div class="alert alert-warning" role="note">
-<p class="mb-0"><i class="bi bi-bookmark-plus me-2" aria-hidden="true"></i><strong>Manca un termine?</strong> Scrivi a <a href="mailto:segreteria@protezionecivilegenzano.it">segreteria@protezionecivilegenzano.it</a>.</p>
+<p class="mb-0"><strong>Manca un termine?</strong> Scrivi a <a href="mailto:segreteria@protezionecivilegenzano.it">segreteria@protezionecivilegenzano.it</a>.</p>
 </div>
 
 ## Vedi anche

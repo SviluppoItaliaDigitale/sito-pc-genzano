@@ -11,7 +11,7 @@ dataUltimaRevisione: "2026-05-29"
 Accanto ai rischi naturali, la protezione civile si occupa anche di **rischi legati all'attività dell'uomo**. Tra questi, il rischio chimico-industriale: la possibilità che in uno stabilimento che lavora sostanze pericolose avvenga un **incidente rilevante**. Questa è la pagina **«materia»**: spiega che cosa significa, come è nata la normativa europea "Seveso" e come ci si prepara.
 
 <div class="alert alert-info" role="note">
-<p class="mb-0"><i class="bi bi-info-circle me-2" aria-hidden="true"></i><strong>Una guida divulgativa.</strong> Questa pagina spiega il rischio chimico-industriale a scopo informativo, sulla base delle fonti di ISPRA, DPC e Ministero dell'Ambiente. Il Gruppo Comunale Volontari di Protezione Civile di Genzano di Roma <strong>non parla a nome</strong> di questi enti. In emergenza il riferimento resta sempre il <strong>numero unico 112</strong>.</p>
+<p class="mb-0"><strong>Una guida divulgativa.</strong> Questa pagina spiega il rischio chimico-industriale a scopo informativo, sulla base delle fonti di ISPRA, DPC e Ministero dell'Ambiente. Il Gruppo Comunale Volontari di Protezione Civile di Genzano di Roma <strong>non parla a nome</strong> di questi enti. In emergenza il riferimento resta sempre il <strong>numero unico 112</strong>.</p>
 </div>
 
 ## Che cos'è un incidente rilevante

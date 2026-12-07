@@ -11,7 +11,7 @@ dataUltimaRevisione: "2026-07-05"
 Il ciclo delle quattro attività è il modo in cui la legge — e questo stesso sito — racconta la protezione civile. È un modello giusto e prezioso. Ma come tutti i modelli, semplifica. Questa pagina prende sul serio le sue semplificazioni e propone tre estensioni: le fasi appartengono anche alle persone, la memoria è un'attività a pieno titolo, e lo stato di un territorio è una matrice, non una fase sola.
 
 <div class="alert alert-info" role="note">
-<p class="mb-0"><i class="bi bi-info-circle me-2" aria-hidden="true"></i><strong>Una guida divulgativa.</strong> Questa pagina propone una riflessione sul modello delle fasi a scopo informativo ed educativo, sulla base della normativa vigente e della letteratura scientifica citata. Il Gruppo Comunale Volontari di Protezione Civile di Genzano di Roma <strong>non parla a nome</strong> del Dipartimento della Protezione Civile né della Regione Lazio. In emergenza il riferimento resta sempre il <strong>numero unico 112</strong> e i canali ufficiali.</p>
+<p class="mb-0"><strong>Una guida divulgativa.</strong> Questa pagina propone una riflessione sul modello delle fasi a scopo informativo ed educativo, sulla base della normativa vigente e della letteratura scientifica citata. Il Gruppo Comunale Volontari di Protezione Civile di Genzano di Roma <strong>non parla a nome</strong> del Dipartimento della Protezione Civile né della Regione Lazio. In emergenza il riferimento resta sempre il <strong>numero unico 112</strong> e i canali ufficiali.</p>
 </div>
 
 ## Il modello classico: le quattro attività

@@ -76,7 +76,7 @@ Se il tuo animale mostra uno di questi segni, **contatta subito il veterinario**
 6. **Monitora la situazione** per le successive **24-48 ore**: il colpo di calore può avere conseguenze ritardate
 
 <div class="alert alert-warning" role="alert">
-  <h2 class="h6 alert-heading"><i class="bi bi-exclamation-triangle-fill me-2" aria-hidden="true"></i>Mai usare acqua ghiacciata o ghiaccio</h2>
+  <h2 class="h6 alert-heading">Mai usare acqua ghiacciata o ghiaccio</h2>
   <p class="mb-0">L'istinto suggerisce "raffreddare al massimo". È sbagliato. Il raffreddamento troppo rapido provoca vasocostrizione e può aggravare lo shock termico. Usa sempre acqua <strong>fresca, non gelata</strong>.</p>
 </div>
 

@@ -14,7 +14,7 @@ In emergenza non tutte le persone hanno gli stessi bisogni. Alcuni cittadini pos
 Questa pagina raccoglie i kit già disponibili sul sito e aiuta a scegliere rapidamente il materiale più adatto.
 
 <div class="alert alert-warning" role="note">
-<p class="mb-0"><i class="bi bi-exclamation-triangle me-2" aria-hidden="true"></i>Questi materiali sono strumenti pratici di preparazione. Non sostituiscono indicazioni mediche, sanitarie, sociali, scolastiche, assistenziali o le procedure delle autorità competenti.</p>
+<p class="mb-0">Questi materiali sono strumenti pratici di preparazione. Non sostituiscono indicazioni mediche, sanitarie, sociali, scolastiche, assistenziali o le procedure delle autorità competenti.</p>
 </div>
 
 ## Quale kit scegliere

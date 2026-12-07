@@ -21,7 +21,7 @@ sitemap:
 </style>
 
 <div class="alert alert-info" role="note">
-<p class="mb-0"><i class="bi bi-translate me-2" aria-hidden="true"></i>Diese Seite fasst die wesentlichen Informationen zum Zivilschutz auf Deutsch zusammen. Für vollständige Details (auf Italienisch) besuchen Sie die <a href="/">Startseite</a>. Im Notfall wählen Sie <strong>112</strong>.</p>
+<p class="mb-0">Diese Seite fasst die wesentlichen Informationen zum Zivilschutz auf Deutsch zusammen. Für vollständige Details (auf Italienisch) besuchen Sie die <a href="/">Startseite</a>. Im Notfall wählen Sie <strong>112</strong>.</p>
 </div>
 
 ## Willkommen
