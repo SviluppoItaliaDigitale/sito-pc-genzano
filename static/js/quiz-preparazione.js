@@ -159,7 +159,17 @@
   var PRIORITA = ["numeri", "fragili_lista", "bambini_sanno", "piano", "kit", "acqua",
     "aree", "interruttori", "documenti", "italert", "animali_kit", "auto_kit"];
   var passi = {};
-  try { passi = JSON.parse(localStorage.getItem(KEY_PASSI)) || {}; } catch (e) { passi = {}; }
+  // Lo stato salvato può essere corrotto o modificato a mano: si tengono solo
+  // le coppie id noto → data AAAA-MM-GG (in strict mode scrivere su una
+  // stringa o un numero letti dal JSON lancerebbe un errore al primo clic).
+  try {
+    var grezzo = JSON.parse(localStorage.getItem(KEY_PASSI));
+    if (grezzo && typeof grezzo === "object" && !Array.isArray(grezzo)) {
+      Object.keys(grezzo).forEach(function (k) {
+        if (Object.prototype.hasOwnProperty.call(AZIONI, k) && /^\d{4}-\d{2}-\d{2}$/.test(String(grezzo[k]))) passi[k] = grezzo[k];
+      });
+    }
+  } catch (e) { passi = {}; }
   function salvaPassi() { try { localStorage.setItem(KEY_PASSI, JSON.stringify(passi)); } catch (e) {} }
   function dataItaliana(iso) {
     var p = String(iso).split("-");
@@ -197,6 +207,12 @@
   // Aggiorna sul posto il passo, l'indice e il profilo: niente nuovo disegno
   // della pagina, così il fuoco resta sul pulsante e il lettore di schermo
   // annuncia solo la riga di stato (#quiz-stato), non l'intero risultato.
+  // Etichetta fissa: lo stato lo dice aria-pressed (pattern APG del pulsante a levetta).
+  function etichettaPasso(fatto) {
+    return (fatto ? '<span aria-hidden="true">✓ </span>' : "") + "Segna come fatto";
+  }
+  var TESTO_COMPLETO = "Hai completato tutti i passi del tuo programma: tieni il kit aggiornato e rifai il quiz ogni tanto.";
+
   function aggiornaPasso(b, id) {
     var r = analizza(), fatto = !!passi[id], li = b.parentNode;
     li.className = "quiz-passo" + (fatto ? " quiz-passo-fatto" : "");
@@ -208,8 +224,13 @@
     if (fatto) dt.textContent = "Fatto il " + dataItaliana(passi[id]) + ".";
     else if (dt) li.removeChild(dt);
     b.setAttribute("aria-pressed", fatto ? "true" : "false");
-    b.innerHTML = fatto ? 'Fatto <span aria-hidden="true">✓</span><span class="visually-hidden">: premi per togliere il segno</span>'
-                        : "Segna come fatto";
+    b.innerHTML = etichettaPasso(fatto);
+    var fine = app.querySelector(".quiz-completo");
+    if (!r.aperti.length && !fine) {
+      fine = document.createElement("p"); fine.className = "quiz-sez quiz-completo";
+      fine.textContent = TESTO_COMPLETO;
+      app.querySelector(".quiz-programma").insertAdjacentElement("afterend", fine);
+    } else if (r.aperti.length && fine) fine.parentNode.removeChild(fine);
     app.querySelector(".quiz-indice strong").textContent = r.pronti + " su " + r.tot;
     var pr = app.querySelector(".quiz-indice-barra");
     pr.value = r.pronti; pr.textContent = r.pronti + " su " + r.tot;
@@ -251,20 +272,19 @@
       r.aperti.concat(r.fatti).forEach(function (id) {
         var a = AZIONI[id], fatto = !!passi[id];
         h += '<li class="quiz-passo' + (fatto ? " quiz-passo-fatto" : "") + '">' +
-          '<span class="quiz-passo-testo">' + esc(a.t) + "</span> " +
+          '<span class="quiz-passo-testo" id="passo-' + esc(id) + '">' + esc(a.t) + "</span> " +
           '<a href="' + esc(url(a.l)) + '">Vai alla guida</a>' +
           (a.s ? ' · <a href="' + esc(url(a.s.l)) + '">' + esc(a.s.t) + "</a>" : "") +
           (fatto ? '<span class="quiz-passo-data">Fatto il ' + esc(dataItaliana(passi[id])) + ".</span>" : "") +
           '<button type="button" class="quiz-btn quiz-btn-sec quiz-passo-btn no-print" data-passo="' + esc(id) +
-          '" aria-pressed="' + (fatto ? "true" : "false") + '">' +
-          (fatto ? 'Fatto <span aria-hidden="true">✓</span><span class="visually-hidden">: premi per togliere il segno</span>'
-                 : "Segna come fatto") + "</button></li>";
+          '" aria-describedby="passo-' + esc(id) + '" aria-pressed="' + (fatto ? "true" : "false") + '">' +
+          etichettaPasso(fatto) + "</button></li>";
       });
       h += "</ol>";
     }
     if (!r.aperti.length) {
-      h += '<p class="quiz-sez">' + (r.fatti.length
-        ? "Hai completato tutti i passi del tuo programma: tieni il kit aggiornato e rifai il quiz ogni tanto."
+      h += '<p class="quiz-sez' + (r.fatti.length ? " quiz-completo" : "") + '">' + (r.fatti.length
+        ? TESTO_COMPLETO
         : "Hai risposto sì a tutto: complimenti, sei davvero preparato. Tieni il kit aggiornato e rifai il quiz ogni tanto.") + "</p>";
     }
 
