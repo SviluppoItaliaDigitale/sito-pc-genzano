@@ -5,40 +5,166 @@
    "https://www.ansa.it/sito/notizie/cronaca/cronaca_rss.xml",
    "https://www.adnkronos.com/RSS_PrimaPagina.xml"
   ],
-  "generato": "2026-12-07T00:15:47+00:00",
+  "generato": "2026-12-07T08:20:16+00:00",
   "nota": "Titoli e link dai feed RSS pubblici delle agenzie, con attribuzione. Copia locale per lettura same-origin dalla Sala situazioni."
  },
  "count": 30,
  "notizie": [
   {
-   "data": "2026-12-06T22:13:26+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Ucraina, Zelensky: \"Putin ha perso un milione e 700mila uomini in guerra\"",
-   "url": "https://www.adnkronos.com/internazionale/esteri/zelensky-putin-guerra-ucraina-russia_VyXF9lcYwGXMydgccuwZs"
-  },
-  {
-   "data": "2026-12-06T22:07:55+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Atreju, Le Pen lancia il 'Rinascimento' dell'Europa: \"Svolta storica, ritroviamo la nostra grandezza\". E loda Meloni: \"Donna dalla volontà formidabile\"",
-   "url": "https://www.adnkronos.com/politica/marine-le-pen-atreju-circo-massimo-roma-giorgia-meloni-matteo-salvini_7Dof7NE3DQV3ZT0RTeAomF"
-  },
-  {
-   "data": "2026-12-06T21:58:04+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "F-16 americano caduto a Hormuz, colpito per errore da aereo Usa",
-   "url": "https://www.adnkronos.com/internazionale/esteri/f16-americano-stretto-hormuz-incidente-fuoco-amico_6ytUep98yjjeChGT3ySKXH"
-  },
-  {
-   "data": "2026-12-06T21:56:52+00:00",
+   "data": "2026-12-07T08:18:43+00:00",
    "fonte": "ANSA",
-   "titolo": "Le big frenano e la Lazio non cade, vittorie pesanti per Milan e Juve",
-   "url": "https://www.ansa.it/sito/notizie/sport/2026/12/06/le-big-frenano-e-la-lazio-non-cade-vittorie-pesanti-per-milan-e-juve_b777a82e-7dac-4424-be92-1b6ec48342c5.html"
+   "titolo": "Media: 'Il governo Eisenkot si presenterà per la fiducia alla Knesset non prima di giovedì'",
+   "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/07/media-il-governo-eisenkot-si-presentera-per-la-fiducia-alla-knesset-non-prima_e5d53e8d-b7b4-4bef-8fd6-3c1a4044e4d0.html"
   },
   {
-   "data": "2026-12-06T21:18:37+00:00",
+   "data": "2026-12-07T08:03:42+00:00",
    "fonte": "ADNKRONOS",
-   "titolo": "Milan, infortunio per Rabiot: si ferma con il Parma, Napoli a rischio. Come sta e quando torna",
-   "url": "https://www.adnkronos.com/sport/milan-infortunio-rabiot-parma-napoli-rischio-come-sta-quando-torna_5lA0p6jObCWAbY9NcrX0We"
+   "titolo": "In Malesia riprendono le ricerche del volo Mh370 scomparso nel 2014",
+   "url": "https://www.adnkronos.com/internazionale/esteri/malesia-ok-ricerche-volo-mh370-scomparso_4xqCOfesXt0XZYjYWhsXxe"
+  },
+  {
+   "data": "2026-12-07T07:48:32+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Meteo oggi, alta pressione con gelate notturne e nebbia fino alla festa dell'Immacolata poi cambia tutto: le previsioni",
+   "url": "https://www.adnkronos.com/cronaca/meteo-oggi-7-dicembre-previsioni-sole-alta-pressioni_1EmcZwj6TANmE0ZOZBWrNG"
+  },
+  {
+   "data": "2026-12-07T07:36:42+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Roma, litiga con la moglie davanti ai figli piccoli e uccide il suocero che la difende: arrestato 37enne",
+   "url": "https://www.adnkronos.com/cronaca/omicidio-roma-litiga-moglie-uccide-suocero_23dxfr7AQM1IRFgwCU7tTf"
+  },
+  {
+   "data": "2026-12-07T07:29:53+00:00",
+   "fonte": "ANSA",
+   "titolo": "Sfregia un quadro di Guido Reni alla Pinacoteca di Bologna, denunciato",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/06/sfregia-un-quadro-di-guido-reni-alla-pinacoteca-di-bologna-denunciato_b8120331-39b7-456b-972f-b6d6679f4a8d.html"
+  },
+  {
+   "data": "2026-12-07T07:18:57+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Incidente sull'A1 Milano-Napoli, scontro tra camion e cisterna Gpl: chiuso tratto tra Incisa e Valdarno",
+   "url": "https://www.adnkronos.com/cronaca/incidente-a1-incisa-valdarno-situazione-traffico_3mT1nOTHE4ti7KrJ2VYPTq"
+  },
+  {
+   "data": "2026-12-07T07:18:45+00:00",
+   "fonte": "ANSA",
+   "titolo": "E' Floris l'erede di Mentana al Tg de La7 e resta anche a DiMartedì",
+   "url": "https://www.ansa.it/sito/notizie/politica/2026/12/06/giovanni-floris-designato-direttore-del-tg-la7_d958b611-c48d-4911-ba58-03fbc9ae8d51.html"
+  },
+  {
+   "data": "2026-12-07T07:16:05+00:00",
+   "fonte": "ANSA",
+   "titolo": "Media: 'Aereo governativo Usa arriva a Mosca e riparte dopo un'ora'",
+   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/07/media-aereo-governativo-usa-arriva-a-mosca-e-riparte-dopo-unora_e52956c8-6b70-4ced-8f63-54d990f9ffe3.html"
+  },
+  {
+   "data": "2026-12-07T07:15:06+00:00",
+   "fonte": "ANSA",
+   "titolo": "Gli Usa confermano: l'F-16 precipitato a Hormuz è stato colpito da fuoco amico",
+   "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/06/gli-usa-confermano-lf-16-precipitato-a-hormuz-e-stato-colpito-da-fuoco-amico_9201064c-5a15-41a7-8a08-a72c4db4f928.html"
+  },
+  {
+   "data": "2026-12-07T07:08:49+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "El Niño flagella l'Ecuador, piogge e inondazioni: frana uccide 5 fratellini, il più piccolo aveva 5 mesi",
+   "url": "https://www.adnkronos.com/internazionale/esteri/el-nino-ecuador-morti-fratellini-pioggia-inondazioni_1N0gIh4pLNNRBFgu5NGohS"
+  },
+  {
+   "data": "2026-12-07T07:03:10+00:00",
+   "fonte": "ANSA",
+   "titolo": "PRIME PAGINE | Eisenkot forma il nuovo governo in Israele, Netanyahu fuori",
+   "url": "https://www.ansa.it/sito/podcast/ansa_voice_daily/2026/12/07/prime-pagine-eisenkot-forma-il-nuovo-governo-in-israele-netanyahu-fuori_b49b9ff8-58ff-4dc8-8c61-711b383893c8.html"
+  },
+  {
+   "data": "2026-12-07T06:49:03+00:00",
+   "fonte": "ANSA",
+   "titolo": "Mattarella e i diritti dei civili in guerra: 'L'attenzione dell'Italia è altissima'",
+   "url": "https://www.ansa.it/sito/notizie/politica/2026/12/06/mattarella-e-i-diritti-dei-civili-in-guerra-lattenzione-dellitalia-e-altissima_6c438fb4-1b01-4df5-8224-69ec5b9e62da.html"
+  },
+  {
+   "data": "2026-12-07T06:43:15+00:00",
+   "fonte": "ANSA",
+   "titolo": "'Gli Usa indagano su Alice Huang, possibili violazioni da agente straniero'",
+   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/07/gli-usa-indagano-su-alice-huang-possibili-violazioni-da-agente-straniero_2aac3d25-23ba-420a-b0ef-1f36615b6ff3.html"
+  },
+  {
+   "data": "2026-12-07T06:43:01+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Russia-Ucraina, continuano i raid: drone colpisce condominio a Kryvyi Rih, 1 morto e 6 feriti. Zelensky: \"Possibili attacchi ibridi contro Gran Bretagna\"",
+   "url": "https://www.adnkronos.com/internazionale/esteri/russia-ucraina-attacchi-ultime-news-7-dicembre_4E7UbMkYb97ojDRk3fM8f2"
+  },
+  {
+   "data": "2026-12-07T06:37:31+00:00",
+   "fonte": "ANSA",
+   "titolo": "Nelle scimmie impronte di mani e piedi uniche per ogni individuo",
+   "url": "https://www.ansa.it/canale_scienza/notizie/natura/2026/12/07/nelle-scimmie-impronte-di-mani-e-piedi-uniche-per-ogni-individuo_b072a661-cbea-40df-a7af-9263bb23fc72.html"
+  },
+  {
+   "data": "2026-12-07T06:21:00+00:00",
+   "fonte": "ANSA",
+   "titolo": "Malesia, riprendono le ricerche del volo Mh370 scomparso oltre 10 anni fa",
+   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/07/malesia-riprendono-le-ricerche-del-volo-mh370-scomparso-oltre-10-anni-fa_af0aa68f-77d0-4a90-8cd2-770c50e5305f.html"
+  },
+  {
+   "data": "2026-12-07T06:19:25+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Raoul Bova risponde a Rocio Morales: \"Il mio silenzio non è ammissione di colpa, ma una scelta d'amore\"",
+   "url": "https://www.adnkronos.com/spettacoli/raoul-bova-risposta-rocio-morales-belve-matrimonio_1ICFN2Wtb0cOs9HbcfYe1e"
+  },
+  {
+   "data": "2026-12-07T06:05:02+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Adani contro Allegri: \"Il suo calcio è finito, mi dispiace per i tifosi del Napoli\"",
+   "url": "https://www.adnkronos.com/sport/adani-contro-allegri-domenica-sportiva_4er0oRYYKKwDDnziKIAOw0"
+  },
+  {
+   "data": "2026-12-07T06:03:04+00:00",
+   "fonte": "ANSA",
+   "titolo": "Ad Atreju il giorno di Le Pen: 'Con Giorgia contro le follie Ue'",
+   "url": "https://www.ansa.it/sito/notizie/politica/2026/12/07/ad-atreju-il-giorno-di-le-pen-con-giorgia-contro-le-follie-ue_e13ba98a-4678-496d-a465-a6d583ee4432.html"
+  },
+  {
+   "data": "2026-12-07T06:01:24+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "Dia sequestra beni per 2,5 milioni a Onlus sociosanitaria agrigentina",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/07/dia-sequestra-beni-per-25-milioni-a-onlus-sociosanitaria-agrigentina_686b5d3e-ae99-4058-a897-664dc0b57eb7.html"
+  },
+  {
+   "data": "2026-12-07T05:59:07+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Giovanni Floris nuovo direttore del Tg La7: \"Cercherò di fare del mio meglio, incarico impegnativo\"",
+   "url": "https://www.adnkronos.com/spettacoli/giovanni-floris-direttore-tgla7-che-tempo-che-fa_7i4N7IQZKRytarBzgvM1M0"
+  },
+  {
+   "data": "2026-12-07T05:43:21+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Ancora guai per Kyrgios, beve e litiga con un'amica: \"Pat Cash ha spifferato tutto alla stampa e ha inventato\"",
+   "url": "https://www.adnkronos.com/sport/kyrgios-doping-lite-pat-cash_3TijMOoACZGtZB8GE21LBu"
+  },
+  {
+   "data": "2026-12-07T05:37:15+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Prima della Scala, stasera parata di ospiti tra politica, cinema e influencer culturali",
+   "url": "https://www.adnkronos.com/spettacoli/prima-scala-oggi-7-dicembre-ospiti_4caot1mXxvVngmtg1QeHtr"
+  },
+  {
+   "data": "2026-12-07T05:35:15+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Ucraina, semaforo rosso a Putin: \"Russia non avanza, niente concessioni nei negoziati\"",
+   "url": "https://www.adnkronos.com/internazionale/esteri/ucraina-russia-negoziati-putin-territori_4QJwT6sgS1LDGZuhDtri6u"
+  },
+  {
+   "data": "2026-12-06T22:12:42+00:00",
+   "fonte": "ANSA",
+   "titolo": "Pioggia, onde e rumore bianco, la musica wellness conquista lo streaming",
+   "url": "https://www.ansa.it/canale_lifestyle/notizie/beauty_fitness/2026/12/06/pioggia-onde-e-rumore-bianco-la-musica-wellness-conquista-lo-streaming_8bd06d22-aa7a-4bdb-9b1d-be3b69215ce3.html"
+  },
+  {
+   "data": "2026-12-06T20:56:31+00:00",
+   "fonte": "ANSA",
+   "titolo": "Aqua Splash 2027, il colore acquamarina ispira il mondo dei viaggi",
+   "url": "https://www.ansa.it/canale_viaggi/notizie/mare_monti/2026/12/06/aqua-splash-2027-il-colore-acquamarina-ispira-il-mondo-dei-viaggi_9cc96e48-0782-4be0-a600-e6c0db8f5b20.html"
   },
   {
    "data": "2026-12-06T20:53:24+00:00",
@@ -47,34 +173,10 @@
    "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/06/circolare-valditara-alle-scuole-celebrare-natale-con-presepe-ed-albero_c3f8da45-b923-4958-968c-2bdc1f387b12.html"
   },
   {
-   "data": "2026-12-06T20:48:58+00:00",
-   "fonte": "ANSA",
-   "titolo": "Eisenkot annuncia a Herzog un governo di minoranza, Netanyahu resta fuori",
-   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/06/israele-i-6-deputati-ribelli-di-bennett-aderiranno-a-yashar_10122c4d-4d7a-4d6a-87c0-85fa67a8b8e5.html"
-  },
-  {
    "data": "2026-12-06T20:46:41+00:00",
    "fonte": "ANSA CRONACA",
    "titolo": "Pinacoteca Bologna, 'restaureremo in tempi brevi dipinto di Reni danneggiato'",
    "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/06/pinacoteca-bologna-restaureremo-in-tempi-brevi-dipinto-di-reni-danneggiato_7f3dba53-a241-45bb-b201-bd5d6fc2300d.html"
-  },
-  {
-   "data": "2026-12-06T20:31:11+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Ucraina, Tajani: \"Italia continua a sostenere Kiev fino alla pace\"",
-   "url": "https://www.adnkronos.com/internazionale/esteri/ucraina-tajani-italia-sostegno-pace_5OCBpKwGDuYwjJgGEuPOro"
-  },
-  {
-   "data": "2026-12-06T20:21:13+00:00",
-   "fonte": "ANSA",
-   "titolo": "E' Floris l'erede di Mentana al Tg de La7, e resta anche a DiMartedì",
-   "url": "https://www.ansa.it/sito/notizie/politica/2026/12/06/giovanni-floris-designato-direttore-del-tg-la7_d958b611-c48d-4911-ba58-03fbc9ae8d51.html"
-  },
-  {
-   "data": "2026-12-06T20:18:15+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Meghan Markle a sorpresa a cena nella storica trattoria Pommidoro di San Lorenzo",
-   "url": "https://www.adnkronos.com/cronaca/meghan-markle-trattoria-pommidoro-san-lorenzo_40mGfjZExejpDdFJtGRO9A"
   },
   {
    "data": "2026-12-06T20:15:36+00:00",
@@ -87,108 +189,6 @@
    "fonte": "ANSA",
    "titolo": "Vincoli paesaggistici e ruspe, il condono si allarga ancora",
    "url": "https://www.ansa.it/sito/notizie/politica/2026/12/06/bozza-condono-silenzio-assenso-anche-con-vincoli-paesaggistici_282e2161-5ae4-4273-ba35-b6e5e7660f19.html"
-  },
-  {
-   "data": "2026-12-06T20:00:01+00:00",
-   "fonte": "ANSA",
-   "titolo": "Ad Atreju è il giorno di Le Pen, 'con Giorgia contro le follie Ue'",
-   "url": "https://www.ansa.it/sito/notizie/politica/2026/12/06/standing-ovation-per-le-pen-sul-palco-di-atreju-meloni-in-platea_e13ba98a-4678-496d-a465-a6d583ee4432.html"
-  },
-  {
-   "data": "2026-12-06T19:54:20+00:00",
-   "fonte": "ANSA",
-   "titolo": "Garlasco, i pm scavano sul silenzio di Marino. Chi lo ha spinto a tacere?",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/06/garlasco-i-pm-scavano-sul-silenzio-di-marino.-chi-lo-ha-spinto-a-tacere_57ad0dbf-9c39-4f22-b516-6ba64cb7d637.html"
-  },
-  {
-   "data": "2026-12-06T19:24:03+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Nella chat di classe la compagna svestita con l'IA, l'autore confessa",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/06/nella-chat-di-classe-la-compagna-svestita-con-lia-lautore-confessa_4e99af2e-248d-43e4-96cd-5df72eb0fffa.html"
-  },
-  {
-   "data": "2026-12-06T19:21:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Tg La7, Giovanni Floris designato direttore dopo l'addio di Enrico Mentana",
-   "url": "https://www.adnkronos.com/spettacoli/floris-mentana-tg-la7_5eP84eel2cOoD4vJThCihc"
-  },
-  {
-   "data": "2026-12-06T19:15:17+00:00",
-   "fonte": "ANSA",
-   "titolo": "Megan Markle a sorpresa in una trattoria di Roma",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/06/megan-markle-a-sorpresa-in-una-trattoria-di-roma_13e1ef6c-027b-4417-9dea-3b91aef739f2.html"
-  },
-  {
-   "data": "2026-12-06T19:04:17+00:00",
-   "fonte": "ANSA",
-   "titolo": "Schumer non corre nel 2028 e apre la strada a Ocasio-Cortez",
-   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/06/schumer-non-corre-nel-2028-e-apre-la-strada-a-ocasio-cortez_559bcc93-ef04-473e-8fc8-4343ef00e039.html"
-  },
-  {
-   "data": "2026-12-06T18:52:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Serie A, Milan-Parma 1-0: Jashari fa volare Amorim al secondo posto",
-   "url": "https://www.adnkronos.com/sport/diretta-milan-parma-oggi-serie-a-risultato-live_7pGtpH6JurakYaxG7XU88i"
-  },
-  {
-   "data": "2026-12-06T18:37:51+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "L'avvocato Taormina e il 'nemico' Garofano, 'Tanti scontri'",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/06/lavvocato-taormina-e-il-nemico-garofano-tanti-scontri_4b46d75f-9a58-40f5-a8f0-5ed67394b005.html"
-  },
-  {
-   "data": "2026-12-06T18:36:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Le scuole elementari britanniche sfidano Powell obbligando le bambine musulmane a indossare l'hijab",
-   "url": "https://www.adnkronos.com/internazionale/esteri/scuole-elementari-britanniche-powell-obbligo-hijab_VzSmoKNIsHaXGsk1lIpIx"
-  },
-  {
-   "data": "2026-12-06T18:31:15+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Trovato cadavere nella sua officina, ferite da taglio al corpo",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/06/trovato-cadavere-nella-sua-officina-ferite-da-taglio-al-corpo-_76d7739e-b130-4029-8fda-54ef2b3954c5.html"
-  },
-  {
-   "data": "2026-12-06T18:30:05+00:00",
-   "fonte": "ANSA",
-   "titolo": "La Premier League pubblica gli atti contro il Manchester City, Mancini citato 325 volte",
-   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/06/la-premier-pubblica-gli-atti-contro-il-man-city-mancini-citato-325_27b69990-4421-4d38-835e-96da73e6f1c9.html"
-  },
-  {
-   "data": "2026-12-06T18:17:15+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Spalletti 'piange' i suoi alpaca divorati dai lupi: \"Ero loro amico\"",
-   "url": "https://www.adnkronos.com/sport/spalletti-alpaca-divorati-lupi-amico_1v8wRrPBfIatzP4G0FMXIe"
-  },
-  {
-   "data": "2026-12-06T18:05:27+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Al via 'Roma Città Aperta', Andrea Delogu inaugura il festival degli scacchi",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/06/al-via-roma-citta-aperta-andrea-delogu-inaugura-il-festival-degli-scacchi_01c9de12-8c2b-41c2-9b38-3cb1f2dfc69e.html"
-  },
-  {
-   "data": "2026-12-06T18:04:01+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Polemica a Foggia sul 'presepe palestinese', parroco 'non è scelta politica'",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/06/polemica-a-foggia-sul-presepe-palestinese-parroco-non-e-scelta-politica_92c49e3a-b1be-4673-937a-2d132e9d2240.html"
-  },
-  {
-   "data": "2026-12-06T17:58:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Rivincita con la Bosnia, l'Albania e non solo: tutte le avversarie dell'Italia nel girone verso Euro2028",
-   "url": "https://www.adnkronos.com/sport/italia-avversarie-qualificazione-euro2028-girone-bosnia-albania_2lJw4CJNYIVc5FcfgjJrOy"
-  },
-  {
-   "data": "2026-12-06T17:57:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Atreju, 'svelata' nuova casella calendario avvento campo largo: Landini ministro del Lavoro",
-   "url": "https://www.adnkronos.com/politica/atreju-casella-calendario-avvento-campo-largo-maurizio-landini_2BGjxmlVD8eIq6gdV8tYuh"
-  },
-  {
-   "data": "2026-12-06T17:53:22+00:00",
-   "fonte": "ANSA",
-   "titolo": "'Accoltellata da mio figlio', chiama il 112 prima di morire",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/06/accoltellata-da-mio-figlio-chiama-il-112-prima-di-morire_721316df-564a-4e07-b563-7eea46995a95.html"
   }
  ]
 }
