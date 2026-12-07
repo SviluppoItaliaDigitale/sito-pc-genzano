@@ -1,8 +1,8 @@
 ultimo_audit: '2026-12-07'
 totale: 154
 riepilogo:
-  ACCESSIBILE: 95
-  PARZIALE: 3
+  ACCESSIBILE: 96
+  PARZIALE: 2
   NON_ACCESSIBILE: 0
   TERZO: 56
   ERRORE: 0
@@ -797,10 +797,10 @@ documenti:
   verdict: ACCESSIBILE
 - path: /manuali/manuale-protezione-civile.pdf
   file: manuale-protezione-civile.pdf
-  size_kb: 705.4
-  sha256: 81af3c19038e45031e866ebc24bc2d1cbfa02070da7612f28e82aa43eca64ef1
+  size_kb: 906.2
+  sha256: 9f384b48d29dcf3372f59161fefab0efd5349636a1ee7e02cc5677b15ba9f7fa
   searchable: true
-  tagged: false
+  tagged: true
   language: it
   title: Fondamenti, ordinamento e gestione delle emergenze. Con il commentario, articolo
     per articolo, del Codice della protezione civile. — Manuale di Protezione Civile
@@ -809,7 +809,7 @@ documenti:
   text_chars_sample: 3572
   origine: GRUPPO
   origine_descrizione: Manuale di Protezione Civile del Gruppo (scripts/genera-manuale-pdf.py)
-  verdict: PARZIALE
+  verdict: ACCESSIBILE
 - path: /manuali/moduli/domanda-ammissione-volontari.pdf
   file: domanda-ammissione-volontari.pdf
   size_kb: 298.0
