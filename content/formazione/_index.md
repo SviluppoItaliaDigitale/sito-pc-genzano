@@ -22,6 +22,8 @@ Scegli il percorso più adatto al tuo bisogno.
 <div class="col-md-6 col-lg-4"><div class="card h-100 shadow-sm"><div class="card-body"><h2 class="h5">Cerco corsi e manuali</h2><p>Consulta aree tematiche su primo soccorso, rischio incendio, radiocomunicazioni, manuale da campo e psicologia dell'emergenza.</p><a href="#aree-tematiche" class="btn btn-primary">Vai alle aree tematiche</a></div></div></div>
 </div>
 
+Per prepararti con calma, a casa, c'è l'[Accademia della prevenzione](/formazione/accademia/): corsi brevi su famiglia, rischi del territorio e sistema di protezione civile, un simulatore di scenari, una verifica finale e l'attestato da stampare.
+
 ## Formazione per i volontari
 
 Ogni nuovo volontario segue un corso base prima dell'impiego operativo. Il percorso introduce:

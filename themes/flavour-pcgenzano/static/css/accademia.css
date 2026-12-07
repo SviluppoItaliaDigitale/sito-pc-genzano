@@ -1,0 +1,78 @@
+/* Accademia della prevenzione (shortcode accademia, js/accademia.js).
+   Colori del sito: blu #003366; verde #15803d, ambra #b45309 e rosso #b91c1c
+   solo con una parola accanto (mai il colore da solo). */
+.acc .acc-btn{min-height:44px}
+.acc-corsi{list-style:none;padding:0;margin:0 0 1.5rem;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1rem}
+.acc-corso{border:1px solid #c5d0de;border-left:4px solid #003366;border-radius:6px;padding:1rem 1.1rem;background:#fff;display:flex;flex-direction:column}
+.acc-corso-superato{border-left-color:#15803d}
+.acc-corso-titolo{margin:0 0 .5rem;font-size:1.2rem;color:#003366}
+.acc-corso-titolo .bi{margin-right:.35rem}
+.acc-corso-breve{margin:0 0 .5rem}
+.acc-corso-dati{font-size:.92rem;color:#33435a;margin:0 0 .5rem}
+.acc-stato{font-size:.92rem;font-weight:600;color:#14223a;margin:auto 0 0;padding-top:.5rem;border-top:1px dashed #c5d0de}
+.acc-stato-corso{margin:0 0 1rem;padding:.6rem .8rem;border:1px solid #15803d;border-radius:6px;background:#f0f9f3;border-top-style:solid}
+.acc-riepilogo{border:1px solid #c5d0de;border-radius:6px;padding:1rem 1.1rem;background:#f4f7fb;margin-bottom:1.5rem}
+.acc-attestato-form{border:2px solid #15803d;border-radius:6px;padding:1rem;margin:1rem 0;background:#fff}
+.acc-attestato-form label{font-weight:600;display:block;margin-bottom:.3rem}
+.acc-attestato-form input{max-width:24rem;margin-bottom:.6rem}
+.acc-nota{font-size:.9rem;color:#33435a}
+.acc-lezione{margin-bottom:2rem}
+.acc-obiettivo{background:#e7f0fa;border-left:4px solid #003366;padding:.5rem .8rem;border-radius:0 6px 6px 0}
+.acc-fonte{font-size:.95rem}
+.acc-verifica{border-top:3px solid #003366;padding-top:1rem;margin-top:2rem}
+.acc-domande{padding-left:1.4rem}
+.acc-domanda{margin-bottom:1.5rem;padding:.8rem 1rem;border:1px solid #c5d0de;border-radius:6px;background:#fff}
+.acc-domanda fieldset{border:0;margin:0;padding:0;min-width:0}
+.acc-domanda legend{font-size:1.05rem;font-weight:600;float:none;width:auto;margin-bottom:.5rem;line-height:1.45}
+.acc-opzione{display:flex;align-items:flex-start;gap:.6rem;padding:.45rem .5rem;margin:0 0 .35rem;border-radius:6px;min-height:44px}
+.acc-opzione .form-check-input{float:none;margin:.2rem 0 0;flex:0 0 auto;width:1.25rem;height:1.25rem}
+.acc-opzione:hover{background:#f4f7fb}
+.acc-opzione .form-check-label{cursor:pointer}
+.acc-esito:empty{display:none}
+.acc-esito{margin-top:.6rem;padding:.6rem .8rem;border-radius:6px;background:#f4f7fb;border-left:4px solid #003366}
+.acc-esito p{margin:.25rem 0}
+.acc-ok .acc-esito{border-left-color:#15803d;background:#f0f9f3}
+.acc-meh .acc-esito{border-left-color:#b45309;background:#fff7ed}
+.acc-no .acc-esito{border-left-color:#b91c1c;background:#fef2f2}
+.acc-giudizio{font-weight:700}
+.acc-avviso{font-weight:600}
+.acc-ripasso{margin-top:.8rem;padding:.7rem .9rem;border:2px dashed #003366;border-radius:6px;background:#fffbe6}
+.acc-ripasso ul{margin-bottom:0}
+.acc-risultato:empty{display:none}
+.acc-risultato{margin:1rem 0;padding:.9rem 1rem;border-radius:6px;border:2px solid #003366;outline-offset:3px}
+.acc-risultato-ok{border-color:#15803d;background:#f0f9f3}
+.acc-risultato-no{border-color:#b45309;background:#fff7ed}
+.acc-risultato-titolo{font-size:1.15rem;font-weight:700;margin-bottom:.3rem}
+.acc-risultato p:last-child{margin-bottom:0}
+.acc-ritorno{margin-top:2rem}
+.acc-attestato{display:none}
+
+/* Contrasti del pannello accessibilità: le superfici chiare seguono la modalità */
+html.a11y-contrast-invert .acc-corso,html.a11y-contrast-invert .acc-domanda,html.a11y-contrast-invert .acc-esito,html.a11y-contrast-invert .acc-riepilogo,html.a11y-contrast-invert .acc-ripasso,html.a11y-contrast-invert .acc-risultato,html.a11y-contrast-invert .acc-obiettivo,html.a11y-contrast-invert .acc-attestato-form,html.a11y-contrast-invert .acc-stato-corso,
+html.a11y-contrast-yellow-black .acc-corso,html.a11y-contrast-yellow-black .acc-domanda,html.a11y-contrast-yellow-black .acc-esito,html.a11y-contrast-yellow-black .acc-riepilogo,html.a11y-contrast-yellow-black .acc-ripasso,html.a11y-contrast-yellow-black .acc-risultato,html.a11y-contrast-yellow-black .acc-obiettivo,html.a11y-contrast-yellow-black .acc-attestato-form,html.a11y-contrast-yellow-black .acc-stato-corso{background:transparent}
+html.a11y-contrast-invert .acc-corso-dati,html.a11y-contrast-invert .acc-stato,html.a11y-contrast-invert .acc-nota,html.a11y-contrast-invert .acc-corso-titolo,
+html.a11y-contrast-yellow-black .acc-corso-dati,html.a11y-contrast-yellow-black .acc-stato,html.a11y-contrast-yellow-black .acc-nota,html.a11y-contrast-yellow-black .acc-corso-titolo{color:inherit}
+
+@media print{
+  .acc-segna-riga,.acc-controlla-riga,.acc-azioni,.acc-attestato-form,.acc-riepilogo #acc-azzera,.acc-ritorno{display:none!important}
+  .acc-domanda,.acc-corso{break-inside:avoid}
+  @page attestato{size:A4;margin:8mm}
+  /* L'attestato viene spostato da accademia.js come figlio diretto di body: in stampa resta solo lui. */
+  html.stampa-attestato-accademia body>*:not(.acc-attestato){display:none!important}
+  html.stampa-attestato-accademia body{padding:0!important;margin:0!important}
+  html.stampa-attestato-accademia{background:#fff}
+  html.stampa-attestato-accademia .acc-attestato{page:attestato;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;position:relative;height:279mm;margin:0;padding:16mm 16mm 10mm;background:#fff;color:#14223a;font-family:"Titillium Web",Arial,sans-serif;font-size:13pt;border:3px solid #003366;box-sizing:border-box;overflow:hidden;break-inside:avoid}
+  .acc-attestato img{display:block;margin:0;max-width:none;border-radius:0;box-shadow:none}
+  .acc-attestato p{margin:.25rem 0}
+  .acc-attestato .acc-att-logo{width:30mm;height:auto;margin-bottom:3mm}
+  .acc-att-ente{font-weight:700;color:#003366;font-size:14pt}
+  .acc-att-titolo{font-size:34pt;font-weight:700;color:#003366;margin:6mm 0 4mm!important}
+  .acc-att-nome{font-size:24pt;font-weight:700;border-bottom:1px solid #14223a;min-width:60%;padding-bottom:2mm;margin:3mm 0 5mm!important}
+  .acc-att-data{margin-top:8mm!important}
+  .acc-attestato .acc-att-affiliazioni{width:100%;max-width:170mm;height:auto;margin-top:auto}
+  .acc-att-micro{position:absolute;font-size:4.5pt;line-height:1;color:#7d8da3;white-space:nowrap;overflow:hidden;letter-spacing:.05em}
+  .acc-att-micro-t{top:1.5mm;left:4mm;right:4mm}
+  .acc-att-micro-b{bottom:1.5mm;left:4mm;right:4mm}
+  .acc-att-micro-l{left:1.5mm;top:4mm;width:271mm;transform-origin:0 0;transform:rotate(90deg) translateY(-100%)}
+  .acc-att-micro-r{right:1.5mm;top:4mm;width:271mm;transform-origin:100% 0;transform:rotate(-90deg) translateY(-100%)}
+}

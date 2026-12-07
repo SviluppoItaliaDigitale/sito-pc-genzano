@@ -128,6 +128,12 @@ enableGitInfo = true
   weight = 3
 
 [[menus.main]]
+  name = "Accademia della prevenzione"
+  url = "/formazione/accademia/"
+  parent = "per-il-cittadino"
+  weight = 5
+
+[[menus.main]]
   name = "Rischi e Prevenzione"
   url = "/rischi-prevenzione/"
   parent = "per-il-cittadino"

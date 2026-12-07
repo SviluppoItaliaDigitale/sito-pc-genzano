@@ -1,0 +1,654 @@
+# Accademia della prevenzione: corsi brevi per i cittadini, con lezioni,
+# verifica finale e attestato da stampare (/formazione/accademia/).
+#
+# Ogni lezione e ogni domanda viene SOLO dalle pagine del sito indicate in
+# «fonte» (pagina + ancora): se una pagina cambia, si aggiorna anche qui.
+# Lo controllano scripts/check-ancore.py (le ancore esistono) e
+# scripts/cerca-incongruenze.py (gli stessi dati scritti altrove).
+#
+# Un testo può richiamare un valore di data/valori.yaml scrivendo
+# {valore:chiave}: lo shortcode accademia lo sostituisce alla build.
+#
+# Domande della verifica: «opzioni» è un elenco di frasi e «giusta» la
+# posizione della risposta giusta (si conta da 0); vale 3 punti, le altre 0.
+# Situazioni del simulatore: ogni opzione ha i suoi punti (3 la scelta
+# migliore, 1 quella accettabile ma non ideale, 0 quella sbagliata) e la sua
+# spiegazione. In ogni partita si pescano a caso «mostra» domande dal gruppo,
+# che ne contiene almeno il doppio (regola 03, giochi: pool randomizzato).
+#
+# Nasce il 07/12/2026 (progetti I07 e I03 dell'audit strategico).
+
+aggiornato: "2026-12-07"
+
+corsi:
+
+  - id: famiglia
+    titolo: "La famiglia preparata"
+    breve: "Kit di emergenza, piano familiare, come si chiama il 112 e che cosa dicono i colori dell'allerta."
+    durata: "20 minuti"
+    icona: "bi-house-heart"
+    mostra: 5
+    soglia: 80
+    ripasso:
+      - "Il kit «vai» è uno zaino leggero: tendenzialmente non oltre il 15-20% del peso di chi lo porta."
+      - "Per il kit casa conta circa 4 litri d'acqua per persona al giorno: per una persona, 12 litri in 72 ore."
+      - "Il piano familiare dice dove vi ritrovate, chi chiamate fuori zona, cosa portate e chi ha bisogno di aiuto."
+      - "Al 112 di' dove sei, cosa è successo e se ci sono feriti; non chiudere finché l'operatore non te lo dice."
+    lezioni:
+      - id: kit
+        titolo: "I tre kit di emergenza"
+        obiettivo: "Sapere che cosa mettere nello zaino da prendere al volo, nella scorta di casa e nell'auto."
+        punti:
+          - "Il kit «vai» è lo zaino per uscire di casa in pochi minuti: documenti o copie, tessere sanitarie, farmaci, telefono e power bank, torcia, fischietto, un po' d'acqua e cibo, contanti in piccolo taglio."
+          - "Lo zaino deve essere leggero: tendenzialmente non oltre il 15-20% del peso di chi lo porta. Se non riesci a portarlo per mezz'ora a piedi, è troppo pesante."
+          - "Il kit casa serve quando resti in casa ma acqua, corrente, gas, telefono o negozi non funzionano: acqua, cibo che non va cotto, apriscatole manuale, radio a pile o a manovella, torce, kit di primo soccorso, farmaci e ricette."
+          - "Come riferimento Ready.gov indica circa 3,8 litri d'acqua per persona al giorno: per una persona circa 12 litri in 72 ore, per quattro persone circa 48. Ne serve di più con caldo intenso, bambini piccoli, malattie, gravidanza e animali."
+          - "Il kit auto contiene acqua, snack, torcia, coperta termica, giubbotto ad alta visibilità, piccolo kit di primo soccorso e i numeri utili."
+          - "Controlla i kit almeno due volte l'anno: un promemoria comodo sono i cambi dell'ora legale e solare, l'ultima domenica di marzo e di ottobre."
+        fonte: { pagina: "/rischi-prevenzione/kit-emergenza/", ancora: "kit-vai", etichetta: "Kit di emergenza" }
+      - id: piano
+        titolo: "Il piano familiare"
+        obiettivo: "Decidere prima, con la famiglia, dove ritrovarsi, chi chiamare e chi ha bisogno di aiuto."
+        punti:
+          - "In un'emergenza potresti non essere con i tuoi familiari: se avete già deciso che cosa fare, agite più in fretta e in sicurezza."
+          - "Il piano risponde a cinque domande: dove ci troviamo, chi chiamiamo (un contatto fuori città o fuori zona), cosa portiamo, chi ha bisogno di aiuto, cosa facciamo prima di uscire."
+          - "Gas, acqua e quadro elettrico si chiudono prima di uscire solo se si può fare in sicurezza."
+          - "Conserva il piano in un luogo accessibile ai familiari ma protetto, e cerca le aree di attesa vicine a casa, scuola e lavoro."
+          - "Aggiornalo almeno una volta l'anno e quando cambiano casa, lavoro, numeri di telefono, terapie o persone in famiglia."
+        fonte: { pagina: "/piano-familiare/", ancora: "perche-serve-piano-familiare", etichetta: "Piano familiare" }
+      - id: chiamare
+        titolo: "Come si chiama il 112"
+        obiettivo: "Dare all'operatore del 112 le informazioni che servono, in poco tempo."
+        punti:
+          - "Nel Lazio il 112 è il numero per ogni emergenza: la Centrale smista la chiamata a soccorso sanitario, vigili del fuoco e forze dell'ordine."
+          - "Prima di chiamare tieni pronti: dove ti trovi, che cosa è successo, se ci sono feriti, se ci sono rischi in più (fumo, gas, cavi elettrici, acqua alta)."
+          - "Parla con calma e non chiudere la chiamata finché l'operatore non te lo dice."
+          - "Il Gruppo Comunale di Protezione Civile non si attiva su chiamata dei cittadini: lo attivano le autorità, quando serve."
+        fonte: { pagina: "/numeri-utili/", ancora: "prima-di-chiamare", etichetta: "Numeri utili" }
+      - id: colori
+        titolo: "I colori dell'allerta"
+        obiettivo: "Capire che cosa significa ogni colore dell'allerta e che cosa fare."
+        punti:
+          - "Il colore indica gli effetti possibili al suolo (allagamenti, frane, piene), non solo quanta pioggia è prevista."
+          - "Verde: nessuna allerta. Non vuol dire rischio zero: la preparazione si fa prima."
+          - "Gialla, criticità ordinaria: segui i bollettini, evita le zone che si allagano, non fermarti lungo fossi, corsi d'acqua e sottopassaggi."
+          - "Arancione, criticità moderata: limita gli spostamenti non necessari, tieni pronto il kit, metti in sicurezza balconi e cantine solo senza pericolo."
+          - "Rossa, criticità elevata: non uscire se non è necessario, allontanati da piani interrati e seminterrati, non attraversare strade allagate."
+          - "Genzano è nella Zona di allerta F, Bacini Costieri Sud: il bollettino regionale esce ogni giorno, di norma entro le 14."
+        fonte: { pagina: "/allerte-meteo/", ancora: "che-cosa-fare-colore-per-colore", etichetta: "Allerte meteo" }
+    domande:
+      - testo: "Quanta acqua serve, come riferimento, a una persona per restare in casa 72 ore senza acqua dal rubinetto?"
+        opzioni:
+          - "Circa 4 litri in tutto."
+          - "Circa 12 litri."
+          - "Circa 40 litri."
+        giusta: 1
+        spiegazione: "Il riferimento di Ready.gov è circa 3,8 litri per persona al giorno, per bere e per l'igiene minima: in 72 ore fanno circa 12 litri. Con caldo, bambini piccoli, malattie o animali ne serve di più."
+        fonte: { pagina: "/rischi-prevenzione/kit-emergenza/", ancora: "kit-casa", etichetta: "Kit casa 72 ore" }
+      - testo: "Quanto può pesare lo zaino da prendere al volo (kit «vai»)?"
+        opzioni:
+          - "Non conta il peso: conta metterci tutto."
+          - "Fino alla metà del peso di chi lo porta."
+          - "Tendenzialmente non oltre il 15-20% del peso di chi lo porta."
+        giusta: 2
+        spiegazione: "Lo zaino deve essere leggero: se non riesci a portarlo per mezz'ora a piedi, è troppo pesante e va alleggerito."
+        fonte: { pagina: "/rischi-prevenzione/kit-emergenza/", ancora: "kit-vai", etichetta: "Kit evacuazione rapida" }
+      - testo: "Manca la corrente da ore. Che cosa, nel kit casa, ti permette di ricevere le notizie?"
+        opzioni:
+          - "Una radio a pile o a manovella."
+          - "Il televisore."
+          - "Il telefono fisso collegato alla presa elettrica."
+        giusta: 0
+        spiegazione: "La radio a pile o a manovella funziona anche senza corrente: per questo è nell'elenco del kit casa, insieme a torce, pile di ricambio e power bank."
+        fonte: { pagina: "/rischi-prevenzione/kit-emergenza/", ancora: "kit-casa", etichetta: "Kit casa 72 ore" }
+      - testo: "Ogni quanto conviene controllare il kit di emergenza?"
+        opzioni:
+          - "Solo quando arriva un'allerta."
+          - "Almeno due volte l'anno, per esempio ai cambi dell'ora."
+          - "Ogni cinque anni."
+        giusta: 1
+        spiegazione: "Acqua, cibo, farmaci, pile e taglie dei vestiti cambiano o scadono. I cambi dell'ora legale e solare, l'ultima domenica di marzo e di ottobre, sono due promemoria fissi a sei mesi di distanza."
+        fonte: { pagina: "/rischi-prevenzione/kit-emergenza/", ancora: "controllo-periodico", etichetta: "Controllo periodico del kit" }
+      - testo: "Nel kit metti le copie dei documenti e il piano delle terapie. Che cosa conviene fare?"
+        opzioni:
+          - "Fotografarli e mandarli nel gruppo di famiglia, così li hanno tutti."
+          - "Pubblicarli sul profilo social, così si trovano sempre."
+          - "Tenerli al sicuro, senza pubblicarli né mandarli in chat se non serve."
+        giusta: 2
+        spiegazione: "Sono dati personali e, in parte, sanitari: non vanno lasciati in luoghi pubblici, mandati in chat senza bisogno o pubblicati sui social. Si aggiornano e si distruggono in modo sicuro quando non servono più."
+        fonte: { pagina: "/rischi-prevenzione/kit-emergenza/", ancora: "documenti-e-privacy", etichetta: "Documenti e privacy" }
+      - testo: "Nel piano familiare, quale contatto conviene indicare come riferimento comune?"
+        opzioni:
+          - "Una persona che abita fuori città o fuori zona."
+          - "Il vicino di casa."
+          - "Il numero del Gruppo Comunale di Protezione Civile."
+        giusta: 0
+        spiegazione: "Chi vive fuori zona difficilmente è coinvolto nello stesso evento: tutti i familiari possono chiamarlo per dire dove sono. Il Gruppo Comunale non si attiva su chiamata dei cittadini."
+        fonte: { pagina: "/piano-familiare/", ancora: "perche-serve-piano-familiare", etichetta: "Piano familiare" }
+      - testo: "Prima di uscire di casa in emergenza, gas, acqua e quadro elettrico si chiudono:"
+        opzioni:
+          - "Sempre, anche se ci vuole tempo e c'è pericolo."
+          - "Solo se si può fare in sicurezza."
+          - "Mai: ci pensano i soccorritori."
+        giusta: 1
+        spiegazione: "Il piano familiare lo prevede, ma solo se si può fare in sicurezza: la priorità resta mettersi al riparo o uscire."
+        fonte: { pagina: "/piano-familiare/", ancora: "perche-serve-piano-familiare", etichetta: "Piano familiare" }
+      - testo: "Quando va aggiornato il piano familiare?"
+        opzioni:
+          - "Almeno una volta l'anno e quando cambiano casa, lavoro, numeri di telefono, terapie o persone in famiglia."
+          - "Solo se si cambia città."
+          - "Non serve aggiornarlo: basta averlo scritto una volta."
+        giusta: 0
+        spiegazione: "Un piano con un numero vecchio o una terapia cambiata non serve nel momento del bisogno. Si aggiorna anche dopo una prova di evacuazione o quando si scopre un problema pratico."
+        fonte: { pagina: "/piano-familiare/", ancora: "quando-aggiornare", etichetta: "Quando aggiornare il piano" }
+      - testo: "Hai chiamato il 112 e hai spiegato che cosa è successo. Quando chiudi la chiamata?"
+        opzioni:
+          - "Subito, per lasciare libera la linea."
+          - "Quando l'operatore te lo dice."
+          - "Appena senti la sirena."
+        giusta: 1
+        spiegazione: "L'operatore può avere bisogno di altre informazioni o darti indicazioni su che cosa fare in attesa dei soccorsi: parla con calma e chiudi solo quando te lo dice."
+        fonte: { pagina: "/numeri-utili/", ancora: "prima-di-chiamare", etichetta: "Prima di chiamare" }
+      - testo: "Che cosa significa allerta gialla?"
+        opzioni:
+          - "Che non c'è nessun rischio."
+          - "Criticità ordinaria: sono possibili fenomeni localizzati, anche intensi."
+          - "Che l'evento è già in corso e ha fatto danni gravi."
+        giusta: 1
+        spiegazione: "Con la gialla si seguono i bollettini, si evitano le zone che si allagano e non ci si ferma lungo fossi, corsi d'acqua e sottopassaggi. Anche piogge moderate possono allagare una strada."
+        fonte: { pagina: "/allerte-meteo/", ancora: "che-cosa-fare-colore-per-colore", etichetta: "Che cosa fare, colore per colore" }
+      - testo: "Con l'allerta rossa, che cosa è giusto fare?"
+        opzioni:
+          - "Scendere in cantina a mettere al sicuro le cose di valore."
+          - "Allontanarsi da piani interrati e seminterrati e non attraversare strade allagate."
+          - "Uscire a controllare il livello del fosso vicino a casa."
+        giusta: 1
+        spiegazione: "Con la criticità elevata i fenomeni possono causare danni gravi: si esce solo se è strettamente necessario, si sta lontani dai locali sotto terra e si seguono solo le indicazioni delle autorità."
+        fonte: { pagina: "/allerte-meteo/", ancora: "che-cosa-fare-colore-per-colore", etichetta: "Che cosa fare, colore per colore" }
+      - testo: "Da che cosa dipende il colore dell'allerta?"
+        opzioni:
+          - "Dagli effetti attesi al suolo, come allagamenti, frane o piene."
+          - "Solo dalla quantità di pioggia prevista."
+          - "Dalla temperatura del giorno."
+        giusta: 0
+        spiegazione: "La previsione meteo dice che tempo farà; l'allerta dice quali effetti può avere sul territorio. Lo stabilisce il Centro Funzionale Regionale per ogni zona di allerta."
+        fonte: { pagina: "/allerte-meteo/", ancora: "previsione-meteo-e-allerta-non-sono-la-stessa-cosa", etichetta: "Previsione meteo e allerta" }
+      - testo: "C'è un'emergenza davanti a casa tua. Chi chiami?"
+        opzioni:
+          - "Il Gruppo Comunale di Protezione Civile."
+          - "Il 112."
+          - "Il Comune."
+        giusta: 1
+        spiegazione: "Il 112 è il numero per ogni emergenza. Il Gruppo Comunale non può essere attivato direttamente dai cittadini: sono le autorità ad attivarlo, quando serve."
+        fonte: { pagina: "/numeri-utili/", ancora: "in-caso-di-emergenza", etichetta: "In caso di emergenza" }
+
+  - id: rischi
+    titolo: "I rischi del nostro territorio"
+    breve: "Terremoto, alluvioni e frane, incendi boschivi e caldo: che cosa fare prima, durante e dopo."
+    durata: "25 minuti"
+    icona: "bi-geo-alt"
+    mostra: 5
+    soglia: 80
+    ripasso:
+      - "Terremoto: durante la scossa non correre fuori; cerca riparo e proteggi testa e collo. Dopo esci con le scarpe."
+      - "Alluvione: sali ai piani alti, non scendere mai in cantina o in garage, non attraversare strade allagate."
+      - "Incendio: chiama il 112 con Comune, località, un riferimento visibile e la direzione del fumo. Non avvicinarti."
+      - "Caldo: bevi anche senza sete e non uscire nelle ore più calde ({valore:caldo_ore})."
+    lezioni:
+      - id: terremoto
+        titolo: "Il terremoto"
+        obiettivo: "Preparare la casa e sapere dove ripararsi durante la scossa."
+        punti:
+          - "I terremoti non sono prevedibili: non esistono segnali premonitori affidabili. Per questo bisogna essere sempre preparati."
+          - "Prima: fissa alle pareti mobili alti e librerie, allontana gli oggetti pesanti da letti e divani, individua i punti sicuri della casa e le aree di attesa."
+          - "Durante, al chiuso: cerca riparo nel vano di una porta in un muro portante, vicino a una parete portante o sotto una trave, oppure sotto un tavolo robusto o un letto. Proteggi la testa. Non precipitarti fuori, non usare scale e ascensore."
+          - "All'aperto: allontanati da edifici, alberi, lampioni e linee elettriche. In auto: accosta lontano da ponti ed edifici e non scendere durante la scossa."
+          - "Se hai difficoltà di movimento: in carrozzina blocca le ruote, piegati in avanti e copri testa e collo; a letto resta lì, a pancia in giù, con il cuscino su testa e collo."
+          - "Dopo: esci con prudenza indossando le scarpe, raggiungi l'area di attesa e non rientrare finché le autorità non lo consentono. Usa il telefono solo per vere emergenze."
+        fonte: { pagina: "/rischi-prevenzione/rischio-sismico/", ancora: "cosa-fare-durante", etichetta: "Rischio sismico" }
+      - id: acqua
+        titolo: "Alluvioni, allagamenti e frane"
+        obiettivo: "Riconoscere i segnali e non esporsi all'acqua."
+        punti:
+          - "Segnali: piogge intense per ore, fossi che salgono in fretta, acqua che esce da tombini e caditoie, terreno che si crepa sui pendii, alberi che si inclinano."
+          - "Prima: tieni liberi tombini e caditoie vicino a casa, non lasciare cose di valore in cantine e garage a rischio, sappi che i piani alti sono la zona sicura."
+          - "Durante, in casa: sali ai piani alti e non scendere mai in cantine, garage o locali interrati. Chiudi gas ed elettricità se l'acqua raggiunge gli impianti."
+          - "Fuori e in auto: non attraversare mai strade allagate o sottopassaggi. Pochi centimetri d'acqua bastano a far perdere aderenza o spegnere il motore."
+          - "Se l'acqua blocca l'auto e puoi uscire senza entrare nella corrente, lasciala e raggiungi a piedi un punto più alto; se non puoi uscire, chiama il 112."
+          - "Dopo: non mangiare cibi rimasti a contatto con l'acqua dell'alluvione e fotografa i danni prima di pulire."
+        fonte: { pagina: "/rischi-prevenzione/rischio-idrogeologico/", ancora: "cosa-fare-durante", etichetta: "Rischio idrogeologico" }
+      - id: incendio
+        titolo: "Gli incendi boschivi"
+        obiettivo: "Prevenire gli incendi e dare l'allarme nel modo giusto."
+        punti:
+          - "Prima: non gettare mozziconi o fiammiferi accesi, non accendere fuochi vicino ai boschi, tieni puliti da sterpaglie i terreni di proprietà (è anche un obbligo di legge)."
+          - "Se vedi un incendio chiama subito il 112 e indica Comune, località, un riferimento visibile e la direzione del fumo. Non avvicinarti e non provare a spegnerlo da solo."
+          - "Se il fuoco minaccia la casa: allontanati subito, in direzione opposta al fumo, se puoi farlo in sicurezza; altrimenti entra, chiudi porte, finestre, persiane e prese d'aria e sigilla le fessure con panni bagnati."
+          - "Non fuggire in salita davanti a un fronte di fuoco: le fiamme salgono più velocemente di quanto si corra."
+          - "In auto, nel fumo: chiudi i finestrini, accendi i fari, rallenta e cerca di uscire dalla zona."
+          - "Dopo: sotto la cenere possono restare braci attive. Segnala al 112 ogni ripresa del fuoco."
+        fonte: { pagina: "/rischi-prevenzione/rischio-incendio/", ancora: "cosa-fare-durante", etichetta: "Rischio incendio" }
+      - id: caldo
+        titolo: "Le ondate di calore"
+        obiettivo: "Proteggere sé stessi e le persone più esposte al caldo."
+        punti:
+          - "Consulta il bollettino sulle ondate di calore del Ministero della Salute, anche con l'app gratuita Caldo e Salute."
+          - "Bevi molta acqua anche senza sete; non uscire e non fare sforzi intensi nelle ore più calde ({valore:caldo_ore})."
+          - "Abiti leggeri e chiari, tapparelle abbassate nelle ore di sole, pasti leggeri. Mai persone o animali in un'auto parcheggiata al sole."
+          - "Bevi acqua fresca, non ghiacciata, a piccoli sorsi e spesso."
+          - "Sono più a rischio anziani oltre i 75 anni, bambini sotto i 4, persone con malattie croniche, chi lavora all'aperto e chi vive in strada: chiama o vai a trovare chi è solo."
+          - "Colpo di calore: chiama subito il 112; intanto porta la persona al fresco, falla sdraiare con le gambe sollevate e metti panni umidi su fronte e collo."
+        fonte: { pagina: "/rischi-prevenzione/ondate-di-calore/", ancora: "cosa-fare-durante", etichetta: "Ondate di calore" }
+    domande:
+      - testo: "Si può sapere in anticipo quando arriverà un terremoto?"
+        opzioni:
+          - "Sì, osservando il comportamento degli animali."
+          - "No: non esistono segnali premonitori affidabili."
+          - "Sì, se si seguono certi profili sui social."
+        giusta: 1
+        spiegazione: "I terremoti non sono prevedibili e non va dato credito a chi dice di saperlo fare. L'unica strada efficace è essere sempre preparati."
+        fonte: { pagina: "/rischi-prevenzione/rischio-sismico/", ancora: "segnali", etichetta: "Rischio sismico" }
+      - testo: "Sei in casa e comincia una forte scossa. Che cosa fai?"
+        opzioni:
+          - "Corri fuori per le scale."
+          - "Prendi l'ascensore per uscire prima."
+          - "Ti ripari sotto un tavolo robusto o vicino a un muro portante e proteggi la testa."
+        giusta: 2
+        spiegazione: "Durante la scossa non ci si precipita fuori: calcinacci e oggetti che cadono sono il pericolo maggiore. Scale e ascensore vanno evitati."
+        fonte: { pagina: "/rischi-prevenzione/rischio-sismico/", ancora: "cosa-fare-durante", etichetta: "Cosa fare durante la scossa" }
+      - testo: "Stai guidando e senti una forte scossa. Che cosa fai?"
+        opzioni:
+          - "Acceleri per arrivare a casa."
+          - "Accosti lontano da ponti, cavalcavia ed edifici e resti in auto."
+          - "Ti fermi sotto un cavalcavia per ripararti."
+        giusta: 1
+        spiegazione: "Si accosta al lato della strada, lontano da strutture che possono cadere, e non si scende durante la scossa. Dopo si evitano ponti e sopraelevate che potrebbero essere danneggiati."
+        fonte: { pagina: "/rischi-prevenzione/rischio-sismico/", ancora: "cosa-fare-durante", etichetta: "Cosa fare durante la scossa" }
+      - testo: "La scossa è finita e devi uscire di casa. A che cosa fai attenzione?"
+        opzioni:
+          - "A indossare le scarpe: possono esserci vetri e calcinacci."
+          - "A prendere l'ascensore, che è più veloce."
+          - "A rientrare subito dopo per prendere le tue cose."
+        giusta: 0
+        spiegazione: "Si esce con prudenza e con le scarpe, si raggiunge l'area di attesa e non si rientra finché le autorità non lo consentono."
+        fonte: { pagina: "/rischi-prevenzione/rischio-sismico/", ancora: "cosa-fare-dopo", etichetta: "Cosa fare dopo la scossa" }
+      - testo: "Durante una scossa, che cosa fa una persona in carrozzina?"
+        opzioni:
+          - "Cerca di raggiungere l'uscita più vicina."
+          - "Blocca le ruote, si piega in avanti e copre testa e collo."
+          - "Si sposta accanto alla finestra per vedere fuori."
+        giusta: 1
+        spiegazione: "Chi ha difficoltà di movimento non si muove durante la scossa se spostarsi è rischioso: protegge testa e collo e aspetta la fine, poi si allontana dalle finestre."
+        fonte: { pagina: "/rischi-prevenzione/rischio-sismico/", ancora: "riparo-mobilita", etichetta: "Se hai difficoltà di movimento" }
+      - testo: "Che cosa puoi fare in casa, prima di un terremoto, per ridurre i danni?"
+        opzioni:
+          - "Fissare alle pareti mobili alti, librerie e scaffali."
+          - "Mettere gli oggetti più pesanti sulle mensole sopra il letto."
+          - "Niente: i terremoti non si possono prevedere."
+        giusta: 0
+        spiegazione: "Il terremoto non si prevede, ma i danni in casa si riducono: mobili fissati e oggetti pesanti lontani da letti e divani non cadono addosso a chi è lì."
+        fonte: { pagina: "/rischi-prevenzione/rischio-sismico/", ancora: "cosa-fare-prima", etichetta: "Cosa fare prima del terremoto" }
+      - testo: "L'acqua comincia a entrare in casa durante un temporale. Dove vai?"
+        opzioni:
+          - "In cantina, a salvare le cose di valore."
+          - "In garage, a spostare l'auto."
+          - "Ai piani alti, senza scendere nei locali interrati."
+        giusta: 2
+        spiegazione: "Cantine, garage e locali interrati sono i luoghi più pericolosi durante un allagamento. Se l'acqua raggiunge gli impianti si chiudono gas ed elettricità."
+        fonte: { pagina: "/rischi-prevenzione/rischio-idrogeologico/", ancora: "cosa-fare-durante", etichetta: "Cosa fare durante l'evento" }
+      - testo: "La strada davanti a te è coperta da pochi centimetri d'acqua. In auto che cosa fai?"
+        opzioni:
+          - "Passi piano: pochi centimetri non sono un problema."
+          - "Non la attraversi: pochi centimetri bastano a far perdere aderenza."
+          - "Passi veloce, così l'acqua non entra."
+        giusta: 1
+        spiegazione: "Pochi centimetri d'acqua possono far perdere aderenza, spegnere il motore e nascondere buche o tombini aperti. Strade allagate e sottopassaggi non si attraversano mai."
+        fonte: { pagina: "/rischi-prevenzione/rischio-idrogeologico/", ancora: "cosa-fare-durante", etichetta: "Cosa fare durante l'evento" }
+      - testo: "Dopo un allagamento, che cosa fai con il cibo rimasto a contatto con l'acqua?"
+        opzioni:
+          - "Lo lavi bene e lo consumi."
+          - "Non lo mangi: può essere contaminato."
+          - "Lo cuoci a lungo e lo consumi."
+        giusta: 1
+        spiegazione: "L'acqua di un'alluvione può essere contaminata. Prima di pulire, conviene anche fotografare i danni: le foto servono per la segnalazione al Comune."
+        fonte: { pagina: "/rischi-prevenzione/rischio-idrogeologico/", ancora: "cosa-fare-dopo", etichetta: "Cosa fare dopo l'evento" }
+      - testo: "Vedi del fumo in un bosco. Quando chiami il 112, che cosa dici?"
+        opzioni:
+          - "Solo «c'è un incendio»."
+          - "Comune, località, un riferimento visibile e la direzione del fumo."
+          - "Il tuo nome e poi riattacchi."
+        giusta: 1
+        spiegazione: "Indicazioni precise aiutano le squadre ad arrivare prima. Non ti avvicinare alle fiamme e non provare a spegnerle da solo."
+        fonte: { pagina: "/rischi-prevenzione/rischio-incendio/", ancora: "cosa-fare-durante", etichetta: "Cosa fare durante l'incendio" }
+      - testo: "Un fronte di fuoco sta salendo lungo il pendio. Da che parte non devi fuggire?"
+        opzioni:
+          - "In salita."
+          - "In discesa lontano dalle fiamme."
+          - "Verso una strada già libera dal fuoco."
+        giusta: 0
+        spiegazione: "Le fiamme salgono più velocemente di quanto una persona possa correre: non si fugge mai in salita davanti a un fronte di fuoco."
+        fonte: { pagina: "/rischi-prevenzione/rischio-incendio/", ancora: "cosa-fare-durante", etichetta: "Rischio incendio" }
+      - testo: "Durante un'ondata di calore, in quali ore conviene non uscire?"
+        opzioni:
+          - "La mattina presto."
+          - "Nelle ore più calde, {valore:caldo_ore}."
+          - "Dopo il tramonto."
+        giusta: 1
+        spiegazione: "Nelle ore più calde si evitano uscite e sforzi intensi. Si beve molta acqua anche senza sete e non si lasciano mai persone o animali in auto al sole."
+        fonte: { pagina: "/rischi-prevenzione/ondate-di-calore/", ancora: "cosa-fare-durante", etichetta: "Ondate di calore" }
+      - testo: "Una persona mostra i segni di un colpo di calore. Che cosa fai?"
+        opzioni:
+          - "Le dai da bere un bicchiere di acqua ghiacciata e aspetti."
+          - "La fai camminare al sole per riprendersi."
+          - "Chiami il 112 e intanto la porti al fresco, sdraiata con le gambe sollevate e panni umidi su fronte e collo."
+        giusta: 2
+        spiegazione: "Il colpo di calore è un'emergenza: si chiama subito il 112 e nell'attesa si aiuta la persona a raffreddarsi."
+        fonte: { pagina: "/rischi-prevenzione/ondate-di-calore/", ancora: "cosa-fare-dopo", etichetta: "Cosa fare dopo" }
+      - testo: "Fa molto caldo e hai sete. Come bevi?"
+        opzioni:
+          - "Acqua fresca, non ghiacciata, a piccoli sorsi e spesso."
+          - "Una bevanda gelata in grande quantità dopo pranzo."
+          - "Solo quando la sete è molto forte."
+        giusta: 0
+        spiegazione: "Le bevande gelate in grande quantità a stomaco pieno possono dare malesseri. Si beve spesso, anche prima di avere sete."
+        fonte: { pagina: "/rischi-prevenzione/ondate-di-calore/", ancora: "cosa-fare-durante", etichetta: "Ondate di calore" }
+
+  - id: sistema
+    titolo: "Come funziona la protezione civile"
+    breve: "Le quattro fasi, il modello del rischio, chi fa che cosa e quale ruolo ha il cittadino."
+    durata: "20 minuti"
+    icona: "bi-diagram-3"
+    mostra: 5
+    soglia: 80
+    ripasso:
+      - "Le attività di protezione civile sono previsione, prevenzione e mitigazione dei rischi, gestione delle emergenze e superamento."
+      - "Rischio = Pericolosità × Vulnerabilità × Esposizione: per ridurlo si agisce su ciascun fattore."
+      - "Si interviene al livello più vicino al cittadino: nel Comune è il Sindaco a dirigere i primi soccorsi."
+      - "Il cittadino ha il diritto di essere informato e il dovere di seguire le disposizioni delle autorità."
+    lezioni:
+      - id: fasi
+        titolo: "Le quattro fasi"
+        obiettivo: "Conoscere le attività di protezione civile previste dal Codice."
+        punti:
+          - "L'articolo 2 del Codice della protezione civile (decreto legislativo 1 del 2018) parla di attività di previsione, prevenzione e mitigazione dei rischi, gestione delle emergenze e loro superamento."
+          - "Nel linguaggio storico, dalla legge 225 del 1992, le fasi erano previsione, prevenzione, soccorso e superamento. Il Codice ha allargato il «soccorso» alla «gestione delle emergenze», che comprende anche assistenza e informazione."
+          - "Previsione e prevenzione stanno prima dell'evento, soccorso e gestione durante, superamento dopo."
+        fonte: { pagina: "/conoscere/le-quattro-fasi/", ancora: "", etichetta: "Le quattro fasi" }
+      - id: rischio
+        titolo: "Il modello del rischio"
+        obiettivo: "Scomporre il rischio nei suoi tre fattori per capire come ridurlo."
+        punti:
+          - "Il rischio si descrive con la formula concettuale R = P × V × E: pericolosità per vulnerabilità per esposizione."
+          - "Pericolosità: la probabilità che un fenomeno di una certa intensità avvenga in un'area in un certo tempo."
+          - "Vulnerabilità: quanto persone, edifici e infrastrutture sono fragili davanti a quel fenomeno. Una casa antisismica è meno vulnerabile."
+          - "Esposizione: quante persone e quanti beni si trovano nell'area. Una piazza affollata è più esposta di un campo vuoto."
+          - "La previsione studia soprattutto la pericolosità; la prevenzione riduce vulnerabilità ed esposizione; il superamento ricostruisce meglio."
+        fonte: { pagina: "/conoscere/le-quattro-fasi/", ancora: "il-modello-del-rischio-la-cornice-di-tutto", etichetta: "Il modello del rischio" }
+      - id: livelli
+        titolo: "Chi fa che cosa"
+        obiettivo: "Capire come si dividono i compiti fra Comune, Regione e Stato."
+        punti:
+          - "Il sistema segue il principio di sussidiarietà: si interviene al livello più vicino al cittadino, e i livelli superiori entrano quando l'evento supera le capacità di quello inferiore."
+          - "Comune (Sindaco, Centro Operativo Comunale): prima risposta, informazione e assistenza alla popolazione. Regione: coordinamento di area vasta, allertamento, risorse regionali. Dipartimento della Protezione Civile: emergenze di rilievo nazionale."
+          - "L'articolo 7 del Codice distingue gli eventi gestibili dal singolo ente (lettera a), quelli che richiedono più enti (lettera b) e le emergenze di rilievo nazionale (lettera c)."
+          - "Per l'articolo 12 la direzione dei primi soccorsi nel Comune è funzione del Comune: il Sindaco attiva il piano, informa la popolazione e, se serve, chiede aiuto a Regione e Prefetto."
+          - "Il Gruppo Comunale Volontari opera a supporto del Sindaco e del Comune: non si attiva da solo e non sostituisce forze dell'ordine e soccorsi sanitari."
+        fonte: { pagina: "/conoscere/servizio-nazionale/", ancora: "come-si-dividono-i-compiti", etichetta: "Il Servizio Nazionale" }
+      - id: cittadino
+        titolo: "Il ruolo del cittadino"
+        obiettivo: "Sapere quali diritti e doveri ha ogni cittadino nel sistema."
+        punti:
+          - "Per l'articolo 31 del Codice i cittadini hanno il diritto di essere informati sui rischi e sull'organizzazione della protezione civile del proprio territorio."
+          - "Durante le emergenze hanno il dovere di seguire le disposizioni delle autorità di protezione civile."
+          - "Conoscere i rischi e comportarsi in modo corretto fa parte del sistema. Ogni anno, intorno al 13 ottobre, la Settimana Nazionale della Protezione Civile è dedicata a questo."
+        fonte: { pagina: "/conoscere/servizio-nazionale/", ancora: "anche-il-cittadino-fa-parte-del-sistema", etichetta: "Il ruolo del cittadino" }
+    domande:
+      - testo: "Quali sono le attività di protezione civile secondo l'articolo 2 del Codice?"
+        opzioni:
+          - "Previsione, prevenzione e mitigazione dei rischi, gestione delle emergenze e loro superamento."
+          - "Solo il soccorso durante le emergenze."
+          - "Allerta, evacuazione e ricostruzione."
+        giusta: 0
+        spiegazione: "Il Codice della protezione civile (D.Lgs. 1/2018) definisce le attività lungo tutto il ciclo del rischio: prima, durante e dopo l'evento."
+        fonte: { pagina: "/conoscere/le-quattro-fasi/", ancora: "", etichetta: "Le quattro fasi" }
+      - testo: "Come ha cambiato il Codice del 2018 il vecchio «soccorso»?"
+        opzioni:
+          - "Lo ha abolito."
+          - "Lo ha allargato alla «gestione delle emergenze», che comprende anche assistenza e informazione."
+          - "Lo ha affidato solo ai volontari."
+        giusta: 1
+        spiegazione: "Il soccorso resta il cuore della fase, ma la gestione delle emergenze comprende anche l'assistenza alla popolazione e l'informazione durante l'evento."
+        fonte: { pagina: "/conoscere/le-quattro-fasi/", ancora: "", etichetta: "Le quattro fasi" }
+      - testo: "Nella formula R = P × V × E, che cosa indica la pericolosità (P)?"
+        opzioni:
+          - "Quante persone abitano in una zona."
+          - "Quanto sono fragili gli edifici."
+          - "La probabilità che un fenomeno di una certa intensità avvenga in un'area in un certo tempo."
+        giusta: 2
+        spiegazione: "La pericolosità riguarda il fenomeno: per esempio quanto spesso e con che forza sono attesi i terremoti nei Castelli Romani."
+        fonte: { pagina: "/conoscere/le-quattro-fasi/", ancora: "il-modello-del-rischio-la-cornice-di-tutto", etichetta: "Il modello del rischio" }
+      - testo: "Una casa costruita con criteri antisismici ha:"
+        opzioni:
+          - "Una vulnerabilità più bassa."
+          - "Una pericolosità più bassa."
+          - "Un'esposizione più alta."
+        giusta: 0
+        spiegazione: "Il terremoto non cambia, ma l'edificio è meno fragile davanti alla scossa: si agisce sulla vulnerabilità."
+        fonte: { pagina: "/conoscere/le-quattro-fasi/", ancora: "il-modello-del-rischio-la-cornice-di-tutto", etichetta: "Il modello del rischio" }
+      - testo: "Una piazza affollata, rispetto a un campo vuoto, ha:"
+        opzioni:
+          - "Una pericolosità più alta."
+          - "Un'esposizione più alta."
+          - "Una vulnerabilità più bassa."
+        giusta: 1
+        spiegazione: "L'esposizione conta quante persone e quanti beni si trovano nell'area colpita: più persone, più esposizione."
+        fonte: { pagina: "/conoscere/le-quattro-fasi/", ancora: "il-modello-del-rischio-la-cornice-di-tutto", etichetta: "Il modello del rischio" }
+      - testo: "Su quale fattore del rischio lavora soprattutto la previsione?"
+        opzioni:
+          - "Sull'esposizione."
+          - "Sulla vulnerabilità."
+          - "Sulla pericolosità."
+        giusta: 2
+        spiegazione: "La previsione studia che cosa può accadere, dove e quando: soprattutto la pericolosità, in parte l'esposizione."
+        fonte: { pagina: "/conoscere/le-quattro-fasi/", ancora: "il-modello-del-rischio-la-cornice-di-tutto", etichetta: "Il modello del rischio" }
+      - testo: "Che cosa riduce la prevenzione?"
+        opzioni:
+          - "La pericolosità dei terremoti."
+          - "La vulnerabilità e l'esposizione."
+          - "Solo i tempi dei soccorsi."
+        giusta: 1
+        spiegazione: "Non si può spegnere un terremoto, ma si possono rendere più sicuri gli edifici e organizzare meglio le persone."
+        fonte: { pagina: "/conoscere/le-quattro-fasi/", ancora: "il-modello-del-rischio-la-cornice-di-tutto", etichetta: "Il modello del rischio" }
+      - testo: "Che cosa dice il principio di sussidiarietà?"
+        opzioni:
+          - "Che interviene sempre per primo lo Stato."
+          - "Che si interviene al livello più vicino al cittadino e i livelli superiori entrano quando l'evento lo supera."
+          - "Che ogni Comune si arrangia da solo."
+        giusta: 1
+        spiegazione: "Il sistema funziona per livelli: Comune, Regione, Stato. Il livello superiore interviene quando l'evento supera le capacità di quello inferiore."
+        fonte: { pagina: "/conoscere/servizio-nazionale/", ancora: "come-si-dividono-i-compiti", etichetta: "Come si dividono i compiti" }
+      - testo: "Chi dirige i primi soccorsi nel territorio di un Comune?"
+        opzioni:
+          - "Il Sindaco."
+          - "Il Gruppo Comunale Volontari."
+          - "Il Dipartimento della Protezione Civile."
+        giusta: 0
+        spiegazione: "Per l'articolo 12 del Codice la direzione dei primi soccorsi in ambito comunale è funzione del Comune: il Sindaco attiva il piano comunale e informa la popolazione."
+        fonte: { pagina: "/conoscere/servizio-nazionale/", ancora: "", etichetta: "Il Servizio Nazionale" }
+      - testo: "Il Gruppo Comunale Volontari di Protezione Civile:"
+        opzioni:
+          - "Si attiva da solo quando ritiene che ci sia un pericolo."
+          - "Sostituisce le forze dell'ordine durante le emergenze."
+          - "Opera a supporto del Sindaco e del Comune e non si attiva da solo."
+        giusta: 2
+        spiegazione: "Il Gruppo lavora sul mandato del Comune e non sostituisce le forze dell'ordine né i soccorsi sanitari. In emergenza il cittadino chiama il 112."
+        fonte: { pagina: "/conoscere/servizio-nazionale/", ancora: "", etichetta: "Il Servizio Nazionale" }
+      - testo: "Che cosa prevede l'articolo 31 del Codice per i cittadini?"
+        opzioni:
+          - "Il diritto di essere informati sui rischi e il dovere di seguire le disposizioni delle autorità."
+          - "L'obbligo di iscriversi a un gruppo di volontari."
+          - "Nessun ruolo: la protezione civile è solo degli enti."
+        giusta: 0
+        spiegazione: "Il cittadino fa parte del sistema: conoscere i rischi del proprio territorio e comportarsi in modo corretto è parte integrante della protezione civile."
+        fonte: { pagina: "/conoscere/servizio-nazionale/", ancora: "anche-il-cittadino-fa-parte-del-sistema", etichetta: "Il ruolo del cittadino" }
+      - testo: "In quale periodo dell'anno si tiene la Settimana Nazionale della Protezione Civile?"
+        opzioni:
+          - "Intorno al 13 ottobre."
+          - "A fine giugno."
+          - "Nella prima settimana di gennaio."
+        giusta: 0
+        spiegazione: "Dal 2019 si tiene in corrispondenza del 13 ottobre, Giornata internazionale delle Nazioni Unite per la riduzione dei disastri, con iniziative di informazione rivolte soprattutto alle scuole."
+        fonte: { pagina: "/conoscere/servizio-nazionale/", ancora: "anche-il-cittadino-fa-parte-del-sistema", etichetta: "Il ruolo del cittadino" }
+      - testo: "Nell'articolo 7 del Codice, che cosa indica la lettera c?"
+        opzioni:
+          - "Gli eventi che il Comune gestisce da solo."
+          - "Le emergenze di rilievo nazionale."
+          - "Le esercitazioni scolastiche."
+        giusta: 1
+        spiegazione: "L'articolo 7 distingue gli eventi gestibili dal singolo ente (a), quelli che richiedono più enti in via ordinaria (b) e le emergenze di rilievo nazionale (c)."
+        fonte: { pagina: "/conoscere/servizio-nazionale/", ancora: "come-si-dividono-i-compiti", etichetta: "Come si dividono i compiti" }
+
+  - id: scenari
+    titolo: "Simulatore di scenari"
+    breve: "Situazioni realistiche in cui scegliere che cosa fare: ogni scelta ha la sua spiegazione."
+    durata: "15 minuti"
+    icona: "bi-signpost-split"
+    mostra: 4
+    soglia: 67
+    simulatore: true
+    ripasso:
+      - "In un allagamento non si scende mai sotto terra e non si attraversa l'acqua, né a piedi né in auto."
+      - "Durante una scossa ci si ripara dove si è; dopo si va all'area di attesa e non si rientra senza il via delle autorità."
+      - "Al 112 si danno informazioni precise e si resta in linea finché l'operatore non dice di chiudere."
+      - "Con un incendio vicino: ci si allontana se si può farlo in sicurezza, altrimenti si sta in casa con tutto chiuso. Mai in salita."
+    lezioni:
+      - id: come-funziona
+        titolo: "Come funziona il simulatore"
+        obiettivo: "Allenarsi a scegliere, prima che serva."
+        punti:
+          - "Ogni situazione ha tre scelte: una è la migliore (3 punti), una è accettabile ma non ideale (1 punto) e una è sbagliata (0 punti)."
+          - "Dopo ogni scelta leggi perché: la spiegazione viene dalle pagine del sito sui rischi, sulle allerte e sui numeri utili."
+          - "In ogni partita escono quattro situazioni a caso: puoi rifarla più volte e trovarne di nuove."
+          - "Il simulatore è superato con almeno due terzi del punteggio massimo."
+        fonte: { pagina: "/cosa-fare-adesso/", ancora: "", etichetta: "Cosa fare adesso" }
+    domande:
+      - testo: "È stata emessa l'allerta gialla per temporali. Devi rientrare a casa e la strada di sempre passa da un sottopassaggio."
+        opzioni:
+          - testo: "Scegli un percorso che eviti il sottopassaggio e segui i bollettini ufficiali."
+            punti: 3
+            spiegazione: "Con la gialla si seguono i bollettini e non ci si ferma in sottopassaggi, fossi e corsi d'acqua: un temporale li può allagare in pochi minuti."
+          - testo: "Parti come al solito e guardi il meteo solo se comincia a piovere forte."
+            punti: 1
+            spiegazione: "Informarsi è giusto, ma va fatto prima: con l'allerta in corso conviene scegliere subito un percorso che eviti i punti che si allagano."
+          - testo: "Se trovi un po' d'acqua nel sottopassaggio, lo attraversi piano."
+            punti: 0
+            spiegazione: "Un sottopassaggio allagato non si attraversa mai: pochi centimetri d'acqua bastano a far perdere aderenza o spegnere il motore."
+        fonte: { pagina: "/allerte-meteo/", ancora: "che-cosa-fare-colore-per-colore", etichetta: "Che cosa fare, colore per colore" }
+      - testo: "Di notte una forte scossa ti sveglia. Sei a letto, al buio."
+        opzioni:
+          - testo: "Resti a letto e ti proteggi testa e collo con il cuscino; esci solo dopo la scossa, con le scarpe."
+            punti: 3
+            spiegazione: "Durante la scossa non ci si precipita fuori e si protegge la testa. Spostarsi al buio fra oggetti che cadono è più pericoloso che restare. Dopo si esce con prudenza, indossando le scarpe."
+          - testo: "Ti alzi e cerchi un tavolo robusto in un'altra stanza."
+            punti: 1
+            spiegazione: "Il tavolo robusto è un buon riparo, ma attraversare la casa al buio durante la scossa ti espone a cadute e oggetti che crollano."
+          - testo: "Corri giù per le scale per uscire in strada."
+            punti: 0
+            spiegazione: "Durante la scossa non si corre fuori e non si usano le scale: calcinacci e oggetti in caduta causano la maggior parte delle vittime."
+        fonte: { pagina: "/rischi-prevenzione/rischio-sismico/", ancora: "cosa-fare-durante", etichetta: "Cosa fare durante la scossa" }
+      - testo: "La scossa è finita e siete usciti tutti. La casa ha delle crepe e hai lasciato dentro portafoglio e documenti."
+        opzioni:
+          - testo: "Raggiungete l'area di attesa e non rientrate finché le autorità non lo consentono."
+            punti: 3
+            spiegazione: "Dopo la scossa si va nelle aree di attesa previste dal Piano di Emergenza Comunale e non si rientra in edifici danneggiati per recuperare oggetti."
+          - testo: "Aspettate in uno spiazzo aperto vicino, lontano dagli edifici, seguendo le notizie delle autorità."
+            punti: 1
+            spiegazione: "Stare all'aperto lontano dagli edifici è prudente, ma le aree di attesa del Piano comunale sono i punti dove arrivano informazioni e assistenza."
+          - testo: "Rientri un attimo a prendere portafoglio e documenti."
+            punti: 0
+            spiegazione: "In un edificio danneggiato una replica può far cadere altro materiale: non si rientra per recuperare oggetti."
+        fonte: { pagina: "/rischi-prevenzione/rischio-sismico/", ancora: "cosa-fare-dopo", etichetta: "Cosa fare dopo la scossa" }
+      - testo: "Piove forte da ore e l'acqua comincia a entrare nel garage interrato dove hai l'auto."
+        opzioni:
+          - testo: "Non scendi: sali ai piani alti e, se l'acqua raggiunge gli impianti, chiudi gas ed elettricità."
+            punti: 3
+            spiegazione: "Cantine, garage e locali interrati sono i luoghi più pericolosi durante un allagamento: si sale ai piani alti."
+          - testo: "Resti al piano terra a controllare quanto sale l'acqua."
+            punti: 1
+            spiegazione: "Non scendere è giusto, ma la zona sicura della casa sono i piani alti: lì si aspetta che l'acqua cali."
+          - testo: "Scendi in garage per spostare l'auto."
+            punti: 0
+            spiegazione: "Scendere in un garage che si allaga può costare la vita: l'acqua sale in fretta e la porta può bloccarsi. L'auto non vale il rischio."
+        fonte: { pagina: "/rischi-prevenzione/rischio-idrogeologico/", ancora: "cosa-fare-durante", etichetta: "Cosa fare durante l'evento" }
+      - testo: "In auto, l'acqua ti blocca in una strada allagata. Puoi aprire la portiera e uscire senza entrare nella corrente."
+        opzioni:
+          - testo: "Lasci l'auto e raggiungi a piedi un punto più alto."
+            punti: 3
+            spiegazione: "Se puoi uscire senza entrare nella corrente, l'auto si abbandona: un punto più alto è più sicuro di un'auto ferma nell'acqua."
+          - testo: "Chiami il 112 e aspetti dentro l'auto."
+            punti: 1
+            spiegazione: "Restare in auto e chiamare il 112 è la scelta giusta quando non puoi uscire senza entrare nella corrente. Se invece puoi uscire, conviene raggiungere un punto alto."
+          - testo: "Provi a ripartire attraversando l'acqua."
+            punti: 0
+            spiegazione: "Pochi centimetri d'acqua bastano a far perdere aderenza o a spegnere il motore: proseguire nell'acqua peggiora la situazione."
+        fonte: { pagina: "/rischi-prevenzione/rischio-idrogeologico/", ancora: "cosa-fare-durante", etichetta: "Cosa fare durante l'evento" }
+      - testo: "D'estate vedi una colonna di fumo che sale da un bosco poco lontano."
+        opzioni:
+          - testo: "Chiami il 112 e dici Comune, località, un riferimento visibile e la direzione del fumo, senza avvicinarti."
+            punti: 3
+            spiegazione: "Indicazioni precise permettono alle squadre di arrivare prima. Non ci si avvicina alle fiamme."
+          - testo: "Chiami il 112 dicendo solo che c'è un incendio."
+            punti: 1
+            spiegazione: "Chiamare subito è giusto; aggiungere Comune, località, un riferimento visibile e la direzione del fumo fa risparmiare tempo prezioso."
+          - testo: "Ti avvicini con un secchio d'acqua per spegnere le prime fiamme."
+            punti: 0
+            spiegazione: "Non si tenta mai di spegnere un incendio da solo: il fuoco può cambiare direzione all'improvviso e il fumo contiene gas tossici."
+        fonte: { pagina: "/rischi-prevenzione/rischio-incendio/", ancora: "cosa-fare-durante", etichetta: "Cosa fare durante l'incendio" }
+      - testo: "Un incendio si avvicina alla tua casa e non puoi allontanarti in sicurezza."
+        opzioni:
+          - testo: "Entri, chiudi porte, finestre, persiane e prese d'aria e sigilli le fessure con panni bagnati."
+            punti: 3
+            spiegazione: "Se non puoi allontanarti, la casa chiusa ti protegge dal fumo e dalle faville. Segui le indicazioni delle squadre di soccorso."
+          - testo: "Entri e chiudi porte e finestre, ma lasci aperte le prese d'aria."
+            punti: 1
+            spiegazione: "Chiudersi in casa è giusto, ma vanno chiuse anche le prese d'aria e sigillate le fessure: da lì entrano fumo e faville."
+          - testo: "Scappi a piedi su per il pendio dietro casa."
+            punti: 0
+            spiegazione: "Non si fugge mai in salita davanti a un fronte di fuoco: le fiamme salgono più velocemente di quanto si possa correre."
+        fonte: { pagina: "/rischi-prevenzione/rischio-incendio/", ancora: "cosa-fare-durante", etichetta: "Cosa fare durante l'incendio" }
+      - testo: "È in corso un'ondata di calore. La tua vicina di 80 anni vive da sola."
+        opzioni:
+          - testo: "La chiami o vai a trovarla, e controlli che beva e resti al fresco."
+            punti: 3
+            spiegazione: "Gli anziani soli sono fra le persone più a rischio. Il Ministero della Salute raccomanda la rete di prossimità: un vicino che chiama o passa a trovare."
+          - testo: "Le mandi un messaggio con il link al bollettino del caldo."
+            punti: 1
+            spiegazione: "Il bollettino è utile, ma un messaggio non ti dice come sta. Una telefonata o una visita fanno capire se ha bisogno di aiuto."
+          - testo: "Le consigli di uscire a fare la spesa a mezzogiorno, quando i negozi sono vuoti."
+            punti: 0
+            spiegazione: "Nelle ore più calde ({valore:caldo_ore}) non si esce e non si fanno sforzi, soprattutto da anziani."
+        fonte: { pagina: "/rischi-prevenzione/ondate-di-calore/", ancora: "categorie-rischio", etichetta: "Categorie più a rischio" }
+      - testo: "Per domani la Regione ha emesso l'allerta arancione per rischio idrogeologico."
+        opzioni:
+          - testo: "Limiti gli spostamenti non necessari, tieni pronto il kit e metti in sicurezza balconi e cantine oggi, solo se puoi farlo senza pericolo."
+            punti: 3
+            spiegazione: "Con la criticità moderata i fenomeni possono essere diffusi e pericolosi: ci si prepara prima e ci si sposta il meno possibile."
+          - testo: "Segui i bollettini ma non cambi nessun programma."
+            punti: 1
+            spiegazione: "Seguire i bollettini è giusto, ma con l'arancione conviene anche limitare gli spostamenti non necessari e preparare il kit."
+          - testo: "Domani, durante il temporale, scendi in cantina a mettere al sicuro gli oggetti."
+            punti: 0
+            spiegazione: "Balconi e cantine si sistemano prima e solo senza pericolo. Durante l'evento non si scende nei locali sotto terra."
+        fonte: { pagina: "/allerte-meteo/", ancora: "che-cosa-fare-colore-per-colore", etichetta: "Che cosa fare, colore per colore" }
+      - testo: "Assisti a un incidente con una persona ferita e chiami il 112."
+        opzioni:
+          - testo: "Dici dove sei, che cosa è successo, se ci sono feriti e altri pericoli, e resti in linea finché l'operatore non ti dice di chiudere."
+            punti: 3
+            spiegazione: "Sono le informazioni che servono all'operatore. Resta in linea: può farti altre domande o darti indicazioni in attesa dei soccorsi."
+          - testo: "Dai l'indirizzo e chiudi subito per lasciare libera la linea."
+            punti: 1
+            spiegazione: "L'indirizzo è l'informazione più importante, ma non si chiude finché l'operatore non lo dice: potrebbe servire altro."
+          - testo: "Chiami il Gruppo Comunale di Protezione Civile."
+            punti: 0
+            spiegazione: "In ogni emergenza si chiama il 112. Il Gruppo Comunale non può essere attivato direttamente dai cittadini."
+        fonte: { pagina: "/numeri-utili/", ancora: "prima-di-chiamare", etichetta: "Prima di chiamare" }
