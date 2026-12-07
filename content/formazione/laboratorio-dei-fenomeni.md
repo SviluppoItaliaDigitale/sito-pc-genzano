@@ -71,3 +71,5 @@ Il modo in cui un vulcano erutta dipende soprattutto da due cose: quanto è **vi
 - U.S. National Park Service, «[Volcanic eruptions](https://www.nps.gov/subjects/volcanoes/volcanic-eruptions.htm)» (in inglese): viscosità, gas e stile delle eruzioni.
 - INGV, «[Colli Albani](https://www.ingv.it/colli-albani)»: stato del vulcano e sorveglianza.
 - Le pagine del sito sui rischi citate in ogni sezione.
+
+Per le radio dell'emergenza c'è il [Laboratorio delle comunicazioni di emergenza](/formazione/laboratorio-delle-comunicazioni/): orizzonte radio, reti e alfabeto fonetico.

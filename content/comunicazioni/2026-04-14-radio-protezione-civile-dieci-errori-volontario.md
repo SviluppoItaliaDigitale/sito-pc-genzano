@@ -172,7 +172,7 @@ Quando trasmettiamo una sigla, una targa o un nome di via, le singole lettere si
 |---|---|---|---|---|---|
 | A Alfa | H Hotel | O Oscar | V Victor | | |
 | B Bravo | I India | P Papa | W Whiskey | | |
-| C Charlie | J Juliet | Q Quebec | X X-ray | | |
+| C Charlie | J Juliett | Q Quebec | X X-ray | | |
 | D Delta | K Kilo | R Romeo | Y Yankee | | |
 | E Echo | L Lima | S Sierra | Z Zulu | | |
 | F Foxtrot | M Mike | T Tango | | | |

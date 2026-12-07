@@ -61,6 +61,7 @@ Il [Manuale da Campo del Gruppo](/formazione/manuale-campo/), Capitolo 4 — *Fu
 
 ## Leggi anche
 
+- [Laboratorio delle comunicazioni di emergenza](/formazione/laboratorio-delle-comunicazioni/), con tre modelli su orizzonte radio, reti e alfabeto fonetico
 - [Manuale da Campo — Capitolo 4 — Funzioni tecniche](/formazione/manuale-campo/funzioni-tecniche/)
 - [Manuale da Campo — Capitolo 6 — Moduli e codici radio](/formazione/manuale-campo/moduli-radio/)
 - [Area tematica — Primo Soccorso e RCP](/formazione/primo-soccorso/)

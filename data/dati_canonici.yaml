@@ -1411,3 +1411,19 @@ dati:
         perche: "Il D.L. 170/2026 è stato convertito dalla legge 219/2026 il 27/11/2026 (verificato il 28/11/2026)."
         contesto: '170/2026'
         finestra: 200
+
+  - id: alfabeto-fonetico-juliett-whiskey
+    dato: "Alfabeto fonetico internazionale per le radiocomunicazioni: grafia delle parole per J e W"
+    valore: "J = Juliett (con due t), W = Whiskey (con la e)"
+    fonti:
+      - nome: "Regolamento (UE) n. 923/2012 (SERA), SERA.14020, tabella S14-2 «Word spelling in radiotelephony»"
+        url: "https://regulatorylibrary.caa.co.uk/923-2012/Content/Regs/03260_SERA14020_Word_spelling_in_radiotelephony.htm"
+    vietati:
+      - regex: '\b[Jj]uliet\b|\bJULIET\b'
+        perche: "Nell'alfabeto fonetico internazionale J si scrive «Juliett» (SERA.14020, tabella S14-2; verificato il 07/12/2026)."
+        contesto: 'alfabeto|fonetic|radio|spelling|compitare'
+        finestra: 400
+      - regex: '\b[Ww]hisky\b|\bWHISKY\b'
+        perche: "Nell'alfabeto fonetico internazionale W si scrive «Whiskey» (SERA.14020, tabella S14-2; verificato il 07/12/2026)."
+        contesto: 'alfabeto|fonetic|radio|spelling|compitare'
+        finestra: 400
