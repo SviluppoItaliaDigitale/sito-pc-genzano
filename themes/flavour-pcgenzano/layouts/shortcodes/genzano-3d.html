@@ -1,0 +1,97 @@
+{{- /*
+  Shortcode genzano-3d — «Genzano in 3D» (/cartografia/genzano-in-3d/).
+  Rilievo del territorio dal modello Copernicus GLO-30 (static/dati-3d/genzano-rilievo.json,
+  scritto da scripts/genera-genzano-3d.py) con le 16 aree di emergenza di
+  data/aree_emergenza.yaml, alla quota letta da data/genzano_3d.json.
+  Scena: static/js/genzano-3d.js (modulo, three.js r160 in static/vendor/three/).
+  Senza WebGL o JavaScript resta la versione testuale con la tabella delle aree.
+  Uso: {{< genzano-3d >}}
+*/ -}}
+{{- $a := site.Data.aree_emergenza.aree -}}
+{{- $q := site.Data.genzano_3d -}}
+{{- if not $q }}{{ errorf "genzano-3d: manca data/genzano_3d.json (scripts/genera-genzano-3d.py)" }}{{ end -}}
+{{- $tipi := dict "AA" "Area di attesa della popolazione" "AS" "Area di ammassamento dei soccorritori" "AR" "Area di ricovero della popolazione" -}}
+{{- $forme := dict "AA" "cilindro" "AS" "cubo" "AR" "cono" -}}
+{{- $vj := readFile "themes/flavour-pcgenzano/static/js/genzano-3d.js" | hash.FNV32a -}}
+{{- $vc := readFile "themes/flavour-pcgenzano/static/css/genzano-3d.css" | hash.FNV32a -}}
+{{- $aree := slice -}}
+{{- range $a }}
+  {{- $quota := index $q.quote_aree .id -}}
+  {{- if not $quota }}{{ errorf "genzano-3d: quota mancante per %s, rilancia scripts/genera-genzano-3d.py" .id }}{{ end -}}
+  {{- $aree = $aree | append (dict "id" .id "tipo" .tipo "nome" .nome "indirizzo" .indirizzo "lat" .lat "lon" .lon "quota" $quota) -}}
+{{- end }}
+<link rel="stylesheet" href="{{ "css/genzano-3d.css" | relURL }}?v={{ $vc }}">
+<div class="g3d d-print-none no-gloss" id="g3d">
+  <div class="g3d-stage" id="g3d-stage" role="group" aria-label="Rilievo di Genzano in 3D con le aree di emergenza. Trascina per girarlo, con due dita avvicina e sposta, oppure usa i pulsanti. Gli stessi dati sono nella versione testuale.">
+    <p class="g3d-loading" id="g3d-loading">Sto disegnando il territorio…</p>
+  </div>
+  <div class="g3d-comandi" id="g3d-comandi" hidden>
+    <div class="g3d-gruppo" role="group" aria-label="Gira e avvicina il modello">
+      <button type="button" data-azione="sinistra" aria-label="Gira verso sinistra"><span aria-hidden="true">◀</span></button>
+      <button type="button" data-azione="destra" aria-label="Gira verso destra"><span aria-hidden="true">▶</span></button>
+      <button type="button" data-azione="su" aria-label="Guarda più dall’alto"><span aria-hidden="true">▲</span></button>
+      <button type="button" data-azione="giu" aria-label="Guarda più di lato"><span aria-hidden="true">▼</span></button>
+      <button type="button" data-azione="vicino" aria-label="Avvicina"><span aria-hidden="true">+</span></button>
+      <button type="button" data-azione="lontano" aria-label="Allontana"><span aria-hidden="true">−</span></button>
+      <button type="button" data-azione="ripristina"><span aria-hidden="true">↺</span> Ripristina</button>
+    </div>
+    <div class="g3d-gruppo">
+      <button type="button" id="g3d-rilievo" aria-pressed="true">Rilievo accentuato</button>
+    </div>
+    <div class="g3d-gruppo g3d-scelta">
+      <label for="g3d-area">Vai all’area</label>
+      <select id="g3d-area">
+        <option value="">Tutto il territorio</option>
+        {{- range $t := slice "AA" "AS" "AR" }}
+        <optgroup label="{{ index $tipi $t }}">
+          {{- range where $aree "tipo" $t }}<option value="{{ .id }}">{{ .id }} · {{ .nome }}</option>{{ end }}
+        </optgroup>
+        {{- end }}
+      </select>
+    </div>
+  </div>
+  <p class="g3d-info" id="g3d-info" aria-live="polite"></p>
+  <ul class="g3d-legenda" aria-label="Legenda">
+    {{- range $t := slice "AA" "AS" "AR" }}
+    <li><span class="g3d-segno g3d-segno-{{ lower $t }}" aria-hidden="true"></span><strong>{{ $t }}</strong> {{ index $tipi $t }} ({{ index $forme $t }})</li>
+    {{- end }}
+    <li><span class="g3d-segno g3d-segno-lago" aria-hidden="true"></span>Lago di Nemi</li>
+  </ul>
+</div>
+<script type="application/json" id="g3d-dati">{{ dict "griglia" ("dati-3d/genzano-rilievo.json" | relURL) "aree" $aree "tipi" $tipi | jsonify | safeJS }}</script>
+<script type="module" src="{{ "js/genzano-3d.js" | relURL }}?v={{ $vj }}"></script>
+<script>
+(function () {
+  /* Rete di sicurezza: se la scena non parte (niente WebGL, moduli non letti, rete),
+     si dice e si porta alla versione testuale, mai un caricamento senza fine. */
+  function nonParte() {
+    var l = document.getElementById('g3d-loading');
+    if (!l || l.classList.contains('g3d-fallito')) return;
+    l.classList.add('g3d-fallito');
+    l.innerHTML = 'La vista in 3D non si apre su questo dispositivo. Trovi gli stessi dati nella <a href="#versione-testuale">versione testuale</a> e le aree sulla <a href="' + {{ "cartografia/" | relURL }} + '">mappa del Piano</a>.';
+    var t = document.getElementById('versione-testuale');
+    if (t) t.open = true;
+  }
+  window.__g3dNonParte = nonParte;
+  function controlla() { if (!window.__g3dAvviato) nonParte(); }
+  if (document.readyState === 'complete') setTimeout(controlla, 6000);
+  else window.addEventListener('load', function () { setTimeout(controlla, 6000); });
+})();
+</script>
+<noscript><p class="alert alert-light border">La vista in 3D richiede JavaScript: i dati sono nella versione testuale qui sotto.</p></noscript>
+
+<details class="faq-item g3d-testo" id="versione-testuale">
+<summary><strong>Versione testuale</strong> (quote e aree di emergenza)</summary>
+<p>Il modello copre circa 10 per 11 chilometri attorno a Genzano, dal Lago di Nemi a Landi e ai Colli di Cicerone. La quota va da circa {{ $q.quota_minima }} a circa {{ $q.quota_massima }} metri sul livello del mare; il Lago di Nemi è a circa {{ $q.quota_lago_nemi }} metri. Il centro storico sta sul bordo della conca del lago; scendendo verso sud-ovest, il terreno digrada verso la zona industriale e la pianura.</p>
+<div class="table-responsive">
+<table class="table">
+<caption>Aree di emergenza del Piano comunale con la quota indicativa letta dal modello</caption>
+<thead><tr><th scope="col">Codice</th><th scope="col">Tipo</th><th scope="col">Nome</th><th scope="col">Indirizzo</th><th scope="col">Quota indicativa</th></tr></thead>
+<tbody>
+{{- range $aree }}
+<tr><td>{{ .id }}</td><td>{{ index $tipi .tipo }}</td><td>{{ .nome }}</td><td>{{ .indirizzo }}</td><td>{{ .quota }} m</td></tr>
+{{- end }}
+</tbody>
+</table>
+</div>
+</details>

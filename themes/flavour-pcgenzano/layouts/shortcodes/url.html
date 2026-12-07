@@ -1,0 +1,5 @@
+{{- /* Shortcode `url`: restituisce un indirizzo interno con relURL, per l'HTML
+       scritto a mano nei contenuti. Senza la barra iniziale, come link-card e
+       pulsante, così il link conserva il sottopercorso dell'anteprima su
+       GitHub Pages. Uso: <a href="{{< url "/museo-delle-calamita/" >}}">. */ -}}
+{{- .Get 0 | strings.TrimPrefix "/" | relURL -}}

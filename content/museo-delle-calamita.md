@@ -13,7 +13,7 @@ Il **Museo digitale delle calamità** raccoglie in un solo posto le storie dei d
 Non è una raccolta di tragedie. Quasi ogni regola che oggi ci protegge è nata da un evento di questo museo: una legge, un sistema di allerta, una scuola costruita meglio, un'abitudine di prevenzione. Leggere che cosa è successo serve a capire perché oggi facciamo le cose in un certo modo.
 
 <div class="alert alert-info" role="note">
-<p class="mb-0"><i class="bi bi-info-circle me-2" aria-hidden="true"></i><strong>Per chi lo usa in classe.</strong> Molte pagine parlano di persone morte o rimaste senza casa. Con i più piccoli conviene scegliere prima la storia e leggerla insieme, partendo da che cosa è stato fatto dopo per proteggere le persone. Per i più piccoli ci sono anche le <a href="/formazione/storie-e-racconti/">storie e i racconti</a>.</p>
+<p class="mb-0"><i class="bi bi-info-circle me-2" aria-hidden="true"></i><strong>Per chi lo usa in classe.</strong> Molte pagine parlano di persone morte o rimaste senza casa. Con i più piccoli conviene scegliere prima la storia e leggerla insieme, partendo da che cosa è stato fatto dopo per proteggere le persone. Per i più piccoli ci sono anche le <a href="{{< url "/formazione/storie-e-racconti/" >}}">storie e i racconti</a>.</p>
 </div>
 
 **Come si visita.** Scegli una sala dall'indice. Accanto a ogni scheda c'è l'anno dell'evento; «Tema» indica i dossier che raccontano un rischio attraverso molti eventi. Le schede con la data di un anniversario ancora da venire compaiono nel museo il giorno in cui l'articolo esce.

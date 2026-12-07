@@ -667,6 +667,7 @@ content("Cartografia e aree di emergenza", [
     "Mappa delle aree di attesa e di emergenza comunali.",
     "Riferimento diretto al Piano di Emergenza Comunale.",
     "Orientamento immediato per il cittadino.",
+    "Genzano in 3D: il rilievo del territorio con le aree del Piano (Copernicus DEM).",
 ], N())
 
 content("Numeri utili", [

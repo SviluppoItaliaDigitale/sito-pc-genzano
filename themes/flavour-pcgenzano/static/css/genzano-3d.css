@@ -1,0 +1,72 @@
+/* Genzano in 3D — shortcode genzano-3d (/cartografia/genzano-in-3d/). */
+.g3d { margin: 1.5rem 0; }
+.g3d-stage {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  min-height: 280px;
+  background: #eef3f8;
+  border: 1px solid #c5d3e2;
+  border-radius: 6px;
+  overflow: hidden;
+  touch-action: none;
+}
+.g3d-stage canvas { display: block; }
+.g3d-loading {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  padding: 1rem;
+  text-align: center;
+  color: #1a1a1a;
+}
+.g3d-loading.g3d-fallito { background: #fff8e5; }
+.g3d-comandi {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1rem;
+  align-items: center;
+  margin-top: 0.75rem;
+}
+.g3d-gruppo { display: flex; flex-wrap: wrap; gap: 0.35rem; align-items: center; }
+.g3d-comandi button {
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0.35rem 0.75rem;
+  border: 1px solid #003366;
+  border-radius: 4px;
+  background: #fff;
+  color: #003366;
+  font-weight: 600;
+}
+.g3d-comandi button:hover { background: #e7f0fa; }
+.g3d-comandi button:focus-visible { outline: 3px solid #ffbe2e; outline-offset: 2px; }
+.g3d-comandi button[aria-pressed="true"] { background: #003366; color: #fff; }
+.g3d-scelta label { font-weight: 600; margin-right: 0.25rem; }
+.g3d-scelta select { min-height: 44px; max-width: 100%; }
+.g3d-info { min-height: 1.5em; margin: 0.75rem 0 0.25rem; font-weight: 600; color: #003366; }
+.g3d-legenda {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1.25rem;
+  list-style: none;
+  padding: 0;
+  margin: 0.5rem 0 0;
+  font-size: 0.95rem;
+}
+.g3d-legenda li { display: flex; align-items: center; gap: 0.4rem; }
+.g3d-segno { display: inline-block; width: 18px; height: 18px; flex: 0 0 18px; }
+.g3d-segno-aa { background: #0d6efd; border-radius: 50%; }
+.g3d-segno-as { background: #ea580c; }
+.g3d-segno-ar { width: 0; height: 0; border-left: 9px solid transparent; border-right: 9px solid transparent; border-bottom: 18px solid #198754; }
+.g3d-segno-lago { background: #3b7fc4; border-radius: 4px 9px; }
+.g3d-testo { margin-top: 1rem; }
+@media (max-width: 575.98px) {
+  .g3d-stage { aspect-ratio: 4 / 5; }
+}
+@media print {
+  .g3d { display: none; }
+}

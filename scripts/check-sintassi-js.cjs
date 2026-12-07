@@ -21,6 +21,9 @@ const ECCEZIONI = [
   // Libro che si esplora: la scena 3D richiede WebGL 2 e moduli ES2022 (three.js r160);
   // la versione testuale e le schede A4 dello stesso libro funzionano ovunque.
   /\/vendor\/three\//, /\/js\/libro-3d\.js$/,
+  // Genzano in 3D: rilievo in WebGL con three.js; la versione testuale con la tabella delle
+  // aree e la mappa di /cartografia/ funzionano ovunque.
+  /\/js\/genzano-3d\.js$/,
   // Stampa 3D, nome e cognome sugli oggetti (manifold-3d in WebAssembly, opentype.js, import()
   // dinamico); senza, restano l'immagine dell'oggetto e il file con il solo nominativo.
   /\/js\/stampa3d-nome\.js$/, /\/vendor\/stampa3d\//,

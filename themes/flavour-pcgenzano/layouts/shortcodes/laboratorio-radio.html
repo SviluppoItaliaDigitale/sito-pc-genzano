@@ -113,6 +113,12 @@
       <label for="lr-a-testo">Scrivi un nome, una via o una sigla</label>
       <input type="text" class="form-control" id="lr-a-testo" maxlength="40" autocomplete="off" spellcheck="false" value="Genzano">
     </div>
+    <div class="lf-campo" role="group" aria-labelledby="lr-a-esempi">
+      <p class="mb-1" id="lr-a-esempi">Oppure tocca un esempio</p>
+      {{- range slice "Genzano" "Nemi" "Ariccia" "COC" "112" }}
+      <button type="button" class="btn btn-outline-primary lf-btn me-1 mb-1" data-parola="{{ . }}" aria-pressed="false">{{ . }}</button>
+      {{- end }}
+    </div>
   </div>
   <div class="lf-risultato" role="status" aria-live="polite" hidden></div>
   <div class="table-responsive">

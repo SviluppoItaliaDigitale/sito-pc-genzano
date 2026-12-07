@@ -1,0 +1,29 @@
+{
+  "fonte": "Copernicus DEM GLO-30 (modello digitale della superficie), archivio pubblico su AWS Open Data",
+  "risoluzione_m": 30,
+  "cella_griglia_m": [
+    69,
+    69
+  ],
+  "quota_minima": 90,
+  "quota_massima": 853,
+  "quota_lago_nemi": 319,
+  "quote_aree": {
+    "AA1": 469,
+    "AA2": 465,
+    "AA3": 390,
+    "AA4": 395,
+    "AA5": 395,
+    "AA6": 401,
+    "AA7": 443,
+    "AA8": 360,
+    "AA9": 185,
+    "AA10": 157,
+    "AS1": 348,
+    "AS2": 463,
+    "AR1": 399,
+    "AR2": 400,
+    "AR3": 406,
+    "AR4": 475
+  }
+}
