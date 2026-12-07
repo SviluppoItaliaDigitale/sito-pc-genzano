@@ -1,0 +1,16 @@
+/* Laboratorio delle comunicazioni (shortcode laboratorio-radio). Si aggiunge
+   a laboratorio-fenomeni.css, da cui prende riquadri, comandi e tabelle.
+   Stazione spenta: tratteggio e la parola nel risultato, mai il solo colore. */
+.lr-rete-schema{display:block;width:100%;max-width:520px;height:auto;margin:0 0 1rem}
+.lr-rete-schema[hidden]{display:none}
+.lr-link{stroke:#003366;stroke-width:3}
+.lr-link.lr-spento{stroke:#9aa5b4;stroke-width:2;stroke-dasharray:6 5}
+.lr-nodo circle{fill:#003366;stroke:#fff;stroke-width:2}
+.lr-nodo text{font:600 15px sans-serif;fill:#14223a;stroke:#fff;stroke-width:4px;paint-order:stroke;stroke-linejoin:round}
+.lr-nodo.lr-spento circle{fill:#fff;stroke:#6b7a90;stroke-width:2;stroke-dasharray:4 3}
+.lr-nodo.lr-isolato circle{fill:#b45309}
+.lr-sillabe{list-style:none;padding:0;margin:.4rem 0 0;display:flex;flex-wrap:wrap;gap:.35rem .6rem}
+.lr-sillabe li{border:1px solid #c5d0de;border-radius:4px;padding:.15rem .5rem;background:#fff}
+html.a11y-contrast-invert .lr-sillabe li,html.a11y-contrast-yellow-black .lr-sillabe li{background:transparent}
+@media print{.lr-rete-schema{display:none!important}}
+html.a11y-contrast-invert .lr-nodo text,html.a11y-contrast-yellow-black .lr-nodo text{fill:#fff;stroke:#000}

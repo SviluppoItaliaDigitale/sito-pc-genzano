@@ -1,0 +1,130 @@
+{{- /*
+  Shortcode laboratorio-radio — un modello didattico sulle comunicazioni di
+  emergenza per volta, nella pagina /formazione/laboratorio-delle-comunicazioni/.
+  Uso: {{< laboratorio-radio modello="orizzonte" >}}; modelli: orizzonte,
+  rete, alfabeto.
+  Usa lo stile del Laboratorio dei fenomeni (css/laboratorio-fenomeni.css) più
+  css/laboratorio-radio.css; lo script è js/laboratorio-radio.js.
+  Senza JavaScript ogni modello mostra una tabella già calcolata al build con
+  le stesse formule e gli stessi dati dello script.
+  Formule e fonti (le stesse nella pagina, sezione «Fonti»):
+  - orizzonte: d = radice(2 k a h), k = 4/3 (ITU-R P.834-2), a = 6.370 km
+    (ITU-R P.617-4): d ≈ 4,12 x radice(h) km con h in metri; due stazioni:
+    somma dei due orizzonti. Terreno liscio, senza ostacoli.
+  - rete: schema di fantasia (nessuna rete reale del Gruppo), ricerca in
+    ampiezza dei collegamenti ancora attivi verso la sala operativa.
+  - alfabeto: Reg. (UE) 923/2012, SERA.14020, tabella S14-2 (Juliett, Whiskey).
+  Nessuna frequenza, nessun dato operativo. Nasce il 07/12/2026 (progetto I08).
+*/ -}}
+{{- $m := .Get "modello" -}}
+{{- $validi := slice "orizzonte" "rete" "alfabeto" -}}
+{{- if not (in $validi $m) }}{{ errorf "laboratorio-radio: modello %q non valido (%s)" $m .Position }}{{ end -}}
+{{- if not (.Page.Store.Get "lr-caricato") }}
+{{- .Page.Store.Set "lr-caricato" true -}}
+{{- $vc := readFile "themes/flavour-pcgenzano/static/css/laboratorio-fenomeni.css" | hash.FNV32a -}}
+{{- $vr := readFile "themes/flavour-pcgenzano/static/css/laboratorio-radio.css" | hash.FNV32a -}}
+{{- $vj := readFile "themes/flavour-pcgenzano/static/js/laboratorio-radio.js" | hash.FNV32a -}}
+<link rel="stylesheet" href="{{ "css/laboratorio-fenomeni.css" | relURL }}?v={{ $vc }}">
+<link rel="stylesheet" href="{{ "css/laboratorio-radio.css" | relURL }}?v={{ $vr }}">
+<script defer src="{{ "js/laboratorio-radio.js" | relURL }}?v={{ $vj }}"></script>
+{{- end }}
+
+{{- if eq $m "orizzonte" }}
+<div class="lf no-gloss" data-modello="orizzonte" id="lr-orizzonte">
+  <div class="lf-comandi" hidden>
+    <div class="lf-campo">
+      <label for="lr-o-a">Prima antenna: <output for="lr-o-a" id="lr-o-a-val">2</output> metri da terra</label>
+      <input type="range" class="form-range" id="lr-o-a" min="1" max="50" step="1" value="2">
+    </div>
+    <div class="lf-campo">
+      <label for="lr-o-b">Seconda antenna: <output for="lr-o-b" id="lr-o-b-val">2</output> metri da terra</label>
+      <input type="range" class="form-range" id="lr-o-b" min="1" max="500" step="1" value="2">
+    </div>
+  </div>
+  <div class="lf-risultato" role="status" aria-live="polite" hidden></div>
+  <div class="table-responsive">
+  <table class="table lf-tabella">
+    <caption>Distanza massima in linea retta fra due antenne su terreno liscio, secondo la loro altezza</caption>
+    <thead><tr><th scope="col">Prima antenna</th><th scope="col">Seconda antenna</th><th scope="col">Distanza massima</th></tr></thead>
+    <tbody>
+    {{- range slice (slice 2 2) (slice 2 10) (slice 2 30) (slice 2 100) (slice 2 500) (slice 10 500) }}
+      {{- $a := index . 0 }}{{ $b := index . 1 -}}
+      {{- $d := mul 4.12 (add (math.Sqrt $a) (math.Sqrt $b)) -}}
+      <tr><th scope="row" class="text-body">{{ $a }} metri</th><td>{{ $b }} metri</td><td>circa {{ lang.FormatNumber 0 (math.Round $d) }} chilometri</td></tr>
+    {{- end }}
+    </tbody>
+  </table>
+  </div>
+</div>
+
+{{- else if eq $m "rete" }}
+{{- /* Stazioni e collegamenti: gli stessi in js/laboratorio-radio.js (RETE). */ -}}
+{{- $stazioni := slice
+  (dict "id" "sala" "nome" "Sala operativa" "x" 70 "y" 150)
+  (dict "id" "ponte" "nome" "Ponte radio sulla collina" "x" 250 "y" 60)
+  (dict "id" "a" "nome" "Squadra A" "x" 430 "y" 40)
+  (dict "id" "b" "nome" "Squadra B" "x" 430 "y" 150)
+  (dict "id" "c" "nome" "Squadra C" "x" 250 "y" 250)
+  (dict "id" "area" "nome" "Area di attesa" "x" 430 "y" 260) -}}
+{{- $link := slice (slice "sala" "ponte") (slice "ponte" "a") (slice "ponte" "b") (slice "ponte" "c") (slice "a" "b") (slice "b" "area") (slice "c" "area") (slice "sala" "c") -}}
+<div class="lf no-gloss" data-modello="rete" id="lr-rete">
+  <div class="lf-comandi" hidden>
+    <fieldset class="lf-campo">
+      <legend>Stazioni spente o fuori uso</legend>
+      {{- range after 1 $stazioni }}
+      <div class="form-check"><input class="form-check-input" type="checkbox" id="lr-r-{{ .id }}" value="{{ .id }}"><label class="form-check-label" for="lr-r-{{ .id }}">{{ .nome }}</label></div>
+      {{- end }}
+    </fieldset>
+  </div>
+  <svg class="lr-rete-schema" viewBox="0 0 500 300" role="img" aria-labelledby="lr-rete-titolo" hidden>
+    <title id="lr-rete-titolo">Schema della rete: le linee sono i collegamenti radio possibili fra le stazioni; il risultato è scritto anche a parole</title>
+    {{- range $link }}
+    {{- $p := index (where $stazioni "id" (index . 0)) 0 }}{{ $q := index (where $stazioni "id" (index . 1)) 0 }}
+    <line class="lr-link" data-da="{{ index . 0 }}" data-a="{{ index . 1 }}" x1="{{ $p.x }}" y1="{{ $p.y }}" x2="{{ $q.x }}" y2="{{ $q.y }}"/>
+    {{- end }}
+    {{- range $stazioni }}
+    <g class="lr-nodo" data-id="{{ .id }}"><circle cx="{{ .x }}" cy="{{ .y }}" r="16"/><text x="{{ .x }}" y="{{ add .y 34 }}" text-anchor="middle">{{ .nome }}</text></g>
+    {{- end }}
+  </svg>
+  <div class="lf-risultato" role="status" aria-live="polite" hidden></div>
+  <div class="table-responsive">
+  <table class="table lf-tabella">
+    <caption>Collegamenti radio possibili nello schema di esempio</caption>
+    <thead><tr><th scope="col">Stazione</th><th scope="col">Può parlare direttamente con</th></tr></thead>
+    <tbody>
+    {{- range $stazioni }}
+      {{- $id := .id }}{{ $vicini := slice -}}
+      {{- range $link }}
+        {{- if eq (index . 0) $id }}{{ $vicini = $vicini | append (index (where $stazioni "id" (index . 1)) 0).nome }}{{ end -}}
+        {{- if eq (index . 1) $id }}{{ $vicini = $vicini | append (index (where $stazioni "id" (index . 0)) 0).nome }}{{ end -}}
+      {{- end }}
+      <tr><th scope="row" class="text-body">{{ .nome }}</th><td>{{ delimit $vicini ", " " e " }}</td></tr>
+    {{- end }}
+    </tbody>
+  </table>
+  </div>
+</div>
+
+{{- else if eq $m "alfabeto" }}
+{{- $alfa := slice "Alfa" "Bravo" "Charlie" "Delta" "Echo" "Foxtrot" "Golf" "Hotel" "India" "Juliett" "Kilo" "Lima" "Mike" "November" "Oscar" "Papa" "Quebec" "Romeo" "Sierra" "Tango" "Uniform" "Victor" "Whiskey" "X-ray" "Yankee" "Zulu" -}}
+<div class="lf no-gloss" data-modello="alfabeto" id="lr-alfabeto">
+  <div class="lf-comandi" hidden>
+    <div class="lf-campo">
+      <label for="lr-a-testo">Scrivi un nome, una via o una sigla</label>
+      <input type="text" class="form-control" id="lr-a-testo" maxlength="40" autocomplete="off" spellcheck="false" value="Genzano">
+    </div>
+  </div>
+  <div class="lf-risultato" role="status" aria-live="polite" hidden></div>
+  <div class="table-responsive">
+  <table class="table lf-tabella">
+    <caption>Alfabeto fonetico internazionale (SERA.14020, tabella S14-2)</caption>
+    <thead><tr><th scope="col">Lettera</th><th scope="col">Parola</th></tr></thead>
+    <tbody>
+    {{- range $i, $p := $alfa }}
+      <tr><th scope="row" class="text-body">{{ substr $p 0 1 }}</th><td>{{ $p }}</td></tr>
+    {{- end }}
+    </tbody>
+  </table>
+  </div>
+</div>
+{{- end }}

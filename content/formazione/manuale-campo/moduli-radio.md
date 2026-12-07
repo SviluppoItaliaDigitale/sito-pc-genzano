@@ -127,7 +127,7 @@ L'alfabeto fonetico **NATO** è lo standard internazionale per la trasmissione d
 | G | **GOLF** | golf | Genova |
 | H | **HOTEL** | ho-tel | Hotel |
 | I | **INDIA** | in-dia | Imola |
-| J | **JULIET** | giù-li-et | Jesolo |
+| J | **JULIETT** | giù-li-et | Jesolo |
 | K | **KILO** | ki-lo | Kursaal |
 | L | **LIMA** | li-ma | Livorno |
 | M | **MIKE** | ma-ik | Milano |
@@ -140,7 +140,7 @@ L'alfabeto fonetico **NATO** è lo standard internazionale per la trasmissione d
 | T | **TANGO** | tan-go | Torino |
 | U | **UNIFORM** | iu-ni-form | Udine |
 | V | **VICTOR** | vic-tar | Venezia |
-| W | **WHISKY** | uiss-chi | Washington |
+| W | **WHISKEY** | uiss-chi | Washington |
 | X | **X-RAY** | ecs-rei | Xantia |
 | Y | **YANKEE** | ian-chi | York |
 | Z | **ZULU** | zu-lu | Zara |

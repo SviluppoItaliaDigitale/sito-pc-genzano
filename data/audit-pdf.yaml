@@ -840,8 +840,8 @@ documenti:
   verdict: TERZO
 - path: /manuali/presentazione-struttura-sito.pdf
   file: presentazione-struttura-sito.pdf
-  size_kb: 2560.1
-  sha256: ce620dd832ca27a0bd5668b6f616d1a646365596bdbafd1a5b38710ec7ff2cc0
+  size_kb: 2560.0
+  sha256: 05ba03a7336a2352a358cdbcd155dca044583bf25f86f1968be4cf43ba08dde7
   searchable: true
   tagged: true
   language: en-US

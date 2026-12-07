@@ -784,11 +784,11 @@ content("Dossier interattivi — racconti visivi", [
 ], N(), fonti="Immagini con licenza aperta: NASA · Copernicus / ESA")
 
 # Dal 07/12/2026, progetti dell'audit strategico.
-content("Laboratorio dei fenomeni e Museo delle calamità", [
+content("Laboratori e Museo delle calamità", [
     "Laboratorio dei fenomeni: modelli semplici di terremoto, allagamento, frana, incendio e vulcano.",
-    "Ogni modello dice che cosa non può dire e rimanda all'esperimento da fare con le mani.",
+    "Laboratorio delle comunicazioni: orizzonte radio, reti che perdono una stazione, alfabeto fonetico.",
     "Museo digitale delle calamità: i grandi eventi del passato in sale per tipo di rischio, con ciò che ci hanno insegnato.",
-], N(), fonti="INGV · Regione Lazio (DGR 117/2020) · DPC · dossier e articoli del sito")
+], N(), fonti="INGV · Regione Lazio (DGR 117/2020) · ITU-R P.834 e P.617 · Reg. (UE) 923/2012 · DPC")
 
 content("Crea la mia lezione e Modalità Aula", [
     "Il docente sceglie classe, minuti e argomento: il sito compone la lezione con schede, storie, giochi ed esperimenti già pubblicati.",

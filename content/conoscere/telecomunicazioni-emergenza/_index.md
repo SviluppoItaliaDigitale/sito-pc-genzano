@@ -44,4 +44,5 @@ Fonte: [sito ufficiale IT-alert](https://www.it-alert.it/) (Dipartimento della P
 
 - [La Rete Radio nazionale di emergenza](/conoscere/telecomunicazioni-emergenza/rete-zamberletti/)
 - [Soccorso e gestione dell'emergenza](/conoscere/le-quattro-fasi/soccorso/)
+- [Laboratorio delle comunicazioni di emergenza](/formazione/laboratorio-delle-comunicazioni/): fin dove arriva una radio, reti con più strade, alfabeto fonetico.
 - [Diventa volontario](/diventa-volontario/) — anche le radiocomunicazioni sono un modo di contribuire.
