@@ -49,14 +49,20 @@ async function avvia() {
     return;
   }
 
+  // Una richiesta appesa (rete mobile instabile) non deve lasciare il caricamento
+  // senza fine: dopo 20 secondi si rinuncia e si porta alla versione testuale.
   let g;
+  const ctrl = typeof AbortController === 'function' ? new AbortController() : null;
+  const limite = ctrl ? setTimeout(() => ctrl.abort(), 20000) : null;
   try {
-    const r = await fetch(dati.griglia);
+    const r = await fetch(dati.griglia, ctrl ? { signal: ctrl.signal } : undefined);
     if (!r.ok) throw new Error('HTTP ' + r.status);
     g = await r.json();
   } catch (e) {
-    nonParte('griglia non letta: ' + e.message);
+    nonParte('griglia non letta: ' + (e.name === 'AbortError' ? 'tempo scaduto' : e.message));
     return;
+  } finally {
+    if (limite) clearTimeout(limite);
   }
 
   const { ovest, sud, est, nord } = g.riquadro;
