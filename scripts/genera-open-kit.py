@@ -183,7 +183,12 @@ COMPONENTI = [
         "css": [],
         "uso": "Prepara data/aree_emergenza.yaml con le aree del tuo Piano comunale (id, tipo AA/AS/AR, nome, "
                "indirizzo, lat, lon: struttura in genzano-3d.html), cambia in genera-genzano-3d.py il riquadro "
-               "attorno al tuo Comune, poi pip install rasterio pyyaml e python3 scripts/genera-genzano-3d.py: "
+               "attorno al tuo Comune (OVEST, SUD, EST, NORD e il numero di celle NX, NY) e la tessera Copernicus "
+               "nella costante URL: ogni tessera copre un grado di latitudine e uno di longitudine e il nome porta "
+               "l'angolo in basso a sinistra (N41_00_E012_00 vale da 41° a 42° N e da 12° a 13° E; un riquadro a "
+               "cavallo di due tessere va letto da entrambe). Il generatore riconosce il Lago di Nemi dalla "
+               "costante LAGO e si ferma se non lo trova: se nel tuo riquadro c'è un lago, metti lì un suo punto; "
+               "se non c'è, togli il controllo e scrivi una maschera del lago tutta a zero. Poi pip install rasterio pyyaml e python3 scripts/genera-genzano-3d.py: "
                "scrive la griglia delle quote e le quote delle aree. Nella pagina: {{< genzano-3d >}}. La nota di "
                "licenza Copernicus la scrive lo shortcode e va lasciata. Le aree vengono solo dal Piano ufficiale.",
         "non_inclusi": "three.js r160 (licenza MIT): three.module.min.js e OrbitControls.js dal pacchetto npm "
