@@ -1,0 +1,40 @@
+{{- /*
+  Shortcode museo-sala — i pezzi di una sala del Museo digitale delle calamità
+  (/museo-delle-calamita/). Uso: {{< museo-sala id="terremoti" >}}.
+  I dati sono in data/museo_calamita.yaml: per ogni pezzo la pagina del sito a
+  cui rimanda, l'anno dell'evento, il luogo e l'ordine. Titolo e descrizione si
+  leggono dalla pagina, già passata dai gate editoriali: il museo non scrive
+  fatti nuovi. Una pagina che non è nella build (data futura) si salta e
+  compare da sola il giorno in cui va online. I pezzi escono nell'ordine
+  del file, che è già ordinato per tempo (campo ordine).
+  Nasce il 07/12/2026 (progetto I06 dell'audit strategico).
+*/ -}}
+{{- $id := .Get "id" -}}
+{{- $sala := index (where site.Data.museo_calamita.sale "id" $id) 0 -}}
+{{- if not $sala }}{{ errorf "museo-sala: sala %q inesistente in data/museo_calamita.yaml (%s)" $id .Position }}{{ end -}}
+{{- if not (.Page.Store.Get "museo-caricato") }}
+{{- .Page.Store.Set "museo-caricato" true -}}
+{{- $vc := readFile "themes/flavour-pcgenzano/static/css/museo-calamita.css" | hash.FNV32a -}}
+<link rel="stylesheet" href="{{ "css/museo-calamita.css" | relURL }}?v={{ $vc }}">
+{{- end }}
+<ol class="museo-pezzi" aria-label="{{ $sala.titolo }}: pezzi esposti in ordine di tempo">
+{{- range $sala.pezzi }}
+  {{- if not (fileExists (printf "content/%s" .pagina)) }}{{ errorf "museo-sala: pagina %q inesistente in data/museo_calamita.yaml" .pagina }}{{ end -}}
+  {{- $voce := . -}}
+  {{- $percorso := printf "/%s" (strings.TrimSuffix ".md" (strings.TrimSuffix "/_index.md" .pagina)) -}}
+  {{- with site.GetPage $percorso }}
+  {{- $tipo := "Articolo" -}}
+  {{- if eq .Section "dossier" }}{{ $tipo = "Dossier interattivo" }}{{ else if eq .Section "storia" }}{{ $tipo = "Linea del tempo" }}{{ end }}
+  <li class="museo-pezzo">
+    <span class="museo-anno">{{ with $voce.anno }}{{ . }}{{ else }}Tema{{ end }}</span>
+    <div class="museo-scheda">
+      <h3 class="museo-titolo"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+      <p class="museo-meta"><span>{{ $tipo }}</span>{{ with $voce.luogo }} · <span>{{ . }}</span>{{ end }}</p>
+      {{- with .Description }}
+      <p class="museo-desc">{{ . }}</p>
+      {{- end }}
+    </div>
+  </li>
+  {{- end }}
+{{- end }}
+</ol>

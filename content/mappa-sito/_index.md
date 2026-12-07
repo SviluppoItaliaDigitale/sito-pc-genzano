@@ -586,6 +586,11 @@ In questa pagina trovi **tutte le sezioni del sito** organizzate per tema. Se sa
   <p class="ms-card-title">Storia del territorio</p>
   <p class="ms-card-desc">Linea del tempo dei Castelli Romani: natura vulcanica, terremoti storici, evoluzione del sistema di protezione civile. Ogni voce con fonte istituzionale.</p>
 </a>
+<a class="ms-card ms-edu" href="/museo-delle-calamita/">
+  <div class="ms-card-icon"><i class="bi bi-bank"></i></div>
+  <p class="ms-card-title">Museo digitale delle calamità</p>
+  <p class="ms-card-desc">Terremoti, alluvioni, frane, eruzioni e incidenti industriali in sale ordinate per tempo, con i dossier e gli articoli che li raccontano.</p>
+</a>
 <a class="ms-card ms-edu" href="/lanterna/">
   <div class="ms-card-icon"><i class="bi bi-lightbulb"></i></div>
   <p class="ms-card-title">Modalità Lanterna</p>
