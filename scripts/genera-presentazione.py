@@ -690,7 +690,7 @@ content("Accademia della prevenzione — corsi brevi con attestato", [
 
 content("Quanto sei preparato — autovalutazione", [
     "Quiz non giudicante: le domande si adattano alla tua situazione (solo o in famiglia, casa o appartamento, animali).",
-    "Alla fine, un profilo di preparazione e un piano d'azione su misura.",
+    "Alla fine, un profilo di preparazione e un programma personale a passi: ogni passo fatto alza l'indice di preparazione.",
     "Nessuna risposta inviata o salvata online: tutto resta sul tuo dispositivo.",
 ], N())
 

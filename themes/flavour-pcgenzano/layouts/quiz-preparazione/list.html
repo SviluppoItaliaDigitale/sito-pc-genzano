@@ -16,7 +16,7 @@
 
       {{/* Contenitore del quiz: riempito da static/js/quiz-preparazione.js.
            data-pagefind-ignore: il quiz non va indicizzato dalla ricerca. */}}
-      <div id="quiz-app" data-pagefind-ignore aria-live="polite">
+      <div id="quiz-app" data-pagefind-ignore>
         <noscript>
           <div class="alert alert-warning" role="alert">
             <p class="mb-0">Il quiz richiede JavaScript. Puoi comunque consultare direttamente la guida:
@@ -26,6 +26,9 @@
           </div>
         </noscript>
       </div>
+      {{/* Riga di stato del programma personale: annuncia solo l'esito di
+           «Segna come fatto», senza far rileggere tutto il risultato. */}}
+      <p id="quiz-stato" class="visually-hidden" role="status"></p>
 
     </div>
   </div>

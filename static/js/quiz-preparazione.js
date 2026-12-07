@@ -2,13 +2,14 @@
  *
  * Quiz adattivo: le domande di approfondimento dipendono dalla situazione
  * dichiarata (con chi vivi, casa, auto, animali). Alla fine: profilo di
- * preparazione + piano d'azione personalizzato (le cose che ti aiuterebbero
- * di più), badge PNG scaricabile (canvas) e versione stampabile (window.print).
+ * preparazione + programma personale a passi da spuntare, in ordine di utilità,
+ * con l'indice che si aggiorna (dal 07/12/2026), badge PNG scaricabile (canvas)
+ * e versione stampabile (window.print).
  *
  * Tutto sul dispositivo: nessuna risposta inviata, nessun backend, niente
- * librerie esterne. localStorage solo per non perdere le risposte a un refresh.
+ * librerie esterne. localStorage per le risposte e per i passi fatti (data).
  * Tono non giudicante: niente voti, solo "ecco cosa puoi rafforzare".
- * Accessibile: radiogroup nativi, navigazione da tastiera, aria-live.
+ * Accessibile: radiogroup nativi, navigazione da tastiera, riga di stato.
  */
 (function () {
   "use strict";
@@ -72,8 +73,10 @@
 
   // Per ogni "lacuna" possibile: l'azione consigliata e il link di supporto.
   var AZIONI = {
-    kit:           { t: "Prepara un kit di emergenza essenziale: acqua, torcia, radio a pile, power bank, fischietto, documenti.", l: "rischi-prevenzione/kit-emergenza/" },
-    acqua:         { t: "Tieni in casa una scorta d'acqua potabile per qualche giorno.", l: "rischi-prevenzione/kit-emergenza/" },
+    kit:           { t: "Prepara un kit di emergenza essenziale: acqua, torcia, radio a pile, power bank, fischietto, documenti.", l: "rischi-prevenzione/kit-emergenza/",
+                     s: { t: "Prepara la lista della spesa", l: "calcolatore-scorta/" } },
+    acqua:         { t: "Tieni in casa una scorta d'acqua potabile per qualche giorno.", l: "rischi-prevenzione/kit-emergenza/",
+                     s: { t: "Calcola quanta ne serve", l: "calcolatore-scorta/" } },
     documenti:     { t: "Fai delle copie dei documenti importanti e conservane una versione digitale.", l: "piano-familiare/" },
     numeri:        { t: "Salva i numeri utili e ricorda: nel Lazio in emergenza si chiama il 112.", l: "numeri-utili/" },
     interruttori:  { t: "Impara dove e come chiudere gas, acqua e corrente di casa.", l: "rischi-prevenzione/" },
@@ -147,24 +150,100 @@
     if (primo) primo.focus();
   }
 
+  // ── Programma personale (I02, dal 07/12/2026) ───────────────────────────
+  // Le lacune diventano passi da spuntare, in ordine di utilità. I passi fatti
+  // si salvano solo nel browser (chiave a parte): l'indice e il profilo si
+  // aggiornano senza rifare il quiz. Il primo passo è sempre il più utile
+  // per la situazione dichiarata (persone fragili e bambini prima di tutto).
+  var KEY_PASSI = "pcgenzano-programma-preparazione";
+  var PRIORITA = ["numeri", "fragili_lista", "bambini_sanno", "piano", "kit", "acqua",
+    "aree", "interruttori", "documenti", "italert", "animali_kit", "auto_kit"];
+  var passi = {};
+  // Lo stato salvato può essere corrotto o modificato a mano: si tengono solo
+  // le coppie id noto → data AAAA-MM-GG (in strict mode scrivere su una
+  // stringa o un numero letti dal JSON lancerebbe un errore al primo clic).
+  try {
+    var grezzo = JSON.parse(localStorage.getItem(KEY_PASSI));
+    if (grezzo && typeof grezzo === "object" && !Array.isArray(grezzo)) {
+      Object.keys(grezzo).forEach(function (k) {
+        if (Object.prototype.hasOwnProperty.call(AZIONI, k) && /^\d{4}-\d{2}-\d{2}$/.test(String(grezzo[k]))) passi[k] = grezzo[k];
+      });
+    }
+  } catch (e) { passi = {}; }
+  function salvaPassi() { try { localStorage.setItem(KEY_PASSI, JSON.stringify(passi)); } catch (e) {} }
+  function dataItaliana(iso) {
+    var p = String(iso).split("-");
+    var d = new Date(+p[0], +p[1] - 1, +p[2]);
+    return isNaN(d) ? "" : d.toLocaleDateString("it-IT", { day: "numeric", month: "long", year: "numeric" });
+  }
+  function oggiIso() {
+    var d = new Date();
+    return d.getFullYear() + "-" + ("0" + (d.getMonth() + 1)).slice(-2) + "-" + ("0" + d.getDate()).slice(-2);
+  }
+
   // ── Analisi e risultato ──────────────────────────────────────────────────
   function analizza() {
     var lista = attive();
-    var forza = [], lacune = [];
+    var forza = [], aperti = [], fatti = [];
     lista.forEach(function (d) {
       if (!AZIONI[d.id]) return; // le 4 domande "situazione" non sono punteggiate
-      var v = ans[d.id];
-      if (v === "si") forza.push(PUNTI_FORZA[d.id]);
-      else lacune.push(AZIONI[d.id]); // "no" o "parziale"
+      if (ans[d.id] === "si") forza.push(PUNTI_FORZA[d.id]);
+      else if (passi[d.id]) fatti.push(d.id); // "no" o "parziale", poi fatto
+      else aperti.push(d.id);
     });
-    var tot = forza.length + lacune.length;
-    var quota = tot ? forza.length / tot : 0;
+    function ordina(a, b) { return PRIORITA.indexOf(a) - PRIORITA.indexOf(b); }
+    aperti.sort(ordina); fatti.sort(ordina);
+    var tot = forza.length + aperti.length + fatti.length;
+    var pronti = forza.length + fatti.length;
+    var quota = tot ? pronti / tot : 0;
     var tier;
     if (quota >= 0.8) tier = { id: "alto", t: "Ben preparato", d: "Hai già le basi solide. Mancano pochi dettagli per essere completo." };
     else if (quota >= 0.45) tier = { id: "medio", t: "A buon punto", d: "Sei sulla strada giusta. Ecco le cose che farebbero la differenza per te." };
     else tier = { id: "base", t: "Da rafforzare", d: "Nessun giudizio: si parte sempre da qui. Ecco i primi passi più utili." };
-    return { tier: tier, forza: forza, lacune: lacune.slice(0, 6), totLacune: lacune.length };
+    return { tier: tier, forza: forza,
+      aperti: aperti, fatti: fatti, pronti: pronti, tot: tot, totLacune: aperti.length };
   }
+
+  // Aggiorna sul posto il passo, l'indice e il profilo: niente nuovo disegno
+  // della pagina, così il fuoco resta sul pulsante e il lettore di schermo
+  // annuncia solo la riga di stato (#quiz-stato), non l'intero risultato.
+  // Etichetta fissa: lo stato lo dice aria-pressed (pattern APG del pulsante a levetta).
+  function etichettaPasso(fatto) {
+    return (fatto ? '<span aria-hidden="true">✓ </span>' : "") + "Segna come fatto";
+  }
+  var TESTO_COMPLETO = "Hai completato tutti i passi del tuo programma: tieni il kit aggiornato e rifai il quiz ogni tanto.";
+
+  function aggiornaPasso(b, id) {
+    var r = analizza(), fatto = !!passi[id], li = b.parentNode;
+    li.className = "quiz-passo" + (fatto ? " quiz-passo-fatto" : "");
+    var dt = li.querySelector(".quiz-passo-data");
+    if (fatto && !dt) {
+      dt = document.createElement("span"); dt.className = "quiz-passo-data";
+      li.insertBefore(dt, b);
+    }
+    if (fatto) dt.textContent = "Fatto il " + dataItaliana(passi[id]) + ".";
+    else if (dt) li.removeChild(dt);
+    b.setAttribute("aria-pressed", fatto ? "true" : "false");
+    b.innerHTML = etichettaPasso(fatto);
+    var fine = app.querySelector(".quiz-completo");
+    if (!r.aperti.length && !fine) {
+      fine = document.createElement("p"); fine.className = "quiz-sez quiz-completo";
+      fine.textContent = TESTO_COMPLETO;
+      app.querySelector(".quiz-programma").insertAdjacentElement("afterend", fine);
+    } else if (r.aperti.length && fine) fine.parentNode.removeChild(fine);
+    app.querySelector(".quiz-indice strong").textContent = r.pronti + " su " + r.tot;
+    var pr = app.querySelector(".quiz-indice-barra");
+    pr.value = r.pronti; pr.textContent = r.pronti + " su " + r.tot;
+    var badge = app.querySelector(".quiz-badge");
+    badge.className = "quiz-badge quiz-badge-" + r.tier.id;
+    badge.setAttribute("aria-label", "Profilo di preparazione: " + r.tier.t);
+    badge.querySelector(".quiz-badge-tier").textContent = r.tier.t;
+    app.querySelector(".quiz-risultato-intro").textContent = r.tier.d;
+    document.getElementById("quiz-stato").textContent = (fatto ? "Passo segnato come fatto. " : "Segno tolto. ") +
+      "Indice di preparazione: " + r.pronti + " su " + r.tot + ". Profilo: " + r.tier.t + ".";
+    rAttuale = r;
+  }
+  var rAttuale = null;
 
   function rendiRisultato() {
     var r = analizza();
@@ -180,17 +259,33 @@
       r.forza.forEach(function (f) { h += "<li>" + esc(f) + "</li>"; });
       h += "</ul>";
     }
-    if (r.lacune.length) {
-      h += '<h2 class="quiz-sez">Cosa ti aiuterebbe di più</h2><ol class="quiz-lacune">';
-      r.lacune.forEach(function (a) {
-        h += '<li><span>' + esc(a.t) + '</span> <a href="' + esc(url(a.l)) + '">Vai alla guida</a></li>';
+    h += '<h2 class="quiz-sez" id="quiz-indice-titolo">Il tuo indice di preparazione</h2>' +
+      '<p class="quiz-indice">Già pronte: <strong>' + r.pronti + " su " + r.tot + "</strong>.</p>" +
+      '<progress class="quiz-indice-barra" max="' + r.tot + '" value="' + r.pronti +
+      '" aria-labelledby="quiz-indice-titolo">' + r.pronti + " su " + r.tot + "</progress>";
+
+    if (r.aperti.length || r.fatti.length) {
+      h += '<h2 class="quiz-sez">Il tuo programma, un passo alla volta</h2>' +
+        '<p class="quiz-programma-nota">I passi sono in ordine di utilità per la tua situazione. ' +
+        "Un consiglio: uno alla settimana. Quando ne fai uno, segnalo: l'indice si aggiorna e resta solo in questo browser.</p>" +
+        '<ol class="quiz-programma">';
+      r.aperti.concat(r.fatti).forEach(function (id) {
+        var a = AZIONI[id], fatto = !!passi[id];
+        h += '<li class="quiz-passo' + (fatto ? " quiz-passo-fatto" : "") + '">' +
+          '<span class="quiz-passo-testo" id="passo-' + esc(id) + '">' + esc(a.t) + "</span> " +
+          '<a href="' + esc(url(a.l)) + '">Vai alla guida</a>' +
+          (a.s ? ' · <a href="' + esc(url(a.s.l)) + '">' + esc(a.s.t) + "</a>" : "") +
+          (fatto ? '<span class="quiz-passo-data">Fatto il ' + esc(dataItaliana(passi[id])) + ".</span>" : "") +
+          '<button type="button" class="quiz-btn quiz-btn-sec quiz-passo-btn no-print" data-passo="' + esc(id) +
+          '" aria-describedby="passo-' + esc(id) + '" aria-pressed="' + (fatto ? "true" : "false") + '">' +
+          etichettaPasso(fatto) + "</button></li>";
       });
       h += "</ol>";
-      if (r.totLacune > r.lacune.length) {
-        h += '<p class="quiz-altre small">Ci sono altri punti da rafforzare: un passo alla volta, parti da questi.</p>';
-      }
-    } else {
-      h += '<p class="quiz-sez">Hai risposto sì a tutto: complimenti, sei davvero preparato. Tieni il kit aggiornato e rifai il quiz ogni tanto.</p>';
+    }
+    if (!r.aperti.length) {
+      h += '<p class="quiz-sez' + (r.fatti.length ? " quiz-completo" : "") + '">' + (r.fatti.length
+        ? TESTO_COMPLETO
+        : "Hai risposto sì a tutto: complimenti, sei davvero preparato. Tieni il kit aggiornato e rifai il quiz ogni tanto.") + "</p>";
     }
 
     h += '<div class="quiz-azioni no-print">' +
@@ -204,13 +299,22 @@
     app.innerHTML = h;
     app.querySelector(".quiz-risultato").setAttribute("tabindex", "-1");
     app.querySelector(".quiz-risultato").focus();
+    rAttuale = r;
 
     app.querySelector('[data-az="rifai"]').addEventListener("click", function () {
-      ans = {}; idx = 0; salva(); rendiDomanda();
+      ans = {}; passi = {}; idx = 0; salva(); salvaPassi(); rendiDomanda();
+    });
+    app.querySelectorAll("[data-passo]").forEach(function (b) {
+      b.addEventListener("click", function () {
+        var id = b.getAttribute("data-passo");
+        if (passi[id]) delete passi[id]; else passi[id] = oggiIso();
+        salvaPassi();
+        aggiornaPasso(b, id);
+      });
     });
     app.querySelector('[data-az="stampa"]').addEventListener("click", function () { window.print(); });
-    app.querySelector('[data-az="badge"]').addEventListener("click", function () { scaricaBadge(r, oggi); });
-    app.querySelector('[data-az="attestato"]').addEventListener("click", function () { scaricaAttestato(r, oggi); });
+    app.querySelector('[data-az="badge"]').addEventListener("click", function () { scaricaBadge(rAttuale, oggi); });
+    app.querySelector('[data-az="attestato"]').addEventListener("click", function () { scaricaAttestato(rAttuale, oggi); });
   }
 
   // ── Attestato simbolico A4 generato su canvas ───────────────────────────
@@ -297,7 +401,7 @@
     x.fillStyle = "#1a1a1a";
     x.font = "24px Arial, sans-serif";
     x.fillText(
-      r.forza.length + " punti di forza  ·  " + r.totLacune + " punti da rafforzare",
+      r.pronti + " punti di forza  ·  " + r.totLacune + " punti da rafforzare",
       W / 2, 1110
     );
     // Data e luogo
