@@ -1,17 +1,17 @@
 {
-  "aggiornato": "2026-12-07T12:05",
+  "aggiornato": "2026-12-07T13:05",
   "data_lunga": "lunedì 7 dicembre 2026",
-  "aggiornato_label": "lunedì 7 dicembre 2026, ore 12:05",
+  "aggiornato_label": "lunedì 7 dicembre 2026, ore 13:05",
   "alba": "07:22",
   "tramonto": "16:38",
   "corrente": {
-    "temp": 8.5,
-    "percepita": 6.6,
+    "temp": 9.0,
+    "percepita": 6.7,
     "cielo": "Coperto",
     "icona": "<g><g><ellipse cx=\"28.0\" cy=\"33.6\" rx=\"25.8\" ry=\"12.5\" fill=\"#cfd8e0\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><circle cx=\"16.8\" cy=\"28.0\" r=\"11.5\" fill=\"#cfd8e0\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><circle cx=\"36.8\" cy=\"25.6\" r=\"9.9\" fill=\"#cfd8e0\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><circle cx=\"28.0\" cy=\"20.8\" r=\"11.5\" fill=\"#cfd8e0\" stroke=\"#9aa7b4\" stroke-width=\"1\"/></g></g>",
-    "umidita": 77,
-    "vento": 5,
-    "raffiche": 20
+    "umidita": 75,
+    "vento": 7,
+    "raffiche": 18
   },
   "giorni": [
     {
@@ -34,7 +34,7 @@
       "tmin": 4,
       "pioggia": 0,
       "pioggia_mm": 0,
-      "raffiche": 25,
+      "raffiche": 24,
       "uv": 2,
       "uv_label": "basso"
     },
@@ -73,13 +73,13 @@
     },
     {
       "nome": "Rieti",
-      "tmax": 8,
+      "tmax": 9,
       "tmin": -1,
       "cielo": "Parzialmente nuvoloso"
     },
     {
       "nome": "Roma",
-      "tmax": 10,
+      "tmax": 11,
       "tmin": 1,
       "cielo": "Coperto"
     },
@@ -91,9 +91,9 @@
     },
     {
       "nome": "Frosinone",
-      "tmax": 9,
+      "tmax": 10,
       "tmin": 0,
-      "cielo": "Coperto"
+      "cielo": "Parzialmente nuvoloso"
     }
   ]
 }
