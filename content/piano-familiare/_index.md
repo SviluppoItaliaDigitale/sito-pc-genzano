@@ -122,6 +122,8 @@ Non inserire più dati personali o sanitari del necessario. Il piano stampato pu
 
 ### 4. Esigenze specifiche (opzionale)
 
+{{< piano-inclusivo >}}
+
 <div class="row g-3 mb-3">
 <div class="col-md-6">
 <label for="farmaci" class="form-label">Farmaci indispensabili</label>
@@ -351,10 +353,42 @@ function generaPiano(){
     h+='</tbody></table>';
   }
 
+  h+=pianoInclusivoHtml();
+
   document.getElementById('piano-contenuto').innerHTML=h;
   document.getElementById('data-piano').textContent=new Date().toLocaleDateString('it-IT');
   document.getElementById('piano-output').classList.remove('d-none');
   document.getElementById('piano-output').scrollIntoView({behavior:'smooth'});
+}
+
+/* Piano inclusivo (I12): azioni e kit per i profili spuntati, calcolati qui sul
+   dispositivo da data/piano_inclusivo.yaml (shortcode piano-inclusivo). */
+function pianoInclusivoHtml(){
+  var el=document.getElementById('piano-inclusivo-dati');
+  if(!el) return '';
+  var profili;
+  try{profili=JSON.parse(el.textContent);}catch(e){return '';}
+  var scelti=[];
+  var caselle=document.querySelectorAll('input[name="piano-incl"]:checked');
+  for(var i=0;i<caselle.length;i++) scelti.push(caselle[i].value);
+  if(!scelti.length) return '';
+  var h='<h3 class="piano-section-title">Le azioni per le nostre esigenze</h3>';
+  var kitVisti={}, kit=[];
+  for(var p=0;p<profili.length;p++){
+    var pr=profili[p];
+    if(scelti.indexOf(pr.id)<0) continue;
+    h+='<p class="piano-incl-titolo"><strong>'+esc(pr.etichetta)+'</strong></p><ul class="piano-incl-lista">';
+    for(var a=0;a<pr.azioni.length;a++) h+='<li>&#9744; '+esc(pr.azioni[a])+'</li>';
+    h+='</ul>';
+    for(var k=0;k<pr.kit.length;k++){
+      if(!kitVisti[pr.kit[k].url]){kitVisti[pr.kit[k].url]=1;kit.push(pr.kit[k]);}
+    }
+  }
+  h+='<p class="piano-incl-titolo"><strong>Se chiamate il 112</strong></p><ul class="piano-incl-lista"><li>In caso di pericolo immediato chiamate subito il 112.</li><li>Dite dove siete e che cosa è successo. Segnalate se in casa ci sono persone che non possono muoversi da sole, terapie salvavita, ossigeno o dispositivi elettromedicali, ausili, gravidanza avanzata, parto recente, neonati o lattanti, difficoltà di comunicazione, animali che incidono sull’evacuazione.</li><li>Seguite le istruzioni ricevute.</li></ul>';
+  h+='<p class="piano-incl-titolo"><strong>Schede da stampare</strong></p><ul class="piano-incl-lista">';
+  for(var j=0;j<kit.length;j++) h+='<li><a href="'+esc(kit[j].url)+'">'+esc(kit[j].titolo)+'</a> &mdash; '+esc(kit[j].url)+'</li>';
+  h+='</ul>';
+  return h;
 }
 
 function stampaPiano(){

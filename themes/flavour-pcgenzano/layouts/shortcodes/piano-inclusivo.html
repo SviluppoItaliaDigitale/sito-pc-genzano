@@ -1,0 +1,29 @@
+{{- /* Piano familiare inclusivo (I12, 07/12/2026). Caselle dei profili con esigenze
+  particolari: il piano generato in /piano-familiare/ aggiunge le azioni e i kit
+  adatti, calcolati sul dispositivo. Dati in data/piano_inclusivo.yaml. Nessun
+  dato si salva né si invia. La logica sta nello script della pagina
+  (pianoInclusivoHtml). */ -}}
+{{- $dati := site.Data.piano_inclusivo -}}
+{{- if not $dati -}}{{- errorf "piano-inclusivo: manca data/piano_inclusivo.yaml" -}}{{- end -}}
+{{- $profili := slice -}}
+{{- range $dati.profili -}}
+{{- if or (not .id) (not .etichetta) (not .azioni) (not .kit) (not .fonte) -}}{{- errorf "piano-inclusivo: profilo incompleto %v" .id -}}{{- end -}}
+{{- $kit := slice -}}
+{{- range .kit -}}{{- $kit = $kit | append (dict "titolo" .titolo "url" (strings.TrimPrefix "/" .url | absURL)) -}}{{- end -}}
+{{- $profili = $profili | append (dict "id" .id "etichetta" .etichetta "azioni" .azioni "kit" $kit) -}}
+{{- end -}}
+<fieldset class="piano-inclusivo mb-3" aria-describedby="piano-inclusivo-aiuto">
+<legend class="form-label fw-semibold fs-6 mb-1">In famiglia c'è qualcuno con esigenze particolari?</legend>
+<p class="small text-muted mb-2" id="piano-inclusivo-aiuto">Spunta le situazioni che vi riguardano: il piano aggiungerà le azioni da preparare e i kit stampabili adatti. Le scelte restano su questa pagina e non vengono salvate.</p>
+<div class="row g-1">
+{{- range $profili }}
+<div class="col-md-6">
+<div class="form-check">
+<input class="form-check-input" type="checkbox" name="piano-incl" id="piano-incl-{{ .id }}" value="{{ .id }}">
+<label class="form-check-label" for="piano-incl-{{ .id }}">{{ .etichetta }}</label>
+</div>
+</div>
+{{- end }}
+</div>
+</fieldset>
+<script type="application/json" id="piano-inclusivo-dati">{{ $profili | jsonify | safeJS }}</script>

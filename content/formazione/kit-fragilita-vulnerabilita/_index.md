@@ -108,7 +108,7 @@ Non tentare spostamenti rischiosi o improvvisati se la persona non può muoversi
 
 ## Vedi anche
 
-- [Piano di emergenza familiare](/piano-familiare/) — organizzare contatti, ritrovo e bisogni familiari
+- [Piano di emergenza familiare](/piano-familiare/#compila-il-tuo-piano) — organizzare contatti, ritrovo e bisogni familiari, con le azioni e i kit adatti alle esigenze particolari di ciascuno
 - [Cosa fare in caso di emergenza](/formazione/cosa-fare-in-caso-di/) — comportamenti per scenario
 - [Numeri utili](/numeri-utili/) — 112 e recapiti essenziali
 - [Cartografia operativa e aree di attesa](/cartografia/) — punti utili sul territorio

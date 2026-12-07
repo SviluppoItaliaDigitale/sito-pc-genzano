@@ -1,0 +1,144 @@
+# Piano familiare inclusivo — profili delle esigenze particolari (I12, 07/12/2026).
+# Lo legge lo shortcode `piano-inclusivo` in /piano-familiare/: la famiglia spunta
+# i profili e il piano stampato aggiunge, sul dispositivo, le azioni e i kit adatti.
+# Nessun dato si salva né si invia.
+# 🔴 Le azioni ripetono le pagine indicate in `fonte` (pagina#ancora): chi cambia
+# un'indicazione là la cambia anche qui (regola qualita.md, punto 2).
+profili:
+  - id: anziano-solo
+    etichetta: "Una persona anziana che vive sola"
+    fonte: "/rischi-prevenzione/persone-necessita-specifiche/#preparazione; /formazione/kit-fragilita-vulnerabilita/#persone-sole-o-isolate"
+    azioni:
+      - "Tenere il telefono sempre carico e a portata di mano."
+      - "Informare un vicino di fiducia o un familiare del proprio stato di salute."
+      - "Lasciare una copia delle chiavi di casa a una persona fidata."
+      - "Concordare una telefonata di controllo nei giorni di allerta."
+      - "Lasciare i numeri utili in caratteri grandi vicino al telefono."
+    kit:
+      - titolo: "Kit calamità per anziani in casa"
+        url: "/formazione/kit-calamita-anziani/"
+  - id: anziano
+    etichetta: "Una persona anziana che vive con la famiglia"
+    fonte: "/piano-familiare/#consigli-anziani"
+    azioni:
+      - "Verificare che le vie di fuga dalla casa siano accessibili e senza ostacoli."
+      - "Tenere una lista scritta e aggiornata dei farmaci abituali, secondo le indicazioni del medico."
+      - "Programmare il telefono con i numeri importanti in memoria rapida."
+      - "Preparare occhiali, apparecchi acustici, bastone, deambulatore o altri ausili in un punto facile da raggiungere."
+    kit:
+      - titolo: "Kit calamità per anziani in casa"
+        url: "/formazione/kit-calamita-anziani/"
+  - id: motoria
+    etichetta: "Una persona con difficoltà di movimento"
+    fonte: "/rischi-prevenzione/persone-necessita-specifiche/#durante-emergenza; /piano-familiare/#consigli-disabilita; /formazione/kit-fragilita-vulnerabilita/#cosa-dire-al-112"
+    azioni:
+      - "Verificare che le vie di uscita da casa siano libere da ostacoli e praticabili."
+      - "Individuare almeno due persone di fiducia che possano aiutare in caso di evacuazione."
+      - "Non usare l'ascensore durante un terremoto o un incendio."
+      - "Con la sedia a rotelle, durante la scossa bloccare le ruote e proteggersi sotto un tavolo robusto."
+      - "Non tentare spostamenti rischiosi: in caso di pericolo immediato chiamare il 112, poi chiedere aiuto ai vicini o attendere i soccorsi in un luogo sicuro della casa."
+    kit:
+      - titolo: "Kit calamità per persone con disabilità adulte"
+        url: "/formazione/kit-calamita-disabilita-adulti/"
+  - id: udito
+    etichetta: "Una persona sorda o con difficoltà di udito"
+    fonte: "/rischi-prevenzione/persone-necessita-specifiche/#durante-emergenza"
+    azioni:
+      - "Tenere un dispositivo con vibrazione o segnale luminoso per le allerte."
+      - "Sapere che IT-alert non richiede app né impostazioni: il messaggio compare scritto sullo schermo del telefono."
+      - "Preparare una scheda con il modo di comunicare preferito, da mostrare ai soccorritori."
+    kit:
+      - titolo: "Kit calamità per persone con disabilità adulte"
+        url: "/formazione/kit-calamita-disabilita-adulti/"
+      - titolo: "Tabelle di comunicazione"
+        url: "/tabelle-comunicazione/"
+  - id: vista
+    etichetta: "Una persona cieca o ipovedente"
+    fonte: "/rischi-prevenzione/persone-necessita-specifiche/#durante-emergenza"
+    azioni:
+      - "Memorizzare i percorsi di uscita da casa e dal luogo di lavoro."
+      - "Tenere il bastone sempre a portata di mano."
+      - "Seguire le indicazioni tattili dove presenti."
+    kit:
+      - titolo: "Kit calamità per persone con disabilità adulte"
+        url: "/formazione/kit-calamita-disabilita-adulti/"
+  - id: comunicazione
+    etichetta: "Una persona con difficoltà di comunicazione, di comprensione o con disabilità cognitiva"
+    fonte: "/formazione/kit-fragilita-vulnerabilita/#quale-kit-scegliere; /piano-familiare/#consigli-disabilita; /tabelle-comunicazione/"
+    azioni:
+      - "Preparare una scheda sintetica con modo di comunicare, farmaci, allergie, contatti e bisogni essenziali."
+      - "Stampare le tabelle di comunicazione, da indicare con il dito quando parlare è difficile."
+      - "Usare testi semplici e pittogrammi per spiegare il piano."
+    kit:
+      - titolo: "Tabelle di comunicazione"
+        url: "/tabelle-comunicazione/"
+      - titolo: "Facile da leggere"
+        url: "/facile-da-leggere/"
+  - id: caregiver
+    etichetta: "Un familiare non autosufficiente assistito in casa"
+    fonte: "/formazione/kit-calamita-caregiver-familiari/"
+    azioni:
+      - "Compilare la carta d'identità della persona assistita: condizione, ausili, terapie, contatti e bisogni essenziali."
+      - "Decidere in anticipo che cosa fare in caso di evacuazione e chi può sostituire chi assiste."
+      - "Tenere pronto il materiale per 72 ore della persona assistita: farmaci con gli orari, presidi, ausili, documenti sanitari."
+    kit:
+      - titolo: "Kit calamità per caregiver familiari"
+        url: "/formazione/kit-calamita-caregiver-familiari/"
+  - id: terapie
+    etichetta: "Terapie salvavita o dispositivi elettromedicali"
+    fonte: "/formazione/kit-fragilita-vulnerabilita/#farmaci-e-dispositivi; /rischi-prevenzione/persone-necessita-specifiche/#preparazione"
+    azioni:
+      - "Preparare una lista aggiornata dei farmaci con nome, dose e orario."
+      - "Non modificare terapia, dosaggio o orario senza indicazione sanitaria."
+      - "Identificare il centro sanitario di riferimento e un contatto alternativo."
+      - "Verificare batterie, caricabatterie, power bank e continuità elettrica."
+      - "Concordare con il medico un piano per le ore senza elettricità."
+    kit:
+      - titolo: "Kit calamità per terapie salvavita continuative"
+        url: "/formazione/kit-calamita-terapie-salvavita/"
+  - id: gravidanza
+    etichetta: "Gravidanza, parto recente, neonato o lattante"
+    fonte: "/formazione/kit-fragilita-vulnerabilita/#quale-kit-scegliere; /formazione/kit-fragilita-vulnerabilita/#cosa-dire-al-112"
+    azioni:
+      - "Tenere pronti i documenti sanitari essenziali."
+      - "Se c'è un neonato, preparare la borsa con pannolini, alimentazione e quanto gli serve."
+      - "In caso di chiamata al 112, segnalare gravidanza avanzata, parto recente, neonati o lattanti."
+    kit:
+      - titolo: "Kit calamità per la gravidanza"
+        url: "/formazione/kit-calamita-gravidanza/"
+      - titolo: "Kit calamità per neonati e lattanti"
+        url: "/formazione/kit-calamita-neonati/"
+  - id: bambini
+    etichetta: "Bambini piccoli"
+    fonte: "/piano-familiare/#consigli-bambini; /rischi-prevenzione/persone-necessita-specifiche/#durante-emergenza"
+    azioni:
+      - "Insegnare ai bambini il nome completo, l'indirizzo e almeno un numero di telefono da chiamare."
+      - "Non lasciarli mai soli durante un'emergenza."
+      - "Mettere nello zainetto un documento o un contatto utile, se adatto all'età."
+      - "Preparare un piccolo oggetto rassicurante: peluche, libro o foto della famiglia."
+    kit:
+      - titolo: "Kit calamità per bambini"
+        url: "/formazione/kit-calamita-bambini/"
+  - id: animali
+    etichetta: "Animali domestici"
+    fonte: "/piano-familiare/#consigli-animali"
+    azioni:
+      - "Tenere pronti cibo, acqua, ciotola, sacchetti e farmaci prescritti."
+      - "Tenere pronti guinzaglio, pettorina, trasportino e museruola se necessaria."
+      - "Conservare libretto sanitario, microchip, foto recente e contatto del veterinario."
+      - "Individuare in anticipo un luogo adatto dove portare l'animale se la casa non è agibile."
+    kit:
+      - titolo: "Kit calamità per animali domestici"
+        url: "/formazione/kit-calamita-animali/"
+  - id: lingua
+    etichetta: "Una persona che parla o legge poco l'italiano"
+    fonte: "/formazione/kit-fragilita-vulnerabilita/#quale-kit-scegliere; /facile-da-leggere/"
+    azioni:
+      - "Spiegare il piano con testi semplici, immagini e pittogrammi."
+      - "Tenere il frasario di emergenza del kit italiano L2."
+      - "Consultare le versioni del sito in altre lingue e in italiano semplice."
+    kit:
+      - titolo: "Kit italiano L2"
+        url: "/formazione/kit-calamita-italiano-l2/"
+      - titolo: "Facile da leggere"
+        url: "/facile-da-leggere/"

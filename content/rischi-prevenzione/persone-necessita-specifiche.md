@@ -26,7 +26,7 @@ La norma internazionale **ISO 22315:2014** *Mass evacuation — Guidelines for p
 
 ### Per le famiglie e i caregiver
 
-- Includi nel [Piano Familiare](/piano-familiare/) le esigenze specifiche di ogni componente
+- Includi nel [Piano Familiare](/piano-familiare/#compila-il-tuo-piano) le esigenze specifiche di ogni componente: spunta le situazioni che vi riguardano e il piano aggiunge le azioni da preparare e i kit da stampare
 - Verifica che le vie di fuga dalla casa siano accessibili (niente ostacoli, gradini con rampe se necessario)
 - Prepara un [kit di emergenza](/rischi-prevenzione/kit-emergenza/) personalizzato con i medicinali, le protesi, gli ausili necessari
 - Tieni una lista scritta delle terapie in corso, dei medici curanti e dei numeri da chiamare
