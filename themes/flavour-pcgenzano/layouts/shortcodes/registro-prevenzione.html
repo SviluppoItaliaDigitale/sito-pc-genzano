@@ -23,7 +23,7 @@
 <tbody>
 {{- range sort . "data_evento" "desc" }}
 <tr>
-<th scope="row">{{ dateFormat "02/01/2006" .data_evento }}</th>
+<th scope="row" class="text-body">{{ dateFormat "02/01/2006" .data_evento }}</th>
 <td>{{ .tipo }}{{ with .zona }}<br><small>{{ . }}</small>{{ end }}</td>
 <td>
 {{- with .azioni }}

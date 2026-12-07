@@ -1,0 +1,69 @@
+{{- /*
+  Shortcode bilancio-prevenzione — il bilancio in cima a /registro-prevenzione/.
+  Tutti i numeri si calcolano al build da dati già pubblicati, nessuno scritto a
+  mano: le allerte e gli interventi durante le allerte da
+  data/registro_prevenzione.yaml (campi livello_massimo e interventi_durante),
+  l'attività complessiva del Gruppo dagli open data del registro interventi
+  (static/open-data/statistiche-*.json, gli stessi di /open-data/).
+  Misura l'attività, non i danni evitati: la parte «Che cosa non misuriamo»
+  lo dice al lettore (nessun impatto stimato senza uno studio che lo dimostri).
+  Nasce il 07/12/2026 (proposta I14 dell'audit strategico).
+*/ -}}
+{{- $voci := site.Data.registro_prevenzione.voci | default slice -}}
+{{- if $voci }}
+{{- $ordinate := sort $voci "data_evento" "asc" -}}
+{{- $prima := (index $ordinate 0).data_evento -}}
+{{- $ultima := (index $ordinate (sub (len $ordinate) 1)).data_evento -}}
+{{- $arancioni := 0 -}}{{- $rosse := 0 -}}{{- $conInterventi := 0 -}}{{- $interventi := 0 -}}
+{{- range $voci -}}
+  {{- if eq .livello_massimo "arancione" }}{{ $arancioni = add $arancioni 1 }}{{ end -}}
+  {{- if eq .livello_massimo "rossa" }}{{ $rosse = add $rosse 1 }}{{ end -}}
+  {{- $n := .interventi_durante | default 0 -}}
+  {{- if gt $n 0 }}{{ $conInterventi = add $conInterventi 1 }}{{ $interventi = add $interventi $n }}{{ end -}}
+{{- end -}}
+{{- $senza := sub (len $voci) $conInterventi -}}
+<div class="table-responsive">
+<table class="table bilancio-prevenzione">
+<caption>Bilancio delle allerte registrate dal {{ time.AsTime $prima | time.Format ":date_long" }} al {{ time.AsTime $ultima | time.Format ":date_long" }} (data di inizio di ciascuna allerta), calcolato dal registro qui sotto.</caption>
+<thead>
+<tr><th scope="col">Indicatore</th><th scope="col">Valore</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row" class="text-body">Allerte registrate</th><td>{{ len $voci }}</td></tr>
+<tr><th scope="row" class="text-body">di cui arrivate all'arancione</th><td>{{ $arancioni }}</td></tr>
+<tr><th scope="row" class="text-body">di cui arrivate al rosso</th><td>{{ $rosse }}</td></tr>
+<tr><th scope="row" class="text-body">Allerte senza danni né interventi documentati durante la validità</th><td>{{ $senza }}</td></tr>
+<tr><th scope="row" class="text-body">Allerte con interventi del Gruppo durante la validità</th><td>{{ $conInterventi }}</td></tr>
+<tr><th scope="row" class="text-body">Interventi del Gruppo durante le allerte</th><td>{{ $interventi }}</td></tr>
+</tbody>
+</table>
+</div>
+{{- end }}
+{{- $fi := "static/open-data/statistiche-interventi.json" -}}
+{{- $fv := "static/open-data/statistiche-volontari.json" -}}
+{{- if and (fileExists $fi) (fileExists $fv) }}
+{{- $ji := os.ReadFile $fi | transform.Unmarshal -}}
+{{- $jv := os.ReadFile $fv | transform.Unmarshal -}}
+{{- $i := $ji.dati -}}{{- $v := $jv.dati -}}
+{{- $chiavi := slice "Interventi registrati" "Ore di intervento totali" -}}
+{{- $chiaviV := slice "Volontari con almeno un intervento" "Presenze dei volontari agli interventi" -}}
+{{- $ok := true -}}
+{{- range $chiavi }}{{ if not (isset $i .) }}{{ $ok = false }}{{ end }}{{ end -}}
+{{- range $chiaviV }}{{ if not (isset $v .) }}{{ $ok = false }}{{ end }}{{ end -}}
+{{- if not $ok }}{{ errorf "bilancio-prevenzione: negli open data manca una voce attesa (%v, %v)" $chiavi $chiaviV }}{{ end }}
+<p>Le allerte sono una parte del lavoro del Gruppo. Tutta l'attività registrata, dal {{ time.AsTime $ji.periodo.dal | time.Format ":date_long" }} al {{ time.AsTime $ji.periodo.al | time.Format ":date_long" }}, è nei <a href="{{ "open-data/" | relURL }}">dati aperti</a>:</p>
+<div class="table-responsive">
+<table class="table bilancio-prevenzione">
+<caption>Attività complessiva del Gruppo, non solo durante le allerte: dati provvisori del registro interventi, aggregati e anonimi.</caption>
+<thead>
+<tr><th scope="col">Indicatore</th><th scope="col">Valore</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row" class="text-body">Interventi registrati</th><td>{{ index $i "Interventi registrati" | lang.FormatNumber 0 }}</td></tr>
+<tr><th scope="row" class="text-body">Ore di intervento</th><td>{{ index $i "Ore di intervento totali" | lang.FormatNumber 0 }}</td></tr>
+<tr><th scope="row" class="text-body">Volontari con almeno un intervento</th><td>{{ index $v "Volontari con almeno un intervento" | lang.FormatNumber 0 }}</td></tr>
+<tr><th scope="row" class="text-body">Presenze dei volontari agli interventi</th><td>{{ index $v "Presenze dei volontari agli interventi" | lang.FormatNumber 0 }}</td></tr>
+</tbody>
+</table>
+</div>
+{{- end }}

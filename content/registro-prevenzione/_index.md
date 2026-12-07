@@ -4,7 +4,7 @@ description: "Il registro pubblico degli eventi con allerta gestiti a Genzano di
 toc: true
 image: ""
 date: 2026-07-06
-dataUltimaRevisione: "2026-07-06"
+dataUltimaRevisione: "2026-12-07"
 ---
 
 Quando un'alluvione distrugge un paese, restano le foto, gli articoli, gli anniversari. Quando un temporale annunciato passa senza fare danni, non resta niente: **il disastro evitato è invisibile**. Nessun monumento, nessuna commemorazione, nessuna prima pagina. Eppure dietro ogni allerta chiusa senza conseguenze c'è un lavoro reale: bollettini letti, informazioni pubblicate, territorio sorvegliato.
@@ -14,6 +14,18 @@ Questo registro rende visibile quel lavoro. Per ogni allerta che ha interessato 
 <div class="alert alert-warning" role="note">
 <p class="mb-0"><i class="bi bi-exclamation-triangle me-2" aria-hidden="true"></i><strong>Questa pagina non è un bollettino di allerta.</strong> Il registro documenta gli eventi <em>a posteriori</em>, dopo la chiusura dell'allerta. Per le allerte in corso fai riferimento alla pagina <a href="/allerte-meteo/">Allerte meteo</a> e ai canali del Centro Funzionale della Regione Lazio e del Dipartimento della Protezione Civile. In emergenza chiama sempre il <strong>112</strong>. Il Gruppo non parla a nome del Dipartimento né della Regione: riporta i loro bollettini e documenta la propria attività.</p>
 </div>
+
+## Il bilancio
+
+I numeri qui sotto si calcolano da soli dal registro e dai dati aperti del Gruppo: si aggiornano quando si aggiunge una voce o arrivano dati nuovi.
+
+{{< bilancio-prevenzione >}}
+
+### Che cosa non misuriamo
+
+Questi numeri contano il lavoro fatto e gli eventi gestiti. **Non misurano i danni evitati.** Per dire quanti danni o feriti un'allerta ha risparmiato servirebbe un confronto con ciò che sarebbe successo senza preparazione, e nessuno studio lo ha fatto per Genzano: per questo non pubblichiamo stime di danni evitati, vite salvate o risparmi. Se uno studio di un ente scientifico o istituzionale lo farà, lo riporteremo qui con la sua fonte.
+
+Anche il conto delle allerte senza danni ha un limite: dice che sui canali del Gruppo non risultano danni né interventi, non che non sia successo nulla da nessuna parte.
 
 ## Il registro
 
