@@ -1,0 +1,54 @@
+{{- /* Mappa del sito: pagine HTML autonome di static/ (07/12/2026).
+       Riceve dir (cartella da leggere), url (indirizzo della cartella),
+       padre (indirizzo della pagina più vicina sopra), livello, pagine
+       (indice delle pagine Hugo). Restituisce le pagine trovate: le
+       cartelle con index.html e i file .html completi (con <head>), senza
+       rimandi automatici né pagine escluse dai motori di ricerca, come la
+       sitemap. Una cartella che è anche una pagina Hugo non si ripete. */ -}}
+{{- $out := slice -}}
+{{- $suffissi := `\s+(—|-|\|)\s+(Abili a Proteggere|Giochi della Sicurezza|Protezione Civile Genzano di Roma|Protezione Civile di Genzano di Roma|PC Genzano)(\s+(—|-|\|).*)?$` -}}
+{{- $saltate := slice "assets" "css" "js" "img" "images" "immagini" "fonts" "vendor" "audio" "video" "media" "data" "dati" "lib" "shared" "kit-calamita-shared" -}}
+{{- $ctx := . -}}
+{{- range os.ReadDir .dir -}}
+  {{- $nome := .Name -}}
+  {{- $file := printf "%s/%s" $ctx.dir $nome -}}
+  {{- $pagina := dict -}}
+  {{- $url := "" -}}
+  {{- if .IsDir -}}
+    {{- if and (lt $ctx.livello 5) (not (in $saltate $nome)) (not (hasPrefix $nome ".")) -}}
+      {{- $url = printf "%s%s/" $ctx.url $nome -}}
+      {{- $padre := $ctx.padre -}}
+      {{- $idx := printf "%s/index.html" $file -}}
+      {{- if os.FileExists $idx -}}
+        {{- $padre = $url -}}
+        {{- if not (index $ctx.pagine $url) -}}{{- $pagina = dict "file" $idx "url" $url "padre" $ctx.padre -}}{{- end -}}
+      {{- else if index $ctx.pagine $url -}}
+        {{- $padre = $url -}}
+      {{- end -}}
+      {{- with $pagina -}}{{- $out = $out | append . -}}{{- end -}}
+      {{- range partial "mappa-sito/statiche.html" (dict "dir" $file "url" $url "padre" $padre "livello" (add $ctx.livello 1) "pagine" $ctx.pagine) -}}{{- $out = $out | append (dict "gia" .) -}}{{- end -}}
+    {{- end -}}
+  {{- else if and (strings.HasSuffix $nome ".html") (ne $nome "index.html") (gt $ctx.livello 1) -}}
+    {{- $out = $out | append (dict "file" $file "url" (printf "%s%s" $ctx.url $nome) "padre" $ctx.padre) -}}
+  {{- end -}}
+{{- end -}}
+{{- /* Lettura di titolo e descrizione, scarto dei rimandi e dei noindex. */ -}}
+{{- $finale := slice -}}
+{{- range $out -}}
+  {{- if .gia -}}
+    {{- $finale = $finale | append .gia -}}
+  {{- else -}}
+    {{- $html := os.ReadFile .file -}}
+    {{- $rimando := findRE `(?i)http-equiv=["']?refresh` $html 1 -}}
+    {{- $noindex := findRE `(?i)<meta[^>]+name=["']?robots["']?[^>]+noindex` $html 1 -}}
+    {{- if and (findRE `(?i)<head` $html 1) (not $rimando) (not $noindex) -}}
+      {{- $t := .url -}}
+      {{- with findRESubmatch `(?is)<title>(.*?)</title>` $html 1 -}}{{- $t = index (index . 0) 1 -}}{{- end -}}
+      {{- $t = replaceRE $suffissi "" ($t | htmlUnescape | strings.TrimSpace) -}}
+      {{- $desc := "" -}}
+      {{- with findRESubmatch `(?i)<meta\s+name=["']description["']\s+content=["']([^"']*)["']` $html 1 -}}{{- $desc = index (index . 0) 1 | htmlUnescape -}}{{- end -}}
+      {{- $finale = $finale | append (dict "url" .url "padre" .padre "titolo" (strings.TrimSpace $t) "desc" $desc) -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- return $finale -}}

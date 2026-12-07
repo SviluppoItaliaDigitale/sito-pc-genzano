@@ -57,8 +57,6 @@ params:
 
 **Voci dalla Protezione Civile di Genzano di Roma** è il podcast del Gruppo Comunale Volontari: puntate brevi sui comportamenti di autoprotezione, ognuna con la trascrizione completa in pagina.
 
-Il 5 novembre 2026 abbiamo tolto dal sito tutte le puntate precedenti, perché in quella su IT-alert avevamo trovato informazioni non corrette. Le stiamo rifacendo una per volta: ogni puntata esce solo dopo il confronto, frase per frase, con le pagine del sito da cui nasce.
-
 ## Puoi ascoltare anche
 
 - [Articoli da ascoltare](/articoli-da-ascoltare/): ogni pagina del sito si può ascoltare ad alta voce dal browser, senza app.

@@ -1,0 +1,39 @@
+{{- /* Mappa del sito — un ramo dell'albero (07/12/2026).
+       Riceve: p (pagina Hugo, o nil per una pagina statica), url (indirizzo
+       normalizzato «/x/»), stato (Scratch condiviso con lo shortcode
+       mappa-sito), livello. Elenca le pagine figlie che non hanno già una
+       voce propria nel menu, poi le pagine statiche che stanno sotto lo
+       stesso indirizzo, e scende di livello per ciascuna. Segna ogni
+       pagina elencata in «mostrati», così lo shortcode sa che cosa resta
+       per «Altre pagine del sito». */ -}}
+{{- $stato := .stato -}}
+{{- $base := $stato.Get "base" -}}
+{{- $menu := $stato.Get "menu" -}}
+{{- $voci := slice -}}
+{{- with .p -}}
+  {{- range .Pages -}}
+    {{- $u := printf "/%s" (strings.TrimPrefix $base .RelPermalink) -}}
+    {{- $escluso := or (eq .Params.mappa_sito false) (not (.OutputFormats.Get "html")) (and (eq .Kind "page") (in (slice "comunicazioni" "podcast") .Section)) -}}
+    {{- if and (not $escluso) (not (index $menu $u)) (not (index ($stato.Get "mostrati") $u)) -}}
+      {{- $voci = $voci | append (dict "p" . "url" $u "titolo" .LinkTitle "lingua" (.Params.language | default "")) -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- range $stato.Get "statiche" -}}
+  {{- if and (eq .padre $.url) (not (index $menu .url)) (not (index ($stato.Get "mostrati") .url)) -}}
+    {{- $voci = $voci | append (dict "p" nil "url" .url "titolo" .titolo "lingua" "") -}}
+  {{- end -}}
+{{- end -}}
+{{- with $voci -}}
+{{- $lunga := gt (len .) 30 -}}
+{{- if $lunga }}<details class="ms-elenco"><summary>Le pagine di questa sezione</summary>{{ end -}}
+<ul class="ms-sotto{{ if eq $.livello 1 }} ms-sotto-primo{{ end }}">
+{{- range . -}}
+  {{- $stato.SetInMap "mostrati" .url true -}}
+  <li><a href="{{ if .p }}{{ .p.RelPermalink }}{{ else }}{{ strings.TrimPrefix "/" .url | relURL }}{{ end }}"{{ with .lingua }}{{ if ne . "it" }} lang="{{ . }}" hreflang="{{ . }}"{{ end }}{{ end }}>{{ .titolo }}</a>
+  {{- partial "mappa-sito/ramo.html" (dict "p" .p "url" .url "stato" $stato "livello" (add $.livello 1)) -}}
+  </li>
+{{- end -}}
+</ul>
+{{- if $lunga }}</details>{{ end -}}
+{{- end -}}

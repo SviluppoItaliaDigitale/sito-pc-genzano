@@ -542,7 +542,7 @@ Slug delle sotto-pagine **mantenuti in italiano** per coerenza URL.
 
 ### 4.12 — Mappa del Sito (`/mappa-sito/`)
 
-Pagina hub di navigazione che raccoglie tutte le sezioni del sito divise per macro-area (servizi, allerte, rischi, formazione, comunicazioni, gruppo, strumenti, accessibilità, legali). Layout a card colorate (border-left per categoria), icone Bootstrap.
+Dal 07/12/2026 la mappa **si compone da sola** a ogni build: lo shortcode `{{</* mappa-sito */>}}` (`themes/flavour-pcgenzano/layouts/shortcodes/mappa-sito.html`) prende i gruppi dalle voci del menu principale e del piè di pagina (`hugo.toml`), nello stesso ordine; sotto ogni voce elenca le pagine figlie, comprese le pagine HTML autonome di `static/`; in fondo, «Altre pagine del sito» raccoglie ciò che non ha una voce di menu. Titoli e descrizioni vengono dalle pagine stesse (`description` del frontmatter, `<title>` e meta description per le pagine di `static/`). Le sezioni con più di 30 pagine si aprono con un pulsante. Restano fuori gli articoli di `comunicazioni/` e le puntate del podcast (hanno archivio e feed), le pagine con `build.list: never` e quelle con `mappa_sito: false` nel frontmatter. Fino a quel giorno la mappa era scritta a mano e le mancavano 278 pagine.
 
 Linkata da:
 - Footer (`hugo.toml` → `[[menus.footer]]`) come 5a voce
@@ -551,7 +551,7 @@ Linkata da:
 
 **Quando aggiornare la mappa-sito:**
 
-Quando crei una nuova pagina top-level (es. `/glossario/`, `/strumenti/`), aggiungi una card alla sezione tematica corrispondente. Le pagine secondarie (sotto-categorie, articoli) NON vanno nella mappa-sito: quella è solo un indice di alto livello.
+Mai a mano. Una pagina nuova compare da sola; perché abbia una bella descrizione, scrivi bene la `description` nel frontmatter. Una pagina che non deve comparire ha `mappa_sito: false`. Una voce di menu che porta a una pagina inesistente ferma la build. `scripts/check-mappa-sito.py --public public`, bloccante in `validate-pr.yml`, verifica sulla build che ogni pagina della sitemap compaia nella mappa, che nessun collegamento sia rotto e che nessuna pagina compaia due volte.
 
 ### 4.13 — Bottone SOS 112 (`partials/sos-112.html`)
 

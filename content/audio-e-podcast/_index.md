@@ -1,10 +1,10 @@
 ---
 title: "Audio e podcast"
-description: "Ascolta i contenuti della PC di Genzano di Roma: ogni pagina del sito si legge ad alta voce dal browser. Il podcast del Gruppo è in rifacimento: le puntate tornano una per volta."
+description: "Ascolta i contenuti della PC di Genzano di Roma: ogni pagina del sito si legge ad alta voce dal browser. C'è anche il podcast del Gruppo, con la trascrizione di ogni puntata."
 layout: "single"
 toc: false
 tts: true
-dataUltimaRevisione: "2026-11-18"
+dataUltimaRevisione: "2026-12-07"
 sitemap:
   priority: 0.6
   changefreq: monthly
@@ -20,11 +20,9 @@ Utile per chi non sente bene, per chi preferisce ascoltare mentre fa altro, per 
 
 - [Vai agli articoli da ascoltare](/articoli-da-ascoltare/) — elenco completo con durata stimata
 
-## Podcast del Gruppo — in rifacimento
+## Podcast del Gruppo
 
-Il 5 novembre 2026 abbiamo tolto dal sito le puntate di **Voci dalla Protezione Civile di Genzano di Roma**: riascoltando quella su IT-alert vi abbiamo trovato informazioni non corrette. Le stiamo rifacendo una per volta, e ognuna esce solo dopo il confronto, frase per frase, con le pagine del sito da cui nasce, con la trascrizione completa in pagina.
-
-- [Pagina del podcast](/podcast/) — le puntate rifatte
+- [Voci dalla Protezione Civile di Genzano di Roma](/podcast/) — le puntate del Gruppo, con la trascrizione completa in pagina
 
 ## Podcast del Sistema nazionale di Protezione Civile
 

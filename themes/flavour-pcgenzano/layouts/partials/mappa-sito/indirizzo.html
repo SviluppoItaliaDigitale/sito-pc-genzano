@@ -1,0 +1,4 @@
+{{- /* Mappa del sito: riporta l'indirizzo di una voce di menu alla forma «/x/», senza il sottopercorso di GitHub Pages. */ -}}
+{{- $u := .u -}}
+{{- if and (ne .base "/") (hasPrefix $u .base) -}}{{- $u = printf "/%s" (strings.TrimPrefix .base $u) -}}{{- end -}}
+{{- return $u -}}

@@ -128,6 +128,12 @@ jobs:
         # deve portare a una pagina della build.
         run: python3 scripts/check-navigazione.py --public public
 
+      - name: "🗺️ Mappa del sito: tutte le pagine della sitemap, nessun doppione, nessun collegamento rotto"
+        # 07/12/2026: la mappa era scritta a mano e le mancavano 278 pagine.
+        # Ora la compone lo shortcode mappa-sito a ogni build; qui si verifica
+        # sulla build che copra la sitemap (salvo articoli, puntate e JSON).
+        run: python3 scripts/check-mappa-sito.py --public public
+
       - name: "🍲 Cucina in emergenza: solo PDF di enti pubblici, pagine allineate ai dati"
         # 24/11/2026, regola di Alessandro per la sezione /cucina-emergenza/:
         # solo collegamenti a file PDF sui siti di enti governativi e
