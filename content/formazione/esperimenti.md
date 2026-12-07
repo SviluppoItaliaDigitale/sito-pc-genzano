@@ -5,7 +5,7 @@ layout: "single"
 toc: true
 image: ""
 date: 2026-05-29
-dataUltimaRevisione: "2026-11-05"
+dataUltimaRevisione: "2026-12-07"
 tts: true
 ---
 
@@ -20,6 +20,8 @@ Capire un rischio è il primo passo per affrontarlo senza paura. Questi **esperi
 **Illustrazioni animate.** Sotto molte illustrazioni c'è il pulsante **«Guarda l'animazione»**: il disegno si mette in movimento e mostra come avviene il fenomeno, per esempio le bolle che salgono o il livello della pioggia che cresce. Lo stesso pulsante ferma l'animazione. Se hai scelto «Pausa animazioni» negli strumenti di accessibilità, o il movimento ridotto nel telefono o nel computer, resta il disegno fermo.
 
 > 📄 **Versione stampabile per la classe.** Tutte queste attività sono disponibili anche come [schede A4 da stampare](/formazione/schede-stampabili/esperimenti-protezione-civile/): **un esperimento per foglio**, con materiali, procedura, cosa si impara, sicurezza e uno spazio «Cosa ho osservato». Puoi stampare tutto o solo le pagine che ti servono.
+
+> 🧮 **Dopo l'esperimento, al computer o sulla LIM.** Il [Laboratorio dei fenomeni](/formazione/laboratorio-dei-fenomeni/) riprende quattro di queste attività (vulcano, frana, allagamento, incendio) con modelli in cui si cambia un valore e si legge il risultato.
 
 ## Terremoti e vulcani
 

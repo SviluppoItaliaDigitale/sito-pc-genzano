@@ -1,0 +1,6 @@
+{{- /* Esito del fattore di sicurezza, con le stesse soglie di
+       laboratorio-fenomeni.js: valore arrotondato a due decimali; sotto 1
+       scivola; fra 1 e 1,15 al limite (WSDOT GDM M 46-03, cap. 7: vicino o
+       sotto 1-1,15 piccoli scivolamenti ed erosione sono probabili). */ -}}
+{{- $fs := div (math.Round (mul (float .) 100)) 100 -}}
+{{- if lt $fs 1.0 -}}scivola{{- else if lt $fs 1.15 -}}al limite{{- else -}}regge{{- end -}}

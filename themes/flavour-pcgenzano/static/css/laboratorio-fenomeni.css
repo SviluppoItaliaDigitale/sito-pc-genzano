@@ -1,0 +1,66 @@
+/* Laboratorio dei fenomeni (shortcode laboratorio-fenomeni, js/laboratorio-fenomeni.js).
+   Colori del sito: blu #003366; verde #15803d, ambra #b45309 e rosso #b91c1c
+   solo con una parola accanto (mai il colore da solo). */
+.lf{border:1px solid #c5d0de;border-left:4px solid #003366;border-radius:6px;padding:1rem 1.1rem;margin:1rem 0 2rem;background:#fff}
+.lf-comandi{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem 1.5rem;margin-bottom:1rem}
+.lf-comandi[hidden],.lf-risultato[hidden],.lf-barre[hidden],.lf-pendio[hidden],.lf-incendio-quadro[hidden]{display:none}
+.lf-campo{margin:0;min-width:0}
+fieldset.lf-campo{border:0;padding:0}
+.lf-campo label,.lf-campo legend{font-weight:600;font-size:1rem;float:none;width:auto;margin-bottom:.35rem;line-height:1.45}
+.lf-campo .form-check{min-height:44px;display:flex;align-items:center;gap:.5rem;padding-left:0;margin:0}
+.lf-campo .form-check-input{float:none;margin:0;flex:0 0 auto;width:1.25rem;height:1.25rem}
+.lf-campo .form-check-label{cursor:pointer}
+.lf-campo .form-range{min-height:44px}
+.lf-campo output{font-variant-numeric:tabular-nums;color:#003366}
+.lf-pulsanti{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:.5rem}
+.lf-btn{min-height:44px}
+.lf-risultato{margin:0 0 1rem;padding:.8rem 1rem;border-radius:6px;background:#e7f0fa;border-left:4px solid #003366}
+.lf-risultato p{margin:.25rem 0}
+.lf-risultato p:first-child{margin-top:0}
+.lf-risultato p:last-child{margin-bottom:0}
+.lf-esito-regge{border-left-color:#15803d;background:#f0f9f3}
+.lf-esito-limite{border-left-color:#b45309;background:#fff7ed}
+.lf-esito-scivola{border-left-color:#b91c1c;background:#fef2f2}
+.lf-tabella caption{caption-side:top;color:#14223a;font-weight:600}
+/* Le intestazioni di riga restano chiare: .article-body table th le farebbe blu */
+.article-body .lf-tabella tbody th{background:#f4f7fb;color:#14223a;font-weight:600}
+.lf-tabella td.lf-sel{outline:3px solid #003366;outline-offset:-3px;background:#e7f0fa}
+.lf-senza-js{font-style:italic}
+.lf-js .lf-senza-js{display:none}
+/* Barre dell'allagamento */
+.lf-barre{margin:0 0 1rem}
+.lf-barra{display:grid;grid-template-columns:minmax(10rem,14rem) 1fr;gap:.6rem;align-items:center;margin-bottom:.4rem}
+.lf-barra-nome{font-size:.95rem}
+.lf-barra-pista{height:1.1rem;border:1px solid #6b7a90;border-radius:3px;background:#fff;overflow:hidden}
+.lf-barra-riemp{display:block;height:100%;width:0}
+.lf-barra-scorre{background:#1d4f91}
+.lf-barra-resta{background:repeating-linear-gradient(135deg,#7a8a5a 0 6px,#a9b78a 6px 12px)}
+/* Versante della frana */
+.lf-pendio{display:block;width:100%;max-width:420px;height:auto;margin:0 0 1rem}
+.lf-pendio-roccia{fill:#cfd6e0;stroke:#6b7a90;stroke-width:1}
+.lf-pendio-strato{fill:#9a6b3f;stroke:#5c3d1e;stroke-width:1}
+.lf-pendio.lf-saturo .lf-pendio-strato{fill:#5f6f8f}
+.lf-pendio.lf-scivola .lf-pendio-strato{stroke:#b91c1c;stroke-width:3;stroke-dasharray:6 4}
+.lf-pendio-arco{fill:none;stroke:#003366;stroke-width:2}
+.lf-pendio-testo{font:600 15px sans-serif;fill:#003366}
+/* Incendio */
+.lf-incendio-quadro canvas{display:block;width:100%;max-width:600px;height:auto;border:1px solid #6b7a90;border-radius:4px;background:#e8dcc0;touch-action:manipulation}
+.lf-legenda{list-style:none;padding:0;margin:.6rem 0 1rem;display:flex;flex-wrap:wrap;gap:.4rem 1.2rem;font-size:.95rem}
+.lf-legenda li{display:flex;align-items:center;gap:.4rem}
+.lf-tassello{display:inline-block;width:1.1rem;height:1.1rem;border:1px solid #333}
+.lf-t-umida{background:#2f7d32}
+.lf-t-secca{background:#c9a227}
+.lf-t-fuoco{background:#e4572e}
+.lf-t-bruciato{background:#3a3a3a}
+.lf-t-taglia{background:#e8dcc0}
+
+/* Contrasti del pannello accessibilità: le superfici chiare seguono la modalità */
+html.a11y-contrast-invert .lf,html.a11y-contrast-invert .lf-risultato,html.a11y-contrast-invert .lf-tabella td.lf-sel,
+html.a11y-contrast-yellow-black .lf,html.a11y-contrast-yellow-black .lf-risultato,html.a11y-contrast-yellow-black .lf-tabella td.lf-sel{background:transparent}
+html.a11y-contrast-invert .lf-campo output,html.a11y-contrast-invert .lf-tabella caption,
+html.a11y-contrast-yellow-black .lf-campo output,html.a11y-contrast-yellow-black .lf-tabella caption{color:inherit}
+
+@media print{
+  .lf-comandi,.lf-pulsanti,.lf-incendio-quadro{display:none!important}
+  .lf{break-inside:avoid;border-left-width:2px}
+}
