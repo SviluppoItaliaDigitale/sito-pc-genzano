@@ -66,7 +66,9 @@ def render(url):
     from weasyprint import HTML
     print(f"· WeasyPrint ← {url}", flush=True)
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
-    HTML(url).write_pdf(OUT)
+    # pdf_tags: PDF con i tag di struttura (titoli, paragrafi, elenchi, tabelle),
+    # leggibile dagli screen reader; lingua dal lang della pagina (dal 07/12/2026).
+    HTML(url).write_pdf(OUT, pdf_tags=True)
     mb = os.path.getsize(OUT) / 1048576
     print(f"OK → {OUT} ({mb:.2f} MB)", flush=True)
 
