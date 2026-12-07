@@ -787,8 +787,9 @@ content("Dossier interattivi — racconti visivi", [
 content("Laboratori e Museo delle calamità", [
     "Laboratorio dei fenomeni: modelli semplici di terremoto, allagamento, frana, incendio e vulcano.",
     "Laboratorio delle comunicazioni: orizzonte radio, reti che perdono una stazione, alfabeto fonetico.",
+    "Macchina del tempo del meteo: tre episodi di maltempo del 2026 rivisti giorno per giorno, con dati e allerte.",
     "Museo digitale delle calamità: i grandi eventi del passato in sale per tipo di rischio, con ciò che ci hanno insegnato.",
-], N(), fonti="INGV · Regione Lazio (DGR 117/2020) · ITU-R P.834 e P.617 · Reg. (UE) 923/2012 · DPC")
+], N(), fonti="INGV · Regione Lazio (DGR 117/2020) · ITU-R P.834 e P.617 · Reg. (UE) 923/2012 · DPC · Copernicus ERA5")
 
 content("Crea la mia lezione e Modalità Aula", [
     "Il docente sceglie classe, minuti e argomento: il sito compone la lezione con schede, storie, giochi ed esperimenti già pubblicati.",

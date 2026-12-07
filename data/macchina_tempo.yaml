@@ -1,0 +1,89 @@
+# Macchina del tempo del meteo (/laboratorio-meteo/macchina-del-tempo/,
+# shortcode macchina-del-tempo). Parte scritta a mano: episodi, giorni,
+# allerte e fatti. I valori meteo stanno in data/macchina_tempo_meteo.json e li
+# scrive scripts/genera-macchina-tempo.py (ERA5 via Open-Meteo,
+# models=era5_seamless, cella di Genzano: stesse coordinate del Laboratorio
+# meteo e di genera-clima-castelli.py).
+# Allerte: per gennaio dal bollettino del 5/1/2026 del Centro Funzionale
+# regionale (citato nell'articolo del 15/1/2026); da agosto dalla storia di
+# data/allerta.json (commit con l'ora italiana di inizio e fine). Prima del
+# 26/3/2026 la storia del file non c'è: i giorni senza fonte restano "".
+# Fatti: solo ciò che gli articoli del sito raccontano, con il loro link.
+aggiornato: 2026-12-07
+episodi:
+  - id: gennaio-2026
+    titolo: "5 e 6 gennaio 2026: piogge persistenti"
+    dal: 2026-01-03
+    al: 2026-01-08
+    sintesi: "Tre giorni di fila, dal 4 al 6 gennaio, con circa venti millimetri di pioggia ciascuno, e temperature miti fino al freddo improvviso del 7."
+    giorni:
+      "2026-01-05":
+        allerta: gialla
+        allerta_nota: "rischio idrogeologico e idraulico"
+        fatti: "Il sottopasso di via Montegiove, fra Genzano e Ariccia, si allaga e si chiude al transito."
+        racconto: comunicazioni/2026-01-06-maltempo-albero-croce-santa-squadra-ciampino
+      "2026-01-06":
+        allerta: arancione
+        allerta_nota: "criticità idraulica, prevista dal bollettino del giorno prima"
+        fatti: "Un albero cade alla Croce Santa e danneggia due auto; una squadra con idrovora parte per Ciampino."
+        racconto: comunicazioni/2026-01-06-maltempo-albero-croce-santa-squadra-ciampino
+      "2026-01-07":
+        fatti: "Al sottopasso dell'Appia, vicino all'aeroporto di Ciampino, le idrovore lavorano ancora: la strada è allagata."
+        racconto: comunicazioni/2026-01-07-sottopasso-appia-ciampino-idrovore
+    dopo: "Il 15 gennaio la Giunta comunale chiede alla Regione lo stato di calamità naturale per frane, smottamenti ed erosioni."
+    dopo_racconto: comunicazioni/2026-01-15-maltempo-gennaio-richiesta-stato-calamita
+    lezione: "Non conta solo quanta pioggia cade in un giorno, ma quanti giorni piove di seguito: quando il terreno è già pieno d'acqua, anche una pioggia moderata può causare allagamenti e smottamenti."
+  - id: agosto-2026
+    titolo: "17 agosto 2026: la raffica sul Corso"
+    dal: 2026-08-15
+    al: 2026-08-19
+    sintesi: "Una sera d'estate con poca pioggia: il temporale che verso le 22 abbatte un albero sul Corso nella rianalisi quasi non si vede."
+    giorni:
+      "2026-08-15":
+        allerta: verde
+      "2026-08-16":
+        allerta: verde
+      "2026-08-17":
+        allerta: gialla
+        allerta_nota: "temporali, dalle 18:30 circa a mezzanotte"
+        fatti: "Verso le 22 una raffica abbatte un albero sul corso principale di Genzano. Nessun ferito."
+        racconto: comunicazioni/2026-08-18-maltempo-albero-corso-genzano
+      "2026-08-18":
+        allerta: verde
+      "2026-08-19":
+        allerta: verde
+    lezione: "Le raffiche di un temporale colpiscono aree piccole e durano pochi minuti: una rianalisi che ragiona su celle di circa 25 chilometri le smussa fino a farle quasi sparire. Per questo i temporali si prevedono su una zona, non su un paese: l'allerta dice che possono arrivare, non esattamente dove."
+  - id: ottobre-2026
+    titolo: "20-25 ottobre 2026: vento, pioggia e rami"
+    dal: 2026-10-19
+    al: 2026-10-26
+    sintesi: "Il 20 e il 21 le raffiche più forti dei tre episodi e, il 21, la pioggia più abbondante; poi giorni più calmi e un'altra allerta per temporali il 24."
+    giorni:
+      "2026-10-19":
+        allerta: verde
+      "2026-10-20":
+        allerta: gialla
+        allerta_nota: "rischio idrogeologico e temporali"
+      "2026-10-21":
+        allerta: arancione
+        allerta_nota: "rischio idrogeologico e idraulico; da metà giornata gialla"
+        fatti: "Un albero cade su un'auto in via Falcone; rami da rimuovere in via Don Nazario Galieti e un ramo spezzato dal vento in via Monte Giove."
+        racconto: comunicazioni/2026-10-21-maltempo-rami-genzano-volontari-alluvione-latina
+      "2026-10-22":
+        allerta: verde
+        fatti: "Un intervento in via Roma e, per tutto il giorno, una squadra a Latina dopo l'alluvione."
+        racconto: comunicazioni/2026-10-21-maltempo-rami-genzano-volontari-alluvione-latina
+      "2026-10-23":
+        allerta: verde
+        fatti: "Due rami pericolanti da rimuovere in viale delle Regioni."
+        racconto: comunicazioni/2026-10-25-rami-albero-ricerca-piagge-23-25-ottobre
+      "2026-10-24":
+        allerta: gialla
+        allerta_nota: "temporali, fino al pomeriggio"
+      "2026-10-25":
+        allerta: verde
+        fatti: "Un albero piegato vicino al palazzetto dello sport e un ramo spezzato dal vento, raggiunto con la piattaforma aerea."
+        racconto: comunicazioni/2026-10-25-rami-albero-ricerca-piagge-23-25-ottobre
+      "2026-10-26":
+        allerta: verde
+    lezione: "Rami e alberi possono cadere anche nei giorni dopo il maltempo, come il 23 e il 25 ottobre: un ramo che pende si segnala prima che cada."

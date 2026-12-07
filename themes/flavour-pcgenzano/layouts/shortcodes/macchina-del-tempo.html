@@ -1,0 +1,61 @@
+{{- /*
+  Shortcode macchina-del-tempo — un episodio di maltempo giorno per giorno,
+  nella pagina /laboratorio-meteo/macchina-del-tempo/.
+  Uso: {{< macchina-del-tempo episodio="gennaio-2026" >}}
+  Parte scritta a mano (allerte, fatti, articoli): data/macchina_tempo.yaml.
+  Valori meteo (ERA5 via Open-Meteo, models=era5_seamless, cella di Genzano):
+  data/macchina_tempo_meteo.json, scritto da scripts/genera-macchina-tempo.py.
+  Nessun JavaScript: barre e numeri sono HTML; le barre hanno la stessa scala
+  in tutti gli episodi (pioggia fino a 45 mm, raffica fino a 60 km/h), così
+  gli episodi si confrontano a colpo d'occhio. Il colore dell'allerta è
+  sempre scritto anche a parole. Nasce il 07/12/2026 (progetto I09).
+*/ -}}
+{{- $id := .Get "episodio" -}}
+{{- $ep := index (where site.Data.macchina_tempo.episodi "id" $id) 0 -}}
+{{- if not $ep }}{{ errorf "macchina-del-tempo: episodio %q non trovato in data/macchina_tempo.yaml (%s)" $id .Position }}{{ end -}}
+{{- $meteo := index site.Data.macchina_tempo_meteo.episodi $id -}}
+{{- if not $meteo }}{{ errorf "macchina-del-tempo: valori di %q assenti: lancia scripts/genera-macchina-tempo.py (%s)" $id .Position }}{{ end -}}
+{{- if not (.Page.Store.Get "mt-caricato") }}{{ .Page.Store.Set "mt-caricato" true -}}
+{{- $v := readFile "themes/flavour-pcgenzano/static/css/macchina-tempo.css" | hash.FNV32a }}
+<link rel="stylesheet" href="{{ "css/macchina-tempo.css" | relURL }}?v={{ $v }}">
+{{- end }}
+{{- $mesi := slice "" "gennaio" "febbraio" "marzo" "aprile" "maggio" "giugno" "luglio" "agosto" "settembre" "ottobre" "novembre" "dicembre" -}}
+{{- $gs := slice "domenica" "lunedì" "martedì" "mercoledì" "giovedì" "venerdì" "sabato" -}}
+{{- $maxP := 45.0 }}{{ $maxR := 60.0 -}}
+{{- $nomiAllerta := dict "verde" "Nessuna allerta" "gialla" "Allerta gialla" "arancione" "Allerta arancione" "rossa" "Allerta rossa" -}}
+<div class="mt no-gloss" id="mt-{{ $id }}">
+  <p class="mt-sintesi">{{ $ep.sintesi }}</p>
+  <ol class="mt-giorni">
+  {{- range $g, $v := $meteo }}
+    {{- $t := time $g }}
+    {{- $info := index ($ep.giorni | default dict) $g }}
+    <li class="mt-giorno{{ with $info }}{{ with .fatti }} mt-con-fatti{{ end }}{{ end }}">
+      <p class="mt-data"><strong>{{ index $gs (int $t.Weekday) }} {{ $t.Day }} {{ index $mesi (int $t.Month) }}</strong>
+      {{- $a := "" }}{{ with $info }}{{ $a = .allerta | default "" }}{{ end }}
+      {{- if $a }}
+        <span class="mt-allerta mt-{{ $a }}">{{ index $nomiAllerta $a }}</span>{{ with $info.allerta_nota }} <span class="mt-allerta-nota">{{ . }}</span>{{ end }}
+      {{- else }}
+        <span class="mt-allerta mt-ignota">Allerta non ricostruita</span>
+      {{- end }}</p>
+      <dl class="mt-valori">
+        <div class="mt-voce"><dt>Pioggia</dt>
+          <dd><span class="mt-traccia" aria-hidden="true"><span class="mt-barra mt-barra-pioggia" style="width: {{ math.Min 100 (div (mul $v.pioggia 100.0) $maxP) }}%"></span></span>
+          <span class="mt-num">{{ lang.FormatNumber 1 $v.pioggia }} mm</span></dd></div>
+        <div class="mt-voce"><dt>Raffica massima</dt>
+          <dd><span class="mt-traccia" aria-hidden="true"><span class="mt-barra mt-barra-raffica" style="width: {{ math.Min 100 (div (mul $v.raffica 100.0) $maxR) }}%"></span></span>
+          <span class="mt-num">{{ lang.FormatNumber 0 $v.raffica }} km/h</span></dd></div>
+        <div class="mt-voce"><dt>Temperatura</dt>
+          <dd><span class="mt-num">da {{ lang.FormatNumber 1 $v.tmin }} a {{ lang.FormatNumber 1 $v.tmax }} °C</span></dd></div>
+      </dl>
+      {{- with $info }}{{ with .fatti }}
+      <p class="mt-fatti"><span class="mt-fatti-etichetta">Che cosa è successo:</span> {{ . }}
+        {{- with $info.racconto }}{{ with site.GetPage (printf "/%s" .) }} <a href="{{ .RelPermalink }}">Leggi l'articolo<span class="visually-hidden">: {{ .Title }}</span></a>{{ else }}{{ if not (fileExists (printf "content/%s.md" .)) }}{{ errorf "macchina-del-tempo: articolo %s non trovato" . }}{{ end }}{{ end }}{{ end }}</p>
+      {{- end }}{{ end }}
+    </li>
+  {{- end }}
+  </ol>
+  {{- with $ep.dopo }}
+  <p class="mt-dopo"><strong>Dopo:</strong> {{ . }}{{ with $ep.dopo_racconto }}{{ with site.GetPage (printf "/%s" .) }} <a href="{{ .RelPermalink }}">Leggi l'articolo<span class="visually-hidden">: {{ .Title }}</span></a>{{ end }}{{ end }}</p>
+  {{- end }}
+  <p class="mt-lezione"><strong>Che cosa insegna.</strong> {{ $ep.lezione }}</p>
+</div>

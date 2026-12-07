@@ -471,6 +471,11 @@ In questa pagina trovi **tutte le sezioni del sito** organizzate per tema. Se sa
   <p class="ms-card-title">Laboratorio meteo</p>
   <p class="ms-card-desc">Strumento interattivo per esplorare i dati meteo e climatici dei Castelli Romani: scegli luogo, periodo e variabile, costruisci il grafico e leggi la tabella dei dati. Con esempi pronti sul clima locale (rianalisi ERA5-Land ed ERA5, via Open-Meteo).</p>
 </a>
+<a class="ms-card ms-edu" href="/laboratorio-meteo/macchina-del-tempo/">
+  <div class="ms-card-icon"><i class="bi bi-clock-history"></i></div>
+  <p class="ms-card-title">Macchina del tempo del meteo</p>
+  <p class="ms-card-desc">Tre episodi di maltempo del 2026 a Genzano rivisti giorno per giorno: pioggia, raffiche e temperature ricostruite, l'allerta in vigore e i fatti raccontati nelle nostre comunicazioni.</p>
+</a>
 <a class="ms-card ms-edu" href="/formazione/kit-scuola-infanzia/">
   <div class="ms-card-icon"><i class="bi bi-stars"></i></div>
   <p class="ms-card-title">Kit Scuola Infanzia</p>
