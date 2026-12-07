@@ -9,7 +9,7 @@ Il **massaggio cardiaco** — più correttamente **rianimazione cardiopolmonare 
 Chiunque può farlo. Le Linee Guida IRC 2025 raccomandano che **ogni cittadino adulto conosca questa manovra**.
 
 <div class="alert alert-warning" role="alert">
-  <h2 class="h6 alert-heading"><i class="bi bi-exclamation-triangle-fill me-2" aria-hidden="true"></i>Attenzione</h2>
+  <h2 class="h6 alert-heading">Attenzione</h2>
   <p class="mb-0">Questa pagina spiega i principi. Per acquisire la tecnica pratica è indispensabile un <strong>corso BLSD certificato IRC</strong> con esercitazione su manichino. L'esecuzione sul campo va sempre preceduta dalla chiamata al 112.</p>
 </div>
 

@@ -9,7 +9,7 @@ Il **soffocamento da corpo estraneo** è un'emergenza frequente, soprattutto a t
 Le manovre di disostruzione sono **gesti semplici** che chiunque può imparare. In molti casi risolvono l'emergenza **prima dell'arrivo dei soccorsi**.
 
 <div class="alert alert-warning" role="alert">
-  <h2 class="h6 alert-heading"><i class="bi bi-exclamation-triangle-fill me-2" aria-hidden="true"></i>Attenzione</h2>
+  <h2 class="h6 alert-heading">Attenzione</h2>
   <p class="mb-0">Questa pagina spiega i principi. La tecnica va praticata in un <strong>corso di disostruzione pediatrica</strong> o di primo soccorso. L'esecuzione in emergenza richiede sangue freddo e la conoscenza esatta dei movimenti.</p>
 </div>
 

@@ -15,7 +15,7 @@ Se tuo figlio o tua figlia è tornato a casa parlando di terremoto, allerta mete
 La lezione diventa utile se continua anche in famiglia. Non serve fare tutto subito: parti da una piccola azione concreta.
 
 <div class="alert alert-info" role="note">
-<p class="mb-0"><i class="bi bi-info-circle me-2" aria-hidden="true"></i>Prepararsi non significa vivere nella paura. Significa sapere cosa fare, con calma, prima che serva davvero.</p>
+<p class="mb-0">Prepararsi non significa vivere nella paura. Significa sapere cosa fare, con calma, prima che serva davvero.</p>
 </div>
 
 ## 1. Salvate i numeri utili

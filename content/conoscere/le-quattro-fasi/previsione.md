@@ -11,7 +11,7 @@ dataUltimaRevisione: "2026-05-29"
 La previsione è la fase che guarda al futuro. Non significa indovinare il giorno esatto di un terremoto, ma **conoscere i rischi di un territorio** e, dove la scienza lo permette, prevedere l'arrivo dei fenomeni con un anticipo utile a proteggersi.
 
 <div class="alert alert-info" role="note">
-<p class="mb-0"><i class="bi bi-info-circle me-2" aria-hidden="true"></i><strong>Una guida divulgativa.</strong> Questa pagina spiega la fase di previsione a scopo informativo. Il Gruppo Comunale Volontari di Protezione Civile di Genzano di Roma <strong>non parla a nome</strong> del Dipartimento della Protezione Civile né della Regione Lazio. In emergenza il riferimento resta sempre il <strong>numero unico 112</strong> e i canali ufficiali.</p>
+<p class="mb-0"><strong>Una guida divulgativa.</strong> Questa pagina spiega la fase di previsione a scopo informativo. Il Gruppo Comunale Volontari di Protezione Civile di Genzano di Roma <strong>non parla a nome</strong> del Dipartimento della Protezione Civile né della Regione Lazio. In emergenza il riferimento resta sempre il <strong>numero unico 112</strong> e i canali ufficiali.</p>
 </div>
 
 ## Che cosa significa "previsione"

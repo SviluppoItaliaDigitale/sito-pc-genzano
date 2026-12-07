@@ -11,7 +11,7 @@ dataUltimaRevisione: "2026-05-29"
 Dietro un'allerta meteo o un bollettino di criticità c'è un lungo lavoro scientifico. Questa è la pagina **«materia»**: spiega come la conoscenza di ricercatori e istituti tecnici si trasforma in una decisione che protegge le persone, e perché un'allerta è una **probabilità**, non una certezza.
 
 <div class="alert alert-info" role="note">
-<p class="mb-0"><i class="bi bi-info-circle me-2" aria-hidden="true"></i><strong>Una guida divulgativa.</strong> Questa pagina spiega la scienza del rischio a scopo informativo, sulla base delle fonti di DPC, INGV, CNR e ISPRA. Il Gruppo Comunale Volontari di Protezione Civile di Genzano di Roma <strong>non parla a nome</strong> di questi enti né della Regione Lazio. In emergenza il riferimento resta sempre il <strong>numero unico 112</strong>.</p>
+<p class="mb-0"><strong>Una guida divulgativa.</strong> Questa pagina spiega la scienza del rischio a scopo informativo, sulla base delle fonti di DPC, INGV, CNR e ISPRA. Il Gruppo Comunale Volontari di Protezione Civile di Genzano di Roma <strong>non parla a nome</strong> di questi enti né della Regione Lazio. In emergenza il riferimento resta sempre il <strong>numero unico 112</strong>.</p>
 </div>
 
 ## Dal dato alla decisione

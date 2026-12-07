@@ -13,7 +13,7 @@ dataUltimaRevisione: "2026-06-06"
 Questa pagina raccoglie link a siti istituzionali, portali operativi, fonti tecniche e risorse educative. I link sono organizzati per tema, così puoi trovare più facilmente la fonte utile.
 
 <div class="alert alert-warning" role="note">
-<p class="mb-0"><i class="bi bi-exclamation-triangle me-2" aria-hidden="true"></i>In caso di emergenza non usare questa pagina per chiedere aiuto: chiama il <strong>112</strong>.</p>
+<p class="mb-0">In caso di emergenza non usare questa pagina per chiedere aiuto: chiama il <strong>112</strong>.</p>
 </div>
 
 ## Numeri di emergenza

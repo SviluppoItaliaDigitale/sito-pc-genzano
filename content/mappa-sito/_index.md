@@ -5,6 +5,7 @@ layout: "single"
 aliases:
   - /sitemap.html
   - /mappa/
+  - /mappa-sito/nuovi-contenuti-prevenzione/
 sitemap:
   priority: 0.6
   changefreq: monthly
@@ -15,7 +16,7 @@ In questa pagina trovi **tutte le pagine del sito**, raggruppate come nel menu. 
 {{< profili-rapidi >}}
 
 <div class="alert alert-info" role="note">
-<p class="mb-0"><i class="bi bi-search me-2" aria-hidden="true"></i><strong>Cerchi qualcosa di specifico?</strong> Usa il <a href="{{< url "/cerca/" >}}">motore di ricerca interno</a> oppure premi <kbd>Ctrl+F</kbd> (Windows/Linux) o <kbd>Cmd+F</kbd> (Mac) sulla tastiera.</p>
+<p class="mb-0"><strong>Cerchi qualcosa di specifico?</strong> Usa il <a href="{{< url "/cerca/" >}}">motore di ricerca interno</a> oppure premi <kbd>Ctrl+F</kbd> (Windows/Linux) o <kbd>Cmd+F</kbd> (Mac) sulla tastiera.</p>
 </div>
 
 {{< mappa-sito >}}

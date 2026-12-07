@@ -11,7 +11,7 @@ dataUltimaRevisione: "2026-05-29"
 L'Italia non ha centrali nucleari in funzione, eppure il rischio nucleare e radiologico **esiste anche da noi**, in forme spesso poco conosciute. Questa è la pagina **«materia»**: spiega la differenza tra emergenza nucleare e radiologica, perché ci riguarda e chi se ne occupa.
 
 <div class="alert alert-info" role="note">
-<p class="mb-0"><i class="bi bi-info-circle me-2" aria-hidden="true"></i><strong>Una guida divulgativa.</strong> Questa pagina spiega il rischio nucleare e radiologico a scopo informativo, sulla base delle fonti di ISIN, DPC e ISS. Il Gruppo Comunale Volontari di Protezione Civile di Genzano di Roma <strong>non parla a nome</strong> di questi enti. In emergenza il riferimento resta sempre il <strong>numero unico 112</strong> e i canali ufficiali.</p>
+<p class="mb-0"><strong>Una guida divulgativa.</strong> Questa pagina spiega il rischio nucleare e radiologico a scopo informativo, sulla base delle fonti di ISIN, DPC e ISS. Il Gruppo Comunale Volontari di Protezione Civile di Genzano di Roma <strong>non parla a nome</strong> di questi enti. In emergenza il riferimento resta sempre il <strong>numero unico 112</strong> e i canali ufficiali.</p>
 </div>
 
 ## Nucleare e radiologico: due cose diverse

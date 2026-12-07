@@ -11,7 +11,7 @@ dataUltimaRevisione: "2026-05-29"
 Quando un evento è in corso, la differenza tra una risposta efficace e il caos sta nell'**organizzazione**. Questa è la pagina **«materia»** che approfondisce la fase di [soccorso e gestione dell'emergenza](/conoscere/le-quattro-fasi/soccorso/): spiega come il sistema costruisce, livello per livello, una catena di coordinamento.
 
 <div class="alert alert-info" role="note">
-<p class="mb-0"><i class="bi bi-info-circle me-2" aria-hidden="true"></i><strong>Una guida divulgativa.</strong> Questa pagina spiega il modello di intervento a scopo informativo, sulla base delle fonti di DPC e Ministero dell'Interno. Il Gruppo Comunale Volontari di Protezione Civile di Genzano di Roma <strong>non parla a nome</strong> di questi enti. In emergenza il riferimento resta sempre il <strong>numero unico 112</strong>.</p>
+<p class="mb-0"><strong>Una guida divulgativa.</strong> Questa pagina spiega il modello di intervento a scopo informativo, sulla base delle fonti di DPC e Ministero dell'Interno. Il Gruppo Comunale Volontari di Protezione Civile di Genzano di Roma <strong>non parla a nome</strong> di questi enti. In emergenza il riferimento resta sempre il <strong>numero unico 112</strong>.</p>
 </div>
 
 ## Perché serve una catena di coordinamento

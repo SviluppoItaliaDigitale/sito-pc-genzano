@@ -11,7 +11,7 @@ dataUltimaRevisione: "2026-05-29"
 Quando l'evento è in corso, la protezione civile passa all'azione. È la fase del **soccorso** — nel linguaggio del Codice del 2018, la **gestione dell'emergenza** — che comprende il salvataggio delle persone, l'assistenza alla popolazione e il coordinamento di tutte le forze in campo.
 
 <div class="alert alert-info" role="note">
-<p class="mb-0"><i class="bi bi-info-circle me-2" aria-hidden="true"></i><strong>Una guida divulgativa.</strong> Questa pagina spiega la fase di gestione dell'emergenza a scopo informativo. Il Gruppo Comunale Volontari di Protezione Civile di Genzano di Roma <strong>non parla a nome</strong> del Dipartimento della Protezione Civile né della Regione Lazio. <strong>Se un'emergenza è in corso, chiama il numero unico 112.</strong></p>
+<p class="mb-0"><strong>Una guida divulgativa.</strong> Questa pagina spiega la fase di gestione dell'emergenza a scopo informativo. Il Gruppo Comunale Volontari di Protezione Civile di Genzano di Roma <strong>non parla a nome</strong> del Dipartimento della Protezione Civile né della Regione Lazio. <strong>Se un'emergenza è in corso, chiama il numero unico 112.</strong></p>
 </div>
 
 ## Soccorso o "gestione delle emergenze"?

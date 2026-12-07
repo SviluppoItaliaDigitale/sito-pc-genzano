@@ -11,7 +11,7 @@ dataUltimaRevisione: "2026-05-29"
 Quando l'emergenza acuta finisce, comincia il lavoro più lungo: rimettere in sicurezza, far ripartire la vita, ricostruire. Questa è la pagina **«materia»** che approfondisce la fase di [superamento dell'emergenza](/conoscere/le-quattro-fasi/superamento/): entra nel dettaglio degli strumenti giuridici e tecnici che il Paese mette in campo dopo un disastro.
 
 <div class="alert alert-info" role="note">
-<p class="mb-0"><i class="bi bi-info-circle me-2" aria-hidden="true"></i><strong>Una guida divulgativa.</strong> Questa pagina spiega gli strumenti del post-emergenza a scopo informativo, sulla base del Codice della protezione civile e delle fonti DPC. Il Gruppo Comunale Volontari di Protezione Civile di Genzano di Roma <strong>non parla a nome</strong> di questi enti.</p>
+<p class="mb-0"><strong>Una guida divulgativa.</strong> Questa pagina spiega gli strumenti del post-emergenza a scopo informativo, sulla base del Codice della protezione civile e delle fonti DPC. Il Gruppo Comunale Volontari di Protezione Civile di Genzano di Roma <strong>non parla a nome</strong> di questi enti.</p>
 </div>
 
 ## Lo stato di emergenza e le ordinanze

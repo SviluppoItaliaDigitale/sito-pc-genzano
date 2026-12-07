@@ -11,7 +11,7 @@ dataUltimaRevisione: "2026-10-24"
 Ogni estate gli incendi boschivi tornano a minacciare boschi, case e vite. Questa è la pagina **«materia»**: spiega che cos'è un incendio boschivo, perché si propaga, chi lo provoca e come il Servizio Nazionale prova a prevederlo. Per le **istruzioni pratiche** di autoprotezione vai alla pagina operativa [Rischio incendio: cosa fare](/rischi-prevenzione/rischio-incendio/).
 
 <div class="alert alert-info" role="note">
-<p class="mb-0"><i class="bi bi-info-circle me-2" aria-hidden="true"></i><strong>Una guida divulgativa.</strong> Questa pagina spiega il rischio da incendi boschivi a scopo informativo, sulla base delle fonti di DPC, ISPRA, Regione Lazio e Arma dei Carabinieri. Il Gruppo Comunale Volontari di Protezione Civile di Genzano di Roma <strong>non parla a nome</strong> di questi enti. Per segnalare un incendio in corso chiama subito il <strong>112</strong>.</p>
+<p class="mb-0"><strong>Una guida divulgativa.</strong> Questa pagina spiega il rischio da incendi boschivi a scopo informativo, sulla base delle fonti di DPC, ISPRA, Regione Lazio e Arma dei Carabinieri. Il Gruppo Comunale Volontari di Protezione Civile di Genzano di Roma <strong>non parla a nome</strong> di questi enti. Per segnalare un incendio in corso chiama subito il <strong>112</strong>.</p>
 </div>
 
 ## Che cos'è un incendio boschivo

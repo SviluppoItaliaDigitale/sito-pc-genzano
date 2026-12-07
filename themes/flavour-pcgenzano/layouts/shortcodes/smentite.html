@@ -28,7 +28,7 @@
 <section class="smentite" aria-labelledby="smentite-titolo">
 {{- if $attivo }}
 <div class="alert alert-warning border-start border-warning border-4" role="status">
-<h2 id="smentite-titolo" class="h5 mb-1"><i class="bi bi-megaphone-fill me-2" aria-hidden="true"></i>Evento in corso{{ with $d.evento }}: {{ . }}{{ end }}</h2>
+<h2 id="smentite-titolo" class="h5 mb-1">Evento in corso{{ with $d.evento }}: {{ . }}{{ end }}</h2>
 <p class="mb-0 small">
 {{- with $d.aggiornato }}{{ with try (time . "Europe/Rome") }}{{ if not .Err }}{{ $a := .Value }}Pagina aggiornata il <time datetime="{{ $a.Format "2006-01-02T15:04" }}">{{ $a.Format $fmt }}</time> (ora italiana). {{ else }}{{ warnf "smentite: 'aggiornato' non è una data valida (AAAA-MM-GGTHH:MM:SS): %v" $d.aggiornato }}{{ end }}{{ end }}{{ end -}}
 Le voci sono in ordine dalla più recente.</p>
@@ -48,7 +48,7 @@ Le voci sono in ordine dalla più recente.</p>
 </ol>
 {{- else }}
 <div class="alert alert-success border-start border-success border-4" role="status">
-<h2 id="smentite-titolo" class="h5 mb-1"><i class="bi bi-check-circle-fill me-2" aria-hidden="true"></i>Nessuna voce da smentire in questo momento</h2>
+<h2 id="smentite-titolo" class="h5 mb-1">Nessuna voce da smentire in questo momento</h2>
 <p class="mb-0">Questa pagina si riempie solo durante un evento in corso, quando circolano notizie false da verificare. Per sapere se c'è un'allerta consulta <a href="{{ "allerte-meteo/" | relURL }}">Allerte meteo</a>; per i luoghi comuni di sempre c'è la <a href="{{ "rischi-prevenzione/idee-sbagliate/" | relURL }}">Biblioteca delle idee sbagliate</a>.</p>
 </div>
 {{- end }}

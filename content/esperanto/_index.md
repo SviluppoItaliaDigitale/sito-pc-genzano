@@ -21,7 +21,7 @@ sitemap:
 </style>
 
 <div class="alert alert-info" role="note">
-<p class="mb-0"><i class="bi bi-translate me-2" aria-hidden="true"></i>Tiu ĉi paĝo resumas en Esperanto la esencajn informojn pri civila protekto. Por kompletaj detaloj (en la itala), vizitu la <a href="/">ĉefan paĝon</a>. En urĝa kazo, telefonu al <strong>112</strong>.</p>
+<p class="mb-0">Tiu ĉi paĝo resumas en Esperanto la esencajn informojn pri civila protekto. Por kompletaj detaloj (en la itala), vizitu la <a href="/">ĉefan paĝon</a>. En urĝa kazo, telefonu al <strong>112</strong>.</p>
 <p class="mb-0 mt-2 small"><em>Traduko zorgita de la grupo, sed ne reviziita de denaska parolanto. Eraroj signalu al la sekretariejo.</em></p>
 </div>
 

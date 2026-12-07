@@ -14,7 +14,7 @@ Un'emergenza non produce solo danni materiali. Può generare paura, confusione, 
 Questa pagina spiega, in modo prudente e divulgativo, come riconoscere le reazioni più comuni e quando chiedere aiuto.
 
 <div class="alert alert-warning" role="note">
-<p class="mb-0"><i class="bi bi-exclamation-triangle me-2" aria-hidden="true"></i><strong>Importante:</strong> queste informazioni non sostituiscono psicologo, medico, servizi sanitari o servizi sociali. In caso di pericolo immediato o pensieri di autolesionismo chiama subito il <strong>112</strong>.</p>
+<p class="mb-0"><strong>Importante:</strong> queste informazioni non sostituiscono psicologo, medico, servizi sanitari o servizi sociali. In caso di pericolo immediato o pensieri di autolesionismo chiama subito il <strong>112</strong>.</p>
 </div>
 
 ## Reazioni normali dopo un evento

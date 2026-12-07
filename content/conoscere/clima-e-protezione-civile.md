@@ -11,7 +11,7 @@ dataUltimaRevisione: "2026-10-14"
 Per decenni la protezione civile ha ragionato così: c'è una normalità, ogni tanto un evento la interrompe, si gestisce l'emergenza e si torna alla normalità. Il cambiamento climatico rompe questo schema. Quando le ondate di calore diventano **più frequenti e più intense**, e crescono i giorni favorevoli agli incendi, l'emergenza smette di essere una parentesi tra due normalità. Questa è la pagina **«materia»** su quel passaggio: dalla gestione dell'eccezione all'**adattamento permanente**, la nuova frontiera della [prevenzione](/conoscere/le-quattro-fasi/prevenzione/).
 
 <div class="alert alert-info" role="note">
-<p class="mb-0"><i class="bi bi-info-circle me-2" aria-hidden="true"></i><strong>Una guida divulgativa.</strong> Questa pagina spiega il rapporto tra clima e protezione civile a scopo informativo, sulla base di fonti istituzionali (MASE, ISPRA, UNDRR, Dipartimento della Protezione Civile). Il Gruppo Comunale Volontari di Protezione Civile di Genzano di Roma <strong>non parla a nome</strong> di questi enti. In emergenza il riferimento resta sempre il <strong>numero unico 112</strong> e i canali ufficiali.</p>
+<p class="mb-0"><strong>Una guida divulgativa.</strong> Questa pagina spiega il rapporto tra clima e protezione civile a scopo informativo, sulla base di fonti istituzionali (MASE, ISPRA, UNDRR, Dipartimento della Protezione Civile). Il Gruppo Comunale Volontari di Protezione Civile di Genzano di Roma <strong>non parla a nome</strong> di questi enti. In emergenza il riferimento resta sempre il <strong>numero unico 112</strong> e i canali ufficiali.</p>
 </div>
 
 ## Cosa sta già cambiando

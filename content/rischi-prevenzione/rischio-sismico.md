@@ -23,7 +23,7 @@ Il terremoto non si può prevedere. L'unica difesa è prepararsi prima: sapere c
 Mappa e lista degli eventi sismici recenti rilevati dall'**Istituto Nazionale di Geofisica e Vulcanologia (INGV)** — fonte scientifica ufficiale in Italia. La vista mostra tutti i terremoti localizzati sul territorio nazionale; usa il menu interno per filtrare per magnitudo, profondità e periodo.
 
 <div class="alert alert-info" role="note">
-<p class="mb-0"><i class="bi bi-info-circle me-2" aria-hidden="true"></i><strong>Nota:</strong> i dati sono forniti da INGV in tempo reale. Un evento sismico registrato non significa necessariamente "scossa avvertita dalla popolazione": molti eventi di bassa magnitudo sono rilevati solo dagli strumenti. In caso di scossa avvertita, segui le indicazioni nella sezione "Cosa fare durante il terremoto" più in basso.</p>
+<p class="mb-0"><strong>Nota:</strong> i dati sono forniti da INGV in tempo reale. Un evento sismico registrato non significa necessariamente "scossa avvertita dalla popolazione": molti eventi di bassa magnitudo sono rilevati solo dagli strumenti. In caso di scossa avvertita, segui le indicazioni nella sezione "Cosa fare durante il terremoto" più in basso.</p>
 </div>
 
 {{< external-widget

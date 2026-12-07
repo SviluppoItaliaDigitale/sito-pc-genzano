@@ -14,7 +14,7 @@ Questa checklist aiuta i docenti a usare i materiali didattici del Gruppo Comuna
 È utile per lezioni in classe, incontri con i volontari, educazione civica, esercitazioni, compiti a casa e percorsi interdisciplinari. Non sostituisce il Piano di emergenza della scuola, le procedure interne dell'istituto, le indicazioni del dirigente scolastico, del RSPP o delle autorità competenti.
 
 <div class="alert alert-info" role="note">
-<p class="mb-0"><i class="bi bi-info-circle me-2" aria-hidden="true"></i>Obiettivo: parlare di rischio senza spaventare. La paura va trasformata in conoscenza, preparazione e comportamenti corretti.</p>
+<p class="mb-0">Obiettivo: parlare di rischio senza spaventare. La paura va trasformata in conoscenza, preparazione e comportamenti corretti.</p>
 </div>
 
 ## Prima della lezione

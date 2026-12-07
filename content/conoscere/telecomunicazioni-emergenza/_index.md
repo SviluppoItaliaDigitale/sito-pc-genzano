@@ -11,7 +11,7 @@ dataUltimaRevisione: "2026-05-29"
 Durante un terremoto o un'alluvione, la prima cosa che salta è quasi sempre la rete di telecomunicazioni ordinaria: telefono, internet, a volte la corrente elettrica. È in quel momento che le **comunicazioni radio** diventano spesso l'unico modo per coordinare i soccorsi. Saper comunicare quando tutto il resto tace è una competenza strategica della protezione civile.
 
 <div class="alert alert-info" role="note">
-<p class="mb-0"><i class="bi bi-info-circle me-2" aria-hidden="true"></i><strong>Una guida divulgativa.</strong> Questa sezione spiega le reti di comunicazione in emergenza a scopo informativo. Il Gruppo Comunale Volontari di Protezione Civile di Genzano di Roma <strong>non parla a nome</strong> del Dipartimento della Protezione Civile né della Regione Lazio. In emergenza il riferimento resta sempre il <strong>numero unico 112</strong> e i canali ufficiali.</p>
+<p class="mb-0"><strong>Una guida divulgativa.</strong> Questa sezione spiega le reti di comunicazione in emergenza a scopo informativo. Il Gruppo Comunale Volontari di Protezione Civile di Genzano di Roma <strong>non parla a nome</strong> del Dipartimento della Protezione Civile né della Regione Lazio. In emergenza il riferimento resta sempre il <strong>numero unico 112</strong> e i canali ufficiali.</p>
 </div>
 
 ## Perché la radio è insostituibile

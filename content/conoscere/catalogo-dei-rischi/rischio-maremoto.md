@@ -11,7 +11,7 @@ dataUltimaRevisione: "2026-05-29"
 Quando si parla di maremoti si pensa all'oceano Pacifico, ma **anche il Mediterraneo è esposto** e l'Italia, con le sue coste lunghe e abitate, lo è in modo particolare. Questa è la pagina **«materia»**: spiega che cos'è un maremoto, perché si genera e come funziona il sistema che avverte la popolazione. Genzano di Roma non è un comune costiero, ma il maremoto fa parte del catalogo nazionale dei rischi e capirlo aiuta chiunque si trovi al mare.
 
 <div class="alert alert-info" role="note">
-<p class="mb-0"><i class="bi bi-info-circle me-2" aria-hidden="true"></i><strong>Una guida divulgativa.</strong> Questa pagina spiega il rischio da maremoto a scopo informativo, sulla base delle fonti di INGV, ISPRA e DPC. Il Gruppo Comunale Volontari di Protezione Civile di Genzano di Roma <strong>non parla a nome</strong> di questi enti. In emergenza il riferimento resta sempre il <strong>numero unico 112</strong> e i canali ufficiali.</p>
+<p class="mb-0"><strong>Una guida divulgativa.</strong> Questa pagina spiega il rischio da maremoto a scopo informativo, sulla base delle fonti di INGV, ISPRA e DPC. Il Gruppo Comunale Volontari di Protezione Civile di Genzano di Roma <strong>non parla a nome</strong> di questi enti. In emergenza il riferimento resta sempre il <strong>numero unico 112</strong> e i canali ufficiali.</p>
 </div>
 
 ## Che cos'è un maremoto

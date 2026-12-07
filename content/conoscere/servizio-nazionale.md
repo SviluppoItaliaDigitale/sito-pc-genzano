@@ -11,7 +11,7 @@ dataUltimaRevisione: "2026-05-29"
 La protezione civile in Italia non è un singolo ente: è un **servizio nazionale**, cioè una rete di soggetti pubblici e privati che collaborano sotto regole comuni. Capire chi ne fa parte e chi fa cosa aiuta a sapere, in ogni momento, a chi ci si sta rivolgendo.
 
 <div class="alert alert-info" role="note">
-<p class="mb-0"><i class="bi bi-info-circle me-2" aria-hidden="true"></i><strong>Una guida divulgativa.</strong> Questa pagina spiega come è organizzato il sistema a scopo informativo. Il Gruppo Comunale Volontari di Protezione Civile di Genzano di Roma <strong>non parla a nome</strong> del Dipartimento della Protezione Civile né della Regione Lazio. In emergenza il riferimento resta sempre il <strong>numero unico 112</strong> e i canali ufficiali.</p>
+<p class="mb-0"><strong>Una guida divulgativa.</strong> Questa pagina spiega come è organizzato il sistema a scopo informativo. Il Gruppo Comunale Volontari di Protezione Civile di Genzano di Roma <strong>non parla a nome</strong> del Dipartimento della Protezione Civile né della Regione Lazio. In emergenza il riferimento resta sempre il <strong>numero unico 112</strong> e i canali ufficiali.</p>
 </div>
 
 ## Che cos'è il Servizio Nazionale

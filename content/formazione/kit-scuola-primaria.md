@@ -484,7 +484,7 @@ L'uscita va preventivamente **autorizzata** dal Dirigente Scolastico e comunicat
 ## Schede fotocopiabili
 
 <div class="alert alert-success" role="note">
-<p class="mb-1"><i class="bi bi-printer-fill me-2" aria-hidden="true"></i><strong>Schede pronte da stampare</strong></p>
+<p class="mb-1"><strong>Schede pronte da stampare</strong></p>
 <p class="mb-0">Alcune schede sono già pronte: apri, premi <kbd>Stampa</kbd> del browser e ottieni un foglio A4 perfetto con intestazione istituzionale.
 👉 <strong><a href="/formazione/schede-stampabili/">Vai all'elenco delle schede stampabili</a></strong> (in continuo arricchimento).
 Le altre schede di questa sezione sono <strong>spunti operativi</strong> con cui il docente può costruire la scheda in Word, Google Docs, Canva o a mano. Per le schede più grafiche (cruciverba, mappa del rischio) può servire il supporto del collega di arte o informatica. Se ti serve una scheda specifica già pronta scrivici a <a href="mailto:segreteria@protezionecivilegenzano.it">segreteria@protezionecivilegenzano.it</a>.</p>

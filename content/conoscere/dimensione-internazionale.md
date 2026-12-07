@@ -11,7 +11,7 @@ dataUltimaRevisione: "2026-05-29"
 I disastri non conoscono i confini, e nemmeno i soccorsi. Questa è la pagina **«materia»**: spiega come la protezione civile italiana fa parte di una rete **europea** e **mondiale** di mutuo aiuto e di riduzione del rischio.
 
 <div class="alert alert-info" role="note">
-<p class="mb-0"><i class="bi bi-info-circle me-2" aria-hidden="true"></i><strong>Una guida divulgativa.</strong> Questa pagina spiega la dimensione internazionale a scopo informativo, sulla base delle fonti della Commissione europea (DG ECHO), dell'UNDRR e del DPC. Il Gruppo Comunale Volontari di Protezione Civile di Genzano di Roma <strong>non parla a nome</strong> di questi enti.</p>
+<p class="mb-0"><strong>Una guida divulgativa.</strong> Questa pagina spiega la dimensione internazionale a scopo informativo, sulla base delle fonti della Commissione europea (DG ECHO), dell'UNDRR e del DPC. Il Gruppo Comunale Volontari di Protezione Civile di Genzano di Roma <strong>non parla a nome</strong> di questi enti.</p>
 </div>
 
 ## Perché serve cooperare oltre confine

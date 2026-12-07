@@ -19,7 +19,7 @@ Questa pagina raccoglie schede semplificate di protezione civile per la scuola. 
 Le schede affiancano i [kit didattici](/formazione/), le [schede stampabili](/formazione/schede-stampabili/) e i [percorsi didattici pronti](/formazione/percorsi-didattici/). Per il pubblico generale è disponibile la pagina [Facile da leggere](/facile-da-leggere/).
 
 <div class="alert alert-info" role="note">
-<p class="mb-0"><i class="bi bi-info-circle me-2" aria-hidden="true"></i>Un materiale facile da leggere aiuta tutti: alunni con bisogni specifici, bambini piccoli, famiglie, docenti e persone sotto stress.</p>
+<p class="mb-0">Un materiale facile da leggere aiuta tutti: alunni con bisogni specifici, bambini piccoli, famiglie, docenti e persone sotto stress.</p>
 </div>
 
 ## Cos'è il linguaggio Easy-to-Read

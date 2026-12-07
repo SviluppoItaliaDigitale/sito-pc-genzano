@@ -11,7 +11,7 @@ dataUltimaRevisione: "2026-05-29"
 Pochi sanno che i Castelli Romani sorgono su un vulcano. Non è spento: è **quiescente**, cioè in pausa. Questa pagina spiega che cos'è il **Vulcano Laziale**, come si è formato, perché i laghi di Albano e Nemi sono antichi crateri e come l'Istituto Nazionale di Geofisica e Vulcanologia lo tiene sotto controllo. È la pagina «materia»: per le **istruzioni pratiche di autoprotezione** dai gas vai alla pagina operativa [Rischio vulcanico (Colli Albani): cosa fare](/rischi-prevenzione/rischio-vulcanico/).
 
 <div class="alert alert-info" role="note">
-<p class="mb-0"><i class="bi bi-info-circle me-2" aria-hidden="true"></i><strong>Una guida divulgativa.</strong> Questa pagina spiega il vulcanismo dei Colli Albani a scopo informativo, sulla base delle fonti dell'INGV e del Dipartimento della Protezione Civile. Il Gruppo Comunale Volontari di Protezione Civile di Genzano di Roma <strong>non parla a nome</strong> dell'INGV, del Dipartimento né della Regione Lazio. In emergenza il riferimento resta sempre il <strong>numero unico 112</strong> e i canali ufficiali.</p>
+<p class="mb-0"><strong>Una guida divulgativa.</strong> Questa pagina spiega il vulcanismo dei Colli Albani a scopo informativo, sulla base delle fonti dell'INGV e del Dipartimento della Protezione Civile. Il Gruppo Comunale Volontari di Protezione Civile di Genzano di Roma <strong>non parla a nome</strong> dell'INGV, del Dipartimento né della Regione Lazio. In emergenza il riferimento resta sempre il <strong>numero unico 112</strong> e i canali ufficiali.</p>
 </div>
 
 ## Che cos'è il Distretto Vulcanico dei Colli Albani

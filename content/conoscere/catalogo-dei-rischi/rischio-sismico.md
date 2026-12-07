@@ -11,7 +11,7 @@ dataUltimaRevisione: "2026-05-29"
 I terremoti sono tra i rischi naturali più studiati e, allo stesso tempo, tra i meno prevedibili. Questa è la pagina **«materia»**: spiega che cos'è un terremoto, come si misura e perché riguarda anche il nostro territorio. Per le **istruzioni pratiche di autoprotezione** durante e dopo una scossa vai alla pagina operativa [Rischio sismico: cosa fare](/rischi-prevenzione/rischio-sismico/).
 
 <div class="alert alert-info" role="note">
-<p class="mb-0"><i class="bi bi-info-circle me-2" aria-hidden="true"></i><strong>Una guida divulgativa.</strong> Questa pagina spiega il rischio sismico a scopo informativo, sulla base delle fonti di INGV, DPC e CNR. Il Gruppo Comunale Volontari di Protezione Civile di Genzano di Roma <strong>non parla a nome</strong> di questi enti né della Regione Lazio. In emergenza il riferimento resta sempre il <strong>numero unico 112</strong> e i canali ufficiali.</p>
+<p class="mb-0"><strong>Una guida divulgativa.</strong> Questa pagina spiega il rischio sismico a scopo informativo, sulla base delle fonti di INGV, DPC e CNR. Il Gruppo Comunale Volontari di Protezione Civile di Genzano di Roma <strong>non parla a nome</strong> di questi enti né della Regione Lazio. In emergenza il riferimento resta sempre il <strong>numero unico 112</strong> e i canali ufficiali.</p>
 </div>
 
 ## Che cos'è un terremoto

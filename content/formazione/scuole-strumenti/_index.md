@@ -17,7 +17,7 @@ I documenti sono divisi in due pacchetti:
 - **Pacchetto B — Formazione scuola-lavoro (ex PCTO):** percorsi per studenti della scuola secondaria di secondo grado, da attivare con convenzione, progetto formativo, tutoraggio e coperture previste dalla scuola.
 
 <div class="alert alert-warning" role="note">
-<p class="mb-0"><i class="bi bi-exclamation-triangle me-2" aria-hidden="true"></i><strong>Sono fac-simile editabili.</strong> Non sono testi legalmente vincolanti e non sono validati da Ministero, USR, USP o altri enti esterni. La scuola deve adattarli al proprio contesto, al PTOF, alle procedure interne e alle indicazioni di Dirigente scolastico, DSGA, RSPP e DPO.</p>
+<p class="mb-0"><strong>Sono fac-simile editabili.</strong> Non sono testi legalmente vincolanti e non sono validati da Ministero, USR, USP o altri enti esterni. La scuola deve adattarli al proprio contesto, al PTOF, alle procedure interne e alle indicazioni di Dirigente scolastico, DSGA, RSPP e DPO.</p>
 </div>
 
 ## Pacchetto A — Attività scolastiche generiche

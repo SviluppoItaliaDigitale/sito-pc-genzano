@@ -9,7 +9,7 @@ Nei **bambini** e nei **neonati**, l'arresto cardiaco ha cause spesso diverse ri
 Per questo, nelle Linee Guida IRC 2025, la rianimazione pediatrica **dà priorità alle ventilazioni**: prima si ossigena, poi si comprime.
 
 <div class="alert alert-warning" role="alert">
-  <h2 class="h6 alert-heading"><i class="bi bi-exclamation-triangle-fill me-2" aria-hidden="true"></i>Attenzione</h2>
+  <h2 class="h6 alert-heading">Attenzione</h2>
   <p class="mb-0">Questa pagina ha finalità divulgativa. La rianimazione pediatrica richiede <strong>formazione pratica</strong> in un corso certificato (PBLS o primo soccorso pediatrico). Le manovre descritte sono complesse e la loro esecuzione corretta richiede esercizio su manichino.</p>
 </div>
 

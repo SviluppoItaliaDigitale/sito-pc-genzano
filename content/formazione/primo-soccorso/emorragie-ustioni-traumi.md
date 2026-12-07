@@ -9,7 +9,7 @@ Non tutte le emergenze sono arresti cardiaci. Più spesso ci troviamo di fronte 
 Le Linee Guida IRC 2025, al capitolo dedicato al primo soccorso, riassumono le azioni alla portata di ogni cittadino.
 
 <div class="alert alert-warning" role="alert">
-  <h2 class="h6 alert-heading"><i class="bi bi-exclamation-triangle-fill me-2" aria-hidden="true"></i>Attenzione</h2>
+  <h2 class="h6 alert-heading">Attenzione</h2>
   <p class="mb-0">Questa pagina informa. Per apprendere le tecniche pratiche segui un <strong>corso di primo soccorso</strong> certificato. In ogni emergenza grave, <strong>chiama il 112</strong> prima o contemporaneamente al soccorso.</p>
 </div>
 

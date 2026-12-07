@@ -10,7 +10,7 @@ dataUltimaRevisione: "2026-12-07"
 Questa pagina spiega quali dati possono essere trattati durante la navigazione del sito e come sono gestiti cookie, widget esterni e strumenti interattivi.
 
 <div class="alert alert-info" role="note">
-<p class="mb-0"><i class="bi bi-info-circle me-2" aria-hidden="true"></i>Il sito non usa pubblicità, profilazione o sistemi di tracciamento commerciale.</p>
+<p class="mb-0">Il sito non usa pubblicità, profilazione o sistemi di tracciamento commerciale.</p>
 </div>
 
 ## Titolare del trattamento

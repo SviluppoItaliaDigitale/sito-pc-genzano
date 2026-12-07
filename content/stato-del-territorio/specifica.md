@@ -11,7 +11,7 @@ dataUltimaRevisione: "2026-07-06"
 La [matrice di stato del territorio](/stato-del-territorio/) non è solo una pagina di questo sito: è un **formato aperto** che qualunque Comune, Gruppo comunale o organizzazione di protezione civile può adottare. Questa pagina è la sua specifica: lo schema dei dati, le regole di compilazione, l'endpoint machine-readable e la licenza.
 
 <div class="alert alert-info" role="note">
-<p class="mb-0"><i class="bi bi-info-circle me-2" aria-hidden="true"></i><strong>Una proposta aperta, non uno standard ufficiale.</strong> Questa specifica è un'iniziativa del Gruppo Comunale Volontari di Protezione Civile di Genzano di Roma, coerente con il concetto illustrato in <a href="/conoscere/oltre-il-ciclo/">Oltre il ciclo</a>. Non è un formato del Dipartimento della Protezione Civile né della Regione Lazio.</p>
+<p class="mb-0"><strong>Una proposta aperta, non uno standard ufficiale.</strong> Questa specifica è un'iniziativa del Gruppo Comunale Volontari di Protezione Civile di Genzano di Roma, coerente con il concetto illustrato in <a href="/conoscere/oltre-il-ciclo/">Oltre il ciclo</a>. Non è un formato del Dipartimento della Protezione Civile né della Regione Lazio.</p>
 </div>
 
 ## L'idea in una frase

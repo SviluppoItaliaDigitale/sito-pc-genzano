@@ -16,7 +16,7 @@ In questa sezione puoi consultare e scaricare documenti relativi all'attività d
 </div>
 
 <div class="alert alert-warning mb-4" role="note">
-<h2 class="h6 mb-2"><i class="bi bi-universal-access me-2" aria-hidden="true"></i>Stato di accessibilità dei PDF</h2>
+<h2 class="h6 mb-2">Stato di accessibilità dei PDF</h2>
 <p class="mb-2 small">Stiamo conducendo un <strong>audit progressivo</strong> dei documenti per garantire piena conformità <abbr title="Portable Document Format / Universal Accessibility">PDF/UA</abbr>:</p>
 <ul class="small mb-2">
 <li><strong>Documenti del Gruppo</strong> (regolamenti, ordinanze, modulistica) — generalmente accessibili: OCR completo, tag strutturali, alt text.</li>
