@@ -1,0 +1,117 @@
+{{- /*
+  Schede stampabili delle aree di attesa (una per area, un foglio A4 ciascuna).
+  Dati: data/aree_emergenza.yaml (solo tipo AA). Mappe e QR: static/aree-attesa/,
+  generati da scripts/genera-schede-aree-attesa.py. Pulsanti di stampa:
+  static/js/schede-aree-attesa.js. Nessuna associazione via→area: il Piano
+  comunale non la prevede, il percorso lo scrive chi stampa la scheda.
+*/ -}}
+{{- $pagina := .Page -}}
+{{- $sito := "https://www.protezionecivilegenzano.it" -}}
+{{- $aree := where site.Data.aree_emergenza.aree "tipo" "AA" -}}
+{{- if not ($pagina.Store.Get "schedeAreeCss") }}{{ $pagina.Store.Set "schedeAreeCss" true }}
+<style>
+.sa-indice { display: flex; flex-wrap: wrap; gap: .5rem; padding: 0; list-style: none; }
+.sa-indice a { display: inline-block; padding: .35rem .75rem; border: 1px solid #003366; border-radius: 4px; color: #003366; font-weight: 600; text-decoration: none; }
+.sa-indice a:hover, .sa-indice a:focus-visible { background: #003366; color: #fff; }
+.sa-scheda { border: 1px solid #c5cdd6; border-radius: 6px; padding: 1.25rem; margin: 2rem 0; background: #fff; }
+.sa-testata { display: flex; align-items: center; gap: .75rem; border-bottom: 3px solid #003366; padding-bottom: .5rem; margin-bottom: .75rem; }
+.sa-scheda .sa-testata img { width: 52px !important; max-width: 52px !important; height: auto !important; margin: 0 !important; box-shadow: none !important; border: 0 !important; border-radius: 0 !important; flex: none; }
+.sa-testata p { margin: 0; color: #003366; font-weight: 700; line-height: 1.2; font-size: .95rem; }
+.sa-testata p span { display: block; font-weight: 400; font-size: .85rem; }
+.sa-scheda h2 { margin: .25rem 0 .25rem; color: #003366; font-size: 1.6rem; }
+.sa-tipo { margin: 0 0 .25rem; font-weight: 600; }
+.sa-indirizzo { margin: 0 0 .75rem; }
+.sa-scheda figure.sa-mappa { margin: 0 0 .5rem !important; max-width: 640px; box-shadow: none !important; border: 0 !important; padding: 0 !important; background: none !important; }
+.sa-scheda .sa-mappa img { width: 100% !important; max-width: 640px; height: auto; border: 1px solid #c5cdd6; display: block; box-shadow: none !important; border-radius: 0 !important; margin: 0 !important; }
+.sa-link-mappa { margin: 0 0 1rem; font-size: .95rem; }
+.sa-colonne { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem 1.5rem; }
+.sa-scheda h3 { font-size: 1.05rem; color: #003366; margin: 0 0 .4rem; }
+.sa-scheda ol { margin: 0; padding-left: 1.2rem; }
+.sa-scheda ol li { margin-bottom: .2rem; }
+.sa-righe p { margin: 0 0 .1rem; font-size: .95rem; }
+.sa-riga { display: block; border-bottom: 1px solid #555; height: 1.6rem; margin-bottom: .35rem; }
+.sa-piede { display: flex; align-items: center; gap: 1rem; margin-top: 1rem; border-top: 1px solid #c5cdd6; padding-top: .75rem; }
+.sa-scheda .sa-piede img.sa-qr { width: 96px !important; height: 96px !important; max-width: 96px !important; margin: 0 !important; box-shadow: none !important; border: 0 !important; flex: none; }
+.sa-numeri p { margin: 0 0 .2rem; }
+.sa-numeri strong { font-size: 1.1rem; }
+.sa-url { font-size: .85rem; word-break: break-all; }
+.sa-azioni { margin-top: 1rem; display: flex; flex-wrap: wrap; gap: .5rem; }
+.sa-scheda img.sa-fascia { display: none !important; }
+@media (max-width: 767.98px) { .sa-colonne { grid-template-columns: 1fr; } .sa-piede { flex-wrap: wrap; } }
+@media print {
+  .sa-intro-schermo, .sa-azioni, .sa-link-mappa, .sa-indice-blocco { display: none !important; }
+  .sa-scheda { border: 0; border-radius: 0; padding: 0; margin: 0; break-after: page; page-break-after: always; break-inside: avoid; font-size: 10.5pt; }
+  .sa-scheda:last-of-type { break-after: auto; page-break-after: auto; }
+  .sa-scheda h2 { font-size: 20pt; }
+  .sa-colonne { grid-template-columns: 1fr 1fr; }
+  .sa-riga { height: 6mm; }
+  .sa-scheda img.sa-fascia { display: block !important; width: 100% !important; max-width: 100% !important; height: auto !important; margin: 4mm 0 0 !important; box-shadow: none !important; border: 0 !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .sa-scheda, .sa-scheda p, .sa-scheda li { line-height: 1.35 !important; }
+  .sa-scheda .sa-mappa img { max-height: 92mm; width: auto !important; max-width: 100% !important; }
+  .sa-scheda figure.sa-mappa { max-width: 100%; text-align: center; }
+  body.sa-stampa-una h1, body.sa-stampa-tutte h1, body.sa-stampa-una .page-hero, body.sa-stampa-tutte .page-hero { display: none !important; }
+  body.sa-stampa-una .sa-scheda:not(.sa-da-stampare) { display: none !important; }
+  body.sa-stampa-una .sa-scheda.sa-da-stampare { break-after: auto; page-break-after: auto; }
+  body.sa-stampa-una .article-body > *:not(.sa-elenco), body.sa-stampa-una .sa-elenco > *:not(.sa-scheda) { display: none !important; }
+  body.sa-stampa-tutte .article-body > *:not(.sa-elenco), body.sa-stampa-tutte .sa-elenco > *:not(.sa-scheda) { display: none !important; }
+}
+</style>
+{{- end }}
+<nav class="sa-indice-blocco" aria-label="Vai alla scheda di un'area">
+<ul class="sa-indice">
+{{- range $aree }}
+<li><a href="#{{ lower .id }}">{{ .id }}</a></li>
+{{- end }}
+</ul>
+<p class="sa-azioni"><button type="button" class="btn btn-primary" data-sa-stampa="tutte"><i class="bi bi-printer me-2" aria-hidden="true"></i>Stampa tutte le schede</button></p>
+</nav>
+<div class="sa-elenco">
+{{- range $aree }}
+{{- $id := lower .id }}
+{{- $osm := printf "https://www.openstreetmap.org/?mlat=%v&mlon=%v#map=18/%v/%v" .lat .lon .lat .lon }}
+<section class="sa-scheda no-gloss" id="{{ $id }}" aria-labelledby="{{ $id }}-titolo">
+<div class="sa-testata">
+<img src="{{ "images/logo-pc-genzano.png" | relURL }}" alt="" width="52" height="52">
+<p>Protezione Civile<span>Gruppo Comunale Volontari di Genzano di Roma</span></p>
+</div>
+<h2 id="{{ $id }}-titolo">{{ .id }} · {{ .nome }}</h2>
+<p class="sa-tipo">Area di attesa della popolazione</p>
+<p class="sa-indirizzo"><i class="bi bi-geo-alt-fill me-1" aria-hidden="true"></i>{{ .indirizzo }}, Genzano di Roma</p>
+<figure class="sa-mappa">
+<img src="{{ printf "aree-attesa/mappe/%s.png" .id | relURL }}" width="1000" height="620" loading="lazy" alt="Mappa delle strade intorno all'area di attesa {{ .id }}, {{ .indirizzo }}: il cerchio blu con la scritta {{ .id }} al centro segna il punto dell'area.">
+</figure>
+<p class="sa-link-mappa"><a href="{{ $osm }}" rel="noopener">Apri il punto {{ .id }} su OpenStreetMap</a> (sito esterno)</p>
+<div class="sa-colonne">
+<div class="sa-righe">
+<h3>Il mio percorso a piedi</h3>
+<p>Parto da:</p><span class="sa-riga"></span>
+<p>Strade da percorrere:</p><span class="sa-riga"></span><span class="sa-riga"></span>
+<p>Se non ci troviamo, ci aspettiamo qui:</p><span class="sa-riga"></span>
+</div>
+<div>
+<h3>Quando arrivi nell'area</h3>
+<ol>
+<li>Resta nell'area finché non ti dicono cosa fare.</li>
+<li>Fatti censire dai volontari o dal personale del Comune.</li>
+<li>Aiuta chi è in difficoltà, se puoi farlo in sicurezza.</li>
+<li>Lascia libero il passaggio ai mezzi di soccorso.</li>
+<li>Segui solo le fonti ufficiali: Comune, Protezione Civile, 112.</li>
+</ol>
+</div>
+</div>
+<div class="sa-piede">
+<img class="sa-qr" src="{{ printf "aree-attesa/qr/%s.svg" .id | relURL }}" width="96" height="96" alt="Codice QR della scheda online dell'area {{ .id }}">
+<div class="sa-numeri">
+<p><strong>112</strong> Numero Unico di Emergenza</p>
+<p><strong>803&nbsp;555</strong> Sala Operativa Protezione Civile Lazio, per segnalazioni non urgenti</p>
+<p class="sa-url">Scheda online: {{ $sito | replaceRE "^https://" "" }}/aree-attesa/schede/#{{ $id }}</p>
+</div>
+</div>
+<p class="sa-azioni"><button type="button" class="btn btn-outline-primary" data-sa-stampa="{{ $id }}"><i class="bi bi-printer me-2" aria-hidden="true"></i>Stampa la scheda {{ .id }}</button></p>
+<img class="sa-fascia" src="{{ "images/footer-print-affiliazioni.png" | relURL }}" alt="Affiliazioni del Gruppo: Quality Label del Corpo europeo di solidarietà, codice E10435833; Coordinamento FE.PI.VOL.; Servizio Nazionale della Protezione Civile, Volontariato." width="1200" height="140">
+</section>
+{{- end }}
+</div>
+{{- if not ($pagina.Store.Get "schedeAreeJs") }}{{ $pagina.Store.Set "schedeAreeJs" true }}
+<script src="{{ "js/schede-aree-attesa.js" | relURL }}" defer></script>
+{{- end }}
