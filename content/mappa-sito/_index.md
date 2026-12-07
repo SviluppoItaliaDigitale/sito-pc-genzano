@@ -161,6 +161,12 @@ In questa pagina trovi **tutte le sezioni del sito** organizzate per tema. Se sa
   <p class="ms-card-desc">Le aree di emergenza del Piano Comunale: aree di attesa, ricovero e ammassamento.</p>
   <span class="ms-card-arrow">Consulta →</span>
 </a>
+<a class="ms-card" href="{{< url "/aree-attesa/schede/" >}}">
+  <div class="ms-card-icon"><i class="bi bi-printer-fill"></i></div>
+  <p class="ms-card-title">Schede delle aree di attesa</p>
+  <p class="ms-card-desc">Una scheda A4 per ogni area di attesa, con mappa, numeri utili e spazio per il tuo percorso a piedi.</p>
+  <span class="ms-card-arrow">Stampa →</span>
+</a>
 <a class="ms-card" href="{{< url "/cartografia/genzano-in-3d/" >}}">
   <div class="ms-card-icon"><i class="bi bi-badge-3d-fill"></i></div>
   <p class="ms-card-title">Genzano in 3D</p>

@@ -13,7 +13,7 @@ aliases:
 dataUltimaRevisione: "2026-05-13"
 ---
 
-In caso di **evacuazione** o **dopo un evento sismico**, devi raggiungere subito una **area di attesa**: un luogo sicuro all'aperto dove ti raduni con gli altri cittadini, vieni censito e ricevi le prime informazioni.
+In caso di **evacuazione** o **dopo un evento sismico**, devi raggiungere subito un'**area di attesa**: un luogo sicuro all'aperto dove ti raduni con gli altri cittadini, vieni censito e ricevi le prime informazioni.
 
 Questa pagina elenca le 10 aree di attesa del Comune di Genzano di Roma. Per la **mappa interattiva** e tutte le altre aree (ammassamento soccorritori, ricovero della popolazione) vai a [Cartografia](/cartografia/).
 
@@ -22,6 +22,8 @@ Questa pagina elenca le 10 aree di attesa del Comune di Genzano di Roma. Per la 
 </div>
 
 {{< area-piu-vicina >}}
+
+Per ogni area c'è anche una **scheda da stampare**, con la mappa e lo spazio per scrivere il tuo percorso a piedi: [Schede stampabili delle aree di attesa](/aree-attesa/schede/).
 
 ## Le 10 aree di attesa di Genzano di Roma
 
@@ -56,10 +58,11 @@ Le immagini di tutti i cartelli (AA1–AA10) sono nella pagina [Cartografia](/ca
 
 ## Prepara il piano familiare
 
-Avere una **area di attesa di riferimento** è uno dei punti del Piano Familiare di Emergenza. Compila il tuo nella pagina [Piano Familiare](/piano-familiare/): è interattivo, stampabile, e i dati non escono dal tuo dispositivo.
+Avere un'**area di attesa di riferimento** è uno dei punti del Piano Familiare di Emergenza. Compila il tuo nella pagina [Piano Familiare](/piano-familiare/): è interattivo, stampabile, e i dati non escono dal tuo dispositivo.
 
 ## Vedi anche
 
+- [Schede stampabili delle aree di attesa](/aree-attesa/schede/) — una scheda A4 per area, con mappa e percorso
 - [Cartografia](/cartografia/) — mappa interattiva, aree di ammassamento, aree di ricovero, segnaletica
 - [Cosa fare adesso](/cosa-fare-adesso/) — azioni per tipo di emergenza
 - [Piano Familiare](/piano-familiare/) — compila il tuo piano
