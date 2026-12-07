@@ -1,0 +1,166 @@
+{{- /* Mappa del sito generata dalla build (07/12/2026).
+       Fino a quel giorno la mappa era scritta a mano: mancavano 278 pagine
+       e alcune descrizioni non corrispondevano più alle pagine. Ora:
+       - i gruppi sono le voci del menu principale (hugo.toml [[menus.main]])
+         e del piè di pagina ([[menus.footer]]), nello stesso ordine;
+       - titolo e descrizione vengono dalla pagina stessa (description del
+         frontmatter); le pagine HTML autonome di static/
+         dal loro <title> e dalla meta description;
+       - sotto ogni voce l'albero delle pagine figlie (partial
+         mappa-sito/ramo.html), e in fondo «Altre pagine del sito» con
+         tutto ciò che non è già comparso;
+       - una voce di menu senza pagina ferma la build.
+       Restano fuori gli articoli di comunicazioni/ e le puntate del podcast
+       (hanno archivio e feed), le pagine con build.list: never (versioni
+       facili, schede strumento) e quelle con mappa_sito: false.
+       Controllo: scripts/check-mappa-sito.py --public public. */ -}}
+{{- $base := (urls.Parse site.BaseURL).Path -}}
+{{- $stato := newScratch -}}
+{{- $stato.Set "base" $base -}}
+{{- $stato.Set "mostrati" (dict "/mappa-sito/" true) -}}
+
+{{- /* Indice delle pagine Hugo per indirizzo normalizzato «/x/». */ -}}
+{{- $indice := newScratch -}}
+{{- range site.Pages -}}
+  {{- if .OutputFormats.Get "html" -}}
+    {{- $indice.SetInMap "p" (printf "/%s" (strings.TrimPrefix $base .RelPermalink)) . -}}
+  {{- end -}}
+{{- end -}}
+{{- $pagine := $indice.Get "p" -}}
+
+{{- /* Pagine HTML autonome di static/ e del tema (partial ricorsivo). */ -}}
+{{- $statiche := slice -}}
+{{- range $radice := slice "static" "themes/flavour-pcgenzano/static" -}}
+  {{- if os.FileExists $radice -}}
+    {{- range partial "mappa-sito/statiche.html" (dict "dir" $radice "url" "/" "padre" "/" "livello" 1 "pagine" $pagine) -}}{{- $statiche = $statiche | append (slice .) -}}{{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- $statiche = sort $statiche "titolo" -}}
+{{- $stato.Set "statiche" $statiche -}}
+{{- range $statiche -}}{{- $indice.SetInMap "s" .url . -}}{{- end -}}
+{{- $perUrl := $indice.Get "s" | default dict -}}
+
+{{- /* Indirizzi che hanno una voce propria nel menu o nel piè di pagina. */ -}}
+{{- $menu := dict -}}
+{{- range site.Menus.main -}}
+  {{- range .Children -}}{{- $menu = merge $menu (dict (partial "mappa-sito/indirizzo.html" (dict "u" .URL "base" $base)) true) -}}{{- end -}}
+  {{- if ne (partial "mappa-sito/indirizzo.html" (dict "u" .URL "base" $base)) "/" -}}{{- $menu = merge $menu (dict (partial "mappa-sito/indirizzo.html" (dict "u" .URL "base" $base)) true) -}}{{- end -}}
+{{- end -}}
+{{- range site.Menus.footer -}}{{- $menu = merge $menu (dict (partial "mappa-sito/indirizzo.html" (dict "u" .URL "base" $base)) true) -}}{{- end -}}
+{{- $stato.Set "menu" $menu -}}
+
+{{- /* Gruppi: icona e variante di colore per ogni menu. */ -}}
+{{- $aspetto := dict
+    "per-il-cittadino" (dict "icona" "bi-house-heart-fill" "stile" "ms-base")
+    "per-le-scuole" (dict "icona" "bi-mortarboard-fill" "stile" "ms-edu")
+    "accessibilita-supporti" (dict "icona" "bi-universal-access-circle" "stile" "ms-spec")
+    "volontariato" (dict "icona" "bi-people-fill" "stile" "ms-comm")
+    "risorse" (dict "icona" "bi-journals" "stile" "ms-tool") -}}
+{{- $gruppi := slice -}}
+{{- $sciolte := slice -}}
+{{- range site.Menus.main -}}
+  {{- if .HasChildren -}}
+    {{- $a := index $aspetto .Identifier | default (dict "icona" "bi-folder2-open" "stile" "ms-base") -}}
+    {{- $gruppi = $gruppi | append (dict "id" .Identifier "nome" .Name "icona" $a.icona "stile" $a.stile "voci" .Children) -}}
+  {{- else if ne (partial "mappa-sito/indirizzo.html" (dict "u" .URL "base" $base)) "/" -}}
+    {{- $sciolte = $sciolte | append . -}}
+  {{- end -}}
+{{- end -}}
+{{- $gruppi = (slice (dict "id" "notizie-contatti" "nome" "Notizie e contatti" "icona" "bi-megaphone-fill" "stile" "ms-emerg" "voci" $sciolte)) | append $gruppi -}}
+{{- $gruppi = $gruppi | append (dict "id" "informazioni-sito" "nome" "Informazioni sul sito" "icona" "bi-info-circle-fill" "stile" "ms-doc" "voci" site.Menus.footer) -}}
+
+<div class="mappa-sito">
+{{- range $gruppi }}
+<section class="ms-section {{ .stile }}" aria-labelledby="ms-{{ .id }}">
+<h2 id="ms-{{ .id }}" class="ms-section-title"><i class="bi {{ .icona }}" aria-hidden="true"></i> {{ .nome }}</h2>
+<div class="ms-grid">
+{{- range .voci }}
+  {{- $u := partial "mappa-sito/indirizzo.html" (dict "u" .URL "base" $base) -}}
+  {{- $p := index $pagine $u -}}
+  {{- $s := index $perUrl $u -}}
+  {{- if and (not $p) (not $s) -}}
+    {{- errorf "mappa-sito: la voce di menu %q porta a %q, che non è né una pagina del sito né una pagina di static/" .Name $u -}}
+  {{- end -}}
+  {{- $stato.SetInMap "mostrati" $u true -}}
+  {{- $desc := "" -}}
+  {{- if $p -}}
+    {{- /* Solo la description: leggere il riassunto di un'altra pagina la farebbe
+           costruire dentro questa, e con la mappa stessa la build si blocca. */ -}}
+    {{- $desc = $p.Description -}}
+  {{- else -}}{{- $desc = $s.desc -}}{{- end -}}
+  {{- $ramo := partial "mappa-sito/ramo.html" (dict "p" $p "url" $u "stato" $stato "livello" 1) -}}
+<div class="ms-voce{{ if $ramo }} ms-voce-ampia{{ end }}">
+<h3 class="ms-voce-titolo"><a href="{{ if $p }}{{ $p.RelPermalink }}{{ else }}{{ strings.TrimPrefix "/" $u | relURL }}{{ end }}">{{ .Name }}</a></h3>
+{{- with $desc }}
+<p class="ms-voce-desc">{{ . }}</p>
+{{- end }}
+{{ $ramo }}
+</div>
+{{- end }}
+</div>
+</section>
+{{- end }}
+
+{{- /* Tutto ciò che non è già comparso: sezioni e pagine di primo livello, pagine autonome di static/. */ -}}
+{{- $altre := slice -}}
+{{- range site.Home.Pages -}}
+  {{- $u := printf "/%s" (strings.TrimPrefix $base .RelPermalink) -}}
+  {{- $escluso := or (eq .Params.mappa_sito false) (not (.OutputFormats.Get "html")) (in (slice "taxonomy" "term") .Kind) -}}
+  {{- if and (not $escluso) (not (index ($stato.Get "mostrati") $u)) -}}
+    {{- $altre = $altre | append (dict "p" . "url" $u "titolo" .LinkTitle "lingua" (.Params.language | default "")) -}}
+  {{- end -}}
+{{- end -}}
+{{- range $statiche -}}
+  {{- if and (eq .padre "/") (not (index ($stato.Get "mostrati") .url)) -}}
+    {{- $altre = $altre | append (dict "p" nil "url" .url "titolo" .titolo "lingua" "") -}}
+  {{- end -}}
+{{- end -}}
+{{- with $altre }}
+<section class="ms-section ms-base" aria-labelledby="ms-altre-pagine">
+<h2 id="ms-altre-pagine" class="ms-section-title"><i class="bi bi-diagram-3-fill" aria-hidden="true"></i> Altre pagine del sito</h2>
+<p>Le pagine che non hanno una voce nel menu, in ordine alfabetico, con le pagine che contengono.</p>
+<ul class="ms-altre">
+{{- range sort . "titolo" }}
+  {{- if not (index ($stato.Get "mostrati") .url) }}
+  {{- $stato.SetInMap "mostrati" .url true }}
+  <li><a href="{{ if .p }}{{ .p.RelPermalink }}{{ else }}{{ strings.TrimPrefix "/" .url | relURL }}{{ end }}"{{ with .lingua }}{{ if ne . "it" }} lang="{{ . }}" hreflang="{{ . }}"{{ end }}{{ end }}>{{ .titolo }}</a>
+  {{- partial "mappa-sito/ramo.html" (dict "p" .p "url" .url "stato" $stato "livello" 1) }}
+  </li>
+  {{- end }}
+{{- end }}
+</ul>
+</section>
+{{- end }}
+</div>
+
+<style>
+.mappa-sito .ms-section { margin: 2.5rem 0; }
+.mappa-sito .ms-section-title { display: flex; align-items: center; gap: .6rem; font-size: 1.45rem; color: #003366; border-bottom: 3px solid var(--ms-accento, #003366); padding-bottom: .4rem; margin-bottom: 1.2rem; }
+.mappa-sito .ms-section-title .bi { color: var(--ms-accento, #003366); }
+.mappa-sito .ms-base  { --ms-accento: #003366; }
+.mappa-sito .ms-emerg { --ms-accento: #b02a37; }
+.mappa-sito .ms-edu   { --ms-accento: #6d28d9; }
+.mappa-sito .ms-tool  { --ms-accento: #0e7490; }
+.mappa-sito .ms-comm  { --ms-accento: #15803d; }
+.mappa-sito .ms-doc   { --ms-accento: #5c636a; }
+.mappa-sito .ms-spec  { --ms-accento: #b45309; }
+.mappa-sito .ms-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr)); gap: 1rem; }
+.mappa-sito .ms-voce { background: #fff; border: 1px solid #d6dde5; border-left: 4px solid var(--ms-accento, #003366); border-radius: 6px; padding: .9rem 1rem; min-width: 0; }
+.mappa-sito .ms-voce-ampia { grid-column: 1 / -1; }
+.mappa-sito .ms-voce-titolo { font-size: 1.1rem; margin: 0 0 .3rem; }
+.mappa-sito .ms-voce-titolo a { color: #003366; }
+.mappa-sito .ms-voce-desc { font-size: .95rem; color: #3d4752; margin: 0 0 .4rem; }
+.mappa-sito .ms-sotto { margin: .4rem 0 0; padding-left: 1.2rem; font-size: .95rem; }
+.mappa-sito .ms-sotto-primo { columns: 18rem; column-gap: 2rem; }
+.mappa-sito .ms-sotto li { break-inside: avoid; margin: .15rem 0; overflow-wrap: anywhere; }
+.mappa-sito .ms-altre { columns: 20rem; column-gap: 2rem; padding-left: 1.2rem; }
+.mappa-sito .ms-altre > li { break-inside: avoid; margin: .3rem 0; overflow-wrap: anywhere; }
+.mappa-sito .ms-elenco { margin-top: .4rem; }
+.mappa-sito .ms-elenco > summary { cursor: pointer; color: #003366; font-weight: 600; padding: .3rem 0; min-height: 44px; display: flex; align-items: center; }
+.mappa-sito .ms-elenco > summary:focus-visible { outline: 3px solid #ffbe2e; outline-offset: 2px; }
+@media print {
+  .mappa-sito details.ms-elenco > :not(summary) { display: block; }
+  .mappa-sito .ms-grid { display: block; }
+  .mappa-sito .ms-voce { border: 0; padding: .3rem 0; break-inside: avoid; }
+}
+</style>

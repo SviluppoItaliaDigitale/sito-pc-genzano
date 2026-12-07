@@ -2,7 +2,7 @@
 """Controllo della navigazione: assistente virtuale e mappa del sito.
 
 Verifica che l'assistente virtuale (layouts/assistente/list.html) e la
-mappa del sito (content/mappa-sito/_index.md) portino a ogni voce del
+mappa del sito portino a ogni voce del
 menu principale e del piè di pagina (hugo.toml), che l'albero
 dell'assistente sia integro (identificativi unici, ogni «next» porta a una
 risposta esistente, ogni risposta si raggiunge dall'inizio) e, con
@@ -12,6 +12,11 @@ esistente della build, ancora compresa.
 Nasce il 06/10/2026: all'assistente mancavano 19 voci del menu e due
 collegamenti portavano a pagine inesistenti; alla mappa ne mancavano 7.
 Gira in validate-pr.yml, bloccante.
+
+Dal 07/12/2026 la mappa si compone da sola (shortcode mappa-sito): senza
+--public basta che la pagina usi lo shortcode, che ferma la build se una
+voce di menu non ha pagina; con --public si leggono i collegamenti della
+pagina costruita (public/mappa-sito/index.html).
 
 Uso:
     python3 scripts/check-navigazione.py                 # copertura e albero
@@ -61,8 +66,25 @@ def url_assistente(testo):
     return re.findall(r"url:\s*'(/[^']*)'", testo)
 
 
+SOTTOCARTELLA_PAGES = "/sito-pc-genzano"
+
+
 def url_mappa(testo):
-    return [u for u in re.findall(r'(?:href="|\]\()(/[^")\s]*)', testo) if not u.startswith("//")]
+    # Con --minify Hugo toglie le virgolette agli attributi: href=/x/ vale come href="/x/".
+    urls = [u for u in re.findall(r'(?:href="?|\]\()(/[^")\s>]*)', testo) if not u.startswith("//")]
+    # La build per GitHub Pages mette la sottocartella davanti a ogni indirizzo.
+    return [u[len(SOTTOCARTELLA_PAGES):] if u.startswith(SOTTOCARTELLA_PAGES + "/") else u for u in urls]
+
+
+def testo_mappa(public):
+    """La mappa costruita se c'è la build, altrimenti la sorgente."""
+    if public:
+        costruita = public / "mappa-sito" / "index.html"
+        if costruita.exists():
+            testo = costruita.read_text(encoding="utf-8")
+            inizio = testo.find('class="mappa-sito"')
+            return testo[inizio:] if inizio >= 0 else testo
+    return MAPPA.read_text(encoding="utf-8")
 
 
 def nodi_assistente(testo):
@@ -138,10 +160,12 @@ def main():
 
     errori = []
     testo_a = ASSISTENTE.read_text(encoding="utf-8")
-    testo_m = MAPPA.read_text(encoding="utf-8")
+    testo_m = testo_mappa(args.public)
+    automatica = "{{< mappa-sito >}}" in MAPPA.read_text(encoding="utf-8")
     controlla_albero(testo_a, errori)
     controlla_copertura("assistente", url_assistente(testo_a), errori)
-    controlla_copertura("mappa", url_mappa(testo_m), errori)
+    if args.public or not automatica:
+        controlla_copertura("mappa", url_mappa(testo_m), errori)
     if args.public:
         nodi = nodi_assistente(testo_a)
         controlla_collegamenti("assistente", url_assistente(testo_a), args.public, errori, nodi)
@@ -152,8 +176,8 @@ def main():
         for e in errori:
             print("  -", e)
         print("\nOgni voce di menu nuova va aggiunta anche all'assistente virtuale "
-              "(themes/flavour-pcgenzano/layouts/assistente/list.html) e alla mappa del sito "
-              "(content/mappa-sito/_index.md).")
+              "(themes/flavour-pcgenzano/layouts/assistente/list.html); la mappa del sito "
+              "la compone lo shortcode mappa-sito.")
         return 1
     print("✅ Assistente virtuale e mappa del sito coprono tutte le voci del menu"
           + (", e ogni collegamento porta a una pagina esistente." if args.public else "."))
