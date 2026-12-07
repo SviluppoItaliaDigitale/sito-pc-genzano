@@ -3,70 +3,108 @@
   "id": "lettura-ad-alta-voce",
   "titolo": "Leggi ad alta voce",
   "desc": "Pulsante che legge la pagina con la voce del browser (Web Speech API), con tre velocità. Niente file audio, niente servizi esterni.",
+  "en_titolo": "Read aloud",
+  "en_desc": "A button that reads the page with the browser's own voice (Web Speech API), at three speeds. No audio files, no external services.",
   "zip": "/open-kit/lettura-ad-alta-voce.zip",
-  "file": 4
+  "file": 5
  },
  {
   "id": "pannello-accessibilita",
   "titolo": "Pannello «Strumenti di accessibilità»",
   "desc": "Pulsante fisso che apre le preferenze di lettura: dimensione del testo, carattere per dislessia, cinque contrasti, spaziatura, pausa animazioni. Le scelte restano nel browser.",
+  "en_titolo": "Accessibility tools panel",
+  "en_desc": "A fixed button that opens reading preferences: text size, dyslexia-friendly font, five contrast modes, spacing, pause animations. Choices stay in the browser.",
   "zip": "/open-kit/pannello-accessibilita.zip",
-  "file": 5
+  "file": 6
  },
  {
   "id": "glossario-inline",
   "titolo": "Glossario nel testo",
   "desc": "La prima volta che in una pagina compare una sigla (COC, NUE, IT-alert…) diventa un pulsante che apre la definizione, accessibile da tastiera.",
+  "en_titolo": "Inline glossary",
+  "en_desc": "The first time an acronym appears on a page it becomes a button that opens its definition, keyboard accessible.",
   "zip": "/open-kit/glossario-inline.zip",
-  "file": 6
+  "file": 7
  },
  {
   "id": "tabelle-caa",
   "titolo": "Tabelle di comunicazione (CAA)",
   "desc": "Griglie di pittogrammi e parole da indicare per chi in emergenza non riesce a parlare, stampabili su A4.",
+  "en_titolo": "Communication boards (AAC)",
+  "en_desc": "Grids of pictograms and words to point at, for people who cannot speak during an emergency; printable on A4.",
   "zip": "/open-kit/tabelle-caa.zip",
-  "file": 5
+  "file": 6
  },
  {
   "id": "pagina-rischio",
   "titolo": "Modello di pagina rischio",
   "desc": "Struttura fissa delle pagine dei rischi (prima, durante, dopo, cosa non fare, chi chiamare) con i due riquadri finali.",
+  "en_titolo": "Risk page template",
+  "en_desc": "Fixed structure for risk pages (before, during, after, what not to do, who to call) with the two closing boxes.",
   "zip": "/open-kit/pagina-rischio.zip",
-  "file": 6
+  "file": 7
  },
  {
   "id": "feed-cap",
   "titolo": "Feed CAP 1.2 dell'allerta",
   "desc": "Il livello di allerta pubblicato come feed Common Alerting Protocol (standard OASIS), leggibile da app e aggregatori.",
+  "en_titolo": "CAP 1.2 alert feed",
+  "en_desc": "The alert level published as a Common Alerting Protocol feed (OASIS standard), readable by apps and aggregators.",
   "zip": "/open-kit/feed-cap.zip",
-  "file": 5
+  "file": 6
  },
  {
   "id": "i-miei-contenuti",
   "titolo": "I miei contenuti",
   "desc": "Il cittadino salva le pagine che gli servono e le ritrova in un elenco. Tutto resta nel suo browser: nessun account, nessun dato inviato.",
+  "en_titolo": "My saved pages",
+  "en_desc": "Citizens save the pages they need and find them in a list. Everything stays in their browser: no account, no data sent.",
   "zip": "/open-kit/i-miei-contenuti.zip",
-  "file": 5
+  "file": 6
  },
  {
   "id": "modalita-aula",
   "titolo": "Modalità Aula",
   "desc": "La pagina diventa una sequenza di schermate a tutto schermo, testo grande e niente menu, da proiettare in classe.",
+  "en_titolo": "Classroom mode",
+  "en_desc": "The page becomes a sequence of full-screen slides with large text and no menus, to project in class.",
   "zip": "/open-kit/modalita-aula.zip",
-  "file": 5
+  "file": 6
  },
  {
   "id": "crea-la-mia-lezione",
   "titolo": "Crea la mia lezione",
   "desc": "Il docente sceglie classe, minuti e argomento e il sito compone una lezione in fasi con i materiali già pubblicati.",
+  "en_titolo": "Build my lesson",
+  "en_desc": "Teachers choose class, minutes and topic, and the site assembles a lesson in phases with materials already published.",
   "zip": "/open-kit/crea-la-mia-lezione.zip",
-  "file": 6
+  "file": 7
  },
  {
   "id": "controllo-fogli-stampa",
   "titolo": "Controllo dei fogli di stampa e delle pagine",
   "desc": "Stampa davvero le pagine con Chromium, con più serie di caratteri, e blocca fogli bianchi, fogli quasi vuoti ed errori JavaScript; controlla titolo, h1 e testo alternativo di tutte le pagine.",
+  "en_titolo": "Print sheet and page quality check",
+  "en_desc": "Really prints the pages with Chromium, with several font sets, and blocks blank or almost empty sheets and JavaScript errors; checks title, h1 and alternative text on every page.",
   "zip": "/open-kit/controllo-fogli-stampa.zip",
-  "file": 10
+  "file": 11
+ },
+ {
+  "id": "rilievo-3d-aree-emergenza",
+  "titolo": "Rilievo 3D con le aree di emergenza",
+  "desc": "Il territorio del Comune in tre dimensioni, dal modello Copernicus GLO-30, con le aree di attesa, ammassamento e ricovero del Piano; si gira con il dito o con i pulsanti, e c'è sempre la versione testuale con la tabella delle aree.",
+  "en_titolo": "3D terrain with emergency areas",
+  "en_desc": "The municipal territory in 3D from the Copernicus GLO-30 elevation model, with the assembly, staging and shelter areas of the emergency plan; it can be turned by touch or with buttons, and a text version with the table of areas is always available.",
+  "zip": "/open-kit/rilievo-3d-aree-emergenza.zip",
+  "file": 8
+ },
+ {
+  "id": "laboratorio-comunicazioni",
+  "titolo": "Laboratorio delle comunicazioni di emergenza",
+  "desc": "Tre modelli didattici da usare in classe: fin dove arriva la radio secondo l'altezza delle antenne, una rete radio con le stazioni che si spengono, l'alfabeto fonetico internazionale. Senza JavaScript restano le tabelle già calcolate.",
+  "en_titolo": "Emergency communications lab",
+  "en_desc": "Three teaching models for the classroom: how far a radio reaches depending on antenna height, a radio network with stations going off air, the international phonetic alphabet. Without JavaScript, precomputed tables remain.",
+  "zip": "/open-kit/laboratorio-comunicazioni.zip",
+  "file": 8
  }
 ]

@@ -1,6 +1,6 @@
 ---
 title: "Open Kit: i nostri strumenti per altri gruppi di protezione civile"
-description: "Componenti del sito della Protezione Civile di Genzano di Roma da riusare liberamente: lettura ad alta voce, accessibilità, tabelle CAA, feed CAP, Modalità Aula e altri. Codice con licenza EUPL 1.2."
+description: "Componenti del sito della Protezione Civile di Genzano di Roma da riusare liberamente: lettura ad alta voce, accessibilità, tabelle CAA, feed CAP, Modalità Aula, rilievo 3D con le aree di emergenza, Laboratorio delle comunicazioni e altri. Codice con licenza EUPL 1.2."
 layout: "single"
 ---
 
@@ -25,3 +25,15 @@ I pacchetti si rigenerano a ogni aggiornamento del sito: quello che scarichi è 
 I componenti che riguardano numeri di emergenza, allerte e comportamenti di autoprotezione contengono i dati del Lazio e di Genzano di Roma. Prima di metterli in linea sostituiscili con quelli del tuo territorio, presi dalle fonti ufficiali: il bollettino del Centro Funzionale della tua regione, la sala operativa regionale, il Dipartimento della Protezione Civile.
 
 Se riusi un componente o lo migliori, [scrivici](/contatti/): ci fa piacere saperlo e possiamo segnalare la tua versione.
+
+## In English {#in-english}
+
+<div lang="en">
+
+These are the components of the website of the Municipal Civil Protection Volunteer Group of Genzano di Roma (Italy), free to reuse by other civil protection groups, municipalities, schools and volunteer associations. Each package contains the files, a README.txt in English, installation steps in Italian (LEGGIMI.txt) and the licence text.
+
+The code is released under the European Union Public Licence (EUPL 1.2), valid in all official EU languages; texts and content examples are under CC BY-NC-SA 4.0. When you reuse a component, credit "Open Kit PC Genzano" with a link to this page. Before publishing, replace emergency numbers, alert levels and safety instructions with those of your own civil protection authorities.
+
+{{< open-kit lingua="en" >}}
+
+</div>
