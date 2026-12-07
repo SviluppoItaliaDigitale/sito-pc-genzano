@@ -41,7 +41,7 @@ corsi:
         punti:
           - "Il kit «vai» è lo zaino per uscire di casa in pochi minuti: documenti o copie, tessere sanitarie, farmaci, telefono e power bank, torcia, fischietto, un po' d'acqua e cibo, contanti in piccolo taglio."
           - "Lo zaino deve essere leggero: tendenzialmente non oltre il 15-20% del peso di chi lo porta. Se non riesci a portarlo per mezz'ora a piedi, è troppo pesante."
-          - "Il kit casa serve quando resti in casa ma acqua, corrente, gas, telefono o negozi non funzionano: acqua, cibo che non va cotto, apriscatole manuale, radio a pile o a manovella, torce, kit di primo soccorso, farmaci e ricette."
+          - "Il kit casa serve quando resti in casa ma acqua, corrente, gas, telefono o negozi non funzionano: acqua, cibo che non va cotto, apriscatole manuale, radio a pile o a manovella, torce, kit di primo soccorso, farmaci abituali per almeno 7 giorni e ricette."
           - "Come riferimento Ready.gov indica circa 3,8 litri d'acqua per persona al giorno: per una persona circa 12 litri in 72 ore, per quattro persone circa 48. Ne serve di più con caldo intenso, bambini piccoli, malattie, gravidanza e animali."
           - "Il kit auto contiene acqua, snack, torcia, coperta termica, giubbotto ad alta visibilità, piccolo kit di primo soccorso e i numeri utili."
           - "Controlla i kit almeno due volte l'anno: un promemoria comodo sono i cambi dell'ora legale e solare, l'ultima domenica di marzo e di ottobre."
@@ -212,7 +212,7 @@ corsi:
         punti:
           - "Segnali: piogge intense per ore, fossi che salgono in fretta, acqua che esce da tombini e caditoie, terreno che si crepa sui pendii, alberi che si inclinano."
           - "Prima: tieni liberi tombini e caditoie vicino a casa, non lasciare cose di valore in cantine e garage a rischio, sappi che i piani alti sono la zona sicura."
-          - "Durante, in casa: sali ai piani alti e non scendere mai in cantine, garage o locali interrati. Chiudi gas ed elettricità se l'acqua raggiunge gli impianti."
+          - "Durante, in casa: sali ai piani alti e non scendere mai in cantine, garage o locali interrati. Se l'acqua raggiunge gli impianti, chiudi gas ed elettricità solo se puoi farlo senza rischi e senza toccarli con mani o piedi bagnati."
           - "Fuori e in auto: non attraversare mai strade allagate o sottopassaggi. Pochi centimetri d'acqua bastano a far perdere aderenza o spegnere il motore."
           - "Se l'acqua blocca l'auto e puoi uscire senza entrare nella corrente, lasciala e raggiungi a piedi un punto più alto; se non puoi uscire, chiama il 112."
           - "Dopo: non mangiare cibi rimasti a contatto con l'acqua dell'alluvione e fotografa i danni prima di pulire."
@@ -294,7 +294,7 @@ corsi:
           - "In garage, a spostare l'auto."
           - "Ai piani alti, senza scendere nei locali interrati."
         giusta: 2
-        spiegazione: "Cantine, garage e locali interrati sono i luoghi più pericolosi durante un allagamento. Se l'acqua raggiunge gli impianti si chiudono gas ed elettricità."
+        spiegazione: "Cantine, garage e locali interrati sono i luoghi più pericolosi durante un allagamento. Se l'acqua raggiunge gli impianti si chiudono gas ed elettricità, ma solo se si può farlo senza rischi."
         fonte: { pagina: "/rischi-prevenzione/rischio-idrogeologico/", ancora: "cosa-fare-durante", etichetta: "Cosa fare durante l'evento" }
       - testo: "La strada davanti a te è coperta da pochi centimetri d'acqua. In auto che cosa fai?"
         opzioni:
@@ -537,9 +537,9 @@ corsi:
           - testo: "Scegli un percorso che eviti il sottopassaggio e segui i bollettini ufficiali."
             punti: 3
             spiegazione: "Con la gialla si seguono i bollettini e non ci si ferma in sottopassaggi, fossi e corsi d'acqua: un temporale li può allagare in pochi minuti."
-          - testo: "Parti come al solito e guardi il meteo solo se comincia a piovere forte."
+          - testo: "Scegli un percorso che eviti il sottopassaggio, ma non controlli i bollettini ufficiali."
             punti: 1
-            spiegazione: "Informarsi è giusto, ma va fatto prima: con l'allerta in corso conviene scegliere subito un percorso che eviti i punti che si allagano."
+            spiegazione: "Evitare il sottopassaggio è la scelta giusta. Seguire anche i bollettini ufficiali ti dice se la situazione cambia durante il tragitto."
           - testo: "Se trovi un po' d'acqua nel sottopassaggio, lo attraversi piano."
             punti: 0
             spiegazione: "Un sottopassaggio allagato non si attraversa mai: pochi centimetri d'acqua bastano a far perdere aderenza o spegnere il motore."
@@ -570,7 +570,7 @@ corsi:
         fonte: { pagina: "/rischi-prevenzione/rischio-sismico/", ancora: "cosa-fare-dopo", etichetta: "Cosa fare dopo la scossa" }
       - testo: "Piove forte da ore e l'acqua comincia a entrare nel garage interrato dove hai l'auto."
         opzioni:
-          - testo: "Non scendi: sali ai piani alti e, se l'acqua raggiunge gli impianti, chiudi gas ed elettricità."
+          - testo: "Non scendi: sali ai piani alti e, se l'acqua raggiunge gli impianti, chiudi gas ed elettricità solo se puoi farlo senza rischi."
             punti: 3
             spiegazione: "Cantine, garage e locali interrati sono i luoghi più pericolosi durante un allagamento: si sale ai piani alti."
           - testo: "Resti al piano terra a controllare quanto sale l'acqua."
@@ -608,7 +608,7 @@ corsi:
         opzioni:
           - testo: "Entri, chiudi porte, finestre, persiane e prese d'aria e sigilli le fessure con panni bagnati."
             punti: 3
-            spiegazione: "Se non puoi allontanarti, la casa chiusa ti protegge dal fumo e dalle faville. Segui le indicazioni delle squadre di soccorso."
+            spiegazione: "Se non puoi allontanarti, la casa chiusa riduce l'ingresso di fumo e faville. Segui le indicazioni delle squadre di soccorso."
           - testo: "Entri e chiudi porte e finestre, ma lasci aperte le prese d'aria."
             punti: 1
             spiegazione: "Chiudersi in casa è giusto, ma vanno chiuse anche le prese d'aria e sigillate le fessure: da lì entrano fumo e faville."
