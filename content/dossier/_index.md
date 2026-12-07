@@ -18,3 +18,5 @@ Sono inoltre **leggeri e rispettosi della privacy**: nessun servizio esterno, ne
 Sono **ancora rari** i gruppi di volontariato di protezione civile che raccontano, in forma interattiva e pienamente accessibile, temi **così specifici e locali** del proprio territorio — il vulcano dei Castelli Romani, i nostri laghi di cratere, i rischi visti dallo spazio. Noi lo facciamo perché **capire il proprio territorio è il primo gesto di prevenzione**.
 
 Tutti i contenuti sono **gratuiti** e usano solo immagini con **licenza chiara**, sempre con il loro credito.
+
+I dossier sui grandi eventi del passato sono riuniti, insieme agli articoli di anniversario, nel [Museo digitale delle calamità](/museo-delle-calamita/), diviso in sale per tipo di rischio.

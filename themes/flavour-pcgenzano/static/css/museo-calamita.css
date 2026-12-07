@@ -1,0 +1,20 @@
+/* Museo digitale delle calamità (shortcode museo-sala). Una sala è una linea
+   del tempo verticale: l'anno a sinistra, la scheda a destra. */
+.museo-pezzi{list-style:none;margin:1rem 0 2.5rem;padding:0;border-left:3px solid #c5d0de}
+.article-body .museo-pezzi{padding-left:0}
+.museo-pezzo{display:grid;grid-template-columns:6.5rem minmax(0,1fr);gap:.4rem 1rem;align-items:start;margin:0 0 1.1rem;padding-left:1rem;position:relative}
+.museo-pezzo::before{content:"";position:absolute;left:-.55rem;top:.55rem;width:.8rem;height:.8rem;border-radius:50%;background:#003366;border:2px solid #fff}
+.museo-anno{font-weight:700;color:#003366;font-variant-numeric:tabular-nums;line-height:1.5;padding-top:.15rem}
+.museo-scheda{min-width:0}
+.article-body .museo-titolo{font-size:1.1rem;margin:0 0 .2rem;line-height:1.35}
+.museo-meta{font-size:.9rem;color:#4a5668;margin:0 0 .3rem}
+.article-body .museo-desc{margin:0;font-size:1rem;line-height:1.6}
+@media (max-width:575.98px){
+  .museo-pezzo{grid-template-columns:minmax(0,1fr)}
+}
+html.a11y-contrast-invert .museo-meta,html.a11y-contrast-yellow-black .museo-meta,
+html.a11y-contrast-invert .museo-anno,html.a11y-contrast-yellow-black .museo-anno{color:inherit}
+@media print{
+  .museo-pezzo{break-inside:avoid}
+  .museo-pezzo::before{border-color:#000}
+}

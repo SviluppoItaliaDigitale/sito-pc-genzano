@@ -1,0 +1,304 @@
+# Museo digitale delle calamità (/museo-delle-calamita/).
+#
+# Ogni pezzo rimanda a una pagina del sito già pubblicata e verificata:
+# titolo e descrizione si leggono dalla pagina, qui ci sono solo la sala,
+# l'anno dell'evento (vuoto per i dossier tematici), il luogo e l'ordine.
+# Una pagina con data futura compare da sola quando va online.
+# I pezzi di ogni sala restano in ordine crescente di «ordine»: il template
+# li mostra nell'ordine del file.
+# Shortcode: museo-sala (rule 04a).
+
+sale:
+  - id: "castelli"
+    titolo: "Castelli Romani e Genzano"
+    pezzi:
+      - pagina: "storia/_index.md"
+        anno: ""
+        luogo: "Castelli Romani"
+        ordine: -270000
+      - pagina: "dossier/vulcano-sotto-casa.md"
+        anno: ""
+        luogo: "Vulcano Laziale"
+        ordine: -36000
+      - pagina: "comunicazioni/2026-08-26-terremoto-colli-albani-1806-220-anni.md"
+        anno: "1806"
+        luogo: "Colli Albani"
+        ordine: 1806
+      - pagina: "dossier/il-lago-che-si-abbasso.md"
+        anno: "1928-1932"
+        luogo: "Lago di Nemi"
+        ordine: 1928
+      - pagina: "dossier/genzano-1944-il-fronte-a-casa.md"
+        anno: "1944"
+        luogo: "Genzano di Roma"
+        ordine: 1944
+      - pagina: "comunicazioni/2026-04-06-anniversario-terremoto-abruzzo-2009-fossa.md"
+        anno: "2009"
+        luogo: "Fossa (AQ)"
+        ordine: 2009
+      - pagina: "dossier/radon-il-nemico-invisibile.md"
+        anno: ""
+        luogo: "Castelli Romani"
+        ordine: 2100
+      - pagina: "dossier/genzano-castelli-i-nostri-rischi.md"
+        anno: ""
+        luogo: "Genzano di Roma"
+        ordine: 2101
+  - id: "terremoti"
+    titolo: "Terremoti"
+    pezzi:
+      - pagina: "comunicazioni/2027-01-11-val-di-noto-1693-terremoto-sicilia.md"
+        anno: "1693"
+        luogo: "Val di Noto"
+        ordine: 1693
+      - pagina: "dossier/messina-1908-il-minuto.md"
+        anno: "1908"
+        luogo: "Messina e Reggio Calabria"
+        ordine: 1908
+      - pagina: "comunicazioni/2026-12-28-messina-reggio-calabria-1908-soccorso-moderno.md"
+        anno: "1908"
+        luogo: "Messina e Reggio Calabria"
+        ordine: 1908
+      - pagina: "comunicazioni/2027-01-13-avezzano-1915-terremoto-marsica.md"
+        anno: "1915"
+        luogo: "Avezzano"
+        ordine: 1915
+      - pagina: "comunicazioni/2027-01-14-belice-1968-terremoto-ricostruzione-lunga.md"
+        anno: "1968"
+        luogo: "Valle del Belice"
+        ordine: 1968
+      - pagina: "comunicazioni/2026-05-06-friuli-1976-cinquant-anni-protezione-civile.md"
+        anno: "1976"
+        luogo: "Friuli"
+        ordine: 1976
+      - pagina: "comunicazioni/2026-11-23-irpinia-1980-anniversario-46.md"
+        anno: "1980"
+        luogo: "Irpinia"
+        ordine: 1980
+      - pagina: "comunicazioni/2026-12-13-santa-lucia-1990-terremoto-sicilia-orientale.md"
+        anno: "1990"
+        luogo: "Sicilia orientale"
+        ordine: 1990
+      - pagina: "comunicazioni/2026-10-15-reggio-emilia-1996-terremoto-correggio-rischio-padano.md"
+        anno: "1996"
+        luogo: "Reggio Emilia"
+        ordine: 1996
+      - pagina: "comunicazioni/2026-09-26-marche-umbria-1997-basilica-assisi.md"
+        anno: "1997"
+        luogo: "Marche e Umbria"
+        ordine: 1997
+      - pagina: "comunicazioni/2026-10-31-san-giuliano-puglia-2002-scuole-sicure.md"
+        anno: "2002"
+        luogo: "San Giuliano di Puglia"
+        ordine: 2002
+      - pagina: "comunicazioni/2026-03-11-tohoku-fukushima-2011-tsunami-emergenze-multiple.md"
+        anno: "2011"
+        luogo: "Tōhoku (Giappone)"
+        ordine: 2011
+      - pagina: "comunicazioni/2026-05-20-terremoto-emilia-2012-memoria-resilienza.md"
+        anno: "2012"
+        luogo: "Emilia"
+        ordine: 2012
+      - pagina: "comunicazioni/2026-04-25-nepal-2015-gorkha-terremoto.md"
+        anno: "2015"
+        luogo: "Nepal"
+        ordine: 2015
+      - pagina: "comunicazioni/2026-08-24-amatrice-2016-centro-italia-decimo-anniversario.md"
+        anno: "2016"
+        luogo: "Amatrice"
+        ordine: 2016
+      - pagina: "comunicazioni/2026-10-30-norcia-2016-decimo-anniversario-sequenza-centro-italia.md"
+        anno: "2016"
+        luogo: "Norcia"
+        ordine: 2016
+      - pagina: "comunicazioni/2026-08-21-ischia-2017-terremoto-isolano.md"
+        anno: "2017"
+        luogo: "Ischia"
+        ordine: 2017
+      - pagina: "comunicazioni/2027-02-06-turchia-siria-2023-terremoto-cooperazione-italiana.md"
+        anno: "2023"
+        luogo: "Turchia e Siria"
+        ordine: 2023
+  - id: "acque"
+    titolo: "Alluvioni e piene"
+    pezzi:
+      - pagina: "dossier/roma-e-il-suo-fiume.md"
+        anno: ""
+        luogo: "Roma"
+        ordine: 1870
+      - pagina: "comunicazioni/2026-11-14-polesine-1951-alluvione-del-po.md"
+        anno: "1951"
+        luogo: "Polesine"
+        ordine: 1951
+      - pagina: "comunicazioni/2027-10-25-salerno-1954-alluvione-costiera-amalfitana.md"
+        anno: "1954"
+        luogo: "Salerno e Costiera amalfitana"
+        ordine: 1954
+      - pagina: "dossier/angeli-del-fango-firenze-1966.md"
+        anno: "1966"
+        luogo: "Firenze"
+        ordine: 1966
+      - pagina: "comunicazioni/2027-11-03-biellese-1968-alluvione.md"
+        anno: "1968"
+        luogo: "Biellese"
+        ordine: 1968
+      - pagina: "comunicazioni/2026-10-07-genova-1970-alluvione-storica-piu-grave.md"
+        anno: "1970"
+        luogo: "Genova"
+        ordine: 1970
+      - pagina: "comunicazioni/2026-11-07-piemonte-1994-alluvione-tanaro.md"
+        anno: "1994"
+        luogo: "Piemonte"
+        ordine: 1994
+      - pagina: "comunicazioni/2026-06-19-versilia-1996-alluvione-cardoso-stazzema.md"
+        anno: "1996"
+        luogo: "Versilia"
+        ordine: 1996
+      - pagina: "comunicazioni/2026-09-10-soverato-2000-alluvione-campeggio-le-giare.md"
+        anno: "2000"
+        luogo: "Soverato"
+        ordine: 2000
+      - pagina: "comunicazioni/2027-10-13-nord-ovest-2000-alluvione-piemonte-valle-d-aosta.md"
+        anno: "2000"
+        luogo: "Piemonte e Valle d'Aosta"
+        ordine: 2000
+      - pagina: "comunicazioni/2026-11-04-genova-2011-alluvione-fereggiano.md"
+        anno: "2011"
+        luogo: "Genova"
+        ordine: 2011
+      - pagina: "comunicazioni/2027-10-25-cinque-terre-2011-alluvione-lunigiana.md"
+        anno: "2011"
+        luogo: "Cinque Terre e Lunigiana"
+        ordine: 2011
+      - pagina: "comunicazioni/2026-11-18-sardegna-2013-ciclone-cleopatra.md"
+        anno: "2013"
+        luogo: "Sardegna"
+        ordine: 2013
+      - pagina: "comunicazioni/2026-10-11-genova-2014-alluvione-bisagno-tre-anni-dopo.md"
+        anno: "2014"
+        luogo: "Genova"
+        ordine: 2014
+      - pagina: "comunicazioni/2027-05-03-senigallia-2014-alluvione-misa.md"
+        anno: "2014"
+        luogo: "Senigallia"
+        ordine: 2014
+      - pagina: "comunicazioni/2026-10-15-alluvione-sannio-2015-benevento-calore.md"
+        anno: "2015"
+        luogo: "Benevento"
+        ordine: 2015
+      - pagina: "comunicazioni/2026-09-20-alluvione-livorno-2017-memoria.md"
+        anno: "2017"
+        luogo: "Livorno"
+        ordine: 2017
+      - pagina: "comunicazioni/2027-11-03-casteldaccia-2018-alluvione-milicia.md"
+        anno: "2018"
+        luogo: "Casteldaccia"
+        ordine: 2018
+      - pagina: "comunicazioni/2026-09-15-alluvione-marche-2022-bombe-acqua-cambiamento-climatico.md"
+        anno: "2022"
+        luogo: "Marche"
+        ordine: 2022
+      - pagina: "comunicazioni/2026-05-17-emilia-romagna-2023-alluvione-maggio.md"
+        anno: "2023"
+        luogo: "Emilia-Romagna"
+        ordine: 2023
+      - pagina: "comunicazioni/2027-11-02-toscana-2023-alluvione-campi-bisenzio.md"
+        anno: "2023"
+        luogo: "Toscana"
+        ordine: 2023
+      - pagina: "dossier/la-memoria-scolpita.md"
+        anno: ""
+        luogo: "Città italiane"
+        ordine: 2100
+  - id: "frane"
+    titolo: "Frane e valanghe"
+    pezzi:
+      - pagina: "dossier/vajont-la-diga-che-resse.md"
+        anno: "1963"
+        luogo: "Vajont"
+        ordine: 1963
+      - pagina: "comunicazioni/2026-10-09-vajont-1963-tragedia-prevista.md"
+        anno: "1963"
+        luogo: "Vajont"
+        ordine: 1963
+      - pagina: "comunicazioni/2026-12-13-ancona-1982-frana-posatora.md"
+        anno: "1982"
+        luogo: "Ancona"
+        ordine: 1982
+      - pagina: "comunicazioni/2026-07-19-stava-1985-frana-bacini-decantazione.md"
+        anno: "1985"
+        luogo: "Val di Stava"
+        ordine: 1985
+      - pagina: "comunicazioni/2026-07-28-val-pola-1987-frana-monitoraggio-continuo.md"
+        anno: "1987"
+        luogo: "Valtellina"
+        ordine: 1987
+      - pagina: "comunicazioni/2026-05-05-sarno-frana-1998-rischio-idrogeologico-italia.md"
+        anno: "1998"
+        luogo: "Sarno"
+        ordine: 1998
+      - pagina: "comunicazioni/2026-08-23-pizzo-cengalo-bondo-2017-permafrost-cambiamento-climatico.md"
+        anno: "2017"
+        luogo: "Bondo (Svizzera)"
+        ordine: 2017
+      - pagina: "comunicazioni/2027-01-18-rigopiano-2017-allerta-neve-valanga.md"
+        anno: "2017"
+        luogo: "Rigopiano"
+        ordine: 2017
+      - pagina: "comunicazioni/2026-11-26-ischia-2022-frana-casamicciola.md"
+        anno: "2022"
+        luogo: "Casamicciola"
+        ordine: 2022
+      - pagina: "dossier/la-terra-che-scivola.md"
+        anno: ""
+        luogo: "Italia e mondo"
+        ordine: 2100
+  - id: "vulcani"
+    titolo: "Vulcani"
+    pezzi:
+      - pagina: "comunicazioni/2027-03-18-vesuvio-1944-ultima-eruzione.md"
+        anno: "1944"
+        luogo: "Vesuvio"
+        ordine: 1944
+      - pagina: "comunicazioni/2027-10-29-santa-venerina-2002-terremoto-etna.md"
+        anno: "2002"
+        luogo: "Etna"
+        ordine: 2002
+      - pagina: "dossier/campi-flegrei-la-terra-che-respira.md"
+        anno: ""
+        luogo: "Campi Flegrei"
+        ordine: 2100
+  - id: "industria"
+    titolo: "Incidenti industriali e tecnologici"
+    pezzi:
+      - pagina: "comunicazioni/2026-07-10-seveso-1976-cinquant-anni-direttiva-europea.md"
+        anno: "1976"
+        luogo: "Seveso"
+        ordine: 1976
+      - pagina: "dossier/quando-l-industria-fa-paura.md"
+        anno: ""
+        luogo: "Italia e mondo"
+        ordine: 2100
+      - pagina: "dossier/nucleare-l-allarme-che-speriamo.md"
+        anno: ""
+        luogo: "Italia ed Europa"
+        ordine: 2101
+  - id: "sistema"
+    titolo: "Come è nato il sistema che ci protegge"
+    pezzi:
+      - pagina: "comunicazioni/2026-06-10-vermicino-1981-alfredino-rampi-protezione-civile.md"
+        anno: "1981"
+        luogo: "Vermicino"
+        ordine: 1981
+      - pagina: "comunicazioni/2026-02-24-legge-225-servizio-nazionale-34-anni.md"
+        anno: "1992"
+        luogo: "Italia"
+        ordine: 1992
+      - pagina: "dossier/nascita-protezione-civile-italiana.md"
+        anno: ""
+        luogo: "Italia"
+        ordine: 2100
+      - pagina: "dossier/il-disastro-che-non-e-successo.md"
+        anno: ""
+        luogo: "Italia"
+        ordine: 2101
