@@ -20,7 +20,7 @@ Compila il piano insieme alla famiglia. Rileggilo almeno una volta l'anno e aggi
 
 <div class="card border-primary shadow-sm p-3 mb-4" role="note">
 
-**Non sai da dove partire?** Prima di compilare il piano, scopri **quanto sei già preparato**: il [quiz "Quanto sei preparato?"](/quiz-preparazione/) ti fa qualche domanda e ti restituisce un punteggio con i consigli su cosa migliorare. È il modo più veloce per capire cosa ti manca, prima di mettere nero su bianco il tuo piano.
+**Non sai da dove partire?** Prima di compilare il piano, scopri **quanto sei già preparato**: il [quiz "Quanto sei preparato?"](/quiz-preparazione/) ti fa qualche domanda e ti restituisce un profilo, senza voti, con il tuo programma a passi da spuntare. È il modo più veloce per capire cosa ti manca, prima di mettere nero su bianco il tuo piano.
 
 </div>
 
@@ -634,7 +634,7 @@ function scaricaPromemoriaIcs(){
 
 ## Vedi anche
 
-- [Quanto sei preparato? (quiz)](/quiz-preparazione/) — verifica in pochi minuti il tuo livello di preparazione e ricevi consigli su cosa migliorare
+- [Quanto sei preparato? (quiz)](/quiz-preparazione/) — verifica in pochi minuti il tuo livello di preparazione e ricevi un programma personale, un passo alla volta
 - [Schede "1 minuto per proteggerti"](/schede-1-minuto/) — sei azioni concrete di autoprotezione in un minuto, stampabili A5 per casa e bacheca
 - [Rischi e prevenzione](/rischi-prevenzione/) — i rischi del territorio di Genzano di Roma
 - [Kit di emergenza](/rischi-prevenzione/kit-emergenza/) — cosa preparare per casa, auto ed evacuazione

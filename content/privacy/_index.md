@@ -88,6 +88,7 @@ Alcune funzioni ricordano le tue scelte nella memoria locale del browser (*local
 
 - le preferenze del pannello «Strumenti di accessibilità» e la velocità della lettura ad alta voce;
 - le pagine che salvi in [«I miei contenuti»](/i-miei-contenuti/);
+- le risposte al quiz [«Quanto sei preparato a un'emergenza?»](/quiz-preparazione/) e i passi del programma che segni come fatti, con la data, finché non scegli «Rifai il quiz»;
 - i numeri e le caselle spuntate nel [calcolatore della scorta per 72 ore](/calcolatore-scorta/);
 - l'ultimo dato ricevuto dalle schede del cruscotto, mostrato se la fonte non risponde;
 - il numero del nominativo scritto nelle pagine della [stampa 3D](/stampa-3d/), finché non scegli «Non ricordarlo più»;

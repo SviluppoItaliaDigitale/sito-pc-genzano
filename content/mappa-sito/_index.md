@@ -604,7 +604,7 @@ In questa pagina trovi **tutte le sezioni del sito** organizzate per tema. Se sa
 <a class="ms-card ms-edu" href="/quiz-preparazione/">
   <div class="ms-card-icon"><i class="bi bi-clipboard-check"></i></div>
   <p class="ms-card-title">Quanto sei preparato?</p>
-  <p class="ms-card-desc">Quiz adattivo e non giudicante: scopri cosa ti manca per essere pronto a un'emergenza. Profilo di preparazione, piano d'azione su misura, badge scaricabile.</p>
+  <p class="ms-card-desc">Quiz adattivo e non giudicante: scopri cosa ti manca per essere pronto a un'emergenza. Profilo di preparazione, programma personale a passi da spuntare, badge scaricabile.</p>
 </a>
 <a class="ms-card ms-edu" href="/open-kit/">
   <div class="ms-card-icon"><i class="bi bi-box-seam"></i></div>

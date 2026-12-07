@@ -5999,6 +5999,19 @@ html.a11y-pause-anim .quiz-barra span { transition: none; }
 }
 .quiz-altre { color: #5b6770; }
 
+/* Programma personale (I02, 07/12/2026): indice e passi da spuntare */
+.quiz-indice { margin-bottom: 0.4rem; }
+.quiz-indice-barra { display: block; width: 100%; max-width: 28rem; height: 1rem; accent-color: #003366; margin-bottom: 0.5rem; }
+.quiz-programma-nota { color: #33435a; }
+.quiz-programma { padding-left: 1.4rem; }
+.quiz-passo { margin-bottom: 0.9rem; padding: 0.6rem 0.75rem; border: 1px solid #c5d0de; border-left: 4px solid #003366; border-radius: 6px; background: #ffffff; }
+.quiz-passo-fatto { border-left-color: #15803d; background: #f0f9f3; }
+.quiz-passo-testo { display: block; font-weight: 600; margin-bottom: 0.2rem; }
+.quiz-passo-data { display: block; color: #15803d; font-weight: 600; margin-top: 0.3rem; }
+.quiz-passo-btn { display: block; margin-top: 0.5rem; min-height: 44px; }
+html.a11y-contrast-invert .quiz-passo, html.a11y-contrast-yellow-black .quiz-passo { background: transparent; }
+html.a11y-contrast-invert .quiz-passo-data, html.a11y-contrast-yellow-black .quiz-passo-data, html.a11y-contrast-invert .quiz-programma-nota, html.a11y-contrast-yellow-black .quiz-programma-nota { color: inherit; }
+
 .quiz-azioni {
   display: flex;
   flex-wrap: wrap;

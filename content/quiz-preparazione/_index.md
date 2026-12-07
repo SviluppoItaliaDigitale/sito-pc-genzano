@@ -9,6 +9,6 @@ sitemap:
 tts: false
 ---
 
-Bastano pochi minuti. Le domande si adattano alla tua situazione — vivi solo o in famiglia, in casa o in appartamento, con animali o senza. Alla fine ottieni un **profilo di preparazione** e un **piano d'azione su misura**, con le poche cose che farebbero la differenza per te.
+Bastano pochi minuti. Le domande si adattano alla tua situazione — vivi solo o in famiglia, in casa o in appartamento, con animali o senza. Alla fine ottieni un **profilo di preparazione** e un **piano d'azione su misura**, con le poche cose che farebbero la differenza per te. Il piano diventa il **tuo programma**: un passo alla volta, nell'ordine più utile per la tua situazione. Quando ne fai uno lo segni, e il tuo **indice di preparazione** sale senza rifare il quiz.
 
-Non c'è un voto e non c'è un giudizio: l'obiettivo è aiutarti a vedere cosa puoi migliorare. **Tutto resta sul tuo dispositivo**: nessuna risposta viene inviata, salvata online o raccolta da noi.
+Non c'è un voto e non c'è un giudizio: l'obiettivo è aiutarti a vedere cosa puoi migliorare. **Tutto resta sul tuo dispositivo**: risposte e passi fatti restano nel tuo browser, nessun dato viene inviato, salvato online o raccolto da noi.
