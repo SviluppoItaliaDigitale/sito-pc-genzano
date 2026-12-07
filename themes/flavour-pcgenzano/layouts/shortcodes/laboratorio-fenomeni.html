@@ -1,0 +1,195 @@
+{{- /*
+  Shortcode laboratorio-fenomeni — un modello didattico interattivo per volta
+  nella pagina /formazione/laboratorio-dei-fenomeni/.
+  Uso: {{< laboratorio-fenomeni modello="terremoto" >}}; modelli: terremoto,
+  allagamento, frana, incendio, vulcano.
+  Senza JavaScript ogni modello mostra la tabella dei valori già calcolati al
+  build (con le stesse formule dello script); con JavaScript
+  (static/js/laboratorio-fenomeni.js) compaiono i comandi e il risultato si
+  aggiorna a ogni scelta. L'incendio è solo interattivo: senza JavaScript la
+  pagina ne descrive le regole a parole.
+  Formule e fonti (le stesse nella pagina, sezione «Fonti»):
+  - terremoto: rapporto di energia 10^(1,5 x differenza di magnitudo), ampiezza
+    10^(differenza); INGV, «Quanto è forte un terremoto?» (un punto = 10 volte
+    l'ampiezza e circa 32 volte l'energia);
+  - allagamento: coefficiente di deflusso 0,9 x quota impermeabile + 0,2 x quota
+    permeabile, DGR Lazio 117 del 24/03/2020, Allegato A, par. 4.2;
+  - frana: pendio indefinito in terreno senza coesione, FS = tan(phi)/tan(beta)
+    asciutto, circa la metà con l'acqua che scorre parallela al pendio;
+    WSDOT Geotechnical Design Manual M 46-03, cap. 7, eq. 7-1 e 7-2;
+  - vulcano: viscosità e gas, U.S. National Park Service e USGS.
+  Nasce il 07/12/2026 (progetto I11 dell'audit strategico).
+*/ -}}
+{{- $m := .Get "modello" -}}
+{{- $validi := slice "terremoto" "allagamento" "frana" "incendio" "vulcano" -}}
+{{- if not (in $validi $m) }}{{ errorf "laboratorio-fenomeni: modello %q non valido (%s)" $m .Position }}{{ end -}}
+{{- if not (.Page.Store.Get "lf-caricato") }}
+{{- .Page.Store.Set "lf-caricato" true -}}
+{{- $vj := readFile "themes/flavour-pcgenzano/static/js/laboratorio-fenomeni.js" | hash.FNV32a -}}
+{{- $vc := readFile "themes/flavour-pcgenzano/static/css/laboratorio-fenomeni.css" | hash.FNV32a -}}
+<link rel="stylesheet" href="{{ "css/laboratorio-fenomeni.css" | relURL }}?v={{ $vc }}">
+<script defer src="{{ "js/laboratorio-fenomeni.js" | relURL }}?v={{ $vj }}"></script>
+{{- end }}
+{{- $rad := div math.Pi 180.0 -}}
+
+{{- if eq $m "terremoto" }}
+<div class="lf" data-modello="terremoto" id="lf-terremoto">
+  <div class="lf-comandi" hidden>
+    <div class="lf-campo">
+      <label for="lf-t-a">Primo terremoto: magnitudo <output for="lf-t-a" id="lf-t-a-val">4,0</output></label>
+      <input type="range" class="form-range" id="lf-t-a" min="2" max="7" step="0.1" value="4">
+    </div>
+    <div class="lf-campo">
+      <label for="lf-t-b">Secondo terremoto: magnitudo <output for="lf-t-b" id="lf-t-b-val">6,0</output></label>
+      <input type="range" class="form-range" id="lf-t-b" min="2" max="7" step="0.1" value="6">
+    </div>
+  </div>
+  <div class="lf-risultato" role="status" aria-live="polite" hidden></div>
+  <div class="table-responsive">
+  <table class="table lf-tabella">
+    <caption>Quanto cambiano energia e ampiezza delle onde fra due terremoti, secondo la differenza di magnitudo</caption>
+    <thead><tr><th scope="col">Differenza di magnitudo</th><th scope="col">Energia liberata</th><th scope="col">Ampiezza delle onde sul sismogramma</th></tr></thead>
+    <tbody>
+    {{- range slice 0.2 1.0 2.0 3.0 }}
+      {{- $e := math.Pow 10 (mul 1.5 .) -}}{{- $a := math.Pow 10 . -}}
+      <tr><th scope="row" class="text-body">{{ lang.FormatNumber 1 . }}</th><td>circa {{ partial "laboratorio-fenomeni-volte.html" $e }} volte</td><td>circa {{ partial "laboratorio-fenomeni-volte.html" $a }} volte</td></tr>
+    {{- end }}
+    </tbody>
+  </table>
+  </div>
+</div>
+
+{{- else if eq $m "allagamento" }}
+<div class="lf" data-modello="allagamento" id="lf-allagamento">
+  <div class="lf-comandi" hidden>
+    <div class="lf-campo">
+      <label for="lf-a-imp">Superficie impermeabile (asfalto, cemento, tetti): <output for="lf-a-imp" id="lf-a-imp-val">50</output> per cento</label>
+      <input type="range" class="form-range" id="lf-a-imp" min="0" max="100" step="10" value="50">
+    </div>
+    <div class="lf-campo">
+      <label for="lf-a-pioggia">Pioggia: <output for="lf-a-pioggia" id="lf-a-pioggia-val">30</output> millimetri in un'ora</label>
+      <input type="range" class="form-range" id="lf-a-pioggia" min="5" max="100" step="5" value="30">
+    </div>
+  </div>
+  <div class="lf-risultato" role="status" aria-live="polite" hidden></div>
+  <div class="lf-barre" aria-hidden="true" hidden>
+    <div class="lf-barra"><span class="lf-barra-nome">Scorre verso i tombini</span><span class="lf-barra-pista"><span class="lf-barra-riemp lf-barra-scorre"></span></span></div>
+    <div class="lf-barra"><span class="lf-barra-nome">Resta sul posto o entra nel terreno</span><span class="lf-barra-pista"><span class="lf-barra-riemp lf-barra-resta"></span></span></div>
+  </div>
+  <div class="table-responsive">
+  <table class="table lf-tabella">
+    <caption>Un'ora di pioggia da 30 millimetri su un'area di 1.000 metri quadrati: 30.000 litri d'acqua. Quanti arrivano ai tombini secondo la superficie</caption>
+    <thead><tr><th scope="col">Superficie impermeabile</th><th scope="col">Coefficiente di deflusso</th><th scope="col">Litri che scorrono verso i tombini</th></tr></thead>
+    <tbody>
+    {{- range slice 0 25 50 75 100 }}
+      {{- $imp := div (float .) 100 -}}{{- $phi := add (mul 0.9 $imp) (mul 0.2 (sub 1 $imp)) -}}
+      <tr><th scope="row" class="text-body">{{ . }} per cento</th><td>{{ lang.FormatNumber 2 $phi }}</td><td>circa {{ lang.FormatNumber 0 (mul (math.Round (div (mul $phi 30 1000) 100)) 100) }}</td></tr>
+    {{- end }}
+    </tbody>
+  </table>
+  </div>
+</div>
+
+{{- else if eq $m "frana" }}
+<div class="lf" data-modello="frana" id="lf-frana">
+  <div class="lf-comandi" hidden>
+    <div class="lf-campo">
+      <label for="lf-f-pend">Pendenza del versante: <output for="lf-f-pend" id="lf-f-pend-val">20</output> gradi</label>
+      <input type="range" class="form-range" id="lf-f-pend" min="5" max="45" step="1" value="20">
+    </div>
+    <fieldset class="lf-campo">
+      <legend>Acqua nel terreno</legend>
+      <div class="form-check"><input class="form-check-input" type="radio" name="lf-f-acqua" id="lf-f-asciutto" value="asciutto" checked><label class="form-check-label" for="lf-f-asciutto">Terreno asciutto</label></div>
+      <div class="form-check"><input class="form-check-input" type="radio" name="lf-f-acqua" id="lf-f-saturo" value="saturo"><label class="form-check-label" for="lf-f-saturo">Terreno pieno d'acqua, che scorre lungo il pendio</label></div>
+    </fieldset>
+  </div>
+  <svg class="lf-pendio" viewBox="0 0 320 170" role="img" aria-labelledby="lf-f-svg-t" hidden>
+    <title id="lf-f-svg-t">Disegno del versante con la pendenza scelta e uno strato di terreno sulla superficie</title>
+    <polygon class="lf-pendio-roccia" points="20,150 300,150 300,150"></polygon>
+    <polygon class="lf-pendio-strato" points="20,150 300,150 300,150"></polygon>
+    <path class="lf-pendio-arco" d=""></path>
+    <text class="lf-pendio-testo" x="96" y="142"></text>
+  </svg>
+  <div class="lf-risultato" role="status" aria-live="polite" hidden></div>
+  <div class="table-responsive">
+  <table class="table lf-tabella">
+    <caption>Fattore di sicurezza di uno strato di terreno senza coesione, con angolo di attrito di 30 gradi: sopra 1 regge, sotto 1 scivola</caption>
+    <thead><tr><th scope="col">Pendenza</th><th scope="col">Terreno asciutto</th><th scope="col">Terreno pieno d'acqua</th></tr></thead>
+    <tbody>
+    {{- $tphi := math.Tan (mul 30.0 $rad) -}}
+    {{- range slice 10 15 20 25 30 35 40 }}
+      {{- $fs := div $tphi (math.Tan (mul (float .) $rad)) -}}{{- $fw := div $fs 2 -}}
+      <tr><th scope="row" class="text-body">{{ . }} gradi</th><td>{{ lang.FormatNumber 2 $fs }} ({{ partial "laboratorio-fenomeni-esito.html" $fs }})</td><td>{{ lang.FormatNumber 2 $fw }} ({{ partial "laboratorio-fenomeni-esito.html" $fw }})</td></tr>
+    {{- end }}
+    </tbody>
+  </table>
+  </div>
+</div>
+
+{{- else if eq $m "incendio" }}
+<div class="lf" data-modello="incendio" id="lf-incendio">
+  <p class="lf-senza-js">La simulazione funziona con JavaScript attivo. Le regole del modello sono descritte qui sotto.</p>
+  <div class="lf-comandi" hidden>
+    <fieldset class="lf-campo">
+      <legend>Vento</legend>
+      <div class="form-check"><input class="form-check-input" type="radio" name="lf-i-vento" id="lf-i-v0" value="0" checked><label class="form-check-label" for="lf-i-v0">Nessun vento</label></div>
+      <div class="form-check"><input class="form-check-input" type="radio" name="lf-i-vento" id="lf-i-v1" value="1"><label class="form-check-label" for="lf-i-v1">Vento debole da ovest</label></div>
+      <div class="form-check"><input class="form-check-input" type="radio" name="lf-i-vento" id="lf-i-v2" value="2"><label class="form-check-label" for="lf-i-v2">Vento forte da ovest</label></div>
+    </fieldset>
+    <fieldset class="lf-campo">
+      <legend>Vegetazione</legend>
+      <div class="form-check"><input class="form-check-input" type="radio" name="lf-i-veg" id="lf-i-umida" value="umida" checked><label class="form-check-label" for="lf-i-umida">Verde e umida</label></div>
+      <div class="form-check"><input class="form-check-input" type="radio" name="lf-i-veg" id="lf-i-secca" value="secca"><label class="form-check-label" for="lf-i-secca">Secca, come d'estate</label></div>
+    </fieldset>
+    <fieldset class="lf-campo">
+      <legend>Terreno e difese</legend>
+      <div class="form-check"><input class="form-check-input" type="checkbox" id="lf-i-pendio"><label class="form-check-label" for="lf-i-pendio">Il terreno sale verso nord (in alto nel disegno)</label></div>
+      <div class="form-check"><input class="form-check-input" type="checkbox" id="lf-i-taglia"><label class="form-check-label" for="lf-i-taglia">Fascia tagliafuoco senza vegetazione</label></div>
+    </fieldset>
+    <div class="lf-pulsanti">
+      <button type="button" class="btn btn-primary lf-btn" id="lf-i-avvia"><i class="bi bi-play-fill" aria-hidden="true"></i> Accendi e guarda</button>
+      <button type="button" class="btn btn-outline-primary lf-btn" id="lf-i-passo"><i class="bi bi-skip-end-fill" aria-hidden="true"></i> Un passo</button>
+      <button type="button" class="btn btn-outline-primary lf-btn" id="lf-i-ferma" disabled><i class="bi bi-pause-fill" aria-hidden="true"></i> Ferma</button>
+      <button type="button" class="btn btn-outline-primary lf-btn" id="lf-i-nuovo"><i class="bi bi-arrow-counterclockwise" aria-hidden="true"></i> Ricomincia</button>
+    </div>
+  </div>
+  <div class="lf-incendio-quadro" hidden>
+    <canvas id="lf-i-canvas" width="600" height="400" role="img" aria-label="Griglia del bosco simulato: lo stato del fuoco è descritto nel testo sotto il disegno."></canvas>
+    <ul class="lf-legenda">
+      <li><span class="lf-tassello lf-t-umida" aria-hidden="true"></span> Vegetazione verde</li>
+      <li><span class="lf-tassello lf-t-secca" aria-hidden="true"></span> Vegetazione secca</li>
+      <li><span class="lf-tassello lf-t-fuoco" aria-hidden="true"></span> Brucia ora</li>
+      <li><span class="lf-tassello lf-t-bruciato" aria-hidden="true"></span> Già bruciato</li>
+      <li><span class="lf-tassello lf-t-taglia" aria-hidden="true"></span> Tagliafuoco</li>
+    </ul>
+  </div>
+  <div class="lf-risultato" role="status" aria-live="polite" hidden></div>
+</div>
+
+{{- else if eq $m "vulcano" }}
+<div class="lf" data-modello="vulcano" id="lf-vulcano">
+  <div class="lf-comandi" hidden>
+    <fieldset class="lf-campo">
+      <legend>Il magma è</legend>
+      <div class="form-check"><input class="form-check-input" type="radio" name="lf-v-visc" id="lf-v-fluido" value="fluido" checked><label class="form-check-label" for="lf-v-fluido">Fluido (scorre facilmente)</label></div>
+      <div class="form-check"><input class="form-check-input" type="radio" name="lf-v-visc" id="lf-v-vischioso" value="vischioso"><label class="form-check-label" for="lf-v-vischioso">Vischioso (denso e appiccicoso)</label></div>
+    </fieldset>
+    <fieldset class="lf-campo">
+      <legend>Gas disciolti nel magma</legend>
+      <div class="form-check"><input class="form-check-input" type="radio" name="lf-v-gas" id="lf-v-pochi" value="pochi" checked><label class="form-check-label" for="lf-v-pochi">Pochi</label></div>
+      <div class="form-check"><input class="form-check-input" type="radio" name="lf-v-gas" id="lf-v-molti" value="molti"><label class="form-check-label" for="lf-v-molti">Molti</label></div>
+    </fieldset>
+  </div>
+  <div class="lf-risultato" role="status" aria-live="polite" hidden></div>
+  <div class="table-responsive">
+  <table class="table lf-tabella">
+    <caption>Che cosa tende a succedere secondo il magma e i gas: tendenze generali, non regole fisse</caption>
+    <thead><tr><th scope="col">Magma</th><th scope="col">Pochi gas</th><th scope="col">Molti gas</th></tr></thead>
+    <tbody>
+      <tr><th scope="row" class="text-body">Fluido</th><td data-v="fluido-pochi">Il gas esce facilmente. La lava trabocca e scorre in colate: eruzione tranquilla, detta effusiva.</td><td data-v="fluido-molti">Il gas esce con forza ma senza restare intrappolato: fontane di lava che alimentano colate, o esplosioni moderate.</td></tr>
+      <tr><th scope="row" class="text-body">Vischioso</th><td data-v="vischioso-pochi">La lava è troppo densa per scorrere lontano: si accumula sopra la bocca e forma una cupola dai fianchi ripidi.</td><td data-v="vischioso-molti">Il gas resta intrappolato e la pressione cresce finché il magma si frantuma: eruzione esplosiva, con ceneri e pomici lanciate in alto.</td></tr>
+    </tbody>
+  </table>
+  </div>
+</div>
+{{- end }}

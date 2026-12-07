@@ -456,6 +456,11 @@ In questa pagina trovi **tutte le sezioni del sito** organizzate per tema. Se sa
   <p class="ms-card-title">Esperimenti e attività</p>
   <p class="ms-card-desc">Esperimenti scientifici e giochi da fare a scuola o a casa, con materiali semplici, per capire terremoti, vulcani, frane, alluvioni, incendi, maremoti, caldo, neve, temporali e i rischi antropici. Per ogni attività: età consigliata, materiali, sicurezza.</p>
 </a>
+<a class="ms-card ms-edu" href="/formazione/laboratorio-dei-fenomeni/">
+  <div class="ms-card-icon"><i class="bi bi-sliders"></i></div>
+  <p class="ms-card-title">Laboratorio dei fenomeni</p>
+  <p class="ms-card-desc">Cinque modelli semplici da provare in classe: terremoto, allagamento, frana, incendio e vulcano. Si cambia un valore e si legge che cosa succede, con i limiti di ogni modello.</p>
+</a>
 <a class="ms-card ms-edu" href="/laboratorio-meteo/">
   <div class="ms-card-icon"><i class="bi bi-graph-up"></i></div>
   <p class="ms-card-title">Laboratorio meteo</p>

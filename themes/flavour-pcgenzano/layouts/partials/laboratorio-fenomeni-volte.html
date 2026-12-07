@@ -1,0 +1,11 @@
+{{- /* Arrotonda un rapporto «quante volte» come laboratorio-fenomeni.js:
+       sotto 10 all'unità, sopra a due cifre significative (31,6 → 32;
+       31.623 → 32.000). */ -}}
+{{- $r := float . -}}
+{{- if lt $r 10 -}}
+{{- lang.FormatNumber 0 (math.Round $r) -}}
+{{- else -}}
+{{- $e := math.Floor (div (math.Log $r) (math.Log 10)) -}}
+{{- $p := math.Pow 10 (sub $e 1) -}}
+{{- lang.FormatNumber 0 (mul (math.Round (div $r $p)) $p) -}}
+{{- end -}}
