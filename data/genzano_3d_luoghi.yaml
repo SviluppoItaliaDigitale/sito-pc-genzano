@@ -1,0 +1,30 @@
+# Nomi dei luoghi scritti sul rilievo di «Genzano in 3D» (/cartografia/genzano-in-3d/),
+# per orientarsi. Coordinate del centro abitato (o del lago) da OpenStreetMap
+# (servizio Nominatim), lette il 7 dicembre 2026. Solo luoghi dentro il riquadro
+# del rilievo (static/dati-3d/genzano-rilievo.json); un nome fuori riquadro non si disegna.
+# allinea (facoltativo): "sinistra" scrive il nome a sinistra del punto, "destra" a destra,
+# per non sovrapporre due nomi vicini.
+fonte: "OpenStreetMap (Nominatim), dati © contributori OpenStreetMap, ODbL"
+verificato: "2026-12-07"
+luoghi:
+  - nome: "Genzano di Roma"
+    lat: 41.7068
+    lon: 12.6898
+    rilievo: true
+    allinea: "sinistra"
+  - nome: "Lago di Nemi"
+    lat: 41.7133
+    lon: 12.7031
+    allinea: "destra"
+  - nome: "Nemi"
+    lat: 41.7200
+    lon: 12.7134
+  - nome: "Ariccia"
+    lat: 41.7207
+    lon: 12.6713
+  - nome: "Lanuvio"
+    lat: 41.6745
+    lon: 12.6972
+  - nome: "Landi"
+    lat: 41.6493
+    lon: 12.7153

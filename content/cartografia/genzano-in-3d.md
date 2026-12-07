@@ -23,7 +23,8 @@ Qui puoi vedere il territorio di Genzano **in tre dimensioni**: la conca del Lag
 - **Con il dito o con il mouse**: trascina per girare il modello; con due dita, o con la rotellina, avvicini e allontani.
 - **Con i pulsanti** sotto la scena: le frecce girano il modello e cambiano il punto di vista, «+» e «−» avvicinano e allontanano, «Ripristina» torna alla vista iniziale.
 - **«Vai all'area»**: scegli un'area dall'elenco e la vista si porta lì. Sotto la scena compaiono nome, indirizzo e quota indicativa.
-- **Tocca un segno** sul modello per sapere quale area è.
+- **Tocca un segno** sul modello per sapere quale area è. Quando ti avvicini, sopra ogni segno compare il suo codice (AA1, AS2…), lo stesso dell'elenco.
+- **Per orientarti** sul rilievo ci sono i nomi dei paesi e del lago e la lettera **N**, che indica il nord.
 
 Se il tuo dispositivo non apre la vista in 3D, la **versione testuale** qui sopra ha le stesse informazioni, area per area.
 
@@ -45,5 +46,6 @@ Per sapere **quale area raggiungere** e **come arrivarci** valgono il [Piano di 
 - Modello digitale della superficie **Copernicus DEM GLO-30**, archivio pubblico su [AWS Open Data](https://registry.opendata.aws/copernicus-dem/); condizioni d'uso nella [licenza del Copernicus DEM (PDF, inglese)](https://documentation.dataspace.copernicus.eu/APIs/SentinelHub/Data/DEM/resources/license/License-COPDEM-30.pdf).
 - Il rilievo di questa pagina è un adattamento dei dati originali: *<span lang="en">produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved</span>*. Le organizzazioni responsabili del programma Copernicus per legge o per delega non sono responsabili di alcun uso del Copernicus WorldDEM-30. La pagina non è approvata né sostenuta da queste organizzazioni.
 - Aree di emergenza: [Piano di Protezione Civile Comunale di Genzano di Roma (PDF)](https://www.comune.genzanodiroma.rm.it/sites/comune.genzanodiroma.rm.it/files/2024-12/Piano%20di%20Protezione%20Civile%20Comunale%20-%20Genzano%20di%20Roma.pdf), con le coordinate della [mappa delle aree](/cartografia/).
+- Posizione dei nomi di paesi e lago: [OpenStreetMap](https://www.openstreetmap.org/copyright), dati © contributori OpenStreetMap, licenza ODbL.
 
 Dati verificati il 7 dicembre 2026.

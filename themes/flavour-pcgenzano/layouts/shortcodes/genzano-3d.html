@@ -5,6 +5,7 @@
   data/aree_emergenza.yaml, alla quota letta da data/genzano_3d.json.
   Scena: static/js/genzano-3d.js (modulo, three.js r160 in static/vendor/three/).
   Senza WebGL o JavaScript resta la versione testuale con la tabella delle aree.
+  Nomi dei luoghi sul rilievo: data/genzano_3d_luoghi.yaml (OpenStreetMap).
   Uso: {{< genzano-3d >}}
 */ -}}
 {{- $a := site.Data.aree_emergenza.aree -}}
@@ -58,7 +59,9 @@
     <li><span class="g3d-segno g3d-segno-lago" aria-hidden="true"></span>Lago di Nemi</li>
   </ul>
 </div>
-<script type="application/json" id="g3d-dati">{{ dict "griglia" ("dati-3d/genzano-rilievo.json" | relURL) "aree" $aree "tipi" $tipi | jsonify | safeJS }}</script>
+{{- $luoghi := slice -}}
+{{- with site.Data.genzano_3d_luoghi }}{{ range .luoghi }}{{ $luoghi = $luoghi | append (dict "nome" .nome "lat" .lat "lon" .lon "rilievo" (default false .rilievo) "allinea" (default "" .allinea)) }}{{ end }}{{ end }}
+<script type="application/json" id="g3d-dati">{{ dict "griglia" ("dati-3d/genzano-rilievo.json" | relURL) "aree" $aree "tipi" $tipi "luoghi" $luoghi | jsonify | safeJS }}</script>
 <script type="module" src="{{ "js/genzano-3d.js" | relURL }}?v={{ $vj }}"></script>
 <script>
 (function () {
