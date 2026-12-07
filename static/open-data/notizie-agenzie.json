@@ -5,11 +5,161 @@
    "https://www.ansa.it/sito/notizie/cronaca/cronaca_rss.xml",
    "https://www.adnkronos.com/RSS_PrimaPagina.xml"
   ],
-  "generato": "2026-12-06T18:08:39+00:00",
+  "generato": "2026-12-07T00:15:47+00:00",
   "nota": "Titoli e link dai feed RSS pubblici delle agenzie, con attribuzione. Copia locale per lettura same-origin dalla Sala situazioni."
  },
  "count": 30,
  "notizie": [
+  {
+   "data": "2026-12-06T22:13:26+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Ucraina, Zelensky: \"Putin ha perso un milione e 700mila uomini in guerra\"",
+   "url": "https://www.adnkronos.com/internazionale/esteri/zelensky-putin-guerra-ucraina-russia_VyXF9lcYwGXMydgccuwZs"
+  },
+  {
+   "data": "2026-12-06T22:07:55+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Atreju, Le Pen lancia il 'Rinascimento' dell'Europa: \"Svolta storica, ritroviamo la nostra grandezza\". E loda Meloni: \"Donna dalla volontà formidabile\"",
+   "url": "https://www.adnkronos.com/politica/marine-le-pen-atreju-circo-massimo-roma-giorgia-meloni-matteo-salvini_7Dof7NE3DQV3ZT0RTeAomF"
+  },
+  {
+   "data": "2026-12-06T21:58:04+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "F-16 americano caduto a Hormuz, colpito per errore da aereo Usa",
+   "url": "https://www.adnkronos.com/internazionale/esteri/f16-americano-stretto-hormuz-incidente-fuoco-amico_6ytUep98yjjeChGT3ySKXH"
+  },
+  {
+   "data": "2026-12-06T21:56:52+00:00",
+   "fonte": "ANSA",
+   "titolo": "Le big frenano e la Lazio non cade, vittorie pesanti per Milan e Juve",
+   "url": "https://www.ansa.it/sito/notizie/sport/2026/12/06/le-big-frenano-e-la-lazio-non-cade-vittorie-pesanti-per-milan-e-juve_b777a82e-7dac-4424-be92-1b6ec48342c5.html"
+  },
+  {
+   "data": "2026-12-06T21:18:37+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Milan, infortunio per Rabiot: si ferma con il Parma, Napoli a rischio. Come sta e quando torna",
+   "url": "https://www.adnkronos.com/sport/milan-infortunio-rabiot-parma-napoli-rischio-come-sta-quando-torna_5lA0p6jObCWAbY9NcrX0We"
+  },
+  {
+   "data": "2026-12-06T20:53:24+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "Circolare Valditara alle scuole, 'celebrare Natale con presepe ed albero'",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/06/circolare-valditara-alle-scuole-celebrare-natale-con-presepe-ed-albero_c3f8da45-b923-4958-968c-2bdc1f387b12.html"
+  },
+  {
+   "data": "2026-12-06T20:48:58+00:00",
+   "fonte": "ANSA",
+   "titolo": "Eisenkot annuncia a Herzog un governo di minoranza, Netanyahu resta fuori",
+   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/06/israele-i-6-deputati-ribelli-di-bennett-aderiranno-a-yashar_10122c4d-4d7a-4d6a-87c0-85fa67a8b8e5.html"
+  },
+  {
+   "data": "2026-12-06T20:46:41+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "Pinacoteca Bologna, 'restaureremo in tempi brevi dipinto di Reni danneggiato'",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/06/pinacoteca-bologna-restaureremo-in-tempi-brevi-dipinto-di-reni-danneggiato_7f3dba53-a241-45bb-b201-bd5d6fc2300d.html"
+  },
+  {
+   "data": "2026-12-06T20:31:11+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Ucraina, Tajani: \"Italia continua a sostenere Kiev fino alla pace\"",
+   "url": "https://www.adnkronos.com/internazionale/esteri/ucraina-tajani-italia-sostegno-pace_5OCBpKwGDuYwjJgGEuPOro"
+  },
+  {
+   "data": "2026-12-06T20:21:13+00:00",
+   "fonte": "ANSA",
+   "titolo": "E' Floris l'erede di Mentana al Tg de La7, e resta anche a DiMartedì",
+   "url": "https://www.ansa.it/sito/notizie/politica/2026/12/06/giovanni-floris-designato-direttore-del-tg-la7_d958b611-c48d-4911-ba58-03fbc9ae8d51.html"
+  },
+  {
+   "data": "2026-12-06T20:18:15+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Meghan Markle a sorpresa a cena nella storica trattoria Pommidoro di San Lorenzo",
+   "url": "https://www.adnkronos.com/cronaca/meghan-markle-trattoria-pommidoro-san-lorenzo_40mGfjZExejpDdFJtGRO9A"
+  },
+  {
+   "data": "2026-12-06T20:15:36+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "Circolare Valditara alle scuole, 'celebrare Natale con presepe ed albero'",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/06/circolare-valditara-alle-scuole-celebrare-natale-con-presepe-ed-albero_014d001b-7276-4d0d-ad56-7e5cfd1c9c10.html"
+  },
+  {
+   "data": "2026-12-06T20:10:18+00:00",
+   "fonte": "ANSA",
+   "titolo": "Vincoli paesaggistici e ruspe, il condono si allarga ancora",
+   "url": "https://www.ansa.it/sito/notizie/politica/2026/12/06/bozza-condono-silenzio-assenso-anche-con-vincoli-paesaggistici_282e2161-5ae4-4273-ba35-b6e5e7660f19.html"
+  },
+  {
+   "data": "2026-12-06T20:00:01+00:00",
+   "fonte": "ANSA",
+   "titolo": "Ad Atreju è il giorno di Le Pen, 'con Giorgia contro le follie Ue'",
+   "url": "https://www.ansa.it/sito/notizie/politica/2026/12/06/standing-ovation-per-le-pen-sul-palco-di-atreju-meloni-in-platea_e13ba98a-4678-496d-a465-a6d583ee4432.html"
+  },
+  {
+   "data": "2026-12-06T19:54:20+00:00",
+   "fonte": "ANSA",
+   "titolo": "Garlasco, i pm scavano sul silenzio di Marino. Chi lo ha spinto a tacere?",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/06/garlasco-i-pm-scavano-sul-silenzio-di-marino.-chi-lo-ha-spinto-a-tacere_57ad0dbf-9c39-4f22-b516-6ba64cb7d637.html"
+  },
+  {
+   "data": "2026-12-06T19:24:03+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "Nella chat di classe la compagna svestita con l'IA, l'autore confessa",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/06/nella-chat-di-classe-la-compagna-svestita-con-lia-lautore-confessa_4e99af2e-248d-43e4-96cd-5df72eb0fffa.html"
+  },
+  {
+   "data": "2026-12-06T19:21:00+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Tg La7, Giovanni Floris designato direttore dopo l'addio di Enrico Mentana",
+   "url": "https://www.adnkronos.com/spettacoli/floris-mentana-tg-la7_5eP84eel2cOoD4vJThCihc"
+  },
+  {
+   "data": "2026-12-06T19:15:17+00:00",
+   "fonte": "ANSA",
+   "titolo": "Megan Markle a sorpresa in una trattoria di Roma",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/06/megan-markle-a-sorpresa-in-una-trattoria-di-roma_13e1ef6c-027b-4417-9dea-3b91aef739f2.html"
+  },
+  {
+   "data": "2026-12-06T19:04:17+00:00",
+   "fonte": "ANSA",
+   "titolo": "Schumer non corre nel 2028 e apre la strada a Ocasio-Cortez",
+   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/06/schumer-non-corre-nel-2028-e-apre-la-strada-a-ocasio-cortez_559bcc93-ef04-473e-8fc8-4343ef00e039.html"
+  },
+  {
+   "data": "2026-12-06T18:52:00+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Serie A, Milan-Parma 1-0: Jashari fa volare Amorim al secondo posto",
+   "url": "https://www.adnkronos.com/sport/diretta-milan-parma-oggi-serie-a-risultato-live_7pGtpH6JurakYaxG7XU88i"
+  },
+  {
+   "data": "2026-12-06T18:37:51+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "L'avvocato Taormina e il 'nemico' Garofano, 'Tanti scontri'",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/06/lavvocato-taormina-e-il-nemico-garofano-tanti-scontri_4b46d75f-9a58-40f5-a8f0-5ed67394b005.html"
+  },
+  {
+   "data": "2026-12-06T18:36:00+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Le scuole elementari britanniche sfidano Powell obbligando le bambine musulmane a indossare l'hijab",
+   "url": "https://www.adnkronos.com/internazionale/esteri/scuole-elementari-britanniche-powell-obbligo-hijab_VzSmoKNIsHaXGsk1lIpIx"
+  },
+  {
+   "data": "2026-12-06T18:31:15+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "Trovato cadavere nella sua officina, ferite da taglio al corpo",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/06/trovato-cadavere-nella-sua-officina-ferite-da-taglio-al-corpo-_76d7739e-b130-4029-8fda-54ef2b3954c5.html"
+  },
+  {
+   "data": "2026-12-06T18:30:05+00:00",
+   "fonte": "ANSA",
+   "titolo": "La Premier League pubblica gli atti contro il Manchester City, Mancini citato 325 volte",
+   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/06/la-premier-pubblica-gli-atti-contro-il-man-city-mancini-citato-325_27b69990-4421-4d38-835e-96da73e6f1c9.html"
+  },
+  {
+   "data": "2026-12-06T18:17:15+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Spalletti 'piange' i suoi alpaca divorati dai lupi: \"Ero loro amico\"",
+   "url": "https://www.adnkronos.com/sport/spalletti-alpaca-divorati-lupi-amico_1v8wRrPBfIatzP4G0FMXIe"
+  },
   {
    "data": "2026-12-06T18:05:27+00:00",
    "fonte": "ANSA CRONACA",
@@ -23,19 +173,13 @@
    "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/06/polemica-a-foggia-sul-presepe-palestinese-parroco-non-e-scelta-politica_92c49e3a-b1be-4673-937a-2d132e9d2240.html"
   },
   {
-   "data": "2026-12-06T17:58:56+00:00",
+   "data": "2026-12-06T17:58:00+00:00",
    "fonte": "ADNKRONOS",
-   "titolo": "Rivincita con la Bosnia, l'Albania e non solo: tutte le avversarie dell'Italia nel girone di qualificazione a Euro2028",
+   "titolo": "Rivincita con la Bosnia, l'Albania e non solo: tutte le avversarie dell'Italia nel girone verso Euro2028",
    "url": "https://www.adnkronos.com/sport/italia-avversarie-qualificazione-euro2028-girone-bosnia-albania_2lJw4CJNYIVc5FcfgjJrOy"
   },
   {
-   "data": "2026-12-06T17:57:15+00:00",
-   "fonte": "ANSA",
-   "titolo": "Qualificazioni Europei: Italia con Bosnia, Albania, Finlandia e Andorra",
-   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/06/qualificazioni-europei-italia-con-bosnia-albania-finlandia-e-andorra_a30789de-dd25-465e-b10c-36edaf3ce4cd.html"
-  },
-  {
-   "data": "2026-12-06T17:57:13+00:00",
+   "data": "2026-12-06T17:57:00+00:00",
    "fonte": "ADNKRONOS",
    "titolo": "Atreju, 'svelata' nuova casella calendario avvento campo largo: Landini ministro del Lavoro",
    "url": "https://www.adnkronos.com/politica/atreju-casella-calendario-avvento-campo-largo-maurizio-landini_2BGjxmlVD8eIq6gdV8tYuh"
@@ -45,150 +189,6 @@
    "fonte": "ANSA",
    "titolo": "'Accoltellata da mio figlio', chiama il 112 prima di morire",
    "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/06/accoltellata-da-mio-figlio-chiama-il-112-prima-di-morire_721316df-564a-4e07-b563-7eea46995a95.html"
-  },
-  {
-   "data": "2026-12-06T17:47:01+00:00",
-   "fonte": "ANSA",
-   "titolo": "La Premier League pubblica gli atti contro il Manchester City, Mancini citato 325 volte",
-   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/06/la-premier-pubblica-gli-atti-contro-il-man-city-mancini-citato-325_27b69990-4421-4d38-835e-96da73e6f1c9.html"
-  },
-  {
-   "data": "2026-12-06T17:46:53+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Prefettura Torino, rafforzati controlli Val di Susa in vista marcia No Tav",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/06/prefettura-torino-rafforzati-controlli-val-di-susa-in-vista-marcia-no-tav_c8ec02b1-3f08-4b4e-bbd8-5eb426133277.html"
-  },
-  {
-   "data": "2026-12-06T17:43:28+00:00",
-   "fonte": "ANSA",
-   "titolo": "L'appello di Leone per l'Ucraina: 'Basta attacchi ai civili'",
-   "url": "https://www.ansa.it/sito/notizie/politica/2026/12/06/lappello-di-leone-per-lucraina-basta-attacchi-ai-civili_4711b46d-4362-4582-80f8-811e2bdc6f80.html"
-  },
-  {
-   "data": "2026-12-06T17:40:44+00:00",
-   "fonte": "ANSA",
-   "titolo": "Le Pen ad Atreju lancia il 'Rinascimento dell'Europa dalla sua culla italiana'",
-   "url": "https://www.ansa.it/sito/notizie/politica/2026/12/06/standing-ovation-per-le-pen-sul-palco-di-atreju-meloni-in-platea_e13ba98a-4678-496d-a465-a6d583ee4432.html"
-  },
-  {
-   "data": "2026-12-06T17:37:11+00:00",
-   "fonte": "ANSA",
-   "titolo": "Il monito di Draghi, 'europei deboli per colpa dell'inazione'",
-   "url": "https://www.ansa.it/sito/notizie/politica/2026/12/06/draghi-la-debolezza-dei-governi-europei-e-figlia-dellinazione_50f8d5bc-e73b-4857-b9ea-3099f7267b12.html"
-  },
-  {
-   "data": "2026-12-06T17:34:32+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Serie A, oggi Milan-Parma: orario, probabili formazioni e dove vederla in tv",
-   "url": "https://www.adnkronos.com/sport/serie-a-oggi-milan-parma-dove-vederla-tv-orario-probabili-formazioni_397cfFUJN0tXV9wCUocqFY"
-  },
-  {
-   "data": "2026-12-06T17:12:15+00:00",
-   "fonte": "ANSA",
-   "titolo": "Bozza condono, silenzio-assenso anche con vincoli paesaggistici",
-   "url": "https://www.ansa.it/sito/notizie/politica/2026/12/06/bozza-condono-silenzio-assenso-anche-con-vincoli-paesaggistici_282e2161-5ae4-4273-ba35-b6e5e7660f19.html"
-  },
-  {
-   "data": "2026-12-06T17:08:25+00:00",
-   "fonte": "ANSA",
-   "titolo": "Mattarella e i diritti dei civili in guerra: 'L'attenzione dell'Italia è altissima'",
-   "url": "https://www.ansa.it/sito/notizie/politica/2026/12/06/mattarella-e-i-diritti-dei-civili-in-guerra-lattenzione-dellitalia-e-altissima_6c438fb4-1b01-4df5-8224-69ec5b9e62da.html"
-  },
-  {
-   "data": "2026-12-06T17:08:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Il padre di Elon Musk lascia l'Umberto I a Roma contro il parere dei medici",
-   "url": "https://www.adnkronos.com/cronaca/elon-musk-padre-umberto-i-esce-ospedale_2NM4sesnOHDAGZ70j8yuhc"
-  },
-  {
-   "data": "2026-12-06T17:03:25+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "A Verissimo il 'confronto' tra Marina La Rosa e Veronica Peparini: chiarimento a metà su Andreas Muller",
-   "url": "https://www.adnkronos.com/spettacoli/marina-la-rosa-veronica-peparini-verissimo-grande-fratello-vip_1IfLtmvR6tDXUJ8WrW6Ikq"
-  },
-  {
-   "data": "2026-12-06T16:59:15+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Artigiano in Fiera, inaugurato a Milano lo stand delle Marche: 39 realtà regionali in mostra",
-   "url": "https://www.adnkronos.com/economia/artigiano-in-fiera-inaugurato-a-milano-lo-stand-delle-marche-39-realta-regionali-in-mostra_44DC7s3fbGyHUSmChuQLbI"
-  },
-  {
-   "data": "2026-12-06T16:29:08+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Cadavere nel Veronese, c'è anche l'ipotesi di un suicidio",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/06/cadavere-nel-veronese-ce-anche-lipotesi-di-un-suicidio_fba413df-ede7-446d-942c-2e2f91d45036.html"
-  },
-  {
-   "data": "2026-12-06T16:26:41+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Foto di studentesse alterate con l'IA nella chat di classe, procura indaga",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/06/foto-di-studentesse-alterate-con-lia-nella-chat-di-classe-procura-indaga_4e99af2e-248d-43e4-96cd-5df72eb0fffa.html"
-  },
-  {
-   "data": "2026-12-06T16:15:34+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Cadavere di un uomo nel veronese, ipotesi vittima di un'aggressione",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/06/cadavere-di-un-uomo-nel-veronese-ipotesi-vittima-di-unaggressione_76d7739e-b130-4029-8fda-54ef2b3954c5.html"
-  },
-  {
-   "data": "2026-12-06T16:14:58+00:00",
-   "fonte": "ANSA",
-   "titolo": "Sinner in stampelle, le foto a Montecarlo dopo l'intervento al ginocchio",
-   "url": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/06/sinner-in-stampelle-le-foto-a-montecarlo-dopo-lintervento-al-ginocchio_1b3828d3-653c-4229-ad57-84c79320b27e.html"
-  },
-  {
-   "data": "2026-12-06T16:06:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Serie A, Juventus-Udinese 1-0 - Diretta",
-   "url": "https://www.adnkronos.com/sport/diretta-juventus-udinese-oggi-serie-a-risultato-live_5FPNRy2BAANQKecfwWRBo"
-  },
-  {
-   "data": "2026-12-06T15:32:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Atreju, Marine Le Pen: \"Costruiremo di nuovo una grande Europa\". L'abbraccio con Meloni: \"Donna dalla volontà formidabile\"",
-   "url": "https://www.adnkronos.com/politica/marine-le-pen-fdi-meloni-oggi-kernesse-atreju-ultime-notizie_2Ds5zZxn4KEJw6OXdOYEdc"
-  },
-  {
-   "data": "2026-12-06T15:30:24+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Maltratta un gabbiano a Venezia e pubblica video, identificato",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/06/maltratta-un-gabbiano-a-venezia-e-pubblica-video-identificato_78580670-b5f3-4fbf-9959-9ae0167eb6ed.html"
-  },
-  {
-   "data": "2026-12-06T15:16:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Caso Manchester City, le accuse della Premier League: il contratto di Mancini spunta 325 volte",
-   "url": "https://www.adnkronos.com/sport/caso-manchester-city-motivazioni-premier-ricorso_1vvamWrCnXeex2aVZpUkD0"
-  },
-  {
-   "data": "2026-12-06T15:06:02+00:00",
-   "fonte": "ANSA",
-   "titolo": "Patti Smith incanta il Feronia, ora è cittadina onoraria di San Severino Marche",
-   "url": "https://www.ansa.it/sito/notizie/cultura/2026/12/06/patti-smith-incanta-il-feronia-ora-e-cittadina-onoraria-di-san-severino-marche_8b9154b9-9e98-4d3b-be70-40346d3a6ca5.html"
-  },
-  {
-   "data": "2026-12-06T15:03:00+00:00",
-   "fonte": "ANSA",
-   "titolo": "Zelensky: 'Gli Usa non mi hanno invitato al G20, è un errore'",
-   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/06/zelensky-gli-usa-non-mi-hanno-invitato-al-g20-e-un-errore_88003b71-8221-48d7-ab3c-16fd228a0aad.html"
-  },
-  {
-   "data": "2026-12-06T14:55:39+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Caos Lazio-Atalanta, rigore e proteste sul gol di Krstovic: era da annullare?",
-   "url": "https://www.adnkronos.com/sport/caos-lazio-atalanta-rigore-proteste-gol-krstovic-da-annullare_6XOK9UXwnO3PRmiiNd148a"
-  },
-  {
-   "data": "2026-12-06T14:47:08+00:00",
-   "fonte": "ANSA",
-   "titolo": "Media: 'Eisenkot annuncerà il nuovo governo oggi pomeriggio. Affida incarichi di governo ai ribelli di Bennett'",
-   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/06/israele-i-6-deputati-ribelli-di-bennett-aderiranno-a-yashar_10122c4d-4d7a-4d6a-87c0-85fa67a8b8e5.html"
-  },
-  {
-   "data": "2026-12-06T14:46:57+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Serie A, oggi Juventus-Udinese: orario, probabili formazioni e dove vederla in tv",
-   "url": "https://www.adnkronos.com/sport/serie-a-oggi-juventus-udinese-orario-dove-vederla-tv-probabili-formazioni_4gP6PxAXcuINKuPJzwspua"
   }
  ]
 }
