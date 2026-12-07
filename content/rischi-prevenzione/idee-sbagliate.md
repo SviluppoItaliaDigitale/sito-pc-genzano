@@ -1,7 +1,7 @@
 ---
 title: "Biblioteca delle idee sbagliate"
-description: "I luoghi comuni su terremoti, alluvioni, incendi, blackout, caldo e allerte, con la spiegazione di perché sono sbagliati, la fonte ufficiale e una domanda per verificare se hai capito."
-dataUltimaRevisione: "2026-10-24"
+description: "I luoghi comuni su terremoti, alluvioni, incendi, blackout, caldo, allerte e previsioni meteo, con la spiegazione di perché sono sbagliati, la fonte ufficiale e una domanda per verificare se hai capito."
+dataUltimaRevisione: "2026-12-07"
 tts: true
 weight: 11
 toc: true
@@ -333,6 +333,53 @@ Lo porti con te, anche se dorme. L'auto al sole non è mai un posto dove aspetta
 <summary><strong>Verifica: tuo figlio si perde a una sagra affollata. Che cosa gli avete insegnato a fare?</strong></summary>
 
 Fermarsi dov'è, chiamare, dire nome e cognome a un adulto in divisa (o a chi lavora lì) e aspettare: voi tornerete a cercarlo dove lo avete visto l'ultima volta.
+
+</details>
+
+## Previsioni meteo
+
+### 22. «Le previsioni a quindici giorni dicono già che tempo farà quel giorno» {#previsioni-quindici-giorni}
+
+{{< pittogramma src="/pittogrammi/arasaac/calendario.png" alt="Pittogramma: un calendario" caption="Più il giorno è lontano, più la previsione è una tendenza e non una certezza" size="medium" >}}
+
+**Perché è sbagliata.** Una previsione a lungo termine non è un appuntamento fissato. Il Centro europeo per le previsioni meteorologiche a medio termine (ECMWF) calcola fino a quindici giorni un insieme di simulazioni che partono da condizioni di poco diverse. Da queste ricava la probabilità che un fenomeno accada. Più le simulazioni divergono, più la previsione è incerta, e di norma la divergenza aumenta man mano che il giorno previsto si allontana. L'icona del sole o della pioggia per fra dieci giorni indica una tendenza: va ricontrollata ogni giorno.
+
+**Fonte:** [ECMWF, previsioni a medio termine](https://www.ecmwf.int/en/forecasts/documentation-and-support/medium-range-forecasts) (in inglese) e il nostro articolo [Previsioni meteo e bollettini di allerta: come funziona il sistema](/comunicazioni/2026-04-20-previsioni-meteo-bollettini-come-funzionano/).
+
+<details class="faq-item">
+<summary><strong>Verifica: fra dodici giorni c'è la gita della scuola e l'app segna sole. Che cosa fai?</strong></summary>
+
+Prendi il sole come un'indicazione, non come una promessa. Ricontrolli la previsione nei giorni prima della gita e, il giorno precedente, guardi anche il bollettino ufficiale della Regione.
+
+</details>
+
+### 23. «Se l'app sul telefono non segna pioggia forte, non c'è allerta» {#app-meteo}
+
+{{< pittogramma src="/pittogrammi/arasaac/informazione.png" alt="Pittogramma: il simbolo delle informazioni" caption="L'allerta si legge nei canali ufficiali, non nell'icona di un'app" size="medium" >}}
+
+**Perché è sbagliata.** Un'app meteo dice che tempo farà. L'allerta di protezione civile dice che cosa può succedere a terra: allagamenti, frane, alberi caduti. La valuta ogni giorno il Centro Funzionale della Regione Lazio, che conosce il territorio zona per zona. Una stessa pioggia può essere innocua in un posto e fare danni in un altro. Per decidere che cosa fare contano il bollettino regionale e i canali istituzionali.
+
+**Fonte:** [Centro Funzionale Regionale del Lazio, bollettini e allertamenti](https://www.regione.lazio.it/protezione-civile/bollettini-allertamenti) e la nostra pagina [Allerte meteo](/allerte-meteo/).
+
+<details class="faq-item">
+<summary><strong>Verifica: l'app segna solo «pioggia moderata», ma per Genzano è uscita un'allerta arancione. Di quale informazione ti fidi?</strong></summary>
+
+Dell'allerta arancione: descrive gli effetti attesi sul territorio. Segui i comportamenti indicati per quel livello nella pagina Allerte meteo e i canali del Comune.
+
+</details>
+
+### 24. «Un temporale si prevede con precisione: si sa dove e a che ora arriva» {#temporali-precisione}
+
+{{< pittogramma src="/pittogrammi/arasaac/temporale.png" alt="Pittogramma: un temporale con pioggia e fulmini" caption="Il temporale può formarsi all'improvviso: si sa che è possibile, non dove esattamente" size="medium" >}}
+
+**Perché è sbagliata.** I temporali nascono su aree piccole e cambiano in fretta. Il Dipartimento della Protezione Civile spiega che non si può stabilire in anticipo dove si formeranno e come evolveranno. Le previsioni dicono che in una zona sono possibili, non quale via colpiranno. Per questo, quando il bollettino li prevede, conviene prepararsi anche se il cielo è ancora sereno.
+
+**Fonte:** [Dipartimento della Protezione Civile, temporali e fulmini](https://www.protezionecivile.gov.it/it/approfondimento/temporali-e-fulmini/) e la nostra pagina [Temporali intensi](/rischi-prevenzione/temporali-intensi/).
+
+<details class="faq-item">
+<summary><strong>Verifica: è prevista un'allerta per temporali, ma al mattino c'è il sole. Rimandi le precauzioni?</strong></summary>
+
+No. Il temporale può formarsi nel giro di poco tempo. Tieni d'occhio il cielo e gli aggiornamenti, evita sottopassi e zone allagabili e sappi dove ripararti.
 
 </details>
 
