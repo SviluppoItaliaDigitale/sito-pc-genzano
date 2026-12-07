@@ -681,6 +681,13 @@ content("Piano familiare di emergenza", [
     "Punti di ritrovo, contatti e kit essenziale.",
 ], N())
 
+# Dal 07/12/2026, voce del menu «Per il Cittadino».
+content("Accademia della prevenzione — corsi brevi con attestato", [
+    "Corsi brevi: la famiglia preparata, i rischi del territorio, il sistema di protezione civile e gli scenari da decidere.",
+    "Ogni lezione rimanda alla pagina del sito che la spiega; la verifica corregge subito e indica che cosa ripassare.",
+    "Superato il corso, si stampa l'attestato; i progressi restano solo sul dispositivo, nessun dato è inviato.",
+], N(), fonti="Pagine del sito · DPC «Io non rischio» · WCAG 2.2 AA")
+
 content("Quanto sei preparato — autovalutazione", [
     "Quiz non giudicante: le domande si adattano alla tua situazione (solo o in famiglia, casa o appartamento, animali).",
     "Alla fine, un profilo di preparazione e un piano d'azione su misura.",

@@ -1,0 +1,7 @@
+{{- /* Testo dell'Accademia della prevenzione con i valori di data/valori.yaml:
+       {valore:chiave} diventa il valore. Una chiave che non esiste ferma la
+       build, come lo shortcode valore. */ -}}
+{{- $t := . -}}
+{{- range $k, $v := site.Data.valori -}}{{- $t = replace $t (printf "{valore:%s}" $k) $v -}}{{- end -}}
+{{- with findRE `\{valore:[a-z0-9_]+\}` $t -}}{{ errorf "accademia: %v non trovato in data/valori.yaml" . }}{{- end -}}
+{{- return $t -}}

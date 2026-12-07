@@ -137,6 +137,12 @@ In questa pagina trovi **tutte le sezioni del sito** organizzate per tema. Se sa
   <p class="ms-card-desc">Crea e stampa il piano di emergenza della tua famiglia: numeri, punti di ritrovo, kit.</p>
   <span class="ms-card-arrow">Crea il piano →</span>
 </a>
+<a class="ms-card" href="/formazione/accademia/">
+  <div class="ms-card-icon"><i class="bi bi-mortarboard-fill"></i></div>
+  <p class="ms-card-title">Accademia della prevenzione</p>
+  <p class="ms-card-desc">Corsi brevi per i cittadini con lezioni, verifica finale e attestato da stampare: famiglia preparata, rischi del territorio, sistema di protezione civile e simulatore di scenari.</p>
+  <span class="ms-card-arrow">Apri →</span>
+</a>
 <a class="ms-card" href="/calcolatore-scorta/">
   <div class="ms-card-icon"><i class="bi bi-calculator-fill"></i></div>
   <p class="ms-card-title">Calcolatore della scorta per 72 ore</p>

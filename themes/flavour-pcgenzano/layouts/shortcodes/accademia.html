@@ -1,0 +1,157 @@
+{{- /*
+  Shortcode accademia — «Accademia della prevenzione»: corsi brevi per i
+  cittadini con lezioni, verifica finale e attestato da stampare.
+  Dati: data/accademia.yaml (lezioni e domande prese dalle pagine del sito
+  indicate in «fonte»).
+  Uso: {{< accademia >}} nella pagina principale (elenco dei corsi e
+  avanzamento), {{< accademia corso="famiglia" >}} nella pagina di un corso.
+  Senza JavaScript la pagina mostra tutte le domande con la risposta e la
+  spiegazione in un riquadro apribile; con JavaScript (static/js/accademia.js)
+  ne pesca alcune a caso, le corregge con la spiegazione, salva l'avanzamento
+  nel browser (chiave pcgenzano-accademia) e prepara l'attestato.
+  Nato il 07/12/2026 (progetti I07 e I03 dell'audit strategico).
+*/ -}}
+{{- $d := site.Data.accademia -}}
+{{- if not $d }}{{ errorf "accademia: data/accademia.yaml non trovato" }}{{ end -}}
+{{- $id := .Get "corso" | default "" -}}
+{{- $vj := readFile "themes/flavour-pcgenzano/static/js/accademia.js" | hash.FNV32a -}}
+{{- $vc := readFile "themes/flavour-pcgenzano/static/css/accademia.css" | hash.FNV32a -}}
+<link rel="stylesheet" href="{{ "css/accademia.css" | relURL }}?v={{ $vc }}">
+{{- $micro := "GRUPPO COMUNALE VOLONTARI DI PROTEZIONE CIVILE DI GENZANO DI ROMA · PROTEZIONECIVILEGENZANO.IT · " -}}
+{{- $riga := strings.Repeat 6 $micro -}}
+{{- if eq $id "" }}
+{{- /* ===== Pagina principale: i corsi e l'avanzamento ===== */ -}}
+<div class="acc acc-hub" id="acc" data-modo="hub">
+  <ul class="acc-corsi">
+  {{- range $i, $c := $d.corsi }}
+    {{- $lez := slice -}}{{- range $c.lezioni }}{{ $lez = $lez | append .id }}{{ end }}
+    <li class="acc-corso" data-corso="{{ $c.id }}" data-lezioni="{{ delimit $lez "," }}">
+      <h2 class="acc-corso-titolo h4"><i class="bi {{ $c.icona }}" aria-hidden="true"></i> <a href="{{ printf "formazione/accademia/%s/" $c.id | relURL }}">{{ $c.titolo }}</a></h2>
+      <p class="acc-corso-breve">{{ $c.breve }}</p>
+      <p class="acc-corso-dati">{{ cond (eq (len $c.lezioni) 1) "1 lezione" (printf "%d lezioni" (len $c.lezioni)) }} · {{ if $c.simulatore }}{{ $c.mostra }} situazioni a partita{{ else }}verifica di {{ $c.mostra }} domande{{ end }} · circa {{ $c.durata }}</p>
+      <p class="acc-stato" data-corso="{{ $c.id }}" hidden></p>
+    </li>
+  {{- end }}
+  </ul>
+  <div class="acc-riepilogo" id="acc-riepilogo" hidden>
+    <h2 class="h4">Il tuo avanzamento</h2>
+    <p id="acc-riepilogo-testo" role="status"></p>
+    <div class="acc-attestato-form" id="acc-attestato-form" hidden>
+      <p>Hai superato tutti i corsi. Scrivi il nome e stampa l'attestato dell'Accademia.</p>
+      <label for="acc-nome">Nome sull'attestato</label>
+      <input type="text" id="acc-nome" class="form-control" autocomplete="name" maxlength="60">
+      <button type="button" class="btn btn-primary acc-btn" id="acc-stampa"><i class="bi bi-printer" aria-hidden="true"></i> Stampa l'attestato</button>
+    </div>
+    <p><button type="button" class="btn btn-outline-primary acc-btn" id="acc-azzera">Azzera l'avanzamento di tutti i corsi</button></p>
+  </div>
+</div>
+<div class="acc-attestato" id="acc-attestato" aria-hidden="true">
+  <div class="acc-att-micro acc-att-micro-t">{{ $riga }}</div><div class="acc-att-micro acc-att-micro-b">{{ $riga }}</div>
+  <div class="acc-att-micro acc-att-micro-l">{{ $riga }}</div><div class="acc-att-micro acc-att-micro-r">{{ $riga }}</div>
+  <img class="acc-att-logo" src="{{ "images/logo-pc-genzano.png" | relURL }}" alt="">
+  <p class="acc-att-ente">Gruppo Comunale Volontari di Protezione Civile<br>Genzano di Roma</p>
+  <p class="acc-att-titolo">Attestato</p>
+  <p>Questo attestato è di</p>
+  <p class="acc-att-nome" id="acc-att-nome"></p>
+  <p>che ha superato tutti i corsi dell'Accademia della prevenzione:<br>{{ range $i, $c := $d.corsi }}{{ if $i }}, {{ end }}«{{ $c.titolo }}»{{ end }}.</p>
+  <p class="acc-att-data" id="acc-att-data"></p>
+  <img class="acc-att-affiliazioni" src="{{ "images/footer-print-affiliazioni.png" | relURL }}" alt="">
+</div>
+{{- else }}
+{{- /* ===== Pagina di un corso ===== */ -}}
+{{- $c := index (where $d.corsi "id" $id) 0 -}}
+{{- if not $c }}{{ errorf "accademia: corso %q non trovato in data/accademia.yaml" $id }}{{ end -}}
+{{- $sim := $c.simulatore | default false -}}
+{{- $lez := slice -}}{{- range $c.lezioni }}{{ $lez = $lez | append .id }}{{ end }}
+<div class="acc acc-pagina-corso" id="acc" data-modo="corso" data-corso="{{ $c.id }}" data-lezioni="{{ delimit $lez "," }}" data-mostra="{{ $c.mostra }}" data-soglia="{{ $c.soglia }}" data-simulatore="{{ $sim }}">
+  <p class="acc-corso-dati">{{ cond (eq (len $c.lezioni) 1) "1 lezione" (printf "%d lezioni" (len $c.lezioni)) }} · {{ if $sim }}{{ $c.mostra }} situazioni a partita{{ else }}verifica di {{ $c.mostra }} domande{{ end }} · circa {{ $c.durata }} · per superarlo serve almeno {{ if hasPrefix (string $c.soglia) "8" }}l'{{ else }}il {{ end }}{{ $c.soglia }}% dei punti.</p>
+  <p class="acc-stato acc-stato-corso" data-corso="{{ $c.id }}" hidden></p>
+  {{- range $i, $l := $c.lezioni }}
+  <section class="acc-lezione" id="lezione-{{ $l.id }}" aria-labelledby="titolo-lezione-{{ $l.id }}">
+    <h2 id="titolo-lezione-{{ $l.id }}">{{ if gt (len $c.lezioni) 1 }}Lezione {{ add $i 1 }}: {{ end }}{{ $l.titolo }}</h2>
+    <p class="acc-obiettivo"><strong>Obiettivo:</strong> {{ $l.obiettivo }}</p>
+    <ul>
+    {{- range $l.punti }}
+      <li>{{ partial "accademia-testo.html" . }}</li>
+    {{- end }}
+    </ul>
+    {{- $url := strings.TrimPrefix "/" $l.fonte.pagina | relURL -}}{{- with $l.fonte.ancora }}{{ $url = printf "%s#%s" $url . }}{{ end }}
+    <p class="acc-fonte">Approfondisci nella pagina <a href="{{ $url }}">{{ $l.fonte.etichetta }}</a>.</p>
+    <p class="acc-segna-riga" hidden><button type="button" class="btn btn-outline-primary acc-btn acc-segna" data-lezione="{{ $l.id }}" aria-pressed="false">Segna come letta</button></p>
+  </section>
+  {{- end }}
+  <section class="acc-verifica" id="verifica" aria-labelledby="titolo-verifica">
+    <h2 id="titolo-verifica">{{ if $sim }}Le situazioni{{ else }}Verifica finale{{ end }}</h2>
+    <p class="acc-istr acc-istr-js" hidden>{{ if $sim }}Ti proponiamo {{ $c.mostra }} situazioni scelte a caso. Per ognuna scegli che cosa faresti e premi «Controlla»: leggerai perché.{{ else }}Ti proponiamo {{ $c.mostra }} domande scelte a caso fra le {{ len $c.domande }} del corso. Per ognuna scegli una risposta e premi «Controlla»: leggerai perché è giusta o sbagliata.{{ end }} Il corso è superato con almeno {{ if hasPrefix (string $c.soglia) "8" }}l'{{ else }}il {{ end }}{{ $c.soglia }}% dei punti.</p>
+    <p class="acc-istr acc-istr-nojs">{{ if $sim }}Ecco tutte le situazioni del simulatore. Scegli che cosa faresti, poi apri «Scelte e spiegazioni» per controllare.{{ else }}Ecco tutte le domande del corso. Scegli una risposta, poi apri «Risposta e spiegazione» per controllare.{{ end }}</p>
+    <div class="acc-ripasso" id="acc-ripasso" role="note" hidden>
+      <h3 class="h5">Ripassiamo i punti chiave</h3>
+      <ul>
+      {{- range $c.ripasso }}
+        <li>{{ partial "accademia-testo.html" . }}</li>
+      {{- end }}
+      </ul>
+    </div>
+    <ol class="acc-domande" id="acc-domande">
+    {{- range $q, $dom := $c.domande }}
+      {{- $fu := strings.TrimPrefix "/" $dom.fonte.pagina | relURL -}}{{- with $dom.fonte.ancora }}{{ $fu = printf "%s#%s" $fu . }}{{ end }}
+      <li class="acc-domanda" data-q="{{ $q }}">
+        <fieldset>
+          <legend>{{ partial "accademia-testo.html" $dom.testo }}</legend>
+          <div class="acc-opzioni">
+          {{- range $o, $op := $dom.opzioni }}
+            {{- $testo := "" -}}{{- $punti := 0 -}}{{- $spiega := "" -}}
+            {{- if reflect.IsMap $op }}{{ $testo = $op.testo }}{{ $punti = $op.punti }}{{ $spiega = $op.spiegazione }}
+            {{- else }}{{ $testo = $op }}{{ $punti = cond (eq $o $dom.giusta) 3 0 }}{{ $spiega = $dom.spiegazione }}{{ end }}
+            <div class="form-check acc-opzione">
+              <input class="form-check-input" type="radio" name="acc-q{{ $q }}" id="acc-q{{ $q }}-o{{ $o }}" value="{{ $o }}" data-punti="{{ $punti }}" data-spiega="{{ partial "accademia-testo.html" $spiega }}">
+              <label class="form-check-label" for="acc-q{{ $q }}-o{{ $o }}">{{ partial "accademia-testo.html" $testo }}</label>
+            </div>
+          {{- end }}
+          </div>
+        </fieldset>
+        <p class="acc-controlla-riga" hidden><button type="button" class="btn btn-primary acc-btn acc-controlla">Controlla</button></p>
+        <div class="acc-esito" aria-live="polite"></div>
+        <details class="acc-soluzione">
+          <summary>{{ if $sim }}Scelte e spiegazioni{{ else }}Risposta e spiegazione{{ end }}</summary>
+          {{- if $sim }}
+          <ul>
+          {{- range $dom.opzioni }}
+            <li><strong>{{ partial "accademia-testo.html" .testo }}</strong> ({{ cond (eq .punti 1) "1 punto" (printf "%d punti" .punti) }}): {{ partial "accademia-testo.html" .spiegazione }}</li>
+          {{- end }}
+          </ul>
+          {{- else }}
+          <p><strong>Risposta giusta:</strong> {{ partial "accademia-testo.html" (index $dom.opzioni $dom.giusta) }}</p>
+          <p>{{ partial "accademia-testo.html" $dom.spiegazione }}</p>
+          {{- end }}
+          <p class="acc-fonte">Per saperne di più: <a class="acc-fonte-link" href="{{ $fu }}">{{ $dom.fonte.etichetta }}</a>.</p>
+        </details>
+      </li>
+    {{- end }}
+    </ol>
+    <div class="acc-risultato" id="acc-risultato" tabindex="-1" role="status"></div>
+    <p class="acc-azioni" id="acc-azioni" hidden><button type="button" class="btn btn-outline-primary acc-btn" id="acc-nuova">{{ if $sim }}Nuova partita{{ else }}Nuova verifica{{ end }}</button></p>
+    <div class="acc-attestato-form" id="acc-attestato-form" hidden>
+      <h3 class="h5">Il tuo attestato</h3>
+      <label for="acc-nome">Nome sull'attestato</label>
+      <input type="text" id="acc-nome" class="form-control" autocomplete="name" maxlength="60">
+      <p class="acc-nota">Il nome serve solo per la stampa: non viene salvato né inviato.</p>
+      <button type="button" class="btn btn-primary acc-btn" id="acc-stampa"><i class="bi bi-printer" aria-hidden="true"></i> Stampa l'attestato</button>
+    </div>
+  </section>
+  <p class="acc-ritorno"><a href="{{ "formazione/accademia/" | relURL }}">Torna all'elenco dei corsi dell'Accademia</a></p>
+</div>
+<div class="acc-attestato" id="acc-attestato" aria-hidden="true">
+  <div class="acc-att-micro acc-att-micro-t">{{ $riga }}</div><div class="acc-att-micro acc-att-micro-b">{{ $riga }}</div>
+  <div class="acc-att-micro acc-att-micro-l">{{ $riga }}</div><div class="acc-att-micro acc-att-micro-r">{{ $riga }}</div>
+  <img class="acc-att-logo" src="{{ "images/logo-pc-genzano.png" | relURL }}" alt="">
+  <p class="acc-att-ente">Gruppo Comunale Volontari di Protezione Civile<br>Genzano di Roma</p>
+  <p class="acc-att-titolo">Attestato</p>
+  <p>Questo attestato è di</p>
+  <p class="acc-att-nome" id="acc-att-nome"></p>
+  <p>che ha superato il corso «{{ $c.titolo }}»<br>dell'Accademia della prevenzione.</p>
+  <p class="acc-att-data" id="acc-att-data"></p>
+  <img class="acc-att-affiliazioni" src="{{ "images/footer-print-affiliazioni.png" | relURL }}" alt="">
+</div>
+{{- end }}
+<script defer src="{{ "js/accademia.js" | relURL }}?v={{ $vj }}"></script>

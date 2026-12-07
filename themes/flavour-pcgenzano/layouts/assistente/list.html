@@ -498,6 +498,7 @@
         { text: 'Cartografia operativa (aree di attesa)', next: 'info_cittadino_cartografia' },
         { text: 'Numeri utili (112 e altri)', next: 'info_cittadino_numeri' },
         { text: 'Piano di emergenza familiare', next: 'info_cittadino_piano' },
+        { text: 'Accademia della prevenzione (corsi brevi con attestato)', next: 'info_cittadino_accademia' },
         { text: 'Dati in tempo reale (meteo, terremoti, incendi, aria)', next: 'info_cittadino_strumenti' },
         { text: 'Poster «In emergenza chiama il 112» in otto lingue', next: 'info_cittadino_poster' },
         { text: 'Salvare le pagine che ti servono (I miei contenuti)', next: 'info_cittadino_miei' },
@@ -516,7 +517,7 @@
     info_cittadino_allerte: {
       kind: 'answer',
       title: 'Allerte meteo e codici colore',
-      body: ['La Regione Lazio emette ogni giorno bollettini di allerta con livelli di colore: verde (nessuna), giallo (attenzione), arancione (elevata), rosso (massima). Lo stato attuale per Genzano è sempre visibile in cima alla homepage.'],
+      body: ['La Regione Lazio emette ogni giorno bollettini di allerta con livelli di colore: verde (nessuna allerta), giallo (criticità ordinaria), arancione (criticità moderata), rosso (criticità elevata). Lo stato attuale per Genzano è sempre visibile in cima alla homepage.'],
       links: [
         { text: 'Cosa significa ogni colore a Genzano', url: '/allerte-meteo/cosa-significa-a-genzano/' },
         { text: 'Spiegazione codici colore', url: '/allerte-meteo/' },
@@ -541,6 +542,15 @@
         { text: 'Apri le mappe meteo professionali', url: '/mappe-meteo-professionali/' },
         { text: 'Cartina meteo Italia', url: '/cartina-meteo-italia/' },
         { text: 'Allerte meteo', url: '/allerte-meteo/' }
+      ]
+    },
+    info_cittadino_accademia: {
+      kind: 'answer',
+      title: 'Accademia della prevenzione',
+      body: ['Corsi brevi per prepararsi con calma, a casa: la famiglia preparata, i rischi del nostro territorio, come funziona la protezione civile e un simulatore di scenari. Ogni corso ha poche lezioni e una verifica finale; se la superi, puoi stampare l\'attestato. L\'avanzamento resta solo nel tuo browser.'],
+      links: [
+        { text: 'Apri l\'Accademia della prevenzione', url: '/formazione/accademia/' },
+        { text: 'Simulatore di scenari', url: '/formazione/accademia/scenari/' }
       ]
     },
     info_cittadino_organizzazioni: {

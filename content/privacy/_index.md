@@ -4,7 +4,7 @@ description: "Informativa sul trattamento dei dati personali e sull'uso dei cook
 layout: "single"
 toc: true
 tts: true
-dataUltimaRevisione: "2026-11-24"
+dataUltimaRevisione: "2026-12-07"
 ---
 
 Questa pagina spiega quali dati possono essere trattati durante la navigazione del sito e come sono gestiti cookie, widget esterni e strumenti interattivi.
@@ -90,11 +90,15 @@ Alcune funzioni ricordano le tue scelte nella memoria locale del browser (*local
 - le pagine che salvi in [«I miei contenuti»](/i-miei-contenuti/);
 - i numeri e le caselle spuntate nel [calcolatore della scorta per 72 ore](/calcolatore-scorta/);
 - l'ultimo dato ricevuto dalle schede del cruscotto, mostrato se la fonte non risponde;
-- il numero del nominativo scritto nelle pagine della [stampa 3D](/stampa-3d/), finché non scegli «Non ricordarlo più».
+- il numero del nominativo scritto nelle pagine della [stampa 3D](/stampa-3d/), finché non scegli «Non ricordarlo più»;
+- i capitoli del [libro che si esplora](/formazione/libro-che-si-esplora/) di cui hai già visto la risposta;
+- le lezioni segnate come lette e i corsi superati nell'[Accademia della prevenzione](/formazione/accademia/), con il punteggio e la data, finché non scegli «Azzera l'avanzamento di tutti i corsi».
 
 Si cancellano cancellando i dati del sito dalle impostazioni del browser; le pagine salvate si possono togliere anche dalla pagina «I miei contenuti».
 
 Nome e cognome che scrivi per personalizzare un oggetto della [stampa 3D](/stampa-3d/) non vengono salvati, nemmeno nel browser: il file con il nome si prepara sul tuo telefono o computer e nome e cognome non vengono inviati a nessuno. Chiudendo la pagina restano solo nel file che hai scaricato.
+
+Il nome che scrivi per l'attestato dell'[Accademia della prevenzione](/formazione/accademia/) non viene salvato, nemmeno nel browser: serve solo alla stampa e chiudendo la pagina sparisce.
 
 ## Statistiche di visita anonime
 
