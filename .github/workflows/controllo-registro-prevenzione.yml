@@ -1,0 +1,81 @@
+name: "🗂️ Registro della prevenzione completo"
+
+# Ogni giorno controlla che ogni allerta chiusa negli ultimi 90 giorni (ritorno a
+# verde in data/allerta.json) abbia la sua voce in data/registro_prevenzione.yaml,
+# come chiede la regola 06 § «Registro della prevenzione». Logica in
+# scripts/check-registro-prevenzione.py; apre, aggiorna o chiude da sola una
+# sola issue. Le chiusure degli ultimi 3 giorni non si segnalano ancora.
+#
+# Nasce il 07/12/2026: il registro si era fermato al 10 settembre con dieci
+# allerte chiuse dopo, e nessun controllo se n'era accorto.
+
+on:
+  schedule:
+    - cron: "41 8 * * *"   # 09:41 italiane (ora solare)
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: controllo-registro-prevenzione
+  cancel-in-progress: false
+
+jobs:
+  controllo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: "📥 Checkout con la storia (senza i file vecchi)"
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          fetch-depth: 0
+          filter: blob:none
+
+      - name: "🗂️ Confronta le allerte chiuse con il registro"
+        id: controllo
+        shell: bash
+        run: |
+          set +e
+          python3 scripts/check-registro-prevenzione.py --giorni 90 > /tmp/registro.txt
+          n=$?
+          cat /tmp/registro.txt
+          echo "esito=$n" >> "$GITHUB_OUTPUT"
+
+      - name: "🚨 Apri, aggiorna o chiudi l'issue"
+        uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9
+        with:
+          script: |
+            const fs = require('fs');
+            const report = fs.readFileSync('/tmp/registro.txt', 'utf-8');
+            const esito = parseInt('${{ steps.controllo.outputs.esito }}', 10) || 0;
+            const title = '[Automatico] Registro della prevenzione: allerte chiuse senza voce';
+            const existing = await github.rest.issues.listForRepo({
+              owner: context.repo.owner, repo: context.repo.repo,
+              state: 'open', labels: 'automazione', per_page: 100
+            });
+            const issue = existing.data.find(i => i.title === title);
+            const body = [
+              esito === 100
+                ? 'Il controllo non è riuscito a leggere la storia di `data/allerta.json`: il registro non è stato verificato.'
+                : 'Queste allerte sono tornate a verde da più di 3 giorni ma non hanno ancora la loro voce nel [registro della prevenzione](https://www.protezionecivilegenzano.it/registro-prevenzione/).',
+              '',
+              '**Come si corregge**: per ogni allerta si aggiunge in cima a `data/registro_prevenzione.yaml` una voce con tipo, zona, bollettino di origine, azioni documentabili ed esito onesto (danni e interventi se ci sono stati, con il link all\'articolo), e nei commenti YAML i commit di apertura e chiusura indicati qui sotto (regola 06 § «Registro della prevenzione»).',
+              '',
+              '```', report.trim(), '```',
+              '',
+              '---', '*Issue generata dal workflow `controllo-registro-prevenzione.yml`; si chiude da sola quando il registro è completo.*'
+            ].join('\n');
+            if (esito > 0) {
+              const labels = esito === 100 ? ['automazione', 'fonte-rotta'] : ['automazione'];
+              if (issue) {
+                await github.rest.issues.update({ owner: context.repo.owner, repo: context.repo.repo, issue_number: issue.number, body });
+              } else {
+                await github.rest.issues.create({ owner: context.repo.owner, repo: context.repo.repo, title, body, labels });
+              }
+              if (esito === 100) core.setFailed('Storia di data/allerta.json non leggibile.');
+            } else if (issue) {
+              await github.rest.issues.createComment({ owner: context.repo.owner, repo: context.repo.repo, issue_number: issue.number, body: 'Ogni allerta chiusa ha la sua voce nel registro: chiudo automaticamente.' });
+              await github.rest.issues.update({ owner: context.repo.owner, repo: context.repo.repo, issue_number: issue.number, state: 'closed', state_reason: 'completed' });
+            }

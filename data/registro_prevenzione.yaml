@@ -11,6 +11,10 @@
 #   esito          esito onesto: "non risultano danni documentati sui nostri
 #                  canali", MAI "nessun danno in assoluto". Se ci sono stati
 #                  danni o interventi, si scrivono quelli.
+#   livello_massimo livello più alto raggiunto (gialla, arancione, rossa)
+#   interventi_durante numero di interventi del Gruppo nella validità dell'allerta,
+#                  lo stesso che l'esito scrive in lettere (0 se nessuno): lo
+#                  somma il bilancio in cima alla pagina (shortcode bilancio-prevenzione)
 #   fonte_esito    come sappiamo l'esito (storico allertamento + archivio articoli)
 #   articolo       (opzionale) path interno di un articolo collegato
 #   articolo_titolo (opzionale) titolo del link all'articolo
@@ -19,9 +23,171 @@
 # repository (data/allerta.json) che documentano apertura e chiusura dell'allerta.
 
 voci:
+  # Apertura: commit 5ad1bc4ee (verde→gialla, 25/11 00:04)
+  # Chiusura: commit 9af6c479e (gialla→verde, 26/11 14:59)
+  - data_evento: "2026-11-25"
+    livello_massimo: "gialla"
+    interventi_durante: 5
+    tipo: "Allerta gialla — criticità idraulica"
+    zona: "Zona F — Bacini Costieri Sud (Genzano)"
+    fonte_allerta: "Bollettini di criticità del Centro Funzionale Regionale del Lazio del 24 novembre (validità 25 novembre) e del 25 novembre 2026 (validità 26 novembre), rientro a verde nel primo pomeriggio del 26 novembre."
+    azioni:
+      - "Pubblicazione automatica della pre-allerta dal giorno precedente e dell'allerta sui canali del sito: barra in homepage, pagina Allerte meteo, pagina di emergenza essenziale e feed CAP."
+      - "Monitoraggio automatico dei bollettini DPC/Regione Lazio fino al rientro a verde, registrato nel primo pomeriggio del 26 novembre."
+    esito: "Durante la validità dell'allerta il Gruppo ha registrato cinque interventi. Il 25 novembre: una strada allagata in via Fulvio Mandrella per un tombino ostruito, un ramo spezzato in via Appia Antica che impediva il passaggio delle auto e cinque alberi pericolanti in via Landi. Il 26 novembre: un grosso albero caduto in un parco comunale e la messa in sicurezza del verde pericolante del plesso scolastico di via Tevere. Non risultano feriti documentati sui canali del Gruppo."
+    fonte_esito: "Registro interventi del Gruppo (dati aggregati negli open data del sito) e storico pubblico del sistema di allertamento."
+    articolo: "/comunicazioni/2026-11-25-autoarticolato-via-della-selva-allagamento-alberi-interventi/"
+    articolo_titolo: "Un autoarticolato incastrato, un tombino ostruito e cinque alberi pericolanti: gli interventi del 23 e del 25 novembre"
+
+  # Apertura: commit 2eb320043 (verde→gialla, 15/11 00:02)
+  # Chiusura: commit 9b6e16a9e (gialla→verde, 16/11 11:42)
+  - data_evento: "2026-11-15"
+    livello_massimo: "gialla"
+    interventi_durante: 0
+    tipo: "Allerta gialla — criticità idraulica"
+    zona: "Zona F — Bacini Costieri Sud (Genzano)"
+    fonte_allerta: "Bollettini di criticità del Centro Funzionale Regionale del Lazio del 14 novembre (validità 15 novembre) e del 15 novembre 2026 (validità 16 novembre), rientro a verde nella tarda mattinata del 16 novembre."
+    azioni:
+      - "Pubblicazione automatica della pre-allerta dal giorno precedente e dell'allerta sui canali del sito: barra in homepage, pagina Allerte meteo, pagina di emergenza essenziale e feed CAP."
+      - "Monitoraggio automatico dei bollettini DPC/Regione Lazio fino al rientro a verde, registrato nella tarda mattinata del 16 novembre."
+    esito: "Al termine della validità non risultano danni né interventi di soccorso documentati sui canali del Gruppo. Nel pomeriggio del 16 novembre, ad allerta già rientrata e con l'avviso regionale per vento forte in vigore, i volontari sono intervenuti per un grosso ramo spezzato in via Achille Grandi."
+    fonte_esito: "Registro interventi del Gruppo (dati aggregati negli open data del sito) e storico pubblico del sistema di allertamento."
+    articolo: "/comunicazioni/2026-11-19-ramo-via-achille-grandi-supporto-vigili-fuoco-interventi/"
+    articolo_titolo: "Un ramo spezzato in via Achille Grandi e un supporto ai Vigili del fuoco: gli interventi del 16 e del 18 novembre"
+
+  # Apertura: commit e7ad04cd7 (verde→gialla, 12/11 00:02)
+  # Arancione: commit f4859bf3e (gialla→arancione, 13/11 00:02); bb0e6b85e (arancione→gialla, 13/11 11:46)
+  # Chiusura: commit b9abb7de3 (gialla→verde, 14/11 00:02)
+  - data_evento: "2026-11-12"
+    livello_massimo: "arancione"
+    interventi_durante: 6
+    tipo: "Allerta gialla il 12 novembre, arancione il 13 novembre — criticità idrogeologica e idraulica; avviso per vento forte"
+    zona: "Zona F — Bacini Costieri Sud (Genzano)"
+    fonte_allerta: "Bollettini di criticità del Centro Funzionale Regionale del Lazio dell'11 novembre (gialla per il 12), del 12 novembre (arancione per il 13) e del 13 novembre 2026 (gialla per il 13, dalla tarda mattinata); avviso regionale per venti da forti a burrasca dal 12 al 13 novembre."
+    azioni:
+      - "Pubblicazione automatica della pre-allerta, dell'allerta gialla e dell'allerta arancione sui canali del sito: barra in homepage, pagina Allerte meteo, pagina di emergenza essenziale e feed CAP, insieme all'avviso per vento forte."
+      - "Monitoraggio automatico dei bollettini DPC/Regione Lazio fino al rientro a verde, registrato alla mezzanotte tra il 13 e il 14 novembre."
+    esito: "Durante la validità dell'allerta il Gruppo ha registrato sei interventi. Il 12 novembre, nel tardo pomeriggio, rami caduti o da tagliare in via Lenin, via Napoli e via Pedica. Il 13 novembre un ramo che interrompeva la circolazione in via Montecagnoletto II, un ramo pericolante in via Lenin e un cornicione pericolante in corso Gramsci. Non risultano feriti documentati sui canali del Gruppo."
+    fonte_esito: "Registro interventi del Gruppo (dati aggregati negli open data del sito) e storico pubblico del sistema di allertamento."
+    articolo: "/comunicazioni/2026-11-13-rami-montecagnoletto-lenin-cornicione-corso-gramsci-interventi/"
+    articolo_titolo: "Due rami e un cornicione pericolante in corso Gramsci: gli interventi del 13 novembre"
+
+  # Apertura: commit e465ebb9a (verde→gialla, 10/11 00:01)
+  # Chiusura: commit afec334c7 (gialla→verde, 10/11 13:02)
+  - data_evento: "2026-11-10"
+    livello_massimo: "gialla"
+    interventi_durante: 0
+    tipo: "Allerta gialla — criticità idrogeologica"
+    zona: "Zona F — Bacini Costieri Sud (Genzano)"
+    fonte_allerta: "Bollettino di criticità del Centro Funzionale Regionale del Lazio del 9 novembre 2026, validità 10 novembre; rientro a verde registrato verso le 13 del 10 novembre."
+    azioni:
+      - "Pubblicazione automatica della pre-allerta dal giorno precedente e dell'allerta sui canali del sito: barra in homepage, pagina Allerte meteo, pagina di emergenza essenziale e feed CAP."
+      - "Monitoraggio automatico dei bollettini DPC/Regione Lazio fino al rientro a verde."
+    esito: "Durante la validità dell'allerta non risultano danni né interventi di soccorso documentati sui canali del Gruppo. Nel pomeriggio, ad allerta già rientrata, i volontari hanno abbattuto un albero pericolante all'asilo nido di via Tevere e tagliato alcuni rami sul marciapiede in viale Fratelli Rosselli."
+    fonte_esito: "Registro interventi del Gruppo (dati aggregati negli open data del sito) e storico pubblico del sistema di allertamento."
+    articolo: "/comunicazioni/2026-11-10-albero-asilo-via-tevere-rami-interventi/"
+    articolo_titolo: "Un albero pericolante all'asilo nido di via Tevere e due rami sulle strade: gli interventi del 6 e del 10 novembre"
+
+  # Apertura: commit b96811fd4 (verde→gialla, 06/11 00:02)
+  # Chiusura: commit 0d47d9ce9 (gialla→verde, 06/11 12:01)
+  - data_evento: "2026-11-06"
+    livello_massimo: "gialla"
+    interventi_durante: 0
+    tipo: "Allerta gialla — criticità idrogeologica"
+    zona: "Zona F — Bacini Costieri Sud (Genzano)"
+    fonte_allerta: "Bollettino di criticità del Centro Funzionale Regionale del Lazio del 5 novembre 2026, validità 6 novembre; rientro a verde registrato verso mezzogiorno del 6 novembre."
+    azioni:
+      - "Pubblicazione automatica della pre-allerta dal giorno precedente e dell'allerta sui canali del sito: barra in homepage, pagina Allerte meteo, pagina di emergenza essenziale e feed CAP."
+      - "Monitoraggio automatico dei bollettini DPC/Regione Lazio fino al rientro a verde."
+    esito: "Durante la validità dell'allerta non risultano danni né interventi di soccorso documentati sui canali del Gruppo. Nel pomeriggio, ad allerta già rientrata, i volontari sono intervenuti per un ramo che pendeva sopra la carreggiata in via Stati Uniti d'America."
+    fonte_esito: "Registro interventi del Gruppo (dati aggregati negli open data del sito) e storico pubblico del sistema di allertamento."
+    articolo: "/comunicazioni/2026-11-10-albero-asilo-via-tevere-rami-interventi/"
+    articolo_titolo: "Un albero pericolante all'asilo nido di via Tevere e due rami sulle strade: gli interventi del 6 e del 10 novembre"
+
+  # Apertura: commit ef317b89e (verde→gialla, 01/11 00:02)
+  # Chiusura: commit 66d010709 (gialla→verde, 02/11 00:02)
+  - data_evento: "2026-11-01"
+    livello_massimo: "gialla"
+    interventi_durante: 1
+    tipo: "Allerta gialla — temporali; avviso per vento forte"
+    zona: "Zona F — Bacini Costieri Sud (Genzano)"
+    fonte_allerta: "Bollettini di criticità del Centro Funzionale Regionale del Lazio del 31 ottobre e del 1° novembre 2026, validità 1° novembre; avviso regionale per vento forte dal 1° novembre a mezzogiorno del 2 novembre."
+    azioni:
+      - "Pubblicazione automatica della pre-allerta dal giorno precedente, dell'allerta e dell'avviso per vento forte sui canali del sito: barra in homepage, pagina Allerte meteo, pagina di emergenza essenziale e feed CAP."
+      - "Monitoraggio automatico dei bollettini DPC/Regione Lazio fino al rientro a verde, registrato alla mezzanotte tra il 1° e il 2 novembre."
+    esito: "Durante la validità dell'allerta il Gruppo ha registrato un intervento: la sera del 1° novembre un grande albero è caduto in viale Fratelli Rosselli, ha bloccato la strada e ha danneggiato due auto in sosta. I volontari lo hanno rimosso insieme ai Vigili del Fuoco. Non risultano feriti documentati sui canali del Gruppo."
+    fonte_esito: "Registro interventi del Gruppo (dati aggregati negli open data del sito) e storico pubblico del sistema di allertamento."
+    articolo: "/comunicazioni/2026-11-01-albero-caduto-viale-fratelli-rosselli-auto/"
+    articolo_titolo: "Albero caduto in viale Fratelli Rosselli: colpite due auto in sosta"
+
+  # Apertura: commit ec2ae1e04 (verde→gialla, 24/10 00:02)
+  # Chiusura: commit ec64a7944 (gialla→verde, 24/10 17:41)
+  - data_evento: "2026-10-24"
+    livello_massimo: "gialla"
+    interventi_durante: 0
+    tipo: "Allerta gialla — temporali"
+    zona: "Zona F — Bacini Costieri Sud (Genzano)"
+    fonte_allerta: "Bollettino di criticità del Centro Funzionale Regionale del Lazio del 23 ottobre 2026, validità 24 ottobre; rientro a verde registrato nel tardo pomeriggio del 24 ottobre."
+    azioni:
+      - "Pubblicazione automatica della pre-allerta dal giorno precedente e dell'allerta sui canali del sito: barra in homepage, pagina Allerte meteo, pagina di emergenza essenziale e feed CAP."
+      - "Monitoraggio automatico dei bollettini DPC/Regione Lazio fino al rientro a verde."
+    esito: "Al termine della validità non risultano danni né interventi di soccorso legati al maltempo documentati sui canali del Gruppo."
+    fonte_esito: "Registro interventi del Gruppo (dati aggregati negli open data del sito) e storico pubblico del sistema di allertamento."
+
+  # Apertura: commit e01dab6ed (verde→gialla, 20/10 00:02)
+  # Arancione: commit 3b0ac576c (gialla→arancione, 21/10 00:02); a262bd5a3 (arancione→gialla, 21/10 12:11)
+  # Chiusura: commit 827a91fff (gialla→verde, 22/10 00:01)
+  - data_evento: "2026-10-20"
+    livello_massimo: "arancione"
+    interventi_durante: 3
+    tipo: "Allerta gialla il 20 ottobre, arancione il 21 ottobre — criticità idrogeologica, idraulica e per temporali"
+    zona: "Zona F — Bacini Costieri Sud (Genzano)"
+    fonte_allerta: "Bollettini di criticità del Centro Funzionale Regionale del Lazio del 19 ottobre (gialla per il 20), del 20 ottobre (arancione per il 21) e del 21 ottobre 2026 (gialla per il 21, dalla tarda mattinata)."
+    azioni:
+      - "Pubblicazione automatica della pre-allerta, dell'allerta gialla e dell'allerta arancione sui canali del sito: barra in homepage, pagina Allerte meteo, pagina di emergenza essenziale e feed CAP."
+      - "Monitoraggio automatico dei bollettini DPC/Regione Lazio fino al rientro a verde, registrato alla mezzanotte tra il 21 e il 22 ottobre."
+    esito: "Durante la validità dell'allerta il Gruppo ha registrato tre interventi, tutti il 21 ottobre: un albero caduto su un'auto in via Falcone, con i Vigili del Fuoco, rami che ostruivano un percorso pedonale in via Don Nazario Galieti e un grosso ramo spezzato dal vento in via Monte Giove. Non risultano feriti documentati sui canali del Gruppo."
+    fonte_esito: "Registro interventi del Gruppo (dati aggregati negli open data del sito) e storico pubblico del sistema di allertamento."
+    articolo: "/comunicazioni/2026-10-21-maltempo-rami-genzano-volontari-alluvione-latina/"
+    articolo_titolo: "Maltempo, 21 e 22 ottobre: interventi a Genzano e supporto a Latina"
+
+  # Apertura: commit 4349832b4 (verde→gialla, 06/10 00:02)
+  # Arancione: commit 6184398dd (8/10 pomeriggio, PR #1273); 00734303d (arancione→gialla, 9/10 12:41)
+  # Chiusura: commit 4c96e4439 (gialla→verde, 11/10 00:02)
+  - data_evento: "2026-10-06"
+    livello_massimo: "arancione"
+    interventi_durante: 27
+    tipo: "Allerta gialla dal 6 all'8 ottobre, arancione dall'8 al 9 ottobre, gialla fino al 10 ottobre — criticità idrogeologica, idraulica e per temporali"
+    zona: "Zona F — Bacini Costieri Sud (Genzano)"
+    fonte_allerta: "Bollettini di criticità del Centro Funzionale Regionale del Lazio dal 5 al 9 ottobre 2026: gialla per temporali il 6 e il 7, gialla l'8 portata ad arancione dal bollettino di mezzogiorno dell'8, arancione per il 9 abbassata a gialla dal bollettino del 9, gialla per rischio idraulico il 10."
+    azioni:
+      - "Pubblicazione automatica della pre-allerta, dell'allerta gialla e dell'allerta arancione sui canali del sito: barra in homepage, pagina Allerte meteo, pagina di emergenza essenziale e feed CAP."
+      - "Monitoraggio automatico dei bollettini DPC/Regione Lazio fino al rientro a verde, registrato alla mezzanotte tra il 10 e l'11 ottobre."
+    esito: "Durante la validità dell'allerta il Gruppo ha registrato ventisette interventi per il maltempo. Tra la tarda sera del 7 e la sera dell'8 ottobre ventidue interventi: rami sulle strade, un albero colpito da un fulmine in via di Soriano, quattro tratti di strada allagata, un sottopasso e due chiusini divelti. Il 9 ottobre altri cinque, quasi tutti per alberi e rami, fra cui un pino alla scuola Marchesi. Non risultano feriti documentati sui canali del Gruppo."
+    fonte_esito: "Registro interventi del Gruppo (dati aggregati negli open data del sito) e storico pubblico del sistema di allertamento."
+    articolo: "/comunicazioni/2026-10-08-maltempo-genzano-interventi-protezione-civile/"
+    articolo_titolo: "Maltempo a Genzano: ventidue interventi del Gruppo tra la notte del 7 e la sera dell'8 ottobre"
+
+  # Apertura: commit 91d0ef291 (verde→gialla, 18/09 00:02)
+  # Chiusura: commit ff3312a1a (gialla→verde, 19/09 00:02); due riletture dello stesso
+  # bollettino scaduto nella notte (9a87e3aba/61ea9d21f, e04bcdd03/f4e5a6b26) non sono allerte nuove.
+  - data_evento: "2026-09-18"
+    livello_massimo: "gialla"
+    interventi_durante: 0
+    tipo: "Allerta gialla — temporali"
+    zona: "Zona F — Bacini Costieri Sud (Genzano)"
+    fonte_allerta: "Bollettini di criticità del Centro Funzionale Regionale del Lazio del 17 e del 18 settembre 2026, validità 18 settembre."
+    azioni:
+      - "Pubblicazione automatica della pre-allerta dal giorno precedente e dell'allerta sui canali del sito: barra in homepage, pagina Allerte meteo, pagina di emergenza essenziale e feed CAP."
+      - "Monitoraggio automatico dei bollettini DPC/Regione Lazio fino al rientro a verde, registrato alla mezzanotte tra il 18 e il 19 settembre."
+    esito: "Al termine della validità non risultano danni né interventi di soccorso legati al maltempo documentati sui canali del Gruppo. Dal pomeriggio i volontari erano in servizio per la Festa del Pane."
+    fonte_esito: "Registro interventi del Gruppo (dati aggregati negli open data del sito) e storico pubblico del sistema di allertamento."
+
   # Apertura: commit 65d98507d (pre-allerta domani verde→gialla, 09/09 18:16) + b2a80b103 (verde→gialla, 10/09 00:02)
   # Chiusura: commit 3439079b4 (gialla→verde, 11/09 00:02)
   - data_evento: "2026-09-10"
+    livello_massimo: "gialla"
+    interventi_durante: 8
     tipo: "Allerta gialla — criticità idrogeologica e idrogeologica per temporali"
     zona: "Zona F — Bacini Costieri Sud (Genzano); allerta estesa a tutte le zone del Lazio"
     fonte_allerta: "Allertamento del Sistema di Protezione Civile Regionale del 9 settembre 2026 (Centro Funzionale Regionale, su avviso DPC n. 26061 del 9 settembre), validità dal primo mattino del 10 settembre per le successive 18-24 ore."
@@ -37,6 +203,8 @@ voci:
   # Apertura: commit f6ba326ba (verde→gialla, 10/08 13:17)
   # Chiusura: commit 86cb21676 (gialla→verde, 10/08 22:01)
   - data_evento: "2026-08-10"
+    livello_massimo: "gialla"
+    interventi_durante: 0
     tipo: "Allerta gialla — temporali"
     zona: "Zona F — Bacini Costieri Sud (Genzano)"
     fonte_allerta: "Bollettino di criticità DPC/Regione Lazio del 10 agosto 2026, validità 10 agosto 14:23–23:59."
@@ -49,6 +217,8 @@ voci:
   # Apertura: commit a6c739bed (pre-allerta, 21/07 14:03) + ee87677c6 (verde→gialla, 21/07 22:02)
   # Chiusura: commit abe7a248b (gialla→verde, 22/07 14:06)
   - data_evento: "2026-07-22"
+    livello_massimo: "gialla"
+    interventi_durante: 0
     tipo: "Allerta gialla — temporali"
     zona: "Zona F — Bacini Costieri Sud (Genzano)"
     fonte_allerta: "Bollettino di criticità DPC/Regione Lazio del 21 luglio 2026, validità 22 luglio 00:00–23:59."
@@ -62,6 +232,8 @@ voci:
   # Chiusura: commit 70d586dbf (gialla→verde, 08/07 02:06). Lo storico registra
   # alcune oscillazioni tecniche del livello al cambio di giornata fra il 7 e l'8 luglio.
   - data_evento: "2026-07-07"
+    livello_massimo: "gialla"
+    interventi_durante: 0
     tipo: "Allerta gialla — temporali"
     zona: "Zona F — Bacini Costieri Sud (Genzano)"
     fonte_allerta: "Bollettino di criticità DPC/Regione Lazio del 6 luglio 2026, validità 7 luglio 00:00–23:59."
@@ -74,6 +246,8 @@ voci:
   # Apertura: commit 448a1ea9c (pre-allerta, 01/07 14:46) + 579baf94f (verde→gialla, 01/07 22:01)
   # Chiusura: commit fc97e5929 (gialla→verde, 02/07 22:01)
   - data_evento: "2026-07-02"
+    livello_massimo: "gialla"
+    interventi_durante: 0
     tipo: "Allerta gialla — temporali"
     zona: "Zona F — Bacini Costieri Sud (Genzano)"
     fonte_allerta: "Bollettino di criticità DPC/Regione Lazio del 1° luglio 2026, validità 2 luglio 00:00–23:59."
@@ -88,6 +262,8 @@ voci:
   # Apertura: commit 9907721c3 (verde→gialla, 24/06 14:41)
   # Chiusura: commit c84a89db4 (gialla→verde, 24/06 22:02)
   - data_evento: "2026-06-24"
+    livello_massimo: "gialla"
+    interventi_durante: 0
     tipo: "Allerta gialla — temporali"
     zona: "Zona F — Bacini Costieri Sud (Genzano)"
     fonte_allerta: "Bollettino di criticità DPC/Regione Lazio del 24 giugno 2026, validità 24 giugno 14:32–23:59."
@@ -100,6 +276,8 @@ voci:
   # Apertura: commit 27802a94c (verde→gialla, 28/05 16:07); previsione gialla anche per il 29/05
   # Chiusura: commit f112e3f72 (gialla→verde, 29/05 22:01)
   - data_evento: "2026-05-28"
+    livello_massimo: "gialla"
+    interventi_durante: 0
     tipo: "Allerta gialla — temporali"
     zona: "Zona F — Bacini Costieri Sud (Genzano)"
     fonte_allerta: "Bollettino di criticità DPC/Regione Lazio del 28 maggio 2026, validità 28 maggio 14:21–23:59, con previsione gialla estesa al 29 maggio."
@@ -112,6 +290,8 @@ voci:
   # Apertura: commit c038257c7 (verde→gialla, 14/05 22:01)
   # Chiusura: commit 254ff0da9 (gialla→verde, 16/05 13:40)
   - data_evento: "2026-05-15"
+    livello_massimo: "gialla"
+    interventi_durante: 0
     tipo: "Allerta gialla — temporali"
     zona: "Zona F — Bacini Costieri Sud (Genzano)"
     fonte_allerta: "Bollettino di criticità DPC/Regione Lazio del 14 maggio 2026, validità 15 maggio 00:00–23:59."
