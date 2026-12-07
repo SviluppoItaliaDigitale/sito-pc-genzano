@@ -23,7 +23,7 @@
     <i class="bi bi-geo-fill me-2" aria-hidden="true"></i>Mappa operativa del territorio
   </h2>
 
-  <p class="mb-2">Layer a complemento del Piano di Emergenza: idranti antincendio e DAE (defibrillatori) accessibili al pubblico. Strumenti operativi per i volontari e per la cittadinanza.</p>
+  <p class="mb-2">Punti a complemento del Piano di Emergenza: {{ if gt (len $idranti) 0 }}idranti antincendio{{ end }}{{ if and (gt (len $idranti) 0) (gt (len $dae) 0) }} e {{ end }}{{ if gt (len $dae) 0 }}DAE (defibrillatori) accessibili al pubblico{{ end }}. Servono ai volontari e ai soccorritori: in emergenza chiama sempre il <a href="tel:112">112</a>.</p>
 
   {{ if not (.Page.Store.Get "leafletCss") }}{{ .Page.Store.Set "leafletCss" true }}<link rel="stylesheet" href="{{ $leafletCSS }}" crossorigin="">{{ end }}
   <style>
@@ -46,13 +46,13 @@
       <span class="pallino" style="background:#dc3545" aria-hidden="true"></span>
       Idranti ({{ len $idranti }})
     </button>
-    <button type="button" class="mappa-territorio-filter" data-tipo="DAE" aria-pressed="true">
+    {{ if gt (len $dae) 0 }}<button type="button" class="mappa-territorio-filter" data-tipo="DAE" aria-pressed="true">
       <span class="pallino" style="background:#15803d" aria-hidden="true"></span>
       DAE ({{ len $dae }})
-    </button>
+    </button>{{ end }}
   </div>
 
-  <div id="mappa-territorio" role="application" aria-label="Mappa operativa del territorio: idranti antincendio e DAE."></div>
+  <div id="mappa-territorio" role="application" aria-label="Mappa operativa del territorio. Gli stessi punti sono elencati sotto la mappa."></div>
 
   <noscript>
     <div class="alert alert-warning mt-3" role="note">
@@ -60,7 +60,16 @@
     </div>
   </noscript>
 
-  <p class="small text-muted mt-2 mb-0">Mappa: <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">© OpenStreetMap contributors</a> — libreria <a href="https://leafletjs.com/" target="_blank" rel="noopener noreferrer">Leaflet</a> 1.9.4 self-hosted. Ogni punto è pubblicato solo dopo la verifica con l'ente responsabile: ASL Roma 6 e 118 per i DAE (L. 116/2021), Vigili del Fuoco e gestore della rete idrica per gli idranti.</p>
+  <p class="small text-muted mt-2 mb-0">Mappa: <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">© OpenStreetMap contributors</a> — libreria <a href="https://leafletjs.com/" target="_blank" rel="noopener noreferrer">Leaflet</a> 1.9.4 self-hosted. Gli idranti vengono dal <a href="{{ "piano-emergenza/" | relURL }}">Piano di Protezione Civile Comunale</a> e non sono ancora stati verificati sul posto con i Vigili del Fuoco. I DAE si pubblicano solo con i dati dell'anagrafe di ARES 118 (L. 116/2021).</p>
+
+  <details class="mt-3">
+    <summary>Elenco dei punti della mappa</summary>
+    <ul class="mt-2">
+      {{ range $idranti }}<li>Idrante {{ .codice }}{{ with .tipo }} ({{ . }}){{ end }}: {{ .indirizzo }}{{ with .fonte }}. Fonte: {{ . }}{{ end }}{{ if not .verified }}, non ancora verificato sul posto{{ end }}.</li>
+      {{ end }}{{ range $dae }}<li>DAE: {{ .ubicazione }}{{ with .orario }}, {{ . }}{{ end }}.</li>
+      {{ end }}
+    </ul>
+  </details>
 
   {{ if not (.Page.Store.Get "leafletJs") }}{{ .Page.Store.Set "leafletJs" true }}<script src="{{ $leafletJS }}" crossorigin=""></script>{{ end }}
   <script id="dati-territorio" type="application/json">{{ dict "idranti" $idranti "dae" $dae | jsonify | safeJS }}</script>
@@ -101,10 +110,11 @@
       var coordsParam = encodeURIComponent(p.lat + ',' + p.lon);
       return ''
         + '<div class="mappa-territorio-popup">'
-        + '<span class="badge-tipo" style="background:#dc3545">' + (p.id || 'IDR') + ' · Idrante</span>'
+        + '<span class="badge-tipo" style="background:#dc3545">Idrante ' + (p.codice || p.id || '') + '</span>'
         + '<h3>' + (p.indirizzo || 'Idrante') + '</h3>'
         + (p.tipo ? '<p class="mb-1"><strong>Tipo:</strong> ' + p.tipo + (p.diametro_mm ? ' · DN ' + p.diametro_mm + ' mm' : '') + '</p>' : '')
         + (p.riferimento ? '<p class="mb-1 small">' + p.riferimento + '</p>' : '')
+        + (p.fonte ? '<p class="mb-1 small"><strong>Fonte:</strong> ' + p.fonte + (p.verified ? '' : '. Non ancora verificato sul posto.') + '</p>' : '')
         + '<div class="mt-2"><a href="https://www.openstreetmap.org/?mlat=' + p.lat + '&mlon=' + p.lon + '#map=18/' + p.lat + '/' + p.lon + '" target="_blank" rel="noopener noreferrer">Apri su OpenStreetMap</a></div>'
         + '</div>';
     }
@@ -126,7 +136,7 @@
 
     (dati.idranti || []).forEach(function(p){
       if (typeof p.lat !== 'number' || typeof p.lon !== 'number') return;
-      var marker = L.marker([p.lat, p.lon], { icon: creaIcona('IDR', p.id), title: 'Idrante ' + (p.id || ''), keyboard:true });
+      var marker = L.marker([p.lat, p.lon], { icon: creaIcona('IDR', p.id), title: 'Idrante ' + (p.codice || p.id || '') + ', ' + (p.indirizzo || ''), keyboard:true });
       marker.bindPopup(creaPopupIdrante(p), { maxWidth: 320 });
       marker.addTo(gruppi.IDR);
       bounds.extend([p.lat, p.lon]);

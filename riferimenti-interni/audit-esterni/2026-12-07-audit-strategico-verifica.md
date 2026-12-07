@@ -158,3 +158,24 @@ Le valutazioni qualitative dell'audit (9,4-9,8) non sono misure e non si conferm
 ## Limiti
 
 Le verifiche descrivono lo stato del 7 dicembre 2026 alle 06:30 ora italiana, sul commit indicato. I giudizi numerici dell'audit originario restano qualitativi. Nessuna affermazione di conformità WCAG, sicurezza o prestazioni deriva da questo rapporto.
+
+## Esiti delle correzioni (7 dicembre 2026)
+
+Indicazioni di Alessandro dello stesso giorno. Nella risposta in chat i codici erano stati riassegnati e non coincidono con quelli di questo file: qui si usano quelli della matrice.
+
+| Rilievo | Esito |
+|---|---|
+| C01 PDF | Corretto. I numeri della dichiarazione (`content/accessibilita/_index.md`) ora si leggono a build da `data/audit-pdf.yaml`, con data dell'inventario; nessun numero scritto a mano. Rigenerazione dei 18 PDF nostri e revisione delle 19 classificazioni «di default»: restano aperte. |
+| C02 Dichiarazione AgID | In attesa del Comune per decisione di Alessandro: **non va più chiesto** finché non lo comunica lui (avviso in `COORDINAMENTO.md`). Flag e campo in `hugo.toml` invariati. |
+| C04 Repository | Misurato: 5.118.432 KB secondo l'API, 2,26 GiB di pacchetti. Cartelle più pesanti: `static/video` 847 MB, `social-bozze` 323 MB, `static/manuali` 201 MB, `static/podcast` 199 MB, `static/presentazioni` 184 MB, `static/images` 157 MB. File singolo più grande: il video del terremoto del 29/10/2026, 92 MB. Nessuna cancellazione e nessuna riscrittura della cronologia: decisione di Alessandro. |
+| C07 / G03 DAE e idranti | Idranti: 3 punti inseriti dal Piano di Protezione Civile Comunale (pp. 24-25), con fonte. DAE: ricerca fatta, nessuna fonte pubblica ufficiale (l'anagrafe ARES 118 si consulta solo con SPID o CIE, nessun dataset aperto di Regione o Comune, OpenStreetMap escluso perché non ufficiale); il file resta vuoto con la ricerca documentata. Per pubblicarli serve il registro con autorizzazione da ARES 118 / ASL Roma 6. |
+| A03-a | `/allerta-stato/` ora porta in modo permanente (301) a `/open-data/`, dove l'endpoint JSON è documentato. |
+| A03-b | Home e pagina leggera di emergenza passano allo stato «da confermare» anche senza JavaScript quando l'ultimo controllo ha più di 6 ore. |
+| A07 | Feed CAP: ordine degli elementi `circle` corretto e date con fuso esplicito; validazione contro lo schema OASIS CAP 1.2 (`scripts/schemi/CAP-v1.2.xsd`) bloccante sulle PR in `validate-pr.yml`. |
+| X02 CSP | Aggiunta una `Content-Security-Policy-Report-Only` identica a quella in vigore ma senza `'unsafe-eval'` (con `'wasm-unsafe-eval'` per Pagefind e il visore 3D); `scripts/check-csp-prova.py` sulle PR la tiene allineata. Prova in Chromium su 10 pagine: nessuna violazione `eval`. Il passaggio all'enforcing resta una decisione successiva. |
+| X04 | Actions di `controllo-podcast.yml` fissate a commit. |
+| X05 | README e documentazione: FTPS invece di FTP. |
+| Recapiti del Comune | Indirizzo PEC e pagine del Comune portate al dominio attuale in 4 pagine e in `data/dati_canonici.yaml`; il vecchio percorso dà 404. |
+| R03 Salute | Issue #1666: i run rossi di `main` sono tornati verdi. Restano: un articolo del 02/12/2026 fuori dalla coda social e **la registrazione del dominio che scade il 30/12/2026, da rinnovare sul pannello Aruba**. |
+
+Proposte nuove dell'audit (A06, O02, I*, S05, G04): non realizzate, in attesa di decisione.

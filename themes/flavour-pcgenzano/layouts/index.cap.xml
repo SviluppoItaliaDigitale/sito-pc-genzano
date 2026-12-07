@@ -39,7 +39,8 @@
 {{- with $a.avviso_meteo }}{{ $idparts = $idparts | append (printf "A-%s-%s-%s" (.tipo | default "") (.livello | default "") (.validita_inizio | default .fonte_data | default "")) }}{{ end -}}
 {{- with $a.rischio_incendi }}{{ $idparts = $idparts | append (printf "F-%s-%s-%s" (.livello | default "") (.livello_aib | default "") (.data | default "")) }}{{ end -}}
 {{- $identifier := printf "PCGenzano-Allerta-%s" (delimit $idparts "_" | replaceRE "[^A-Za-z0-9:+._-]" "") -}}
-{{- $sent := $a.ultimo_aggiornamento | default (now.Format "2006-01-02T15:04:05Z07:00") -}}
+{{- $sent := now.Format "2006-01-02T15:04:05-07:00" -}}
+{{- with $a.ultimo_aggiornamento }}{{ with try (time.AsTime .) }}{{ if not .Err }}{{ $sent = .Value.Format "2006-01-02T15:04:05-07:00" }}{{ end }}{{ end }}{{ end -}}
 {{- printf "<?xml version=\"1.0\" encoding=\"UTF-8\"?>" | safeHTML }}
 <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
   <identifier>{{ $identifier }}</identifier>
@@ -75,6 +76,7 @@
     <contact>{{ $sender }}</contact>
     <area>
       <areaDesc>Genzano di Roma (RM), Lazio</areaDesc>
+      <circle>41.7068,12.6925 5.0</circle>
       <geocode>
         <valueName>ISTAT</valueName>
         <value>058043</value>
@@ -83,15 +85,14 @@
         <valueName>ZonaAllertaLazio</valueName>
         <value>F - Bacini Costieri Sud</value>
       </geocode>
-      <circle>41.7068,12.6925 5.0</circle>
     </area>
   </info>
   {{- /* ===================== INFO DOMANI (pre-allerta) ===================== */ -}}
   {{- with $a.domani }}
   {{- if and (in $attivi .livello) .titolo }}
   {{- $dl := .livello }}
-  {{- $onset := (time.AsTime (printf "%sT00:00:00" .data) "Europe/Rome").Format "2006-01-02T15:04:05Z07:00" }}
-  {{- $exp := (time.AsTime (printf "%sT23:59:59" .data) "Europe/Rome").Format "2006-01-02T15:04:05Z07:00" }}
+  {{- $onset := (time.AsTime (printf "%sT00:00:00" .data) "Europe/Rome").Format "2006-01-02T15:04:05-07:00" }}
+  {{- $exp := (time.AsTime (printf "%sT23:59:59" .data) "Europe/Rome").Format "2006-01-02T15:04:05-07:00" }}
   <info>
     <language>it-IT</language>
     <category>Met</category>
@@ -112,11 +113,11 @@
     <web>{{ $base }}allerte-meteo/</web>
     <area>
       <areaDesc>Genzano di Roma (RM), Lazio</areaDesc>
+      <circle>41.7068,12.6925 5.0</circle>
       <geocode>
         <valueName>ISTAT</valueName>
         <value>058043</value>
       </geocode>
-      <circle>41.7068,12.6925 5.0</circle>
     </area>
   </info>
   {{- end }}
@@ -139,13 +140,16 @@
     </eventCode>
     {{- /* Campi reali scritti da scripts/check-avvisi-meteo.py: validita_inizio /
          validita_fine (ISO datetime, fuso Europe/Rome) + fonte_data. Niente `data`. */ -}}
-    {{- with .validita_inizio }}
-    <effective>{{ . }}</effective>
-    <onset>{{ . }}</onset>
-    {{- end }}
-    {{- with .validita_fine }}
-    <expires>{{ . }}</expires>
-    {{- end }}
+    {{- /* Riformattate senza frazioni di secondo e senza «Z»: lo schema CAP 1.2
+         accetta solo AAAA-MM-GGThh:mm:ss±hh:mm (validazione xmllint, 07/12/2026). */ -}}
+    {{- with .validita_inizio }}{{ with try (time.AsTime .) }}{{ if not .Err }}
+    {{- $vi := .Value.Format "2006-01-02T15:04:05-07:00" }}
+    <effective>{{ $vi }}</effective>
+    <onset>{{ $vi }}</onset>
+    {{- end }}{{ end }}{{- end }}
+    {{- with .validita_fine }}{{ with try (time.AsTime .) }}{{ if not .Err }}
+    <expires>{{ .Value.Format "2006-01-02T15:04:05-07:00" }}</expires>
+    {{- end }}{{ end }}{{- end }}
     <senderName>{{ $senderName | transform.XMLEscape }}</senderName>
     <headline>Avviso per {{ .tipo | transform.XMLEscape }}</headline>
     <description>{{ .descrizione | default (printf "Avviso meteo avverso per %s." .tipo) | transform.XMLEscape }}</description>
@@ -156,11 +160,11 @@
     {{- end }}
     <area>
       <areaDesc>Genzano di Roma (RM), Lazio</areaDesc>
+      <circle>41.7068,12.6925 5.0</circle>
       <geocode>
         <valueName>ISTAT</valueName>
         <value>058043</value>
       </geocode>
-      <circle>41.7068,12.6925 5.0</circle>
     </area>
   </info>
   {{- end }}
@@ -169,8 +173,8 @@
   {{- with $a.rischio_incendi }}
   {{- if and (in $attivi .livello) (ge (.data | default "0") $today) }}
   {{- $fl := .livello }}
-  {{- $onset := (time.AsTime (printf "%sT00:00:00" .data) "Europe/Rome").Format "2006-01-02T15:04:05Z07:00" }}
-  {{- $exp := (time.AsTime (printf "%sT23:59:59" .data) "Europe/Rome").Format "2006-01-02T15:04:05Z07:00" }}
+  {{- $onset := (time.AsTime (printf "%sT00:00:00" .data) "Europe/Rome").Format "2006-01-02T15:04:05-07:00" }}
+  {{- $exp := (time.AsTime (printf "%sT23:59:59" .data) "Europe/Rome").Format "2006-01-02T15:04:05-07:00" }}
   <info>
     <language>it-IT</language>
     <category>Fire</category>
@@ -191,6 +195,7 @@
     <web>{{ $base }}rischi-prevenzione/rischio-incendio/</web>
     <area>
       <areaDesc>Genzano di Roma (RM) — Zona AIB 9 Castelli Romani</areaDesc>
+      <circle>41.7068,12.6925 5.0</circle>
       <geocode>
         <valueName>ISTAT</valueName>
         <value>058043</value>
@@ -199,7 +204,6 @@
         <valueName>ZonaAIB</valueName>
         <value>9</value>
       </geocode>
-      <circle>41.7068,12.6925 5.0</circle>
     </area>
   </info>
   {{- end }}

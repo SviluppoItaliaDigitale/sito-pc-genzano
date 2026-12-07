@@ -6,7 +6,7 @@ Sito istituzionale del **Gruppo Comunale Volontari di Protezione Civile di Genza
 - **Preview GitHub Pages**: https://sviluppoitaliadigitale.github.io/sito-pc-genzano/ (copia alleggerita: video, audio, presentazioni e i PDF più pesanti si aprono dal sito di produzione)
 - **Tecnologia**: [Hugo](https://gohugo.io/) (static site generator) + [Bootstrap Italia](https://italia.github.io/bootstrap-italia/) 2.x
 - **Conformità**: AGID / Designers Italia, WCAG 2.2 AA
-- **Deploy**: automatico a ogni push su `main` (GitHub Actions → Aruba via FTP + GitHub Pages)
+- **Deploy**: automatico a ogni push su `main` (GitHub Actions → Aruba via FTPS, FTP cifrato, + GitHub Pages)
 
 ---
 
@@ -531,7 +531,7 @@ Tutti i workflow di manutenzione girano **ogni lunedì** (primo giorno della set
 
 | Workflow | Frequenza | Scopo |
 |---|---|---|
-| `deploy.yml` | Ogni push su `main` | Build + deploy Aruba (FTP) + GitHub Pages |
+| `deploy.yml` | Ogni push su `main` | Build + deploy Aruba (FTPS) + GitHub Pages |
 | `check-allerta.yml` | **Doppio trigger fail-safe**: cron-job.org ogni 5 min (primario, ~15 sec latenza) + GitHub schedule `17 * * * *` (fail-safe orario) | **Pipeline a tre script** (refactor 13/05/2026): (a) `check-allerta.py` — criticità idrogeologica/idraulica (repository ufficiale del Dipartimento + PDF Regione Lazio a ogni giro, CSV opendatasicilia come riserva dall'11/11/2026, MAX time-aware oggi+domani, fuso Europe/Rome dinamico); (b) `check-avvisi-meteo.py` — avvisi vento/neve/calore (PDF Regione Lazio); (c) `check-rischi-incendi.py` — rischio AIB Zona 9 = Genzano (PDF Regione Lazio, campagna giugno-ottobre). Commit unico combinato se almeno uno modifica `data/allerta.json`. |
 | `pubblica-programmata.yml` | Giornaliero 06:00 UTC | Pubblica articoli programmati |
 | `lighthouse-audit.yml` | Post-deploy | Audit performance/accessibilità/SEO |

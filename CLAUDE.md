@@ -101,7 +101,7 @@ Un rimando «`CLAUDE.md` § …» in agenti, script o manuale porta alla sezione
 
 ## Progetto in breve
 
-Sito statico del Gruppo Comunale Volontari di Protezione Civile di Genzano di Roma, Hugo + tema `flavour-pcgenzano` (Bootstrap Italia 2.x). Ogni push su `main` pubblica su Aruba (`https://www.protezionecivilegenzano.it/`, FTP) e su GitHub Pages (anteprima alleggerita). Modalità emergenza: `data/emergenza.json`; allerta manuale: `data/allerta.json` (livello insieme a titolo e descrizione).
+Sito statico del Gruppo Comunale Volontari di Protezione Civile di Genzano di Roma, Hugo + tema `flavour-pcgenzano` (Bootstrap Italia 2.x). Ogni push su `main` pubblica su Aruba (`https://www.protezionecivilegenzano.it/`, FTPS) e su GitHub Pages (anteprima alleggerita). Modalità emergenza: `data/emergenza.json`; allerta manuale: `data/allerta.json` (livello insieme a titolo e descrizione).
 
 @.claude/rules/01-governance-pa.md
 @.claude/rules/07-proattivita-coerenza.md

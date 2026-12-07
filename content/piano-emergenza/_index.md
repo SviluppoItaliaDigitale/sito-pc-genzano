@@ -18,7 +18,7 @@ risorse_tema: "aree-emergenza"
 Il Piano di Emergenza Comunale stabilisce come organizzare i soccorsi in caso di calamità. Indica i rischi del territorio, le aree di emergenza, le procedure operative e i soggetti che coordinano gli interventi.
 
 {{< callout tipo="info" titolo="Il documento in vigore" >}}
-Il testo del Piano è quello [pubblicato dal Comune di Genzano di Roma](https://www.comune.genzanodiroma.roma.it/sites/comune.genzanodiroma.roma.it/files/2024-12/Piano%20di%20Protezione%20Civile%20Comunale%20-%20Genzano%20di%20Roma.pdf) (PDF, sito del Comune). Gli estremi dell'atto che lo approva non sono pubblicati online: li aggiungeremo qui appena saranno disponibili. Per gli indirizzi delle aree di emergenza fanno fede i cartelli installati sul territorio, riportati in [Aree di attesa](/aree-attesa/) e [Cartografia](/cartografia/).
+Il testo del Piano è quello [pubblicato dal Comune di Genzano di Roma](https://www.comune.genzanodiroma.rm.it/sites/comune.genzanodiroma.rm.it/files/2024-12/Piano%20di%20Protezione%20Civile%20Comunale%20-%20Genzano%20di%20Roma.pdf) (PDF, sito del Comune). Gli estremi dell'atto che lo approva non sono pubblicati online: li aggiungeremo qui appena saranno disponibili. Per gli indirizzi delle aree di emergenza fanno fede i cartelli installati sul territorio, riportati in [Aree di attesa](/aree-attesa/) e [Cartografia](/cartografia/).
 {{< /callout >}}
 
 ## <i class="bi bi-question-circle-fill text-primary me-2" aria-hidden="true"></i>A cosa serve il Piano? {#a-cosa-serve}
@@ -96,7 +96,7 @@ Sono le sedi operative da cui viene coordinata l'emergenza: Municipio, sede dell
 
 ## <i class="bi bi-download text-primary me-2" aria-hidden="true"></i>Documenti scaricabili {#documenti}
 - [Piano di Emergenza Comunale di PC](https://www.protezionecivilegenzano.it/area-download/normativa/Piano_Emergenza_Comunale_PC_Genzano.pdf)
-- [Piano di Protezione Civile Comunale pubblicato dal Comune di Genzano di Roma](https://www.comune.genzanodiroma.roma.it/sites/comune.genzanodiroma.roma.it/files/2024-12/Piano%20di%20Protezione%20Civile%20Comunale%20-%20Genzano%20di%20Roma.pdf) (PDF, sito del Comune)
+- [Piano di Protezione Civile Comunale pubblicato dal Comune di Genzano di Roma](https://www.comune.genzanodiroma.rm.it/sites/comune.genzanodiroma.rm.it/files/2024-12/Piano%20di%20Protezione%20Civile%20Comunale%20-%20Genzano%20di%20Roma.pdf) (PDF, sito del Comune)
 - [Carta delle Aree di Emergenza e degli Edifici Strategici](https://www.protezionecivilegenzano.it/area-download/normativa/Aree_Emergenza_Edifici_Strategici_PC_Genzano.pdf)
 
 Per gli indirizzi delle aree di emergenza fanno fede i cartelli installati sul territorio, riportati nelle pagine [Aree di attesa](/aree-attesa/) e [Cartografia](/cartografia/): in alcuni punti il testo del Piano in PDF riporta indirizzi diversi o non aggiornati.

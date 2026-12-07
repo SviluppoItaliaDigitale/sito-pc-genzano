@@ -1,6 +1,12 @@
 # Mappa idranti antincendio sul territorio di Genzano di Roma.
 #
-# STATO: scheletro vuoto in attesa di dati ufficiali.
+# STATO (07/12/2026): tre idranti ripresi dal Piano di Protezione Civile
+# Comunale (capitolo 5, «Servizi a rete puntuali», pp. 24-25; copia nell'Area
+# Download: /area-download/normativa/Piano_Emergenza_Comunale_PC_Genzano.pdf).
+# Coordinate copiate dal Piano senza modifiche e controllate il 07/12/2026:
+# ogni punto cade sulla via indicata (geocodifica inversa OpenStreetMap).
+# Non c'è ancora un sopralluogo con i Vigili del Fuoco: verified resta false.
+# Gli altri idranti si aggiungono solo da fonti ufficiali (VVF, Comune, Acea).
 #
 # Fonti per popolare il file:
 #   1. Coordinamento con Comando provinciale VVF Roma — Distaccamento di
@@ -41,4 +47,31 @@
 #   - UNI 10779:2014 (Reti idranti antincendio)
 #   - D.Lgs. 81/2008 (TUSL) — manutenzione obbligatoria
 
-idranti: []
+idranti:
+  - id: IDR1
+    codice: "1986"
+    tipo: "a colonna"
+    indirizzo: "Via Pietro Nenni"
+    lat: 41.7032013594661
+    lon: 12.6867286115885
+    verified: false
+    fonte: "Piano di Protezione Civile Comunale, p. 24"
+    ultima_verifica: "2026-12-07"
+  - id: IDR2
+    codice: "625"
+    tipo: "a parete"
+    indirizzo: "Via Don Luigi Sturzo"
+    lat: 41.6977842606956
+    lon: 12.694476172328
+    verified: false
+    fonte: "Piano di Protezione Civile Comunale, p. 24"
+    ultima_verifica: "2026-12-07"
+  - id: IDR3
+    codice: "626"
+    tipo: "a colonna"
+    indirizzo: "Via Aldo Moro"
+    lat: 41.6993723890568
+    lon: 12.6937405765057
+    verified: false
+    fonte: "Piano di Protezione Civile Comunale, p. 25"
+    ultima_verifica: "2026-12-07"

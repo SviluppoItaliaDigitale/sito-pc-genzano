@@ -1,10 +1,10 @@
-ultimo_audit: '2026-12-01'
+ultimo_audit: '2026-12-07'
 totale: 154
 riepilogo:
   ACCESSIBILE: 86
-  PARZIALE: 11
-  NON_ACCESSIBILE: 9
-  TERZO: 48
+  PARZIALE: 7
+  NON_ACCESSIBILE: 8
+  TERZO: 53
   ERRORE: 0
 documenti:
 - path: /allegati/2026/2026-05-08-dpc-art-39-rimborsi-volontari-lavoratori-autonomi.pdf
@@ -32,9 +32,9 @@ documenti:
   pages: 1
   errors: []
   text_chars_sample: 2561
-  origine: GRUPPO
-  origine_descrizione: Classificazione di default (assumiamo nostro produzione)
-  verdict: PARZIALE
+  origine: TERZO
+  origine_descrizione: USGS (United States Geological Survey, rapporto PAGER)
+  verdict: TERZO
 - path: /allegati/2026/2026-10-05-avviso-volontari-civici-genzano.pdf
   file: 2026-10-05-avviso-volontari-civici-genzano.pdf
   size_kb: 107.5
@@ -316,9 +316,10 @@ documenti:
   pages: 4
   errors: []
   text_chars_sample: 15567
-  origine: GRUPPO
-  origine_descrizione: Classificazione di default (assumiamo nostro produzione)
-  verdict: PARZIALE
+  origine: TERZO
+  origine_descrizione: Gazzetta Ufficiale della Repubblica Italiana (testi legislativi
+    originali)
+  verdict: TERZO
 - path: /allegati/2026/ordinanza-71-2026-infiorata-ragazzi-viabilita.pdf
   file: ordinanza-71-2026-infiorata-ragazzi-viabilita.pdf
   size_kb: 119.4
@@ -442,9 +443,10 @@ documenti:
   pages: 4
   errors: []
   text_chars_sample: 27760
-  origine: GRUPPO
-  origine_descrizione: Classificazione di default (assumiamo nostro produzione)
-  verdict: PARZIALE
+  origine: TERZO
+  origine_descrizione: DPC / Dipartimento Protezione Civile (raccomandazioni AIB in
+    Gazzetta Ufficiale)
+  verdict: TERZO
 - path: /allegati/2026/regione-lazio-adempimenti-aib-2026.pdf
   file: regione-lazio-adempimenti-aib-2026.pdf
   size_kb: 210.7
@@ -526,9 +528,9 @@ documenti:
   pages: 9
   errors: []
   text_chars_sample: 5760
-  origine: GRUPPO
-  origine_descrizione: Classificazione di default (assumiamo nostro produzione)
-  verdict: PARZIALE
+  origine: TERZO
+  origine_descrizione: Comune di Genzano di Roma (ordinanze, delibere)
+  verdict: TERZO
 - path: /comunicati/2026/2026-10-16-antincendio-2026-chiusura-campagna.pdf
   file: 2026-10-16-antincendio-2026-chiusura-campagna.pdf
   size_kb: 326.2
@@ -542,7 +544,7 @@ documenti:
   errors: []
   text_chars_sample: 4435
   origine: GRUPPO
-  origine_descrizione: Classificazione di default (assumiamo nostro produzione)
+  origine_descrizione: Comunicato stampa del Gruppo (scripts/genera-comunicati-pdf.py)
   verdict: ACCESSIBILE
 - path: /comunicati/2026/2026-10-24-documentario-storia-protezione-civile.pdf
   file: 2026-10-24-documentario-storia-protezione-civile.pdf
@@ -557,7 +559,7 @@ documenti:
   errors: []
   text_chars_sample: 3530
   origine: GRUPPO
-  origine_descrizione: Classificazione di default (assumiamo nostro produzione)
+  origine_descrizione: Comunicato stampa del Gruppo (scripts/genera-comunicati-pdf.py)
   verdict: ACCESSIBILE
 - path: /manuali/Caritas_Banco_Alimentare_Manuale_Emporio_Solidale.pdf
   file: Caritas_Banco_Alimentare_Manuale_Emporio_Solidale.pdf
@@ -732,9 +734,9 @@ documenti:
   pages: 2
   errors: []
   text_chars_sample: 0
-  origine: GRUPPO
-  origine_descrizione: Classificazione di default (assumiamo nostro produzione)
-  verdict: NON_ACCESSIBILE
+  origine: TERZO
+  origine_descrizione: Latium Volcano APS (Carta naturalistica dei Castelli Romani)
+  verdict: TERZO
 - path: /manuali/cna-best-practices-social-media-crisis-2023.pdf
   file: cna-best-practices-social-media-crisis-2023.pdf
   size_kb: 636.8
@@ -805,7 +807,7 @@ documenti:
   errors: []
   text_chars_sample: 3572
   origine: GRUPPO
-  origine_descrizione: Classificazione di default (assumiamo nostro produzione)
+  origine_descrizione: Manuale di Protezione Civile del Gruppo (scripts/genera-manuale-pdf.py)
   verdict: PARZIALE
 - path: /manuali/moduli/domanda-ammissione-volontari.pdf
   file: domanda-ammissione-volontari.pdf
@@ -861,7 +863,7 @@ documenti:
   errors: []
   text_chars_sample: 932
   origine: GRUPPO
-  origine_descrizione: Classificazione di default (assumiamo nostro produzione)
+  origine_descrizione: Scheda di comunicazione CAA del Gruppo
   verdict: PARZIALE
 - path: /manuali/schede-caa/scheda-caa-incendi-boschivi.pdf
   file: scheda-caa-incendi-boschivi.pdf
@@ -875,7 +877,7 @@ documenti:
   errors: []
   text_chars_sample: 621
   origine: GRUPPO
-  origine_descrizione: Classificazione di default (assumiamo nostro produzione)
+  origine_descrizione: Scheda di comunicazione CAA del Gruppo
   verdict: PARZIALE
 - path: /manuali/schede-caa/scheda-caa-terremoto.pdf
   file: scheda-caa-terremoto.pdf
@@ -889,7 +891,7 @@ documenti:
   errors: []
   text_chars_sample: 621
   origine: GRUPPO
-  origine_descrizione: Classificazione di default (assumiamo nostro produzione)
+  origine_descrizione: Scheda di comunicazione CAA del Gruppo
   verdict: PARZIALE
 - path: /poster-emergenza-multilingua/poster-emergenza-de.pdf
   file: poster-emergenza-de.pdf
@@ -903,7 +905,7 @@ documenti:
   errors: []
   text_chars_sample: 0
   origine: GRUPPO
-  origine_descrizione: Classificazione di default (assumiamo nostro produzione)
+  origine_descrizione: Poster di emergenza multilingue del Gruppo
   verdict: NON_ACCESSIBILE
 - path: /poster-emergenza-multilingua/poster-emergenza-en.pdf
   file: poster-emergenza-en.pdf
@@ -917,7 +919,7 @@ documenti:
   errors: []
   text_chars_sample: 0
   origine: GRUPPO
-  origine_descrizione: Classificazione di default (assumiamo nostro produzione)
+  origine_descrizione: Poster di emergenza multilingue del Gruppo
   verdict: NON_ACCESSIBILE
 - path: /poster-emergenza-multilingua/poster-emergenza-eo.pdf
   file: poster-emergenza-eo.pdf
@@ -931,7 +933,7 @@ documenti:
   errors: []
   text_chars_sample: 0
   origine: GRUPPO
-  origine_descrizione: Classificazione di default (assumiamo nostro produzione)
+  origine_descrizione: Poster di emergenza multilingue del Gruppo
   verdict: NON_ACCESSIBILE
 - path: /poster-emergenza-multilingua/poster-emergenza-es.pdf
   file: poster-emergenza-es.pdf
@@ -945,7 +947,7 @@ documenti:
   errors: []
   text_chars_sample: 0
   origine: GRUPPO
-  origine_descrizione: Classificazione di default (assumiamo nostro produzione)
+  origine_descrizione: Poster di emergenza multilingue del Gruppo
   verdict: NON_ACCESSIBILE
 - path: /poster-emergenza-multilingua/poster-emergenza-fr.pdf
   file: poster-emergenza-fr.pdf
@@ -959,7 +961,7 @@ documenti:
   errors: []
   text_chars_sample: 0
   origine: GRUPPO
-  origine_descrizione: Classificazione di default (assumiamo nostro produzione)
+  origine_descrizione: Poster di emergenza multilingue del Gruppo
   verdict: NON_ACCESSIBILE
 - path: /poster-emergenza-multilingua/poster-emergenza-it.pdf
   file: poster-emergenza-it.pdf
@@ -973,7 +975,7 @@ documenti:
   errors: []
   text_chars_sample: 0
   origine: GRUPPO
-  origine_descrizione: Classificazione di default (assumiamo nostro produzione)
+  origine_descrizione: Poster di emergenza multilingue del Gruppo
   verdict: NON_ACCESSIBILE
 - path: /poster-emergenza-multilingua/poster-emergenza-pt.pdf
   file: poster-emergenza-pt.pdf
@@ -987,7 +989,7 @@ documenti:
   errors: []
   text_chars_sample: 0
   origine: GRUPPO
-  origine_descrizione: Classificazione di default (assumiamo nostro produzione)
+  origine_descrizione: Poster di emergenza multilingue del Gruppo
   verdict: NON_ACCESSIBILE
 - path: /poster-emergenza-multilingua/poster-emergenza-ro.pdf
   file: poster-emergenza-ro.pdf
@@ -1001,7 +1003,7 @@ documenti:
   errors: []
   text_chars_sample: 0
   origine: GRUPPO
-  origine_descrizione: Classificazione di default (assumiamo nostro produzione)
+  origine_descrizione: Poster di emergenza multilingue del Gruppo
   verdict: NON_ACCESSIBILE
 - path: /presentazioni/2026-03-21-rischio-sismico-presentazione-pdf-16x10.pdf
   file: 2026-03-21-rischio-sismico-presentazione-pdf-16x10.pdf
