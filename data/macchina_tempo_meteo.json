@@ -1,0 +1,148 @@
+{
+ "fonte": "Copernicus Climate Change Service, rianalisi ERA5-Land ed ERA5, via Open-Meteo (modello era5_seamless, CC BY 4.0).",
+ "modello": "era5_seamless",
+ "lat": 41.7085,
+ "lon": 12.6916,
+ "scaricato": "2026-12-07",
+ "episodi": {
+  "gennaio-2026": {
+   "2026-01-03": {
+    "pioggia": 8.2,
+    "raffica": 30.2,
+    "vento": 11.1,
+    "tmax": 11.7,
+    "tmin": 8.4
+   },
+   "2026-01-04": {
+    "pioggia": 20.2,
+    "raffica": 33.8,
+    "vento": 10.5,
+    "tmax": 11.2,
+    "tmin": 9.1
+   },
+   "2026-01-05": {
+    "pioggia": 20.9,
+    "raffica": 31.7,
+    "vento": 13.9,
+    "tmax": 10.8,
+    "tmin": 8.5
+   },
+   "2026-01-06": {
+    "pioggia": 17.8,
+    "raffica": 34.2,
+    "vento": 13.5,
+    "tmax": 10.3,
+    "tmin": 3.8
+   },
+   "2026-01-07": {
+    "pioggia": 0.0,
+    "raffica": 33.5,
+    "vento": 13.8,
+    "tmax": 6.6,
+    "tmin": -0.3
+   },
+   "2026-01-08": {
+    "pioggia": 0.0,
+    "raffica": 31.7,
+    "vento": 11.8,
+    "tmax": 6.1,
+    "tmin": -2.0
+   }
+  },
+  "agosto-2026": {
+   "2026-08-15": {
+    "pioggia": 0.0,
+    "raffica": 29.2,
+    "vento": 11.5,
+    "tmax": 30.9,
+    "tmin": 21.7
+   },
+   "2026-08-16": {
+    "pioggia": 0.8,
+    "raffica": 34.9,
+    "vento": 13.0,
+    "tmax": 30.6,
+    "tmin": 21.0
+   },
+   "2026-08-17": {
+    "pioggia": 4.3,
+    "raffica": 38.5,
+    "vento": 13.9,
+    "tmax": 29.9,
+    "tmin": 21.3
+   },
+   "2026-08-18": {
+    "pioggia": 0.0,
+    "raffica": 27.0,
+    "vento": 11.4,
+    "tmax": 28.4,
+    "tmin": 20.4
+   },
+   "2026-08-19": {
+    "pioggia": 0.0,
+    "raffica": 31.3,
+    "vento": 13.7,
+    "tmax": 29.3,
+    "tmin": 20.3
+   }
+  },
+  "ottobre-2026": {
+   "2026-10-19": {
+    "pioggia": 0.0,
+    "raffica": 21.2,
+    "vento": 6.8,
+    "tmax": 20.3,
+    "tmin": 11.3
+   },
+   "2026-10-20": {
+    "pioggia": 2.3,
+    "raffica": 52.2,
+    "vento": 20.7,
+    "tmax": 20.0,
+    "tmin": 12.0
+   },
+   "2026-10-21": {
+    "pioggia": 40.2,
+    "raffica": 53.3,
+    "vento": 15.6,
+    "tmax": 16.8,
+    "tmin": 14.4
+   },
+   "2026-10-22": {
+    "pioggia": 1.0,
+    "raffica": 23.0,
+    "vento": 11.7,
+    "tmax": 17.6,
+    "tmin": 11.8
+   },
+   "2026-10-23": {
+    "pioggia": 1.7,
+    "raffica": 23.8,
+    "vento": 10.4,
+    "tmax": 17.6,
+    "tmin": 8.8
+   },
+   "2026-10-24": {
+    "pioggia": 6.1,
+    "raffica": 28.4,
+    "vento": 13.0,
+    "tmax": 15.7,
+    "tmin": 9.9
+   },
+   "2026-10-25": {
+    "pioggia": 0.0,
+    "raffica": 24.5,
+    "vento": 11.0,
+    "tmax": 15.4,
+    "tmin": 7.1
+   },
+   "2026-10-26": {
+    "pioggia": 0.0,
+    "raffica": 16.6,
+    "vento": 7.3,
+    "tmax": 18.0,
+    "tmin": 9.1
+   }
+  }
+ }
+}
