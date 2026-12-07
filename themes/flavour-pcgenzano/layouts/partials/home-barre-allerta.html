@@ -74,12 +74,25 @@
   {{ $titoloOggi = "NESSUNA ALLERTA PER RISCHIO IDROGEOLOGICO E IDRAULICO" }}
   {{ $descOggi = printf "È in vigore l'avviso meteo per %s qui sotto." (index $avviso "tipo") }}
 {{ end }}
-<div id="allerta-bar" class="allerta-bar allerta-bar-{{ $livAllerta }} allerta-bar-loading" role="alert" aria-label="Stato allerta meteo di oggi" data-aggiornamento="{{ $allerta.ultimo_aggiornamento }}" data-controllo="{{ $controllo }}" data-titolo="{{ $allerta.titolo }}" data-desc="{{ $allerta.descrizione }}" data-stato="{{ "allerta-stato/index.json" | relURL }}">
+{{/* Ultimo controllo di oltre 6 ore già al momento della build (07/12/2026,
+     audit strategico A03-b): la barra esce in grigio, «da confermare», anche
+     senza JavaScript. Stessa soglia e stesse parole di home-allerta.js
+     (impostaStatoNonVerificato): se il browser legge uno stato più recente,
+     lo script rimette colore e titolo. */}}
+{{ $nonVerificato := gt (sub now.Unix $t.Unix) 21600 }}
+{{ $classeOggi := printf "allerta-bar-%s" $livAllerta }}
+{{ if $nonVerificato }}
+  {{ $classeOggi = "allerta-bar-nonverificato" }}
+  {{ $titoloOggi = "STATO DELL’ALLERTA DA CONFERMARE" }}
+  {{ $descOggi = "consulta il bollettino ufficiale del Centro Funzionale regionale." }}
+{{ end }}
+<div id="allerta-bar" class="allerta-bar {{ $classeOggi }} allerta-bar-loading" role="alert" aria-label="Stato allerta meteo di oggi" data-aggiornamento="{{ $allerta.ultimo_aggiornamento }}" data-controllo="{{ $controllo }}" data-titolo="{{ $allerta.titolo }}" data-desc="{{ $allerta.descrizione }}" data-stato="{{ "allerta-stato/index.json" | relURL }}">
 <noscript><style>.allerta-bar-loading{opacity:1!important}</style></noscript>
   <div class="container">
     <div class="d-flex flex-wrap justify-content-between align-items-center">
       <div>
-        {{ if eq $livAllerta "verde" }}<i id="allerta-icon" class="bi bi-shield-check me-2" aria-hidden="true"></i>
+        {{ if $nonVerificato }}<i id="allerta-icon" class="bi bi-question-circle-fill me-2" aria-hidden="true"></i>
+        {{ else if eq $livAllerta "verde" }}<i id="allerta-icon" class="bi bi-shield-check me-2" aria-hidden="true"></i>
         {{ else }}<i id="allerta-icon" class="bi bi-exclamation-triangle-fill me-2" aria-hidden="true"></i>{{ end }}
         <span class="allerta-giorno"><span id="allerta-giorno" data-giorno="{{ $t.Format "2006-01-02" }}">{{ partial "etichetta-giorno.html" (dict "data" $t) }}</span>:</span>
         <strong id="allerta-titolo">{{ $titoloOggi }}</strong>
@@ -91,7 +104,7 @@
     </div>
     <div class="allerta-bar-meta">
       <i class="bi bi-clock-history me-1" aria-hidden="true"></i>
-      Verificato: <span id="allerta-controllo">{{ printf "%d %s %d, %02d:%02d" $t.Day (index $mesi (int $t.Month)) $t.Year $t.Hour $t.Minute }}</span>
+      Verificato: <span id="allerta-controllo">{{ printf "%d %s %d, %02d:%02d" $t.Day (index $mesi (int $t.Month)) $t.Year $t.Hour $t.Minute }}{{ if $nonVerificato }} — ultimo controllo di oltre 6 ore fa{{ end }}</span>
       <span class="text-nowrap">· Fonte: <a href="https://www.regione.lazio.it/protezione-civile/bollettini-allertamenti" target="_blank" rel="noopener noreferrer">Centro Funzionale Lazio</a></span>
     </div>
   </div>

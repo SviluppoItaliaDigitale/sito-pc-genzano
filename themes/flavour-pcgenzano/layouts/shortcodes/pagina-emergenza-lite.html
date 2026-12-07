@@ -97,9 +97,20 @@
 {{- $livRaw := lower (string (.livello | default "verde")) -}}
 {{- $liv := index $norm $livRaw | default $livRaw -}}
 {{- if not (in (slice "verde" "gialla" "arancione" "rossa") $liv) -}}{{- $liv = "verde" -}}{{- end -}}
+{{- /* Ultimo controllo di oltre 6 ore già alla build (07/12/2026, audit
+     strategico A03-b): «da confermare» anche senza JavaScript, con le stesse
+     parole di scadenza() qui sotto; se il browser legge uno stato più recente,
+     lo script lo sostituisce. */ -}}
+{{- $nonVerificato := gt (sub now.Unix $t.Unix) 21600 -}}
+{{- if $nonVerificato }}
+<div class="lite-allerta lite-allerta-nonverificato" id="lite-allerta" role="region" aria-label="Stato allerta meteo" data-controllo="{{ $controllo }}">
+  <strong id="lite-allerta-titolo">Stato allerta meteo da confermare: ultimo controllo di oltre 6 ore fa</strong> <span id="lite-allerta-liv" style="font-size: 0.9rem;">(ultimo livello noto: {{ $liv }})</span>
+  <p id="lite-allerta-desc" style="margin: 0.4rem 0 0;">Per la situazione aggiornata consulta il bollettino del Centro Funzionale della Regione Lazio (link qui sotto).</p>
+{{- else }}
 <div class="lite-allerta lite-allerta-{{ $liv }}" id="lite-allerta" role="region" aria-label="Stato allerta meteo" data-controllo="{{ $controllo }}">
   <strong id="lite-allerta-titolo">Stato allerta meteo: {{ .titolo }}</strong> <span id="lite-allerta-liv" style="font-size: 0.9rem;">(livello {{ $liv }})</span>
   <p id="lite-allerta-desc" style="margin: 0.4rem 0 0;">{{ .descrizione }}</p>
+{{- end }}
   {{- with .domani }}
   {{- $dl := index $norm (lower (string (.livello | default "verde"))) | default (lower (string (.livello | default "verde"))) -}}
   {{- if and (in (slice "gialla" "arancione" "rossa") $dl) .titolo }}
@@ -198,7 +209,7 @@ var prima=Date.parse(box.getAttribute("data-controllo")),ultimo=prima;
    l'11/11/2026, come nella barra della home. */
 function scadenza(){if(!(ultimo>0)||Date.now()-ultimo<=216e5)return;
 var t=document.getElementById("lite-allerta-titolo"),l=document.getElementById("lite-allerta-liv"),de=document.getElementById("lite-allerta-desc");
-var liv=(l.textContent.match(/livello ([a-z]+)/)||[])[1]||"";
+var liv=(l.textContent.match(/livello (?:noto: )?([a-z]+)/)||[])[1]||"";
 box.className="lite-allerta lite-allerta-nonverificato";
 t.textContent="Stato allerta meteo da confermare: ultimo controllo di oltre 6 ore fa";
 l.textContent=liv?"(ultimo livello noto: "+liv+")":"";

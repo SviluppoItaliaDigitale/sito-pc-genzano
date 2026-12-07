@@ -109,6 +109,17 @@ ORIGINE_PATTERNS = [
      ["salone-del-libro", "salone_libro"]),
     ("TERZO", "ISPRA — Servizio Geologico d'Italia (Carta geologica CARG, CC BY 4.0)",
      ["carg-foglio-", "ispra-"]),
+    # Aggiunti il 07/12/2026: erano classificati GRUPPO solo per esclusione.
+    ("TERZO", "Gazzetta Ufficiale della Repubblica Italiana (testi legislativi originali)",
+     ["-gu-"]),
+    ("TERZO", "DPC / Dipartimento Protezione Civile (raccomandazioni AIB in Gazzetta Ufficiale)",
+     ["raccomandazioni-aib-"]),
+    ("TERZO", "Comune di Genzano di Roma (ordinanze, delibere)",
+     ["ordinanza_"]),
+    ("TERZO", "USGS (United States Geological Survey, rapporto PAGER)",
+     ["usgs-"]),
+    ("TERZO", "Latium Volcano APS (Carta naturalistica dei Castelli Romani)",
+     ["latium-volcano"]),
     # GRUPPO — documenti prodotti da noi (presentazioni, moduli, locandine)
     ("GRUPPO", "Presentazione tematica generata da scripts/genera-presentazione.py",
      ["-presentazione-pdf", "presentazione-struttura-sito"]),
@@ -116,15 +127,25 @@ ORIGINE_PATTERNS = [
      ["locandina-"]),
     ("GRUPPO", "Modulo del Gruppo (modulistica)",
      ["domanda-ammissione", "modulo-", "modulistica"]),
+    ("GRUPPO", "Comunicato stampa del Gruppo (scripts/genera-comunicati-pdf.py)",
+     ["/comunicati/"]),
+    ("GRUPPO", "Manuale di Protezione Civile del Gruppo (scripts/genera-manuale-pdf.py)",
+     ["manuale-protezione-civile"]),
+    ("GRUPPO", "Scheda di comunicazione CAA del Gruppo",
+     ["scheda-caa-"]),
+    ("GRUPPO", "Poster di emergenza multilingue del Gruppo",
+     ["poster-emergenza-"]),
 ]
 
 
 def classifica_origine(rel_path: str) -> tuple[str, str]:
     """Restituisce (tipo, descrizione) basato su path/filename."""
     nome = Path(rel_path).name.lower()
+    percorso = rel_path.lower()
     for tipo, descr, patterns in ORIGINE_PATTERNS:
         for p in patterns:
-            if p in nome:
+            # un modello che comincia con "/" è una cartella e si cerca nel percorso
+            if (p in percorso) if p.startswith("/") else (p in nome):
                 return tipo, descr
     return "GRUPPO", "Classificazione di default (assumiamo nostro produzione)"
 

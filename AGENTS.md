@@ -628,7 +628,7 @@ Quando una sessione Claude Code lavora dopo di te, può subito invocare le skill
 
 Tutti i workflow di manutenzione girano **lunedì** scaglionati. Lista in `CLAUDE.md` § "Automazioni periodiche". I principali:
 
-- `deploy.yml` — ogni push su `main` → build + deploy Aruba (FTP) + GitHub Pages
+- `deploy.yml` — ogni push su `main` → build + deploy Aruba (FTPS) + GitHub Pages
 - `pubblica-programmata.yml` — giornaliero 06:00 UTC → rilancia deploy per articoli con `date` futura passata
 - `audit-sito.yml` — lunedì 09:00 UTC → audit completo (contenuti + codice + governance docs + accessibilità)
 - `check-links-sito.yml` — lunedì 10:00 UTC → crawl lychee

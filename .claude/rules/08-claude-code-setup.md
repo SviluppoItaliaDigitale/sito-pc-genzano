@@ -55,7 +55,7 @@ Configurazione: server MCP stdio installato il 19 maggio 2026 (`firecrawl-mcp` v
 |---|---|---|
 | **Geoportale Nazionale MASE** (`gn.mase.gov.it`) | WAF aggressivo (Access Denied 207 byte) | Sicurezza lato server, non risolvibile lato client |
 | **Cassazione SentenzeWeb** (`italgiure.giustizia.it`) | Timeout 30s (HTTP 408) | Sito raggiungibile ma lento; aumentare `timeout: 60000` nel JSON request o retry |
-| **Comune Genzano** (`www.comune.genzanodiroma.rm.it`) | DNS resolution failed | Dominio davvero non risponde — sito offline o cambio URL |
+| ~~Comune Genzano~~ (`www.comune.genzanodiroma.rm.it`) | ~~DNS resolution failed~~ | 🟢 **Dal 07/12/2026 risponde** (verificato con `curl`): il Piano di Protezione Civile Comunale in PDF è su questo dominio, e il vecchio indirizzo `comune.genzanodiroma.roma.it/sites/comune.genzanodiroma.roma.it/files/…` dà 404 |
 | **USR Lazio** (`www.lazio.istruzione.it`) | ECONNREFUSED | Server offline; cercare endpoint alternativo |
 | ~~protezionecivile.regione.lazio.it~~ | ~~ECONNREFUSED~~ | 🔴 **AGGIORNAMENTO 14/10/2026**: il vecchio dominio rimanda alla **home** del portale `www.regione.lazio.it/protezione-civile` per **qualunque** percorso (bollettini, Centro Funzionale, normativa, PDF): un link profondo porta il cittadino alla home e non alla pagina citata. I link del sito puntano alle pagine del portale `www.regione.lazio.it/protezione-civile/…` (sweep del 14/10/2026: bollettini e allertamenti, `centro-funzionale-regionale/bollettini-rischi-incendi`, `centro-funzionale-regionale`, `normativa`, tabella delle zone DGR 865/2019 in `sites/default/files/box-allegati-protezione-civile/2026/`). Sul vecchio host resta solo l'area riservata delle organizzazioni (`/organizzazioni/frontend/web/`), che si lascia com'è. Una pagina nuova si verifica con `curl -L` prima di linkarla (la home non è mai un sostituto valido di una pagina specifica) |
 
@@ -403,7 +403,7 @@ Estensione della whitelist con 25 ulteriori siti istituzionali testati e funzion
 | **Cassazione SentenzeWeb** (`www.italgiure.giustizia.it`) | SSL CA error | 🟡 Firecrawl raggiunge ma va in timeout 30s (HTTP 408). Possibile con `timeout: 60000` + retry |
 | **Geoportale Nazionale MASE** (`gn.mase.gov.it`) | HTTP 403 Forbidden anti-bot | ❌ Firecrawl bloccato da WAF aggressivo (Access Denied 207 byte). Server-side hard-block |
 | **Parco Castelli Romani** (`www.parcocastelliromani.it`) | SSL CA error | ❓ Non testato post-Firecrawl, probabilmente OK come gli altri SSL CA |
-| **Comune Genzano** (`www.comune.genzanodiroma.rm.it`) | ECONNREFUSED | ❌ DNS resolution failed anche via Firecrawl — sito offline o cambio URL |
+| **Comune Genzano** (`www.comune.genzanodiroma.rm.it`) | ECONNREFUSED | 🟢 Dal 07/12/2026 risponde di nuovo (verificato con `curl`); i file del sito comunale si linkano su questo dominio |
 | **USR Lazio** (`www.lazio.istruzione.it`) | ECONNREFUSED | ❌ Server offline; cercare endpoint alternativo |
 | ~~protezionecivile.regione.lazio.it~~ | ~~ECONNREFUSED~~ | 🔴 Dal 14/10/2026 rimanda alla home di `www.regione.lazio.it/protezione-civile` per ogni percorso: si linkano le pagine del nuovo portale (vedi nota nella tabella sopra) |
 

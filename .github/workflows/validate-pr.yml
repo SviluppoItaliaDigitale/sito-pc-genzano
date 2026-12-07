@@ -57,6 +57,19 @@ jobs:
         # del livello di tutela IP (agosto 2026).
         run: python3 scripts/check-jsonld.py public
 
+      - name: "🛡️ CSP in prova (Report-Only) allineata a quella in vigore"
+        # 07/12/2026 (audit strategico X02): la policy di prova senza 'unsafe-eval'
+        # deve restare identica a quella in vigore salvo quel termine.
+        run: python3 scripts/check-csp-prova.py
+
+      - name: "🚨 Feed CAP 1.2 valido contro lo schema OASIS"
+        # Audit strategico 07/12/2026 (A07): /allerta-cap.xml aveva <circle> dopo
+        # <geocode>, ordine vietato dallo schema, e nessun controllo lo vedeva.
+        # Schema ufficiale OASIS copiato in scripts/schemi/ (fonte nel README).
+        run: |
+          command -v xmllint >/dev/null || APT_TEMPO_MASSIMO=240 bash scripts/apt-installa.sh libxml2-utils
+          xmllint --noout --schema scripts/schemi/CAP-v1.2.xsd public/allerta-cap.xml
+
       - name: "⚓ Ancore interne e link speciali nell'HTML generato"
         # Audit esterno 06/09/2026 (rilievi F16 e F21): i rimandi #frammento
         # verso id inesistenti e il corpo mailto codificato due volte non

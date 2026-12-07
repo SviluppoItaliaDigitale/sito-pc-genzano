@@ -80,7 +80,7 @@ Il periodo coperto e la data di aggiornamento sono indicati nel riquadro in cima
 
 Le **statistiche aggregate** (interventi, automezzi, volontari) sono già pubblicate qui sopra in forma provvisoria e si aggiornano a ogni nuovo export del gestionale. Essendo un gruppo di dimensioni contenute, **non** pubblichiamo dataset di dettaglio per ogni singolo evento: i numeri restano sempre aggregati e anonimi.
 
-I dataset su **defibrillatori (DAE)** e **idranti antincendio** saranno pubblicati **solo dopo** la ricezione dei dati ufficiali da ASL Roma 6 (Centrale 118) e dal Comando provinciale dei Vigili del Fuoco: il sito non pubblica posizioni non verificate.
+I dataset su **defibrillatori (DAE)** e **idranti antincendio** saranno pubblicati **solo dopo** la verifica dei dati con gli enti responsabili: ARES 118, che tiene l'anagrafe dei DAE del Lazio, e il Comando provinciale dei Vigili del Fuoco. Intanto la [Cartografia](/cartografia/) mostra i tre idranti indicati dal Piano di Protezione Civile Comunale, con la fonte accanto.
 
 ## Licenza
 

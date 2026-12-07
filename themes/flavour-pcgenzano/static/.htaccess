@@ -67,6 +67,10 @@ Redirect 301 /comunicazioni/2026-05-16-infiorata-genzano-2026.html https://www.p
 RedirectMatch 301 ^/assets/ https://www.protezionecivilegenzano.it/
 RedirectMatch 301 ^/cache/ https://www.protezionecivilegenzano.it/
 RedirectMatch 301 ^/immagini_web/ https://www.protezionecivilegenzano.it/
+# Stato dell'allerta (07/12/2026, audit strategico A03-a): esiste solo il JSON
+# /allerta-stato/index.json; la cartella senza file dava 403. Porta alla pagina
+# Open data, che lo descrive. Il JSON resta raggiungibile al suo indirizzo.
+RedirectMatch 301 ^/allerta-stato/?$ https://www.protezionecivilegenzano.it/open-data/
 # Stampa 3D (24/11/2026): i file di ogni oggetto sono passati nella cartella della sua pagina
 # (/stampa-3d/<oggetto>/), i modelli di partenza nel repository. I vecchi indirizzi restano validi.
 RedirectMatch 301 ^/stampa-3d/nominativi/([a-z0-9-]+)/(.+)$ https://www.protezionecivilegenzano.it/stampa-3d/$1/$2
@@ -277,6 +281,18 @@ RedirectMatch 410 ^/areefiltrate\.html$
   # - upgrade-insecure-requests: riscrive in https eventuali sotto-risorse
   #   http residue (il sito è già full-HTTPS: 301 + HSTS)
   Header always set Content-Security-Policy "default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; connect-src 'self' https://raw.githubusercontent.com https://api.github.com https://*.openstreetmap.org https://*.tile.openstreetmap.org https://webservices.ingv.it https://*.ingv.it https://radar-api.protezionecivile.it https://*.protezionecivile.it https://api.open-meteo.com https://marine-api.open-meteo.com https://air-quality-api.open-meteo.com https://archive-api.open-meteo.com https://*.arpalazio.gov.it https://rapidmapping.emergency.copernicus.eu https://maps.mistralportal.it https://meteohub.agenziaitaliameteo.it https://earthquake.usgs.gov https://eonet.gsfc.nasa.gov https://www.seismicportal.eu https://www.ioc-sealevelmonitoring.org https://services.swpc.noaa.gov https://api.v2.sondehub.org https://celestrak.org https://*.celestrak.org https://view.eumetsat.int https://stac.dataspace.copernicus.eu https://gibs.earthdata.nasa.gov https://sdr.noantri.org https://sdr-plus.i6iqx.it wss://sdr.noantri.org wss://sdr-plus.i6iqx.it wss://ws1.blitzortung.org wss://ws3.blitzortung.org wss://ws7.blitzortung.org wss://ws8.blitzortung.org https://gc.zgo.at https://apicuollo.goatcounter.com; frame-src https://www.vesselfinder.com https://embed.windy.com https://www.windy.com https://embed.waze.com https://sdr.noantri.org https://sdr-plus.i6iqx.it https://*.ingv.it https://terremoti.ingv.it https://map.blitzortung.org https://www.youtube.com https://www.youtube-nocookie.com https://*.protezionecivile.gov.it https://*.regione.lazio.it https://mappe.protezionecivile.gov.it; frame-ancestors 'self'; form-action 'self'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests"
+
+  # Prova in Report-Only della stessa policy SENZA 'unsafe-eval' (07/12/2026,
+  # audit strategico X02). Il browser non blocca nulla: scrive in console le
+  # violazioni. Al posto di 'unsafe-eval' c'è 'wasm-unsafe-eval', che serve
+  # a WebAssembly (ricerca Pagefind, nomi della stampa 3D). Prova del 07/12/2026
+  # con Chromium su dieci pagine (home, cruscotto, cartografia, allerte, libro,
+  # laboratorio, giochi, assistente, cerca, stampa 3D): nessun uso di eval.
+  # Deve restare uguale alla riga sopra salvo quel solo termine (e senza
+  # upgrade-insecure-requests, che in Report-Only si ignora): lo controlla
+  # validate-pr.yml. Quando la console resta pulita, si toglie 'unsafe-eval'
+  # dalla riga sopra e si cancella questa.
+  Header always set Content-Security-Policy-Report-Only "default-src 'self'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; connect-src 'self' https://raw.githubusercontent.com https://api.github.com https://*.openstreetmap.org https://*.tile.openstreetmap.org https://webservices.ingv.it https://*.ingv.it https://radar-api.protezionecivile.it https://*.protezionecivile.it https://api.open-meteo.com https://marine-api.open-meteo.com https://air-quality-api.open-meteo.com https://archive-api.open-meteo.com https://*.arpalazio.gov.it https://rapidmapping.emergency.copernicus.eu https://maps.mistralportal.it https://meteohub.agenziaitaliameteo.it https://earthquake.usgs.gov https://eonet.gsfc.nasa.gov https://www.seismicportal.eu https://www.ioc-sealevelmonitoring.org https://services.swpc.noaa.gov https://api.v2.sondehub.org https://celestrak.org https://*.celestrak.org https://view.eumetsat.int https://stac.dataspace.copernicus.eu https://gibs.earthdata.nasa.gov https://sdr.noantri.org https://sdr-plus.i6iqx.it wss://sdr.noantri.org wss://sdr-plus.i6iqx.it wss://ws1.blitzortung.org wss://ws3.blitzortung.org wss://ws7.blitzortung.org wss://ws8.blitzortung.org https://gc.zgo.at https://apicuollo.goatcounter.com; frame-src https://www.vesselfinder.com https://embed.windy.com https://www.windy.com https://embed.waze.com https://sdr.noantri.org https://sdr-plus.i6iqx.it https://*.ingv.it https://terremoti.ingv.it https://map.blitzortung.org https://www.youtube.com https://www.youtube-nocookie.com https://*.protezionecivile.gov.it https://*.regione.lazio.it https://mappe.protezionecivile.gov.it; frame-ancestors 'self'; form-action 'self'; base-uri 'self'; object-src 'none'"
 </IfModule>
 
 # Cache — DISATTIVATA su richiesta del Gruppo (12/09/2026).

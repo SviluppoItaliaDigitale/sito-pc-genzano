@@ -2,6 +2,14 @@
 # Genzano di Roma.
 #
 # STATO: scheletro vuoto in attesa di dati ufficiali.
+# Ricerca del 07/12/2026: per il Lazio l'anagrafe dei DAE è tenuta da
+# ARES 118 (https://www.ares118.it/dae.html) e non è pubblica: si accede
+# con SPID o CIE solo per censire un apparecchio. Non risultano dataset
+# aperti della Regione (dati.lazio.it, dati.gov.it) né del Comune, e il
+# Piano di Protezione Civile Comunale non elenca DAE. Le mappe
+# collaborative (OpenStreetMap e app derivate) non sono fonti ufficiali:
+# non si usano. Il DAE consegnato al Gruppo dalla Regione il 16/03/2026 è
+# dotazione delle squadre, non un apparecchio fisso accessibile al pubblico.
 #
 # Riferimento normativo: Legge 4 agosto 2021, n. 116 ("BLSD per tutti")
 # che ha reso obbligatorio il registro pubblico dei DAE installati sul
