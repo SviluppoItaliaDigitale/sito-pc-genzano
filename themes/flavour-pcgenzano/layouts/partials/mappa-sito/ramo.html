@@ -26,7 +26,7 @@
 {{- end -}}
 {{- with $voci -}}
 {{- $lunga := gt (len .) 30 -}}
-{{- if $lunga }}<details class="ms-elenco"><summary>Le {{ len . }} pagine di questa sezione</summary>{{ end -}}
+{{- if $lunga }}<details class="ms-elenco"><summary>Le pagine di questa sezione</summary>{{ end -}}
 <ul class="ms-sotto{{ if eq $.livello 1 }} ms-sotto-primo{{ end }}">
 {{- range . -}}
   {{- $stato.SetInMap "mostrati" .url true -}}
