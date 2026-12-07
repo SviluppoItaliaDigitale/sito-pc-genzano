@@ -7,7 +7,7 @@ image: ""
 tts: false
 ---
 
-L'Accademia della prevenzione raccoglie quattro corsi brevi per chi vuole prepararsi alle emergenze con calma, a casa. Ogni corso ha poche lezioni e una verifica finale. Se superi la verifica, puoi stampare l'attestato con il tuo nome.
+L'Accademia della prevenzione raccoglie corsi brevi per chi vuole prepararsi alle emergenze con calma, a casa. Ogni corso ha poche lezioni e una verifica finale. Se superi la verifica, puoi stampare l'attestato con il tuo nome.
 
 Le lezioni riprendono le pagine del sito sui rischi, sul kit di emergenza, sul piano familiare e sul sistema di protezione civile. Ogni lezione porta il collegamento alla pagina da cui viene, per approfondire.
 

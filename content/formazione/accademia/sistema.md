@@ -1,6 +1,6 @@
 ---
 title: "Come funziona la protezione civile"
-description: "Le fasi della protezione civile, il rischio, chi fa che cosa e il ruolo del cittadino: quattro lezioni e una verifica con attestato."
+description: "Le fasi della protezione civile, il rischio, chi fa che cosa e il ruolo del cittadino: lezioni brevi e una verifica con attestato."
 date: 2026-12-07
 layout: "single"
 image: ""

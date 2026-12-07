@@ -38,8 +38,16 @@
     try { localStorage.setItem(CHIAVE, JSON.stringify(stato)); } catch (e) { /* memoria piena o negata */ }
   }
 
+  /* Data del giorno in ora locale (toISOString darebbe il giorno UTC:
+     dopo la mezzanotte italiana sarebbe ancora «ieri»). */
+  function oggiLocale() {
+    var d = new Date();
+    return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2);
+  }
+
   function dataEstesa(iso) {
-    var d = new Date(iso);
+    var p = String(iso).split('-');
+    var d = p.length === 3 ? new Date(+p[0], +p[1] - 1, +p[2]) : new Date(iso);
     if (isNaN(d.getTime())) return '';
     return d.toLocaleDateString('it-IT', { day: 'numeric', month: 'long', year: 'numeric' });
   }
@@ -173,6 +181,9 @@
         b.parentNode.hidden = false;
         disegna();
         b.addEventListener('click', function () {
+          /* Si rilegge la memoria prima di scrivere: un corso aperto in
+             un'altra scheda può averla cambiata, e non va sovrascritto. */
+          stato = leggi();
           var l = lezioniLette(stato, id).slice();
           var i = l.indexOf(lez);
           if (i === -1) l.push(lez); else l.splice(i, 1);
@@ -278,9 +289,10 @@
       if (ok) {
         risultato.appendChild(el('p', 'Corso superato. ' + (memoriaOk ? 'Il risultato resta salvato in questo browser e ' : '') + 'qui sotto puoi stampare l\'attestato.'));
         if (memoriaOk) {
+          stato = leggi(); /* come sopra: niente sovrascritture fra schede */
           var prima = stato.corsi[id];
           if (!prima || !prima.superato || perc >= prima.punteggio) {
-            stato.corsi[id] = { superato: true, punteggio: perc, data: new Date().toISOString().slice(0, 10) };
+            stato.corsi[id] = { superato: true, punteggio: perc, data: oggiLocale() };
             salva(stato);
           }
         }
