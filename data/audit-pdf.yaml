@@ -1,10 +1,10 @@
-ultimo_audit: '2026-12-07'
-totale: 154
+ultimo_audit: '2026-12-08'
+totale: 155
 riepilogo:
   ACCESSIBILE: 96
   PARZIALE: 2
   NON_ACCESSIBILE: 0
-  TERZO: 56
+  TERZO: 57
   ERRORE: 0
 documenti:
 - path: /allegati/2026/2026-05-08-dpc-art-39-rimborsi-volontari-lavoratori-autonomi.pdf
@@ -286,6 +286,21 @@ documenti:
   pages: 19
   errors: []
   text_chars_sample: 19185
+  origine: TERZO
+  origine_descrizione: Gazzetta Ufficiale della Repubblica Italiana (testi legislativi
+    originali)
+  verdict: TERZO
+- path: /allegati/2026/gazzetta-ufficiale-2026-12-07-n-285-stato-emergenza-brescia-bergamo-cremona.pdf
+  file: gazzetta-ufficiale-2026-12-07-n-285-stato-emergenza-brescia-bergamo-cremona.pdf
+  size_kb: 136.6
+  sha256: c8ddfb81e055705dca59edcf11b7bbf34cb471a7de009e7189536279d33b3eee
+  searchable: true
+  tagged: false
+  language: null
+  title: null
+  pages: 2
+  errors: []
+  text_chars_sample: 10549
   origine: TERZO
   origine_descrizione: Gazzetta Ufficiale della Repubblica Italiana (testi legislativi
     originali)
