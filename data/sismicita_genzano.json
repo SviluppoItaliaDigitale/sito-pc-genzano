@@ -1,12 +1,8 @@
 {
-  "aggiornato": "2026-12-07",
+  "aggiornato": "2026-12-08",
   "giorni": 7,
   "raggio_km": 30,
-  "numero": 1,
-  "piu_forte": {
-    "magnitudo": 1.6,
-    "luogo": "3 km SE Velletri (RM)",
-    "data": "2026-12-01"
-  },
+  "numero": 0,
+  "piu_forte": null,
   "fonte": "INGV, servizio FDSN webservices.ingv.it"
 }
