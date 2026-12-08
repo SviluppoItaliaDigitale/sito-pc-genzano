@@ -32,7 +32,7 @@ Queste schede sono **strumenti operativi pronti da stampare A4** per personale, 
 
 | Scheda | Quando usarla |
 |---|---|
-| [Checklist evacuazione paziente non autosufficiente](/formazione/kit-calamita-strutture-sanitarie/06-checklist-evacuazione-paziente.html) | 1 scheda per paziente trasferito. Bag 72h + ausili + presidi. |
+| [Checklist evacuazione paziente non autosufficiente](/formazione/kit-calamita-strutture-sanitarie/06-checklist-evacuazione-paziente.html) | 1 scheda per paziente trasferito. Bag (72h indicative) + ausili + presidi. |
 | [Protocollo "Non separare la coppia"](/formazione/kit-calamita-strutture-sanitarie/07-protocollo-non-separare-coppia.html) | Coniugi/conviventi nella struttura. Tenerli insieme ogni volta che lo scenario lo consente. |
 | [Triage geriatrico per priorità logistica](/formazione/kit-calamita-strutture-sanitarie/08-triage-geriatrico-salt.html) | Verde/Giallo/Arancione/Rosso per ordine di evacuazione (ispirato a SALT, da adattare con la direzione sanitaria). |
 | [Comunicazione coi familiari in emergenza](/formazione/kit-calamita-strutture-sanitarie/09-comunicazione-familiari.html) | Una persona dedicata. Cosa dire, cosa NON dire, template telefonata. |
