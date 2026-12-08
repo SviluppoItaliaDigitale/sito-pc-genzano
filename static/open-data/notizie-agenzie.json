@@ -5,16 +5,160 @@
    "https://www.ansa.it/sito/notizie/cronaca/cronaca_rss.xml",
    "https://www.adnkronos.com/RSS_PrimaPagina.xml"
   ],
-  "generato": "2026-12-07T22:00:26+00:00",
+  "generato": "2026-12-08T07:28:40+00:00",
   "nota": "Titoli e link dai feed RSS pubblici delle agenzie, con attribuzione. Copia locale per lettura same-origin dalla Sala situazioni."
  },
  "count": 30,
  "notizie": [
   {
-   "data": "2026-12-07T21:47:58+00:00",
+   "data": "2026-12-08T07:12:00+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Garlasco, l'avvocata di Stasi in tv: \"Perché credo nell'innocenza di Alberto? Nessuno ha mai letto le carte\"",
+   "url": "https://www.adnkronos.com/cronaca/garlasco-avvocata-bocellari-stasi-tv-lo-stato-delle-cose_1sWuMMTYVoUPkbOqS7k57i"
+  },
+  {
+   "data": "2026-12-08T06:45:57+00:00",
    "fonte": "ANSA",
-   "titolo": "Serie A: Fiorentina batte Cagliari 2-1 CRONACA e FOTO",
-   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/07/serie-a-in-campo-fiorentina-cagliari-2-1-cronaca-e-foto_8d0a1f45-cdbb-4632-a95c-7b6d3c25118f.html"
+   "titolo": "Bollorè schiaffeggiato mentre entra in Tribunale a Parigi",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/07/bollore-schiaffeggiato-mentre-entra-in-tribunale-a-parigi_885e8d4a-cd69-4c00-83d4-6c06c5b03279.html"
+  },
+  {
+   "data": "2026-12-08T06:43:09+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "De Gennaro, la figlia di Borsellino: \"Il suo suicidio un atto di coraggio? Sono indignata\"",
+   "url": "https://www.adnkronos.com/cronaca/fiammetta-borsellino-de-gennaro-quarta-repubblica_5CY5VDpFugeAq5z1fUuSSc"
+  },
+  {
+   "data": "2026-12-08T06:42:20+00:00",
+   "fonte": "ANSA",
+   "titolo": "Alla Scala contestata Liliana Segre. Dieci minuti di applausi per l'Otello",
+   "url": "https://www.ansa.it/sito/notizie/cultura/teatro/2026/12/07/alla-scala-dieci-minuti-di-applausi-e-qualche-buu-a-otello-e-regia_d53a99ce-cbde-4cd4-889a-824ac2e67723.html"
+  },
+  {
+   "data": "2026-12-08T06:19:18+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Ucraina, oggi Zelensky in Finlandia per vertice sulla sicurezza. Dagli Usa: \"Da Hegseth stop aiuti a Kiev in caso di shutdown\"",
+   "url": "https://www.adnkronos.com/internazionale/esteri/guerra-russia-ucraina-zelensky-finlandia-hegseth-ultime-news_4X0LvAmVXxL7FbDP4DSCdG"
+  },
+  {
+   "data": "2026-12-08T06:15:50+00:00",
+   "fonte": "ANSA",
+   "titolo": "Giorgia Meloni la seconda più apprezzata in Europa dopo il Papa",
+   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/08/giorgia-meloni-la-seconda-piu-apprezzata-in-europa-dopo-il-papa_a5913eb0-7b8f-4bc0-905c-f83228992016.html"
+  },
+  {
+   "data": "2026-12-08T06:05:45+00:00",
+   "fonte": "ANSA",
+   "titolo": "A Mariah Carey l'inno nazionale Usa al Super Bowl",
+   "url": "https://www.ansa.it/sito/notizie/sport/2026/12/08/a-mariah-carey-linno-nazionale-usa-al-super-bowl_3fdf47ec-0084-4b3b-bc7d-3b53843918c4.html"
+  },
+  {
+   "data": "2026-12-08T05:51:03+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "SuperEnalotto e Lotto, l'estrazione di oggi martedì 8 dicembre non ci sarà: le date del recupero",
+   "url": "https://www.adnkronos.com/cronaca/lotto-superenalotto-estrazione-immacolata-8-dicembre_2Qtxk9MLh25cJ9MMD3tSte"
+  },
+  {
+   "data": "2026-12-08T05:48:07+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Belve, gli ospiti della terza puntata: Matano, Gregoraci e Guanciale",
+   "url": "https://www.adnkronos.com/spettacoli/belve-fagnani-stasera-ospiti-matano-gregoraci-guanciale_2Y1VpYOSEruqWY1itevBmA"
+  },
+  {
+   "data": "2026-12-08T05:47:34+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Sci, inizia la stagione: dal casco all'assicurazione, il codice delle piste",
+   "url": "https://www.adnkronos.com/cronaca/sci-regole-codice-assicurazione-casco_6KM14VmDyXMhin6yj62hba"
+  },
+  {
+   "data": "2026-12-07T23:19:44+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "Garlasco, l'inchiesta sulle anomalie del Ris potrebbe allargarsi",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/08/garlasco-linchiesta-sulle-anomalie-del-ris-potrebbe-allargarsi_d1e77a23-83d9-420c-8b77-9b1e4dcf5a5a.html"
+  },
+  {
+   "data": "2026-12-07T23:18:09+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "Sit in senza preavviso, sanzionata una consigliera del Friuli Venezia Giulia",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/08/sit-in-senza-preavviso-sanzionata-una-consigliera-del-friuli-venezia-giulia_969292da-6ba2-49fb-955f-cdcd1b627390.html"
+  },
+  {
+   "data": "2026-12-07T23:14:51+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "Terminate le operazioni di travaso dalla cisterna",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/07/incidente-tra-camion-e-cisterna-gpl-a1-chiusa-tra-incisa-e-valdarno_5d1f23d3-d1d2-42da-8c40-0de76bfe73f6.html"
+  },
+  {
+   "data": "2026-12-07T23:10:36+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Israele, da Gaza all'Iran passando per gli Accordi di Abramo: i dossier caldi per Eisenkot",
+   "url": "https://www.adnkronos.com/internazionale/esteri/israele-eisenkot-governo-dossier-caldi_1lMJbLvRhJhFX6aMRW34CE"
+  },
+  {
+   "data": "2026-12-07T23:10:09+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Dopo Gaza Riviera un Crimea resort di lusso, la proposta degli inviati di Trump per arrivare a un accordo di pace tra Russia e Ucraina",
+   "url": "https://www.adnkronos.com/internazionale/esteri/ucraina-russia-crimea-resor-usa_42gZFrVyS5D8b7gawPz532"
+  },
+  {
+   "data": "2026-12-07T23:09:52+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "#AccadeOggi",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/08/accadeoggi_dd38a7d3-309c-4e12-a6b9-d7b1590e0cf6.html"
+  },
+  {
+   "data": "2026-12-07T23:09:38+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Meteo Immacolata, resiste l'alta pressione: ma dal weekend torna il freddo",
+   "url": "https://www.adnkronos.com/cronaca/previsioni-meteo-7-dicembre-pioggia-neve-freddo_3yYYZa0BDrGgYRzw6HVv92"
+  },
+  {
+   "data": "2026-12-07T23:09:15+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Tartufo bianchetto e le proprietà antiaging, studio italiano apre nuove prospettive: i benefici",
+   "url": "https://www.adnkronos.com/cronaca/tartufo-bianchetto-antiaging-benefici_5i1cwxIbR7Docvvwxj70Bq"
+  },
+  {
+   "data": "2026-12-07T23:08:39+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Giorgetti: \"14 miliardi in più per gli italiani con l’aumento dei tassi\". Allarme su debito, energia e bolla tech",
+   "url": "https://www.adnkronos.com/economia/giorgetti-conti-pubblici-allarme-debito-energia-tech_4XiyvPHPwhXEwxNF4m6Rle"
+  },
+  {
+   "data": "2026-12-07T23:02:22+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Dieci minuti di applausi per 'Otello': ma alla Prima della Scala il loggione fischia tenore e regista",
+   "url": "https://www.adnkronos.com/spettacoli/prima-scala-otello-ovazione-fischi_YYsKXkUMpNSVI7uWGMk9a"
+  },
+  {
+   "data": "2026-12-07T22:27:24+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "È morto Franco Freda, l'ideologo nero della strage di Piazza Fontana",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/07/e-morto-franco-freda-lideologo-nero-di-piazza-fontana_05424142-4592-484c-91bd-19b136b887cb.html"
+  },
+  {
+   "data": "2026-12-07T22:25:39+00:00",
+   "fonte": "ANSA",
+   "titolo": "Marine Le Pen divide il centrodestra in Italia",
+   "url": "https://www.ansa.it/sito/notizie/politica/2026/12/07/marine-le-pen-divide-il-centrodestra-in-italia_e21fd89c-ac80-47d6-b7b1-e245460a970a.html"
+  },
+  {
+   "data": "2026-12-07T22:20:37+00:00",
+   "fonte": "ANSA",
+   "titolo": "Mattarella: 'Guerre di oggi aggrediscono i popoli, tornare al diritto internazionale'",
+   "url": "https://www.ansa.it/sito/notizie/politica/2026/12/07/mattarella-tra-gaza-e-ucraina-ormai-si-aggrediscono-i-popoli.-per-le-violazioni-servono_e7e97284-62e1-4072-80de-bc6b563af124.html"
+  },
+  {
+   "data": "2026-12-07T22:18:56+00:00",
+   "fonte": "ANSA",
+   "titolo": "Zelensky: 'Meloni un'amica, ma continueremo ad attaccare le navi russe'",
+   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/07/zelensky-meloni-unamica-ma-continueremo-ad-attaccare-le-navi-russe.-_e52956c8-6b70-4ced-8f63-54d990f9ffe3.html"
+  },
+  {
+   "data": "2026-12-07T22:12:01+00:00",
+   "fonte": "ANSA",
+   "titolo": "Galliani indagato per fatture false, terremoto sul voto in Figc",
+   "url": "https://www.ansa.it/sito/notizie/sport/2026/12/07/trasferimento-di-caprari-adriano-galliani-indagato-per-false-fatture_47a71dce-4f07-4529-a550-abe916338cdf.html"
   },
   {
    "data": "2026-12-07T21:31:43+00:00",
@@ -35,12 +179,6 @@
    "url": "https://www.ansa.it/canale_legalita_scuola/notizie/mim/2026/12/07/circolare-valditara-in-classe-promuovere-iniziative-sul-natale_42c81fc5-0a35-4205-b3d9-e34c896316a6.html"
   },
   {
-   "data": "2026-12-07T21:29:57+00:00",
-   "fonte": "ANSA",
-   "titolo": "La Fed verso l'aumento dei tassi, Trump alla finestra",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/07/la-fed-verso-laumento-dei-tassi-trump-alla-finestra_1967b504-ef40-44b8-9346-4a4f0057f65e.html"
-  },
-  {
    "data": "2026-12-07T21:28:00+00:00",
    "fonte": "ANSA",
    "titolo": "Sale il gettito Irpef a Regioni e Comuni, 22,6 miliardi nel 2025",
@@ -51,144 +189,6 @@
    "fonte": "ANSA",
    "titolo": "Stellantis, a Mirafiori un solo turno e 330 giovani interinali non confermati",
    "url": "https://www.ansa.it/sito/notizie/economia/2026/12/07/stellantis-a-mirafiori-da-gennaio-un-solo-turno-e-330-interinali-non-confermati_1a4fc286-291b-4dff-8c86-a6d65f46bc9a.html"
-  },
-  {
-   "data": "2026-12-07T21:25:49+00:00",
-   "fonte": "ANSA",
-   "titolo": "Auto elettriche e ibride possono entrare nelle Ztl, lo ha deciso il Consiglio di Stato",
-   "url": "https://www.ansa.it/canale_motori/notizie/istituzioni/2026/12/07/auto-elettriche-e-ibride-possono-entrare-nelle-ztl-lo-ha-deciso-il-consiglio-di-stato_d5884f31-eb6c-415c-a06c-7d67e414940c.html"
-  },
-  {
-   "data": "2026-12-07T21:23:13+00:00",
-   "fonte": "ANSA",
-   "titolo": "Alla Scala dieci minuti di applausi e qualche buu a Otello e regia",
-   "url": "https://www.ansa.it/sito/notizie/cultura/teatro/2026/12/07/alla-scala-dieci-minuti-di-applausi-e-qualche-buu-a-otello-e-regia_d53a99ce-cbde-4cd4-889a-824ac2e67723.html"
-  },
-  {
-   "data": "2026-12-07T21:01:58+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "L'ultima Prima di Sala, in piazza Scala contestano Liliana Segre",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/07/lultima-prima-di-sala-in-piazza-scala-contestano-liliana-segre_ce994fa7-173d-4389-8cb0-9940fc4b9a2f.html"
-  },
-  {
-   "data": "2026-12-07T20:48:28+00:00",
-   "fonte": "ANSA",
-   "titolo": "Cuoco cinese ucciso in metro a Brooklyn, la rabbia di New York",
-   "url": "https://www.ansa.it/sito/notizie/mondo/africa/2026/12/07/cuoco-cinese-ucciso-in-metro-a-brooklyn-la-rabbia-di-new-york_ca48ffd0-95af-49e1-af18-e333299231cb.html"
-  },
-  {
-   "data": "2026-12-07T20:40:40+00:00",
-   "fonte": "ANSA",
-   "titolo": "Tensione nella maggioranza, si cerca l'intesa sul condono",
-   "url": "https://www.ansa.it/sito/notizie/politica/2026/12/07/tensione-nella-maggioranza-si-cerca-lintesa-sul-condono_ccfeaab6-6029-4d85-af9f-f34640d9bd6e.html"
-  },
-  {
-   "data": "2026-12-07T20:31:06+00:00",
-   "fonte": "ANSA",
-   "titolo": "Galliani indagato per fatture false, terremoto sul voto in Figc",
-   "url": "https://www.ansa.it/sito/notizie/sport/2026/12/07/trasferimento-di-caprari-adriano-galliani-indagato-per-false-fatture_47a71dce-4f07-4529-a550-abe916338cdf.html"
-  },
-  {
-   "data": "2026-12-07T20:16:23+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Roberto Bolle in frac verdiano e Patti Smith 'wild': i look della Prima della Scala tra velluto e paillettes",
-   "url": "https://www.adnkronos.com/spettacoli/prima-scala-look_sPrVQRTdq5uIPWbxEsxPS"
-  },
-  {
-   "data": "2026-12-07T19:29:30+00:00",
-   "fonte": "ANSA",
-   "titolo": "Mattarella: 'Guerre di oggi aggrediscono i popoli, tornare al diritto internazionale'",
-   "url": "https://www.ansa.it/sito/notizie/politica/2026/12/07/mattarella-tra-gaza-e-ucraina-ormai-si-aggrediscono-i-popoli.-per-le-violazioni-servono_e7e97284-62e1-4072-80de-bc6b563af124.html"
-  },
-  {
-   "data": "2026-12-07T19:25:45+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Reagisce a una rapina, 61enne ucciso con due colpi di pistola",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/07/reagisce-a-una-rapina-61enne-ucciso-con-due-colpi-di-pistola_57f4277c-f80d-4c02-889a-b282161019ac.html"
-  },
-  {
-   "data": "2026-12-07T19:18:11+00:00",
-   "fonte": "ANSA",
-   "titolo": "La fronda tiene in bilico Eisenkot, la fiducia entro la settimana",
-   "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/07/lo-speaker-della-knesset-annuncera-oggi-il-nuovo-governo-israeliano-la-fiducia-entro_e5d53e8d-b7b4-4bef-8fd6-3c1a4044e4d0.html"
-  },
-  {
-   "data": "2026-12-07T19:13:57+00:00",
-   "fonte": "ANSA",
-   "titolo": "Sotto l'albero torna Harry Potter, la serie che riaccende la magia",
-   "url": "https://www.ansa.it/sito/notizie/cultura/serietv/2026/12/07/sotto-lalbero-torna-harry-potter-la-serie-che-riaccende-la-magia_b4493c9c-b3fe-4e36-8977-c886a762744d.html"
-  },
-  {
-   "data": "2026-12-07T19:13:15+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Norvegia, due dottorande palermitane gravemente ferite in un incidente",
-   "url": "https://www.adnkronos.com/cronaca/norvegia-incidente-ferite-dottorande-palermo_1lqcLbkAezcwXJsdt3WnwU"
-  },
-  {
-   "data": "2026-12-07T19:12:47+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Sondaggio Tg La7, Fratelli d'Italia cresce e il centrodestra recupera: il voto oggi",
-   "url": "https://www.adnkronos.com/politica/sondaggio-tg-la7-elezioni-voto-oggi-7-dicembre_6cfTNcVQooShXC9Y2bI2Za"
-  },
-  {
-   "data": "2026-12-07T19:09:42+00:00",
-   "fonte": "ANSA",
-   "titolo": "Zelensky si aggrappa a Londra: 'Mosca ci odia e vuole colpire la City'",
-   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/07/media-aereo-governativo-usa-arriva-a-mosca-e-riparte-dopo-unora_e52956c8-6b70-4ced-8f63-54d990f9ffe3.html"
-  },
-  {
-   "data": "2026-12-07T18:33:04+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Quindicenne attraversa i binari e viene travolto da un Frecciarossa: tragedia a Firenze",
-   "url": "https://www.adnkronos.com/cronaca/firenze-rifredi-15enne-morto-travolto-frecciarossa-stazione-rifredi_6Td2cigMDd5M6hsPy3WEsl"
-  },
-  {
-   "data": "2026-12-07T18:28:00+00:00",
-   "fonte": "ANSA",
-   "titolo": "Enrico Mentana ha deciso: 'Vado a Tv8'",
-   "url": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/07/mentana-sono-felice-di-annunciare-la-mia-decisione-di-entrare-nel-gruppo-sky_661e65a7-1493-46de-82e9-71d8743a5797.html"
-  },
-  {
-   "data": "2026-12-07T18:05:31+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Attraversa i binari, 15enne muore investito da un treno a Firenze",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/07/attraversa-i-binari-15enne-muore-investito-da-un-treno-a-firenze_0a8b335f-c2ac-4b64-b212-a4b572ca7518.html"
-  },
-  {
-   "data": "2026-12-07T18:04:49+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Passeggero ubriaco sul volo Barcellona-Bucarest: aereo costretto ad atterrare a Venezia",
-   "url": "https://www.adnkronos.com/cronaca/passeggero-ubriaco-volo-barcellona-bucarest_6WoI5jD0rPW4j5s3udJkaV"
-  },
-  {
-   "data": "2026-12-07T18:03:30+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Ucraina, la svolta della Germania: darà a Kiev informazioni su obiettivi da colpire in Russia",
-   "url": "https://www.adnkronos.com/internazionale/esteri/ucraina-germania-obiettivi-russia-intelligence_4iqQwG3COsm0pM0qesy2ZG"
-  },
-  {
-   "data": "2026-12-07T17:57:58+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Antonelli e il post d'affetto a Wolff: \"Grazie Toto, hai creduto in me\"",
-   "url": "https://www.adnkronos.com/sport/f1-antonelli-wolff_2EL8mthlgt7HMJaee7ohE4"
-  },
-  {
-   "data": "2026-12-07T17:54:03+00:00",
-   "fonte": "ANSA",
-   "titolo": "È morto Franco Freda, l'ideologo nero di Piazza Fontana",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/07/e-morto-franco-freda-lideologo-nero-di-piazza-fontana_05424142-4592-484c-91bd-19b136b887cb.html"
-  },
-  {
-   "data": "2026-12-07T17:49:46+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Ucciso davanti al figlio, condannati i due imputati maggiorenni",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/07/ucciso-davanti-al-figlio-condannati-i-due-imputati-maggiorenni_cfff875c-f0d6-4ee9-a312-02c7c937a816.html"
-  },
-  {
-   "data": "2026-12-07T17:48:10+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Lite per un parcheggio a La Spezia, 61enne cade e muore",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/07/lite-per-un-parcheggio-alla-spezia-morto-61enne_acc7868e-47a0-4bb5-a01b-dd2fb8ff79f0.html"
   }
  ]
 }
