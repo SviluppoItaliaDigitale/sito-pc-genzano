@@ -16,7 +16,7 @@ Questo kit raccoglie schede semplici da stampare e compilare, utili per genitori
 |---|---|
 | [Guida operatori](/formazione/kit-calamita-neonati/00-guida-operatori.html) | **Leggere prima.** Priorità immediate, allattamento, igiene, temperatura, segnali di attenzione e quando chiamare il 112. |
 | [Carta d'identità di emergenza](/formazione/kit-calamita-neonati/01-carta-identita-neonato.html) | Per raccogliere anagrafica, alimentazione, salute, pediatra, allergie e contatti. Da tenere con i documenti o nella borsa del bambino. |
-| [Kit evacuazione 72 ore](/formazione/kit-calamita-neonati/02-checklist-kit-evacuazione.html) | Promemoria per preparare una borsa essenziale: pannolini, cambi, alimentazione, igiene, farmaci, documenti e oggetti di conforto. Da aggiornare periodicamente. |
+| [Kit evacuazione](/formazione/kit-calamita-neonati/02-checklist-kit-evacuazione.html) | Promemoria per preparare una borsa essenziale: pannolini, cambi, alimentazione, igiene, farmaci, documenti e oggetti di conforto. Da aggiornare periodicamente. |
 
 ## Riferimenti utili
 
