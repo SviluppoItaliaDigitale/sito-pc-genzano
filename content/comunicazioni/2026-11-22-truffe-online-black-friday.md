@@ -9,6 +9,7 @@ autore: "Gruppo Comunale Volontari PC Genzano"
 image: "/images/2026-11-22-truffe-online-black-friday.webp"
 image_alt: "Schermo di computer con finestre di shopping online e simboli di allarme sicurezza, metafora del rischio di truffa"
 scadenza: "2026-12-01"
+archiviato: true
 area: "Lazio"
 allegati: []
 versione_facile: "2026-11-22-truffe-online-black-friday-facile"

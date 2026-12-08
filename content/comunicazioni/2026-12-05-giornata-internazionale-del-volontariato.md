@@ -58,4 +58,4 @@ Il percorso parte da un **corso base**, che dà le nozioni sul sistema, sui risc
 
 - [Nazioni Unite — International Volunteer Day (in inglese)](https://www.un.org/en/observances/volunteer-day)
 - [Normattiva — Decreto legislativo 2 gennaio 2018, n. 1 (Codice della protezione civile)](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2018-01-02;1)
-- [Dipartimento della Protezione Civile — Volontariato](https://www.protezionecivile.gov.it/it/approfondimento/volontariato/)
+- [Dipartimento della Protezione Civile — Il ruolo del volontariato nel Servizio nazionale](https://www.protezionecivile.gov.it/it/approfondimento/il-ruolo-del-volontariato-nel-servizio-nazionale/)
