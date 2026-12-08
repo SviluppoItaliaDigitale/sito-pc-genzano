@@ -19,7 +19,7 @@ social_punti:
 allegati:
   - titolo: "Gazzetta Ufficiale n. 285 del 7 dicembre 2026, pagine con la delibera (PDF)"
     url: "/allegati/2026/gazzetta-ufficiale-2026-12-07-n-285-stato-emergenza-brescia-bergamo-cremona.pdf"
-    dimensione: "140 KB"
+    dimensione: "137 KB"
 draft: false
 ---
 
