@@ -674,8 +674,8 @@ SOTT.forEach(f => {
   chiave(S(5) + MV, [XC, .72, 0], 0, 16, 2.55);
   tienti(5, [XC, .72, 0], 0, 16, 2.55);
   // 6 sulla strada: vicino al terzo bicchiere
-  chiave(S(6) + 1.1, [XC + 1.45, .75, 0], 10, 14, 1.6);
-  tienti(6, [XC + 1.45, .75, 0], 10, 14, 1.6);
+  chiave(S(6) + 1.1, [XC + .87, .75, 0], 10, 14, 1.6);
+  tienti(6, [XC + .87, .75, 0], 10, 14, 1.6);
   // 7 prima e dopo
   chiave(S(7) + MV, [XD, .35, 0], 0, 34, 2.1);
   tienti(7, [XD, .35, 0], 0, 34, 2.1);
@@ -795,7 +795,7 @@ SOTT.forEach(f => {
   // 16 in ferramenta
   const tFerr = Math.max(parola(16, 'ferramenta') - .3, S(16) + 1.0), tGrosso = Math.max(parola(16, 'grosso') - .3, tFerr + 1.2);
   scheda('ferramenta', 'Si compra in ferramenta', 'IN SACCHI', () => sacco.localToWorld(v3(0, .2, 0)), vs(-230, 250), tFerr, E(16) - .3, '#0e7490');
-  scheda('cucina', 'Va bene anche il sale grosso', 'QUELLO DA CUCINA', () => scatola.localToWorld(v3(0, .02, 0)), vs(60, 300), tGrosso, E(16) - .3, '#0e7490');
+  scheda('cucina', 'Va bene anche il sale grosso', 'QUELLO DA CUCINA', () => scatola.localToWorld(v3(0, -.072, 0)), vs(60, 300), tGrosso, E(16) - .3, '#0e7490');
   // 17 davanti a casa
   const tSpala = Math.max(parola(17, 'spala'), S(17) + MV + .1), tCucch = parola(17, 'cucchiaio') - .4, tPiante = parola(17, 'lontano') - .1;
   const tSparito = parola(17, 'sparito') - .2, tSpazza = parola(17, 'spazza');
@@ -1037,6 +1037,9 @@ SOTT.forEach(f => {
         if (i === 2) u = mix(mix(uT(0), uT(-21), ease.morbida(prog(t, tB[2] - .3, 1.2))), uT(-9), ease.morbida(prog(t, parola(6, '9') - .9, 1.4)));
         b.term.livello(u); b.term.zero(uT(0));
       });
+      // sulla strada conta solo il confronto fra salamoia e acqua diluita: il bicchiere d'acqua pura si ritira
+      const via0 = 1 - ease.morbida(prog(t, S(6) - .1, .8));
+      BICCHIERI[0].g.scale.setScalar(Math.max(via0, .001)); BICCHIERI[0].g.visible = via0 > .01;
       BICCHIERI[2].liq.material.color.setHex(0x6fb4f0).lerp(new THREE.Color(0xbfe0ff), sale2 * .6);
       // sale disciolto: 0, 12 e 30 puntini (schema), entrano dall'alto e si spargono
       let n = 0;
