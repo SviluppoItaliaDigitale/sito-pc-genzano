@@ -40,9 +40,13 @@ Con troppo freddo il sale funziona poco. Succede sotto i **-9 °C** circa.
 
 Il sale lavora meglio **prima** del ghiaccio. Un velo di acqua salata non fa attaccare il ghiaccio alla strada.
 
+Metti il sale **la sera**, se il marciapiede è bagnato e di notte fa freddo sotto zero.
+
 Se c'è molta neve, il sale non serve. Prima si toglie la neve con la pala. Poi si mette il sale.
 
 Di notte fai attenzione. L'acqua può gelare di nuovo.
+
+Il Comune mette il sale prima sulle strade grandi. Poi davanti a scuole e ospedali. Davanti a casa e al negozio il sale lo mettiamo noi.
 
 ## I danni del sale
 
@@ -61,7 +65,20 @@ La **sabbia** non scioglie il ghiaccio. Ma aiuta a non scivolare. Usala con trop
 3. Lascia un po' di spazio tra i granelli.
 4. Tieni il sale **lontano dalle piante**.
 5. Quando il ghiaccio non c'è più, **spazza via il sale**.
-6. Se hai un cane, lava le zampe con acqua tiepida.
+6. **Non buttare acqua** sul ghiaccio. L'acqua gela di nuovo.
+7. Se hai un cane, lava le zampe con acqua tiepida.
+
+## In auto
+
+Il ghiaccio sulla strada spesso **non si vede**. Sembra asfalto bagnato.
+
+Il ghiaccio arriva prima sui **ponti** e nei posti all'**ombra**.
+
+- Vai **piano**.
+- Stai **più lontano** dall'auto davanti.
+- Non frenare forte. Non girare il volante di colpo.
+
+Dal **15 novembre al 15 aprile**, in molte strade servono **gomme da neve** o **catene** in auto.
 
 Con il gelo **esci solo se serve**.
 

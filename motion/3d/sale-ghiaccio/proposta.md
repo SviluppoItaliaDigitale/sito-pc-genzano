@@ -64,11 +64,11 @@ Musica «scoperta», voce sempre in primo piano (−14 LUFS). Tutto in codice (t
 | Il cloruro attacca l'acciaio d'armatura e il cemento di strade e ponti; danni alla vegetazione | Pennsylvania DEP, Responsible salt use https://www.pa.gov/agencies/dep/programs-and-services/water/clean-water/responsible-salt-use ; Penn State Extension https://extension.psu.edu/environmental-hazards-of-road-salt |
 | Irrita le zampe, rovina le scarpe, danneggia le aiuole | sito, «Neve e ghiaccio: prepararsi per l'inverno rigido» del 02/12/2026, § Sale antighiaccio |
 | Sabbia: dà presa, non scioglie; si usa quando fa troppo freddo per il sale | Wisconsin Salt Wise tramite City of Madison https://www.cityofmadison.com/node/16261 ; capitolato Provincia di Savona («azione meccanica degli inerti») |
-| Circa un cucchiaio per metro quadro, granelli distanziati, spazzare il sale avanzato | Comune di Padova, «Neve: istruzioni per l'uso»; sito 20-30 g/m² (un cucchiaio di sale grosso pesa circa 20-25 g: coerente); City of Madison (granelli a circa 7-8 cm) |
+| Circa un cucchiaio per metro quadro, granelli distanziati, spazzare il sale avanzato | Comune di Padova, «Neve: istruzioni per l'uso» (un cucchiaio per m², senza grammi); Comune di Firenze, «Neve e ghiaccio» (20-30 g/m² preventivo sul ghiaccio, 50-80 g/m² curativo); City of Madison (granelli a circa 7-8 cm) |
 | Sale grosso da cucina va bene davanti a casa | Comune di Brescia, Piano neve 2024-25, Le buone prassi |
 
-Da verificare prima del render: peso reale di un cucchiaio di sale grosso (lo peso con una fonte), e il PDF del
-Comune di Padova letto per intero (finora visto solo l'estratto).
+Verificato il 09/12/2026: nessuna fonte ufficiale dà il peso di un cucchiaio di sale grosso, quindi l'articolo
+dice solo «un cucchiaio per metro quadro» (Padova) senza equivalenza in grammi.
 
 ## Aggiornamento del 09/12/2026: consigli su quando e dove salare, e sulla guida (24 frasi, circa 4 minuti e 24 secondi)
 
