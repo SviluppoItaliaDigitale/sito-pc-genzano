@@ -2,100 +2,100 @@
  "scene": [
   {
    "inizio": 0.0,
-   "durata": 9.79
+   "durata": 9.57
   },
   {
-   "inizio": 9.79,
-   "durata": 11.34
+   "inizio": 9.57,
+   "durata": 10.97
   },
   {
-   "inizio": 21.13,
-   "durata": 11.38
+   "inizio": 20.54,
+   "durata": 13.69
   },
   {
-   "inizio": 32.51,
-   "durata": 12.22
+   "inizio": 34.23,
+   "durata": 11.6
   },
   {
-   "inizio": 44.73,
-   "durata": 8.63
+   "inizio": 45.83,
+   "durata": 8.23
   },
   {
-   "inizio": 53.36,
-   "durata": 13.75
+   "inizio": 54.06,
+   "durata": 12.46
   },
   {
-   "inizio": 67.11,
-   "durata": 10.99
+   "inizio": 66.52,
+   "durata": 10.78
   },
   {
-   "inizio": 78.1,
-   "durata": 10.32
+   "inizio": 77.3,
+   "durata": 9.76
   },
   {
-   "inizio": 88.42,
-   "durata": 13.32
+   "inizio": 87.06,
+   "durata": 11.54
   },
   {
-   "inizio": 101.74,
-   "durata": 9.42
+   "inizio": 98.6,
+   "durata": 9.95
   },
   {
-   "inizio": 111.16,
-   "durata": 10.51
+   "inizio": 108.55,
+   "durata": 9.47
   },
   {
-   "inizio": 121.67,
-   "durata": 16.86
+   "inizio": 118.02,
+   "durata": 16.85
   },
   {
-   "inizio": 138.53,
-   "durata": 6.43
+   "inizio": 134.87,
+   "durata": 6.53
   },
   {
-   "inizio": 144.96,
-   "durata": 10.66
+   "inizio": 141.4,
+   "durata": 10.5
   },
   {
-   "inizio": 155.62,
-   "durata": 13.14
+   "inizio": 151.9,
+   "durata": 13.22
   },
   {
-   "inizio": 168.76,
-   "durata": 8.54
+   "inizio": 165.12,
+   "durata": 8.81
   },
   {
-   "inizio": 177.3,
-   "durata": 8.16
+   "inizio": 173.93,
+   "durata": 7.7
   },
   {
-   "inizio": 185.46,
-   "durata": 15.09
+   "inizio": 181.63,
+   "durata": 15.83
   },
   {
-   "inizio": 200.55,
-   "durata": 6.68
+   "inizio": 197.46,
+   "durata": 7.0
   },
   {
-   "inizio": 207.23,
-   "durata": 8.12
+   "inizio": 204.46,
+   "durata": 9.04
   },
   {
-   "inizio": 215.35,
-   "durata": 8.52
+   "inizio": 213.5,
+   "durata": 8.45
   },
   {
-   "inizio": 223.87,
-   "durata": 11.69
+   "inizio": 221.95,
+   "durata": 10.4
   },
   {
-   "inizio": 235.56,
-   "durata": 13.14
+   "inizio": 232.35,
+   "durata": 12.15
   },
   {
-   "inizio": 248.7,
-   "durata": 15.38
+   "inizio": 244.5,
+   "durata": 14.06
   }
  ],
- "totale": 264.08
+ "totale": 258.56
 }

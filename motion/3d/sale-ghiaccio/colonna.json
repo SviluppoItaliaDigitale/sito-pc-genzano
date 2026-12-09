@@ -6,217 +6,217 @@
   },
   {
    "file": "voce/line_2.wav",
-   "inizio": 10.24
+   "inizio": 10.02
   },
   {
    "file": "voce/line_3.wav",
-   "inizio": 21.58
+   "inizio": 20.99
   },
   {
    "file": "voce/line_4.wav",
-   "inizio": 32.96
+   "inizio": 34.68
   },
   {
    "file": "voce/line_5.wav",
-   "inizio": 45.18
+   "inizio": 46.28
   },
   {
    "file": "voce/line_6.wav",
-   "inizio": 53.81
+   "inizio": 54.51
   },
   {
    "file": "voce/line_7.wav",
-   "inizio": 67.56
+   "inizio": 66.97
   },
   {
    "file": "voce/line_8.wav",
-   "inizio": 78.55
+   "inizio": 77.75
   },
   {
    "file": "voce/line_9.wav",
-   "inizio": 88.87
+   "inizio": 87.51
   },
   {
    "file": "voce/line_10.wav",
-   "inizio": 102.19
+   "inizio": 99.05
   },
   {
    "file": "voce/line_11.wav",
-   "inizio": 111.61
+   "inizio": 109.0
   },
   {
    "file": "voce/line_12.wav",
-   "inizio": 122.12
+   "inizio": 118.47
   },
   {
    "file": "voce/line_13.wav",
-   "inizio": 138.98
+   "inizio": 135.32
   },
   {
    "file": "voce/line_14.wav",
-   "inizio": 145.41
+   "inizio": 141.85
   },
   {
    "file": "voce/line_15.wav",
-   "inizio": 156.07
+   "inizio": 152.35
   },
   {
    "file": "voce/line_16.wav",
-   "inizio": 169.21
+   "inizio": 165.57
   },
   {
    "file": "voce/line_17.wav",
-   "inizio": 177.75
+   "inizio": 174.38
   },
   {
    "file": "voce/line_18.wav",
-   "inizio": 185.91
+   "inizio": 182.08
   },
   {
    "file": "voce/line_19.wav",
-   "inizio": 201.0
+   "inizio": 197.91
   },
   {
    "file": "voce/line_20.wav",
-   "inizio": 207.68
+   "inizio": 204.91
   },
   {
    "file": "voce/line_21.wav",
-   "inizio": 215.8
+   "inizio": 213.95
   },
   {
    "file": "voce/line_22.wav",
-   "inizio": 224.32
+   "inizio": 222.4
   },
   {
    "file": "voce/line_23.wav",
-   "inizio": 236.01
+   "inizio": 232.8
   },
   {
    "file": "voce/line_24.wav",
-   "inizio": 249.15
+   "inizio": 244.95
   }
  ],
- "durata": 264.08,
+ "durata": 258.56,
  "scene": [
   {
    "inizio": 0.0,
-   "durata": 9.79
+   "durata": 9.57
   },
   {
-   "inizio": 9.79,
-   "durata": 11.34
+   "inizio": 9.57,
+   "durata": 10.97
   },
   {
-   "inizio": 21.13,
-   "durata": 11.38
+   "inizio": 20.54,
+   "durata": 13.69
   },
   {
-   "inizio": 32.51,
-   "durata": 12.22
+   "inizio": 34.23,
+   "durata": 11.6
   },
   {
-   "inizio": 44.73,
-   "durata": 8.63
+   "inizio": 45.83,
+   "durata": 8.23
   },
   {
-   "inizio": 53.36,
-   "durata": 13.75
+   "inizio": 54.06,
+   "durata": 12.46
   },
   {
-   "inizio": 67.11,
-   "durata": 10.99
+   "inizio": 66.52,
+   "durata": 10.78
   },
   {
-   "inizio": 78.1,
-   "durata": 10.32
+   "inizio": 77.3,
+   "durata": 9.76
   },
   {
-   "inizio": 88.42,
-   "durata": 13.32
+   "inizio": 87.06,
+   "durata": 11.54
   },
   {
-   "inizio": 101.74,
-   "durata": 9.42
+   "inizio": 98.6,
+   "durata": 9.95
   },
   {
-   "inizio": 111.16,
-   "durata": 10.51
+   "inizio": 108.55,
+   "durata": 9.47
   },
   {
-   "inizio": 121.67,
-   "durata": 16.86
+   "inizio": 118.02,
+   "durata": 16.85
   },
   {
-   "inizio": 138.53,
-   "durata": 6.43
+   "inizio": 134.87,
+   "durata": 6.53
   },
   {
-   "inizio": 144.96,
-   "durata": 10.66
+   "inizio": 141.4,
+   "durata": 10.5
   },
   {
-   "inizio": 155.62,
-   "durata": 13.14
+   "inizio": 151.9,
+   "durata": 13.22
   },
   {
-   "inizio": 168.76,
-   "durata": 8.54
+   "inizio": 165.12,
+   "durata": 8.81
   },
   {
-   "inizio": 177.3,
-   "durata": 8.16
+   "inizio": 173.93,
+   "durata": 7.7
   },
   {
-   "inizio": 185.46,
-   "durata": 15.09
+   "inizio": 181.63,
+   "durata": 15.83
   },
   {
-   "inizio": 200.55,
-   "durata": 6.68
+   "inizio": 197.46,
+   "durata": 7.0
   },
   {
-   "inizio": 207.23,
-   "durata": 8.12
+   "inizio": 204.46,
+   "durata": 9.04
   },
   {
-   "inizio": 215.35,
-   "durata": 8.52
+   "inizio": 213.5,
+   "durata": 8.45
   },
   {
-   "inizio": 223.87,
-   "durata": 11.69
+   "inizio": 221.95,
+   "durata": 10.4
   },
   {
-   "inizio": 235.56,
-   "durata": 13.14
+   "inizio": 232.35,
+   "durata": 12.15
   },
   {
-   "inizio": 248.7,
-   "durata": 15.38
+   "inizio": 244.5,
+   "durata": 14.06
   }
  ],
  "musica": [
   {
    "file": "/root/.cache/suoni/Ice_Flow.mp3",
    "inizio": 0,
-   "fine": 122.07,
+   "fine": 118.42,
    "da": 0,
    "entrata": 1.5,
    "uscita": 2.5
   },
   {
    "file": "/root/.cache/suoni/Ice_Flow.mp3",
-   "inizio": 120.47,
-   "fine": 207.63,
+   "inizio": 116.82,
+   "fine": 204.86,
    "da": 20,
    "entrata": 2.5,
    "uscita": 2.5
   },
   {
    "file": "/root/.cache/suoni/Ice_Flow.mp3",
-   "inizio": 206.03,
-   "fine": 264.08,
+   "inizio": 203.26,
+   "fine": 258.56,
    "da": 30,
    "entrata": 2.5,
    "uscita": 3.5
@@ -226,7 +226,7 @@
   {
    "file": "suoni/vento.wav",
    "inizio": 0,
-   "fine": 9.79,
+   "fine": 9.57,
    "tipo": "ambiente",
    "entrata": 1,
    "uscita": 1.5
@@ -239,210 +239,210 @@
   },
   {
    "file": "suoni/passaggio.wav",
-   "evento": 9.79,
+   "evento": 9.57,
    "tipo": "colpo",
    "volume": -3
   },
   {
    "file": "suoni/cristallo.wav",
-   "evento": 23.94,
+   "evento": 24.05,
    "tipo": "colpo",
    "volume": 0
   },
   {
    "file": "suoni/passaggio.wav",
-   "evento": 53.36,
+   "evento": 54.06,
    "tipo": "colpo",
    "volume": -3
   },
   {
    "file": "suoni/passaggio.wav",
-   "evento": 78.1,
+   "evento": 77.3,
    "tipo": "colpo",
    "volume": -3
   },
   {
    "file": "suoni/passaggio.wav",
-   "evento": 88.42,
+   "evento": 87.06,
    "tipo": "colpo",
    "volume": -3
   },
   {
    "file": "suoni/vento.wav",
-   "inizio": 89.42,
-   "fine": 101.74,
+   "inizio": 88.06,
+   "fine": 98.6,
    "tipo": "ambiente",
    "entrata": 1.5,
    "uscita": 1.5
   },
   {
    "file": "suoni/granelli.wav",
-   "evento": 93.71,
+   "evento": 90.74,
    "tipo": "colpo",
    "volume": -2
   },
   {
    "file": "suoni/passaggio.wav",
-   "evento": 101.74,
+   "evento": 98.6,
    "tipo": "colpo",
    "volume": -3
   },
   {
    "file": "suoni/pala.wav",
-   "evento": 106.29,
+   "evento": 103.85,
    "tipo": "colpo",
    "volume": 0
   },
   {
    "file": "suoni/granelli.wav",
-   "evento": 107.77,
+   "evento": 105.21,
    "tipo": "colpo",
    "volume": -3
   },
   {
    "file": "suoni/vento.wav",
-   "inizio": 111.16,
-   "fine": 121.67,
+   "inizio": 108.55,
+   "fine": 118.02,
    "tipo": "ambiente",
    "entrata": 1,
    "uscita": 1.5
   },
   {
    "file": "suoni/passaggio.wav",
-   "evento": 121.67,
+   "evento": 118.02,
    "tipo": "colpo",
    "volume": -3
   },
   {
    "file": "suoni/pop.wav",
-   "evento": 125.09,
+   "evento": 121.58,
    "tipo": "colpo",
    "volume": -6
   },
   {
    "file": "suoni/pop.wav",
-   "evento": 126.69,
+   "evento": 123.16,
    "tipo": "colpo",
    "volume": -6
   },
   {
    "file": "suoni/pop.wav",
-   "evento": 128.5,
+   "evento": 124.95,
    "tipo": "colpo",
    "volume": -6
   },
   {
    "file": "suoni/pop.wav",
-   "evento": 131.64,
+   "evento": 128.05,
    "tipo": "colpo",
    "volume": -6
   },
   {
    "file": "suoni/passaggio.wav",
-   "evento": 144.96,
+   "evento": 141.4,
    "tipo": "colpo",
    "volume": -3
   },
   {
    "file": "suoni/passaggio.wav",
-   "evento": 155.62,
+   "evento": 151.9,
    "tipo": "colpo",
    "volume": -3
   },
   {
    "file": "suoni/motore.wav",
-   "evento": 156.62,
+   "evento": 152.9,
    "tipo": "colpo",
    "volume": -8
   },
   {
    "file": "suoni/granelli.wav",
-   "evento": 162.79,
+   "evento": 159.51,
    "tipo": "colpo",
    "volume": -6
   },
   {
    "file": "suoni/granelli.wav",
-   "evento": 163.59,
+   "evento": 160.01,
    "tipo": "colpo",
    "volume": -6
   },
   {
    "file": "suoni/granelli.wav",
-   "evento": 164.75,
+   "evento": 161.17,
    "tipo": "colpo",
    "volume": -6
   },
   {
    "file": "suoni/pala.wav",
-   "evento": 170.83,
+   "evento": 167.47,
    "tipo": "colpo",
    "volume": -3
   },
   {
    "file": "suoni/pop.wav",
-   "evento": 178.9,
+   "evento": 175.2,
    "tipo": "colpo",
    "volume": -6
   },
   {
    "file": "suoni/pop.wav",
-   "evento": 181.14,
+   "evento": 177.52,
    "tipo": "colpo",
    "volume": -6
   },
   {
    "file": "suoni/passaggio.wav",
-   "evento": 185.46,
+   "evento": 181.63,
    "tipo": "colpo",
    "volume": -3
   },
   {
    "file": "suoni/pala.wav",
-   "evento": 186.96,
+   "evento": 183.13,
    "tipo": "colpo",
    "volume": 0
   },
   {
    "file": "suoni/granelli.wav",
-   "evento": 188.77,
+   "evento": 185.68,
    "tipo": "colpo",
    "volume": 0
   },
   {
    "file": "suoni/scopa.wav",
-   "evento": 195.91,
+   "evento": 192.81,
    "tipo": "colpo",
    "volume": 0
   },
   {
    "file": "suoni/passaggio.wav",
-   "evento": 200.55,
+   "evento": 197.46,
    "tipo": "colpo",
    "volume": -3
   },
   {
    "file": "suoni/versa.wav",
-   "evento": 202.55,
+   "evento": 199.46,
    "tipo": "colpo",
    "volume": -2
   },
   {
    "file": "suoni/cristallo.wav",
-   "evento": 202.92,
+   "evento": 199.96,
    "tipo": "colpo",
    "volume": -6
   },
   {
    "file": "suoni/passaggio.wav",
-   "evento": 207.23,
+   "evento": 204.46,
    "tipo": "colpo",
    "volume": -3
   },
   {
    "file": "suoni/vento.wav",
-   "inizio": 215.35,
-   "fine": 223.87,
+   "inizio": 213.5,
+   "fine": 221.95,
    "tipo": "ambiente",
    "entrata": 1,
    "uscita": 1.5

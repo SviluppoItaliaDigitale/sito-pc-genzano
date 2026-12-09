@@ -798,7 +798,7 @@ SOTT.forEach(f => {
   const tSparito = parola(17, 'sparito') - .2, tSpazza = parola(17, 'spazza');
   scheda('cucchiaio', '1 cucchiaio ≈ 1 m²', 'GRANELLI DISTANZIATI', () => gH.localToWorld(v3(-.15, .2, .45)), vs(-80, 300), tCucch, tPiante - .1, '#facc15');
   scheda('aiuola', 'Lontano dalle piante', 'IL SALE LE SECCA', () => gH.localToWorld(v3(1.2, .5, -.4)), vs(-40, -320), tPiante, tSparito - .1, '#22a04b');
-  scheda('spazza', 'Spazza il sale che avanza', 'QUANDO IL GHIACCIO NON C\'È PIÙ', () => gH.localToWorld(v3(-.15, .2, .3)), vs(-60, 300), tSpazza - .1, E(17) - .3);
+  scheda('spazza', 'Spazza il sale rimasto', 'QUANDO IL GHIACCIO NON C\'È PIÙ', () => gH.localToWorld(v3(-.15, .2, .3)), vs(-60, 300), tSpazza - .1, E(17) - .3);
   // 18 niente acqua sul ghiaccio
   const tAcqua = Math.max(parola(18, 'acqua') - .4, S(18) + MV + .1), tGela = Math.max(parola(18, 'gela') - .2, tAcqua + 1.6);
   scheda('acqua', 'Niente acqua sul ghiaccio', 'CON LA TEMPERATURA SOTTO ZERO', () => secchio.localToWorld(v3(0, .18, 0)), vs(-200, -300), tAcqua, tGela - .2, '#ef4136');

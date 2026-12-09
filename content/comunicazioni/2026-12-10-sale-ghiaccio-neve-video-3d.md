@@ -20,7 +20,7 @@ social_punti:
   - "Il sale non scalda il ghiaccio: sciolto nel velo d'acqua che lo ricopre, impedisce alle molecole d'acqua di tornare ghiaccio."
   - "Sulla strada, sotto i −9 °C circa, il sale funziona sempre meno: lì serve la sabbia, che dà presa."
   - "Il sale arrugginisce auto e ponti, secca le piante, finisce nelle falde e irrita le zampe degli animali."
-  - "Quando il ghiaccio è sparito, spazza via il sale che avanza."
+  - "Quando il ghiaccio è sparito, spazza via il sale rimasto."
 social_crediti: "Musica: «Ice Flow» di Kevin MacLeod (incompetech.com), licenza CC BY 4.0. Voce sintetica: modello distribuito con licenza Coqui Public Model License (huggingface.co/coqui/XTTS-v2/blob/main/LICENSE.txt)."
 ---
 
@@ -63,7 +63,7 @@ E irrita le zampe degli animali, rovina scarpe e pavimenti.
 
 La sabbia non scioglie il ghiaccio, ma dà presa: è utile quando fa troppo freddo per il sale o vicino alle aiuole.
 
-Davanti a casa: spala prima, poi spargi poco sale, circa un cucchiaio per metro quadro, a granelli distanziati, lontano dalle piante. Quando il ghiaccio è sparito, spazza via il sale che avanza.
+Davanti a casa: spala prima, poi spargi poco sale, circa un cucchiaio per metro quadro, a granelli distanziati, lontano dalle piante. Quando il ghiaccio è sparito, spazza via il sale rimasto.
 
 Al rientro sciacqua con acqua tiepida le zampe del cane. Con il gelo esci solo se serve. In emergenza chiama il 112.
 </details>
@@ -103,7 +103,7 @@ La **sabbia** non scioglie il ghiaccio, ma dà presa. È utile quando fa troppo 
 1. **Spala prima** la neve.
 2. Spargi **poco sale**: circa **un cucchiaio per metro quadro** (20-30 grammi), a **granelli distanziati**.
 3. Tienilo **lontano dalle piante** e dalle aiuole.
-4. Quando il ghiaccio è sparito, **spazza via il sale che avanza**.
+4. Quando il ghiaccio è sparito, **spazza via il sale rimasto**.
 5. Al rientro sciacqua con **acqua tiepida** le zampe del cane.
 {{< /passi >}}
 

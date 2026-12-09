@@ -20,7 +20,7 @@ solo la scienza del sale e i consigli per chi sala davanti a casa.
 10. Il sale ha anche un prezzo. Arrugginisce le auto e il ferro dentro ponti e cemento, secca le piante, e il cloro finisce nei fiumi e nelle falde, dove fa male a pesci e piccoli animali.
 11. E irrita le zampe degli animali, rovina scarpe e pavimenti.
 12. La sabbia non scioglie il ghiaccio, ma dà presa: è utile quando fa troppo freddo per il sale o vicino alle aiuole.
-13. Davanti a casa: spala prima, poi spargi poco sale, circa un cucchiaio per metro quadro, a granelli distanziati, lontano dalle piante. Quando il ghiaccio è sparito, spazza via il sale che avanza.
+13. Davanti a casa: spala prima, poi spargi poco sale, circa un cucchiaio per metro quadro, a granelli distanziati, lontano dalle piante. Quando il ghiaccio è sparito, spazza via il sale rimasto.
 14. Al rientro sciacqua con acqua tiepida le zampe del cane. Con il gelo esci solo se serve. In emergenza chiama il centododici || In emergenza chiama il 112.
 
 Note sulla voce: «−6,7 °C» e «−21 °C» a schermo, in lettere nella voce; «112» letto «uno, uno, due»
