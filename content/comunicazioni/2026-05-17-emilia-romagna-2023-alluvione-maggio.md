@@ -68,7 +68,7 @@ L'alluvione del 2023 ha accelerato in Italia diversi processi:
 
 Le regole base, anche per il rischio alluvionale di pianura:
 
-1. **Conoscere se la propria casa è in zona alluvionabile**: la mappa è pubblica sulla pagina ISPRA "[ItaliaSicura](https://italiasicura.governo.it/)" o sui portali delle Autorità di bacino regionali.
+1. **Conoscere se la propria casa è in zona alluvionabile**: la mappa è pubblica sul portale ISPRA «[IdroGEO](https://idrogeo.isprambiente.it/app/)» o sui portali delle Autorità di bacino regionali.
 2. **In caso di allerta arancione/rossa**: spostare beni di valore ai piani alti, preparare il [kit di emergenza](/comunicazioni/2026-04-21-kit-emergenza-domestico-guida-pratica/), tenere il telefono carico, non scendere in scantinati o garage.
 3. **Durante l'alluvione**: salire ai piani alti, non camminare nell'acqua corrente (bastano 15 cm d'acqua che corre per far cadere una persona — e in pianura l'acqua è spesso opaca e nasconde tombini aperti, fili scoperti, mobili galleggianti), aspettare i soccorsi.
 4. **Dopo l'alluvione**: non rientrare prima del nullaosta delle autorità, bere l'acqua del rubinetto solo se ordinanze o avvisi del Comune non lo vietano, vaccinarsi contro il tetano se ci si ferisce.
