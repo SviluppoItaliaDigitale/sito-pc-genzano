@@ -855,7 +855,7 @@ SOTT.forEach(f => {
   const SCAMBI = [[sito(3, 0), tStacc1 - .9], [sito(3, 3), tStacc1 - .1], [sito(3, 5), tStacc1 + .7]];
   // scena 2: due molecole lasciano due posti vuoti; gli ioni ci si mettono sopra e le respingono
   const iP = sito(3, 1), iQ = sito(3, 4);
-  const PROVE = [[iP, tOst], [iQ, tOst + .8], [iP, tOst + 1.8], [iQ, tOst + 2.6]];
+  const PROVE = [[iP, tOst], [iQ, tOst + .8], [iP, tOst + 1.8], [iQ, tOst + 2.6], [iP, tOst + 3.6], [iQ, tOst + 4.4]].filter(e => e[1] + 1.0 < E(2) - .2);
   // scena 3: si staccano strato dopo strato (il più basso resta ghiaccio)
   const tStr = { 3: parola(3, 'staccano'), 2: parola(3, 'scioglie') - .6, 1: parola(3, 'diventa') - .8 };
   const durStr = { 3: 2.0, 2: 2.0, 1: 1.8 };

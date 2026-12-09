@@ -11,3 +11,7 @@ suoni/
 mix.wav
 *.log
 mix.rapporto.json
+rev1/
+rev2/
+provini-*/
+render*.log
