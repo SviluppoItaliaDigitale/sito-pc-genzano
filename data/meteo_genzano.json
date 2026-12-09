@@ -1,17 +1,17 @@
 {
-  "aggiornato": "2026-12-09T02:05",
+  "aggiornato": "2026-12-09T03:05",
   "data_lunga": "mercoledì 9 dicembre 2026",
-  "aggiornato_label": "mercoledì 9 dicembre 2026, ore 02:05",
+  "aggiornato_label": "mercoledì 9 dicembre 2026, ore 03:05",
   "alba": "07:24",
   "tramonto": "16:38",
   "corrente": {
-    "temp": 4.5,
-    "percepita": 1.4,
+    "temp": 4.6,
+    "percepita": 1.5,
     "cielo": "Coperto",
     "icona": "<g><g><ellipse cx=\"28.0\" cy=\"33.6\" rx=\"25.8\" ry=\"12.5\" fill=\"#cfd8e0\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><circle cx=\"16.8\" cy=\"28.0\" r=\"11.5\" fill=\"#cfd8e0\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><circle cx=\"36.8\" cy=\"25.6\" r=\"9.9\" fill=\"#cfd8e0\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><circle cx=\"28.0\" cy=\"20.8\" r=\"11.5\" fill=\"#cfd8e0\" stroke=\"#9aa7b4\" stroke-width=\"1\"/></g></g>",
-    "umidita": 71,
+    "umidita": 68,
     "vento": 6,
-    "raffiche": 18
+    "raffiche": 19
   },
   "giorni": [
     {
