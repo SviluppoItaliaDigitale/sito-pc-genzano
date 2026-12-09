@@ -21,7 +21,7 @@ Il **13 dicembre** è la festa di **Santa Lucia**, martire siciliana vissuta tra
 ### Storia
 - **nata** a Siracusa intorno al 283 d.C.;
 - **martire** nel 304 sotto l'imperatore Diocleziano;
-- **patrona** di Siracusa e di non vedenti;
+- **patrona** di Siracusa e dei non vedenti;
 - **iconografia**: con gli occhi su un vassoio (leggenda legata al supplizio);
 - **celebrazione** diffusa in Sicilia, nord Italia, Scandinavia.
 
@@ -125,7 +125,7 @@ La santa è patrona degli occhi. Una bella occasione per parlare di **salute ocu
 - **vista**: controlli regolari;
 - **isolamento**: rischio maggiore nel periodo buio.
 
-### Disabili visivi
+### Persone con disabilità visiva
 - **cani guida** affidabili in ogni stagione;
 - **orientamento** con bastoni bianchi;
 - **apps** per non vedenti (audiodescrizione ambientale);
@@ -153,7 +153,7 @@ Pur senza una tradizione specifica nel Lazio:
 ## La sera di Santa Lucia
 
 In molte zone d'Italia:
-- **bambini** scrivono lettera a Santa Lucia (invece/oltre a Babbo Natale);
+- **bambini** scrivono una lettera a Santa Lucia (invece/oltre a Babbo Natale);
 - **biscotti e latte** lasciati fuori;
 - **pomeriggio** di veglia aspettando i doni;
 - **mattina** del 13 con sorprese.

@@ -15,7 +15,7 @@ versione_facile: "2026-12-23-vigilia-vigilia-ultimi-preparativi-facile"
 draft: false
 ---
 
-Il **23 dicembre** è giornata tradizionalmente dedicata agli **ultimi preparativi** per il Natale. Spesa finale, pulizie veloci, organizzazione logistica. Qualche consiglio pratico per arrivare **sereni** alla vigilia.
+Il **23 dicembre** è la giornata tradizionalmente dedicata agli **ultimi preparativi** per il Natale. Spesa finale, pulizie veloci, organizzazione logistica. Qualche consiglio pratico per arrivare **sereni** alla vigilia.
 
 ## Supermercati affollati
 
@@ -34,16 +34,16 @@ Il **23 dicembre** è giornata tradizionalmente dedicata agli **ultimi preparati
 - **pazienza** verso cassieri e clienti.
 
 ### Cosa non dimenticare
-- **ingredienti** per cenone vigilia;
-- **ingredienti** per pranzo Natale;
+- **ingredienti** per il cenone della vigilia;
+- **ingredienti** per il pranzo di Natale;
 - **bevande** (acqua, vino, spumante, bibite);
-- **pane** (riprogrammato per non finirlo in anticipo);
+- **pane** (programmato per non finirlo in anticipo);
 - **dessert** (panettone, pandoro, dolci tradizionali);
 - **frutta** (mandarini, castagne, noci);
 - **cestino** per ospiti dell'ultimo minuto.
 
 ### Surgelati
-- **congelatore** pieno ma non stracolmo (air circulation);
+- **congelatore** pieno ma non stracolmo (circolazione dell'aria);
 - **scongelamento** programmato per domani;
 - **ricongelamento** NO;
 - **dopo scongelamento**: consumare entro 24-48h;
@@ -66,9 +66,9 @@ Il **23 dicembre** è giornata tradizionalmente dedicata agli **ultimi preparati
 - **perfezione**: va bene pulito, non immacolato.
 
 ### Sicurezza
-- **prodotti chimici** lontano da bambini;
+- **prodotti chimici** lontani dai bambini;
 - **ammoniaca + candeggina** = veleno (mai mescolare);
-- **aerazione** durante uso prodotti;
+- **aerazione** durante l'uso dei prodotti;
 - **guanti** per prodotti aggressivi;
 - **scale** sicure se si salgono (non da soli).
 
@@ -112,7 +112,7 @@ Il **23 dicembre** è giornata tradizionalmente dedicata agli **ultimi preparati
 - **parcheggi** difficili ovunque;
 - **rispetto** di chi è in strada per lavoro (corrieri, medici, volontari).
 
-## Mostre e arrivi
+## Ospiti e arrivi
 
 ### Se ospiti
 - **camera** predisposta (lenzuola pulite);
@@ -198,7 +198,7 @@ Chi lavora il 23-24 dicembre merita gratitudine. Se entriamo in un negozio, **ri
 - **incendi** (camino, fornelli).
 
 ### Come reagire
-- **112** per serie;
+- **112** per casi gravi;
 - **Centro Antiveleni** Policlinico Gemelli: **06 3054343**;
 - **primo soccorso** di base;
 - **farmaci** (antistaminici, paracetamolo) a portata;
@@ -213,7 +213,7 @@ Chi lavora il 23-24 dicembre merita gratitudine. Se entriamo in un negozio, **ri
 
 ## La vigilia della vigilia
 
-**23 dicembre** è un momento **sospeso**:
+Il **23 dicembre** è un momento **sospeso**:
 - **fretta** ma anche **attesa**;
 - **stress** ma anche **gioia**;
 - **lavoro** ma anche **festa che viene**;

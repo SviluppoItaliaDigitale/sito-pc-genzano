@@ -158,9 +158,9 @@ Se hai un vicino, parente, amico anziano solo, attenzione a:
 
 ### Se hai possibilità
 - **invitare** un anziano solo a pranzo;
-- **preparargli** piatto se non può spostarsi;
+- **preparargli** un piatto se non può spostarsi;
 - **stare un'ora** insieme;
-- **portare** dolce o panettone;
+- **portare** un dolce o un panettone;
 - **chiedere** ricordi;
 - **fare una foto**.
 
@@ -181,7 +181,7 @@ Se hai un vicino, parente, amico anziano solo, attenzione a:
 ## Emergenze
 
 ### Cadute
-- **112** per serie;
+- **112** per cadute gravi;
 - **113** ormai sostituito dal 112;
 - **guardia medica** per interventi non urgenti;
 - **familiari** immediatamente avvisati.
@@ -193,7 +193,7 @@ Se hai un vicino, parente, amico anziano solo, attenzione a:
 - **informazioni** chiare ai soccorritori.
 
 ### Sintomi di infarto o ictus
-- **riconoscere**: dolore al petto, paralisi facciale, incapacità di parlare, perdita forza in un lato;
+- **riconoscere**: dolore al petto, paralisi facciale, incapacità di parlare, perdita di forza da un lato;
 - **112** subito;
 - **non** far camminare;
 - **non** dare da bere/mangiare.
@@ -201,7 +201,7 @@ Se hai un vicino, parente, amico anziano solo, attenzione a:
 ## Truffe agli anziani
 
 Il **Natale** è periodo **critico** per truffe:
-- **falso parente** ("mamma, sono il tuo nipote, ho problemi…");
+- **falso parente** ("nonna, sono tuo nipote, ho problemi…");
 - **falso tecnico** (gas, luce, acqua);
 - **falso medico** ("suo figlio è in ospedale");
 - **falso funzionario** ("bonus governativo");
@@ -217,7 +217,7 @@ Il **Natale** è periodo **critico** per truffe:
 
 ## Emergenza solitudine: chi chiamare
 
-Se incontri anziano solo in **grave distress** o **pericolo**:
+Se incontri un anziano solo in **grave difficoltà** o **pericolo**:
 - **112** se emergenza sanitaria;
 - **Servizi Sociali comunali** per valutazione;
 - **112** per le forze dell'ordine;

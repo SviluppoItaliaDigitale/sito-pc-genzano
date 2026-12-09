@@ -142,7 +142,7 @@ Il **14 giugno** è la **Giornata Mondiale del Donatore di Sangue**. Oggi non è
 Donare sangue è:
 - **gratuito** per chi riceve;
 - **anonimo** (salvo eccezioni);
-- **ugualitario** (non si "guadagna" con donazione);
+- **ugualitario** (non si "guadagna" con la donazione);
 - **atto** di responsabilità civica;
 - **gesto** di solidarietà concreta.
 

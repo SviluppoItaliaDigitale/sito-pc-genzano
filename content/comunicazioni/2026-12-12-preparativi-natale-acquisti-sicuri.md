@@ -64,8 +64,8 @@ Usare le raccomandazioni del nostro articolo del **22 novembre** su truffe onlin
 ### Negozi fisici
 - **orari** prolungati nei giorni pre-Natale;
 - **affollamento** massimo nei weekend;
-- **pazienza** con code;
-- **borse** e zaini attenti a borseggiatori;
+- **pazienza** nelle code;
+- **borse** e zaini attenti ai borseggiatori;
 - **figli** per mano in folla.
 
 ### Etica del consumo
@@ -95,7 +95,7 @@ Usare le raccomandazioni del nostro articolo del **22 novembre** su truffe onlin
 ### Presepio
 - **stabilità** della base;
 - **materiali** ignifughi dove possibile;
-- **piccole parti** fuori portata bambini lattanti;
+- **piccole parti** fuori dalla portata dei bambini lattanti;
 - **illuminazione** LED a bassa temperatura;
 - **mani di bambini** vigilate.
 
@@ -103,7 +103,7 @@ Usare le raccomandazioni del nostro articolo del **22 novembre** su truffe onlin
 - **supporti** non infiammabili;
 - **mai incustodite**;
 - **spegnerle** prima di dormire;
-- **rilevatori** fumo funzionanti;
+- **rilevatori** di fumo funzionanti;
 - **alternativa**: candele a LED.
 
 ## Pacchetti regalo
@@ -116,7 +116,7 @@ Usare le raccomandazioni del nostro articolo del **22 novembre** su truffe onlin
 - **spago** resistente ma gestibile.
 
 ### Sicurezza
-- **forbici** via da bambini durante e dopo;
+- **forbici** lontane dai bambini durante e dopo;
 - **piccole parti** aspirate (bottoni, perline);
 - **palloncini** non gonfiati con elio se lasciati a bambini (pericolo di asfissia);
 - **batteria** nei giocattoli: vite di sicurezza prima di dare al bambino.
@@ -209,12 +209,12 @@ Il Natale **intensifica** la solitudine di:
 ### Sicurezza
 - **regali** adatti all'età (marchio CE);
 - **piccoli pezzi** per bambini piccoli (rischio ingestione);
-- **pile** bottone (estremamente pericolose se ingerite);
+- **pile** a bottone (estremamente pericolose se ingerite);
 - **pelosetti** (peluche) morbidi sì, ma non troppo a contatto diretto nei lattanti.
 
 ## Animali domestici
 
-### Natale può essere stressante per loro
+### Il Natale può essere stressante per loro
 - **visite** di sconosciuti;
 - **rumori** (bambini, musica, campanelli);
 - **alberi** e decorazioni a portata;
@@ -225,7 +225,7 @@ Il Natale **intensifica** la solitudine di:
 - **zona** tranquilla riservata all'animale;
 - **no cibi** umani senza consulto veterinario;
 - **decorazioni** alte;
-- **Capodanno**: porre animale in stanza lontana, musica coperta, veterinario per sedativi leggeri se storicamente traumatizzato.
+- **Capodanno**: porre l'animale in una stanza lontana, musica coperta, veterinario per sedativi leggeri se storicamente traumatizzato.
 
 ## La settimana prossima
 

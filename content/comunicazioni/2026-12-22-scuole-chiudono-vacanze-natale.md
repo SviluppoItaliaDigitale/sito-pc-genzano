@@ -24,7 +24,7 @@ Oggi **martedì 22 dicembre 2026** è tipicamente l'**ultimo giorno** di scuola 
 - **riferimento**: il calendario pubblicato dalla Regione Lazio e le comunicazioni della scuola.
 
 ### Altri momenti dell'anno
-- **vacanze pasquali** e **estive**: date nel calendario regionale;
+- **vacanze pasquali** ed **estive**: date nel calendario regionale;
 - **chiusure** per festività nazionali e regionali.
 
 ## Per famiglie
@@ -86,7 +86,7 @@ Oggi **martedì 22 dicembre 2026** è tipicamente l'**ultimo giorno** di scuola 
 - **tv**, **internet** con parental control;
 - **amici** autorizzati a venire.
 
-### Noia è utile
+### La noia è utile
 - **non** tempestare di attività;
 - **lasciare** spazio alla creatività;
 - **giochi** non strutturati;
@@ -136,7 +136,7 @@ Oggi **martedì 22 dicembre 2026** è tipicamente l'**ultimo giorno** di scuola 
 - **sesso**: informazione e prevenzione;
 - **social** e vita notturna;
 - **incidenti** dopo feste;
-- **violenza** tra gruppi (raramente ma possibile).
+- **violenza** tra gruppi (rara ma possibile).
 
 ### Dialogo con adolescenti
 - **no prediche**: patto chiaro e accordi;
@@ -169,7 +169,7 @@ Oggi **martedì 22 dicembre 2026** è tipicamente l'**ultimo giorno** di scuola 
 - **aiuti** di Caritas e Servizi Sociali;
 - **tutele** da non vergognarsi di richiedere.
 
-### Monogenitoriali
+### Famiglie monogenitoriali
 - **tempo** tutto sulle spalle;
 - **rete** fondamentale (nonni, amici);
 - **pause** necessarie;
@@ -184,7 +184,7 @@ Oggi **martedì 22 dicembre 2026** è tipicamente l'**ultimo giorno** di scuola 
 - **prodotti** chimici in armadietti (e chiusi);
 - **farmaci** in alto;
 - **elettrodomestici** rischiosi;
-- **candele** mai da soli;
+- **candele** mai da sole;
 - **animali** domestici anche a rischio (corse, giochi).
 
 ### Sicurezza
@@ -192,7 +192,7 @@ Oggi **martedì 22 dicembre 2026** è tipicamente l'**ultimo giorno** di scuola 
 - **CE** e marchio;
 - **palle** adeguate;
 - **piccole parti** lontane dai lattanti;
-- **batterie** bottone pericolosissime se ingerite.
+- **batterie** a bottone pericolosissime se ingerite.
 
 ## La Protezione Civile e la scuola
 
@@ -202,7 +202,7 @@ Durante l'anno le scuole svolgono le prove di evacuazione previste dalla normati
 
 A **studenti**, **insegnanti**, **famiglie**: buone feste e buon riposo dalla scuola.
 
-**Insegnanti** meritano gratitudine e riposo: hanno accompagnato bambini e ragazzi per 3 mesi con pazienza.
+**Gli insegnanti** meritano gratitudine e riposo: hanno accompagnato bambini e ragazzi per 3 mesi con pazienza.
 
 **Bambini e ragazzi**: godete il tempo libero, con dosi di noia creativa e serenità familiare.
 
