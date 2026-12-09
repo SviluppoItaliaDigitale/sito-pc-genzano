@@ -1,0 +1,2710 @@
+[
+ {
+  "n": 1,
+  "testo": "D'inverno buttiamo il sale su strade e marciapiedi. Ma il sale non scalda il ghiaccio: allora come fa a scioglierlo?",
+  "schermo": "D'inverno buttiamo il sale su strade e marciapiedi. Ma il sale non scalda il ghiaccio: allora come fa a scioglierlo?",
+  "file": "line_1.wav",
+  "ripresa": "line_1.wav",
+  "durata": 6.97,
+  "somiglianza": 1.0,
+  "sentito": "D'inverno buttiamo il sale su strade e marciapiedi, ma il sale non scalda il ghiaccio. Allora come fa a scioglierlo?",
+  "parole": [
+   {
+    "w": "D'inverno",
+    "t0": 0.0,
+    "t1": 0.523
+   },
+   {
+    "w": "buttiamo",
+    "t0": 0.523,
+    "t1": 0.994
+   },
+   {
+    "w": "il",
+    "t0": 0.994,
+    "t1": 1.151
+   },
+   {
+    "w": "sale",
+    "t0": 1.151,
+    "t1": 1.412
+   },
+   {
+    "w": "su",
+    "t0": 1.412,
+    "t1": 1.569
+   },
+   {
+    "w": "strade",
+    "t0": 1.569,
+    "t1": 1.935
+   },
+   {
+    "w": "e",
+    "t0": 1.935,
+    "t1": 2.04
+   },
+   {
+    "w": "marciapiedi.",
+    "t0": 2.04,
+    "t1": 2.72
+   },
+   {
+    "w": "Ma",
+    "t0": 2.983,
+    "t1": 3.403
+   },
+   {
+    "w": "il",
+    "t0": 3.403,
+    "t1": 3.523
+   },
+   {
+    "w": "sale",
+    "t0": 3.523,
+    "t1": 3.743
+   },
+   {
+    "w": "non",
+    "t0": 3.743,
+    "t1": 3.923
+   },
+   {
+    "w": "scalda",
+    "t0": 3.923,
+    "t1": 4.263
+   },
+   {
+    "w": "il",
+    "t0": 4.263,
+    "t1": 4.323
+   },
+   {
+    "w": "ghiaccio:",
+    "t0": 4.323,
+    "t1": 5.243
+   },
+   {
+    "w": "allora",
+    "t0": 5.303,
+    "t1": 5.743
+   },
+   {
+    "w": "come",
+    "t0": 5.743,
+    "t1": 5.983
+   },
+   {
+    "w": "fa",
+    "t0": 5.983,
+    "t1": 6.203
+   },
+   {
+    "w": "a",
+    "t0": 6.203,
+    "t1": 6.323
+   },
+   {
+    "w": "scioglierlo?",
+    "t0": 6.323,
+    "t1": 6.863
+   }
+  ]
+ },
+ {
+  "n": 2,
+  "testo": "Guardiamo da vicino. Sulla superficie del ghiaccio c'è sempre un velo d'acqua: le molecole si staccano e si riattaccano di continuo.",
+  "schermo": "Guardiamo da vicino. Sulla superficie del ghiaccio c'è sempre un velo d'acqua: le molecole si staccano e si riattaccano di continuo.",
+  "file": "line_2.wav",
+  "ripresa": "line_2.wav",
+  "durata": 8.37,
+  "somiglianza": 1.0,
+  "sentito": "Guardiamo da vicino. Sulla superficie del ghiaccio c'è sempre un velo d'acqua. Le molecole si staccano e si riattaccano di continuo.",
+  "parole": [
+   {
+    "w": "Guardiamo",
+    "t0": 0.0,
+    "t1": 0.48
+   },
+   {
+    "w": "da",
+    "t0": 0.48,
+    "t1": 0.64
+   },
+   {
+    "w": "vicino.",
+    "t0": 0.64,
+    "t1": 1.1
+   },
+   {
+    "w": "Sulla",
+    "t0": 1.429,
+    "t1": 1.798
+   },
+   {
+    "w": "superficie",
+    "t0": 1.798,
+    "t1": 2.473
+   },
+   {
+    "w": "del",
+    "t0": 2.473,
+    "t1": 2.719
+   },
+   {
+    "w": "ghiaccio",
+    "t0": 2.719,
+    "t1": 3.272
+   },
+   {
+    "w": "c'è",
+    "t0": 3.272,
+    "t1": 3.518
+   },
+   {
+    "w": "sempre",
+    "t0": 3.518,
+    "t1": 3.948
+   },
+   {
+    "w": "un",
+    "t0": 3.948,
+    "t1": 4.132
+   },
+   {
+    "w": "velo",
+    "t0": 4.132,
+    "t1": 4.439
+   },
+   {
+    "w": "d'acqua:",
+    "t0": 4.439,
+    "t1": 4.992
+   },
+   {
+    "w": "le",
+    "t0": 4.992,
+    "t1": 5.176
+   },
+   {
+    "w": "molecole",
+    "t0": 5.176,
+    "t1": 5.729
+   },
+   {
+    "w": "si",
+    "t0": 5.729,
+    "t1": 5.913
+   },
+   {
+    "w": "staccano",
+    "t0": 5.913,
+    "t1": 6.466
+   },
+   {
+    "w": "e",
+    "t0": 6.466,
+    "t1": 6.589
+   },
+   {
+    "w": "si",
+    "t0": 6.589,
+    "t1": 6.773
+   },
+   {
+    "w": "riattaccano",
+    "t0": 6.773,
+    "t1": 7.51
+   },
+   {
+    "w": "di",
+    "t0": 7.51,
+    "t1": 7.695
+   },
+   {
+    "w": "continuo.",
+    "t0": 7.695,
+    "t1": 8.309
+   }
+  ]
+ },
+ {
+  "n": 3,
+  "testo": "Il sale si scioglie in quel velo d'acqua e si divide in ioni di sodio e di cloro, che ostacolano le molecole d'acqua quando provano a tornare nel ghiaccio.",
+  "schermo": "Il sale si scioglie in quel velo d'acqua e si divide in ioni di sodio e di cloro, che ostacolano le molecole d'acqua quando provano a tornare nel ghiaccio.",
+  "file": "line_3.wav",
+  "ripresa": "line_3.wav",
+  "durata": 10.49,
+  "somiglianza": 0.99,
+  "sentito": "Il sale si scioglie in quel velo d'acqua e si divide i neoni di sodio e di cloro che ostacolano le molecole d'acqua quando provano a tornare nel ghiaccio.",
+  "parole": [
+   {
+    "w": "Il",
+    "t0": 0.0,
+    "t1": 0.2
+   },
+   {
+    "w": "sale",
+    "t0": 0.2,
+    "t1": 0.532
+   },
+   {
+    "w": "si",
+    "t0": 0.532,
+    "t1": 0.732
+   },
+   {
+    "w": "scioglie",
+    "t0": 0.732,
+    "t1": 1.331
+   },
+   {
+    "w": "in",
+    "t0": 1.331,
+    "t1": 1.53
+   },
+   {
+    "w": "quel",
+    "t0": 1.53,
+    "t1": 1.863
+   },
+   {
+    "w": "velo",
+    "t0": 1.863,
+    "t1": 2.196
+   },
+   {
+    "w": "d'acqua",
+    "t0": 2.196,
+    "t1": 2.728
+   },
+   {
+    "w": "e",
+    "t0": 2.728,
+    "t1": 2.861
+   },
+   {
+    "w": "si",
+    "t0": 2.861,
+    "t1": 3.061
+   },
+   {
+    "w": "divide",
+    "t0": 3.061,
+    "t1": 3.527
+   },
+   {
+    "w": "in",
+    "t0": 3.527,
+    "t1": 3.726
+   },
+   {
+    "w": "ioni",
+    "t0": 3.726,
+    "t1": 4.059
+   },
+   {
+    "w": "di",
+    "t0": 4.059,
+    "t1": 4.258
+   },
+   {
+    "w": "sodio",
+    "t0": 4.258,
+    "t1": 4.658
+   },
+   {
+    "w": "e",
+    "t0": 4.658,
+    "t1": 4.791
+   },
+   {
+    "w": "di",
+    "t0": 4.791,
+    "t1": 4.99
+   },
+   {
+    "w": "cloro,",
+    "t0": 4.99,
+    "t1": 5.456
+   },
+   {
+    "w": "che",
+    "t0": 5.456,
+    "t1": 5.722
+   },
+   {
+    "w": "ostacolano",
+    "t0": 5.722,
+    "t1": 6.454
+   },
+   {
+    "w": "le",
+    "t0": 6.454,
+    "t1": 6.654
+   },
+   {
+    "w": "molecole",
+    "t0": 6.654,
+    "t1": 7.253
+   },
+   {
+    "w": "d'acqua",
+    "t0": 7.253,
+    "t1": 7.785
+   },
+   {
+    "w": "quando",
+    "t0": 7.785,
+    "t1": 8.251
+   },
+   {
+    "w": "provano",
+    "t0": 8.251,
+    "t1": 8.783
+   },
+   {
+    "w": "a",
+    "t0": 8.783,
+    "t1": 8.916
+   },
+   {
+    "w": "tornare",
+    "t0": 8.916,
+    "t1": 9.448
+   },
+   {
+    "w": "nel",
+    "t0": 9.448,
+    "t1": 9.715
+   },
+   {
+    "w": "ghiaccio.",
+    "t0": 9.715,
+    "t1": 10.38
+   }
+  ]
+ },
+ {
+  "n": 4,
+  "testo": "Così se ne staccano più di quante se ne riattacchino: il ghiaccio si scioglie, anche sotto zero, e diventa acqua salata, la salamoia.",
+  "schermo": "Così se ne staccano più di quante se ne riattacchino: il ghiaccio si scioglie, anche sotto zero, e diventa acqua salata, la salamoia.",
+  "file": "line_4.wav",
+  "ripresa": "line_4.wav",
+  "durata": 8.4,
+  "somiglianza": 1.0,
+  "sentito": "Così se ne staccano più di quante se ne riattachino, il ghiaccio si scioglie anche sotto zero e diventa acqua salata la salamoia.",
+  "parole": [
+   {
+    "w": "Così",
+    "t0": 0.0,
+    "t1": 0.36
+   },
+   {
+    "w": "se",
+    "t0": 0.36,
+    "t1": 0.48
+   },
+   {
+    "w": "ne",
+    "t0": 0.48,
+    "t1": 0.54
+   },
+   {
+    "w": "staccano",
+    "t0": 0.54,
+    "t1": 0.94
+   },
+   {
+    "w": "più",
+    "t0": 0.94,
+    "t1": 1.1
+   },
+   {
+    "w": "di",
+    "t0": 1.1,
+    "t1": 1.22
+   },
+   {
+    "w": "quante",
+    "t0": 1.22,
+    "t1": 1.56
+   },
+   {
+    "w": "se",
+    "t0": 1.56,
+    "t1": 1.74
+   },
+   {
+    "w": "ne",
+    "t0": 1.74,
+    "t1": 1.82
+   },
+   {
+    "w": "riattacchino:",
+    "t0": 1.82,
+    "t1": 2.56
+   },
+   {
+    "w": "il",
+    "t0": 3.0,
+    "t1": 3.1
+   },
+   {
+    "w": "ghiaccio",
+    "t0": 3.1,
+    "t1": 3.5
+   },
+   {
+    "w": "si",
+    "t0": 3.5,
+    "t1": 3.6
+   },
+   {
+    "w": "scioglie,",
+    "t0": 3.6,
+    "t1": 4.12
+   },
+   {
+    "w": "anche",
+    "t0": 4.12,
+    "t1": 4.54
+   },
+   {
+    "w": "sotto",
+    "t0": 4.54,
+    "t1": 4.9
+   },
+   {
+    "w": "zero,",
+    "t0": 4.9,
+    "t1": 5.4
+   },
+   {
+    "w": "e",
+    "t0": 5.4,
+    "t1": 5.94
+   },
+   {
+    "w": "diventa",
+    "t0": 5.94,
+    "t1": 6.4
+   },
+   {
+    "w": "acqua",
+    "t0": 6.4,
+    "t1": 6.86
+   },
+   {
+    "w": "salata,",
+    "t0": 6.86,
+    "t1": 7.32
+   },
+   {
+    "w": "la",
+    "t0": 7.32,
+    "t1": 7.64
+   },
+   {
+    "w": "salamoia.",
+    "t0": 7.64,
+    "t1": 8.24
+   }
+  ]
+ },
+ {
+  "n": 5,
+  "testo": "Per staccarsi, le molecole assorbono calore: per questo la salamoia si raffredda, ma resta liquida.",
+  "schermo": "Per staccarsi, le molecole assorbono calore: per questo la salamoia si raffredda, ma resta liquida.",
+  "file": "line_5.wav",
+  "ripresa": "line_5.wav",
+  "durata": 6.03,
+  "somiglianza": 1.0,
+  "sentito": "Per staccarsi le molecole assorbono calore, per questo la salamoia si raffredda, ma resta liquida.",
+  "parole": [
+   {
+    "w": "Per",
+    "t0": 0.0,
+    "t1": 0.12
+   },
+   {
+    "w": "staccarsi,",
+    "t0": 0.12,
+    "t1": 0.64
+   },
+   {
+    "w": "le",
+    "t0": 0.64,
+    "t1": 0.78
+   },
+   {
+    "w": "molecole",
+    "t0": 0.78,
+    "t1": 1.14
+   },
+   {
+    "w": "assorbono",
+    "t0": 1.14,
+    "t1": 1.7
+   },
+   {
+    "w": "calore:",
+    "t0": 1.7,
+    "t1": 2.18
+   },
+   {
+    "w": "per",
+    "t0": 2.68,
+    "t1": 2.86
+   },
+   {
+    "w": "questo",
+    "t0": 2.86,
+    "t1": 3.24
+   },
+   {
+    "w": "la",
+    "t0": 3.24,
+    "t1": 3.56
+   },
+   {
+    "w": "salamoia",
+    "t0": 3.56,
+    "t1": 4.0
+   },
+   {
+    "w": "si",
+    "t0": 4.0,
+    "t1": 4.14
+   },
+   {
+    "w": "raffredda,",
+    "t0": 4.14,
+    "t1": 4.74
+   },
+   {
+    "w": "ma",
+    "t0": 4.82,
+    "t1": 4.9
+   },
+   {
+    "w": "resta",
+    "t0": 4.9,
+    "t1": 5.3
+   },
+   {
+    "w": "liquida.",
+    "t0": 5.3,
+    "t1": 5.86
+   }
+  ]
+ },
+ {
+  "n": 6,
+  "testo": "Più sale c'è nell'acqua, più si abbassa il punto di congelamento: con il dieci per cento si arriva a meno sei virgola sette gradi, al massimo a meno ventuno.",
+  "schermo": "Più sale c'è nell'acqua, più si abbassa il punto di congelamento: con il 10% si arriva a −6,7 °C, al massimo a −21 °C.",
+  "file": "line_6.wav",
+  "ripresa": "line_6.wav",
+  "durata": 9.26,
+  "somiglianza": 0.97,
+  "sentito": "Più sale c'è nell'acqua, più si abbassa il punto di congelamento, con il 10% si arriva a meno 6,7 gradi al massimo a meno 21.",
+  "parole": [
+   {
+    "w": "Più",
+    "t0": 0.0,
+    "t1": 0.16
+   },
+   {
+    "w": "sale",
+    "t0": 0.16,
+    "t1": 0.5
+   },
+   {
+    "w": "c'è",
+    "t0": 0.5,
+    "t1": 0.68
+   },
+   {
+    "w": "nell'acqua,",
+    "t0": 0.68,
+    "t1": 0.74
+   },
+   {
+    "w": "più",
+    "t0": 0.74,
+    "t1": 0.86
+   },
+   {
+    "w": "si",
+    "t0": 0.86,
+    "t1": 1.42
+   },
+   {
+    "w": "abbassa",
+    "t0": 1.7,
+    "t1": 1.82
+   },
+   {
+    "w": "il",
+    "t0": 1.82,
+    "t1": 1.98
+   },
+   {
+    "w": "punto",
+    "t0": 1.98,
+    "t1": 2.38
+   },
+   {
+    "w": "di",
+    "t0": 2.38,
+    "t1": 2.5
+   },
+   {
+    "w": "congelamento:",
+    "t0": 2.5,
+    "t1": 2.74
+   },
+   {
+    "w": "con",
+    "t0": 2.74,
+    "t1": 2.9
+   },
+   {
+    "w": "il",
+    "t0": 2.9,
+    "t1": 3.64
+   },
+   {
+    "w": "dieci",
+    "t0": 3.96,
+    "t1": 4.18
+   },
+   {
+    "w": "per",
+    "t0": 4.18,
+    "t1": 4.32
+   },
+   {
+    "w": "cento",
+    "t0": 4.32,
+    "t1": 4.62
+   },
+   {
+    "w": "si",
+    "t0": 4.62,
+    "t1": 5.02
+   },
+   {
+    "w": "arriva",
+    "t0": 5.02,
+    "t1": 5.4
+   },
+   {
+    "w": "a",
+    "t0": 5.4,
+    "t1": 5.78
+   },
+   {
+    "w": "meno",
+    "t0": 5.78,
+    "t1": 5.88
+   },
+   {
+    "w": "sei",
+    "t0": 5.88,
+    "t1": 6.0
+   },
+   {
+    "w": "virgola",
+    "t0": 6.0,
+    "t1": 6.22
+   },
+   {
+    "w": "sette",
+    "t0": 6.22,
+    "t1": 7.12
+   },
+   {
+    "w": "gradi,",
+    "t0": 7.12,
+    "t1": 7.84
+   },
+   {
+    "w": "al",
+    "t0": 7.84,
+    "t1": 7.98
+   },
+   {
+    "w": "massimo",
+    "t0": 7.98,
+    "t1": 8.38
+   },
+   {
+    "w": "a",
+    "t0": 8.38,
+    "t1": 8.46
+   },
+   {
+    "w": "meno",
+    "t0": 8.46,
+    "t1": 8.6
+   },
+   {
+    "w": "ventuno.",
+    "t0": 8.6,
+    "t1": 8.94
+   }
+  ]
+ },
+ {
+  "n": 7,
+  "testo": "Sulla strada, però, neve e ghiaccio diluiscono la salamoia: sotto i meno nove gradi circa il sale funziona sempre meno.",
+  "schermo": "Sulla strada, però, neve e ghiaccio diluiscono la salamoia: sotto i −9 °C circa il sale funziona sempre meno.",
+  "file": "line_7.wav",
+  "ripresa": "line_7.wav",
+  "durata": 7.98,
+  "somiglianza": 1.0,
+  "sentito": "sulla strada però neve e ghiaccio diluiscono la salamoia. Sotto i meno nove gradi circa il sale funziona sempre meno.",
+  "parole": [
+   {
+    "w": "Sulla",
+    "t0": 0.0,
+    "t1": 0.22
+   },
+   {
+    "w": "strada,",
+    "t0": 0.22,
+    "t1": 0.74
+   },
+   {
+    "w": "però,",
+    "t0": 0.74,
+    "t1": 1.02
+   },
+   {
+    "w": "neve",
+    "t0": 1.54,
+    "t1": 2.04
+   },
+   {
+    "w": "e",
+    "t0": 2.04,
+    "t1": 2.14
+   },
+   {
+    "w": "ghiaccio",
+    "t0": 2.14,
+    "t1": 2.62
+   },
+   {
+    "w": "diluiscono",
+    "t0": 2.62,
+    "t1": 3.24
+   },
+   {
+    "w": "la",
+    "t0": 3.24,
+    "t1": 3.36
+   },
+   {
+    "w": "salamoia:",
+    "t0": 3.36,
+    "t1": 3.96
+   },
+   {
+    "w": "sotto",
+    "t0": 4.244,
+    "t1": 4.804
+   },
+   {
+    "w": "i",
+    "t0": 4.804,
+    "t1": 5.104
+   },
+   {
+    "w": "meno",
+    "t0": 5.104,
+    "t1": 5.284
+   },
+   {
+    "w": "nove",
+    "t0": 5.284,
+    "t1": 5.644
+   },
+   {
+    "w": "gradi",
+    "t0": 5.644,
+    "t1": 6.124
+   },
+   {
+    "w": "circa",
+    "t0": 6.124,
+    "t1": 6.284
+   },
+   {
+    "w": "il",
+    "t0": 6.284,
+    "t1": 6.484
+   },
+   {
+    "w": "sale",
+    "t0": 6.484,
+    "t1": 6.664
+   },
+   {
+    "w": "funziona",
+    "t0": 6.664,
+    "t1": 7.204
+   },
+   {
+    "w": "sempre",
+    "t0": 7.204,
+    "t1": 7.444
+   },
+   {
+    "w": "meno.",
+    "t0": 7.444,
+    "t1": 7.764
+   }
+  ]
+ },
+ {
+  "n": 8,
+  "testo": "Il sale lavora meglio prima che il ghiaccio si formi: un velo di salamoia impedisce al ghiaccio di attaccarsi all'asfalto.",
+  "schermo": "Il sale lavora meglio prima che il ghiaccio si formi: un velo di salamoia impedisce al ghiaccio di attaccarsi all'asfalto.",
+  "file": "line_8.wav",
+  "ripresa": "line_8.wav",
+  "durata": 6.28,
+  "somiglianza": 0.74,
+  "sentito": "Il sale lavora meglio, prima che il ghiaccio si formi. Un velo di salamoia impedisce Il sale lavora meglio prima che il ghiaccio si formi. Un velo di salamoia impediscia il ghiaccio di attaccarsi all'asfaltor.",
+  "parole": [
+   {
+    "w": "Il",
+    "t0": 0.0,
+    "t1": 0.16
+   },
+   {
+    "w": "sale",
+    "t0": 0.16,
+    "t1": 0.4
+   },
+   {
+    "w": "lavora",
+    "t0": 0.4,
+    "t1": 0.76
+   },
+   {
+    "w": "meglio",
+    "t0": 0.76,
+    "t1": 1.08
+   },
+   {
+    "w": "prima",
+    "t0": 1.08,
+    "t1": 1.3
+   },
+   {
+    "w": "che",
+    "t0": 1.3,
+    "t1": 1.5
+   },
+   {
+    "w": "il",
+    "t0": 1.5,
+    "t1": 1.6
+   },
+   {
+    "w": "ghiaccio",
+    "t0": 1.6,
+    "t1": 1.92
+   },
+   {
+    "w": "si",
+    "t0": 1.92,
+    "t1": 2.02
+   },
+   {
+    "w": "formi:",
+    "t0": 2.02,
+    "t1": 2.42
+   },
+   {
+    "w": "un",
+    "t0": 2.632,
+    "t1": 2.782
+   },
+   {
+    "w": "velo",
+    "t0": 2.782,
+    "t1": 3.031
+   },
+   {
+    "w": "di",
+    "t0": 3.031,
+    "t1": 3.18
+   },
+   {
+    "w": "salamoia",
+    "t0": 3.18,
+    "t1": 3.629
+   },
+   {
+    "w": "impedisce",
+    "t0": 3.629,
+    "t1": 4.128
+   },
+   {
+    "w": "al",
+    "t0": 4.128,
+    "t1": 4.277
+   },
+   {
+    "w": "ghiaccio",
+    "t0": 4.277,
+    "t1": 4.726
+   },
+   {
+    "w": "di",
+    "t0": 4.726,
+    "t1": 4.875
+   },
+   {
+    "w": "attaccarsi",
+    "t0": 4.875,
+    "t1": 5.424
+   },
+   {
+    "w": "all'asfalto.",
+    "t0": 5.424,
+    "t1": 6.072
+   }
+  ]
+ },
+ {
+  "n": 9,
+  "testo": "Quando spargerlo? Prima del gelo: la sera, se il marciapiede è bagnato e di notte si scende sotto zero.",
+  "schermo": "Quando spargerlo? Prima del gelo: la sera, se il marciapiede è bagnato e di notte si scende sotto zero.",
+  "file": "line_9.wav",
+  "ripresa": "line_9.wav",
+  "durata": 7.94,
+  "somiglianza": 1.0,
+  "sentito": "Quando spargerlo, prima del gelo, la sera, se il marciapiede è bagnato e di notte si scende sotto zero.",
+  "parole": [
+   {
+    "w": "Quando",
+    "t0": 0.0,
+    "t1": 0.3
+   },
+   {
+    "w": "spargerlo?",
+    "t0": 0.3,
+    "t1": 1.1
+   },
+   {
+    "w": "Prima",
+    "t0": 1.468,
+    "t1": 1.948
+   },
+   {
+    "w": "del",
+    "t0": 1.948,
+    "t1": 2.108
+   },
+   {
+    "w": "gelo:",
+    "t0": 2.108,
+    "t1": 2.668
+   },
+   {
+    "w": "la",
+    "t0": 2.948,
+    "t1": 3.128
+   },
+   {
+    "w": "sera,",
+    "t0": 3.128,
+    "t1": 3.448
+   },
+   {
+    "w": "se",
+    "t0": 4.068,
+    "t1": 4.228
+   },
+   {
+    "w": "il",
+    "t0": 4.228,
+    "t1": 4.348
+   },
+   {
+    "w": "marciapiede",
+    "t0": 4.348,
+    "t1": 4.888
+   },
+   {
+    "w": "è",
+    "t0": 4.888,
+    "t1": 4.928
+   },
+   {
+    "w": "bagnato",
+    "t0": 4.928,
+    "t1": 5.488
+   },
+   {
+    "w": "e",
+    "t0": 5.488,
+    "t1": 5.828
+   },
+   {
+    "w": "di",
+    "t0": 5.828,
+    "t1": 5.948
+   },
+   {
+    "w": "notte",
+    "t0": 5.948,
+    "t1": 6.348
+   },
+   {
+    "w": "si",
+    "t0": 6.348,
+    "t1": 6.468
+   },
+   {
+    "w": "scende",
+    "t0": 6.468,
+    "t1": 6.908
+   },
+   {
+    "w": "sotto",
+    "t0": 6.908,
+    "t1": 7.228
+   },
+   {
+    "w": "zero.",
+    "t0": 7.228,
+    "t1": 7.708
+   }
+  ]
+ },
+ {
+  "n": 10,
+  "testo": "Sulla neve alta, invece, i granelli affondano e non servono: prima si spala, poi si sala.",
+  "schermo": "Sulla neve alta, invece, i granelli affondano e non servono: prima si spala, poi si sala.",
+  "file": "line_10.wav",
+  "ripresa": "line_10.wav",
+  "durata": 6.35,
+  "somiglianza": 1.0,
+  "sentito": "Sulla neve alta invece i granelli affondano e non servono, prima si spala, poi si sala.",
+  "parole": [
+   {
+    "w": "Sulla",
+    "t0": 0.0,
+    "t1": 0.26
+   },
+   {
+    "w": "neve",
+    "t0": 0.26,
+    "t1": 0.46
+   },
+   {
+    "w": "alta,",
+    "t0": 0.46,
+    "t1": 0.84
+   },
+   {
+    "w": "invece,",
+    "t0": 0.84,
+    "t1": 1.46
+   },
+   {
+    "w": "i",
+    "t0": 1.46,
+    "t1": 1.94
+   },
+   {
+    "w": "granelli",
+    "t0": 1.94,
+    "t1": 2.4
+   },
+   {
+    "w": "affondano",
+    "t0": 2.4,
+    "t1": 3.12
+   },
+   {
+    "w": "e",
+    "t0": 3.12,
+    "t1": 3.26
+   },
+   {
+    "w": "non",
+    "t0": 3.26,
+    "t1": 3.4
+   },
+   {
+    "w": "servono:",
+    "t0": 3.4,
+    "t1": 4.0
+   },
+   {
+    "w": "prima",
+    "t0": 4.32,
+    "t1": 4.74
+   },
+   {
+    "w": "si",
+    "t0": 4.74,
+    "t1": 4.9
+   },
+   {
+    "w": "spala,",
+    "t0": 4.9,
+    "t1": 5.26
+   },
+   {
+    "w": "poi",
+    "t0": 5.58,
+    "t1": 5.72
+   },
+   {
+    "w": "si",
+    "t0": 5.72,
+    "t1": 5.86
+   },
+   {
+    "w": "sala.",
+    "t0": 5.86,
+    "t1": 6.14
+   }
+  ]
+ },
+ {
+  "n": 11,
+  "testo": "E attenzione alla notte: se l'acqua è troppo diluita e la temperatura scende, può gelare di nuovo.",
+  "schermo": "E attenzione alla notte: se l'acqua è troppo diluita e la temperatura scende, può gelare di nuovo.",
+  "file": "line_11.wav",
+  "ripresa": "line_11.wav",
+  "durata": 6.27,
+  "somiglianza": 0.99,
+  "sentito": "attenzione alla notte se l'acqua è troppo diluita e la temperatura scende può gelare di nuovo",
+  "parole": [
+   {
+    "w": "E",
+    "t0": 0.0,
+    "t1": 0.106
+   },
+   {
+    "w": "attenzione",
+    "t0": 0.106,
+    "t1": 0.686
+   },
+   {
+    "w": "alla",
+    "t0": 0.686,
+    "t1": 0.95
+   },
+   {
+    "w": "notte:",
+    "t0": 0.95,
+    "t1": 1.32
+   },
+   {
+    "w": "se",
+    "t0": 1.541,
+    "t1": 1.722
+   },
+   {
+    "w": "l'acqua",
+    "t0": 1.722,
+    "t1": 2.204
+   },
+   {
+    "w": "è",
+    "t0": 2.204,
+    "t1": 2.325
+   },
+   {
+    "w": "troppo",
+    "t0": 2.325,
+    "t1": 2.746
+   },
+   {
+    "w": "diluita",
+    "t0": 2.746,
+    "t1": 3.229
+   },
+   {
+    "w": "e",
+    "t0": 3.229,
+    "t1": 3.349
+   },
+   {
+    "w": "la",
+    "t0": 3.349,
+    "t1": 3.53
+   },
+   {
+    "w": "temperatura",
+    "t0": 3.53,
+    "t1": 4.253
+   },
+   {
+    "w": "scende,",
+    "t0": 4.253,
+    "t1": 4.735
+   },
+   {
+    "w": "può",
+    "t0": 4.735,
+    "t1": 4.976
+   },
+   {
+    "w": "gelare",
+    "t0": 4.976,
+    "t1": 5.398
+   },
+   {
+    "w": "di",
+    "t0": 5.398,
+    "t1": 5.579
+   },
+   {
+    "w": "nuovo.",
+    "t0": 5.579,
+    "t1": 6.001
+   }
+  ]
+ },
+ {
+  "n": 12,
+  "testo": "Il sale ha anche un prezzo. Arrugginisce le auto e il ferro dentro ponti e cemento, secca le piante, e il cloro finisce nei fiumi e nelle falde, dove fa male a pesci e piccoli animali.",
+  "schermo": "Il sale ha anche un prezzo. Arrugginisce le auto e il ferro dentro ponti e cemento, secca le piante, e il cloro finisce nei fiumi e nelle falde, dove fa male a pesci e piccoli animali.",
+  "file": "line_12.wav",
+  "ripresa": "line_12.wav",
+  "durata": 13.05,
+  "somiglianza": 0.7,
+  "sentito": "Il sale ha anche un prezzo. Arrugginisce le auto e il ferro dentro ponti e cemento, secca le piante. E il cloro finisce e il sale ha anche un prezzo. Arr Rouginisce le auto e il ferro dentro ponti e cemento, secca le piante,",
+  "parole": [
+   {
+    "w": "Il",
+    "t0": 0.0,
+    "t1": 0.2
+   },
+   {
+    "w": "sale",
+    "t0": 0.2,
+    "t1": 0.5
+   },
+   {
+    "w": "ha",
+    "t0": 0.5,
+    "t1": 0.86
+   },
+   {
+    "w": "anche",
+    "t0": 0.86,
+    "t1": 1.12
+   },
+   {
+    "w": "un",
+    "t0": 1.12,
+    "t1": 1.28
+   },
+   {
+    "w": "prezzo.",
+    "t0": 1.28,
+    "t1": 1.76
+   },
+   {
+    "w": "Arrugginisce",
+    "t0": 2.102,
+    "t1": 2.998
+   },
+   {
+    "w": "le",
+    "t0": 2.998,
+    "t1": 3.205
+   },
+   {
+    "w": "auto",
+    "t0": 3.205,
+    "t1": 3.549
+   },
+   {
+    "w": "e",
+    "t0": 3.549,
+    "t1": 3.687
+   },
+   {
+    "w": "il",
+    "t0": 3.687,
+    "t1": 3.894
+   },
+   {
+    "w": "ferro",
+    "t0": 3.894,
+    "t1": 4.307
+   },
+   {
+    "w": "dentro",
+    "t0": 4.307,
+    "t1": 4.79
+   },
+   {
+    "w": "ponti",
+    "t0": 4.79,
+    "t1": 5.203
+   },
+   {
+    "w": "e",
+    "t0": 5.203,
+    "t1": 5.341
+   },
+   {
+    "w": "cemento,",
+    "t0": 5.341,
+    "t1": 5.961
+   },
+   {
+    "w": "secca",
+    "t0": 5.961,
+    "t1": 6.375
+   },
+   {
+    "w": "le",
+    "t0": 6.375,
+    "t1": 6.582
+   },
+   {
+    "w": "piante,",
+    "t0": 6.582,
+    "t1": 7.133
+   },
+   {
+    "w": "e",
+    "t0": 7.133,
+    "t1": 7.271
+   },
+   {
+    "w": "il",
+    "t0": 7.271,
+    "t1": 7.478
+   },
+   {
+    "w": "cloro",
+    "t0": 7.478,
+    "t1": 7.891
+   },
+   {
+    "w": "finisce",
+    "t0": 7.891,
+    "t1": 8.442
+   },
+   {
+    "w": "nei",
+    "t0": 8.442,
+    "t1": 8.718
+   },
+   {
+    "w": "fiumi",
+    "t0": 8.718,
+    "t1": 9.132
+   },
+   {
+    "w": "e",
+    "t0": 9.132,
+    "t1": 9.269
+   },
+   {
+    "w": "nelle",
+    "t0": 9.269,
+    "t1": 9.683
+   },
+   {
+    "w": "falde,",
+    "t0": 9.683,
+    "t1": 10.165
+   },
+   {
+    "w": "dove",
+    "t0": 10.165,
+    "t1": 10.51
+   },
+   {
+    "w": "fa",
+    "t0": 10.51,
+    "t1": 10.717
+   },
+   {
+    "w": "male",
+    "t0": 10.717,
+    "t1": 11.061
+   },
+   {
+    "w": "a",
+    "t0": 11.061,
+    "t1": 11.199
+   },
+   {
+    "w": "pesci",
+    "t0": 11.199,
+    "t1": 11.613
+   },
+   {
+    "w": "e",
+    "t0": 11.613,
+    "t1": 11.75
+   },
+   {
+    "w": "piccoli",
+    "t0": 11.75,
+    "t1": 12.302
+   },
+   {
+    "w": "animali.",
+    "t0": 12.302,
+    "t1": 12.922
+   }
+  ]
+ },
+ {
+  "n": 13,
+  "testo": "E irrita le zampe degli animali, rovina scarpe e pavimenti.",
+  "schermo": "E irrita le zampe degli animali, rovina scarpe e pavimenti.",
+  "file": "line_13.wav",
+  "ripresa": "line_13.wav",
+  "durata": 3.73,
+  "somiglianza": 0.96,
+  "sentito": "e irri talezzampe degli animali rovina scarpe e pavimenti.",
+  "parole": [
+   {
+    "w": "E",
+    "t0": 0.0,
+    "t1": 0.122
+   },
+   {
+    "w": "irrita",
+    "t0": 0.122,
+    "t1": 0.549
+   },
+   {
+    "w": "le",
+    "t0": 0.549,
+    "t1": 0.732
+   },
+   {
+    "w": "zampe",
+    "t0": 0.732,
+    "t1": 1.098
+   },
+   {
+    "w": "degli",
+    "t0": 1.098,
+    "t1": 1.464
+   },
+   {
+    "w": "animali,",
+    "t0": 1.464,
+    "t1": 2.013
+   },
+   {
+    "w": "rovina",
+    "t0": 2.013,
+    "t1": 2.44
+   },
+   {
+    "w": "scarpe",
+    "t0": 2.44,
+    "t1": 2.867
+   },
+   {
+    "w": "e",
+    "t0": 2.867,
+    "t1": 2.989
+   },
+   {
+    "w": "pavimenti.",
+    "t0": 2.989,
+    "t1": 3.66
+   }
+  ]
+ },
+ {
+  "n": 14,
+  "testo": "La sabbia non scioglie il ghiaccio, ma dà presa: è utile quando fa troppo freddo per il sale o vicino alle aiuole.",
+  "schermo": "La sabbia non scioglie il ghiaccio, ma dà presa: è utile quando fa troppo freddo per il sale o vicino alle aiuole.",
+  "file": "line_14.wav",
+  "ripresa": "line_14.wav",
+  "durata": 7.1,
+  "somiglianza": 0.98,
+  "sentito": "La sabbia non scioglie il ghiaccio, ma d'appresa. È utile quando fa troppo freddo per il sale o vicino alle ai vuole.",
+  "parole": [
+   {
+    "w": "La",
+    "t0": 0.0,
+    "t1": 0.182
+   },
+   {
+    "w": "sabbia",
+    "t0": 0.182,
+    "t1": 0.607
+   },
+   {
+    "w": "non",
+    "t0": 0.607,
+    "t1": 0.85
+   },
+   {
+    "w": "scioglie",
+    "t0": 0.85,
+    "t1": 1.396
+   },
+   {
+    "w": "il",
+    "t0": 1.396,
+    "t1": 1.578
+   },
+   {
+    "w": "ghiaccio,",
+    "t0": 1.578,
+    "t1": 2.185
+   },
+   {
+    "w": "ma",
+    "t0": 2.185,
+    "t1": 2.367
+   },
+   {
+    "w": "dà",
+    "t0": 2.367,
+    "t1": 2.549
+   },
+   {
+    "w": "presa:",
+    "t0": 2.549,
+    "t1": 2.974
+   },
+   {
+    "w": "è",
+    "t0": 2.974,
+    "t1": 3.095
+   },
+   {
+    "w": "utile",
+    "t0": 3.095,
+    "t1": 3.46
+   },
+   {
+    "w": "quando",
+    "t0": 3.46,
+    "t1": 3.885
+   },
+   {
+    "w": "fa",
+    "t0": 3.885,
+    "t1": 4.067
+   },
+   {
+    "w": "troppo",
+    "t0": 4.067,
+    "t1": 4.491
+   },
+   {
+    "w": "freddo",
+    "t0": 4.491,
+    "t1": 4.916
+   },
+   {
+    "w": "per",
+    "t0": 4.916,
+    "t1": 5.159
+   },
+   {
+    "w": "il",
+    "t0": 5.159,
+    "t1": 5.341
+   },
+   {
+    "w": "sale",
+    "t0": 5.341,
+    "t1": 5.645
+   },
+   {
+    "w": "o",
+    "t0": 5.645,
+    "t1": 5.766
+   },
+   {
+    "w": "vicino",
+    "t0": 5.766,
+    "t1": 6.191
+   },
+   {
+    "w": "alle",
+    "t0": 6.191,
+    "t1": 6.494
+   },
+   {
+    "w": "aiuole.",
+    "t0": 6.494,
+    "t1": 6.98
+   }
+  ]
+ },
+ {
+  "n": 15,
+  "testo": "I mezzi del Comune e della Protezione Civile non arrivano dappertutto: di solito il sale va prima sulle strade principali e davanti a scuole, ospedali ed edifici pubblici.",
+  "schermo": "I mezzi del Comune e della Protezione Civile non arrivano dappertutto: di solito il sale va prima sulle strade principali e davanti a scuole, ospedali ed edifici pubblici.",
+  "file": "line_15.wav",
+  "ripresa": "line_15.wav",
+  "durata": 9.42,
+  "somiglianza": 0.99,
+  "sentito": "I mezzi del comune e della protezione civile non arrivano dappertutto. Di solito, il sale va prima sulle strade principali, davanti a scuole, ospedali ed edifici pubblici.",
+  "parole": [
+   {
+    "w": "I",
+    "t0": 0.0,
+    "t1": 0.1
+   },
+   {
+    "w": "mezzi",
+    "t0": 0.1,
+    "t1": 0.44
+   },
+   {
+    "w": "del",
+    "t0": 0.44,
+    "t1": 0.56
+   },
+   {
+    "w": "Comune",
+    "t0": 0.56,
+    "t1": 0.94
+   },
+   {
+    "w": "e",
+    "t0": 0.94,
+    "t1": 1.02
+   },
+   {
+    "w": "della",
+    "t0": 1.02,
+    "t1": 1.14
+   },
+   {
+    "w": "Protezione",
+    "t0": 1.14,
+    "t1": 1.6
+   },
+   {
+    "w": "Civile",
+    "t0": 1.6,
+    "t1": 2.0
+   },
+   {
+    "w": "non",
+    "t0": 2.0,
+    "t1": 2.22
+   },
+   {
+    "w": "arrivano",
+    "t0": 2.22,
+    "t1": 2.64
+   },
+   {
+    "w": "dappertutto:",
+    "t0": 2.64,
+    "t1": 3.36
+   },
+   {
+    "w": "di",
+    "t0": 3.86,
+    "t1": 4.02
+   },
+   {
+    "w": "solito",
+    "t0": 4.02,
+    "t1": 4.5
+   },
+   {
+    "w": "il",
+    "t0": 4.5,
+    "t1": 4.78
+   },
+   {
+    "w": "sale",
+    "t0": 4.78,
+    "t1": 4.98
+   },
+   {
+    "w": "va",
+    "t0": 4.98,
+    "t1": 5.14
+   },
+   {
+    "w": "prima",
+    "t0": 5.14,
+    "t1": 5.34
+   },
+   {
+    "w": "sulle",
+    "t0": 5.34,
+    "t1": 5.62
+   },
+   {
+    "w": "strade",
+    "t0": 5.62,
+    "t1": 5.92
+   },
+   {
+    "w": "principali",
+    "t0": 5.92,
+    "t1": 6.62
+   },
+   {
+    "w": "e",
+    "t0": 6.62,
+    "t1": 6.76
+   },
+   {
+    "w": "davanti",
+    "t0": 6.76,
+    "t1": 7.04
+   },
+   {
+    "w": "a",
+    "t0": 7.04,
+    "t1": 7.16
+   },
+   {
+    "w": "scuole,",
+    "t0": 7.16,
+    "t1": 7.56
+   },
+   {
+    "w": "ospedali",
+    "t0": 7.66,
+    "t1": 8.22
+   },
+   {
+    "w": "ed",
+    "t0": 8.22,
+    "t1": 8.38
+   },
+   {
+    "w": "edifici",
+    "t0": 8.38,
+    "t1": 8.82
+   },
+   {
+    "w": "pubblici.",
+    "t0": 8.82,
+    "t1": 9.38
+   }
+  ]
+ },
+ {
+  "n": 16,
+  "testo": "Davanti a casa e al negozio tocca a noi: molti Comuni lo chiedono con i loro regolamenti.",
+  "schermo": "Davanti a casa e al negozio tocca a noi: molti Comuni lo chiedono con i loro regolamenti.",
+  "file": "line_16.wav",
+  "ripresa": "line_16.wav",
+  "durata": 5.81,
+  "somiglianza": 0.99,
+  "sentito": "davanti a casa e al negozio tocca a noi. Molti comuni lo chiedono con il loro regolamenti.",
+  "parole": [
+   {
+    "w": "Davanti",
+    "t0": 0.0,
+    "t1": 0.38
+   },
+   {
+    "w": "a",
+    "t0": 0.38,
+    "t1": 0.5
+   },
+   {
+    "w": "casa",
+    "t0": 0.5,
+    "t1": 0.82
+   },
+   {
+    "w": "e",
+    "t0": 0.82,
+    "t1": 1.1
+   },
+   {
+    "w": "al",
+    "t0": 1.1,
+    "t1": 1.24
+   },
+   {
+    "w": "negozio",
+    "t0": 1.24,
+    "t1": 1.68
+   },
+   {
+    "w": "tocca",
+    "t0": 1.68,
+    "t1": 1.96
+   },
+   {
+    "w": "a",
+    "t0": 1.96,
+    "t1": 2.1
+   },
+   {
+    "w": "noi:",
+    "t0": 2.1,
+    "t1": 2.32
+   },
+   {
+    "w": "molti",
+    "t0": 2.82,
+    "t1": 3.3
+   },
+   {
+    "w": "Comuni",
+    "t0": 3.3,
+    "t1": 3.72
+   },
+   {
+    "w": "lo",
+    "t0": 3.72,
+    "t1": 3.82
+   },
+   {
+    "w": "chiedono",
+    "t0": 3.82,
+    "t1": 4.2
+   },
+   {
+    "w": "con",
+    "t0": 4.2,
+    "t1": 4.4
+   },
+   {
+    "w": "i",
+    "t0": 4.4,
+    "t1": 4.6
+   },
+   {
+    "w": "loro",
+    "t0": 4.6,
+    "t1": 4.82
+   },
+   {
+    "w": "regolamenti.",
+    "t0": 4.82,
+    "t1": 5.76
+   }
+  ]
+ },
+ {
+  "n": 17,
+  "testo": "Il sale si compra in ferramenta, e va bene anche quello grosso da cucina.",
+  "schermo": "Il sale si compra in ferramenta, e va bene anche quello grosso da cucina.",
+  "file": "line_17.wav",
+  "ripresa": "line_17.wav",
+  "durata": 4.5,
+  "somiglianza": 1.0,
+  "sentito": "Il sale si compra in ferramenta e va bene anche quello grosso da cucina.",
+  "parole": [
+   {
+    "w": "Il",
+    "t0": 0.0,
+    "t1": 0.18
+   },
+   {
+    "w": "sale",
+    "t0": 0.18,
+    "t1": 0.4
+   },
+   {
+    "w": "si",
+    "t0": 0.4,
+    "t1": 0.58
+   },
+   {
+    "w": "compra",
+    "t0": 0.58,
+    "t1": 0.86
+   },
+   {
+    "w": "in",
+    "t0": 0.86,
+    "t1": 1.02
+   },
+   {
+    "w": "ferramenta,",
+    "t0": 1.02,
+    "t1": 1.66
+   },
+   {
+    "w": "e",
+    "t0": 1.66,
+    "t1": 2.38
+   },
+   {
+    "w": "va",
+    "t0": 2.38,
+    "t1": 2.5
+   },
+   {
+    "w": "bene",
+    "t0": 2.5,
+    "t1": 2.76
+   },
+   {
+    "w": "anche",
+    "t0": 2.76,
+    "t1": 3.0
+   },
+   {
+    "w": "quello",
+    "t0": 3.0,
+    "t1": 3.34
+   },
+   {
+    "w": "grosso",
+    "t0": 3.34,
+    "t1": 3.82
+   },
+   {
+    "w": "da",
+    "t0": 3.82,
+    "t1": 3.9
+   },
+   {
+    "w": "cucina.",
+    "t0": 3.9,
+    "t1": 4.36
+   }
+  ]
+ },
+ {
+  "n": 18,
+  "testo": "Spala prima, poi spargi poco sale, circa un cucchiaio per metro quadro, a granelli distanziati, lontano dalle piante. Quando il ghiaccio è sparito, spazza via il sale rimasto.",
+  "schermo": "Spala prima, poi spargi poco sale, circa un cucchiaio per metro quadro, a granelli distanziati, lontano dalle piante. Quando il ghiaccio è sparito, spazza via il sale rimasto.",
+  "file": "line_18.wav",
+  "ripresa": "line_18.wav",
+  "durata": 12.03,
+  "somiglianza": 1.0,
+  "sentito": "Spala prima, poi spargi poco sale. Circa un cucchiaio per metro quadro, a granelli distanziati, lontano dalle piante. Quando il ghiaccio è sparito, spazza via il sale rimasto.",
+  "parole": [
+   {
+    "w": "Spala",
+    "t0": 0.0,
+    "t1": 0.3
+   },
+   {
+    "w": "prima,",
+    "t0": 0.3,
+    "t1": 0.6
+   },
+   {
+    "w": "poi",
+    "t0": 1.08,
+    "t1": 1.34
+   },
+   {
+    "w": "spargi",
+    "t0": 1.34,
+    "t1": 1.84
+   },
+   {
+    "w": "poco",
+    "t0": 1.84,
+    "t1": 1.98
+   },
+   {
+    "w": "sale,",
+    "t0": 1.98,
+    "t1": 2.44
+   },
+   {
+    "w": "circa",
+    "t0": 2.94,
+    "t1": 3.22
+   },
+   {
+    "w": "un",
+    "t0": 3.22,
+    "t1": 3.4
+   },
+   {
+    "w": "cucchiaio",
+    "t0": 3.4,
+    "t1": 3.82
+   },
+   {
+    "w": "per",
+    "t0": 3.82,
+    "t1": 3.98
+   },
+   {
+    "w": "metro",
+    "t0": 3.98,
+    "t1": 4.22
+   },
+   {
+    "w": "quadro,",
+    "t0": 4.22,
+    "t1": 4.94
+   },
+   {
+    "w": "a",
+    "t0": 5.18,
+    "t1": 5.26
+   },
+   {
+    "w": "granelli",
+    "t0": 5.26,
+    "t1": 5.72
+   },
+   {
+    "w": "distanziati,",
+    "t0": 5.72,
+    "t1": 6.48
+   },
+   {
+    "w": "lontano",
+    "t0": 6.767,
+    "t1": 7.487
+   },
+   {
+    "w": "dalle",
+    "t0": 7.487,
+    "t1": 7.707
+   },
+   {
+    "w": "piante.",
+    "t0": 7.707,
+    "t1": 8.167
+   },
+   {
+    "w": "Quando",
+    "t0": 8.509,
+    "t1": 8.989
+   },
+   {
+    "w": "il",
+    "t0": 8.989,
+    "t1": 9.209
+   },
+   {
+    "w": "ghiaccio",
+    "t0": 9.209,
+    "t1": 9.589
+   },
+   {
+    "w": "è",
+    "t0": 9.589,
+    "t1": 9.709
+   },
+   {
+    "w": "sparito,",
+    "t0": 9.709,
+    "t1": 10.169
+   },
+   {
+    "w": "spazza",
+    "t0": 10.434,
+    "t1": 10.914
+   },
+   {
+    "w": "via",
+    "t0": 10.914,
+    "t1": 11.014
+   },
+   {
+    "w": "il",
+    "t0": 11.014,
+    "t1": 11.154
+   },
+   {
+    "w": "sale",
+    "t0": 11.154,
+    "t1": 11.334
+   },
+   {
+    "w": "rimasto.",
+    "t0": 11.334,
+    "t1": 11.794
+   }
+  ]
+ },
+ {
+  "n": 19,
+  "testo": "Non buttare acqua sul ghiaccio: gela di nuovo.",
+  "schermo": "Non buttare acqua sul ghiaccio: gela di nuovo.",
+  "file": "line_19.wav",
+  "ripresa": "line_19.wav",
+  "durata": 3.4,
+  "somiglianza": 1.0,
+  "sentito": "non buttare acqua sul ghiaccio. Gela di nuovo.",
+  "parole": [
+   {
+    "w": "Non",
+    "t0": 0.0,
+    "t1": 0.14
+   },
+   {
+    "w": "buttare",
+    "t0": 0.14,
+    "t1": 0.62
+   },
+   {
+    "w": "acqua",
+    "t0": 0.62,
+    "t1": 1.12
+   },
+   {
+    "w": "sul",
+    "t0": 1.12,
+    "t1": 1.34
+   },
+   {
+    "w": "ghiaccio:",
+    "t0": 1.34,
+    "t1": 1.92
+   },
+   {
+    "w": "gela",
+    "t0": 2.151,
+    "t1": 2.671
+   },
+   {
+    "w": "di",
+    "t0": 2.671,
+    "t1": 2.791
+   },
+   {
+    "w": "nuovo.",
+    "t0": 2.791,
+    "t1": 3.011
+   }
+  ]
+ },
+ {
+  "n": 20,
+  "testo": "Sulla strada il ghiaccio più pericoloso non si vede: sembra asfalto bagnato.",
+  "schermo": "Sulla strada il ghiaccio più pericoloso non si vede: sembra asfalto bagnato.",
+  "file": "line_20.wav",
+  "ripresa": "line_20.wav",
+  "durata": 5.1,
+  "somiglianza": 0.99,
+  "sentito": "sulla strada e il ghiaccio più pericoloso non si vede. Sembra asfalto bagnato.",
+  "parole": [
+   {
+    "w": "Sulla",
+    "t0": 0.0,
+    "t1": 0.26
+   },
+   {
+    "w": "strada",
+    "t0": 0.26,
+    "t1": 0.76
+   },
+   {
+    "w": "il",
+    "t0": 0.76,
+    "t1": 0.86
+   },
+   {
+    "w": "ghiaccio",
+    "t0": 0.86,
+    "t1": 1.28
+   },
+   {
+    "w": "più",
+    "t0": 1.28,
+    "t1": 1.46
+   },
+   {
+    "w": "pericoloso",
+    "t0": 1.46,
+    "t1": 2.04
+   },
+   {
+    "w": "non",
+    "t0": 2.04,
+    "t1": 2.2
+   },
+   {
+    "w": "si",
+    "t0": 2.2,
+    "t1": 2.4
+   },
+   {
+    "w": "vede:",
+    "t0": 2.4,
+    "t1": 2.72
+   },
+   {
+    "w": "sembra",
+    "t0": 3.24,
+    "t1": 3.98
+   },
+   {
+    "w": "asfalto",
+    "t0": 3.98,
+    "t1": 4.44
+   },
+   {
+    "w": "bagnato.",
+    "t0": 4.44,
+    "t1": 4.96
+   }
+  ]
+ },
+ {
+  "n": 21,
+  "testo": "Si forma prima su ponti, viadotti e tratti all'ombra, che si raffreddano più in fretta.",
+  "schermo": "Si forma prima su ponti, viadotti e tratti all'ombra, che si raffreddano più in fretta.",
+  "file": "line_21.wav",
+  "ripresa": "line_21.wav",
+  "durata": 5.05,
+  "somiglianza": 0.98,
+  "sentito": "Si forma prima su ponti gli adotti e tratti all'ombra, che si raffreddano più in fretta.",
+  "parole": [
+   {
+    "w": "Si",
+    "t0": 0.0,
+    "t1": 0.168
+   },
+   {
+    "w": "forma",
+    "t0": 0.168,
+    "t1": 0.505
+   },
+   {
+    "w": "prima",
+    "t0": 0.505,
+    "t1": 0.842
+   },
+   {
+    "w": "su",
+    "t0": 0.842,
+    "t1": 1.01
+   },
+   {
+    "w": "ponti,",
+    "t0": 1.01,
+    "t1": 1.403
+   },
+   {
+    "w": "viadotti",
+    "t0": 1.403,
+    "t1": 1.909
+   },
+   {
+    "w": "e",
+    "t0": 1.909,
+    "t1": 2.021
+   },
+   {
+    "w": "tratti",
+    "t0": 2.021,
+    "t1": 2.414
+   },
+   {
+    "w": "all'ombra,",
+    "t0": 2.414,
+    "t1": 3.031
+   },
+   {
+    "w": "che",
+    "t0": 3.031,
+    "t1": 3.256
+   },
+   {
+    "w": "si",
+    "t0": 3.256,
+    "t1": 3.424
+   },
+   {
+    "w": "raffreddano",
+    "t0": 3.424,
+    "t1": 4.098
+   },
+   {
+    "w": "più",
+    "t0": 4.098,
+    "t1": 4.323
+   },
+   {
+    "w": "in",
+    "t0": 4.323,
+    "t1": 4.491
+   },
+   {
+    "w": "fretta.",
+    "t0": 4.491,
+    "t1": 4.94
+   }
+  ]
+ },
+ {
+  "n": 22,
+  "testo": "Lì rallenta, tieni più distanza ed evita frenate e sterzate brusche: sul ghiaccio per fermarsi serve molto più spazio.",
+  "schermo": "Lì rallenta, tieni più distanza ed evita frenate e sterzate brusche: sul ghiaccio per fermarsi serve molto più spazio.",
+  "file": "line_22.wav",
+  "ripresa": "line_22.wav",
+  "durata": 6.8,
+  "somiglianza": 0.98,
+  "sentito": "L'irallenta tiene più distanza ed evita frenate e sterzate brusche. Sul ghiaccio per fermarsi serve molto più spazio.",
+  "parole": [
+   {
+    "w": "Lì",
+    "t0": 0.0,
+    "t1": 0.12
+   },
+   {
+    "w": "rallenta,",
+    "t0": 0.12,
+    "t1": 0.66
+   },
+   {
+    "w": "tieni",
+    "t0": 0.66,
+    "t1": 0.92
+   },
+   {
+    "w": "più",
+    "t0": 0.92,
+    "t1": 1.18
+   },
+   {
+    "w": "distanza",
+    "t0": 1.18,
+    "t1": 1.66
+   },
+   {
+    "w": "ed",
+    "t0": 1.66,
+    "t1": 1.76
+   },
+   {
+    "w": "evita",
+    "t0": 1.76,
+    "t1": 2.04
+   },
+   {
+    "w": "frenate",
+    "t0": 2.04,
+    "t1": 2.46
+   },
+   {
+    "w": "e",
+    "t0": 2.46,
+    "t1": 2.58
+   },
+   {
+    "w": "sterzate",
+    "t0": 2.58,
+    "t1": 3.0
+   },
+   {
+    "w": "brusche:",
+    "t0": 3.0,
+    "t1": 3.46
+   },
+   {
+    "w": "sul",
+    "t0": 3.9,
+    "t1": 4.2
+   },
+   {
+    "w": "ghiaccio",
+    "t0": 4.2,
+    "t1": 4.6
+   },
+   {
+    "w": "per",
+    "t0": 4.6,
+    "t1": 4.7
+   },
+   {
+    "w": "fermarsi",
+    "t0": 4.7,
+    "t1": 5.16
+   },
+   {
+    "w": "serve",
+    "t0": 5.16,
+    "t1": 5.48
+   },
+   {
+    "w": "molto",
+    "t0": 5.48,
+    "t1": 5.88
+   },
+   {
+    "w": "più",
+    "t0": 5.88,
+    "t1": 6.18
+   },
+   {
+    "w": "spazio.",
+    "t0": 6.18,
+    "t1": 6.7
+   }
+  ]
+ },
+ {
+  "n": 23,
+  "testo": "Prima di partire informati su meteo e traffico. Dal quindici novembre al quindici aprile, dove c'è l'obbligo, gomme invernali o catene a bordo.",
+  "schermo": "Prima di partire informati su meteo e traffico. Dal 15 novembre al 15 aprile, dove c'è l'obbligo, gomme invernali o catene a bordo.",
+  "file": "line_23.wav",
+  "ripresa": "line_23.wav",
+  "durata": 8.95,
+  "somiglianza": 1.0,
+  "sentito": "Prima di partire informati su meteo e traffico, dal 15 novembre al 15 aprile, dove c'è l'obbligo, gomme invernali o catene a bordo.",
+  "parole": [
+   {
+    "w": "Prima",
+    "t0": 0.0,
+    "t1": 0.22
+   },
+   {
+    "w": "di",
+    "t0": 0.22,
+    "t1": 0.34
+   },
+   {
+    "w": "partire",
+    "t0": 0.34,
+    "t1": 0.7
+   },
+   {
+    "w": "informati",
+    "t0": 0.7,
+    "t1": 1.22
+   },
+   {
+    "w": "su",
+    "t0": 1.22,
+    "t1": 1.4
+   },
+   {
+    "w": "meteo",
+    "t0": 1.4,
+    "t1": 1.86
+   },
+   {
+    "w": "e",
+    "t0": 1.86,
+    "t1": 1.96
+   },
+   {
+    "w": "traffico.",
+    "t0": 1.96,
+    "t1": 2.48
+   },
+   {
+    "w": "Dal",
+    "t0": 2.824,
+    "t1": 3.074
+   },
+   {
+    "w": "quindici",
+    "t0": 3.074,
+    "t1": 3.636
+   },
+   {
+    "w": "novembre",
+    "t0": 3.636,
+    "t1": 4.199
+   },
+   {
+    "w": "al",
+    "t0": 4.199,
+    "t1": 4.386
+   },
+   {
+    "w": "quindici",
+    "t0": 4.386,
+    "t1": 4.949
+   },
+   {
+    "w": "aprile,",
+    "t0": 4.949,
+    "t1": 5.449
+   },
+   {
+    "w": "dove",
+    "t0": 5.449,
+    "t1": 5.762
+   },
+   {
+    "w": "c'è",
+    "t0": 5.762,
+    "t1": 6.012
+   },
+   {
+    "w": "l'obbligo,",
+    "t0": 6.012,
+    "t1": 6.699
+   },
+   {
+    "w": "gomme",
+    "t0": 6.699,
+    "t1": 7.074
+   },
+   {
+    "w": "invernali",
+    "t0": 7.074,
+    "t1": 7.699
+   },
+   {
+    "w": "o",
+    "t0": 7.699,
+    "t1": 7.824
+   },
+   {
+    "w": "catene",
+    "t0": 7.824,
+    "t1": 8.262
+   },
+   {
+    "w": "a",
+    "t0": 8.262,
+    "t1": 8.386
+   },
+   {
+    "w": "bordo.",
+    "t0": 8.386,
+    "t1": 8.824
+   }
+  ]
+ },
+ {
+  "n": 24,
+  "testo": "Al rientro sciacqua con acqua tiepida le zampe del cane. Con il gelo esci solo se serve. In emergenza chiama l'uno, uno, due.",
+  "schermo": "Al rientro sciacqua con acqua tiepida le zampe del cane. Con il gelo esci solo se serve. In emergenza chiama il 112.",
+  "file": "line_24.wav",
+  "ripresa": "line_24.wav",
+  "durata": 9.66,
+  "somiglianza": 0.99,
+  "sentito": "al rientro sciacqua con acqua tiepi dalle zampe del canè, con il gelo esci solo se serve, in emergenza chiama l'1-1-2.",
+  "parole": [
+   {
+    "w": "Al",
+    "t0": 0.0,
+    "t1": 0.2
+   },
+   {
+    "w": "rientro",
+    "t0": 0.2,
+    "t1": 0.68
+   },
+   {
+    "w": "sciacqua",
+    "t0": 0.68,
+    "t1": 1.2
+   },
+   {
+    "w": "con",
+    "t0": 1.2,
+    "t1": 1.42
+   },
+   {
+    "w": "acqua",
+    "t0": 1.42,
+    "t1": 1.8
+   },
+   {
+    "w": "tiepida",
+    "t0": 1.8,
+    "t1": 2.06
+   },
+   {
+    "w": "le",
+    "t0": 2.06,
+    "t1": 2.24
+   },
+   {
+    "w": "zampe",
+    "t0": 2.24,
+    "t1": 2.64
+   },
+   {
+    "w": "del",
+    "t0": 2.64,
+    "t1": 2.78
+   },
+   {
+    "w": "cane.",
+    "t0": 2.78,
+    "t1": 3.08
+   },
+   {
+    "w": "Con",
+    "t0": 3.4,
+    "t1": 3.78
+   },
+   {
+    "w": "il",
+    "t0": 3.78,
+    "t1": 3.94
+   },
+   {
+    "w": "gelo",
+    "t0": 3.94,
+    "t1": 4.32
+   },
+   {
+    "w": "esci",
+    "t0": 4.32,
+    "t1": 4.62
+   },
+   {
+    "w": "solo",
+    "t0": 4.62,
+    "t1": 4.92
+   },
+   {
+    "w": "se",
+    "t0": 4.92,
+    "t1": 5.14
+   },
+   {
+    "w": "serve.",
+    "t0": 5.14,
+    "t1": 5.48
+   },
+   {
+    "w": "In",
+    "t0": 5.897,
+    "t1": 6.187
+   },
+   {
+    "w": "emergenza",
+    "t0": 6.187,
+    "t1": 7.155
+   },
+   {
+    "w": "chiama",
+    "t0": 7.155,
+    "t1": 7.832
+   },
+   {
+    "w": "l'uno,",
+    "t0": 7.832,
+    "t1": 8.509
+   },
+   {
+    "w": "uno,",
+    "t0": 8.509,
+    "t1": 8.993
+   },
+   {
+    "w": "due.",
+    "t0": 8.993,
+    "t1": 9.477
+   }
+  ]
+ }
+]

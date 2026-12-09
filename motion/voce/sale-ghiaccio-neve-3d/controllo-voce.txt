@@ -1,0 +1,73 @@
+== 2026-12-10-sale-ghiaccio-neve-video-3d.mp4
+DA RIASCOLTARE   0.45 parole 0.89 fonemi 0.97 | D'inverno buttiamo il sale su strade e marciapiedi.
+      sentito: L 'inverno buttiamo il sale su strade e marciapiedi
+      differenze: [(['d'], ['l'])]
+      fonemi: D: ̪→∅
+DA RIASCOLTARE   3.43 parole 1.00 fonemi 0.95 | Ma il sale non scalda il ghiaccio: allora come fa a scioglierlo?
+      fonemi: il: l→R
+OK   10.02 parole 1.00 fonemi 0.97 | Guardiamo da vicino.
+DA RIASCOLTARE  11.45 parole 1.00 fonemi 0.98 | Sulla superficie del ghiaccio c'è sempre un velo d'acqua: le molecole si staccano e si riattaccano di continuo.
+      fonemi: d: ̪I→∅
+DA RIASCOLTARE  20.99 parole 0.94 fonemi 0.96 | Il sale si scioglie in quel velo d'acqua e si divide in ioni di sodio e di cloro, che ostacolano le molecole d'acqua quando provano a tornare nel ghiaccio.
+      sentito: Il sale si scioglie in quel velo d 'acqua e si divide i neoni di sodio e di cloro che ostacolano le molecole d 'acqua quando provano a tornare nel ghiaccio.
+      differenze: [(['in', 'ioni'], ['i', 'neoni'])]
+      fonemi: scioglie: ʎ→lI; d: ̪I→∅; ioni: I→E; d: ̪I→∅
+OK   34.68 parole 1.00 fonemi 1.00 | Così se ne staccano più di quante se ne riattacchino: il ghiaccio si scioglie, anche sotto zero, e diventa acqua salata, la salamoia.
+DA RIASCOLTARE  46.28 parole 1.00 fonemi 0.97 | Per staccarsi, le molecole assorbono calore: per questo la salamoia si raffredda, ma resta liquida.
+      fonemi: questo: E→I; liquida: ∅→hI
+DA RIASCOLTARE  54.51 parole 0.91 fonemi 0.95 | Più sale c'è nell'acqua, più si abbassa il punto di congelamento: con il 10% si arriva a −6,7 °C, al massimo a −21 °C.
+      sentito: Più sale c 'è nell 'acqua, più si abbassa il punto di congelamento, con il 10 % si arriva a meno 6 ,7 gradi al massimo a meno 21.
+      differenze: [([], ['meno']), (['c'], ['gradi']), ([], ['meno']), (['c'], [])]
+      fonemi: Più: U→O; c: IE→a; abbassa: aI→E; sei: E→a; gradi: ∅→h
+DA RIASCOLTARE  66.97 parole 0.92 fonemi 0.97 | Sulla strada, però, neve e ghiaccio diluiscono la salamoia: sotto i −9 °C circa il sale funziona sempre meno.
+      sentito: Sulla strada però, neve e ghiaccio diluiscono la salamoia, sotto i meno 9 gradi circa il sale funziona sempre meno
+      differenze: [([], ['meno']), (['c'], ['gradi'])]
+      fonemi: sotto: ∅→h; il: I→E; funziona: ʦ→θ
+DA RIASCOLTARE  77.75 parole 1.00 fonemi 0.96 | Il sale lavora meglio prima che il ghiaccio si formi: un velo di salamoia impedisce al ghiaccio di attaccarsi all'asfalto.
+      fonemi: meglio: ʎ→lI; ghiaccio: I→∅; asfalto: ∅→a
+OK   87.63 parole 1.00 fonemi 1.00 | Quando spargerlo?
+DA RIASCOLTARE  89.10 parole 1.00 fonemi 0.98 | Prima del gelo: la sera, se il marciapiede è bagnato e di notte si scende sotto zero.
+      fonemi: si: ∅→S; zero: ʣ→S
+OK   99.17 parole 1.00 fonemi 0.98 | Sulla neve alta, invece, i granelli affondano e non servono: prima si spala, poi si sala.
+DA RIASCOLTARE 109.12 parole 1.00 fonemi 0.97 | E attenzione alla notte: se l'acqua è troppo diluita e la temperatura scende, può gelare di nuovo.
+      fonemi: attenzione: ʦ→S; temperatura: ∅→S; può: U→∅
+OK  118.59 parole 1.00 fonemi 1.00 | Il sale ha anche un prezzo.
+DA RIASCOLTARE 120.69 parole 1.00 fonemi 0.99 | Arrugginisce le auto e il ferro dentro ponti e cemento, secca le piante, e il cloro finisce nei fiumi e nelle falde, dove fa male a pesci e piccoli animali.
+      fonemi: nei: E→a
+DA RIASCOLTARE 135.44 parole 1.00 fonemi 0.96 | E irrita le zampe degli animali, rovina scarpe e pavimenti.
+      fonemi: E: ∅→h; zampe: ʣ→ʦ
+DA RIASCOLTARE 141.97 parole 1.00 fonemi 0.94 | La sabbia non scioglie il ghiaccio, ma dà presa: è utile quando fa troppo freddo per il sale o vicino alle aiuole.
+      fonemi: non: O→U; scioglie: ʎ→lI; ghiaccio: ʧ→ʃ; aiuole: U→∅
+DA RIASCOLTARE 152.47 parole 1.00 fonemi 0.99 | I mezzi del Comune e della Protezione Civile non arrivano dappertutto: di solito il sale va prima sulle strade principali e davanti a scuole, ospedali ed edifici pubblici.
+      fonemi: scuole: O→a
+DA RIASCOLTARE 165.69 parole 0.94 fonemi 0.97 | Davanti a casa e al negozio tocca a noi: molti Comuni lo chiedono con i loro regolamenti.
+      sentito: Davanti a casa e al negozio tocca a noi, molti comuni lo chiedono con il loro regolamenti.
+      differenze: [(['i'], ['il'])]
+      fonemi: Davanti: I→E; regolamenti: O→U
+DA RIASCOLTARE 174.50 parole 1.00 fonemi 0.98 | Il sale si compra in ferramenta, e va bene anche quello grosso da cucina.
+      fonemi: va: v→b
+OK  182.20 parole 1.00 fonemi 0.99 | Spala prima, poi spargi poco sale, circa un cucchiaio per metro quadro, a granelli distanziati, lontano dalle piante.
+DA RIASCOLTARE 190.71 parole 0.84 fonemi 0.98 | Quando il ghiaccio è sparito, spazza via il sale rimasto.
+      sentito: Quando il ghiaccio è sparito, spazzabia il sale rimasto.
+      differenze: [(['spazza', 'via'], ['spazzabia'])]
+DA RIASCOLTARE 198.03 parole 1.00 fonemi 0.95 | Non buttare acqua sul ghiaccio: gela di nuovo.
+      fonemi: sul: lG→d
+DA RIASCOLTARE 205.03 parole 1.00 fonemi 0.97 | Sulla strada il ghiaccio più pericoloso non si vede: sembra asfalto bagnato.
+      fonemi: il: I→E
+DA RIASCOLTARE 213.53 parole 1.00 fonemi 0.98 | Si forma prima su ponti, viadotti e tratti all'ombra, che si raffreddano più in fretta.
+      fonemi: viadotti: v→G
+DA RIASCOLTARE 221.98 parole 1.00 fonemi 0.94 | Lì rallenta, tieni più distanza ed evita frenate e sterzate brusche: sul ghiaccio per fermarsi serve molto più spazio.
+      fonemi: distanza: dIS→ʣ; distanza: ʦ→SI; ed: E→I; evita: t→d
+DA RIASCOLTARE 232.38 parole 0.82 fonemi 1.00 | Prima di partire informati su meteo e traffico.
+      sentito: prima di partire in formati su meteo e traffico.
+      differenze: [(['informati'], ['in', 'formati'])]
+DA RIASCOLTARE 235.20 parole 0.94 fonemi 0.99 | Dal 15 novembre al 15 aprile, dove c'è l'obbligo, gomme invernali o catene a bordo.
+      sentito: dal 15 novembre al 15 aprile dove c 'è l 'obbligo, gomme invernali o catene a bordeaux
+      differenze: [(['bordo'], ['bordeaux'])]
+DA RIASCOLTARE 244.53 parole 0.90 fonemi 0.98 | Al rientro sciacqua con acqua tiepida le zampe del cane.
+      sentito: Al rientro sciacqua con acqua tiepida alle zampe del canè
+      differenze: [(['le'], ['alle'])]
+      fonemi: zampe: ʣ→ʦ
+OK  247.93 parole 1.00 fonemi 1.00 | Con il gelo esci solo se serve.
+DA RIASCOLTARE 250.43 parole 1.00 fonemi 0.95 | In emergenza chiama il 112.
+      fonemi: uno: ∅→p
