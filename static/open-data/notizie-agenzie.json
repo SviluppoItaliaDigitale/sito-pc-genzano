@@ -5,34 +5,130 @@
    "https://www.ansa.it/sito/notizie/cronaca/cronaca_rss.xml",
    "https://www.adnkronos.com/RSS_PrimaPagina.xml"
   ],
-  "generato": "2026-12-08T19:44:07+00:00",
+  "generato": "2026-12-09T04:21:18+00:00",
   "nota": "Titoli e link dai feed RSS pubblici delle agenzie, con attribuzione. Copia locale per lettura same-origin dalla Sala situazioni."
  },
  "count": 30,
  "notizie": [
   {
-   "data": "2026-12-08T19:30:23+00:00",
+   "data": "2026-12-08T22:51:46+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Zelensky: \"Ucraina è ossessione di Putin. Trump tolga qualcosa anche alla Russia\"",
+   "url": "https://www.adnkronos.com/internazionale/esteri/ucraina-russia-zelensky-finlandia-putin-trump_5Wree0D7OUv0FQfudXqfMU"
+  },
+  {
+   "data": "2026-12-08T22:48:24+00:00",
+   "fonte": "ANSA",
+   "titolo": "Champions: il Napoli vince e si rilancia in Europa, la Roma non va oltre lo 0-0 e play off a rischio",
+   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/08/champions-il-napoli-vince-e-si-rilancia-in-europa-la-roma-non-va-oltre-lo-0-0-e-play-off_135dcf38-ce4b-4dc3-86bc-500d77aa04a5.html"
+  },
+  {
+   "data": "2026-12-08T22:08:26+00:00",
    "fonte": "ANSA",
    "titolo": "Svolta in Germania, eletto il primo governatore dell'ultradestra dal nazismo",
    "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/08/svolta-in-germania-eletto-il-primo-governatore-dellultradestra-dal-nazismo-_6dfb68cd-5fb2-4b2f-b87e-51e1f3cb0864.html"
   },
   {
-   "data": "2026-12-08T19:29:48+00:00",
+   "data": "2026-12-08T22:01:36+00:00",
+   "fonte": "ANSA",
+   "titolo": "Cos'è il mogging? La parola slang dell'anno amata dai ragazzi",
+   "url": "https://www.ansa.it/canale_lifestyle/notizie/societa_diritti/2026/12/07/cose-il-mogging-la-parola-slang-dellanno-amata-dai-ragazzi_66e1cea8-7dae-4dc6-9d48-6194f4274148.html"
+  },
+  {
+   "data": "2026-12-08T21:27:37+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "Studentessa cade dal bus navetta per la discoteca a Perugia, è grave",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/08/studentessa-cade-dal-bus-navetta-per-la-discoteca-a-perugia-e-grave_1af38c64-070c-4234-9d9a-bb347d0a6fbe.html"
+  },
+  {
+   "data": "2026-12-08T21:26:15+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "Operaio trovato morto nel fiume, era rimasto coinvolto in un incidente stradale",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/08/operaio-trovato-morto-nel-fiume-brembo-ieri-sera-coinvolto-in-incidente_8a6790fb-3ffa-411a-a7c9-3d5e166cecf5.html"
+  },
+  {
+   "data": "2026-12-08T21:23:40+00:00",
+   "fonte": "ANSA",
+   "titolo": "Ocasio-Cortez si sfila dalla corsa alla Casa Bianca, punta al Senato",
+   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/08/ocasio-cortez-intendo-correre-per-il-senato-nel-2028_e5bbd27b-9329-42c3-945d-7dcfddad5331.html"
+  },
+  {
+   "data": "2026-12-08T21:23:25+00:00",
+   "fonte": "ANSA",
+   "titolo": "Zelensky sferza la Nato e gli Usa: 'Per noi niente più linee rosse'",
+   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/08/zelensky-sferza-la-nato-e-gli-usa-per-noi-niente-piu-linee_2d47c9c4-10f9-4c4a-8d28-d20d0f18b550.html"
+  },
+  {
+   "data": "2026-12-08T21:22:04+00:00",
+   "fonte": "ANSA",
+   "titolo": "FdI insiste sul condono, stop ai vincoli post 2003. La freddezza della Lega",
+   "url": "https://www.ansa.it/sito/notizie/politica/2026/12/08/fdi-insiste-sul-condono-stop-ai-vincoli-post-2003.-la-freddezza-della_5267f2e9-1661-44b8-bf53-e75bff27c9e2.html"
+  },
+  {
+   "data": "2026-12-08T21:20:00+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Terremoto ai Campi Flegrei, scossa di magnitudo 3.5 avvertita anche a Napoli",
+   "url": "https://www.adnkronos.com/cronaca/terremoto-campi-flegrei-napoli-8-dicembre_3yHHoAsHS5ITC6FxA2pbYh"
+  },
+  {
+   "data": "2026-12-08T21:09:07+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Napoli-Brugge, Hojlund segna e 'ordina' silenzio: risposta a Allegri?",
+   "url": "https://www.adnkronos.com/sport/hojlund-allegri-gol-napoli-brugge_5LdfCq03vr50ykXPPmyO1u"
+  },
+  {
+   "data": "2026-12-08T21:03:34+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "#AccadeOggi",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/08/accadeoggi_dd38a7d3-309c-4e12-a6b9-d7b1590e0cf6.html"
+  },
+  {
+   "data": "2026-12-08T20:44:00+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "\"Aggredito e picchiato dalla 'banda delle campanelle'\", la denuncia di Cicalone a Roma",
+   "url": "https://www.adnkronos.com/cronaca/cicalone-youtube-aggressione-roma-denuncia_4JNRwT4V7WkwGqPVCATBdi"
+  },
+  {
+   "data": "2026-12-08T20:18:00+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Garlasco, sfogo di Garofano: \"Accanimento su Stasi? C'erano quattro gatti, lui era il fidanzato e ha fatto dichiarazioni contraddittorie\"",
+   "url": "https://www.adnkronos.com/cronaca/garlasco-garofano-stasi_1orMfOiSW2sOnxhxXljh88"
+  },
+  {
+   "data": "2026-12-08T20:06:38+00:00",
+   "fonte": "ANSA",
+   "titolo": "Sinner posta un messaggio: 'Non vedo l'ora di tornare'",
+   "url": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/08/sinner-posta-un-messaggio-non-vedo-lora-di-tornare_57332d7a-8d25-43ef-870e-97f89142fd34.html"
+  },
+  {
+   "data": "2026-12-08T20:04:04+00:00",
+   "fonte": "ANSA",
+   "titolo": "La7 minaccia causa a Sky e Mentana. Lui in diretta: 'Sono qui al tg'",
+   "url": "https://www.ansa.it/sito/notizie/cultura/2026/12/08/la7-minaccia-causa-a-sky-e-mentana.-lui-in-diretta-sono-qui-al-tg_0f425e0d-a276-4cea-b304-687ff2c885fb.html"
+  },
+  {
+   "data": "2026-12-08T20:00:05+00:00",
    "fonte": "ANSA",
    "titolo": "Le figlie abusate e segregate in casa, arrestato il padre",
    "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/08/figlie-abusate-e-segregate-in-casa-a-trieste-arrestato-il-padre_b1bf435c-4e1c-4120-9376-ece1fd1fe8f8.html"
+  },
+  {
+   "data": "2026-12-08T19:56:20+00:00",
+   "fonte": "ANSA",
+   "titolo": "'Hanno dirottato chip di Nvidia in Cina', tre indagati negli Usa",
+   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/08/hanno-dirottato-chip-di-nvidia-in-cina-tre-indagati-negli-usa_ecc55890-e8ca-4ffa-bdfd-a4058c07da55.html"
+  },
+  {
+   "data": "2026-12-08T19:56:17+00:00",
+   "fonte": "ANSA",
+   "titolo": "Via libera degli ortodossi, rabbino capo apre la strada al governo Eisenkot",
+   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/08/eisenkot-laccordo-con-gli-ultraortodossi-portera-a-una-legge-che-rafforza_130121c1-ec27-4d30-a078-62756368cf86.html"
   },
   {
    "data": "2026-12-08T19:28:47+00:00",
    "fonte": "ANSA",
    "titolo": "Garlasco, l'Arma rimuove dal Ris il tenente colonnello Marino",
    "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/08/garlasco-larma-rimuove-dal-ris-il-tenente-colonnello-marino_33af4e44-5def-46e0-a4d1-c80a8218ea67.html"
-  },
-  {
-   "data": "2026-12-08T19:26:12+00:00",
-   "fonte": "ANSA",
-   "titolo": "La7 si riserva di tutelare i propri diritti: 'Enrico Mentana è ancora dipendente'",
-   "url": "https://www.ansa.it/sito/notizie/cultura/2026/12/08/la7-si-riserva-di-tutelare-i-propri-diritti-enrico-mentana-e-ancora-dipendente_0f425e0d-a276-4cea-b304-687ff2c885fb.html"
   },
   {
    "data": "2026-12-08T19:12:46+00:00",
@@ -47,40 +143,22 @@
    "url": "https://www.ansa.it/donne/notizie/2026/12/08/forbes-la-premier-giapponese-e-la-donna-piu-potente-del-mondo.-meloni-terza_d5127bb7-df4c-4a7c-96e9-7627fe163dbc.html"
   },
   {
-   "data": "2026-12-08T19:11:44+00:00",
-   "fonte": "ANSA",
-   "titolo": "Tre persone incriminate negli Usa per aver dirottato tecnologia Nvidia in Cina",
-   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/08/tre-persone-incriminate-negli-usa-per-aver-dirottato-tecnologia-nvidia_ecc55890-e8ca-4ffa-bdfd-a4058c07da55.html"
-  },
-  {
-   "data": "2026-12-08T19:09:05+00:00",
-   "fonte": "ANSA",
-   "titolo": "Via libera degli ortodossi, rabbino capo apre la strada al governo Eisenkot",
-   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/08/eisenkot-laccordo-con-gli-ultraortodossi-portera-a-una-legge-che-rafforza_130121c1-ec27-4d30-a078-62756368cf86.html"
-  },
-  {
-   "data": "2026-12-08T19:09:00+00:00",
-   "fonte": "ANSA",
-   "titolo": "La bozza del condono, arriva l'autocertificazione della sanatoria. FdI: 'Stop ai vincoli successivi al 2023'",
-   "url": "https://www.ansa.it/sito/notizie/politica/2026/12/08/la-bozza-del-condono-arriva-lautocertificazione-della-sanatoria.-fdi-stop-ai-vincoli_5267f2e9-1661-44b8-bf53-e75bff27c9e2.html"
-  },
-  {
    "data": "2026-12-08T19:01:00+00:00",
    "fonte": "ADNKRONOS",
    "titolo": "Mentana passa al tg di Tv8, la nota di La7: \"Vincolato da patto di non concorrenza, tuteleremo i nostri diritti\"",
    "url": "https://www.adnkronos.com/spettacoli/mentana-tv8-nota-la7_3MBszRcJPO1XgK4RJ9YyTG"
   },
   {
-   "data": "2026-12-08T18:53:46+00:00",
+   "data": "2026-12-08T18:53:00+00:00",
    "fonte": "ADNKRONOS",
-   "titolo": "Champions, oggi Napoli-Club Brugge - Diretta",
-   "url": "https://www.adnkronos.com/sport/champions-napoli-club-brugge-diretta_4sZreEM7ox4uJz0RYCGTaY"
+   "titolo": "Champions, Napoli-Club Brugge 2-1. De Bruyne regala il successo ad Allegri",
+   "url": "https://www.adnkronos.com/sport/champions-napoli-vittoria-club-brugge_4sZreEM7ox4uJz0RYCGTaY"
   },
   {
-   "data": "2026-12-08T18:51:27+00:00",
+   "data": "2026-12-08T18:51:00+00:00",
    "fonte": "ADNKRONOS",
-   "titolo": "Champions, oggi Roma-Sporting - Diretta",
-   "url": "https://www.adnkronos.com/sport/champions-roma-sporting-diretta_YDcsD1FOmIQVFP2xuUncg"
+   "titolo": "Champions, Roma-Sporting 0-0. Finisce pari contro l'ex Fonseca",
+   "url": "https://www.adnkronos.com/sport/champions-roma-sporting-finisce-pari_YDcsD1FOmIQVFP2xuUncg"
   },
   {
    "data": "2026-12-08T18:43:54+00:00",
@@ -111,84 +189,6 @@
    "fonte": "ANSA CRONACA",
    "titolo": "Spari davanti a una paninoteca, ferita una 21 enne a Napoli",
    "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/07/spari-davanti-a-paninoteca-ferita-21-enne-a-napoli_4550d6a8-e93c-44a2-ba1a-2aef9cef010f.html"
-  },
-  {
-   "data": "2026-12-08T18:35:48+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Riaperta a Firenze l'inchiesta sulla scomparsa di Kata",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/08/riaperta-a-firenze-linchiesta-sulla-scomparsa-di-kata-_685f8d11-2bd3-4f87-8d67-8c825cdd6d9f.html"
-  },
-  {
-   "data": "2026-12-08T18:34:59+00:00",
-   "fonte": "ANSA",
-   "titolo": "Intesa rilancia ancora per Mps, 30 centesimi in più se l'opas arriva al 90%",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/08/intesa-rilancia-ancora-per-mps-30-centesimi-in-piu-se-lopas-arriva-al-90_199ccc25-c692-4271-be58-71bd4d153378.html"
-  },
-  {
-   "data": "2026-12-08T18:33:36+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Muore impiccato a 20 anni, la salma sarà riesumata",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/08/muore-impiccato-a-20-anni-procura-lecce-indaga-per-istigazione-al-suicidio_4fb8d48e-f6b0-45d5-93f2-fd9807b98cef.html"
-  },
-  {
-   "data": "2026-12-08T18:30:41+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Due italiane ferite in incidente in Norvegia, padre chiede aiuto per rientro",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/07/due-italiane-ferite-in-incidente-in-norvegia-padre-chiede-aiuto-per-rientro_fceff0b6-22bd-4aa5-9ee7-3ae7f0d1d3fd.html"
-  },
-  {
-   "data": "2026-12-08T18:27:32+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Reagisce a una rapina e viene ucciso, caccia all'uomo nel Napoletano",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/08/reagisce-a-rapina-e-viene-ucciso-caccia-alluomo-nel-napoletano_f44c60de-af70-4ce6-acce-fdc8784afd68.html"
-  },
-  {
-   "data": "2026-12-08T18:26:30+00:00",
-   "fonte": "ANSA",
-   "titolo": "L'allarme di Libera sulla corruzione, un'inchiesta ogni 3 giorni",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/08/lallarme-di-libera-sulla-corruzione-uninchiesta-ogni-3-giorni_e547a1ea-cea7-4451-a430-239abfe49d6c.html"
-  },
-  {
-   "data": "2026-12-08T18:25:27+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Studentessa cade dal bus navetta per la discoteca a Perugia, è grave",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/08/studentessa-cade-dal-bus-navetta-per-la-discoteca-a-perugia-e-grave_1af38c64-070c-4234-9d9a-bb347d0a6fbe.html"
-  },
-  {
-   "data": "2026-12-08T18:24:31+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Operaio trovato morto nel fiume Brembo, ieri sera coinvolto in incidente stradale",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/08/operaio-trovato-morto-nel-fiume-brembo-ieri-sera-coinvolto-in-incidente_8a6790fb-3ffa-411a-a7c9-3d5e166cecf5.html"
-  },
-  {
-   "data": "2026-12-08T18:23:55+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Togliere Gesù dal testo della canzone di Natale, la scuola fa retromarcia",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/08/via-gesu-dal-testo-della-canzone-natalizia-la-scuola-fa-retromarcia_33205483-954d-4d1c-9dd1-6c8d09ae8e4e.html"
-  },
-  {
-   "data": "2026-12-08T18:20:07+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Incendio in un'area industriale nel Padovano, 'chiudere porte e finestre'",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/08/incendio-in-unarea-industriale-nel-padovano-chiudere-porte-e-finestre_723114ac-cc25-4b1b-a474-4904e99e98ee.html"
-  },
-  {
-   "data": "2026-12-08T18:14:24+00:00",
-   "fonte": "ANSA",
-   "titolo": "America's Cup 2027, GB1 apre le vele a Napoli: al via gli allenamenti",
-   "url": "https://www.ansa.it/sito/notizie/sport/speciali/coppa-america-2027/2026/12/08/americas-cup-2027-gb1-apre-le-vele-a-napoli-al-via-gli-allenamenti_cb6274bf-40db-4077-9227-426a2ddeea2f.html"
-  },
-  {
-   "data": "2026-12-08T18:11:30+00:00",
-   "fonte": "ANSA",
-   "titolo": "Ocasio-Cortez si sfila dalla corsa alla Casa Bianca, punta al Senato",
-   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/08/ocasio-cortez-intendo-correre-per-il-senato-nel-2028_e5bbd27b-9329-42c3-945d-7dcfddad5331.html"
-  },
-  {
-   "data": "2026-12-08T18:00:06+00:00",
-   "fonte": "ANSA",
-   "titolo": "Sci e slittino in sicurezza, al via la campagna di sensibilizzazione",
-   "url": "https://www.ansa.it/sito/videogallery/sport/2026/12/07/sci-e-slittino-in-sicurezza-al-via-la-campagna-di-sensibilizzazione_66370427-98a9-45a5-9793-7946a56f9ccc.html"
   }
  ]
 }
