@@ -1,5 +1,5 @@
 ---
-title: "Volontariato: i progetti dell'art. 37 per il 2026 si presenteranno dopo il 31 dicembre"
+title: "Volontariato: progetti dell'art. 37 per il 2026, la scadenza del 31 dicembre sarà posticipata"
 date: 2026-12-09T00:04:00+01:00
 description: "Il Dipartimento della Protezione Civile ha annunciato che la scadenza abituale del 31 dicembre slitta: prima uscirà il decreto con i criteri triennali 2026-2028 e la modulistica."
 badge: "Informazione"
@@ -7,7 +7,7 @@ canale: "italia"
 priorita: "normale"
 autore: "Gruppo Comunale Volontari PC Genzano"
 image: "/images/2026-12-09-dpc-volontariato-progetti-art-37-annualita-2026.webp"
-image_alt: "Cover dell'articolo: Volontariato, i progetti dell'art. 37 per il 2026 si presenteranno dopo il 31 dicembre"
+image_alt: "Cover dell'articolo: Volontariato, progetti dell'art. 37 per il 2026, la scadenza del 31 dicembre sarà posticipata"
 scadenza: ""
 area: "Italia"
 social_citazione: "Le organizzazioni di volontariato iscritte nell'Elenco nazionale devono attendere il decreto: la scadenza del 31 dicembre per i progetti dell'art. 37 sarà posticipata."
@@ -19,7 +19,7 @@ social_punti:
 draft: false
 ---
 
-Il **Dipartimento della Protezione Civile** ha pubblicato il 9 dicembre 2026 un avviso sui **progetti previsti dall'articolo 37 del Codice della protezione civile** (decreto legislativo 1/2018) per l'annualità 2026. La presentazione delle domande non può ancora partire, e il termine abituale del **31 dicembre** sarà spostato più avanti.
+Il **Dipartimento della Protezione Civile** ha pubblicato il 9 dicembre 2026 un avviso sui **progetti previsti dall'articolo 37 del Codice della protezione civile** (decreto legislativo 1/2018) per l'annualità 2026. Le domande si potranno presentare solo dopo la pubblicazione del decreto, di cui non è indicata la data, e il termine abituale del **31 dicembre** sarà spostato più avanti.
 
 ## Che cosa dice l'avviso
 
