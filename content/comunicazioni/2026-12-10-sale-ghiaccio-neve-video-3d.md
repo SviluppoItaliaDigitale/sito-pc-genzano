@@ -138,7 +138,7 @@ Il ghiaccio più pericoloso **non si vede**: sembra asfalto bagnato. Si forma pr
 
 Lì rallenta, tieni **più distanza** ed evita frenate e sterzate brusche: sul ghiaccio per fermarsi serve molto più spazio.
 
-Prima di partire informati su meteo e traffico. Dal **15 novembre al 15 aprile**, dove c'è l'obbligo, tieni a bordo **gomme invernali o catene**.
+Prima di partire informati su meteo e traffico. Dal **15 novembre al 15 aprile**, sulle strade dove è previsto, servono le **gomme invernali montate** oppure le **catene a bordo**.
 
 Con il gelo esci solo se serve. In emergenza chiama il **112**.
 
