@@ -51,7 +51,7 @@ const CONFIG = {
   hud: ['SALE SUL GHIACCIO', 'DENTRO IL GHIACCIO', 'ARRIVA IL SALE', 'SI SCIOGLIE', 'ASSORBE CALORE',
         'QUANTO SCENDE', 'SULLA STRADA', 'PRIMA È MEGLIO', 'QUANDO SPARGERLO', 'PRIMA SI SPALA', 'DI NOTTE',
         'IL PREZZO DEL SALE', 'ANIMALI E SCARPE', 'LA SABBIA', 'CHI SALA, E DOVE', 'TOCCA A NOI', 'DOVE SI COMPRA',
-        'DAVANTI A CASA', 'NIENTE ACQUA', 'GHIACCIO INVISIBILE', 'PONTI E OMBRA', 'ALLA GUIDA', 'PRIMA DI PARTIRE',
+        'DAVANTI A CASA', 'NIENTE ACQUA', 'GHIACCIO NERO', 'PONTI E OMBRA', 'ALLA GUIDA', 'PRIMA DI PARTIRE',
         'PROTEZIONE CIVILE'],
   nota: 'SCHEMA · NON IN SCALA',
   fonte: 'Fonti: FHWA, USGS e Indiana DOT (USA) · Università del Minnesota\nComuni di Padova, Brescia, Firenze e Roma · Polizia di Stato\nprotezionecivilegenzano.it',
@@ -530,7 +530,10 @@ SOTT.forEach(f => {
   const insegna = new THREE.Mesh(new THREE.PlaneGeometry(.9, .17), base(0xffffff, { map: texInsegna })); insegna.rotation.y = -Math.PI / 2; insegna.position.set(-.41, .67, 0); negozioT.add(insegna);
   const casaT = new THREE.Group(); casaT.position.set(2.25, .12, -1.45); gT.add(casaT);
   const corpoC = cubo(.8, .8, .6, tinta(0xe9dcc3, { roughness: .9 })); corpoC.position.y = .4; casaT.add(corpoC);
-  const tettoC = new THREE.Mesh(new THREE.CylinderGeometry(.36, .36, .64, 3), tinta(0x8b3a2b, { roughness: .9 })); tettoC.rotation.x = Math.PI / 2; tettoC.rotation.z = Math.PI / 2; tettoC.scale.set(1, 1, .7); tettoC.position.y = .92; casaT.add(tettoC);
+  // tetto a due falde: profilo triangolare largo quanto la casa (con gronda), estruso in profondità
+  const profiloT = new THREE.Shape(); profiloT.moveTo(-.46, 0); profiloT.lineTo(.46, 0); profiloT.lineTo(0, .28); profiloT.closePath();
+  const geoT = new THREE.ExtrudeGeometry(profiloT, { depth: .7, bevelEnabled: false }); geoT.translate(0, 0, -.35);
+  const tettoC = new THREE.Mesh(geoT, tinta(0x8b3a2b, { roughness: .9 })); tettoC.position.y = .8; casaT.add(tettoC);
   const portaC = cubo(.015, .4, .18, tinta(0x6b3f22)); portaC.position.set(-.405, .2, 0); casaT.add(portaC);
   [[.55, -.17], [.55, .17]].forEach(([y, z]) => { const f = cubo(.015, .16, .14, tinta(0x93c5fd, { roughness: .2 })); f.position.set(-.405, y, z); casaT.add(f); });
   // camion spargisale del Comune (schema, senza scritte)
@@ -671,8 +674,8 @@ SOTT.forEach(f => {
   chiave(S(5) + MV, [XC, .72, 0], 0, 16, 2.55);
   tienti(5, [XC, .72, 0], 0, 16, 2.55);
   // 6 sulla strada: vicino al terzo bicchiere
-  chiave(S(6) + 1.1, [XC + 1.55, .75, 0], 10, 14, 1.45);
-  tienti(6, [XC + 1.55, .75, 0], 10, 14, 1.45);
+  chiave(S(6) + 1.1, [XC + 1.45, .75, 0], 10, 14, 1.6);
+  tienti(6, [XC + 1.45, .75, 0], 10, 14, 1.6);
   // 7 prima e dopo
   chiave(S(7) + MV, [XD, .35, 0], 0, 34, 2.1);
   tienti(7, [XD, .35, 0], 0, 34, 2.1);
@@ -748,8 +751,8 @@ SOTT.forEach(f => {
   // 5 bicchieri
   const tB = [Math.max(parola(5, 'abbassa') - .1, S(5) + MV + .1), parola(5, '10') - .1, parola(5, '21') - .1];
   scheda('b0', 'Acqua', 'GELA A 0 °C', () => BICCHIERI[0].term.punto(uT(0)), vs(-60, -330), tB[0], E(5) - .3);
-  scheda('b1', '10 % di sale', 'GELA A −6,7 °C', () => BICCHIERI[1].term.punto(uT(-6.7)), vs(-60, 330), tB[1], E(5) - .3, '#2e90fa');
-  scheda('b2', '23 % di sale', 'IL MINIMO: −21 °C', () => BICCHIERI[2].term.punto(uT(-21)), vs(-120, -360), tB[2], E(5) - .3, '#8b5cf6');
+  scheda('b1', '10% di sale', 'GELA A −6,7 °C', () => BICCHIERI[1].term.punto(uT(-6.7)), vs(-60, 330), tB[1], E(5) - .3, '#2e90fa');
+  scheda('b2', '23% di sale', 'IL MINIMO: −21 °C', () => BICCHIERI[2].term.punto(uT(-21)), vs(-120, -360), tB[2], E(5) - .3, '#8b5cf6');
   // 6 diluizione
   scheda('meno9', 'Su strada: fino a circa −9 °C', 'POI IL SALE RENDE SEMPRE MENO', () => BICCHIERI[2].term.punto(uT(-9)), vs(-250, -260), Math.max(parola(6, '9') - .3, S(6) + 1.2), E(6) - .3, '#f59e0b');
   // 7 prima e dopo
@@ -809,7 +812,7 @@ SOTT.forEach(f => {
   scheda('bagnato', 'Sembra asfalto bagnato', 'È UN VELO DI GHIACCIO TRASPARENTE', () => gR.localToWorld(v3(2.4, QR + .03, .2)), vs(-60, 320), tBagnato, E(19) - .3, '#2e90fa');
   // 20 ponti, viadotti e ombra
   const tPonti = Math.max(parola(20, 'ponti') - .3, S(20) + 1.3), tOmbra = Math.max(parola(20, 'ombra') - .3, tPonti + 1.6);
-  scheda('ponti', 'Ponti e viadotti', 'L\'ARIA FREDDA LI RAFFREDDA SOPRA E SOTTO', () => gR.localToWorld(v3(-.6, QR + .03, .3)), vs(-80, -340), tPonti, E(20) - .3, '#2e90fa');
+  scheda('ponti', 'Ponti e viadotti', 'L\'ARIA LI RAFFREDDA SOPRA E SOTTO', () => gR.localToWorld(v3(-.6, QR + .03, .3)), vs(-80, -340), tPonti, E(20) - .3, '#2e90fa');
   scheda('ombra', 'Tratti all\'ombra', 'IL SOLE NON LI SCALDA', () => gR.localToWorld(v3(2.5, QR + .03, .3)), vs(-40, 320), tOmbra, E(20) - .3, '#2e90fa');
   // 21 alla guida
   const tRall = Math.max(parola(21, 'rallenta') - .2, S(21) + 1.1), tDist = Math.max(parola(21, 'distanza') - .3, tRall + 1.0);
@@ -1089,7 +1092,7 @@ SOTT.forEach(f => {
     if (visE) {
       const tPala = parola(9, 'spala') - .3, tSala = parola(9, 'sala') + .1;
       const w = mix(2.76, .001, ease.morbida(prog(t, tPala, 1.5)));
-      neveE.scale.x = w; neveE.position.set(-1.38 + w / 2, .32 + .275, 0);
+      neveE.scale.x = w; neveE.position.set(-1.38 + w / 2, .32 + .275, 0); neveE.visible = w > .02;
       mucchioE.scale.setScalar(mix(.35, 1, 1 - w / 2.76));
       palaE.position.set(-1.38 + w + .05, .32, 0); palaE.visible = t > tPala - .5 && t < tPala + 2.2;
       const destra = -1.38 + w;
