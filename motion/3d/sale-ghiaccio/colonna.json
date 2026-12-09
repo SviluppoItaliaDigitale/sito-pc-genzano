@@ -1,0 +1,271 @@
+{
+ "voce": [
+  {
+   "file": "voce/line_1.wav",
+   "inizio": 0.45
+  },
+  {
+   "file": "voce/line_2.wav",
+   "inizio": 10.24
+  },
+  {
+   "file": "voce/line_3.wav",
+   "inizio": 21.58
+  },
+  {
+   "file": "voce/line_4.wav",
+   "inizio": 32.96
+  },
+  {
+   "file": "voce/line_5.wav",
+   "inizio": 45.18
+  },
+  {
+   "file": "voce/line_6.wav",
+   "inizio": 53.81
+  },
+  {
+   "file": "voce/line_7.wav",
+   "inizio": 67.56
+  },
+  {
+   "file": "voce/line_8.wav",
+   "inizio": 78.55
+  },
+  {
+   "file": "voce/line_9.wav",
+   "inizio": 88.87
+  },
+  {
+   "file": "voce/line_10.wav",
+   "inizio": 98.29
+  },
+  {
+   "file": "voce/line_11.wav",
+   "inizio": 108.8
+  },
+  {
+   "file": "voce/line_12.wav",
+   "inizio": 125.66
+  },
+  {
+   "file": "voce/line_13.wav",
+   "inizio": 132.09
+  },
+  {
+   "file": "voce/line_14.wav",
+   "inizio": 142.75
+  },
+  {
+   "file": "voce/line_15.wav",
+   "inizio": 160.79
+  }
+ ],
+ "durata": 175.72,
+ "scene": [
+  {
+   "inizio": 0.0,
+   "durata": 9.79
+  },
+  {
+   "inizio": 9.79,
+   "durata": 11.34
+  },
+  {
+   "inizio": 21.13,
+   "durata": 11.38
+  },
+  {
+   "inizio": 32.51,
+   "durata": 12.22
+  },
+  {
+   "inizio": 44.73,
+   "durata": 8.63
+  },
+  {
+   "inizio": 53.36,
+   "durata": 13.75
+  },
+  {
+   "inizio": 67.11,
+   "durata": 10.99
+  },
+  {
+   "inizio": 78.1,
+   "durata": 10.32
+  },
+  {
+   "inizio": 88.42,
+   "durata": 9.42
+  },
+  {
+   "inizio": 97.84,
+   "durata": 10.51
+  },
+  {
+   "inizio": 108.35,
+   "durata": 16.86
+  },
+  {
+   "inizio": 125.21,
+   "durata": 6.43
+  },
+  {
+   "inizio": 131.64,
+   "durata": 10.66
+  },
+  {
+   "inizio": 142.3,
+   "durata": 18.04
+  },
+  {
+   "inizio": 160.34,
+   "durata": 15.38
+  }
+ ],
+ "musica": [
+  {
+   "file": "/root/.cache/suoni/Ice_Flow.mp3",
+   "inizio": 0,
+   "fine": 132.04,
+   "da": 0,
+   "entrata": 1.5,
+   "uscita": 2.5
+  },
+  {
+   "file": "/root/.cache/suoni/Ice_Flow.mp3",
+   "inizio": 130.44,
+   "fine": 175.72,
+   "da": 30,
+   "entrata": 2.5,
+   "uscita": 3.5
+  }
+ ],
+ "effetti": [
+  {
+   "file": "suoni/vento.wav",
+   "inizio": 0,
+   "fine": 9.79,
+   "tipo": "ambiente",
+   "entrata": 1,
+   "uscita": 1.5
+  },
+  {
+   "file": "suoni/granelli.wav",
+   "evento": 1.7,
+   "tipo": "colpo",
+   "volume": 0
+  },
+  {
+   "file": "suoni/passaggio.wav",
+   "evento": 9.79,
+   "tipo": "colpo",
+   "volume": -3
+  },
+  {
+   "file": "suoni/cristallo.wav",
+   "evento": 23.94,
+   "tipo": "colpo",
+   "volume": 0
+  },
+  {
+   "file": "suoni/passaggio.wav",
+   "evento": 53.36,
+   "tipo": "colpo",
+   "volume": -3
+  },
+  {
+   "file": "suoni/passaggio.wav",
+   "evento": 78.1,
+   "tipo": "colpo",
+   "volume": -3
+  },
+  {
+   "file": "suoni/passaggio.wav",
+   "evento": 88.42,
+   "tipo": "colpo",
+   "volume": -3
+  },
+  {
+   "file": "suoni/pala.wav",
+   "evento": 92.97,
+   "tipo": "colpo",
+   "volume": 0
+  },
+  {
+   "file": "suoni/granelli.wav",
+   "evento": 94.45,
+   "tipo": "colpo",
+   "volume": -3
+  },
+  {
+   "file": "suoni/vento.wav",
+   "inizio": 97.84,
+   "fine": 108.35,
+   "tipo": "ambiente",
+   "entrata": 1,
+   "uscita": 1.5
+  },
+  {
+   "file": "suoni/passaggio.wav",
+   "evento": 108.35,
+   "tipo": "colpo",
+   "volume": -3
+  },
+  {
+   "file": "suoni/pop.wav",
+   "evento": 111.77,
+   "tipo": "colpo",
+   "volume": -6
+  },
+  {
+   "file": "suoni/pop.wav",
+   "evento": 113.37,
+   "tipo": "colpo",
+   "volume": -6
+  },
+  {
+   "file": "suoni/pop.wav",
+   "evento": 115.19,
+   "tipo": "colpo",
+   "volume": -6
+  },
+  {
+   "file": "suoni/pop.wav",
+   "evento": 118.32,
+   "tipo": "colpo",
+   "volume": -6
+  },
+  {
+   "file": "suoni/passaggio.wav",
+   "evento": 131.64,
+   "tipo": "colpo",
+   "volume": -3
+  },
+  {
+   "file": "suoni/passaggio.wav",
+   "evento": 142.3,
+   "tipo": "colpo",
+   "volume": -3
+  },
+  {
+   "file": "suoni/pala.wav",
+   "evento": 144.23,
+   "tipo": "colpo",
+   "volume": 0
+  },
+  {
+   "file": "suoni/granelli.wav",
+   "evento": 147.99,
+   "tipo": "colpo",
+   "volume": 0
+  },
+  {
+   "file": "suoni/scopa.wav",
+   "evento": 155.75,
+   "tipo": "colpo",
+   "volume": 0
+  }
+ ]
+}

@@ -1,0 +1,921 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Il sale su neve e ghiaccio</title>
+<!-- sale-ghiaccio.src.html — video 3D divulgativo sul sale su neve e ghiaccio (Protezione Civile Genzano di Roma).
+     Scritto per Alessandro Cuollo il 09/12/2026 sul modello della skill video-3d, senza codice di terzi.
+     Si costruisce con costruisci.py di video-3d (three.js 0.181.2 MIT, motore 3D, impaginazione comune, font)
+     e i dati tempi (ritmo.py) e sottotitoli (voce.py tempi). Tutto dipende solo da t: render(t) deterministico.
+     Stazioni lungo l'asse x: 0 marciapiede di notte, 12 molecole, 24 bicchieri e termometri, 36 sale prima e dopo,
+     48 neve alta e notte, 60 il prezzo del sale, 72 la sabbia, 84 davanti a casa. -->
+<!--FONT-->
+<style>
+  html, body { margin: 0; background: #05080f; overflow: hidden; }
+  #stage { position: absolute; left: 0; top: 0; overflow: hidden;
+           background: radial-gradient(ellipse at 50% 42%, #1d2d4f 0%, #111c33 48%, #0a1220 100%); }
+  #stage canvas { position: absolute; left: 0; top: 0; display: block; }
+  #livello-scena { z-index: 2; }
+  #fonte { position: absolute; z-index: 30; font-family: 'Titillium Web', sans-serif; font-weight: 400; font-size: 17px;
+           line-height: 1.3; color: rgba(238, 242, 247, .86); white-space: pre; padding: 5px 12px; border-radius: 10px;
+           background: rgba(10, 18, 32, .62); text-shadow: 0 1px 3px rgba(0, 0, 0, .8); }
+  #barre { position: absolute; z-index: 25; width: 520px; padding: 16px 22px; border-radius: 16px; box-sizing: border-box;
+           background: rgba(10, 18, 32, .78); border: 2px solid rgba(255, 255, 255, .25); opacity: 0;
+           font-family: 'Roboto Mono', monospace; font-size: 22px; letter-spacing: 1.5px; color: #eef2f7; }
+  #barre .riga { display: flex; align-items: center; gap: 14px; margin: 6px 0; }
+  #barre .nome { width: 210px; }
+  #barre .barra { height: 22px; border-radius: 11px; }
+</style>
+</head>
+<body>
+<div id="stage">
+  <canvas id="livello-scena"></canvas>
+  <div id="fonte" data-componente="fonte-3d"></div>
+  <div id="barre" data-componente="barre-molecole"></div>
+</div>
+<script type="application/json" id="dato-tempi">/*DATO:tempi*/</script>
+<script type="application/json" id="dato-sottotitoli">/*DATO:sottotitoli*/</script>
+<!--LIBRERIE-->
+<!--THREE-->
+<!--MOTORE3D-->
+<script>
+/* ============================================================ CONFIG ============ */
+const CONFIG = {
+  titolo: 'Il sale su neve e ghiaccio',
+  ente: 'pc-genzano',
+  formato: 'verticale',
+  capitoli: ['IL SALE', 'COME FUNZIONA', 'QUANDO FUNZIONA', 'IL PREZZO', 'CONSIGLI'],
+  capitoloDi: [0, 1, 1, 1, 1, 2, 2, 2, 2, 2, 3, 3, 3, 4, 4],
+  hud: ['SALE SUL GHIACCIO', 'DENTRO IL GHIACCIO', 'ARRIVA IL SALE', 'SI SCIOGLIE', 'ASSORBE CALORE',
+        'QUANTO SCENDE', 'SULLA STRADA', 'PRIMA È MEGLIO', 'PRIMA SI SPALA', 'DI NOTTE', 'IL PREZZO DEL SALE',
+        'ANIMALI E SCARPE', 'LA SABBIA', 'DAVANTI A CASA', 'PROTEZIONE CIVILE'],
+  nota: 'SCHEMA · NON IN SCALA',
+  fonte: 'Fonti: FHWA (USA) · Università del Minnesota · USGS\nComuni di Padova e Brescia · protezionecivilegenzano.it',
+  chiave: ['sale', 'ghiaccio', 'salamoia', 'sodio', 'cloro', 'ioni', 'calore', '10%', '−6,7', '°C', '−21', '−9',
+           'prima', 'spala', 'sala', 'notte', 'prezzo', 'sabbia', 'presa', 'cucchiaio', 'piante', '112', 'velo'],
+  modo: 'parole'
+};
+function dato(nome) {
+  const e = document.getElementById('dato-' + nome), s = e ? e.textContent.trim() : '';
+  return !s || s.startsWith('/*DATO:') ? null : JSON.parse(s);
+}
+const TEMPI = dato('tempi') || { scene: [8, 9, 11, 9, 7, 12, 9, 8, 8, 8, 12, 6, 9, 13, 10].reduce((a, d) => { const s = a.length ? a[a.length - 1].inizio + a[a.length - 1].durata : 0; a.push({ inizio: s, durata: d }); return a; }, []), totale: 139 };
+const SOTT = dato('sottotitoli') || [];
+// le frasi lunghe si mostrano a pezzi (frasi intere, al massimo ~125 caratteri), così il sottotitolo resta su tre righe
+const FRASI = [];
+SOTT.forEach(f => {
+  const chiave = (f.chiave || []).concat(CONFIG.chiave), P = f.parole || [];
+  const parti = String(f.testo).trim().split(/\s+/);
+  if (f.testo.length <= 130 || P.length !== parti.length) { FRASI.push(Object.assign({}, f, { chiave })); return; }
+  let da = 0, n = 0;
+  const chiudi = (a) => {
+    FRASI.push({ inizio: da === 0 ? f.inizio : P[da].t0, fine: a === parti.length ? f.fine : P[a].t0 - .02,
+      testo: parti.slice(da, a).join(' '), parole: P.slice(da, a), chiave });
+    da = a;
+  };
+  for (let i = 0; i < parti.length; i++) {
+    n += parti[i].length + 1;
+    const fineFrase = /[.:;?!,]$/.test(parti[i]) && i < parti.length - 1;
+    const resto = parti.slice(i + 1).join(' ').length;
+    if (fineFrase && n > 45 && resto > 30) { chiudi(i + 1); n = 0; }
+  }
+  if (da < parti.length) chiudi(parti.length);
+});
+/* ============================================================ fine CONFIG ======= */
+
+(function () {
+  'use strict';
+  const M3 = window.Motore3D, IMP = window.IMP, THREE = window.THREE;
+  const P = new URLSearchParams(location.search);
+  const formato = P.get('formato') || CONFIG.formato, ente = CONFIG.ente;
+  const L = IMP.layout(formato), W = L.W, H = L.H, ORIZ = formato === 'orizzontale';
+  const SC = TEMPI.scene, TOTAL = TEMPI.totale || SC[SC.length - 1].inizio + SC[SC.length - 1].durata;
+  const S = i => SC[i].inizio, D = i => SC[i].durata, E = i => SC[i].inizio + SC[i].durata;
+  window.TOTAL = TOTAL; window.STAGE_W = W; window.STAGE_H = H;
+  document.title = CONFIG.titolo;
+  const { clamp, prog, mix, ease, hash, rumore1 } = M3;
+  const fin = M3.finestra;
+  const v3 = (x, y, z) => new THREE.Vector3(x, y, z);
+
+  /* istante di una parola detta nella scena k (dai sottotitoli), con riserva in proporzione */
+  const norma = w => String(w).toLowerCase().normalize('NFC').replace(/[^\p{L}\p{N}]+/gu, '');
+  function parola(k, w, n = 0, riserva = 0.5) {
+    const f = SOTT[k];
+    if (f && f.parole) {
+      let c = 0;
+      for (const p of f.parole) if (norma(p.w) === norma(w) || norma(p.w).startsWith(norma(w)) && norma(w).length > 3) { if (c === n) return p.t0; c++; }
+    }
+    return S(k) + D(k) * riserva;
+  }
+
+  const stage = document.getElementById('stage');
+  const nCap = CONFIG.capitoli.length;
+  const stato = IMP.monta(stage, { ente, formato, hud: CONFIG.hud[0], passiHUD: nCap, nota: CONFIG.nota });
+  IMP.anteprima(stage);
+
+  const vicino = M3.creaRenderer(document.getElementById('livello-scena'), W, H, { scala: 0.8 });
+  const scena = new THREE.Scene();
+  const camera = M3.creaCamera(W, H, { fov: 30, zona: L.zona });
+
+  /* ---------------------------------------------------------------- luci (la notte le abbassa) */
+  const emi = new THREE.HemisphereLight(0xdfe9ff, 0x1a2236, 1.05); scena.add(emi);
+  const sole = new THREE.DirectionalLight(0xffffff, 1.5); sole.position.set(3, 7, 5); scena.add(sole);
+  const contro = new THREE.DirectionalLight(0x7fb4ff, 0.8); contro.position.set(-4, 3, -4); scena.add(contro);
+
+  /* ---------------------------------------------------------------- materiali e texture */
+  function tela(w, h, disegna) {
+    const c = document.createElement('canvas'); c.width = w; c.height = h;
+    disegna(c.getContext('2d'), w, h);
+    const t = new THREE.CanvasTexture(c); t.anisotropy = 1; return t;
+  }
+  const tinta = (c, o = {}) => new THREE.MeshStandardMaterial(Object.assign({ color: c, metalness: 0.05, roughness: 0.6 }, o));
+  const base = (c, o = {}) => new THREE.MeshBasicMaterial(Object.assign({ color: c }, o));
+  const cubo = (w, h, d, m) => new THREE.Mesh(new THREE.BoxGeometry(w, h, d), m);
+  const COL = { blu: 0x2e90fa, ghiaccio: 0xbfe3ff, asfalto: 0x2a2e35, base: 0x6b6f76, marciapiede: 0x9aa0a8,
+                neve: 0xf4f8fc, salamoia: 0x5fa8e8, sale: 0xffffff, sodio: 0x8b5cf6, cloro: 0x22c55e,
+                ossigeno: 0xe5484d, idrogeno: 0xf1f5f9, ruggine: 0xa0471d, terra: 0x6b4a2b, sabbia: 0xc9a46a };
+  // asfalto con grani chiari, una sola texture per tutto il video
+  const texAsfalto = tela(256, 256, (g, w) => {
+    g.fillStyle = '#2a2e35'; g.fillRect(0, 0, w, w);
+    for (let i = 0; i < 1400; i++) { const v = 60 + Math.floor(hash(i) * 70); g.fillStyle = `rgb(${v},${v},${v + 6})`; g.fillRect(hash(i + .3) * w, hash(i + .7) * w, 1 + hash(i + .9) * 2.4, 1 + hash(i + .11) * 2.4); }
+  });
+  texAsfalto.wrapS = texAsfalto.wrapT = THREE.RepeatWrapping; texAsfalto.repeat.set(3, 3);
+  const matAsfalto = tinta(0xffffff, { map: texAsfalto, roughness: .85 });
+  const matGhiaccio = tinta(COL.ghiaccio, { roughness: .08, metalness: .1, transparent: true, opacity: .62 });
+  const matNeve = tinta(COL.neve, { roughness: 1 });
+  const matSalamoia = tinta(COL.salamoia, { roughness: .1, transparent: true, opacity: .55, depthWrite: false });
+  const matVetro = tinta(0xdfefff, { roughness: .05, transparent: true, opacity: .2, depthWrite: false, side: THREE.DoubleSide });
+  // pavimento scuro comune a tutte le stazioni
+  const pav = new THREE.Mesh(new THREE.PlaneGeometry(140, 40), tinta(0x0d1729, { roughness: 1 }));
+  pav.rotation.x = -Math.PI / 2; pav.position.set(45, -0.002, 0); scena.add(pav);
+
+  /* granelli di sale (cubetti: il sale cristallizza in cubi) e altri oggetti ripetuti con InstancedMesh */
+  const fantoccio = new THREE.Object3D();
+  function istanze(geo, mat, n, padre = scena) {
+    const m = new THREE.InstancedMesh(geo, mat, n); m.frustumCulled = false; padre.add(m);
+    return {
+      m, n,
+      metti(i, x, y, z, s = 1, rx = 0, ry = 0, rz = 0, sy = null) {
+        fantoccio.position.set(x, y, z); fantoccio.rotation.set(rx, ry, rz);
+        fantoccio.scale.set(Math.max(s, 1e-4), Math.max(sy == null ? s : sy, 1e-4), Math.max(s, 1e-4));
+        fantoccio.updateMatrix(); m.setMatrixAt(i, fantoccio.matrix);
+      },
+      nascondi(i) { fantoccio.position.set(0, -50, 0); fantoccio.scale.setScalar(1e-4); fantoccio.updateMatrix(); m.setMatrixAt(i, fantoccio.matrix); },
+      fine() { m.instanceMatrix.needsUpdate = true; }
+    };
+  }
+  const geoGrano = new THREE.BoxGeometry(.05, .05, .05);
+  const matGrano = tinta(COL.sale, { roughness: .35, emissive: 0x334455, emissiveIntensity: .25 });
+
+  /* termometro: tubo di vetro, bulbo e colonna rossa; livello(u) con u fra 0 e 1 */
+  function termometro(h = 1.2) {
+    const g = new THREE.Group();
+    const tubo = new THREE.Mesh(new THREE.CylinderGeometry(.06, .06, h, 16, 1, true), matVetro); tubo.position.y = h / 2 + .1; g.add(tubo);
+    const bulbo = new THREE.Mesh(new THREE.SphereGeometry(.1, 16, 12), tinta(0xdc2626, { roughness: .3 })); bulbo.position.y = .06; g.add(bulbo);
+    const col = new THREE.Mesh(new THREE.CylinderGeometry(.032, .032, 1, 10), tinta(0xdc2626, { roughness: .3, emissive: 0x5a0000 }));
+    g.add(col);
+    // tacche ogni decimo
+    for (let i = 0; i <= 10; i++) { const t = cubo(i % 5 ? .05 : .09, .008, .008, base(0xe2e8f0)); t.position.set(.1, .1 + h * i / 10, 0); g.add(t); }
+    const zero = cubo(.16, .014, .014, base(0x60a5fa)); g.add(zero);
+    g.userData = { h, col, zero };
+    g.livello = u => { const hh = Math.max(.02, h * clamp(u)); col.scale.y = hh; col.position.y = .1 + hh / 2; };
+    g.punto = u => g.localToWorld(v3(0, .1 + h * clamp(u), 0));
+    g.zero = u => { zero.position.set(.06, .1 + h * u, 0); };
+    return g;
+  }
+  // scala dei termometri: da −25 °C (0) a +5 °C (1)
+  const uT = T => (T + 25) / 30;
+
+  /* ================================================================ STAZIONE A (x 0): marciapiede di notte */
+  const XA = 0;
+  const gA = new THREE.Group(); gA.position.x = XA; scena.add(gA);
+  const marA = cubo(3.2, .16, 1.3, tinta(COL.marciapiede, { roughness: .9 })); marA.position.set(0, .08, -.35); gA.add(marA);
+  const cordA = cubo(3.2, .18, .12, tinta(0xb4b8be, { roughness: .8 })); cordA.position.set(0, .09, .36); gA.add(cordA);
+  const strA = cubo(3.2, .06, 1.1, matAsfalto); strA.position.set(0, .03, .97); gA.add(strA);
+  // lastre di ghiaccio lucide sul marciapiede
+  const ghA = [];
+  [[-.8, -.3, 1.0, .7], [.55, -.45, 1.2, .6], [.2, .05, .7, .35]].forEach(([x, z, w, d], i) => {
+    const m = new THREE.Mesh(new THREE.BoxGeometry(w, .025, d), matGhiaccio); m.position.set(x, .172, z); gA.add(m); ghA.push(m);
+  });
+  // lampione con luce calda
+  const paloA = new THREE.Mesh(new THREE.CylinderGeometry(.03, .04, 2.2, 10), tinta(0x334155)); paloA.position.set(-1.35, 1.1, -.85); gA.add(paloA);
+  const testaA = cubo(.32, .06, .14, tinta(0x334155)); testaA.position.set(-1.2, 2.2, -.85); gA.add(testaA);
+  const lampA = cubo(.24, .02, .1, base(0xffe2a8)); lampA.position.set(-1.2, 2.165, -.85); gA.add(lampA);
+  const luceA = new THREE.PointLight(0xffd59a, 0, 5, 1.4); luceA.position.set(-1.15, 2.0, -.6); gA.add(luceA);
+  // facciata sullo sfondo con due finestre accese
+  const murA = cubo(3.2, 1.9, .15, tinta(0x5b6474, { roughness: 1 })); murA.position.set(0, .95, -1.08); gA.add(murA);
+  [[-.45, 1.2], [.75, 1.2]].forEach(([x, y]) => { const f = cubo(.42, .55, .02, base(0xffd58a)); f.position.set(x, y, -1.0); gA.add(f); });
+  const portaA = cubo(.5, .95, .03, tinta(0x6b3f22)); portaA.position.set(.15, .62, -.995); gA.add(portaA);
+  const granA = istanze(geoGrano, matGrano, 70, gA);
+
+  /* ================================================================ STAZIONE B (x 12): le molecole */
+  const XB = 12;
+  const gB = new THREE.Group(); gB.position.x = XB; scena.add(gB);
+  const NX = 9, NZ = 4, NY = 4, PASSO = .44, STRATO = .4;
+  const SITI = [];
+  for (let y = 0; y < NY; y++) for (let j = 0; j < NZ; j++) for (let i = 0; i < NX; i++)
+    SITI.push({ x: (i - (NX - 1) / 2) * PASSO + (j % 2) * PASSO / 2 + (y % 2) * .11, y: .25 + y * STRATO, z: (j - (NZ - 1) / 2) * .38, strato: y });
+  const NLIQ = 46, NMOL = SITI.length + NLIQ;
+  const TOP = .25 + (NY - 1) * STRATO;                     // quota dello strato più alto
+  const geoO = new THREE.SphereGeometry(.12, 14, 10), geoH = new THREE.SphereGeometry(.068, 10, 8);
+  const molO = istanze(geoO, tinta(COL.ossigeno, { roughness: .35 }), NMOL, gB);
+  const molH = istanze(geoH, tinta(COL.idrogeno, { roughness: .35 }), NMOL * 2, gB);
+  // H attorno a O a 104,5° (schema), orientamento fisso per molecola
+  const ANG = 104.5 * Math.PI / 180, DOH = .13;
+  const hLoc = [v3(Math.sin(ANG / 2) * DOH, Math.cos(ANG / 2) * DOH, 0), v3(-Math.sin(ANG / 2) * DOH, Math.cos(ANG / 2) * DOH, 0)];
+  const qMol = [];
+  for (let k = 0; k < NMOL; k++) qMol.push(new THREE.Quaternion().setFromEuler(new THREE.Euler(hash(k + .1) * 6.28, hash(k + .2) * 6.28, hash(k + .3) * 6.28)));
+  // blocco di ghiaccio trasparente attorno al reticolo (si abbassa quando fonde)
+  const larghB = NX * PASSO + .3, profB = NZ * .38 + .25;
+  const bloccoB = cubo(larghB, 1, profB, tinta(COL.ghiaccio, { roughness: .1, transparent: true, opacity: .2, depthWrite: false, emissive: 0x1e4a70, emissiveIntensity: .5 }));
+  gB.add(bloccoB);
+  // velo d'acqua sopra il ghiaccio (si alza con la salamoia)
+  const veloB = cubo(larghB, 1, profB, tinta(0x8cc8ff, { roughness: .1, transparent: true, opacity: .16, depthWrite: false })); gB.add(veloB);
+  // ioni del cristallo di sale 3×3×3
+  const IONI = [];
+  for (let a = 0; a < 3; a++) for (let b = 0; b < 3; b++) for (let c = 0; c < 3; c++) IONI.push({ x: (a - 1) * .2, y: (b - 1) * .2, z: (c - 1) * .2, na: (a + b + c) % 2 === 0 });
+  const nNa = IONI.filter(i => i.na).length;
+  const ioNa = istanze(new THREE.SphereGeometry(.085, 12, 9), tinta(COL.sodio, { roughness: .3, emissive: 0x2a1060, emissiveIntensity: .4 }), nNa, gB);
+  const ioCl = istanze(new THREE.SphereGeometry(.13, 12, 9), tinta(COL.cloro, { roughness: .3, emissive: 0x0b3d1c, emissiveIntensity: .4 }), IONI.length - nNa, gB);
+  // frecce del calore che entra
+  const freccia = () => {
+    const g = new THREE.Group(), m = tinta(0xf97316, { emissive: 0x7a2e00, emissiveIntensity: .6, transparent: true });
+    const st = new THREE.Mesh(new THREE.CylinderGeometry(.035, .035, .42, 8), m); st.rotation.z = Math.PI / 2; st.position.x = -.21; g.add(st);
+    const pu = new THREE.Mesh(new THREE.ConeGeometry(.09, .18, 12), m); pu.rotation.z = -Math.PI / 2; pu.position.x = .09; g.add(pu);
+    g.userData.m = m; return g;
+  };
+  const FRECCE = [];
+  for (let i = 0; i < 6; i++) { const f = freccia(); gB.add(f); FRECCE.push(f); }
+  const termB = termometro(1.3); termB.position.set(larghB / 2 + .45, 0, .2); gB.add(termB);
+
+  /* ================================================================ STAZIONE C (x 24): bicchieri e termometri */
+  const XC = 24;
+  const gC = new THREE.Group(); gC.position.x = XC; scena.add(gC);
+  const BICCHIERI = [];
+  [-1.55, 0, 1.55].forEach((x, i) => {
+    const g = new THREE.Group(); g.position.x = x; gC.add(g);
+    const vetro = new THREE.Mesh(new THREE.CylinderGeometry(.34, .3, 1.0, 28, 1, true), matVetro); vetro.position.y = .5; g.add(vetro);
+    const fondo = new THREE.Mesh(new THREE.CircleGeometry(.3, 28), matVetro); fondo.rotation.x = -Math.PI / 2; fondo.position.y = .005; g.add(fondo);
+    const liq = new THREE.Mesh(new THREE.CylinderGeometry(.31, .29, 1, 28), tinta(0x6fb4f0, { roughness: .1, transparent: true, opacity: .55, depthWrite: false }));
+    g.add(liq);
+    const term = termometro(1.25); term.position.set(.62, 0, 0); g.add(term);
+    const sottob = new THREE.Mesh(new THREE.CylinderGeometry(.5, .5, .04, 32), tinta(0x1e293b)); sottob.position.y = -.02; g.add(sottob);
+    BICCHIERI.push({ g, liq, term });
+  });
+  const puntiniC = istanze(new THREE.OctahedronGeometry(.03), matGrano, 60, gC);   // il sale disciolto, schematico
+  const fiocchiC = istanze(new THREE.OctahedronGeometry(.035), matNeve, 40, gC);
+
+  /* ================================================================ STAZIONE D (x 36): sale prima e dopo */
+  const XD = 36;
+  const gD = new THREE.Group(); gD.position.x = XD; scena.add(gD);
+  // blocco di strada in sezione: manto d'asfalto e fondazione
+  function stradaSezione(w, d) {
+    const g = new THREE.Group();
+    const fond = cubo(w, .22, d, tinta(COL.base, { roughness: 1 })); fond.position.y = .11; g.add(fond);
+    const manto = cubo(w, .1, d, matAsfalto); manto.position.y = .27; g.add(manto);
+    return g;
+  }
+  const lati = [-1.0, 1.0].map(x => { const s = stradaSezione(1.6, 1.1); s.position.x = x; gD.add(s); return s; });
+  const filmD = cubo(1.56, .012, 1.06, matSalamoia); filmD.position.set(-1.0, .326, 0); gD.add(filmD);
+  const lastre = [-1.0, 1.0].map(x => { const m = cubo(1.3, .09, .9, matGhiaccio); m.position.set(x, .38, 0); gD.add(m); return m; });
+  // «denti» di ghiaccio che incollano la lastra di destra all'asfalto
+  const denti = new THREE.Group(); gD.add(denti);
+  for (let i = 0; i < 18; i++) { const dd = cubo(.03, .05, .03, tinta(0xe0f2ff, { roughness: .2 })); dd.position.set(1.0 - .6 + (i % 6) * .24, .345, -.3 + Math.floor(i / 6) * .3); denti.add(dd); }
+  const spinte = [-1.0, 1.0].map(x => { const f = freccia(); f.position.set(x - 1.05, .4, 0); f.scale.setScalar(.9); gD.add(f); return f; });
+
+  /* ================================================================ STAZIONE E (x 48): neve alta, pala, notte */
+  const XE = 48;
+  const gE = new THREE.Group(); gE.position.x = XE; scena.add(gE);
+  const stradaE = stradaSezione(2.8, 1.4); gE.add(stradaE);
+  const neveE = cubo(1, .55, 1.36, tinta(COL.neve, { roughness: 1, transparent: true, opacity: .8 }));   // scalata in x
+  gE.add(neveE);
+  const mucchioE = new THREE.Mesh(new THREE.SphereGeometry(.5, 20, 12, 0, 6.283, 0, 1.6), matNeve); mucchioE.position.set(-1.75, .32, 0); gE.add(mucchioE);
+  function pala() {
+    const g = new THREE.Group();
+    const lama = cubo(.06, .3, .55, tinta(0xf59e0b, { roughness: .5 })); lama.position.set(0, .15, 0); g.add(lama);
+    const manico = new THREE.Mesh(new THREE.CylinderGeometry(.025, .025, 1.2, 8), tinta(0x8b5a2b)); manico.rotation.z = -.9; manico.position.set(.45, .55, 0); g.add(manico);
+    const imp = cubo(.05, .05, .2, tinta(0x111827)); imp.position.set(.93, .9, 0); g.add(imp);
+    return g;
+  }
+  const palaE = pala(); gE.add(palaE);
+  const granE1 = istanze(geoGrano, matGrano, 26, gE), granE2 = istanze(geoGrano, matGrano, 26, gE);
+  const MACCHIE = istanze(new THREE.CylinderGeometry(.11, .11, .006, 18), tinta(0x1c232d, { roughness: .1, metalness: .2 }), 26, gE);
+  const CRISTALLI = istanze(new THREE.ConeGeometry(.018, .07, 5), tinta(0xe6f4ff, { roughness: .15, emissive: 0x1d3b5a }), 26 * 4, gE);
+  const luna = new THREE.Mesh(new THREE.SphereGeometry(.22, 24, 16), base(0xf5f1dc)); luna.position.set(-1.3, 2.3, -1.2); gE.add(luna);
+  const termE = termometro(1.1); termE.position.set(1.65, 0, -.55); gE.add(termE);
+
+  /* ================================================================ STAZIONE F (x 60): il prezzo del sale */
+  const XF = 60;
+  const gF = new THREE.Group(); gF.position.x = XF; scena.add(gF);
+  const vign = [];                                                     // dal basso: acqua, pianta, ponte, auto
+  function vignetta() { const g = new THREE.Group(); gF.add(g); vign.push(g); return g; }
+  // a) acqua: canale sopra la falda
+  const vAcqua = vignetta();
+  const terraW = cubo(1.6, .5, .6, tinta(COL.terra, { roughness: 1 })); terraW.position.y = .25; vAcqua.add(terraW);
+  const falda = cubo(1.61, .12, .61, tinta(0x3b82f6, { transparent: true, opacity: .75 })); falda.position.y = .12; vAcqua.add(falda);
+  const fiume = cubo(1.0, .1, .61, tinta(0x60a5fa, { roughness: .1, transparent: true, opacity: .85 })); fiume.position.set(.2, .5, 0); vAcqua.add(fiume);
+  const stradina = cubo(.55, .06, .61, matAsfalto); stradina.position.set(-.52, .53, 0); vAcqua.add(stradina);
+  const pesce = new THREE.Group(); vAcqua.add(pesce);
+  const corpoP = new THREE.Mesh(new THREE.SphereGeometry(.07, 14, 10), tinta(0xf59e0b)); corpoP.scale.set(1.8, 1, .7); pesce.add(corpoP);
+  const codaP = new THREE.Mesh(new THREE.ConeGeometry(.05, .08, 4), tinta(0xf59e0b)); codaP.rotation.z = Math.PI / 2; codaP.position.x = -.15; pesce.add(codaP);
+  pesce.position.set(.25, .5, .31);
+  const CLORO = istanze(new THREE.SphereGeometry(.025, 8, 6), tinta(COL.cloro, { emissive: 0x0b5d2c }), 30, vAcqua);
+  // b) pianta: terra, fusto, radici e foglie che seccano
+  const vPianta = vignetta();
+  const terraP = cubo(1.1, .32, .5, tinta(COL.terra, { roughness: 1 })); terraP.position.y = .16; vPianta.add(terraP);
+  const fusto = new THREE.Mesh(new THREE.CylinderGeometry(.025, .035, .5, 8), tinta(0x5b3a1a)); fusto.position.y = .57; vPianta.add(fusto);
+  const FOGLIE = [];
+  for (let i = 0; i < 9; i++) {
+    const f = new THREE.Mesh(new THREE.SphereGeometry(.1, 10, 8), tinta(0x3f8f3a, { roughness: .8 }));
+    const a = i / 9 * 6.283; f.position.set(Math.cos(a) * .16, .78 + (i % 3) * .07, Math.sin(a) * .1); f.scale.set(1.2, .6, .8);
+    vPianta.add(f); FOGLIE.push(f);
+  }
+  for (let i = 0; i < 4; i++) { const r = new THREE.Mesh(new THREE.CylinderGeometry(.008, .012, .26, 6), tinta(0xd6b98c)); r.position.set(-.09 + i * .06, .2, .251); r.rotation.z = (i - 1.5) * .35; vPianta.add(r); }
+  const SALEP = istanze(geoGrano, matGrano, 14, vPianta);
+  // c) ponte: trave di cemento in sezione con i ferri d'armatura
+  const vPonte = vignetta();
+  const trave = cubo(1.5, .42, .5, tinta(0xb9b8b0, { roughness: .95 })); trave.position.y = .21; vPonte.add(trave);
+  const manto = cubo(1.5, .05, .5, matAsfalto); manto.position.y = .445; vPonte.add(manto);
+  const FERRI = [], ALONI = [];
+  [[-.12, .1], [0, .1], [.12, .1], [-.12, .3], [.12, .3]].forEach(([z, y]) => {
+    const f = new THREE.Mesh(new THREE.CircleGeometry(.03, 14), tinta(0x6b7280, { metalness: .6, roughness: .4 }));
+    f.position.set(.751, y, z); f.rotation.y = Math.PI / 2; vPonte.add(f); FERRI.push(f);
+    const a = new THREE.Mesh(new THREE.RingGeometry(.03, .075, 18), base(COL.ruggine, { transparent: true, opacity: 0 }));
+    a.position.set(.752, y, z); a.rotation.y = Math.PI / 2; vPonte.add(a); ALONI.push(a);
+  });
+  const crepa = cubo(.004, .2, .004, base(0x334155)); crepa.position.set(.752, .2, .06); crepa.rotation.x = .3; vPonte.add(crepa);
+  // d) auto: fiancata con ruota e macchie di ruggine
+  const vAuto = vignetta();
+  const scocca = cubo(1.5, .34, .62, tinta(0x1e3a8a, { metalness: .35, roughness: .35 })); scocca.position.y = .37; vAuto.add(scocca);
+  const tetto = cubo(.8, .25, .56, tinta(0x1e3a8a, { metalness: .35, roughness: .35 })); tetto.position.set(-.1, .66, 0); vAuto.add(tetto);
+  const vetroA = cubo(.82, .17, .58, tinta(0x93c5fd, { roughness: .1 })); vetroA.position.set(-.1, .68, 0); vAuto.add(vetroA);
+  [-.48, .48].forEach(x => { const r = new THREE.Mesh(new THREE.CylinderGeometry(.17, .17, .12, 20), tinta(0x111827)); r.rotation.x = Math.PI / 2; r.position.set(x, .2, .3); vAuto.add(r); });
+  const RUGGINE = [];
+  for (let i = 0; i < 7; i++) {
+    const m = new THREE.Mesh(new THREE.CircleGeometry(.04 + hash(i + 3) * .03, 12), base(COL.ruggine));
+    m.position.set(-.6 + i * .2 + hash(i) * .05, .24 + hash(i + .5) * .08, .312); vAuto.add(m); RUGGINE.push(m);
+  }
+  // e) zampa e scarpa (a sinistra della colonna)
+  const gZ = new THREE.Group(); gZ.position.set(-3.2, 0, 0); gF.add(gZ);
+  const pavZ = cubo(2.2, .06, 1.0, tinta(COL.marciapiede, { roughness: .9 })); pavZ.position.y = .03; gZ.add(pavZ);
+  const zampa = new THREE.Group(); zampa.position.set(-.5, .1, 0); gZ.add(zampa);
+  // zampa di cane: zampa ovale con quattro dita di pelo e una zampa che sale; sotto, cuscinetto centrale e quattro cuscinetti delle dita
+  const matPelo = tinta(0xb7894f, { roughness: 1 });
+  const pelo = new THREE.Mesh(new THREE.SphereGeometry(.2, 20, 14), matPelo); pelo.scale.set(1.05, .55, 1); pelo.position.set(0, .1, .04); zampa.add(pelo);
+  [[-.15, -.13], [-.055, -.19], [.055, -.19], [.15, -.13]].forEach(([x, z]) => { const d = new THREE.Mesh(new THREE.SphereGeometry(.075, 14, 10), matPelo); d.scale.set(1, .85, 1.1); d.position.set(x, .08, z); zampa.add(d); });
+  const gamba = new THREE.Mesh(new THREE.CylinderGeometry(.13, .15, .55, 18), matPelo); gamba.position.set(0, .38, .08); zampa.add(gamba);
+  const CUSC = [];
+  const cusc = (x, z, r, sx = 1, sz = 1) => { const c = new THREE.Mesh(new THREE.SphereGeometry(r, 16, 10), tinta(0x3a2e2e, { roughness: .7 })); c.scale.set(sx, .32, sz); c.position.set(x, .012, z); zampa.add(c); CUSC.push(c); };
+  cusc(0, .06, .11, 1.25, .95);                                                 // cuscinetto centrale
+  [[-.15, -.13], [-.055, -.2], [.055, -.2], [.15, -.13]].forEach(([x, z]) => cusc(x, z, .052, 1, 1.15));   // quattro dita
+  const scarpa = new THREE.Group(); scarpa.position.set(.5, .06, 0); gZ.add(scarpa);
+  const suola = cubo(.62, .05, .26, tinta(0x1f2937)); suola.position.y = .025; scarpa.add(suola);
+  const tomaia = cubo(.5, .2, .24, tinta(0x7c4a2a, { roughness: .6 })); tomaia.position.set(-.04, .15, 0); scarpa.add(tomaia);
+  const punta = new THREE.Mesh(new THREE.SphereGeometry(.12, 14, 10), tinta(0x7c4a2a, { roughness: .6 })); punta.scale.set(1.1, .8, 1); punta.position.set(.22, .1, 0); scarpa.add(punta);
+  const gambale = cubo(.24, .25, .22, tinta(0x7c4a2a, { roughness: .6 })); gambale.position.set(-.18, .37, 0); scarpa.add(gambale);
+  const alone = cubo(.6, .035, .265, tinta(0xf8fafc, { roughness: 1, transparent: true, opacity: 0 })); alone.position.set(0, .08, 0); scarpa.add(alone);
+  const granZ = istanze(geoGrano, matGrano, 24, gZ);
+
+  /* ================================================================ STAZIONE G (x 72): la sabbia */
+  const XG = 72;
+  const gG = new THREE.Group(); gG.position.x = XG; scena.add(gG);
+  const stradaG = stradaSezione(2.6, 1.2); gG.add(stradaG);
+  const lastraG = cubo(2.5, .05, 1.15, matGhiaccio); lastraG.position.y = .345; gG.add(lastraG);
+  const SABBIA = istanze(new THREE.DodecahedronGeometry(.03), tinta(COL.sabbia, { roughness: 1 }), 90, gG);
+  const scarpaG = scarpa.clone(true); gG.add(scarpaG);
+  scarpaG.children[scarpaG.children.length - 1].visible = false;           // niente alone di sale sulla scarpa della sabbia
+
+  /* ================================================================ STAZIONE H (x 84): davanti a casa */
+  const XH = 84;
+  const gH = new THREE.Group(); gH.position.x = XH; scena.add(gH);
+  const murH = cubo(3.4, 2.0, .18, tinta(0xe9dcc3, { roughness: 1 })); murH.position.set(0, 1.0, -.95); gH.add(murH);
+  const zoccolo = cubo(3.4, .25, .2, tinta(0xa8a29e)); zoccolo.position.set(0, .125, -.94); gH.add(zoccolo);
+  const portaH = cubo(.62, 1.15, .05, tinta(0x6b3f22)); portaH.position.set(-.55, .72, -.84); gH.add(portaH);
+  const manigl = new THREE.Mesh(new THREE.SphereGeometry(.03, 8, 6), tinta(0xd4af37, { metalness: .8 })); manigl.position.set(-.33, .7, -.8); gH.add(manigl);
+  const finH = cubo(.6, .55, .04, tinta(0x93c5fd, { roughness: .1 })); finH.position.set(.65, 1.25, -.85); gH.add(finH);
+  const telaio = cubo(.68, .63, .03, tinta(0xf8fafc)); telaio.position.set(.65, 1.25, -.865); gH.add(telaio);
+  const gradino = cubo(.8, .08, .25, tinta(0xa8a29e)); gradino.position.set(-.55, .2, -.72); gH.add(gradino);
+  const marH = cubo(3.4, .16, 1.4, tinta(COL.marciapiede, { roughness: .9 })); marH.position.set(0, .08, -.15); gH.add(marH);
+  const cordH = cubo(3.4, .18, .12, tinta(0xb4b8be)); cordH.position.set(0, .09, .6); gH.add(cordH);
+  // aiuola a destra
+  const aiuola = cubo(.75, .22, .55, tinta(COL.terra, { roughness: 1 })); aiuola.position.set(1.28, .27, -.55); gH.add(aiuola);
+  for (let i = 0; i < 6; i++) { const f = new THREE.Mesh(new THREE.SphereGeometry(.13, 10, 8), tinta(0x3f8f3a, { roughness: .9 })); f.position.set(1.08 + (i % 3) * .2, .48 + Math.floor(i / 3) * .12, -.6 + (i % 2) * .12); gH.add(f); }
+  const ghH = cubo(1.25, .022, .95, matGhiaccio); ghH.position.set(-.15, .171, -.05); gH.add(ghH);
+  const neveH = cubo(1, .3, 1.36, tinta(COL.neve, { roughness: 1 })); gH.add(neveH);           // scalata in x
+  const mucchioH = new THREE.Mesh(new THREE.SphereGeometry(.38, 18, 10, 0, 6.283, 0, 1.6), matNeve); mucchioH.position.set(-1.45, .2, .35); gH.add(mucchioH);
+  const palaH = pala(); gH.add(palaH);
+  // quadrato di 1 m × 1 m e cucchiaio
+  const quadro = new THREE.Group(); gH.add(quadro);
+  [[0, -.5, 1, .02], [0, .5, 1, .02], [-.5, 0, .02, 1], [.5, 0, .02, 1]].forEach(([x, z, w, d]) => { const l = cubo(w, .012, d, base(0xfacc15)); l.position.set(x, 0, z); quadro.add(l); });
+  quadro.position.set(-.15, .19, -.05);
+  const cucchiaio = new THREE.Group(); gH.add(cucchiaio);
+  const conca = new THREE.Mesh(new THREE.SphereGeometry(.09, 16, 10, 0, 6.283, Math.PI / 2, Math.PI / 2), tinta(0xcbd5e1, { metalness: .8, roughness: .25, side: THREE.DoubleSide }));
+  conca.scale.set(1.3, .6, 1); cucchiaio.add(conca);
+  const manicoC = cubo(.36, .02, .05, tinta(0xcbd5e1, { metalness: .8, roughness: .25 })); manicoC.position.set(.27, .03, 0); cucchiaio.add(manicoC);
+  const montC = cubo(.13, .04, .1, matGrano); montC.position.y = -.01; cucchiaio.add(montC);   // il sale nel cucchiaio
+  const granH = istanze(geoGrano, matGrano, 25, gH);
+  const macH = istanze(new THREE.CylinderGeometry(.06, .06, .004, 14), tinta(0x55606d, { roughness: .15, metalness: .2 }), 25, gH);
+  // scopa
+  const scopa = new THREE.Group(); gH.add(scopa);
+  const setole = cubo(.08, .12, .5, tinta(0xd97706, { roughness: 1 })); setole.position.y = .06; scopa.add(setole);
+  const testaS = cubo(.1, .06, .52, tinta(0x1f2937)); testaS.position.y = .15; scopa.add(testaS);
+  const manicoS = new THREE.Mesh(new THREE.CylinderGeometry(.02, .02, 1.2, 8), tinta(0x8b5a2b)); manicoS.rotation.z = -.8; manicoS.position.set(.43, .58, 0); scopa.add(manicoS);
+
+  /* ================================================================ TELECAMERA */
+  const ins = (r) => M3.distanzaPerInquadrare(r, camera, .9);
+  const K = [];
+  const chiave = (t, b, az, el, r, extra = {}) => K.push(Object.assign({ t, bersaglio: b, az, el, dist: ins(r) }, extra));
+  const MV = 1.4;                                           // durata degli spostamenti fra le stazioni
+  const tienti = (k, b, az, el, r) => chiave(E(k) - .1, b, az, el, r);
+  // 0 marciapiede: gru che scende, poi ferma per la domanda
+  chiave(0, [XA, .7, -.3], -28, 46, 2.1);
+  const fermoA = Math.min(parola(0, 'allora') - .4, E(0) - 1.6);
+  chiave(fermoA, [XA, .45, -.1], -12, 32, 1.75, { facilita: 'arriva' });
+  tienti(0, [XA, .45, -.1], -12, 32, 1.75);
+  // 1 molecole: arrivo largo, poi avvicinamento alla superficie
+  chiave(S(1) + MV, [XB, 1.0, 0], 8, 26, 2.7);
+  const tSup = Math.max(parola(1, 'superficie') - .1, S(1) + MV + 1.2);
+  chiave(tSup, [XB, 1.45, 0], 10, 22, 1.95);
+  tienti(1, [XB, 1.45, 0], 10, 22, 1.95);
+  // 2 arriva il sale: un po' più su, ferma
+  chiave(S(2) + .9, [XB, 1.75, 0], -6, 24, 1.85);
+  tienti(2, [XB, 1.75, 0], -6, 24, 1.85);
+  // 3 il ghiaccio si scioglie: gru indietro
+  chiave(S(3) + 1.0, [XB, 1.15, 0], 4, 30, 2.55);
+  tienti(3, [XB, 1.15, 0], 4, 30, 2.55);
+  // 4 calore: largo con il termometro
+  chiave(S(4) + 1.0, [XB + .35, 1.0, 0], 0, 20, 2.95);
+  tienti(4, [XB + .35, 1.0, 0], 0, 20, 2.95);
+  // 5 bicchieri
+  chiave(S(5) + MV, [XC, .72, 0], 0, 16, 2.55);
+  tienti(5, [XC, .72, 0], 0, 16, 2.55);
+  // 6 sulla strada: vicino al terzo bicchiere
+  chiave(S(6) + 1.1, [XC + 1.55, .75, 0], 10, 14, 1.45);
+  tienti(6, [XC + 1.55, .75, 0], 10, 14, 1.45);
+  // 7 prima e dopo
+  chiave(S(7) + MV, [XD, .35, 0], 0, 34, 2.1);
+  tienti(7, [XD, .35, 0], 0, 34, 2.1);
+  // 8-9 neve alta e notte
+  chiave(S(8) + MV, [XE, .5, 0], -6, 29, 2.15);
+  tienti(9, [XE, .5, 0], -6, 29, 2.15);
+  // 10 il prezzo del sale: la colonna intera
+  chiave(S(10) + MV, [XF + .75, 2.05, 0], -10, 8, 2.25);
+  tienti(10, [XF + .75, 2.05, 0], -10, 8, 2.25);
+  // 11 zampa e scarpa
+  chiave(S(11) + 1.1, [XF - 3.2, .22, 0], 0, 38, 1.3);
+  tienti(11, [XF - 3.2, .22, 0], 0, 38, 1.3);
+  // 12 sabbia
+  chiave(S(12) + MV, [XG, .42, 0], -8, 30, 1.75);
+  tienti(12, [XG, .42, 0], -8, 30, 1.75);
+  // 13 davanti a casa
+  chiave(S(13) + MV, [XH, .55, -.1], -6, 32, 2.0);
+  tienti(13, [XH, .55, -.1], -6, 32, 2.0);
+  // 14 chiusura: un po' più larga
+  chiave(S(14) + 1.2, [XH, .8, -.2], 0, 22, 2.35);
+  chiave(TOTAL, [XH, .8, -.2], 0, 22, 2.35);
+  const cam = M3.telecamera(camera, K, {});
+
+  /* ================================================================ SCHEDE (punto 3D a ogni fotogramma) */
+  const SCH = [];
+  const scheda = (id, titolo, sotto, punto, verso, inizio, fine, colore) => SCH.push({ id, titolo, sotto, punto, verso, inizio, fine, colore });
+  const vs = (dx, dy) => ORIZ ? { dx: dx * 1.4, dy: dy * .7 } : { dx, dy };
+  const inB = (x, y, z) => () => gB.localToWorld(v3(x, y, z));
+  // 0 la domanda
+  scheda('domanda', 'Come fa a scioglierlo?', 'IL SALE NON SCALDA', null, null, Math.max(parola(0, 'allora') - .1, fermoA + .1), E(0) - .3);
+  // 1 molecole
+  scheda('ghiaccio', 'Ghiaccio', 'MOLECOLE IN ORDINE, BLOCCATE', inB(-1.3, .65, .3), vs(-200, 220), Math.max(parola(1, 'ghiaccio'), tSup + .05), E(1) - .3);
+  scheda('velo', "Velo d'acqua", 'MOLECOLE LIBERE', inB(1.2, TOP + .35, .3), vs(180, -250), Math.max(parola(1, 'velo'), tSup + .05), E(1) - .3);
+  // 2 ioni
+  const tDivide = parola(2, 'divide');
+  scheda('sodio', 'Sodio · Na⁺', 'ATOMO CON CARICA POSITIVA', () => posIone(true), vs(-230, -230), tDivide + .5, E(2) - .3, '#8b5cf6');
+  scheda('cloro', 'Cloro · Cl⁻', 'ATOMO CON CARICA NEGATIVA', () => posIone(false), vs(220, 230), tDivide + .8, E(2) - .3, '#22a04b');
+  // 3 salamoia
+  scheda('salamoia', 'Salamoia', 'ACQUA E SALE, LIQUIDA SOTTO ZERO', inB(.9, TOP - .1, .4), vs(170, 250), Math.max(parola(3, 'salamoia') - .2, S(3) + 1.1), E(3) - .3, '#2e90fa');
+  // 4 calore
+  scheda('calore', 'Assorbe calore', 'DA CIÒ CHE LA CIRCONDA', inB(-larghB / 2 - .3, .9, 0), vs(-60, -300), Math.max(parola(4, 'calore') - .2, S(4) + 1.1), E(4) - .3, '#f97316');
+  scheda('fredda', 'Più fredda, ma liquida', 'LA TEMPERATURA SCENDE', () => termB.punto(termB.userData.u || .5), vs(-220, 210), Math.max(parola(4, 'raffredda') - .1, S(4) + 1.4), E(4) - .3, '#2e90fa');
+  // 5 bicchieri
+  const tB = [Math.max(parola(5, 'abbassa') - .1, S(5) + MV + .1), parola(5, '10') - .1, parola(5, '21') - .1];
+  scheda('b0', 'Acqua', 'GELA A 0 °C', () => BICCHIERI[0].term.punto(uT(0)), vs(-60, -330), tB[0], E(5) - .3);
+  scheda('b1', '10 % di sale', 'GELA A −6,7 °C', () => BICCHIERI[1].term.punto(uT(-6.7)), vs(-60, 330), tB[1], E(5) - .3, '#2e90fa');
+  scheda('b2', '23 % di sale', 'IL MINIMO: −21 °C', () => BICCHIERI[2].term.punto(uT(-21)), vs(-120, -360), tB[2], E(5) - .3, '#8b5cf6');
+  // 6 diluizione
+  scheda('meno9', 'Su strada: fino a circa −9 °C', 'POI IL SALE RENDE SEMPRE MENO', () => BICCHIERI[2].term.punto(uT(-9)), vs(-250, -260), Math.max(parola(6, '9') - .3, S(6) + 1.2), E(6) - .3, '#f59e0b');
+  // 7 prima e dopo
+  const tPrima = Math.max(parola(7, 'velo') - .1, S(7) + MV + .1);
+  scheda('prima', 'Salamoia prima', 'IL GHIACCIO NON SI ATTACCA', () => gD.localToWorld(v3(-1.0, .4, .3)), vs(-90, -320), tPrima, E(7) - .3, '#22a04b');
+  scheda('dopo', 'Ghiaccio già formato', "INCOLLATO ALL'ASFALTO", () => gD.localToWorld(v3(1.0, .4, .3)), vs(90, 300), Math.max(parola(7, 'attaccarsi') - .1, tPrima + .9), E(7) - .3, '#ef4136');
+  // 8 neve alta
+  scheda('affonda', 'Nella neve alta', 'I GRANELLI AFFONDANO', () => gE.localToWorld(v3(.7, .5, .3)), vs(150, -300), Math.max(parola(8, 'affondano') - .2, S(8) + MV + .1), parola(8, 'prima') - .2, '#f59e0b');
+  scheda('spala', 'Prima spala, poi sala', 'IL SALE LAVORA SULL\'ASFALTO', () => gE.localToWorld(v3(-.2, .32, .3)), vs(-120, 300), parola(8, 'prima') + .1, E(8) - .3, '#22a04b');
+  // 9 notte
+  scheda('notte', 'Di notte può gelare di nuovo', "SE L'ACQUA È TROPPO DILUITA", () => gE.localToWorld(v3(.3, .3, .3)), vs(-60, 320), Math.max(parola(9, 'gelare') - .4, S(9) + 1.5), E(9) - .3, '#2e90fa');
+  // 10 il prezzo: etichette in colonna a destra
+  const vPos = (g, x, y, z) => () => g.localToWorld(v3(x, y, z));
+  const tEsp = S(10) + MV + .1;
+  const tC = [Math.max(parola(10, 'auto') - .1, tEsp + 1.0), Math.max(parola(10, 'ponti') - .1, tEsp + 2.2), Math.max(parola(10, 'piante') - .1, tEsp + 3.4), Math.max(parola(10, 'falde') - .1, tEsp + 4.6)];
+  scheda('auto', 'Auto arrugginite', 'CARROZZERIA E SOTTOSCOCCA', vPos(vAuto, .55, .28, .31), vs(160, -190), tC[0], tC[1] - .1, '#a0471d');
+  scheda('ponte', 'Ferro di ponti e cemento', 'LA RUGGINE CREPA IL CEMENTO', vPos(vPonte, .75, .2, .12), vs(160, -190), tC[1], tC[2] - .1, '#a0471d');
+  scheda('piante', 'Piante secche', 'IL SALE ARRIVA ALLE RADICI', vPos(vPianta, .2, .78, 0), vs(170, -170), tC[2], tC[3] - .1, '#a0471d');
+  scheda('falde', 'Cloro in fiumi e falde', 'DANNEGGIA PESCI E PICCOLI ANIMALI', vPos(vAcqua, .55, .14, .3), vs(260, -170), tC[3], E(10) - .3, '#a0471d');
+  // 11 zampa e scarpa
+  scheda('zampe', 'Zampe irritate', 'SCIACQUALE AL RIENTRO', () => gZ.localToWorld(v3(-.5, .15, .1)), vs(-60, -300), Math.max(parola(11, 'zampe') - .2, S(11) + 1.2), E(11) - .3, '#ef4136');
+  scheda('scarpe', 'Scarpe e pavimenti', 'ALONI BIANCHI E PELLE ROVINATA', () => gZ.localToWorld(v3(.55, .1, .13)), vs(60, 300), Math.max(parola(11, 'scarpe') - .2, S(11) + 1.4), E(11) - .3, '#ef4136');
+  // 12 sabbia
+  scheda('sabbia', 'Sabbia: dà presa', 'NON SCIOGLIE IL GHIACCIO', () => gG.localToWorld(v3(-.5, .4, .2)), vs(-80, -320), Math.max(parola(12, 'sabbia') + .2, S(12) + MV + .1), E(12) - .3, '#c9a46a');
+  scheda('aiuole', 'Utile con il gelo forte', 'E VICINO ALLE AIUOLE', () => gG.localToWorld(v3(.7, .4, .2)), vs(60, 300), Math.max(parola(12, 'utile') - .1, S(12) + MV + .6), E(12) - .3, '#c9a46a');
+  // 13 davanti a casa
+  const tSpala = Math.max(parola(13, 'spala'), S(13) + MV + .1), tCucch = parola(13, 'cucchiaio') - .4, tPiante = parola(13, 'lontano') - .1;
+  const tSparito = parola(13, 'sparito') - .2, tSpazza = parola(13, 'spazza');
+  scheda('cucchiaio', '1 cucchiaio ≈ 1 m²', 'GRANELLI DISTANZIATI', () => gH.localToWorld(v3(-.15, .2, .45)), vs(-80, 300), tCucch, tPiante - .1, '#facc15');
+  scheda('aiuola', 'Lontano dalle piante', 'IL SALE LE SECCA', () => gH.localToWorld(v3(1.2, .5, -.4)), vs(-40, -320), tPiante, tSparito - .1, '#22a04b');
+  scheda('spazza', 'Spazza il sale che avanza', 'QUANDO IL GHIACCIO NON C\'È PIÙ', () => gH.localToWorld(v3(-.15, .2, .3)), vs(-60, 300), tSpazza - .1, E(13) - .3);
+  // 14 chiusura
+  scheda('sciacqua', 'Sciacqua le zampe del cane', 'CON ACQUA TIEPIDA', null, null, Math.max(parola(14, 'rientro') - .2, S(14) + 1.3), parola(14, 'emergenza') - .2);
+  scheda('112', 'In emergenza chiama il 112', 'ESCI SOLO SE SERVE', null, null, parola(14, 'emergenza') - .1, E(14) - 2.2, '#ef4136');
+  scheda('fine', 'Protezione Civile', 'GRUPPO COMUNALE · GENZANO DI ROMA', null, null, E(14) - 2.0, TOTAL + 1);
+  const PROBLEMI_TEMPI = M3.controllaTempi(cam, SCH.map(s => ({ id: s.id, inizio: s.inizio, fine: s.fine })), []);
+  PROBLEMI_TEMPI.forEach(p => console.warn('Controllo tempi:', p.chi.join(', '), '·', p.dettagli));
+
+  const fonte = document.getElementById('fonte');
+  fonte.style.fontFamily = IMP.ENTI[ente].font.testo;
+  const barre = document.getElementById('barre');
+  barre.innerHTML = '<div class="riga"><span class="nome">SI STACCANO</span><span class="barra" id="b-via" style="background:#f97316"></span></div>' +
+                    '<div class="riga"><span class="nome">SI RIATTACCANO</span><span class="barra" id="b-torna" style="background:#60a5fa"></span></div>';
+  const bVia = document.getElementById('b-via'), bTorna = document.getElementById('b-torna');
+  const sceneA = t => { let k = 0; SC.forEach((s, i) => { if (t >= s.inizio) k = i; }); return k; };
+  let tAttuale = 0, proiezioni = {};
+
+  /* ================================================================ ANIMAZIONE (tutto calcolato da t) */
+  const frac = x => x - Math.floor(x);
+  const salta = (a, b, u, h) => v3(mix(a.x, b.x, u), mix(a.y, b.y, u) + h * 4 * u * (1 - u), mix(a.z, b.z, u));   // arco
+  const tmpQ = new THREE.Quaternion(), tmpE = new THREE.Euler(), tmpV = new THREE.Vector3();
+  const colGhiaccioMac = new THREE.Color(0xd6ecff), colMacchia = new THREE.Color(0x1c232d);
+  const matGhH = matGhiaccio.clone(); ghH.material = matGhH;
+  const colFoglia = new THREE.Color(0x3f8f3a), colSecca = new THREE.Color(0x9a7b3a);
+  const colCusc = new THREE.Color(0x3a2e2e), colIrritato = new THREE.Color(0xc2413a);
+  const colFerro = new THREE.Color(0x6b7280), colRugg = new THREE.Color(COL.ruggine);
+  // bersagli degli ioni nel velo d'acqua (fissi) e i due ioni a cui puntano le schede
+  const BERS = IONI.map((io, i) => ({ x: (hash(i + .41) - .5) * (larghB - .6), z: (hash(i + .63) - .5) * (profB - .35), y: TOP + .3 + hash(i + .87) * .3, yb: .55 + hash(i + .29) * 1.0 }));
+  let iNa = -1, iCl = -1;
+  IONI.forEach((io, i) => {
+    const b = BERS[i];
+    if (io.na && b.x < 0 && (iNa < 0 || b.z > BERS[iNa].z)) iNa = i;
+    if (!io.na && b.x > 0 && (iCl < 0 || b.z > BERS[iCl].z)) iCl = i;
+  });
+  const POSIONI = IONI.map(() => v3(0, 0, 0));
+  function posIone(na) { return gB.localToWorld(POSIONI[na ? iNa : iCl].clone()); }
+
+  // tempi della stazione B
+  const tScioglie = parola(2, 'scioglie'), tMelt0 = S(3) + .6, passoMelt = Math.max(.6, (D(3) - 1.8) / 3.5);
+  const meltTot = t => ease.morbida(prog(t, tMelt0, passoMelt * 3.2));
+  const PERIODO = 2.4, tBlocco = tDivide + 1.0;
+
+  function anima(t) {
+    const k = sceneA(t);
+    // ---------------------------------------------------- luce: notte nella scena 0 e nella 9
+    const notte0 = 1 - ease.morbida(prog(t, E(0) - .4, 1.0));
+    const notte9 = fin(t, S(9) + .3, E(9) + .3, 1.4, .8);
+    const notte = Math.max(notte0, notte9);
+    emi.intensity = mix(1.05, .5, notte); sole.intensity = mix(1.5, .4, notte); contro.intensity = mix(.8, .5, notte);
+    luceA.intensity = 2.6 * notte0;
+
+    // ---------------------------------------------------- A: il sale lanciato sul marciapiede
+    gA.visible = t < E(0) + 2;
+    granA.m.visible = gA.visible;
+    if (gA.visible) {
+      const mano = v3(1.5, 1.7, .7);
+      for (let i = 0; i < granA.n; i++) {
+        const tl = S(0) + .9 + hash(i + .13) * 1.8, u = prog(t, tl, .75);
+        if (t < tl) { granA.nascondi(i); continue; }
+        const b = v3(-1.4 + hash(i + .51) * 2.8, .19, -.85 + hash(i + .77) * 1.05);
+        const p = salta(mano, b, ease.lineare(u), .5);
+        granA.metti(i, p.x, p.y, p.z, 1, hash(i) * 3, hash(i + 1) * 3, 0);
+      }
+      granA.fine();
+    }
+
+    // ---------------------------------------------------- B: molecole, ioni, calore
+    const visB = t > S(1) - 2.2 && t < E(4) + 2.2;
+    gB.visible = visB; molO.m.visible = molH.m.visible = ioNa.m.visible = ioCl.m.visible = visB;
+    if (visB) {
+      const mt = meltTot(t);
+      const topIce = mix(TOP + .2, .45, mt);
+      bloccoB.scale.y = topIce - .03; bloccoB.position.y = .03 + (topIce - .03) / 2;
+      const topAcqua = TOP + .72;
+      veloB.scale.y = topAcqua - topIce; veloB.position.y = topIce + (topAcqua - topIce) / 2;
+      veloB.material.opacity = .12 + .1 * mt;
+      let n = 0;
+      const metti = (x, y, z, q, sc) => {
+        molO.metti(n, x, y, z, sc);
+        for (let h = 0; h < 2; h++) { tmpV.copy(hLoc[h]).applyQuaternion(q).multiplyScalar(1); molH.metti(n * 2 + h, x + tmpV.x * sc, y + tmpV.y * sc, z + tmpV.z * sc, sc); }
+        n++;
+      };
+      SITI.forEach((s, i) => {
+        let x = s.x, y = s.y, z = s.z, q = qMol[i];
+        // scambio continuo in superficie: alcune molecole dello strato alto salgono e tornano
+        if (s.strato === NY - 1 && hash(i + .37) > .55) {
+          const ph = hash(i * 3.1);
+          const fase = u => Math.pow(Math.sin(Math.PI * frac(u / PERIODO + ph)), 2) * .5;
+          const dalPicco = frac(.5 - frac(tBlocco / PERIODO + ph)) * PERIODO;
+          const tp = tBlocco + dalPicco;
+          y += t < tp ? fase(t) : .5 + .04 * Math.sin(t * 2 + i);
+        }
+        // fusione strato per strato (lo strato più basso resta ghiaccio)
+        if (s.strato > 0) {
+          const m = tMelt0 + (NY - 1 - s.strato) * passoMelt + hash(i + .7) * passoMelt * .8;
+          const u = ease.morbida(prog(t, m, .9));
+          if (u > 0) {
+            x += u * ((hash(i + .2) - .5) * .3 + (rumore1(t * .9 + i * 1.7, 1) - .5) * .25);
+            z += u * ((hash(i + .4) - .5) * .25 + (rumore1(t * .8 + i * 2.3, 2) - .5) * .2);
+            y += u * ((rumore1(t * .7 + i, 3) - .5) * .22);
+            tmpE.set(t * .9 * u + hash(i) * 6, t * .7 * u, 0); tmpQ.setFromEuler(tmpE); q = tmpQ.clone().multiply(qMol[i]);
+          }
+        }
+        metti(x, y, z, q, 1);
+      });
+      for (let j = 0; j < NLIQ; j++) {
+        const i = SITI.length + j;
+        const bx = (hash(i + .15) - .5) * (larghB - .35), bz = (hash(i + .45) - .5) * (profB - .3);
+        let by = TOP + .32 + hash(i + .75) * .3;
+        by = mix(by, mix(by, .7 + hash(i + .9) * 1.2, .6), mt);
+        const x = bx + (rumore1(t * .8 + i * 1.3, 4) - .5) * .35, y = by + (rumore1(t * .7 + i * .9, 5) - .5) * .18, z = bz + (rumore1(t * .75 + i * 2.1, 6) - .5) * .25;
+        tmpE.set(t * .8 + hash(i) * 6, t * .6 + hash(i + 1) * 6, 0); tmpQ.setFromEuler(tmpE);
+        metti(x, y, z, tmpQ.clone().multiply(qMol[i]), 1);
+      }
+      molO.fine(); molH.fine();
+      // ioni: il cristallo scende sul velo, si apre (vista esplosa) e gli ioni si spargono
+      const centro = v3(0, mix(TOP + 2.3, TOP + .62, ease.morbida(prog(t, S(2) - .3, Math.max(.8, tScioglie - S(2) + .3)))), 0);
+      const uEsp = ease.morbida(prog(t, tDivide, 1.6));
+      let a = 0, c = 0;
+      const rotC = t * .5;
+      IONI.forEach((io, i) => {
+        const cr = v3(io.x * Math.cos(rotC) - io.z * Math.sin(rotC), io.y, io.x * Math.sin(rotC) + io.z * Math.cos(rotC)).add(centro);
+        const b = BERS[i];
+        const bt = v3(b.x, mix(b.y, b.yb, mt * .85), b.z);
+        const j = uEsp * .12;
+        const p = cr.clone().lerp(bt, uEsp).add(v3((rumore1(t * .9 + i, 7) - .5) * j * 2, (rumore1(t * .8 + i, 8) - .5) * j, (rumore1(t + i, 9) - .5) * j * 2));
+        POSIONI[i].copy(p);
+        const vis = t > S(2) - .6;
+        if (io.na) { vis ? ioNa.metti(a, p.x, p.y, p.z) : ioNa.nascondi(a); a++; }
+        else { vis ? ioCl.metti(c, p.x, p.y, p.z) : ioCl.nascondi(c); c++; }
+      });
+      ioNa.fine(); ioCl.fine();
+      // frecce del calore (scena 4)
+      const fc = fin(t, S(4) + .9, E(4) - .1, .5, .4);
+      FRECCE.forEach((f, i) => {
+        const ang = i / FRECCE.length * 6.283 + .3, ciclo = frac(t / 1.3 + i * .17);
+        const R = mix(2.3, 1.55, ease.outCubic(ciclo));
+        const dx = -Math.cos(ang), dz = -Math.sin(ang);
+        f.position.set(Math.cos(ang) * R, .75 + (i % 2) * .4, Math.sin(ang) * R * .55);
+        f.rotation.set(0, Math.atan2(-dz, dx), 0);
+        f.visible = fc > .01; f.userData.m.opacity = fc * Math.sin(Math.PI * ciclo);
+      });
+      // termometro: sotto zero, poi scende quando la salamoia assorbe calore
+      const uTerm = mix(uT(-3), uT(-8), ease.morbida(prog(t, parola(4, 'raffredda') - .6, 1.6)));
+      termB.livello(uTerm); termB.zero(uT(0)); termB.userData.u = uTerm;
+      termB.visible = t > S(3) - .5;
+    }
+    // barre «si staccano / si riattaccano»
+    const vb1 = fin(t, Math.max(parola(1, 'staccano') - .2, tSup + .2), E(1) - .3, .4, .3);
+    const vb3 = fin(t, S(3) + 1.1, E(3) - .3, .4, .3);
+    barre.style.opacity = Math.max(vb1, vb3);
+    const sbil = ease.morbida(prog(t, S(3) + 1.3, 1.2));
+    bVia.style.width = (t < S(2) ? 180 : mix(180, 270, sbil)) + 'px';
+    bTorna.style.width = (t < S(2) ? 180 : mix(180, 70, sbil)) + 'px';
+
+    // ---------------------------------------------------- C: bicchieri
+    const visC = t > S(5) - 2.2 && t < E(6) + 2.2;
+    gC.visible = visC; puntiniC.m.visible = fiocchiC.m.visible = visC;
+    if (visC) {
+      const tNeve = S(6) + .3, sale2 = ease.morbida(prog(t, parola(6, 'diluiscono') - .6, 2.2));
+      const hLiq = [.6, .6, mix(.6, .82, sale2)];
+      BICCHIERI.forEach((b, i) => {
+        b.liq.scale.y = hLiq[i]; b.liq.position.y = .02 + hLiq[i] / 2;
+        let u = uT(0);
+        if (i === 1) u = mix(uT(0), uT(-6.7), ease.morbida(prog(t, tB[1] - .3, 1.0)));
+        if (i === 2) u = mix(mix(uT(0), uT(-21), ease.morbida(prog(t, tB[2] - .3, 1.2))), uT(-9), ease.morbida(prog(t, parola(6, '9') - .9, 1.4)));
+        b.term.livello(u); b.term.zero(uT(0));
+      });
+      BICCHIERI[2].liq.material.color.setHex(0x6fb4f0).lerp(new THREE.Color(0xbfe0ff), sale2 * .6);
+      // sale disciolto: 0, 12 e 30 puntini (schema), entrano dall'alto e si spargono
+      let n = 0;
+      [[1, 12], [2, 30]].forEach(([bi, num]) => {
+        const t0 = tB[bi] - .9;
+        for (let j = 0; j < num; j++, n++) {
+          const tt = t0 + j * .02;
+          if (t < tt) { puntiniC.nascondi(n); continue; }
+          const u = ease.outCubic(prog(t, tt, .8));
+          const r = .24 * Math.sqrt(hash(n + .3)), a = hash(n + .5) * 6.283 + t * .3;
+          const yb = .06 + hash(n + .7) * (hLiq[bi] - .1);
+          const x = BICCHIERI[bi].g.position.x + Math.cos(a) * r * u, z = Math.sin(a) * r * u;
+          puntiniC.metti(n, x, mix(1.25, yb, u), z, .9);
+        }
+      });
+      for (; n < puntiniC.n; n++) puntiniC.nascondi(n);
+      puntiniC.fine();
+      for (let j = 0; j < fiocchiC.n; j++) {
+        const tt = tNeve + hash(j + .2) * 2.2, u = prog(t, tt, 1.1);
+        if (t < tt || u >= 1) { fiocchiC.nascondi(j); continue; }
+        const x = BICCHIERI[2].g.position.x + (hash(j + .4) - .5) * .45 + Math.sin(t * 3 + j) * .04;
+        fiocchiC.metti(j, x, mix(1.9, .55, u), (hash(j + .6) - .5) * .4, 1 - u * .6, t + j, t * .7, 0);
+      }
+      fiocchiC.fine();
+    }
+
+    // ---------------------------------------------------- D: prima e dopo
+    const visD = t > S(7) - 2.2 && t < E(7) + 2.2;
+    gD.visible = visD;
+    if (visD) {
+      filmD.material.opacity = .6 * ease.morbida(prog(t, tPrima - .1, .6));
+      const tCade = tPrima + .5;
+      const tSpinge = Math.max(parola(7, 'attaccarsi') + .2, tCade + 1.6);
+      lastre.forEach((l, i) => {
+        const y = mix(1.3, .375, ease.outCubic(prog(t, tCade + i * .12, .55)));
+        l.position.y = y;
+        const sp = ease.morbida(prog(t, tSpinge, 1.2));
+        if (i === 0) { l.position.x = -1.0 - 1.1 * sp; l.position.y = y - .35 * ease.parte(prog(t, tSpinge + .7, .5)); l.rotation.z = .5 * ease.parte(prog(t, tSpinge + .6, .6)); }
+        else { l.position.x = 1.0 - .02 * Math.sin(t * 40) * fin(t, tSpinge + .2, tSpinge + 1.2, .1, .2); }
+      });
+      denti.visible = t > tCade + .7;
+      spinte.forEach((f, i) => {
+        f.visible = t > tSpinge - .3 && t < tSpinge + 1.6;
+        f.rotation.y = Math.PI;
+        f.position.x = (i === 0 ? -1.0 : 1.0) + .95 - .25 * ease.morbida(prog(t, tSpinge - .2, .6)) - (i === 0 ? 1.1 * ease.morbida(prog(t, tSpinge, 1.2)) : 0);
+        f.userData.m.opacity = fin(t, tSpinge - .3, tSpinge + 1.6, .2, .3);
+      });
+    }
+
+    // ---------------------------------------------------- E: neve alta, pala, notte
+    const visE = t > S(8) - 2.2 && t < E(9) + 2.2;
+    gE.visible = visE; granE1.m.visible = granE2.m.visible = MACCHIE.m.visible = CRISTALLI.m.visible = visE;
+    if (visE) {
+      const tPala = parola(8, 'spala') - .3, tSala = parola(8, 'sala') + .1;
+      const w = mix(2.76, .001, ease.morbida(prog(t, tPala, 1.5)));
+      neveE.scale.x = w; neveE.position.set(-1.38 + w / 2, .32 + .275, 0);
+      mucchioE.scale.setScalar(mix(.35, 1, 1 - w / 2.76));
+      palaE.position.set(-1.38 + w + .05, .32, 0); palaE.visible = t > tPala - .5 && t < tPala + 2.2;
+      const destra = -1.38 + w;
+      for (let i = 0; i < granE1.n; i++) {
+        const tl = S(8) + MV + .2 + i * .04, x = -1.2 + hash(i + .3) * 2.4, z = -.55 + hash(i + .6) * 1.1;
+        if (t < tl || x > destra) { granE1.nascondi(i); continue; }
+        const yTop = .87, sink = ease.morbida(prog(t, tl + .5, 1.6)) * .28;
+        granE1.metti(i, x, mix(1.7, yTop, ease.outCubic(prog(t, tl, .5))) - sink, z, 1, i, i * .5, 0);
+      }
+      granE1.fine();
+      const gelo = ease.morbida(prog(t, Math.max(parola(9, 'gelare') - .8, S(9) + 1.0), 2.0));
+      MACCHIE.m.material.color.copy(colMacchia).lerp(colGhiaccioMac, gelo);
+      for (let i = 0; i < granE2.n; i++) {
+        const tl = tSala + i * .035, x = -1.2 + hash(i + .13) * 2.4, z = -.5 + hash(i + .43) * 1.0;
+        if (t < tl) { granE2.nascondi(i); MACCHIE.nascondi(i); for (let c = 0; c < 4; c++) CRISTALLI.nascondi(i * 4 + c); continue; }
+        const at = ease.outCubic(prog(t, tl, .5)), sc = ease.morbida(prog(t, tl + .5, 2.0));
+        granE2.metti(i, x, mix(1.5, .345, at), z, mix(1, .45, sc), i, i * .5, 0);
+        MACCHIE.metti(i, x, .323, z, mix(.05, 1 + hash(i) * .4, sc));
+        for (let c = 0; c < 4; c++) {
+          const g = ease.outBack(prog(t, Math.max(parola(9, 'gelare') - .8, S(9) + 1.0) + hash(i * 4 + c) * 1.2, .5));
+          const a = c * 1.57 + hash(i) * 3;
+          if (gelo <= 0) CRISTALLI.nascondi(i * 4 + c);
+          else CRISTALLI.metti(i * 4 + c, x + Math.cos(a) * .06, .34, z + Math.sin(a) * .06, g, Math.cos(a) * .5, 0, Math.sin(a) * .5);
+        }
+      }
+      granE2.fine(); MACCHIE.fine(); CRISTALLI.fine();
+      luna.visible = notte9 > .01; luna.scale.setScalar(Math.max(.001, notte9)); luna.position.y = mix(1.7, 2.3, notte9);
+      termE.livello(mix(uT(1), uT(-4), notte9)); termE.zero(uT(0));
+    }
+
+    // ---------------------------------------------------- F: il prezzo del sale
+    const visF = t > S(10) - 2.2 && t < E(11) + 2.2;
+    gF.visible = visF; gZ.visible = t > S(11) - 1.6;
+    if (visF) {
+      const uE = ease.morbida(prog(t, tEsp, 1.1)), resp = .04 * Math.sin((t - tEsp) * 1.4) * prog(t, tEsp + 1.1, .6);
+      vign.forEach((g, i) => { g.position.y = i * mix(.86, 1.15 + resp, uE); g.rotation.y = mix(.25, 0, uE); });
+      const tRu = parola(10, 'arrugginisce') - .1;
+      RUGGINE.forEach((m, i) => m.scale.setScalar(Math.max(.001, ease.outCubic(prog(t, tRu + i * .12, .6)))));
+      const ru = ease.morbida(prog(t, parola(10, 'ferro') - .1, 1.4));
+      FERRI.forEach((f, i) => f.material.color.copy(colFerro).lerp(colRugg, ru));
+      ALONI.forEach(a => { a.material.opacity = .85 * ru; });
+      crepa.scale.y = Math.max(.001, ru);
+      const se = parola(10, 'secca') - .1;
+      FOGLIE.forEach((f, i) => { const u = ease.morbida(prog(t, se + i * .1, 1.2)); f.material.color.copy(colFoglia).lerp(colSecca, u); f.scale.set(1.2 - .25 * u, .6 - .15 * u, .8); });
+      for (let i = 0; i < SALEP.n; i++) {
+        const u = prog(t, se - 1.2 + i * .1, 2.2);
+        SALEP.metti(i, -.4 + hash(i + .2) * .8, mix(.34, .12, u), .26, .8);
+      }
+      SALEP.fine();
+      const tCl = parola(10, 'cloro') - .2;
+      for (let i = 0; i < CLORO.n; i++) {
+        const u = frac(prog(t, tCl + i * .11, 2.6) * .999);
+        if (t < tCl + i * .11) { CLORO.nascondi(i); continue; }
+        // dalla strada al fiume, poi giù fino alla falda
+        const a = v3(-.6, .58, .3), b = v3(.0 + hash(i) * .5, .5, .3), c = v3(-.3 + hash(i + .5) * 1.2, .12, .3);
+        const p = u < .45 ? a.clone().lerp(b, u / .45) : b.clone().lerp(c, (u - .45) / .55);
+        CLORO.metti(i, p.x, p.y, p.z, 1);
+      }
+      CLORO.fine();
+      pesce.position.x = .25 + .18 * Math.sin(t * .8); pesce.rotation.y = Math.cos(t * .8) > 0 ? 0 : Math.PI;
+      // zampa e scarpa
+      const tPasso = S(11) + 1.3;
+      const tAlza = Math.max(parola(11, 'irrita') - .7, tPasso + 1.0);
+      const alza = ease.morbida(prog(t, tAlza, .8));
+      zampa.position.y = mix(.4, .1, ease.outCubic(prog(t, tPasso, .5))) + .4 * alza;
+      zampa.position.z = .2 * alza; zampa.rotation.x = -1.75 * alza;
+      const irr = ease.morbida(prog(t, parola(11, 'irrita') + .1, 1.2));
+      CUSC.forEach(c => c.material.color.copy(colCusc).lerp(colIrritato, irr));
+      alone.material.opacity = .9 * ease.morbida(prog(t, parola(11, 'scarpe') - .1, 1.0));
+      for (let i = 0; i < granZ.n; i++) granZ.metti(i, (hash(i + .1) - .5) * 2.0, .085, (hash(i + .3) - .5) * .9, .8, i, i, 0);
+      granZ.fine();
+    }
+
+    // ---------------------------------------------------- G: la sabbia
+    const visG = t > S(12) - 2.2 && t < E(12) + 2.2;
+    gG.visible = visG; SABBIA.m.visible = visG;
+    if (visG) {
+      const tS = Math.max(parola(12, 'sabbia') - .3, S(12) + MV - .2);
+      for (let i = 0; i < SABBIA.n; i++) {
+        const tl = tS + hash(i + .2) * 1.0, u = ease.outCubic(prog(t, tl, .5));
+        if (t < tl) { SABBIA.nascondi(i); continue; }
+        SABBIA.metti(i, -1.15 + hash(i + .4) * 1.7, mix(1.4, .385, u), -.5 + hash(i + .6) * 1.0, 1, i, i * 2, 0);
+      }
+      SABBIA.fine();
+      const tPiede = Math.max(parola(12, 'presa') - .2, tS + 1.2);
+      scarpaG.position.set(-.45, mix(1.0, .37, ease.outCubic(prog(t, tPiede, .5))), 0);
+      scarpaG.visible = t > tPiede - .4;
+    }
+
+    // ---------------------------------------------------- H: davanti a casa
+    const visH = t > S(13) - 2.2;
+    gH.visible = visH; granH.m.visible = macH.m.visible = visH;
+    if (visH) {
+      const w = mix(3.36, .001, ease.morbida(prog(t, tSpala, 1.6)));
+      neveH.scale.x = w; neveH.position.set(-1.68 + w / 2, .16 + .15, -.15);
+      mucchioH.scale.setScalar(mix(.3, 1, 1 - w / 3.36));
+      palaH.position.set(-1.68 + w + .05, .16, -.15); palaH.visible = t > tSpala - .5 && t < tSpala + 2.2;
+      const q = ease.outBack(prog(t, tCucch - .3, .5));
+      quadro.scale.set(Math.max(q, .001), 1, Math.max(q, .001)); quadro.visible = t > tCucch - .3 && t < tSpazza + 1.5;
+      const tVersa = tCucch + .3, passa = ease.lineare(prog(t, tVersa, 1.6));
+      cucchiaio.visible = t > tCucch - .5 && t < tVersa + 2.2;
+      cucchiaio.position.set(mix(-.6, .3, passa), .75 + .04 * Math.sin(t * 3), -.05);
+      cucchiaio.rotation.z = mix(0, -.9, ease.morbida(prog(t, tVersa - .2, .3)));
+      montC.scale.set(Math.max(1 - passa, .001), 1, Math.max(1 - passa, .001));
+      const asciuga = ease.morbida(prog(t, tSparito, 1.2));
+      matGhH.opacity = .62 * (1 - asciuga);
+      const scX = mix(.75, -1.75, ease.lineare(prog(t, tSpazza, 2.0)));
+      scopa.visible = t > tSpazza - .4 && t < tSpazza + 2.4; scopa.position.set(scX, .17, -.05);
+      for (let i = 0; i < granH.n; i++) {
+        const gx = i % 5, gz = Math.floor(i / 5);
+        const x0 = -.15 - .4 + gx * .2 + (hash(i + .1) - .5) * .06, z = -.05 - .4 + gz * .2 + (hash(i + .3) - .5) * .06;
+        const tl = tVersa + gx / 4 * 1.5 + hash(i) * .15;
+        if (t < tl) { granH.nascondi(i); macH.nascondi(i); continue; }
+        let x = x0;
+        if (t > tSpazza - .4 && scX < x0 + .05) x = scX - .06;
+        const via = x < -1.6;
+        const sc = ease.morbida(prog(t, tl + .5, 2.0));
+        if (via) { granH.nascondi(i); } else granH.metti(i, x, mix(.75, .185, ease.outCubic(prog(t, tl, .45))), z, mix(1, .6, sc), i, i, 0);
+        macH.metti(i, x0, .1655, z, Math.max(.001, sc * (1 - asciuga)));
+      }
+      granH.fine(); macH.fine();
+    }
+  }
+
+  function render(t) {
+    t = clamp(t, 0, TOTAL); tAttuale = t;
+    cam.applica(t);
+    camera.near = .01; camera.far = 80; camera.updateProjectionMatrix();
+    anima(t);
+    scena.updateMatrixWorld(true);
+    vicino.disegna(scena, camera);
+    const k = sceneA(t), c = CONFIG.capitoloDi[k], sc = SC[k];
+    const primaDelCap = CONFIG.capitoloDi.indexOf(c);
+    IMP.aggiorna(stato, t, { passoHUD: c + (k === 0 ? 1 : (k === primaDelCap ? clamp((t - sc.inizio) / .4) : 1)), hud: CONFIG.hud[k], notaVisibile: true });
+    IMP.sottotitoli(stato, t, FRASI, { modo: CONFIG.modo });
+    proiezioni = {};
+    for (const s of SCH) {
+      let punto = null, vis = true, p = null;
+      if (s.punto) {
+        p = M3.proietta(s.punto(), camera, { zona: L.zonaSchede, margine: L.margine });
+        punto = p.punto; vis = p.visibile;
+      }
+      proiezioni[s.id] = p;
+      IMP.scheda(stato, t, { id: s.id, titolo: s.titolo, sotto: s.sotto, colore: s.colore, punto, verso: s.verso,
+        inizio: s.inizio, fine: s.fine, visibile: vis,
+        centro: s.punto ? null : { x: W / 2, y: (L.zona.alto + L.zona.basso) / 2 - (ORIZ ? 200 : (s.id === 'domanda' ? 330 : 280)) } });
+    }
+    barre.style.left = (W - 520) / 2 + 'px';
+    barre.style.top = (L.zona.alto + 10) + 'px';
+    const testo = k === SC.length - 1 && t > E(k) - 2.2 ? CONFIG.fonte : '';
+    if (fonte.textContent !== testo) fonte.textContent = testo;
+    fonte.style.display = testo ? '' : 'none';
+    fonte.style.left = L.margine + 'px';
+    fonte.style.top = (L.zona.basso - fonte.offsetHeight - 6) + 'px';
+  }
+
+  window.renderFrame = t => render(t);
+  window.__controlli = () => IMP.controlli(stato)
+    .concat(M3.controlliSchede(tAttuale, SCH.filter(s => s.punto).map(s => ({ id: s.id, inizio: s.inizio, fine: s.fine, proiezione: proiezioni[s.id], attivo: true }))))
+    .concat(PROBLEMI_TEMPI.filter(p => tAttuale >= p.inizio && tAttuale <= p.fine));
+  IMP.caricaFont().then(() => { scena.updateMatrixWorld(true); render(0); window.__ready = true; });
+})();
+</script>
+</body>
+</html>
