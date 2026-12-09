@@ -53,7 +53,7 @@ Chiedi aiuto ai familiari. Anche i bambini possono fare cose semplici. Non devi 
 - Non mescolare mai ammoniaca e candeggina. È pericoloso.
 - Apri le finestre quando usi i prodotti.
 - Usa i guanti.
-- Tieni i prodotti lontano dai bambini.
+- Tieni i prodotti lontani dai bambini.
 
 ## In cucina
 
@@ -101,7 +101,7 @@ Gli anziani hanno bisogno di riposo. Non stancarli troppo. I bambini hanno bisog
 
 In caso di emergenza chiama il **112** (il numero unico di emergenza).
 
-Se pensi che qualcuno ha ingerito qualcosa di pericoloso, chiama il Centro Antiveleni del Policlinico Gemelli di Roma al numero **06 3054343**. Risponde sempre, anche di notte.
+Se pensi che qualcuno abbia ingerito qualcosa di pericoloso, chiama il Centro Antiveleni del Policlinico Gemelli di Roma al numero **06 3054343**. Risponde sempre, anche di notte.
 
 Tieni a portata di mano antistaminici e paracetamolo.
 

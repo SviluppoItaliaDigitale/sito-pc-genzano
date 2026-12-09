@@ -46,7 +46,7 @@ Nei **giorni precedenti al Natale** arriva il **picco delle consegne** di pacchi
 - **tracking** attivato;
 - **notifiche** attivate nelle app;
 - **app** del corriere installate (per modifiche consegna);
-- **numero** telefono comunicato correttamente.
+- **numero** di telefono comunicato correttamente.
 
 ### Durante
 - **disponibilità** al recapito indicato;
@@ -65,7 +65,7 @@ Nei **giorni precedenti al Natale** arriva il **picco delle consegne** di pacchi
 
 ### Autorizzazione
 Molti corrieri chiedono:
-- **liberatoria** per lasciare pacco in portone, giardino, vicino di casa;
+- **liberatoria** per lasciare il pacco in portone, giardino, vicino di casa;
 - **istruzioni specifiche** sul luogo (entrata secondaria, sottotetto, ecc.).
 
 ### Rischi
@@ -77,7 +77,7 @@ Molti corrieri chiedono:
 ### Consigli
 - **armadi** automatici di corrieri (Amazon Locker, InPost, ecc.);
 - **punti di ritiro** convenzionati (tabaccai, edicole, bar);
-- **consegna** a vicino fidato;
+- **consegna** a un vicino fidato;
 - **riprogrammazione** a orario in cui si è in casa;
 - **orari** serali o weekend disponibili per alcuni corrieri.
 
@@ -95,11 +95,11 @@ Molti corrieri chiedono:
 - **segnalare** SMS sospetti al numero 1520 (Autorità comunicazione).
 
 ### Falso corriere alla porta
-- **chiedere** pacco specifico atteso;
+- **chiedere** il pacco specifico atteso;
 - **identificazione** del corriere;
-- **non consegnare** denaro a corriere (il pagamento avviene online);
+- **non consegnare** denaro al corriere (il pagamento avviene online);
 - **alcuni corrieri** chiedono contrassegno: verificare su ordine;
-- **in dubbio**: non aprire, contattare corriere ufficiale.
+- **in dubbio**: non aprire, contattare il corriere ufficiale.
 
 ## Corriere in strada
 
@@ -111,10 +111,10 @@ Molti corrieri chiedono:
 - **clacson** moderato (stress di tutti).
 
 ### Parcheggi in doppia fila
-- **segnalare** al 112 solo se intralcia traffico;
+- **segnalare** al 112 solo se intralcia il traffico;
 - **Polizia Locale** interviene;
 - **non** fare giustizia personale;
-- **ricordare** che corriere ha vincoli pressanti (ma non giustificazione).
+- **ricordare** che il corriere ha vincoli pressanti (ma non giustificazione).
 
 ## I corrieri come lavoratori
 
@@ -135,15 +135,15 @@ Molti corrieri chiedono:
 ## Pacchi ingombranti o pesanti
 
 ### Trasporto sicuro in casa
-- **sollevare** con gambe, non con schiena;
+- **sollevare** con le gambe, non con la schiena;
 - **aiuto** per pacchi pesanti;
 - **carrelli** se disponibili;
-- **non pretendere** che corriere porti sopra scale (in alcuni casi contrattualmente non previsto);
+- **non pretendere** che il corriere porti il pacco su per le scale (in alcuni casi contrattualmente non previsto);
 - **mobili** e grandi elettrodomestici: servizio di consegna al piano extra.
 
 ### Apertura
-- **taglierini** attenzione (tagli alle dita sono frequenti);
-- **cartone** bagnato: sollevare con cura (rompersi);
+- **taglierini**: attenzione (tagli alle dita sono frequenti);
+- **cartone** bagnato: sollevare con cura (rischio di rottura);
 - **parti** di plastica/polistirolo: no in mano ai bambini;
 - **graffette** e chiodi: via subito.
 
@@ -154,7 +154,7 @@ Molti corrieri chiedono:
 - **compattare** per non sprecare spazio nei cassonetti;
 - **grossi** volumi: isola ecologica comunale.
 
-## Sicurezza del furto
+## Sicurezza contro il furto
 
 ### Dai portoni
 - **pacchi** non lasciati in aree comuni visibili;
@@ -162,7 +162,7 @@ Molti corrieri chiedono:
 - **vicini** allertati;
 - **orari** di consegna comunicati al portinaio.
 
-### Preventivo
+### Prevenzione
 - **punti di ritiro** fuori condominio;
 - **consegne** in ufficio se possibile;
 - **ritiro** in negozio convenzionato;

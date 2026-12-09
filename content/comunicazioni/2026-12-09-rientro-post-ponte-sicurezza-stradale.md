@@ -36,7 +36,7 @@ Oggi **mercoledì 9 dicembre** è giorno di **rientri** dal ponte dell'Immacolat
 
 ### Perché è pericolosa
 - **giorni** di festa = sonno alterato, alimentazione irregolare;
-- **viaggio** di rientro = concentrazione richiesta in stato sotto ottimale;
+- **viaggio** di rientro = concentrazione richiesta in condizioni non ottimali;
 - **stress** psicologico della fine ferie;
 - **sottovalutazione** del proprio stato reale.
 

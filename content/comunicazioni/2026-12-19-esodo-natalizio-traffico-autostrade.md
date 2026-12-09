@@ -21,7 +21,7 @@ Il **weekend 19-21 dicembre 2026** è il **picco dell'esodo natalizio**. Milioni
 ### Il fenomeno
 - **esodo natalizio**: movimento annuale di popolazione verso luoghi di origine o vacanza;
 - **punta**: venerdì 19 sera, sabato 20 mattina, domenica 21;
-- **secondary** peak: martedì 22 e mercoledì 23 per chi non poteva partire prima;
+- **picco secondario**: martedì 22 e mercoledì 23 per chi non poteva partire prima;
 - **ritorni**: 26-27 dicembre (primo rientro), 1-2 gennaio (secondo), 6 gennaio (Epifania).
 
 ### Cosa aspettarsi
@@ -51,7 +51,7 @@ Le previsioni di traffico ufficiali sono pubblicate da Autostrade per l'Italia, 
 Genzano non è attraversata da grandi flussi autostradali ma:
 - **Via Appia** (SS7): traffico locale;
 - **Via dei Laghi**: traffico turistico verso Nemi, Castel Gandolfo;
-- **cittadini** in uscita con auto famiglia;
+- **cittadini** in uscita con l'auto di famiglia;
 - **arrivi** di familiari da fuori;
 - **parcheggi** in centro storico congestionati.
 
@@ -114,10 +114,10 @@ Genzano non è attraversata da grandi flussi autostradali ma:
 
 ### Distrazioni
 - **cellulare**: nessun uso manuale;
-- **navigatore**: vocalmente;
+- **navigatore**: a voce;
 - **musica**: volume moderato;
 - **mangiare**: alle aree di servizio, no in corsa;
-- **bambini**: entertainment autonomo se possibile (libri, giochi).
+- **bambini**: intrattenimento autonomo se possibile (libri, giochi).
 
 ### Meteo
 - **pioggia**: velocità ridotta, distanze doppie;
@@ -149,7 +149,7 @@ Genzano non è attraversata da grandi flussi autostradali ma:
 - **triangolo** 50m indietro (autostrada) o 100m (extraurbana);
 - **gilet** ad alta visibilità obbligatorio;
 - **non** scendere in autostrada se non emergenza;
-- **sicurezza** su corsia di emergenza (no sulla carreggiata);
+- **sicurezza** sulla corsia di emergenza (no sulla carreggiata);
 - **112** per emergenze o 803 116 (ACI soccorso);
 - **bambini**: fuori dal veicolo se sicuro, non in auto in corsia di emergenza.
 
@@ -212,7 +212,7 @@ Per incidenti, malori o pericoli sulla strada il numero è il **112**, valido in
 - **intrattenimento**: giochi, libri, audio.
 
 ### Anziani
-- **seggiolino** comodo (cuscino lombare);
+- **sedile** comodo (cuscino lombare);
 - **pause** per sgranchirsi;
 - **trombosi**: evitare immobilità prolungata (flessioni di caviglie);
 - **farmaci**: programmati con sveglia.
@@ -220,7 +220,7 @@ Per incidenti, malori o pericoli sulla strada il numero è il **112**, valido in
 ### Malati cronici
 - **diabetici**: snack a portata, glucosio di emergenza;
 - **cardiopatici**: farmaci sempre;
-- **epilettici**: compliance terapeutica;
+- **epilettici**: aderenza alla terapia;
 - **ossigeno**: cilindro portatile se necessario.
 
 ## Auguri di buon viaggio

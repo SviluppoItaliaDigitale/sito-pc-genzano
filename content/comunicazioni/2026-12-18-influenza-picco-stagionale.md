@@ -120,7 +120,7 @@ Tra **dicembre e gennaio** si registra in Italia il **picco** dell'**influenza s
 
 ### Alimentazione
 - **leggera** in fase febbrile;
-- **pasti** piccoli frequenti;
+- **pasti** piccoli e frequenti;
 - **cibi** semplici (pasta al brodo, riso, frutta cotta);
 - **vitamina C** naturalmente da frutta;
 - **riprendere** alimentazione normale in fase di recupero.
@@ -130,7 +130,7 @@ Tra **dicembre e gennaio** si registra in Italia il **picco** dell'**influenza s
 - **ibuprofene** antinfiammatorio (con attenzione stomaco);
 - **sedativi tosse** solo se grave e non produttiva;
 - **antibiotici**: **NO** per virus influenzali, solo se complicanza batterica;
-- **consultare** sempre medico prima di farmaci ad anziani, bambini, gravide.
+- **consultare** sempre il medico prima di farmaci ad anziani, bambini, gravide.
 
 ### Sintomi specifici
 - **naso chiuso**: lavaggi con soluzione salina, vapore;
@@ -156,12 +156,12 @@ Tra **dicembre e gennaio** si registra in Italia il **picco** dell'**influenza s
 - **convulsioni**;
 - **bambini**: letargia estrema, disidratazione grave.
 
-## Chi NON fare "eroismi"
+## Niente "eroismi"
 
 Non andare al lavoro o a scuola se:
 - **febbre** in atto;
 - **sintomi** respiratori marcati;
-- **contagioso** potenziale per colleghi/compagni;
+- **potenziale contagio** per colleghi/compagni;
 - **rischi** di complicazione;
 - **personale** sanitario: assolutamente non in servizio.
 
@@ -207,7 +207,7 @@ Per il volontariato vale la stessa regola dei cittadini: chi ha l'influenza rest
 - **antivirali** disponibili in casi selezionati.
 
 ### Fonti affidabili
-- **ISS** — Istituto Superiore Sanità;
+- **ISS** — Istituto Superiore di Sanità;
 - **Ministero della Salute**;
 - **Regione Lazio** — Dipartimento Prevenzione;
 - **ASL Roma 6** — per informazioni locali;
@@ -240,4 +240,4 @@ Fonti istituzionali:
 - [WHO — Influenza](https://www.who.int/health-topics/influenza-seasonal).
 - [ASL Roma 6](https://www.aslroma6.it/).
 
-In emergenza: **112**. Per medico di guardia ASL Roma 6: contatti sul sito ufficiale.
+In emergenza: **112**. Per il medico di guardia ASL Roma 6: contatti sul sito ufficiale.

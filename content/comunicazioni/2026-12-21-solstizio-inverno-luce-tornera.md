@@ -21,7 +21,7 @@ Oggi, **21 dicembre 2026**, è il **solstizio d'inverno**. Il **giorno più cort
 ### Astronomia
 - **asse terrestre** inclinato di 23,5°;
 - **emisfero nord** inclinato lontano dal Sole;
-- **Sole** raggiunge declinazione minima (-23,5°);
+- **Sole** raggiunge la declinazione minima (-23,5°);
 - **giorno** più corto dell'anno;
 - **notte** più lunga dell'anno;
 - **data**: tra 20 e 22 dicembre;
@@ -34,7 +34,7 @@ Oggi, **21 dicembre 2026**, è il **solstizio d'inverno**. Il **giorno più cort
 - **differenza** dal massimo (giugno): 6 ore in meno.
 
 ### Dopo oggi
-- **giorni** allungano progressivamente;
+- **giorni** che si allungano progressivamente;
 - **prima** le sere (tramonto posticipato);
 - **poi** le mattine (alba anticipata, ma più lentamente);
 - **primavera meteorologica**: 1 marzo;
@@ -66,14 +66,14 @@ Il **solstizio** è stato celebrato in tutte le civiltà:
 
 ## Il solstizio e la natura
 
-### Cosa fanno animali
+### Cosa fanno gli animali
 - **ibernazione** di alcuni (orsi, ricci, alcuni pipistrelli);
 - **torpore** di anfibi e rettili;
 - **migrazione** conclusa per uccelli migratori;
 - **strategie** di sopravvivenza attive;
 - **risveglio primaverile** preparato.
 
-### Cosa fanno piante
+### Cosa fanno le piante
 - **dormienza** di alberi caducifoglie;
 - **sempreverdi** continuano fotosintesi ridotta;
 - **germogli** già formati per primavera;
@@ -86,7 +86,7 @@ Il lago si riempie delle piogge autunnali, temperature in calo, ecosistema in st
 ## Il solstizio e l'uomo
 
 ### Effetti fisiologici
-Poca luce ha effetti reali su di noi:
+La poca luce ha effetti reali su di noi:
 - **melatonina** più prodotta;
 - **serotonina** più ridotta;
 - **umore** tendenzialmente più basso;
@@ -97,7 +97,7 @@ Poca luce ha effetti reali su di noi:
 - **depressione** legata a stagionalità;
 - **più frequente** in paesi nordici;
 - **anche in Italia** presente;
-- **sintomi**: malinconia, stanchezza, aumento appetito (carboidrati), sonno eccessivo;
+- **sintomi**: malinconia, stanchezza, aumento dell'appetito (carboidrati), sonno eccessivo;
 - **trattamenti**: luminoterapia, psicoterapia, in casi farmaci.
 
 ### Come aiutare se stessi
@@ -157,9 +157,9 @@ Un **anno** complesso per il mondo (conflitti, crisi, cambiamenti). Il solstizio
 ### Cose vere
 - **astronomicamente** documentato;
 - **culturalmente** celebrato in tutto il mondo da sempre;
-- **praticamente**: da oggi giorni allungano;
+- **praticamente**: da oggi i giorni si allungano;
 - **psicologicamente**: soglia simbolica;
-- **ciclicamente**: ripete ogni anno.
+- **ciclicamente**: si ripete ogni anno.
 
 ## In emergenza oggi
 

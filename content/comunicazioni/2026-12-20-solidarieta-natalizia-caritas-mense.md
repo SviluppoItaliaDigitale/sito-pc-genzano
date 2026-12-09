@@ -52,7 +52,7 @@ Le **parrocchie** di Genzano e dintorni:
 - **Servizi Sociali**: interventi strutturali;
 - **assegno** di inclusione (dal 2024);
 - **supporto formazione lavoro**;
-- **casa** popolare e edilizia residenziale pubblica;
+- **casa** popolare ed edilizia residenziale pubblica;
 - **buoni pasto** e bonus energetici.
 
 ### Come contribuire
@@ -93,7 +93,7 @@ Le **parrocchie** di Genzano e dintorni:
 - **meglio**: associazioni dedicate (Vinci, Abito Sacco, Humana);
 - **sempre** in buono stato;
 - **mai** sporco, bagnato, rotto;
-- **donna incinta** e bambini: richieste specifiche.
+- **donne incinte** e bambini: richieste specifiche.
 
 ### Giocattoli
 - **usati puliti** accettati da alcune associazioni;
@@ -114,7 +114,7 @@ In Italia a Natale molte organizzazioni aprono **pranzi speciali**:
 ### A Genzano
 - le **parrocchie** (calendario da verificare con ciascuna);
 - **pranzi solidali** se organizzati da associazioni locali;
-- **volontariato** possibile chi vuole contribuire;
+- **volontariato** possibile per chi vuole contribuire;
 - **inviti** ad anziani soli: tradizione di molte famiglie.
 
 ### Prenotazione volontari
@@ -150,7 +150,7 @@ Il **freddo** è pericoloso per chi dorme all'aperto:
 - **mense** e dormitori delle parrocchie e delle associazioni: l'elenco aggiornato è sul sito di Roma Capitale e della Caritas diocesana.
 
 ### A Genzano
-Situazioni di grave emarginazione meno visibili. Per segnalazioni:
+Le situazioni di grave emarginazione sono meno visibili. Per segnalazioni:
 - **Servizi Sociali comunali**;
 - **parrocchia** di riferimento;
 - **Carabinieri**: in casi di protezione;
@@ -247,4 +247,4 @@ Fonti istituzionali:
 - [FEANTSA — European Federation Homelessness](https://www.feantsa.org/).
 - [Croce Rossa Italiana](https://www.cri.it/).
 
-In emergenza: **112**. Caritas diocesana di Albano: contatti su sito Diocesi Albano.
+In emergenza: **112**. Caritas diocesana di Albano: contatti sul sito della Diocesi di Albano.

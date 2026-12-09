@@ -80,7 +80,7 @@ Per sapere di più sulle truffe online, leggi il nostro articolo del 22 novembre
 ### Le candele
 
 - Metti le candele su supporti che non bruciano.
-- Non lasciare le candele accese da soli.
+- Non lasciare le candele accese da sole.
 - Spegni le candele prima di dormire.
 - Usa candele a LED: sono più sicure.
 

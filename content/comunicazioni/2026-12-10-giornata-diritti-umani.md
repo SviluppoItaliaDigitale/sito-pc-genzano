@@ -108,7 +108,7 @@ La **Protezione Civile** si fonda sul principio che:
 - **comunicazione** adeguata;
 - **ausili** personali non separati;
 - **caregivers** mantenuti;
-- **pianificazione** inclusiva (vedi nostro articolo 3 dicembre).
+- **pianificazione** inclusiva (vedi il nostro articolo del 3 dicembre).
 
 ### Donne e bambine
 - **sicurezza** in ricoveri collettivi;
@@ -151,7 +151,7 @@ In tutti questi casi, **vittime** con **diritti violati** e sistemi che dovetter
 ### Cornice normativa
 - **Costituzione** Italiana: dignità e uguaglianza (art. 3);
 - **D.Lgs. 1/2018**: Codice della Protezione Civile, principio di solidarietà;
-- **Convenzione** Nazioni Unite sui Diritti del Fanciullo;
+- **Convenzione** delle Nazioni Unite sui Diritti del Fanciullo;
 - **Convenzione** ONU sui Diritti delle Persone con Disabilità.
 
 ### Principi guida
