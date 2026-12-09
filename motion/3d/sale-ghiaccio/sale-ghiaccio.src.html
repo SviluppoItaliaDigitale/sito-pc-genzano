@@ -214,36 +214,64 @@ SOTT.forEach(f => {
   const portaA = cubo(.5, .95, .03, tinta(0x6b3f22)); portaA.position.set(.15, .62, -.995); gA.add(portaA);
   const granA = istanze(geoGrano, matGrano, 70, gA);
 
-  /* ================================================================ STAZIONE B (x 12): le molecole */
+  /* ================================================================ STAZIONE B (x 12): le molecole, in sezione */
+  // vista in sezione, di fronte: poche molecole grandi, in file ordinate (ghiaccio) e libere sopra (velo d'acqua)
   const XB = 12;
   const gB = new THREE.Group(); gB.position.x = XB; scena.add(gB);
-  const NX = 9, NZ = 4, NY = 4, PASSO = .44, STRATO = .4;
+  const NY = 4, PASSO = .56, STRATO = .5, Y0 = .3;
   const SITI = [];
-  for (let y = 0; y < NY; y++) for (let j = 0; j < NZ; j++) for (let i = 0; i < NX; i++)
-    SITI.push({ x: (i - (NX - 1) / 2) * PASSO + (j % 2) * PASSO / 2 + (y % 2) * .11, y: .25 + y * STRATO, z: (j - (NZ - 1) / 2) * .38, strato: y });
-  const NLIQ = 46, NMOL = SITI.length + NLIQ;
-  const TOP = .25 + (NY - 1) * STRATO;                     // quota dello strato più alto
-  const geoO = new THREE.SphereGeometry(.12, 14, 10), geoH = new THREE.SphereGeometry(.068, 10, 8);
+  for (let r = 0; r < NY; r++) {
+    const n = r % 2 ? 6 : 7;
+    for (let i = 0; i < n; i++) SITI.push({ x: (i - (n - 1) / 2) * PASSO, y: Y0 + r * STRATO, z: 0, strato: r, col: i, rz: r % 2 ? Math.PI : 0 });
+  }
+  const sito = (r, i) => SITI.findIndex(s => s.strato === r && s.col === i);
+  const TOP = Y0 + (NY - 1) * STRATO;                      // quota dello strato più alto (1,8)
+  const NLIQ = 7, NMOL = SITI.length + NLIQ;
+  const larghB = 7 * PASSO + .4, profB = .5;
+  const geoO = new THREE.SphereGeometry(.15, 20, 14), geoH = new THREE.SphereGeometry(.085, 14, 10);
   const molO = istanze(geoO, tinta(COL.ossigeno, { roughness: .35 }), NMOL, gB);
   const molH = istanze(geoH, tinta(COL.idrogeno, { roughness: .35 }), NMOL * 2, gB);
-  // H attorno a O a 104,5° (schema), orientamento fisso per molecola
-  const ANG = 104.5 * Math.PI / 180, DOH = .13;
-  const hLoc = [v3(Math.sin(ANG / 2) * DOH, Math.cos(ANG / 2) * DOH, 0), v3(-Math.sin(ANG / 2) * DOH, Math.cos(ANG / 2) * DOH, 0)];
-  const qMol = [];
-  for (let k = 0; k < NMOL; k++) qMol.push(new THREE.Quaternion().setFromEuler(new THREE.Euler(hash(k + .1) * 6.28, hash(k + .2) * 6.28, hash(k + .3) * 6.28)));
-  // blocco di ghiaccio trasparente attorno al reticolo (si abbassa quando fonde)
-  const larghB = NX * PASSO + .3, profB = NZ * .38 + .25;
-  const bloccoB = cubo(larghB, 1, profB, tinta(COL.ghiaccio, { roughness: .1, transparent: true, opacity: .2, depthWrite: false, emissive: 0x1e4a70, emissiveIntensity: .5 }));
-  gB.add(bloccoB);
-  // velo d'acqua sopra il ghiaccio (si alza con la salamoia)
-  const veloB = cubo(larghB, 1, profB, tinta(0x8cc8ff, { roughness: .1, transparent: true, opacity: .16, depthWrite: false })); gB.add(veloB);
-  // ioni del cristallo di sale 3×3×3
+  // due idrogeni attaccati all'ossigeno a 104,5°: la «V» della molecola d'acqua
+  const ANG = 104.5 * Math.PI / 180, DOH = .17;
+  const hLoc = [v3(Math.sin(ANG / 2) * DOH, Math.cos(ANG / 2) * DOH, .03), v3(-Math.sin(ANG / 2) * DOH, Math.cos(ANG / 2) * DOH, .03)];
+  // legami fra le molecole del ghiaccio (tratti azzurri): spariscono quando una molecola si stacca
+  const LEGAMI = [];
+  SITI.forEach((a, i) => SITI.forEach((b, j) => {
+    if (j <= i) return;
+    const dx = Math.abs(a.x - b.x), dy = b.y - a.y;
+    if ((dy === 0 && Math.abs(dx - PASSO) < .01) || (Math.abs(dy - STRATO) < .01 && Math.abs(dx - PASSO / 2) < .01)) LEGAMI.push([i, j]);
+  }));
+  const legami = istanze(new THREE.CylinderGeometry(.022, .022, 1, 8), base(0x7dd3fc, { transparent: true, opacity: .75 }), LEGAMI.length, gB);
+  // sfondo in sezione: lastra di ghiaccio azzurra (si abbassa) e velo d'acqua più chiaro sopra
+  const bloccoB = cubo(larghB, 1, profB, tinta(COL.ghiaccio, { roughness: .1, transparent: true, opacity: .16, depthWrite: false, emissive: 0x1e4a70, emissiveIntensity: .6 }));
+  bloccoB.position.z = -.12; gB.add(bloccoB);
+  const veloB = cubo(larghB, 1, profB, tinta(0x8cc8ff, { roughness: .1, transparent: true, opacity: .1, depthWrite: false })); veloB.position.z = -.12; gB.add(veloB);
+  // ioni del cristallo di sale 2×2×2 (sodio piccolo, cloro grande), con il segno della carica
   const IONI = [];
-  for (let a = 0; a < 3; a++) for (let b = 0; b < 3; b++) for (let c = 0; c < 3; c++) IONI.push({ x: (a - 1) * .2, y: (b - 1) * .2, z: (c - 1) * .2, na: (a + b + c) % 2 === 0 });
+  for (let a = 0; a < 2; a++) for (let b = 0; b < 2; b++) for (let c = 0; c < 2; c++) IONI.push({ x: (a - .5) * .27, y: (b - .5) * .27, z: (c - .5) * .27, na: (a + b + c) % 2 === 0 });
   const nNa = IONI.filter(i => i.na).length;
-  const ioNa = istanze(new THREE.SphereGeometry(.085, 12, 9), tinta(COL.sodio, { roughness: .3, emissive: 0x2a1060, emissiveIntensity: .4 }), nNa, gB);
-  const ioCl = istanze(new THREE.SphereGeometry(.13, 12, 9), tinta(COL.cloro, { roughness: .3, emissive: 0x0b3d1c, emissiveIntensity: .4 }), IONI.length - nNa, gB);
-  // frecce del calore che entra
+  const ioNa = istanze(new THREE.SphereGeometry(.11, 18, 12), tinta(COL.sodio, { roughness: .3, emissive: 0x2a1060, emissiveIntensity: .5 }), nNa, gB);
+  const ioCl = istanze(new THREE.SphereGeometry(.16, 18, 12), tinta(COL.cloro, { roughness: .3, emissive: 0x0b3d1c, emissiveIntensity: .5 }), IONI.length - nNa, gB);
+  const texSegno = s => tela(128, 128, (g, w) => {
+    g.fillStyle = '#ffffff'; g.font = 'bold 112px sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle';
+    g.lineWidth = 14; g.strokeStyle = 'rgba(0,0,0,.55)'; g.strokeText(s, w / 2, w / 2 + 6); g.fillText(s, w / 2, w / 2 + 6);
+  });
+  const texPiu = texSegno('+'), texMeno = texSegno('−');
+  const SEGNI = IONI.map(io => { const sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: io.na ? texPiu : texMeno, depthTest: false, transparent: true })); sp.scale.setScalar(io.na ? .14 : .17); gB.add(sp); return sp; });
+  // aloni: arancione = molecola che si stacca, azzurro = che si riattacca, rosso = che non riesce a tornare
+  const texAlone = tela(128, 128, (g, w) => {
+    const r = g.createRadialGradient(w / 2, w / 2, w * .18, w / 2, w / 2, w / 2);
+    r.addColorStop(0, 'rgba(255,255,255,0)'); r.addColorStop(.45, 'rgba(255,255,255,.95)'); r.addColorStop(.7, 'rgba(255,255,255,.35)'); r.addColorStop(1, 'rgba(255,255,255,0)');
+    g.fillStyle = r; g.fillRect(0, 0, w, w);
+  });
+  const ALONI_B = [];
+  for (let i = 0; i < 8; i++) { const sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: texAlone, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending })); sp.scale.setScalar(.62); sp.visible = false; gB.add(sp); ALONI_B.push(sp); }
+  const texX = tela(128, 128, (g, w) => {
+    g.strokeStyle = '#ef4444'; g.lineWidth = 22; g.lineCap = 'round';
+    g.beginPath(); g.moveTo(28, 28); g.lineTo(100, 100); g.moveTo(100, 28); g.lineTo(28, 100); g.stroke();
+  });
+  const CROCI = [0, 1].map(() => { const sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: texX, transparent: true, depthTest: false })); sp.scale.setScalar(.26); sp.visible = false; gB.add(sp); return sp; });
+  // frecce del calore che entra (nel piano della sezione)
   const freccia = () => {
     const g = new THREE.Group(), m = tinta(0xf97316, { emissive: 0x7a2e00, emissiveIntensity: .6, transparent: true });
     const st = new THREE.Mesh(new THREE.CylinderGeometry(.035, .035, .42, 8), m); st.rotation.z = Math.PI / 2; st.position.x = -.21; g.add(st);
@@ -251,8 +279,8 @@ SOTT.forEach(f => {
     g.userData.m = m; return g;
   };
   const FRECCE = [];
-  for (let i = 0; i < 6; i++) { const f = freccia(); gB.add(f); FRECCE.push(f); }
-  const termB = termometro(1.3); termB.position.set(larghB / 2 + .45, 0, .2); gB.add(termB);
+  for (let i = 0; i < 5; i++) { const f = freccia(); gB.add(f); FRECCE.push(f); }
+  const termB = termometro(1.3); termB.position.set(larghB / 2 + .4, 0, .2); gB.add(termB);
 
   /* ================================================================ STAZIONE C (x 24): bicchieri e termometri */
   const XC = 24;
@@ -626,20 +654,19 @@ SOTT.forEach(f => {
   const fermoA = Math.min(parola(0, 'allora') - .4, E(0) - 1.6);
   chiave(fermoA, [XA, .45, -.1], -12, 32, 1.75, { facilita: 'arriva' });
   tienti(0, [XA, .45, -.1], -12, 32, 1.75);
-  // 1 molecole: arrivo largo, poi avvicinamento alla superficie
-  chiave(S(1) + MV, [XB, 1.0, 0], 8, 26, 2.7);
-  const tSup = Math.max(parola(1, 'superficie') - .1, S(1) + MV + 1.2);
-  chiave(tSup, [XB, 1.45, 0], 10, 22, 1.95);
-  tienti(1, [XB, 1.45, 0], 10, 22, 1.95);
-  // 2 arriva il sale: un po' più su, ferma
-  chiave(S(2) + .9, [XB, 1.75, 0], -6, 24, 1.85);
-  tienti(2, [XB, 1.75, 0], -6, 24, 1.85);
-  // 3 il ghiaccio si scioglie: gru indietro
-  chiave(S(3) + 1.0, [XB, 1.15, 0], 4, 30, 2.55);
-  tienti(3, [XB, 1.15, 0], 4, 30, 2.55);
-  // 4 calore: largo con il termometro
-  chiave(S(4) + 1.0, [XB + .35, 1.0, 0], 0, 20, 2.95);
-  tienti(4, [XB + .35, 1.0, 0], 0, 20, 2.95);
+  // 1 molecole in sezione: di fronte, ferma
+  chiave(S(1) + MV, [XB, 1.3, 0], 6, 8, 1.95);
+  const tSup = S(1) + MV + .1;
+  tienti(1, [XB, 1.3, 0], 6, 8, 1.95);
+  // 2 arriva il sale: un po' più su, per vedere il cristallo che scende
+  chiave(S(2) + .9, [XB, 1.45, 0], 4, 8, 1.95);
+  tienti(2, [XB, 1.45, 0], 4, 8, 1.95);
+  // 3 il ghiaccio si scioglie
+  chiave(S(3) + 1.0, [XB, 1.3, 0], 0, 8, 2.0);
+  tienti(3, [XB, 1.3, 0], 0, 8, 2.0);
+  // 4 calore: un po' più largo, con il termometro
+  chiave(S(4) + 1.0, [XB + .3, 1.3, 0], -4, 10, 2.3);
+  tienti(4, [XB + .3, 1.3, 0], -4, 10, 2.3);
   // 5 bicchieri
   chiave(S(5) + MV, [XC, .72, 0], 0, 16, 2.55);
   tienti(5, [XC, .72, 0], 0, 16, 2.55);
@@ -704,16 +731,19 @@ SOTT.forEach(f => {
   // 0 la domanda
   scheda('domanda', 'Come fa a scioglierlo?', 'IL SALE NON SCALDA', null, null, Math.max(parola(0, 'allora') - .1, fermoA + .1), E(0) - .3);
   // 1 molecole
-  scheda('ghiaccio', 'Ghiaccio', 'MOLECOLE IN ORDINE, BLOCCATE', inB(-1.3, .65, .3), vs(-200, 220), Math.max(parola(1, 'ghiaccio'), tSup + .05), E(1) - .3);
-  scheda('velo', "Velo d'acqua", 'MOLECOLE LIBERE', inB(1.2, TOP + .35, .3), vs(180, -250), Math.max(parola(1, 'velo'), tSup + .05), E(1) - .3);
+  const inMol = k => () => gB.localToWorld((PMOL[k] || v3(SITI[k].x, SITI[k].y, 0)).clone());
+  scheda('molecola', "Molecola d'acqua · H₂O", 'UN OSSIGENO E DUE IDROGENI', inMol(sito(3, 1)), vs(-210, -230), tSup + .1, parola(1, 'ghiaccio') - .15);
+  scheda('ghiaccio', 'Ghiaccio', 'IN FILA E LEGATE', inMol(sito(2, 1)), vs(-150, -300), Math.max(parola(1, 'ghiaccio'), tSup + .05), E(1) - .3);
+  scheda('velo', "Velo d'acqua", 'MOLECOLE LIBERE', inB(1.6, TOP + .75, .1), vs(150, -250), parola(1, 'velo') - .1, E(1) - .3);
   // 2 ioni
   const tDivide = parola(2, 'divide');
-  scheda('sodio', 'Sodio · Na⁺', 'ATOMO CON CARICA POSITIVA', () => posIone(true), vs(-230, -230), tDivide + .5, E(2) - .3, '#8b5cf6');
-  scheda('cloro', 'Cloro · Cl⁻', 'ATOMO CON CARICA NEGATIVA', () => posIone(false), vs(220, 230), tDivide + .8, E(2) - .3, '#22a04b');
+  scheda('sodio', 'Sodio · Na⁺', 'ATOMO CON CARICA POSITIVA', () => posIone(true), vs(-230, -240), tDivide + .5, parola(2, 'ostacolano') + .2, '#8b5cf6');
+  scheda('cloro', 'Cloro · Cl⁻', 'ATOMO CON CARICA NEGATIVA', () => posIone(false), vs(220, -240), tDivide + .8, parola(2, 'ostacolano') + .2, '#22a04b');
+  scheda('respinta', 'Non riesce a tornare', 'LO IONE LE OCCUPA IL POSTO', inB(SITI[sito(3, 1)].x, TOP + .1, .1), vs(-200, -330), parola(2, 'ostacolano') + .6, E(2) - .3, '#ef4444');
   // 3 salamoia
-  scheda('salamoia', 'Salamoia', 'ACQUA E SALE, LIQUIDA SOTTO ZERO', inB(.9, TOP - .1, .4), vs(170, 250), Math.max(parola(3, 'salamoia') - .2, S(3) + 1.1), E(3) - .3, '#2e90fa');
+  scheda('salamoia', 'Salamoia', 'ACQUA E SALE, LIQUIDA SOTTO ZERO', inB(.9, 1.3, .1), vs(170, -280), Math.max(parola(3, 'salamoia') - .2, S(3) + 1.1), E(3) - .3, '#2e90fa');
   // 4 calore
-  scheda('calore', 'Assorbe calore', 'DA CIÒ CHE LA CIRCONDA', inB(-larghB / 2 - .3, .9, 0), vs(-60, -300), Math.max(parola(4, 'calore') - .2, S(4) + 1.1), E(4) - .3, '#f97316');
+  scheda('calore', 'Assorbe calore', 'DA CIÒ CHE LA CIRCONDA', inB(-larghB / 2 - .1, 1.4, 0), vs(-60, -300), Math.max(parola(4, 'calore') - .2, S(4) + 1.1), E(4) - .3, '#f97316');
   scheda('fredda', 'Più fredda, ma liquida', 'LA TEMPERATURA SCENDE', () => termB.punto(termB.userData.u || .5), vs(-220, 210), Math.max(parola(4, 'raffredda') - .1, S(4) + 1.4), E(4) - .3, '#2e90fa');
   // 5 bicchieri
   const tB = [Math.max(parola(5, 'abbassa') - .1, S(5) + MV + .1), parola(5, '10') - .1, parola(5, '21') - .1];
@@ -817,21 +847,44 @@ SOTT.forEach(f => {
   const colFoglia = new THREE.Color(0x3f8f3a), colSecca = new THREE.Color(0x9a7b3a);
   const colCusc = new THREE.Color(0x3a2e2e), colIrritato = new THREE.Color(0xc2413a);
   const colFerro = new THREE.Color(0x6b7280), colRugg = new THREE.Color(COL.ruggine);
-  // bersagli degli ioni nel velo d'acqua (fissi) e i due ioni a cui puntano le schede
-  const BERS = IONI.map((io, i) => ({ x: (hash(i + .41) - .5) * (larghB - .6), z: (hash(i + .63) - .5) * (profB - .35), y: TOP + .3 + hash(i + .87) * .3, yb: .55 + hash(i + .29) * 1.0 }));
-  let iNa = -1, iCl = -1;
-  IONI.forEach((io, i) => {
-    const b = BERS[i];
-    if (io.na && b.x < 0 && (iNa < 0 || b.z > BERS[iNa].z)) iNa = i;
-    if (!io.na && b.x > 0 && (iCl < 0 || b.z > BERS[iCl].z)) iCl = i;
+  // ---- tempi e percorsi della stazione B (tutto da t)
+  const tScioglie = parola(2, 'scioglie'), tOst = parola(2, 'ostacolano');
+  const VIAGGIO = 1.0;
+  // scena 1: tre molecole dello strato alto si staccano e tornano (scambio in equilibrio)
+  const tStacc1 = parola(1, 'staccano');
+  const SCAMBI = [[sito(3, 0), tStacc1 - .9], [sito(3, 3), tStacc1 - .1], [sito(3, 5), tStacc1 + .7]];
+  // scena 2: due molecole lasciano due posti vuoti; gli ioni ci si mettono sopra e le respingono
+  const iP = sito(3, 1), iQ = sito(3, 4);
+  const PROVE = [[iP, tOst], [iQ, tOst + .8], [iP, tOst + 1.8], [iQ, tOst + 2.6]];
+  // scena 3: si staccano strato dopo strato (il più basso resta ghiaccio)
+  const tStr = { 3: parola(3, 'staccano'), 2: parola(3, 'scioglie') - .6, 1: parola(3, 'diventa') - .8 };
+  const durStr = { 3: 2.0, 2: 2.0, 1: 1.8 };
+  const tVia = SITI.map((s, i) => {
+    if (i === iP) return S(2) + .3;
+    if (i === iQ) return S(2) + .9;
+    if (s.strato === 0) return Infinity;
+    const fila = SITI.map((z, j) => j).filter(j => SITI[j].strato === s.strato && j !== iP && j !== iQ).sort((a, b) => hash(a + .31) - hash(b + .31));
+    return tStr[s.strato] + fila.indexOf(i) * durStr[s.strato] / fila.length;
   });
+  const topIce = t => TOP + .3 - STRATO * [3, 2, 1].reduce((a, r) => a + ease.morbida(prog(t, tStr[r] + .3, durStr[r] + .4)), 0);
+  // posizione di una molecola (o di uno ione) libera nel liquido sopra il ghiaccio
+  const liquida = (k, t) => {
+    const lo = topIce(t) + .26, hi = TOP + .95, vic = k === iP || k === iQ;   // le due molecole respinte restano sopra il loro posto
+    return v3((vic ? SITI[k].x + (hash(k + .15) - .5) * .3 : (hash(k + .15) - .5) * (larghB - .7)) + (rumore1(t * .5 + k * 1.3, 4) - .5) * (vic ? .15 : .45),
+              vic ? TOP + .98 : mix(lo, hi, hash(k + .75)) + (rumore1(t * .45 + k * .9, 5) - .5) * .16,
+              .02 + (rumore1(t * .4 + k * 2.1, 6) - .5) * .1);
+  };
+  // ioni: dove si fermano dopo che il cristallo si divide (uno sodio e uno cloro proprio sopra i due posti vuoti)
+  const iNa = IONI.findIndex(io => io.na), iCl = IONI.findIndex(io => !io.na);
+  const XS = [-1.75, -.25, .4, 1.65, -1.25, 1.2];
+  let kx = 0;
+  const BERS = IONI.map((io, i) => i === iNa ? v3(SITI[iP].x, TOP + .37, .05) : i === iCl ? v3(SITI[iQ].x, TOP + .42, .05)
+                                             : v3(XS[kx++], TOP + .62 + hash(i + .3) * .25, .05));
+  const CONTATTO = { [iP]: TOP + .37 + .11 + .15, [iQ]: TOP + .42 + .16 + .15 };
   const POSIONI = IONI.map(() => v3(0, 0, 0));
   function posIone(na) { return gB.localToWorld(POSIONI[na ? iNa : iCl].clone()); }
-
-  // tempi della stazione B
-  const tScioglie = parola(2, 'scioglie'), tMelt0 = S(3) + .6, passoMelt = Math.max(.6, (D(3) - 1.8) / 3.5);
-  const meltTot = t => ease.morbida(prog(t, tMelt0, passoMelt * 3.2));
-  const PERIODO = 2.4, tBlocco = tDivide + 1.0;
+  const PMOL = [], ATT = [];
+  const colStacca = new THREE.Color(0xf97316), colTorna = new THREE.Color(0x60a5fa), colRespinta = new THREE.Color(0xef4444);
 
   function anima(t) {
     const k = sceneA(t);
@@ -859,80 +912,98 @@ SOTT.forEach(f => {
       granA.fine();
     }
 
-    // ---------------------------------------------------- B: molecole, ioni, calore
+    // ---------------------------------------------------- B: molecole, ioni, calore (vista in sezione)
     const visB = t > S(1) - 2.2 && t < E(4) + 2.2;
-    gB.visible = visB; molO.m.visible = molH.m.visible = ioNa.m.visible = ioCl.m.visible = visB;
+    gB.visible = visB; molO.m.visible = molH.m.visible = ioNa.m.visible = ioCl.m.visible = legami.m.visible = visB;
     if (visB) {
-      const mt = meltTot(t);
-      const topIce = mix(TOP + .2, .45, mt);
-      bloccoB.scale.y = topIce - .03; bloccoB.position.y = .03 + (topIce - .03) / 2;
-      const topAcqua = TOP + .72;
-      veloB.scale.y = topAcqua - topIce; veloB.position.y = topIce + (topAcqua - topIce) / 2;
-      veloB.material.opacity = .12 + .1 * mt;
+      const ti = topIce(t);
+      bloccoB.scale.y = ti - .02; bloccoB.position.y = .02 + (ti - .02) / 2;
+      const ta = TOP + 1.08;
+      veloB.scale.y = ta - ti; veloB.position.y = ti + (ta - ti) / 2;
+      veloB.material.opacity = mix(.1, .2, 1 - (ti - .8) / 1.3);
+      const aloni = [];
       let n = 0;
-      const metti = (x, y, z, q, sc) => {
-        molO.metti(n, x, y, z, sc);
-        for (let h = 0; h < 2; h++) { tmpV.copy(hLoc[h]).applyQuaternion(q).multiplyScalar(1); molH.metti(n * 2 + h, x + tmpV.x * sc, y + tmpV.y * sc, z + tmpV.z * sc, sc); }
+      const metti = (p, q) => {
+        molO.metti(n, p.x, p.y, p.z);
+        for (let h = 0; h < 2; h++) { tmpV.copy(hLoc[h]).applyQuaternion(q); molH.metti(n * 2 + h, p.x + tmpV.x, p.y + tmpV.y, p.z + tmpV.z); }
         n++;
       };
+      const qLib = k => { tmpE.set(.35 * Math.sin(t * .7 + k), .45 * Math.sin(t * .5 + k * 1.7), t * .6 + hash(k) * 6); return new THREE.Quaternion().setFromEuler(tmpE); };
       SITI.forEach((s, i) => {
-        let x = s.x, y = s.y, z = s.z, q = qMol[i];
-        // scambio continuo in superficie: alcune molecole dello strato alto salgono e tornano
-        if (s.strato === NY - 1 && hash(i + .37) > .55) {
-          const ph = hash(i * 3.1);
-          const fase = u => Math.pow(Math.sin(Math.PI * frac(u / PERIODO + ph)), 2) * .5;
-          const dalPicco = frac(.5 - frac(tBlocco / PERIODO + ph)) * PERIODO;
-          const tp = tBlocco + dalPicco;
-          y += t < tp ? fase(t) : .5 + .04 * Math.sin(t * 2 + i);
+        const casa = v3(s.x, s.y, s.z), qCasa = new THREE.Quaternion().setFromEuler(new THREE.Euler(0, 0, s.rz));
+        let p = casa.clone(), q = qCasa, att = 1;
+        const sc = SCAMBI.find(e => e[0] === i);
+        if (sc) {                                   // scena 1: si stacca, resta un attimo nel velo, torna al suo posto
+          const t0 = sc[1], su = ease.morbida(prog(t, t0, .9)), giu = ease.morbida(prog(t, t0 + 1.6, .9));
+          const off = v3((hash(i + .5) - .5) * .5, .7, .05);
+          p.addScaledVector(off, su - giu); att = 1 - (su - giu);
+          q = qCasa.clone().slerp(qLib(i), su - giu);
+          if (t > t0 && t < t0 + .9) aloni.push([p, colStacca, Math.sin(Math.PI * prog(t, t0, .9))]);
+          if (t > t0 + 1.6 && t < t0 + 2.5) aloni.push([p, colTorna, Math.sin(Math.PI * prog(t, t0 + 1.6, .9))]);
         }
-        // fusione strato per strato (lo strato più basso resta ghiaccio)
-        if (s.strato > 0) {
-          const m = tMelt0 + (NY - 1 - s.strato) * passoMelt + hash(i + .7) * passoMelt * .8;
-          const u = ease.morbida(prog(t, m, .9));
-          if (u > 0) {
-            x += u * ((hash(i + .2) - .5) * .3 + (rumore1(t * .9 + i * 1.7, 1) - .5) * .25);
-            z += u * ((hash(i + .4) - .5) * .25 + (rumore1(t * .8 + i * 2.3, 2) - .5) * .2);
-            y += u * ((rumore1(t * .7 + i, 3) - .5) * .22);
-            tmpE.set(t * .9 * u + hash(i) * 6, t * .7 * u, 0); tmpQ.setFromEuler(tmpE); q = tmpQ.clone().multiply(qMol[i]);
+        const tv = tVia[i];
+        if (t > tv) {                               // si stacca e diventa liquida
+          const u = ease.morbida(prog(t, tv, VIAGGIO));
+          let lib = liquida(i, t), qL = qLib(i);
+          const prova = PROVE.filter(e => e[0] === i).find(e => t > e[1] && t < e[1] + 1.0);
+          if (prova) {                              // prova a tornare: scende, urta lo ione, rimbalza
+            const ta0 = prova[1], dentro = v3(s.x, CONTATTO[i], .02), da = liquida(i, ta0);
+            const w = t < ta0 + .45 ? ease.morbida(prog(t, ta0, .45)) : 1 - ease.morbida(prog(t, ta0 + .45, .55));
+            lib = (t < ta0 + .45 ? da : liquida(i, t)).clone().lerp(dentro, w);
+            aloni.push([lib, colRespinta, Math.sin(Math.PI * prog(t, ta0, 1.0))]);
           }
+          p = casa.clone().lerp(lib, u); q = qCasa.clone().slerp(qL, u); att = Math.min(att, 1 - u);
+          if (t < tv + VIAGGIO) aloni.push([p, colStacca, Math.sin(Math.PI * prog(t, tv, VIAGGIO))]);
         }
-        metti(x, y, z, q, 1);
+        PMOL[i] = p; ATT[i] = att;
+        metti(p, q);
       });
-      for (let j = 0; j < NLIQ; j++) {
-        const i = SITI.length + j;
-        const bx = (hash(i + .15) - .5) * (larghB - .35), bz = (hash(i + .45) - .5) * (profB - .3);
-        let by = TOP + .32 + hash(i + .75) * .3;
-        by = mix(by, mix(by, .7 + hash(i + .9) * 1.2, .6), mt);
-        const x = bx + (rumore1(t * .8 + i * 1.3, 4) - .5) * .35, y = by + (rumore1(t * .7 + i * .9, 5) - .5) * .18, z = bz + (rumore1(t * .75 + i * 2.1, 6) - .5) * .25;
-        tmpE.set(t * .8 + hash(i) * 6, t * .6 + hash(i + 1) * 6, 0); tmpQ.setFromEuler(tmpE);
-        metti(x, y, z, tmpQ.clone().multiply(qMol[i]), 1);
-      }
+      for (let j = 0; j < NLIQ; j++) { const k = SITI.length + j; metti(liquida(k, t), qLib(k)); }
       molO.fine(); molH.fine();
-      // ioni: il cristallo scende sul velo, si apre (vista esplosa) e gli ioni si spargono
-      const centro = v3(0, mix(TOP + 2.3, TOP + .62, ease.morbida(prog(t, S(2) - .3, Math.max(.8, tScioglie - S(2) + .3)))), 0);
-      const uEsp = ease.morbida(prog(t, tDivide, 1.6));
+      // legami del ghiaccio
+      LEGAMI.forEach(([a, b], i) => {
+        const s = Math.min(ATT[a], ATT[b]);
+        if (s < .02) { legami.nascondi(i); return; }
+        const A = PMOL[a], B = PMOL[b], dx = B.x - A.x, dy = B.y - A.y;
+        legami.metti(i, (A.x + B.x) / 2, (A.y + B.y) / 2, -.02, s, 0, 0, Math.atan2(dy, dx) - Math.PI / 2, Math.hypot(dx, dy) * s);
+      });
+      legami.fine();
+      // ioni: il cristallo scende nel velo, si divide, gli ioni si fermano; poi si mescolano al liquido
+      const centro = v3(0, mix(TOP + 1.7, TOP + .65, ease.morbida(prog(t, S(2) - .3, Math.max(.8, tScioglie - S(2) + .3)))), .05);
+      const uEsp = ease.morbida(prog(t, tDivide, 1.4)), mixL = ease.morbida(prog(t, tStr[3] + .6, 3.2));
       let a = 0, c = 0;
-      const rotC = t * .5;
+      const rotC = t * .5, vis = t > S(2) - .6;
       IONI.forEach((io, i) => {
         const cr = v3(io.x * Math.cos(rotC) - io.z * Math.sin(rotC), io.y, io.x * Math.sin(rotC) + io.z * Math.cos(rotC)).add(centro);
-        const b = BERS[i];
-        const bt = v3(b.x, mix(b.y, b.yb, mt * .85), b.z);
-        const j = uEsp * .12;
-        const p = cr.clone().lerp(bt, uEsp).add(v3((rumore1(t * .9 + i, 7) - .5) * j * 2, (rumore1(t * .8 + i, 8) - .5) * j, (rumore1(t + i, 9) - .5) * j * 2));
+        const b = BERS[i].clone().add(v3((rumore1(t * .6 + i, 7) - .5) * .05, (rumore1(t * .5 + i, 8) - .5) * .04, 0));
+        const p = cr.lerp(b, uEsp).lerp(liquida(40 + i, t), mixL);
         POSIONI[i].copy(p);
-        const vis = t > S(2) - .6;
+        SEGNI[i].visible = vis; SEGNI[i].position.set(p.x, p.y, p.z + .2);
         if (io.na) { vis ? ioNa.metti(a, p.x, p.y, p.z) : ioNa.nascondi(a); a++; }
         else { vis ? ioCl.metti(c, p.x, p.y, p.z) : ioCl.nascondi(c); c++; }
       });
       ioNa.fine(); ioCl.fine();
-      // frecce del calore (scena 4)
+      // croci rosse dove la molecola urta lo ione
+      CROCI.forEach(cr => { cr.visible = false; });
+      PROVE.forEach(([i, ta0], k) => {
+        const u = prog(t, ta0 + .35, .6);
+        if (u <= 0 || u >= 1) return;
+        const cr = CROCI[k % 2]; cr.visible = true;
+        cr.position.set(SITI[i].x + .26, CONTATTO[i] - .05, .35); cr.material.opacity = Math.sin(Math.PI * u);
+      });
+      // aloni
+      ALONI_B.forEach((sp, k) => {
+        const al = aloni[k];
+        sp.visible = !!al && al[2] > .02;
+        if (sp.visible) { sp.position.set(al[0].x, al[0].y + .05, al[0].z - .02); sp.material.color.copy(al[1]); sp.material.opacity = al[2]; }
+      });
+      // frecce del calore (scena 4): entrano da sinistra e dall'alto verso il liquido
       const fc = fin(t, S(4) + .9, E(4) - .1, .5, .4);
       FRECCE.forEach((f, i) => {
-        const ang = i / FRECCE.length * 6.283 + .3, ciclo = frac(t / 1.3 + i * .17);
-        const R = mix(2.3, 1.55, ease.outCubic(ciclo));
-        const dx = -Math.cos(ang), dz = -Math.sin(ang);
-        f.position.set(Math.cos(ang) * R, .75 + (i % 2) * .4, Math.sin(ang) * R * .55);
-        f.rotation.set(0, Math.atan2(-dz, dx), 0);
+        const ang = [.3, .5, .7, .85, 1.0][i] * Math.PI, ciclo = frac(t / 1.3 + i * .21);
+        const k = ease.outCubic(ciclo);
+        f.position.set(Math.cos(ang) * mix(3.0, 2.35, k), 1.4 + Math.sin(ang) * mix(1.75, 1.3, k), .1);
+        f.rotation.set(0, 0, ang + Math.PI);
         f.visible = fc > .01; f.userData.m.opacity = fc * Math.sin(Math.PI * ciclo);
       });
       // termometro: sotto zero, poi scende quando la salamoia assorbe calore
@@ -941,12 +1012,13 @@ SOTT.forEach(f => {
       termB.visible = t > S(3) - .5;
     }
     // barre «si staccano / si riattaccano»
-    const vb1 = fin(t, Math.max(parola(1, 'staccano') - .2, tSup + .2), E(1) - .3, .4, .3);
+    const vb1 = fin(t, Math.max(tStacc1 - .4, tSup + .2), E(1) - .3, .4, .3);
+    const vb2 = fin(t, tOst - .2, E(2) - .3, .4, .3);
     const vb3 = fin(t, S(3) + 1.1, E(3) - .3, .4, .3);
-    barre.style.opacity = Math.max(vb1, vb3);
-    const sbil = ease.morbida(prog(t, S(3) + 1.3, 1.2));
-    bVia.style.width = (t < S(2) ? 180 : mix(180, 270, sbil)) + 'px';
-    bTorna.style.width = (t < S(2) ? 180 : mix(180, 70, sbil)) + 'px';
+    barre.style.opacity = Math.max(vb1, vb2, vb3);
+    const sbil = ease.morbida(prog(t, S(3) + 1.3, 1.2)), blocco = ease.morbida(prog(t, tOst + .4, 1.0));
+    bVia.style.width = mix(180, 270, sbil) + 'px';
+    bTorna.style.width = mix(mix(180, 110, blocco), 60, sbil) + 'px';
 
     // ---------------------------------------------------- C: bicchieri
     const visC = t > S(5) - 2.2 && t < E(6) + 2.2;
@@ -1315,7 +1387,7 @@ SOTT.forEach(f => {
         centro: s.punto ? null : { x: W / 2, y: (L.zona.alto + L.zona.basso) / 2 - (ORIZ ? 200 : (s.id === 'domanda' ? 330 : 280)) } });
     }
     barre.style.left = (W - 520) / 2 + 'px';
-    barre.style.top = (L.zona.alto + 10) + 'px';
+    barre.style.top = (L.zona.basso - 112) + 'px';
     const testo = k === SC.length - 1 && t > E(k) - 2.2 ? CONFIG.fonte : '';
     if (fonte.textContent !== testo) fonte.textContent = testo;
     fonte.style.display = testo ? '' : 'none';
