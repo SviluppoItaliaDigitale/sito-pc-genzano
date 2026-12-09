@@ -69,3 +69,46 @@ Musica «scoperta», voce sempre in primo piano (−14 LUFS). Tutto in codice (t
 
 Da verificare prima del render: peso reale di un cucchiaio di sale grosso (lo peso con una fonte), e il PDF del
 Comune di Padova letto per intero (finora visto solo l'estratto).
+
+## Aggiornamento del 09/12/2026: consigli su quando e dove salare, e sulla guida (24 frasi, circa 4 minuti e 24 secondi)
+
+Richiesta di Alessandro: più consigli su come e quando spargere il sale, la priorità dei mezzi pubblici sulle strade
+principali e sugli edifici pubblici, il sale in ferramenta, e la normativa se esiste. Frasi nuove approvate («Ok, vai
+con le frasi nuove»): 9, 15, 16, 17, 18 (la vecchia 13), 19, 20, 21, 22, 23. Testo completo in `frasi.txt`.
+
+### Normativa trovata
+Nessuna legge nazionale obbliga a spargere il sale o a pulire il marciapiede davanti a casa: l'obbligo viene dai
+regolamenti e dalle ordinanze dei Comuni (per esempio Roma, ordinanza n. 170 del 4/12/2025, che richiama l'art. 23,
+comma 1, lettera c, del Regolamento di Polizia Urbana). L'ordine di priorità dei mezzi viene dai piani neve comunali.
+Per Genzano non è stato trovato online un atto specifico: per questo la voce dice «di solito» e «molti Comuni».
+
+### Scaletta delle scene nuove
+| # | Scena | Telecamera | Schede | Suoni |
+|---|---|---|---|---|
+| 9 | Marciapiede bagnato la sera, granelli sparsi, la luna sale e il termometro passa da +3 a −3 °C: il velo resta liquido (salamoia) | ferma, dall'alto | «La sera, prima del gelo», «Di notte sotto zero» | granelli, vento |
+| 15 | Plastico del paese: camion spargisale (schema, senza scritte) sulla strada principale, la brina si scioglie dietro di lui; sale davanti a scuola, ospedale (cartello H) e municipio quando la voce li nomina; la via laterale resta bianca | ferma, dall'alto | «Non arrivano dappertutto», «Prima le strade principali», «E davanti a scuole e ospedali» | motore, granelli |
+| 16 | Via laterale: si spala davanti al negozio e alla casa, poi un po' di sale | ferma | «Davanti a casa e al negozio: tocca a noi», «Molti Comuni lo chiedono» | pala |
+| 17 | Davanti alla ferramenta compaiono un sacco di sale e una confezione di sale grosso da cucina | avvicinamento | «Si compra in ferramenta», «Va bene anche il sale grosso» | due pop |
+| 19 | Secchio d'acqua versato sul ghiaccio: l'acqua si allarga e gela | ferma | «Niente acqua sul ghiaccio», «Gela di nuovo» | acqua, cristallo |
+| 20 | Strada su rilevato con ponte e tratto in ombra sotto una collina: il velo di ghiaccio si alza (vista esplosa) e mostra che è trasparente | vicino al tratto in ombra | «Il ghiaccio nero», «Sembra asfalto bagnato» | — |
+| 21 | Ghiaccio sul ponte; frecce d'aria fredda sopra e sotto l'impalcato | larga | «Ponti e viadotti», «Tratti all'ombra» | vento |
+| 22 | Due auto verso il ponte: quella davanti rallenta, la distanza fra le due cresce (barra gialla) | ferma | «Rallenta», «Più distanza» | — |
+| 23 | Pannello a messaggio variabile, auto ferme, catene che compaiono sulla ruota | vicino | «Informati prima di partire», «Dal 15 novembre al 15 aprile», «Gomme invernali o catene a bordo» | — |
+
+### Scheda di verità delle frasi nuove
+| Affermazione (voce e schede) | Fonte |
+|---|---|
+| Spargere prima del gelo, la sera, se il fondo è bagnato e di notte si va sotto zero | Comune di Treviglio, Piano neve 2024-2025 («prima che inizi la nevicata o la gelata») https://treviglio-api.municipiumapp.it/s3/7438/allegati/piano-neve-2024-2025.pdf ; FHWA-RD-95-202 (anti-icing, sopra) |
+| I mezzi del Comune non arrivano dappertutto; di solito prima le strade principali e gli accessi a scuole, ospedali, edifici pubblici | Piani neve di Bergamo https://www.comune.bergamo.it/sites/default/files/2023-11/ILLUSTRAZIONE%20PIANO%20NEVE%202023%202024.pdf , Barzanò https://barzano-api.municipiumapp.it/s3/551/allegati/piano-neve-2024.pdf , Milano (AMSA) https://www.confcommerciomilano.it/export/sites/unione/doc/news_comunicati/pdf/2021/PianoNeveAmsa_locandina1.pdf |
+| Davanti a casa e al negozio tocca a noi; molti Comuni lo chiedono con i regolamenti | Roma Capitale, ordinanza n. 170 del 4/12/2025 https://www.comune.roma.it/web-resources/cms/documents/OdS170_4dic2025neveghiaccio.pdf ; Bergamo, Decalogo consigli e obblighi neve https://www.comune.bergamo.it/sites/default/files/2021-12/Decalogo%20Consigli%20Obblighi%20Neve%20agg%202021.pdf |
+| Il sale si compra in ferramenta; va bene il sale grosso da cucina | Comune di Brescia, Piano neve 2024-25, Le buone prassi (sopra) |
+| Non buttare acqua sul ghiaccio o sulla neve salata: gela di nuovo | Comune di Firenze, «Neve e ghiaccio» https://www.comune.fi.it/system/files/2018-02/neve_ghiaccio.pdf |
+| Il ghiaccio più pericoloso è trasparente e sembra asfalto bagnato | Polizia di Stato, procedure pioggia che gela https://www.poliziadistato.it/statics/03/procedure-pioggia-ghiacciata---freezing-rain.pdf ; sito, «Neve e ghiaccio» del 02/12/2026 (ghiaccio nero) |
+| Si forma prima su ponti, viadotti e tratti in ombra: si raffreddano più in fretta (l'aria fredda li raffredda sopra e sotto) | University of Wisconsin-Madison, SSEC, The Weather Guys https://wxguys.ssec.wisc.edu/?p=124 ; sito, «Neve e ghiaccio» del 02/12/2026 |
+| Rallentare, tenere più distanza, niente frenate e sterzate brusche; sul ghiaccio lo spazio di frenata è molto più lungo | Polizia di Stato, pianificazione invernale 2023-2024 https://www.poliziadistato.it/statics/12/premessa-alla-pianificazione-invernale-stagione-2023_2024.pdf ; sito, «Neve e ghiaccio» del 02/12/2026 |
+| Informarsi su meteo e traffico prima di partire | Polizia di Stato (sopra) |
+| Dal 15 novembre al 15 aprile, dove c'è l'obbligo, gomme invernali o catene a bordo | Codice della strada, art. 6 https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art6 ; sito, articolo del 03/11/2026 su pneumatici invernali e catene |
+
+Schede di verità sui fotogrammi: le catene compaiono solo come «a bordo» (nessuna velocità né numero di frenata
+inventato); il cartello dell'ospedale è la H bianca su blu della segnaletica, non una croce; il camion non porta scritte
+né loghi; nessuna figura umana in scena.

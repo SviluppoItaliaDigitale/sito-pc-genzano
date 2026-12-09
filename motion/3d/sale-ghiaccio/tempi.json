@@ -34,32 +34,68 @@
   },
   {
    "inizio": 88.42,
+   "durata": 13.32
+  },
+  {
+   "inizio": 101.74,
    "durata": 9.42
   },
   {
-   "inizio": 97.84,
+   "inizio": 111.16,
    "durata": 10.51
   },
   {
-   "inizio": 108.35,
+   "inizio": 121.67,
    "durata": 16.86
   },
   {
-   "inizio": 125.21,
+   "inizio": 138.53,
    "durata": 6.43
   },
   {
-   "inizio": 131.64,
+   "inizio": 144.96,
    "durata": 10.66
   },
   {
-   "inizio": 142.3,
-   "durata": 18.04
+   "inizio": 155.62,
+   "durata": 13.14
   },
   {
-   "inizio": 160.34,
+   "inizio": 168.76,
+   "durata": 8.54
+  },
+  {
+   "inizio": 177.3,
+   "durata": 8.16
+  },
+  {
+   "inizio": 185.46,
+   "durata": 15.09
+  },
+  {
+   "inizio": 200.55,
+   "durata": 6.68
+  },
+  {
+   "inizio": 207.23,
+   "durata": 8.12
+  },
+  {
+   "inizio": 215.35,
+   "durata": 8.52
+  },
+  {
+   "inizio": 223.87,
+   "durata": 11.69
+  },
+  {
+   "inizio": 235.56,
+   "durata": 13.14
+  },
+  {
+   "inizio": 248.7,
    "durata": 15.38
   }
  ],
- "totale": 175.72
+ "totale": 264.08
 }

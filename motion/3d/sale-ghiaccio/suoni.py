@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """suoni.py: effetti sonori del video «Il sale su neve e ghiaccio», sintetizzati in codice (numpy), senza campioni di terzi.
-Scrive in suoni/: passaggio, pop, granelli, pala, scopa, cristallo, vento (ambiente). Deterministico (seme fisso).
+Scrive in suoni/: passaggio, pop, granelli, pala, scopa, cristallo, vento (ambiente), versa, motore. Deterministico (seme fisso).
 Scritto per Alessandro Cuollo il 09/12/2026."""
 import wave
 from pathlib import Path
@@ -66,4 +66,12 @@ salva("cristallo.wav", x)
 n = int(12 * SR); t = np.arange(n) / SR
 v = filtro_passabanda(rng.standard_normal(n), 300 + 180 * np.sin(2 * np.pi * t / 6) ** 2, .7) * (0.6 + 0.4 * np.sin(2 * np.pi * t / 4) ** 2)
 salva("vento.wav", v * inv(n, 1.5, 1.5))
+# acqua versata dal secchio: rumore medio con gorgoglii, 1,8 s
+n = int(1.8 * SR); t = np.arange(n) / SR
+g = filtro_passabanda(rng.standard_normal(n), 700 + 500 * np.abs(np.sin(2 * np.pi * t * 7.3)), 1.6)
+salva("versa.wav", g * inv(n, .08, .5))
+# camion spargisale che passa: rombo basso che cresce e cala, 4 s
+n = int(4 * SR); t = np.arange(n) / SR
+r = filtro_passabanda(rng.standard_normal(n), 110 + 25 * np.sin(2 * np.pi * t * .5), 3.0) + .3 * np.sin(2 * np.pi * 55 * t)
+salva("motore.wav", r * np.sin(np.pi * t / 4) ** 1.2)
 print("suoni scritti in", OUT)

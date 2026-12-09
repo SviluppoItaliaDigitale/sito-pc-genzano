@@ -38,30 +38,66 @@
   },
   {
    "file": "voce/line_10.wav",
-   "inizio": 98.29
+   "inizio": 102.19
   },
   {
    "file": "voce/line_11.wav",
-   "inizio": 108.8
+   "inizio": 111.61
   },
   {
    "file": "voce/line_12.wav",
-   "inizio": 125.66
+   "inizio": 122.12
   },
   {
    "file": "voce/line_13.wav",
-   "inizio": 132.09
+   "inizio": 138.98
   },
   {
    "file": "voce/line_14.wav",
-   "inizio": 142.75
+   "inizio": 145.41
   },
   {
    "file": "voce/line_15.wav",
-   "inizio": 160.79
+   "inizio": 156.07
+  },
+  {
+   "file": "voce/line_16.wav",
+   "inizio": 169.21
+  },
+  {
+   "file": "voce/line_17.wav",
+   "inizio": 177.75
+  },
+  {
+   "file": "voce/line_18.wav",
+   "inizio": 185.91
+  },
+  {
+   "file": "voce/line_19.wav",
+   "inizio": 201.0
+  },
+  {
+   "file": "voce/line_20.wav",
+   "inizio": 207.68
+  },
+  {
+   "file": "voce/line_21.wav",
+   "inizio": 215.8
+  },
+  {
+   "file": "voce/line_22.wav",
+   "inizio": 224.32
+  },
+  {
+   "file": "voce/line_23.wav",
+   "inizio": 236.01
+  },
+  {
+   "file": "voce/line_24.wav",
+   "inizio": 249.15
   }
  ],
- "durata": 175.72,
+ "durata": 264.08,
  "scene": [
   {
    "inizio": 0.0,
@@ -97,30 +133,66 @@
   },
   {
    "inizio": 88.42,
+   "durata": 13.32
+  },
+  {
+   "inizio": 101.74,
    "durata": 9.42
   },
   {
-   "inizio": 97.84,
+   "inizio": 111.16,
    "durata": 10.51
   },
   {
-   "inizio": 108.35,
+   "inizio": 121.67,
    "durata": 16.86
   },
   {
-   "inizio": 125.21,
+   "inizio": 138.53,
    "durata": 6.43
   },
   {
-   "inizio": 131.64,
+   "inizio": 144.96,
    "durata": 10.66
   },
   {
-   "inizio": 142.3,
-   "durata": 18.04
+   "inizio": 155.62,
+   "durata": 13.14
   },
   {
-   "inizio": 160.34,
+   "inizio": 168.76,
+   "durata": 8.54
+  },
+  {
+   "inizio": 177.3,
+   "durata": 8.16
+  },
+  {
+   "inizio": 185.46,
+   "durata": 15.09
+  },
+  {
+   "inizio": 200.55,
+   "durata": 6.68
+  },
+  {
+   "inizio": 207.23,
+   "durata": 8.12
+  },
+  {
+   "inizio": 215.35,
+   "durata": 8.52
+  },
+  {
+   "inizio": 223.87,
+   "durata": 11.69
+  },
+  {
+   "inizio": 235.56,
+   "durata": 13.14
+  },
+  {
+   "inizio": 248.7,
    "durata": 15.38
   }
  ],
@@ -128,15 +200,23 @@
   {
    "file": "/root/.cache/suoni/Ice_Flow.mp3",
    "inizio": 0,
-   "fine": 132.04,
+   "fine": 122.07,
    "da": 0,
    "entrata": 1.5,
    "uscita": 2.5
   },
   {
    "file": "/root/.cache/suoni/Ice_Flow.mp3",
-   "inizio": 130.44,
-   "fine": 175.72,
+   "inizio": 120.47,
+   "fine": 207.63,
+   "da": 20,
+   "entrata": 2.5,
+   "uscita": 2.5
+  },
+  {
+   "file": "/root/.cache/suoni/Ice_Flow.mp3",
+   "inizio": 206.03,
+   "fine": 264.08,
    "da": 30,
    "entrata": 2.5,
    "uscita": 3.5
@@ -188,84 +268,184 @@
    "volume": -3
   },
   {
+   "file": "suoni/vento.wav",
+   "inizio": 89.42,
+   "fine": 101.74,
+   "tipo": "ambiente",
+   "entrata": 1.5,
+   "uscita": 1.5
+  },
+  {
+   "file": "suoni/granelli.wav",
+   "evento": 93.71,
+   "tipo": "colpo",
+   "volume": -2
+  },
+  {
+   "file": "suoni/passaggio.wav",
+   "evento": 101.74,
+   "tipo": "colpo",
+   "volume": -3
+  },
+  {
    "file": "suoni/pala.wav",
-   "evento": 92.97,
+   "evento": 106.29,
    "tipo": "colpo",
    "volume": 0
   },
   {
    "file": "suoni/granelli.wav",
-   "evento": 94.45,
+   "evento": 107.77,
    "tipo": "colpo",
    "volume": -3
   },
   {
    "file": "suoni/vento.wav",
-   "inizio": 97.84,
-   "fine": 108.35,
+   "inizio": 111.16,
+   "fine": 121.67,
    "tipo": "ambiente",
    "entrata": 1,
    "uscita": 1.5
   },
   {
    "file": "suoni/passaggio.wav",
-   "evento": 108.35,
+   "evento": 121.67,
    "tipo": "colpo",
    "volume": -3
   },
   {
    "file": "suoni/pop.wav",
-   "evento": 111.77,
+   "evento": 125.09,
    "tipo": "colpo",
    "volume": -6
   },
   {
    "file": "suoni/pop.wav",
-   "evento": 113.37,
+   "evento": 126.69,
    "tipo": "colpo",
    "volume": -6
   },
   {
    "file": "suoni/pop.wav",
-   "evento": 115.19,
+   "evento": 128.5,
    "tipo": "colpo",
    "volume": -6
   },
   {
    "file": "suoni/pop.wav",
-   "evento": 118.32,
-   "tipo": "colpo",
-   "volume": -6
-  },
-  {
-   "file": "suoni/passaggio.wav",
    "evento": 131.64,
    "tipo": "colpo",
+   "volume": -6
+  },
+  {
+   "file": "suoni/passaggio.wav",
+   "evento": 144.96,
+   "tipo": "colpo",
    "volume": -3
   },
   {
    "file": "suoni/passaggio.wav",
-   "evento": 142.3,
+   "evento": 155.62,
+   "tipo": "colpo",
+   "volume": -3
+  },
+  {
+   "file": "suoni/motore.wav",
+   "evento": 156.62,
+   "tipo": "colpo",
+   "volume": -8
+  },
+  {
+   "file": "suoni/granelli.wav",
+   "evento": 162.79,
+   "tipo": "colpo",
+   "volume": -6
+  },
+  {
+   "file": "suoni/granelli.wav",
+   "evento": 163.59,
+   "tipo": "colpo",
+   "volume": -6
+  },
+  {
+   "file": "suoni/granelli.wav",
+   "evento": 164.75,
+   "tipo": "colpo",
+   "volume": -6
+  },
+  {
+   "file": "suoni/pala.wav",
+   "evento": 170.83,
+   "tipo": "colpo",
+   "volume": -3
+  },
+  {
+   "file": "suoni/pop.wav",
+   "evento": 178.9,
+   "tipo": "colpo",
+   "volume": -6
+  },
+  {
+   "file": "suoni/pop.wav",
+   "evento": 181.14,
+   "tipo": "colpo",
+   "volume": -6
+  },
+  {
+   "file": "suoni/passaggio.wav",
+   "evento": 185.46,
    "tipo": "colpo",
    "volume": -3
   },
   {
    "file": "suoni/pala.wav",
-   "evento": 144.23,
+   "evento": 186.96,
    "tipo": "colpo",
    "volume": 0
   },
   {
    "file": "suoni/granelli.wav",
-   "evento": 147.99,
+   "evento": 188.77,
    "tipo": "colpo",
    "volume": 0
   },
   {
    "file": "suoni/scopa.wav",
-   "evento": 155.75,
+   "evento": 195.91,
    "tipo": "colpo",
    "volume": 0
+  },
+  {
+   "file": "suoni/passaggio.wav",
+   "evento": 200.55,
+   "tipo": "colpo",
+   "volume": -3
+  },
+  {
+   "file": "suoni/versa.wav",
+   "evento": 202.55,
+   "tipo": "colpo",
+   "volume": -2
+  },
+  {
+   "file": "suoni/cristallo.wav",
+   "evento": 202.92,
+   "tipo": "colpo",
+   "volume": -6
+  },
+  {
+   "file": "suoni/passaggio.wav",
+   "evento": 207.23,
+   "tipo": "colpo",
+   "volume": -3
+  },
+  {
+   "file": "suoni/vento.wav",
+   "inizio": 215.35,
+   "fine": 223.87,
+   "tipo": "ambiente",
+   "entrata": 1,
+   "uscita": 1.5
   }
  ]
 }

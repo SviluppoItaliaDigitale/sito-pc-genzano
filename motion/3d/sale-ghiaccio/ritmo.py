@@ -2,7 +2,7 @@
 # ritmo.py: aggiunge a ogni scena qualche decimo per le animazioni (vista esplosa, spostamenti, spegnimenti)
 # e riscrive tempi.json, colonna.json (voce) e sottotitoli.json spostati di conseguenza. Idempotente: parte da voce.json.
 import json
-EXTRA = [1.4, 1.4, 2.0, 2.0, 1.0, 2.0, 1.6, 2.4, 2.4, 2.0, 2.6, 1.6, 2.2, 2.6, 3.2]
+EXTRA = [1.4, 1.4, 2.0, 2.0, 1.0, 2.0, 1.6, 2.4, 2.4, 2.4, 2.0, 2.6, 1.6, 2.2, 2.6, 1.8, 2.0, 2.6, 2.4, 2.2, 2.2, 2.4, 2.0, 3.2]
 PRIMA, DOPO = 0.45, 0.75
 voce = json.load(open('voce/voce.json'))
 sott = json.load(open('sottotitoli.json'))
