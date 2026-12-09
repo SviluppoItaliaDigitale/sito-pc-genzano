@@ -1,0 +1,47 @@
+---
+title: "Volontariato: i progetti dell'art. 37 per il 2026 si presenteranno dopo il 31 dicembre"
+date: 2026-12-09T00:04:00+01:00
+description: "Il Dipartimento della Protezione Civile ha annunciato che la scadenza abituale del 31 dicembre slitta: prima uscirà il decreto con i criteri triennali 2026-2028 e la modulistica."
+badge: "Informazione"
+canale: "italia"
+priorita: "normale"
+autore: "Gruppo Comunale Volontari PC Genzano"
+image: "/images/2026-12-09-dpc-volontariato-progetti-art-37-annualita-2026.webp"
+image_alt: "Cover dell'articolo: Volontariato, i progetti dell'art. 37 per il 2026 si presenteranno dopo il 31 dicembre"
+scadenza: ""
+area: "Italia"
+social_citazione: "Le organizzazioni di volontariato iscritte nell'Elenco nazionale devono attendere il decreto: la scadenza del 31 dicembre per i progetti dell'art. 37 sarà posticipata."
+social_punti:
+  - "Il 9 dicembre 2026 il Dipartimento ha comunicato che l'iter dei criteri triennali 2026-2028 sta terminando"
+  - "Le domande si presentano solo dopo la pubblicazione del decreto con criteri e modulistica"
+  - "La scadenza abituale del 31 dicembre sarà posticipata, senza una data ancora indicata"
+  - "Riguarda le organizzazioni iscritte nell'Elenco nazionale, nelle quote nazionale, regionale e locale"
+draft: false
+---
+
+Il **Dipartimento della Protezione Civile** ha pubblicato il 9 dicembre 2026 un avviso sui **progetti previsti dall'articolo 37 del Codice della protezione civile** (decreto legislativo 1/2018) per l'annualità 2026. La presentazione delle domande non può ancora partire, e il termine abituale del **31 dicembre** sarà spostato più avanti.
+
+## Che cosa dice l'avviso
+
+I progetti dell'articolo 37 servono a tre scopi: potenziare la **capacità operativa** delle organizzazioni di volontariato, migliorare la loro **preparazione tecnica** e sviluppare la **resilienza delle comunità**.
+
+Il Dipartimento comunica tre cose.
+
+- **I criteri triennali 2026-2028 non sono ancora in vigore.** L'iter di approvazione sta terminando.
+- **Le domande si presentano solo dopo il decreto.** Il decreto con i criteri e la modulistica sarà pubblicato sul sito del Dipartimento. Prima di quel momento non si può presentare nulla.
+- **Il termine slitta.** La scadenza solitamente fissata al 31 dicembre sarà posticipata, perché tutte le organizzazioni interessate abbiano il tempo di preparare la domanda. L'avviso non indica una nuova data.
+
+L'avviso invita le **organizzazioni di volontariato iscritte nell'Elenco nazionale** ad aspettare le istruzioni per le quote **nazionale, regionale e locale**. Importi e riparto non sono ancora noti: l'avviso non li riporta.
+
+## Che cosa significa per chi vive a Genzano
+
+Per i cittadini non cambia nulla: l'avviso riguarda il finanziamento delle organizzazioni, non i servizi di protezione civile. Per le organizzazioni di volontariato la regola pratica è una sola: controllare il sito del Dipartimento dopo la pubblicazione del decreto e preparare i documenti solo sulle indicazioni definitive.
+
+Chi vuole capire come è organizzato il volontariato di protezione civile può leggere la pagina [Diventa volontario](/diventa-volontario/) e il commento al [Capo V del Codice, dedicato al volontariato](/normativa/testo-unico-protezione-civile/capo-5-volontariato/). Un altro contributo recente per le organizzazioni, di fonte regionale, è raccontato nell'articolo sui [350 mila euro per i dispositivi di protezione dei volontari antincendio boschivo](/comunicazioni/2026-12-01-regione-lazio-350mila-euro-dpi-antincendio-boschivo-volontari/). Le norme di protezione civile sono raccolte nella pagina [Normativa](/normativa/).
+
+L'articolo sarà aggiornato quando il Dipartimento pubblicherà il decreto.
+
+## Per approfondire
+
+- [Dipartimento della Protezione Civile — Volontariato: modalità di presentazione dei progetti previsti dall'art. 37 per l'annualità 2026](https://www.protezionecivile.gov.it/it/notizia/volontariato-modalita-di-presentazione-dei-progetti-previsti-dallart-37-del-codice-della-protezione-civile-lannualita-2026/), notizia del 9 dicembre 2026.
+- [Codice della protezione civile — D.Lgs. 1/2018](https://www.protezionecivile.gov.it/it/normativa/decreto-legislativo-n-1-del-2-gennaio-2018--codice-della-protezione-civile/).
