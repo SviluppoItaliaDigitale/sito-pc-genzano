@@ -78,7 +78,7 @@ Il ghiaccio arriva prima sui **ponti** e nei posti all'**ombra**.
 - Stai **più lontano** dall'auto davanti.
 - Non frenare forte. Non girare il volante di colpo.
 
-Dal **15 novembre al 15 aprile**, in molte strade servono **gomme da neve** o **catene** in auto.
+Dal **15 novembre al 15 aprile**, in molte strade l'auto deve avere le **gomme da neve** montate. Oppure deve avere le **catene** a bordo.
 
 Con il gelo **esci solo se serve**.
 
