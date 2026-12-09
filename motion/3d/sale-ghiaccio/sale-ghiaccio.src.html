@@ -1014,9 +1014,9 @@ SOTT.forEach(f => {
     }
     // barre «si staccano / si riattaccano»
     const vb1 = fin(t, Math.max(tStacc1 - .4, tSup + .2), E(1) - .3, .4, .3);
-    const vb2 = fin(t, tOst - .2, E(2) - .3, .4, .3);
-    const vb3 = fin(t, S(3) + 1.1, E(3) - .3, .4, .3);
-    barre.style.opacity = Math.max(vb1, vb2, vb3);
+    // dall'arrivo degli ioni la legenda resta fissa fino a fine scena 3, anche durante il cambio d'inquadratura
+    const vb2 = fin(t, tOst - .2, E(3) - .3, .4, .3);
+    barre.style.opacity = Math.max(vb1, vb2);
     const sbil = ease.morbida(prog(t, S(3) + 1.3, 1.2)), blocco = ease.morbida(prog(t, tOst + .4, 1.0));
     bVia.style.width = mix(180, 270, sbil) + 'px';
     bTorna.style.width = mix(mix(180, 110, blocco), 60, sbil) + 'px';
