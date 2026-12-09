@@ -874,23 +874,23 @@
   "schermo": "Il sale lavora meglio prima che il ghiaccio si formi: un velo di salamoia impedisce al ghiaccio di attaccarsi all'asfalto.",
   "file": "line_8.wav",
   "ripresa": "line_8.wav",
-  "durata": 6.16,
-  "somiglianza": 0.85,
-  "sentito": "Il sale lavora meglio prima che il ghiaccio si formi. Un velo di salamoia impedisce Un velo di salamoia impedisci il ghiaccio di attaccarsi al ghiaccio all'asfaltò",
+  "durata": 6.28,
+  "somiglianza": 0.74,
+  "sentito": "Il sale lavora meglio, prima che il ghiaccio si formi. Un velo di salamoia impedisce Il sale lavora meglio prima che il ghiaccio si formi. Un velo di salamoia impediscia il ghiaccio di attaccarsi all'asfaltor.",
   "parole": [
    {
     "w": "Il",
     "t0": 0.0,
-    "t1": 0.18
+    "t1": 0.16
    },
    {
     "w": "sale",
-    "t0": 0.18,
-    "t1": 0.38
+    "t0": 0.16,
+    "t1": 0.4
    },
    {
     "w": "lavora",
-    "t0": 0.38,
+    "t0": 0.4,
     "t1": 0.76
    },
    {
@@ -901,82 +901,82 @@
    {
     "w": "prima",
     "t0": 1.08,
-    "t1": 1.32
+    "t1": 1.3
    },
    {
     "w": "che",
-    "t0": 1.32,
-    "t1": 1.54
+    "t0": 1.3,
+    "t1": 1.5
    },
    {
     "w": "il",
-    "t0": 1.54,
-    "t1": 1.68
+    "t0": 1.5,
+    "t1": 1.6
    },
    {
     "w": "ghiaccio",
-    "t0": 1.68,
-    "t1": 1.94
+    "t0": 1.6,
+    "t1": 1.92
    },
    {
     "w": "si",
-    "t0": 1.94,
+    "t0": 1.92,
     "t1": 2.02
    },
    {
     "w": "formi:",
     "t0": 2.02,
-    "t1": 2.4
+    "t1": 2.42
    },
    {
     "w": "un",
-    "t0": 2.607,
-    "t1": 2.754
+    "t0": 2.632,
+    "t1": 2.782
    },
    {
     "w": "velo",
-    "t0": 2.754,
-    "t1": 2.999
+    "t0": 2.782,
+    "t1": 3.031
    },
    {
     "w": "di",
-    "t0": 2.999,
-    "t1": 3.146
+    "t0": 3.031,
+    "t1": 3.18
    },
    {
     "w": "salamoia",
-    "t0": 3.146,
-    "t1": 3.587
+    "t0": 3.18,
+    "t1": 3.629
    },
    {
     "w": "impedisce",
-    "t0": 3.587,
-    "t1": 4.077
+    "t0": 3.629,
+    "t1": 4.128
    },
    {
     "w": "al",
-    "t0": 4.077,
-    "t1": 4.224
+    "t0": 4.128,
+    "t1": 4.277
    },
    {
     "w": "ghiaccio",
-    "t0": 4.224,
-    "t1": 4.664
+    "t0": 4.277,
+    "t1": 4.726
    },
    {
     "w": "di",
-    "t0": 4.664,
-    "t1": 4.811
+    "t0": 4.726,
+    "t1": 4.875
    },
    {
     "w": "attaccarsi",
-    "t0": 4.811,
-    "t1": 5.35
+    "t0": 4.875,
+    "t1": 5.424
    },
    {
     "w": "all'asfalto.",
-    "t0": 5.35,
-    "t1": 5.987
+    "t0": 5.424,
+    "t1": 6.072
    }
   ]
  },
@@ -2193,9 +2193,9 @@
   "schermo": "Sulla strada il ghiaccio più pericoloso non si vede: sembra asfalto bagnato.",
   "file": "line_20.wav",
   "ripresa": "line_20.wav",
-  "durata": 5.64,
-  "somiglianza": 1.0,
-  "sentito": "Sulla strada, il ghiaccio più pericoloso non si vede, sembra asfalto bagnato.",
+  "durata": 5.1,
+  "somiglianza": 0.99,
+  "sentito": "sulla strada e il ghiaccio più pericoloso non si vede. Sembra asfalto bagnato.",
   "parole": [
    {
     "w": "Sulla",
@@ -2209,53 +2209,53 @@
    },
    {
     "w": "il",
-    "t0": 1.18,
-    "t1": 1.36
+    "t0": 0.76,
+    "t1": 0.86
    },
    {
     "w": "ghiaccio",
-    "t0": 1.36,
-    "t1": 1.74
+    "t0": 0.86,
+    "t1": 1.28
    },
    {
     "w": "più",
-    "t0": 1.74,
-    "t1": 1.88
+    "t0": 1.28,
+    "t1": 1.46
    },
    {
     "w": "pericoloso",
-    "t0": 1.88,
-    "t1": 2.72
+    "t0": 1.46,
+    "t1": 2.04
    },
    {
     "w": "non",
-    "t0": 2.72,
-    "t1": 2.96
+    "t0": 2.04,
+    "t1": 2.2
    },
    {
     "w": "si",
-    "t0": 2.96,
-    "t1": 3.16
+    "t0": 2.2,
+    "t1": 2.4
    },
    {
     "w": "vede:",
-    "t0": 3.16,
-    "t1": 3.46
+    "t0": 2.4,
+    "t1": 2.72
    },
    {
     "w": "sembra",
-    "t0": 3.86,
-    "t1": 4.42
+    "t0": 3.24,
+    "t1": 3.98
    },
    {
     "w": "asfalto",
-    "t0": 4.42,
-    "t1": 4.92
+    "t0": 3.98,
+    "t1": 4.44
    },
    {
     "w": "bagnato.",
-    "t0": 4.92,
-    "t1": 5.44
+    "t0": 4.44,
+    "t1": 4.96
    }
   ]
  },
