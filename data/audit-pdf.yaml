@@ -1,10 +1,10 @@
-ultimo_audit: '2026-12-08'
-totale: 155
+ultimo_audit: '2026-12-09'
+totale: 156
 riepilogo:
   ACCESSIBILE: 96
   PARZIALE: 2
   NON_ACCESSIBILE: 0
-  TERZO: 57
+  TERZO: 58
   ERRORE: 0
 documenti:
 - path: /allegati/2026/2026-05-08-dpc-art-39-rimborsi-volontari-lavoratori-autonomi.pdf
@@ -501,6 +501,20 @@ documenti:
   pages: 13
   errors: []
   text_chars_sample: 6588
+  origine: TERZO
+  origine_descrizione: Regione Lazio (BURL, DGR, determine, regolamenti regionali)
+  verdict: TERZO
+- path: /allegati/2026/regione-lazio-dgr-1259-2026-protocollo-stn-burl-98.pdf
+  file: regione-lazio-dgr-1259-2026-protocollo-stn-burl-98.pdf
+  size_kb: 454.4
+  sha256: c15ac9b761516622dc857486059ce41f12b237a537faf50fb14cc7b3bd02e261
+  searchable: true
+  tagged: false
+  language: null
+  title: null
+  pages: 18
+  errors: []
+  text_chars_sample: 6885
   origine: TERZO
   origine_descrizione: Regione Lazio (BURL, DGR, determine, regolamenti regionali)
   verdict: TERZO
