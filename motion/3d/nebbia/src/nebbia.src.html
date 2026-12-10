@@ -52,13 +52,14 @@ const CONFIG = {
   ente: 'pc-genzano',
   formato: 'verticale',
   capitoli: ['LA NEBBIA', 'COME NASCE', 'PERCHÉ NON SI VEDE', 'LE LUCI', 'LA GUIDA', 'IL SOLE'],
-  capitoloDi: [0, 1, 1, 1, 1, 1, 2, 2, 3, 3, 3, 4, 4, 4, 4, 4, 5],
+  capitoloDi: [0, 1, 1, 1, 1, 1, 2, 2, 3, 3, 3, 4, 4, 4, 4, 4, 4, 4, 4, 5],
   hud: ['ALBA AI CASTELLI', 'LA SERA PRIMA', 'ARIA FREDDA', 'PUNTO DI RUGIADA', 'LE GOCCIOLINE',
         'QUANTO SI VEDE', 'LUCE NELLE GOCCE', 'GLI ABBAGLIANTI', 'FARI BASSI', 'LUCE ANTINEBBIA',
-        'LA VELOCITÀ', "L'ASFALTO BAGNATO", 'LA DISTANZA', 'I SORPASSI', 'SE DEVI FERMARTI', 'IL SOLE', 'PRIMA DI PARTIRE'],
+        'LA VELOCITÀ', "L'ASFALTO BAGNATO", 'LA DISTANZA', 'I PALETTI', 'I RILIEVI', 'IL LIMITE', 'I SORPASSI', 'SE DEVI FERMARTI', 'IL SOLE', 'PRIMA DI PARTIRE'],
   nota: 'SCHEMA · RILIEVO ×2 · NON IN SCALA',
   fonteFinale: 'Fonti: WMO, International Cloud Atlas · Met Office · Dipartimento della Protezione Civile\n' +
-               'Codice della Strada, artt. 141, 153 e 162 · Polizia di Stato\n' +
+               'Codice della Strada, artt. 141, 153, 162 e 176 · Regolamento, artt. 141 e 173\n' +
+               'Direttiva Ministero dei lavori pubblici 335/1993 · Polizia di Stato\n' +
                'Rilievo: Mapzen Terrain Tiles (AWS Open Data) da EU-DEM (Copernicus),\nETOPO1 (NOAA), SRTM e GMTED (USGS) · strade e ferrovia © OpenStreetMap\n' +
                'protezionecivilegenzano.it',
   fonteRilievo: 'Rilievo: Mapzen Terrain Tiles (AWS Open Data) da EU-DEM (Copernicus),\nETOPO1 (NOAA), SRTM e GMTED (USGS) · strade e ferrovia © OpenStreetMap',
@@ -66,7 +67,8 @@ const CONFIG = {
            'goccioline', 'gocciolina', 'centesimo', '0,01', 'capello', 'milioni', 'nuvola', 'chilometro', '1', '50',
            'cinquanta', 'luce', 'indietro', 'abbaglianti', 'anabbaglianti', 'fendinebbia', 'antinebbia', 'vietato',
            'fermare', 'presa', 'frenata', 'distanza', 'luci', 'sorpassi', 'frecce', 'giubbotto', 'sole', 'vapore',
-           'treno', '112', 'adesso'],
+           'treno', '112', 'adesso', 'paletti', 'successivo', 'rilievi', 'vibra', 'corsia', 'sonno', '100',
+           'limite', 'pannelli', 'emergenza', 'obbligatorio', '1518'],
   modo: 'parole',
   rilievo: { esagerazione: 2, laghi: [
     { nome: 'Lago Albano', lat: 41.750, lon: 12.665, profondita: 167 },
@@ -77,7 +79,7 @@ function dato(nome) {
   return !s || s.startsWith('/*DATO:') ? null : JSON.parse(s);
 }
 const RILIEVO = dato('rilievo'), TRACCIATI = dato('tracciati');
-const TEMPI = dato('tempi') || { scene: [12, 10, 11, 12, 12, 12, 10, 11, 12, 15, 11, 8, 8, 9, 11, 10, 12].reduce((a, d) => { const s = a.length ? a[a.length - 1].inizio + a[a.length - 1].durata : 0; a.push({ inizio: s, durata: d }); return a; }, []), totale: 186 };
+const TEMPI = dato('tempi') || { scene: [12, 10, 11, 12, 12, 12, 10, 11, 12, 15, 11, 8, 8, 12, 13, 12, 9, 13, 10, 14].reduce((a, d) => { const s = a.length ? a[a.length - 1].inizio + a[a.length - 1].durata : 0; a.push({ inizio: s, durata: d }); return a; }, []), totale: 186 };
 const SOTT = dato('sottotitoli') || [];
 // le frasi lunghe si mostrano a pezzi (frasi intere, al massimo ~130 caratteri), così il sottotitolo resta su tre righe
 const FRASI = [];
@@ -357,7 +359,7 @@ SOTT.forEach(f => {
     const b = new THREE.Mesh(new THREE.PlaneGeometry(RL, 9), tinta(0x3d5233, { roughness: 1 })); b.rotation.x = -Math.PI / 2; b.position.set(90, -.02, s * 8.2); gR.add(b);
     const l = new THREE.Mesh(new THREE.PlaneGeometry(RL, .15), tinta(0xe5e7eb, { roughness: .6 })); l.rotation.x = -Math.PI / 2; l.position.set(90, .012, s * 3.45); gR.add(l);
   });
-  // piazzola di sosta a destra (scena 15)
+  // piazzola di sosta a destra (scena 17)
   const piazzola = new THREE.Mesh(new THREE.PlaneGeometry(40, 3.2), tinta(0xffffff, { map: texAsf, roughness: .6 }));
   piazzola.rotation.x = -Math.PI / 2; piazzola.position.set(60, .004, 5.2); gR.add(piazzola);
   const matLinea = tinta(0xe5e7eb, { roughness: .6, emissive: 0x000000 });
@@ -395,7 +397,7 @@ SOTT.forEach(f => {
   const lineaCampo = cubo(.35, .06, 3.5, base(0xfacc15, { fog: false })); gR.add(lineaCampo);
   const barraArr = cubo(1, .1, .5, base(0xef4444, { fog: false })); gR.add(barraArr);
   const barraDist = cubo(1, .08, .25, base(0xfacc15, { fog: false })); gR.add(barraDist);
-  // giubbotto ad alta visibilità (scena 15)
+  // giubbotto ad alta visibilità (scena 17)
   const giubbotto = new THREE.Group(); gR.add(giubbotto);
   (() => {
     const mg = tinta(0xeaff2a, { emissive: 0xb8d400, emissiveIntensity: .9, roughness: .6 });   // giallo fluorescente
@@ -403,6 +405,67 @@ SOTT.forEach(f => {
     [-1, 1].forEach(s => { const sp = cubo(.16, .2, .1, mg); sp.position.set(s * .23, .45, 0); giubbotto.add(sp); });
     [-.12, .16].forEach(y => { const f = cubo(.64, .06, .11, tinta(0xe5e7eb, { metalness: .8, roughness: .2, emissive: 0x9ca3af, emissiveIntensity: .5 })); f.position.y = y; giubbotto.add(f); });
     const scollo = cubo(.2, .28, .12, tinta(0x1f2937)); scollo.position.set(0, .26, 0); giubbotto.add(scollo);
+  })();
+  // scena 13: il paletto che c'è ma nella nebbia non si vede
+  const fantasmaPal = new THREE.LineSegments(new THREE.EdgesGeometry(new THREE.BoxGeometry(.9, 2.2, .9)),
+    new THREE.LineBasicMaterial({ color: 0xfacc15, transparent: true, opacity: 0, fog: false }));
+  fantasmaPal.position.y = 1.1; gR.add(fantasmaPal);
+
+  /* ================================================================ AUTOSTRADA NELLA NEBBIA (x 2700, metri; scene 14 e 15) */
+  const XA = 2700;
+  const gA = new THREE.Group(); gA.position.x = XA; scena.add(gA);
+  // carreggiata: tre corsie da 3,75 m (centri a -3,75, 0, +3,75), corsia di emergenza a destra fino a z 8,7
+  const asfA = new THREE.Mesh(new THREE.PlaneGeometry(RL, 15.4), tinta(0xffffff, { map: texAsf, roughness: .55, metalness: .1 }));
+  asfA.rotation.x = -Math.PI / 2; asfA.position.set(90, 0, 1.0); gA.add(asfA);
+  [[-1, -12.3], [1, 13.6]].forEach(([s, z]) => { const b = new THREE.Mesh(new THREE.PlaneGeometry(RL, 9), tinta(0x3d5233, { roughness: 1 })); b.rotation.x = -Math.PI / 2; b.position.set(90, -.02, z); gA.add(b); });
+  [[-5.75, .15], [5.75, .25]].forEach(([z, w]) => { const l = new THREE.Mesh(new THREE.PlaneGeometry(RL, w), tinta(0xe5e7eb, { roughness: .6 })); l.rotation.x = -Math.PI / 2; l.position.set(90, .012, z); gA.add(l); });
+  const trattiniA = istanze(new THREE.BoxGeometry(4.5, .02, .15), matLinea, 80, gA);
+  // la striscia di margine destra con i rilievi (bande sonore): barrette trasversali ogni 0,5 m (rilievo ingrandito, schema)
+  const NRIB = 260;
+  const rilievi = istanze(new THREE.BoxGeometry(.12, .045, .3), tinta(0xf8fafc, { roughness: .45 }), NRIB, gA);
+  // guardrail ai due lati
+  const matGuard = tinta(0xb8bec6, { metalness: .6, roughness: .35 });
+  [-6.9, 9.3].forEach(z => { const r = cubo(RL, .32, .06, matGuard); r.position.set(90, .62, z); gA.add(r); });
+  const montanti = istanze(new THREE.BoxGeometry(.1, .75, .1), tinta(0x6b7280, { metalness: .5, roughness: .5 }), 80, gA);
+  const autoM = automobile(0x1d4ed8); gA.add(autoM);
+  const fasciM = [-.6, .6].map(z => { const f = fascio(32, 3.6, 0xfff6dc, autoM); f.position.set(2.2, .72, z); punta(f, v3(1, -.04, 0)); return f; });
+  // onde della vibrazione intorno alla ruota anteriore destra
+  const onde = [0, 1, 2].map(() => { const o = new THREE.Mesh(new THREE.TorusGeometry(.55, .035, 8, 40), base(0xfacc15, { transparent: true, opacity: 0, depthWrite: false, fog: false })); gA.add(o); return o; });
+  // portale con il pannello a messaggio variabile (scena 15)
+  const portale = new THREE.Group(); gA.add(portale);
+  (() => {
+    const mp = tinta(0x9ca3af, { metalness: .6, roughness: .4 });
+    [-7.6, 9.9].forEach(z => { const g = cubo(.45, 7.0, .45, mp); g.position.set(0, 3.5, z); portale.add(g); });
+    const tr = cubo(.5, .55, 17.9, mp); tr.position.set(0, 6.9, 1.15); portale.add(tr);
+    const cassa = cubo(.35, 2.1, 7.4, tinta(0x1f2937, { roughness: .6 })); cassa.position.set(0, 5.6, 1.0); portale.add(cassa);
+    const tex = tela(740, 210, (c, w, h) => {
+      c.fillStyle = '#05070a'; c.fillRect(0, 0, w, h);
+      c.lineWidth = 16; c.strokeStyle = '#ff2a2a'; c.beginPath(); c.arc(110, h / 2, 82, 0, 6.283); c.stroke();
+      c.fillStyle = '#ffd34d'; c.textAlign = 'center'; c.textBaseline = 'middle';
+      c.font = 'bold 92px sans-serif'; c.fillText('50', 110, h / 2 + 6);
+      c.font = 'bold 104px sans-serif'; c.fillText('NEBBIA', 470, h / 2 + 8);
+    });
+    const pan = new THREE.Mesh(new THREE.PlaneGeometry(7.0, 2.0), base(0xffffff, { map: tex, fog: false }));
+    pan.position.set(-.19, 5.6, 1.0); pan.rotation.y = -Math.PI / 2; portale.add(pan);
+  })();
+  const bPannello = bagliore(0xffd34d, 9, portale); bPannello.position.set(-.4, 5.6, 1.0);
+  // cartello di limite con il pannello «in caso di nebbia» (prima del portale, a destra oltre la corsia di emergenza)
+  const cartLim = new THREE.Group(); gA.add(cartLim);
+  (() => {
+    const palo = cubo(.12, 3.2, .12, tinta(0x9ca3af, { metalness: .5 })); palo.position.y = 1.6; cartLim.add(palo);
+    const texC = tela(256, 256, (c, w) => {
+      c.fillStyle = '#ffffff'; c.beginPath(); c.arc(w / 2, w / 2, 124, 0, 6.283); c.fill();
+      c.lineWidth = 30; c.strokeStyle = '#d0141a'; c.beginPath(); c.arc(w / 2, w / 2, 106, 0, 6.283); c.stroke();
+      c.fillStyle = '#111827'; c.font = 'bold 110px sans-serif'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText('50', w / 2, w / 2 + 6);
+    });
+    const disco = new THREE.Mesh(new THREE.CircleGeometry(.6, 40), tinta(0xffffff, { map: texC, roughness: .5 }));
+    disco.position.set(-.08, 3.0, 0); disco.rotation.y = -Math.PI / 2; cartLim.add(disco);
+    const texP = tela(384, 96, (c, w, h) => {
+      c.fillStyle = '#ffffff'; c.fillRect(0, 0, w, h); c.strokeStyle = '#111827'; c.lineWidth = 8; c.strokeRect(4, 4, w - 8, h - 8);
+      c.fillStyle = '#111827'; c.font = 'bold 44px sans-serif'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText('IN CASO DI NEBBIA', w / 2, h / 2 + 2);
+    });
+    const tab = new THREE.Mesh(new THREE.PlaneGeometry(1.5, .38), tinta(0xffffff, { map: texP, roughness: .5 }));
+    tab.position.set(-.08, 2.15, 0); tab.rotation.y = -Math.PI / 2; cartLim.add(tab);
   })();
   const nebbia = new THREE.FogExp2(0xc7cfd6, .03);
   const densita = V => 1.732 / V;                // FogExp2: contrasto al 5% quando densità × distanza = √3
@@ -522,7 +585,7 @@ SOTT.forEach(f => {
     g.userData = { m, st, pu }; g.position.set(-1.0, .9, 1.8); gG.add(g); return g;
   })();
 
-  /* ================================================================ TRENO (sul rilievo, scena 17) */
+  /* ================================================================ TRENO (sul rilievo, scena 19) */
   const treno = new THREE.Group(); scena.add(treno);
   const vagoni = [0, 1, 2, 3].map(i => {
     const v = new THREE.Group();
@@ -598,18 +661,33 @@ SOTT.forEach(f => {
   taglia(S(12), [[XG, 1.0, 0], 28, 12, ins(3.8)], [strM(14, 1, 1.75), 72, 22, 36]);
   chiave(S(12) + 1.2, strM(16, 1, 1.75), 80, 22, 36);
   tieni(12, strM(16, 1, 1.75), 80, 22, 36);
-  chiave(S(13) + 1.4, strM(16, 1, 0), 84, 24, 38);
-  tieni(13, strM(16, 1, 0), 84, 24, 38);
-  chiave(S(14) + 1.4, strM(52, 1, 3.8), 50, 22, 30);
-  chiave(S(14) + 3.8, strM(58, 1, 4.6), 330, 20, 22);
-  tieni(14, strM(58, 1, 4.6), 330, 20, 22);
+  // 13: i paletti del bordo, da dietro a destra (schema: auto e strada ferme)
+  taglia(S(13), [strM(16, 1, 1.75), 80, 22, 36], [strM(7, 1.1, 2.0), 87, 10, 14]);
+  chiave(S(13) + 1.4, strM(8, 1.0, 2.0), 88, 9, 14);
+  tieni(13, strM(8, 1.0, 2.0), 88, 9, 14);
+  // 14: autostrada, la ruota destra sulla striscia in rilievo
+  const strA = (x, y, z) => [XA + x, y, z];
+  taglia(S(14), [strM(8, 1.0, 2.0), 88, 9, 14], [strA(.8, .6, 4.9), 52, 15, 10]);
+  chiave(S(14) + 1.4, strA(1.0, .55, 4.9), 55, 15, 9.2);
+  tieni(14, strA(1.0, .55, 4.9), 55, 15, 9.2);
+  // 15: il portale con il pannello luminoso che arriva dalla nebbia
+  taglia(S(15), [strA(1.0, .55, 4.9), 55, 15, 9.2], [strA(20, 3.2, 2.2), 92, 7, 27]);
+  chiave(S(15) + 1.4, strA(21, 3.3, 2.2), 92, 7, 28);
+  tieni(15, strA(21, 3.3, 2.2), 92, 7, 28);
+  // 16: di nuovo sulla strada a doppio senso
+  taglia(S(16), [strA(21, 3.3, 2.2), 92, 7, 28], [strM(16, 1, 0), 84, 24, 38]);
+  chiave(S(16) + 1.4, strM(16, 1, 0), 84, 24, 38);
+  tieni(16, strM(16, 1, 0), 84, 24, 38);
+  chiave(S(17) + 1.4, strM(52, 1, 3.8), 50, 22, 30);
+  chiave(S(17) + 3.8, strM(58, 1, 4.6), 330, 20, 22);
+  tieni(17, strM(58, 1, 4.6), 330, 20, 22);
   // 15: il sole sui Colli Albani (orbita larga)
-  taglia(S(15), [strM(58, 1, 4.6), 330, 20, 22], [R(41.728, 12.685, 0), 350, 40, 15.5]);
-  chiave(Math.max(parola(15, 'goccioline') - .7, S(15) + 2.6), R(41.728, 12.685, 0), 10, 40, 15.5);
-  tieni(15, R(41.728, 12.685, 0), 10, 40, 15.5);
+  taglia(S(18), [strM(58, 1, 4.6), 330, 20, 22], [R(41.728, 12.685, 0), 350, 40, 15.5]);
+  chiave(Math.max(parola(18, 'goccioline') - .7, S(18) + 2.6), R(41.728, 12.685, 0), 10, 40, 15.5);
+  tieni(18, R(41.728, 12.685, 0), 10, 40, 15.5);
   // 16: il treno, poi la chiusura
   const pTreno = ferrovia.curva.getPointAt(.545).toArray();
-  chiave(S(16) + 1.6, pTreno, 30, 36, 9);
+  chiave(S(19) + 1.6, pTreno, 30, 36, 9);
   chiave(TOTAL, pTreno, 30, 36, 9);
   const cam = M3.telecamera(camera, K, { estensione: 260 });
 
@@ -656,15 +734,24 @@ SOTT.forEach(f => {
   const tDis = Math.max(parola(12, 'distanza') - .3, S(12) + .5), tLuc = Math.max(parola(12, 'luci') - .3, tDis + 1.6);
   scheda('distanza', 'Più distanza', 'DA CHI TI PRECEDE', () => barraDist.localToWorld(v3(0, 0, 0)), vs(-60, 310), tDis, E(12) - .3, '#facc15');
   scheda('luci', 'Non seguire le sue luci', 'NON VEDE MEGLIO DI TE', () => autoB.localToWorld(v3(-2.2, .8, 0)), vs(200, 150), tLuc, E(12) - .3, '#ef4444');
-  scheda('sorpassi', 'Niente sorpassi', "CHI ARRIVA COMPARE ALL'ULTIMO", null, null, Math.max(parola(13, 'sorpassi') - .3, S(13) + 1.5), E(13) - .3, '#ef4444');
-  const tFre = Math.max(parola(14, 'frecce') - .4, S(14) + 4.0), tGiu = Math.max(parola(14, 'giubbotto') - .5, tFre + 1.8);
+  const tPal = Math.max(parola(13, 'paletti') - .3, S(13) + 1.6), tSucc = Math.max(parola(13, 'successivo') - .3, tPal + 2.4);
+  scheda('paletti', 'Paletti del bordo', 'AL MASSIMO 50 m IN RETTILINEO', inG(gR, 14, 1.15, 4.3), vs(-260, -140), tPal, tSucc - .25, '#facc15');
+  scheda('successivo', 'Non vedi il successivo?', 'VEDI MENO DI 50 m', inG(gR, 64, 2.2, 4.3), vs(-220, 170), tSucc, E(13) - .3, '#facc15');
+  const tRil = Math.max(parola(14, 'rilievi') - .3, S(14) + 1.6), tAvv = Math.max(parola(14, 'avverte') - .3, tRil + 3.0);
+  const tSulla = Math.max(parola(14, 'ruote') - .9, tRil + .6), tRitorno = Math.max(tAvv + 1.0, tSulla + 2.6);
+  scheda('rilievi', 'Striscia con rilievi', "SE CI PASSI SOPRA, L'AUTO VIBRA", inG(gA, 1.0, .05, 5.75), vs(-200, -290), tRil, tAvv - .25, '#facc15');
+  scheda('avverte', 'Ti avverte se esci di corsia', 'ANCHE IN UN MOMENTO DI SONNO', null, null, tAvv, E(14) - .3, '#facc15');
+  const tLim = Math.max(parola(15, 'limite') - .4, S(15) + 1.6);
+  scheda('limite', 'Sotto 100 m: limite 50 km/h', 'CARTELLI E PANNELLI LUMINOSI', () => portale.localToWorld(v3(-.2, 4.5, 1.0)), vs(-60, 300), tLim, E(15) - .3, '#ef4444');
+  scheda('sorpassi', 'Niente sorpassi', "CHI ARRIVA COMPARE ALL'ULTIMO", null, null, Math.max(parola(16, 'sorpassi') - .3, S(16) + 1.5), E(16) - .3, '#ef4444');
+  const tFre = Math.max(parola(17, 'frecce') - .4, S(17) + 4.0), tGiu = Math.max(parola(17, 'giubbotto') - .5, tFre + 1.8);
   scheda('frecce', 'Quattro frecce', 'FUORI DALLA CARREGGIATA', () => autoA.localToWorld(v3(2.15, .7, .82)), vs(-140, -310), tFre, tGiu - .2, '#f59e0b');
-  scheda('giubbotto', 'Giubbotto ad alta visibilità', 'PRIMA DI SCENDERE', () => giubbotto.localToWorld(v3(0, .3, 0)), vs(-120, -300), tGiu + .4, E(14) - .3, '#84cc16');
-  scheda('sole', 'Il sole la dissolve', 'LE GOCCE TORNANO VAPORE', sulR(41.715, 12.700, 20), vs(150, -290), Math.max(parola(15, 'goccioline') - .4, S(15) + 2.4), E(15) - .3, '#f59e0b');
-  const tTreno = Math.max(parola(16, 'treno') - .5, S(16) + 2.0), t112 = Math.max(parola(16, 'emergenza') - .2, tTreno + 1.6);
-  scheda('partire', 'Devo partire adesso?', 'SE PUOI, ASPETTA O PRENDI IL TRENO', null, null, Math.max(parola(16, 'partire') - .3, S(16) + 1.7), t112 - .2);
-  scheda('112', 'In emergenza chiama il 112', 'NUMERO UNICO DI EMERGENZA', null, null, t112, E(16) - 2.4, '#ef4136');
-  scheda('fine', 'Protezione Civile', 'GRUPPO COMUNALE · GENZANO DI ROMA', null, null, E(16) - 2.2, TOTAL + 1);
+  scheda('giubbotto', 'Giubbotto ad alta visibilità', 'PRIMA DI SCENDERE', () => giubbotto.localToWorld(v3(0, .3, 0)), vs(-120, -300), tGiu + .4, E(17) - .3, '#84cc16');
+  scheda('sole', 'Il sole la dissolve', 'LE GOCCE TORNANO VAPORE', sulR(41.715, 12.700, 20), vs(150, -290), Math.max(parola(18, 'goccioline') - .4, S(18) + 2.4), E(18) - .3, '#f59e0b');
+  const tTreno = Math.max(parola(19, 'treno') - .5, S(19) + 2.0), t112 = Math.max(parola(19, 'emergenza') - .2, tTreno + 1.6);
+  scheda('partire', 'Devo partire adesso?', 'SE PUOI, ASPETTA O PRENDI IL TRENO', null, null, Math.max(parola(19, 'partire') - .3, S(19) + 1.7), t112 - .2);
+  scheda('112', 'In emergenza chiama il 112', 'NUMERO UNICO DI EMERGENZA', null, null, t112, E(19) - 2.4, '#ef4136');
+  scheda('fine', 'Protezione Civile', 'GRUPPO COMUNALE · GENZANO DI ROMA', null, null, E(19) - 2.2, TOTAL + 1);
   const PROBLEMI_TEMPI = M3.controllaTempi(cam, SCH.map(s => ({ id: s.id, inizio: s.inizio, fine: s.fine })), []);
   PROBLEMI_TEMPI.forEach(p => console.warn('Controllo tempi:', p.chi.join(', '), '·', p.dettagli));
 
@@ -681,8 +768,10 @@ SOTT.forEach(f => {
     if (t < S(7)) return 0;
     if (t < S(10)) return 12;
     if (t < S(12)) return 0;
-    if (t < S(14)) return 10;
-    return 10 * (1 - liscia(prog(t, S(14) + .4, 2.6)));
+    if (t < S(13)) return 10;
+    if (t < S(16)) return 0;                     // 13: schema fermo; 14-15: autostrada (scorre per conto suo)
+    if (t < S(17)) return 10;
+    return 10 * (1 - liscia(prog(t, S(17) + .4, 2.6)));
   }
   function percorso(t) {          // metri percorsi dall'inizio della scena 7 (integrale a passi fissi, deterministico)
     if (t <= S(7)) return 0;
@@ -703,12 +792,12 @@ SOTT.forEach(f => {
   function nascondiTutto() {
     ril.gruppo.visible = nebbiaRil.visible = veloTerreno.visible = false;
     strada.m.visible = ferrovia.m.visible = traversine.m.visible = treno.visible = autoRil.visible = bAutoRil.visible = false;
-    gR.visible = gM.visible = gL.visible = gG.visible = false;
+    gR.visible = gM.visible = gL.visible = gG.visible = gA.visible = false;
   }
 
   function anima(t, k) {
     nascondiTutto();
-    const RIL = k <= 2 || k >= 15, STR = [5, 7, 8, 9, 10, 12, 13, 14].includes(k);
+    const RIL = k <= 2 || k >= 18, STR = [5, 7, 8, 9, 10, 12, 13, 14, 15, 16, 17].includes(k), AUT = k === 14 || k === 15;
     scena.fog = STR ? nebbia : null;
     scena.background = STR ? nebbia.color : null;
     stelle.style.opacity = 0;
@@ -719,8 +808,8 @@ SOTT.forEach(f => {
     else if (k === 1 || k === 2) {
       dipingiCielo('#050a18', '#0b1630', '#13213f'); luci(0x8aa2d8, .55, 0x0b1020, 0x9fb7ff, .35, [2, 6, -3]);
       stelle.style.opacity = 1;
-    } else if (k >= 15) {
-      const u = k === 15 ? liscia(prog(t, S(15), 4)) : 1;
+    } else if (k >= 18) {
+      const u = k === 18 ? liscia(prog(t, S(18), 4)) : 1;
       dipingiCielo(u > .5 ? '#3f7fc4' : '#4a5c80', u > .5 ? '#9cc4e8' : '#d6b49f', u > .5 ? '#e8f1f8' : '#f2d7b5');
       luci(0xeaf2ff, mix(.85, 1.05, u), 0x2a3326, 0xfff1d6, mix(1.0, 1.6, u), [-5, mix(2.5, 7, u), -2]);
     } else if (STR) { dipingiCielo('#c7cfd6', '#c7cfd6', '#c7cfd6'); luci(0xe5ebf2, 1.0, 0x3a4048, 0xdde4ea, .55, [3, 7, 5]); }
@@ -730,7 +819,7 @@ SOTT.forEach(f => {
     if (RIL) {
       ril.gruppo.visible = nebbiaRil.visible = true;
       strada.m.visible = k === 0;
-      ferrovia.m.visible = traversine.m.visible = k === 16;
+      ferrovia.m.visible = traversine.m.visible = k === 19;
       let liv = -1, op = 0, col = 0xeef2f6, sp = 60, lum = 1;
       if (k === 0) {                      // alba: banchi nelle conche, la strada ci entra
         liv = 420; op = .93; sp = 45; lum = 1.02;
@@ -750,8 +839,8 @@ SOTT.forEach(f => {
       } else if (k === 2) {               // l'aria fredda riempie le conche (velo azzurro che sale)
         const u = liscia(prog(t, Math.max(parola(2, 'scivola') - .6, S(2) + 1.5), 5.0));
         liv = mix(250, 430, u); op = .55; col = 0x7fb4ff; sp = 40; lum = .9;
-      } else if (k === 15) {              // il sole scalda: la nebbia si alza e sparisce
-        const u = liscia(prog(t, S(15) + 1.4, Math.max(D(15) - 2.4, 3)));
+      } else if (k === 18) {              // il sole scalda: la nebbia si alza e sparisce
+        const u = liscia(prog(t, S(18) + 1.4, Math.max(D(18) - 2.4, 3)));
         liv = mix(420, 470, u); op = .93 * (1 - u); sp = mix(45, 120, u);
         lum = 1.05;
       }
@@ -761,9 +850,9 @@ SOTT.forEach(f => {
       matNebbia.uniforms.spessore.value = yDi(sp) - yDi(0);
       matNebbia.uniforms.luce.value = lum;
       nebbiaRil.visible = op > .001;
-      if (k === 16) {                      // il treno corre sulla ferrovia vera
+      if (k === 19) {                      // il treno corre sulla ferrovia vera
         treno.visible = true;
-        const u0 = .52 + (t - S(16)) * .006;
+        const u0 = .52 + (t - S(19)) * .006;
         vagoni.forEach((v, i) => {
           const u = clamp(u0 - i * .0052, 0, 1), p = ferrovia.curva.getPointAt(u), q = ferrovia.curva.getPointAt(Math.min(u + .002, 1));
           v.position.copy(p).add(v3(0, .012, 0)); v.rotation.set(0, Math.atan2(-(q.z - p.z), q.x - p.x), 0);
@@ -857,7 +946,7 @@ SOTT.forEach(f => {
     // ------------------------------------------------ la strada nella nebbia
     let V = 0;
     visib.style.opacity = 0;
-    if (STR) {
+    if (STR && !AUT) {
       gR.visible = true;
       // visibilità (m) per scena
       if (k === 5) {
@@ -868,6 +957,9 @@ SOTT.forEach(f => {
         const uL = ease.morbida(prog(t, tLegg - .3, 1.6));
         V = Math.exp(mix(Math.log(40), Math.log(150), uL));
         visib.style.opacity = fin(t, S(9) + .6, E(9) + .2, .4, .3);
+      } else if (k === 13) {
+        V = 40;
+        visib.style.opacity = fin(t, S(13) + .6, E(13) + .2, .4, .3);
       } else if (k === 10) V = 70;
       else if (k === 7 || k === 8) V = 60;
       else V = 55;
@@ -877,14 +969,14 @@ SOTT.forEach(f => {
       const testoV = 'VISIBILITÀ ≈ <b>' + (V >= 950 ? '1 km' : vTxt + ' m') + '</b>';
       if (visib.innerHTML !== testoV) visib.innerHTML = testoV;
       // strisce e paletti che scorrono
-      const d = percorso(t);
+      const d = k === 13 ? 11 : percorso(t);     // 13: strada ferma con i paletti di destra a 14 e 64 m
       for (let i = 0; i < trattini.n; i++) {
         const x = -60 + i * 12 - (d % 12);
         trattini.metti(i, x, .012, 0);
       }
       trattini.fine();
       for (let i = 0; i < delin.n; i++) {
-        const x = -100 + i * 25 - (d % 25);
+        const x = -100 + i * 25 - (d % 50);          // passo 50: a ogni giro i paletti restano dal loro lato
         const z = i % 2 ? 4.3 : -4.3;
         delin.metti(i, x, .52, z); catar.metti(i, x - .06 * Math.sign(z + .001) * 0 - .06, .95, z);
       }
@@ -907,8 +999,9 @@ SOTT.forEach(f => {
       muro.material.opacity = 0; riflessoRosso.material.opacity = 0;
       campo.material.opacity = 0; lineaCampo.visible = barraArr.visible = barraDist.visible = false;
       giubbotto.visible = false;
+      fantasmaPal.material.opacity = 0;
       matLinea.emissive.setHex(0x000000);
-      piazzola.visible = k === 14;
+      piazzola.visible = k === 17;
 
       if (k === 7) {                     // gli abbaglianti accesi: la nebbia rimanda la luce
         const uA = ease.morbida(prog(t, Math.max(parola(7, 'abbaglianti') - .2, S(7) + .6), .8));
@@ -926,7 +1019,7 @@ SOTT.forEach(f => {
         const acc = t > tObb - .5 && t < tViet + .3 ? 1 : 0;
         luciAuto(autoA, { fari: .85, anti: acc * 1.0 });
         const uL = ease.morbida(prog(t, tLegg - .3, 1.6));
-        riflessoRosso.material.opacity = acc * .9 * uL;
+        riflessoRosso.material.opacity = 0;          // niente alone: dal punto di vista di chi segue sporgeva sopra il tetto
       } else if (k === 10) {             // dall'alto: lo spazio che vedi e lo spazio di arresto
         const tR = Math.max(parola(10, 'regola') - .4, S(10) + 1.6);
         campo.material.opacity = .32 * ease.morbida(prog(t, tR - .8, .8));
@@ -939,6 +1032,9 @@ SOTT.forEach(f => {
         barraArr.visible = uB > .01;
         barraArr.scale.x = Math.max(L0, .01); barraArr.position.set(2.2 + L0 / 2, .1, 2.9);
         barraArr.material.color.setHex(uRid > .5 ? 0x22c55e : 0xef4444);
+      } else if (k === 13) {             // i paletti: quello vicino si vede, il successivo (a 50 m) no
+        fantasmaPal.position.set(64, 1.1, 4.3);
+        fantasmaPal.material.opacity = .95 * ease.morbida(prog(t, tSucc - .2, .8));
       } else if (k === 12) {             // due auto in fila: la distanza aumenta
         autoB.visible = true;
         const gap = mix(12, 32, ease.morbida(prog(t, tDis - .2, 2.2)));
@@ -946,10 +1042,10 @@ SOTT.forEach(f => {
         luciAuto(autoB, { fari: .85, posizione: .9 });
         barraDist.visible = t > tDis - .4;
         barraDist.scale.x = Math.max(gap, .01); barraDist.position.set(2.15 + gap / 2, .1, 3.1);
-      } else if (k === 13) {             // il sorpasso: chi arriva compare all'ultimo, poi si torna indietro
+      } else if (k === 16) {             // il sorpasso: chi arriva compare all'ultimo, poi si torna indietro
         autoB.visible = autoC.visible = true;
         autoB.position.set(18, 0, 1.75);
-        const tS0 = S(13) + 1.0, tFermo = Math.max(parola(13, 'ultimo') - .2, S(13) + 4.2);
+        const tS0 = S(16) + 1.0, tFermo = Math.max(parola(16, 'ultimo') - .2, S(16) + 4.2);
         const fuori = ease.morbida(prog(t, tS0, 1.6)), rientro = ease.morbida(prog(t, tFermo + 1.0, 1.4));
         const lat = mix(1.75, -1.75, fuori * (1 - rientro));
         const avanza = 8 * ease.morbida(prog(t, tS0, tFermo - tS0)) * (1 - rientro);
@@ -962,8 +1058,8 @@ SOTT.forEach(f => {
         autoC.visible = xC < 60;
         fasciC.forEach(f => { f.visible = true; f.userData.mat.uniforms.inten.value = .38 * vicinoC; });
         luciAuto(autoC, { fari: vicinoC });
-      } else if (k === 14) {             // esce dalla carreggiata, quattro frecce, giubbotto
-        const tEsce = S(14) + .6, uE = ease.morbida(prog(t, tEsce, 3.0));
+      } else if (k === 17) {             // esce dalla carreggiata, quattro frecce, giubbotto
+        const tEsce = S(17) + .6, uE = ease.morbida(prog(t, tEsce, 3.0));
         autoA.position.set(mix(0, 58, uE), 0, mix(1.75, 5.2, ease.morbida(prog(t, tEsce + 1.0, 2.2))));
         autoA.rotation.y = -.22 * Math.sin(Math.PI * clamp((t - tEsce - 1.0) / 2.2));
         const lamp = t > tFre - .3 ? (Math.floor((t - tFre) * 2.6) % 2 === 0 ? 1 : 0) : 0;
@@ -973,7 +1069,56 @@ SOTT.forEach(f => {
         giubbotto.position.set(58.2 + .2, mix(.9, 1.55, uG), 5.2 + 1.15); giubbotto.rotation.y = -Math.PI / 2;
         giubbotto.scale.setScalar(Math.max(uG, .001) * 1.5);
       }
-      autoB.visible = autoB.visible && (k === 9 || k === 12 || k === 13);
+      autoB.visible = autoB.visible && (k === 9 || k === 12 || k === 16);
+    }
+    // ------------------------------------------------ l'autostrada nella nebbia (scene 14 e 15)
+    if (AUT) {
+      gA.visible = true;
+      let dA, zA = 3.75, sulla = 0;
+      onde.forEach(o => { o.material.opacity = 0; });
+      if (k === 14) {
+        V = 80;
+        dA = (t - S(14)) * 12;
+        const uIn = ease.morbida(prog(t, tSulla, 1.3)), uOut = ease.morbida(prog(t, tRitorno, 1.5));
+        zA = mix(3.75, 4.95, uIn * (1 - uOut));
+        sulla = clamp((zA - 4.6) / .3);                     // le ruote di destra sui rilievi
+        onde.forEach((o, i) => {
+          const f = frac((t - tSulla) * 1.4 + i / 3);
+          o.scale.setScalar(.6 + 1.6 * f); o.position.set(1.35, .34, zA + .9);
+          o.material.opacity = .85 * (1 - f) * sulla;
+        });
+        portale.visible = cartLim.visible = false;
+      } else {
+        V = 90;
+        const xP = mix(96, 44, liscia(prog(t, S(15) + .3, Math.max(D(15) - 1.0, 4))));
+        dA = 96 - xP;
+        portale.visible = cartLim.visible = true;
+        portale.position.set(xP, 0, 0);
+        cartLim.position.set(xP - 24, 0, 9.9);
+        bPannello.material.opacity = .45;
+        visib.style.opacity = fin(t, S(15) + .6, E(15) + .2, .4, .3);
+      }
+      nebbia.density = densita(V);
+      const vTxt = Math.round(V / 5) * 5, testoV = 'VISIBILITÀ ≈ <b>' + vTxt + ' m</b>';
+      if (visib.innerHTML !== testoV) visib.innerHTML = testoV;
+      for (let i = 0; i < trattiniA.n; i++) {
+        const x = -60 + Math.floor(i / 2) * 12 - (dA % 12);
+        trattiniA.metti(i, x, .012, i % 2 ? 1.875 : -1.875);
+      }
+      trattiniA.fine();
+      for (let i = 0; i < NRIB; i++) rilievi.metti(i, -30 + i * .5 - (dA % .5), .03, 5.75);
+      rilievi.fine();
+      for (let i = 0; i < montanti.n; i++) {
+        const x = -40 + Math.floor(i / 2) * 4 - (dA % 4);
+        montanti.metti(i, x, .38, i % 2 ? 9.3 : -6.9);
+      }
+      montanti.fine();
+      autoM.userData.ruote.forEach(r => { r.rotation.y = -dA / .34; });
+      const vib = .022 * sulla * Math.sin(t * 2 * Math.PI * 17);
+      autoM.position.set(0, Math.abs(vib), zA);
+      autoM.rotation.set(vib * .9, 0, 0);
+      luciAuto(autoM, { fari: .85 });
+      fasciM.forEach(f => { f.visible = true; f.userData.mat.uniforms.inten.value = .3; });
     }
     // ------------------------------------------------ velo bianco ai tagli
     let w = 0;
@@ -989,7 +1134,7 @@ SOTT.forEach(f => {
     anima(t, k);
     scena.updateMatrixWorld(true);
     // i fari si vedono solo da davanti e le luci posteriori solo da dietro: l'alone non passa attraverso la carrozzeria
-    for (const a of [autoA, autoB, autoC]) {
+    for (const a of [autoA, autoB, autoC, autoM]) {
       if (!a.visible) continue;
       const lc = a.worldToLocal(camera.position.clone()), dir = lc.x / Math.max(lc.length(), 1e-6);
       const davanti = clamp((dir + .15) / .35), dietro = clamp((-dir + .15) / .35), P = a.userData.P;
@@ -1000,7 +1145,7 @@ SOTT.forEach(f => {
     const c = CONFIG.capitoloDi[k], sc = SC[k];
     const primaDelCap = CONFIG.capitoloDi.indexOf(c);
     IMP.aggiorna(stato, t, { passoHUD: c + (k === 0 ? 1 : (k === primaDelCap ? clamp((t - sc.inizio) / .4) : 1)), hud: CONFIG.hud[k], notaVisibile: true,
-      nota: [0, 1, 2, 15, 16].includes(k) ? 'SCHEMA · RILIEVO ×2 · NON IN SCALA' : [3, 4, 6].includes(k) ? 'SCHEMA · NON IN SCALA' : 'SIMULAZIONE · NON IN SCALA' });
+      nota: [0, 1, 2, 18, 19].includes(k) ? 'SCHEMA · RILIEVO ×2 · NON IN SCALA' : [3, 4, 6].includes(k) ? 'SCHEMA · NON IN SCALA' : 'SIMULAZIONE · NON IN SCALA' });
     IMP.sottotitoli(stato, t, FRASI, { modo: CONFIG.modo });
     proiezioni = {};
     for (const s of SCH) {
@@ -1018,11 +1163,14 @@ SOTT.forEach(f => {
     visib.style.top = (k === 5 ? L.zona.basso - visib.offsetHeight - 70 : L.zona.alto + 14) + 'px';   // nella scena 5 in basso: in alto ci sono i cartelli
     // crediti: rilievo quando si vede, articoli del Codice nelle scene delle regole, tutte le fonti alla fine
     let testo = '';
-    if (k === 16 && t > E(16) - 2.4) testo = CONFIG.fonteFinale;
-    else if (k <= 2 || k >= 15) testo = CONFIG.fonteRilievo;
+    if (k === 19 && t > E(19) - 2.4) testo = CONFIG.fonteFinale;
+    else if (k <= 2 || k >= 18) testo = CONFIG.fonteRilievo;
     else if (k === 9) testo = 'Codice della Strada, art. 153';
     else if (k === 10) testo = 'Codice della Strada, art. 141';
-    else if (k === 14) testo = 'Codice della Strada, art. 162';
+    else if (k === 13) testo = 'Regolamento del Codice della Strada, art. 173';
+    else if (k === 14) testo = 'Regolamento del Codice della Strada, art. 141';
+    else if (k === 15) testo = 'Direttiva del Ministero dei lavori pubblici n. 335/1993';
+    else if (k === 17) testo = 'Codice della Strada, artt. 162 e 176';
     if (fonte.textContent !== testo) fonte.textContent = testo;
     fonte.style.display = testo ? '' : 'none';
     fonte.style.left = L.margine + 'px';

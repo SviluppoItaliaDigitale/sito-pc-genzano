@@ -79,3 +79,8 @@ for k, fr in enumerate([261.63, 329.63, 392.0, 523.25]):
     x[on] += np.sin(2 * np.pi * fr * tt[on]) * np.minimum(1, tt[on] / .4) * np.exp(-tt[on] * 1.2) * (.8 - k * .1)
 salva("sole.wav", x)
 print("suoni scritti in", OUT)
+# ruote sulla striscia in rilievo: rombo a impulsi (12 m/s su rilievi ogni 0,5 m = 24 colpi al secondo), 2,6 s
+n = int(2.6 * SR); t = np.arange(n) / SR
+impulsi = (0.5 + 0.5 * np.sign(np.sin(2 * np.pi * 24 * t))) * np.exp(-((t * 24) % 1) * 4)
+rombo = filtro_passabanda(rng.standard_normal(n), 140, 1.4) * impulsi + 0.6 * np.sin(2 * np.pi * 72 * t) * impulsi
+salva("rilievi.wav", rombo * np.minimum(1, t / .12) * np.clip((2.6 - t) / .5, 0, 1))
