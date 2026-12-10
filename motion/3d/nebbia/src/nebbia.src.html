@@ -673,12 +673,12 @@ SOTT.forEach(f => {
   chiave(S(12) + 1.2, strM(16, 1, 1.75), 80, 22, 36);
   tieni(12, strM(16, 1, 1.75), 80, 22, 36);
   // 13: i paletti del bordo, da dietro a destra (schema: auto e strada ferme)
-  taglia(S(13), [strM(16, 1, 1.75), 80, 22, 36], [strM(7, 1.1, 2.0), 87, 10, 14]);
-  chiave(S(13) + 1.4, strM(8, 1.0, 2.0), 88, 9, 14);
-  tieni(13, strM(8, 1.0, 2.0), 88, 9, 14);
+  taglia(S(13), [strM(16, 1, 1.75), 80, 22, 36], [strM(7, 1.1, 2.0), 87, 7, 14]);
+  chiave(S(13) + 1.4, strM(8, 1.0, 2.0), 88, 6, 14);
+  tieni(13, strM(8, 1.0, 2.0), 88, 6, 14);
   // 14: autostrada, la ruota destra sulla striscia in rilievo
   const strA = (x, y, z) => [XA + x, y, z];
-  taglia(S(14), [strM(8, 1.0, 2.0), 88, 9, 14], [strA(.8, .6, 4.9), 52, 15, 10]);
+  taglia(S(14), [strM(8, 1.0, 2.0), 88, 6, 14], [strA(.8, .6, 4.9), 52, 15, 10]);
   chiave(S(14) + 1.4, strA(1.0, .55, 4.9), 55, 15, 9.2);
   tieni(14, strA(1.0, .55, 4.9), 55, 15, 9.2);
   // 15: il portale con il pannello luminoso che arriva dalla nebbia
