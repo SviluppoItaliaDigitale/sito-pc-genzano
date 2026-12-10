@@ -730,9 +730,10 @@ SOTT.forEach(f => {
   tieni(4, pW(-2, 0, 0, 5), 344, 12, 66);
   // 5: la valanga a lastroni, vista da valle di lato
   chiave(S(5) + 1.6, pW(20, 0, 0, 3), 348, 12, 78);
-  tieni(5, pW(20, 0, 0, 3), 348, 12, 78);
+  chiave(Math.min(fineVoce(5) + 1.4, E(5) - 3.3), pW(20, 0, 0, 3), 348, 12, 78);
+  tieni(5, pW(14, 0, 0, 2), 358, 16, 66);
   // 6: le pendenze sul rilievo vero (gru dall'alto)
-  taglia(S(6), [pW(20, 0, 0, 3), 348, 12, 78], [vCima, 30, 40, 13]);
+  taglia(S(6), [pW(14, 0, 0, 2), 358, 16, 66], [vCima, 30, 40, 13]);
   chiave(S(6) + 1.8, vCima, 20, 52, 12.5);
   tieni(6, vCima, 20, 52, 12.5);
   // 7: la neve bagnata (sole, pendio caldo)
@@ -790,7 +791,7 @@ SOTT.forEach(f => {
   const tEsp = S(1) + 1.6, tStr = Math.max(parola(1, 'strati') - .2, tEsp + .9);
   const yEsp = i => yStr[i] + STRATI[i].h / 2 + (4 - i) * .62;          // centro dello strato nella vista esplosa
   [[0, 'Neve fresca', "L'ULTIMA NEVICATA"], [1, 'Strato compatto', 'LAVORATO DAL VENTO'], [3, 'Crosta', 'SOLE E GELO'], [4, 'Neve vecchia', "DI INIZIO INVERNO"]]
-    .forEach(([i, ti, so], n) => scheda('s' + i, ti, so, inG(gM, -LARG / 2 + .15, yEsp(i), PROF / 2 - .1), vs(-210, [-40, -14, 14, 44][n]), tStr + n * .45, E(1) - .3, '#60a5fa'));
+    .forEach(([i, ti, so], n) => scheda('s' + i, ti, so, inG(gM, -LARG / 2 + .15, yEsp(i) + (i === 3 ? .07 : 0), PROF / 2 - .1), vs(-210, [-40, -14, 14, 44][n]), tStr + n * .45, E(1) - .3, '#60a5fa'));
   // 2
   const tFrag = Math.max(parola(2, 'fragile') - .3, S(2) + 1.5), tLas = Math.max(parola(2, 'lastra') - .3, tFrag + 1.8);
   scheda('fragile', 'Strato fragile', 'GRANI GROSSI, LEGAMI SCARSI', inG(gM, .2, yStr[2] + .06, PROF / 2), vs(-60, 290), tFrag, E(2) - .3, '#38bdf8');
@@ -806,7 +807,8 @@ SOTT.forEach(f => {
   const tCorre = tFr4 + 2.4;
   scheda('frattura', 'La frattura corre', 'PER DECINE DI METRI', inG(gP, CRX, SPESS + .3, 0), vs(120, 260), tCorre, E(4) - .3, '#ef4444');
   // 5
-  scheda('lastroni', 'Valanga a lastroni', "SPESSO LA STACCA CHI CI PASSA", null, null, Math.max(parola(5, 'lastroni') - .4, S(5) + 1.8), E(5) - .3, '#ef4444');
+  const tFine5 = Math.min(fineVoce(5) + 1.2, E(5) - 3.5);
+  scheda('lastroni', 'Valanga a lastroni', "SPESSO LA STACCA CHI CI PASSA", null, null, Math.max(parola(5, 'lastroni') - .4, S(5) + 1.8), tFine5, '#ef4444');
   // 6
   const tP30 = Math.max(parola(6, '30') - .4, S(6) + 2.0), tP50 = Math.max(parola(6, '50') - .4, tP30 + 2.2);
   scheda('p30', 'Almeno 30°', 'PERCHÉ UNA VALANGA PARTA', null, null, tP30, tP50 - .2, '#f97316');
@@ -830,7 +832,7 @@ SOTT.forEach(f => {
   const tArt = Math.max(parola(11, 'ARTVA') - .3, S(11) + 2.4), tSon = Math.max(parola(11, 'sonda') - .3, tArt + .9), tPal = Math.max(parola(11, 'pala') - .3, tSon + .9);
   const tTra = Math.max(parola(11, 'trasmissione') - .6, tPal + 1.6);
   scheda('artva', 'ARTVA', 'APPARECCHIO DI RICERCA', () => artva.localToWorld(v3(0, .12, 0)), vs(20, -360), tArt, E(11) - .3, '#facc15');
-  scheda('sonda', 'Sonda', 'TROVA IL PUNTO ESATTO', () => sonda.localToWorld(v3(0, .9, 0)), vs(60, 260), tSon, E(11) - .3, '#e2e8f0');
+  scheda('sonda', 'Sonda', 'TROVA IL PUNTO ESATTO', () => sonda.localToWorld(v3(0, .35, 0)), vs(60, 260), tSon, E(11) - .3, '#e2e8f0');
   scheda('pala', 'Pala', 'PER SCAVARE IN FRETTA', () => pala.localToWorld(v3(0, .8, 0)), vs(-40, -330), tPal, E(11) - .3, '#e2e8f0');
   scheda('solo', 'Mai da soli', 'OGNUNO CON IL SUO KIT', null, null, Math.max(parola(11, 'solo') - .3, S(11) + 1.5), tPush - .15);
   // 12
@@ -852,7 +854,7 @@ SOTT.forEach(f => {
   const tSon2 = Math.max(parola(15, 'sonda') - .4, tRic + 1.6), tPal2 = Math.max(parola(15, 'pala') - .4, tSon2 + 1.6);
   const tMetro = Math.max(parola(15, 'metro') - .6, tPal2 + 1.4), tOra = Math.max(parola(15, 'ora') - 1.2, tMetro + 2.0);
   scheda('c112', '1 · Chiama il 112', 'NUMERO UNICO DI EMERGENZA', null, null, t112, tRic - .2, '#ef4136');
-  scheda('c2', '2 · ARTVA in ricerca', 'SEGUI IL SEGNALE', () => socc.localToWorld(v3(.2, 1.3, 0)), vs(-260, -330), tRic, tSon2 - .15, '#22d3ee');
+  scheda('c2', '2 · ARTVA in ricerca', 'SEGUI IL SEGNALE', () => artvaS.localToWorld(v3(0, 0, 0)), vs(300, -260), tRic, tSon2 - .15, '#22d3ee');
   scheda('c3', '3 · Sonda', 'TROVA IL PUNTO', () => sondaS.localToWorld(v3(0, .2, 0)), vs(230, -280), tSon2, tPal2 - .15, '#e2e8f0');
   scheda('metro', 'Circa 1 metro', 'LA PROFONDITÀ PIÙ FREQUENTE', () => righello.localToWorld(v3(0, -DEPTH / 2, 0)), vs(-40, -430), tMetro, tChiusura - .3, '#facc15');
   scheda('c4', '4 · Pala', 'MINUTI, NON ORE', () => palaS.localToWorld(v3(0, .4, 0)), vs(240, -240), tPal2, tMetro - .15, '#e2e8f0');
