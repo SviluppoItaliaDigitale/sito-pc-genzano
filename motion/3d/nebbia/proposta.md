@@ -87,3 +87,37 @@ La pagina del Dipartimento dice di tenere «sempre accese» le luci posteriori a
 (art. 153 c. 8 e 11) le vuole solo sotto i 50 metri di visibilità, con pioggia intensa o neve fitta, e sanziona l'uso
 improprio. Corretti l'articolo del 15/12/2026, quello del 12/11/2026 e le loro versioni facili; aggiunta la voce
 `luce-posteriore-antinebbia` al registro `data/dati_canonici.yaml`, così l'indicazione sbagliata non torna.
+
+## Revisione 2 del 10/12/2026: sicurezza stradale (da approvare prima della voce)
+
+Richiesta di Alessandro: parlare delle strisce in rilievo sul bordo destro delle autostrade e collegare il più possibile la nebbia alla sicurezza stradale. Il testo passa da 17 a 20 frasi, circa +40 secondi (totale circa 4 minuti e 35).
+
+### Frasi nuove o cambiate (le altre restano identiche)
+
+- **14 (nuova)** Per orientarti, segui la striscia bianca di destra e i paletti bianchi del bordo. Fuori città, in rettilineo, stanno al massimo a cinquanta metri l'uno dall'altro: se non vedi il successivo, vedi meno di cinquanta metri. || (a schermo «50 metri»)
+- **15 (nuova)** In autostrada, nelle zone di nebbia, la striscia di destra può avere piccoli rilievi. Se le ruote ci passano sopra, l'auto vibra e fa rumore: ti avverte che stai uscendo di corsia, anche in un momento di distrazione o di sonno.
+- **16 (nuova)** Nei tratti più colpiti dalla nebbia, quando la visibilità scende sotto i cento metri, il limite diventa cinquanta all'ora. Lo indicano i cartelli e i pannelli luminosi. || (a schermo «100 metri», «50 km/h»)
+- **17** = vecchia 14 (sorpassi), invariata.
+- **18 (cambiata, era la 15)** Se devi fermarti, esci dalla carreggiata rallentando piano e accendi le quattro frecce. In autostrada fermati solo se è necessario, nella corsia di emergenza o in una piazzola. Prima di scendere, indossa il giubbotto ad alta visibilità: fuori città è obbligatorio.
+- **19** = vecchia 16 (la nebbia si alza), invariata.
+- **20 (cambiata, era la 17)** Per questo la prima domanda resta: devo partire adesso? Prima informati sul traffico: il numero gratuito è l'uno, cinque, uno, otto. Se puoi, aspetta o prendi il treno. In emergenza chiama l'uno, uno, due. || (a schermo «1518», «112»)
+
+### Scene nuove (cosa si vede · telecamera · schede · suoni)
+
+- **14 Paletti** — strada extraurbana nella nebbia, paletti bianchi con catarifrangente ogni 50 m; l'auto avanza, il paletto successivo resta nel bianco. Telecamera bassa dietro l'auto, poi ferma. Scheda «Paletti: al massimo 50 m in rettilineo». Suono: motore, nebbia.
+- **15 Strisce in rilievo** — autostrada a tre corsie; primo piano della ruota destra che scivola sulla striscia di margine con i rilievi; vibrazione della carrozzeria (leggera, senza scuotere la scritta) e onde sonore stilizzate. Scheda «Strisce in rilievo: vibrano e fanno rumore». Suono: rombo ritmico della ruota sui rilievi.
+- **16 Limite 50** — portale con pannello luminoso «NEBBIA · 50» e cartello «limite massimo di velocità · in caso di nebbia»; chip visibilità «sotto 100 m». Telecamera ferma sul portale. Suono: passaggio.
+- **18 Sosta in autostrada** — l'auto nella corsia di emergenza con le quattro frecce, il giubbotto come oggetto sul sedile (senza persona, come nella versione già approvata dal revisore).
+
+### Scheda di verità delle aggiunte
+
+| Affermazione | Fonte |
+|---|---|
+| Strisce di margine con elementi in rilievo che danno rumore o vibrazione, su autostrade ed extraurbane principali, nelle zone di nebbia | Regolamento del Codice della Strada (DPR 495/1992), art. 141, comma 5 |
+| Paletti (delineatori) a distanza costante, al massimo 50 m in rettilineo, più fitti in curva e nelle zone nebbiose; servono a vedere l'andamento della strada | Regolamento CdS, art. 173, commi 1, 3, 4 |
+| «Se non vedi il successivo, vedi meno di 50 m»: deduzione dalla distanza massima | ragionamento sull'art. 173 (non una regola) |
+| Limite di 50 km/h nei tratti più esposti alla nebbia quando la visibilità è sotto 100 m, segnalato con cartelli «in caso di nebbia» e pannelli | Direttiva del Ministero dei lavori pubblici prot. 335 del 16/02/1993 (GU n. 41 del 19/02/1993); Polizia di Stato, vademecum contro la nebbia |
+| Velocità da regolare con visibilità insufficiente per condizioni atmosferiche | Codice della Strada, art. 141, comma 3 |
+| In autostrada sosta solo per emergenza, sulla corsia di emergenza o sulla prima piazzola | Codice della Strada, art. 176, comma 5 |
+| Giubbotto obbligatorio fuori dai centri abitati scendendo dal veicolo fermo sulla carreggiata, sulla corsia di emergenza o in piazzola, di notte o con scarsa visibilità | Codice della Strada, art. 162, commi 4-ter (testo da rileggere su Normattiva prima della voce) |
+| 1518 numero gratuito di informazioni sul traffico (CCISS Viaggiare informati) | italia.it, numeri di emergenza e assistenza; Polizia di Stato, vademecum |
