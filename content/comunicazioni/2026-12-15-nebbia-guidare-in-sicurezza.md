@@ -125,3 +125,11 @@ Prima di partire informati sul traffico, anche con il numero **1518** di Viaggia
 - [Regolamento del Codice della Strada (D.P.R. 495/1992), articoli 141 e 173: strisce in rilievo e delineatori di margine](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1992-12-16;495)
 - [Codice della Strada, articolo 176: comportamento in autostrada e fermata solo in caso di necessità](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art176)
 - [Codice della Strada, articolo 153: uso dei dispositivi di segnalazione visiva e di illuminazione](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art153)
+
+## Crediti del video
+
+Musica: «Spellbound» di Kevin MacLeod ([incompetech.com](https://incompetech.com/)), con licenza [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), adattata per il video.
+
+Voce sintetica: modello distribuito con licenza Coqui Public Model License ([testo della licenza](https://huggingface.co/coqui/XTTS-v2/blob/main/LICENSE.txt)).
+
+Rilievo: Mapzen Terrain Tiles (AWS Open Data) da EU-DEM (Copernicus), ETOPO1 (NOAA), SRTM e GMTED (USGS), con l'attribuzione richiesta da EU-DEM: «<span lang="en">produced using Copernicus data and information funded by the European Union - EU-DEM layers</span>». Strade e ferrovia © [OpenStreetMap](https://www.openstreetmap.org/copyright), licenza ODbL.

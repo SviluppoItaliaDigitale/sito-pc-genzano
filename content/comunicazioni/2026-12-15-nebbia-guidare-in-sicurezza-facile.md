@@ -70,3 +70,11 @@ Prima di partire, chiedi com'è il traffico. Puoi chiamare il numero 1518 di Via
 **Fonti istituzionali:**
 
 - [Dipartimento della Protezione Civile — Rischio meteo-idro: sei preparato? (cosa fare in caso di nebbia)](https://rischi.protezionecivile.gov.it/it/meteo-idro/sei-preparato)
+
+## Crediti del video
+
+Musica: «Spellbound» di Kevin MacLeod ([incompetech.com](https://incompetech.com/)), con licenza [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), adattata per il video.
+
+Voce sintetica: modello distribuito con licenza Coqui Public Model License ([testo della licenza](https://huggingface.co/coqui/XTTS-v2/blob/main/LICENSE.txt)).
+
+Rilievo: Mapzen Terrain Tiles (AWS Open Data) da EU-DEM (Copernicus), ETOPO1 (NOAA), SRTM e GMTED (USGS), con l'attribuzione richiesta da EU-DEM: «<span lang="en">produced using Copernicus data and information funded by the European Union - EU-DEM layers</span>». Strade e ferrovia © [OpenStreetMap](https://www.openstreetmap.org/copyright), licenza ODbL.
