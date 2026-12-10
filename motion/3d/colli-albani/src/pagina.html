@@ -1,0 +1,817 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Colli Albani: perché qui la terra trema</title>
+<!-- colli-albani.src.html — video 3D divulgativo sui terremoti dei Colli Albani (Protezione Civile Genzano di Roma).
+     Scritto per Alessandro Cuollo il 10/12/2026 sul modello della skill video-3d, senza codice di terzi.
+     Si genera da src/pagina.html con strumenti/estrai-casa.py, che mette al posto del segnaposto la casa del video
+     «terremoto in casa» (stessa stanza e stessi mobili in tutta la serie); poi si costruisce con costruisci.py di
+     video-3d (three.js 0.181.2 MIT, motore 3D, impaginazione, font) con i dati rilievo, confine, tempi e sottotitoli.
+     render(t) deterministico. Il rilievo vero sta all'origine (unità: km); lo schema di magnitudo e intensità sta a
+     x = 3000 (metri), la casa a x = 5000 (metri). Fra un ambiente e l'altro si passa attraverso un velo chiaro. -->
+<!--FONT-->
+<style>
+  html, body { margin: 0; background: #05080f; overflow: hidden; }
+  #stage { position: absolute; left: 0; top: 0; overflow: hidden; background: #0a1220; }
+  #stage canvas { position: absolute; left: 0; top: 0; display: block; }
+  #cielo { z-index: 0; }
+  #livello-scena { z-index: 2; }
+  #velo { position: absolute; left: 0; top: 0; z-index: 3; background: #eaf2f8; opacity: 0; pointer-events: none; }
+  #fonte { position: absolute; z-index: 30; font-family: 'Titillium Web', sans-serif; font-weight: 400; font-size: 17px;
+           line-height: 1.3; color: rgba(238, 242, 247, .9); white-space: pre; padding: 5px 12px; border-radius: 10px;
+           background: rgba(10, 18, 32, .66); text-shadow: 0 1px 3px rgba(0, 0, 0, .8); }
+  .et2d { position: absolute; z-index: 24; transform: translate(-50%, -50%); opacity: 0; white-space: nowrap; pointer-events: none;
+          font-family: 'Titillium Web', sans-serif; font-weight: 700; font-size: 36px; line-height: 1.1; color: #f8fafc;
+          background: rgba(10, 18, 32, .84); padding: 5px 16px 7px; border-radius: 12px; }
+  .et2d.grande { font-size: 50px; padding: 4px 18px 6px; }
+  .et2d.chat { background: #f1f5f9; color: #0f172a; font-weight: 600; font-size: 40px; border-radius: 26px 26px 6px 26px;
+               padding: 10px 24px 12px; box-shadow: 0 6px 18px rgba(0, 0, 0, .45); transform: translate(-96%, -100%); }
+</style>
+</head>
+<body>
+<div id="stage">
+  <canvas id="cielo"></canvas>
+  <canvas id="livello-scena"></canvas>
+  <div id="velo"></div>
+  <div id="fonte" data-componente="fonte-3d"></div>
+</div>
+<script type="application/json" id="dato-rilievo">/*DATO:rilievo*/</script>
+<script type="application/json" id="dato-confine">/*DATO:confine*/</script>
+<script type="application/json" id="dato-tempi">/*DATO:tempi*/</script>
+<script type="application/json" id="dato-sottotitoli">/*DATO:sottotitoli*/</script>
+<!--LIBRERIE-->
+<!--THREE-->
+<!--MOTORE3D-->
+<script>
+/* ============================================================ CONFIG ============ */
+const CONFIG = {
+  titolo: 'Colli Albani: perché qui la terra trema',
+  ente: 'pc-genzano',
+  formato: 'verticale',
+  capitoli: ['LA SCOSSA', 'IL VULCANO', 'LA STORIA', 'DUE NUMERI', 'IL RISCHIO', 'COSA FARE'],
+  capitoloDi: [0, 1, 1, 1, 2, 2, 2, 3, 3, 4, 4, 4, 5, 5, 5, 5],
+  hud: ['NOTTE A GENZANO', 'I COLLI ALBANI', 'QUIESCENTE', 'SOTTO DI NOI', 'GLI SCIAMI', 'LO SCIAME DEL 1989',
+        'IL TERREMOTO 1806', 'LA MAGNITUDO', 'L’INTENSITÀ', 'LA PREVISIONE', 'LA PERICOLOSITÀ', 'LE FONTI UFFICIALI',
+        'PRIMA', 'DURANTE', 'DOPO', 'IL TELEFONO'],
+  nota: 'SIMULAZIONE · NON IN SCALA',
+  fonteFinale: 'Fonti: INGV, Osservatorio Vesuviano · Colli Albani;\n' +
+               'Dipartimento della Protezione Civile, Io non rischio · Terremoto\n' +
+               'Sciame 1989: Amato e altri (1994) · 1806: CPTI15, DBMI15, CFTI5Med\n' +
+               'Zona sismica: Regione Lazio, DGR 387/2009\n' +
+               'Rilievo: Mapzen Terrain Tiles (AWS Open Data) da EU-DEM\n' +
+               '(Copernicus), ETOPO1 (NOAA), SRTM e GMTED (USGS)\n' +
+               'Luoghi e confine: © OpenStreetMap (ODbL)\n' +
+               'protezionecivilegenzano.it',
+  fonteRilievo: 'Rilievo: Mapzen Terrain Tiles (AWS Open Data) da EU-DEM (Copernicus),\nETOPO1 (NOAA), SRTM e GMTED (USGS) · Luoghi: © OpenStreetMap',
+  chiave: ['Genzano', 'bicchiere', 'lampadario', 'chat', 'vulcano', 'Colli', 'Albani', 'Albano', 'Nemi', 'crateri', 'bordo',
+           '36.000', 'INGV', 'quiescente', 'spento', 'acque', 'calde', 'gas', 'solleva', 'GPS', 'satelliti', 'sciami',
+           'piccole', '1989', '3.000', 'anno', '3,9', '1806', '5,6', 'ottavo', 'Mercalli', 'danni', 'magnitudo', 'energia',
+           'sola', "L'intensità", 'effetti', 'distanza', 'profondità', 'terreno', 'soffici', 'rilievi', 'prevedere',
+           'scientifiche', 'pericolosità', '2', '2B', 'forti', 'terremoti.ingv.it', 'social', 'prima', 'Fissa', 'pesanti',
+           'luce', 'correre', 'portante', 'tavolo', 'aspetta', 'chiudi', 'scarpe', 'ascensore', 'scale', 'attesa',
+           'telefono', '112', 'emergenza', 'soccorsi'],
+  modo: 'parole',
+  rilievo: { esagerazione: 2, basamento: 1500, laghi: [{ nome: 'Lago Albano', lat: 41.750, lon: 12.665, profondita: 167 },
+                                      { nome: 'Lago di Nemi', lat: 41.715, lon: 12.700, profondita: 33 }] }
+};
+function dato(nome) {
+  const e = document.getElementById('dato-' + nome), s = e ? e.textContent.trim() : '';
+  return !s || s.startsWith('/*DATO:') ? null : JSON.parse(s);
+}
+const RILIEVO = dato('rilievo'), CONFINE = dato('confine');
+const TEMPI = dato('tempi') || { scene: [11, 13, 10, 13, 10, 11, 16, 11, 15, 11, 10, 10, 13, 12, 14, 16].reduce((a, d) => { const s = a.length ? a[a.length - 1].inizio + a[a.length - 1].durata : 0; a.push({ inizio: s, durata: d }); return a; }, []), totale: 196 };
+const SOTT = dato('sottotitoli') || [];
+// le frasi lunghe si mostrano a pezzi (frasi intere, al massimo ~130 caratteri), così il sottotitolo resta su tre righe
+const FRASI = [];
+SOTT.forEach(f => {
+  const chiave = (f.chiave || []).concat(CONFIG.chiave), P = f.parole || [];
+  const parti = String(f.testo).trim().split(/\s+/);
+  if (f.testo.length <= 130 || P.length !== parti.length) { FRASI.push(Object.assign({}, f, { chiave })); return; }
+  let da = 0, n = 0;
+  const chiudi = (a) => {
+    FRASI.push({ inizio: da === 0 ? f.inizio : P[da].t0, fine: a === parti.length ? f.fine : P[a].t0 - .02,
+      testo: parti.slice(da, a).join(' '), parole: P.slice(da, a), chiave });
+    da = a;
+  };
+  for (let i = 0; i < parti.length; i++) {
+    n += parti[i].length + 1;
+    const fineFrase = /[.:;?!,]$/.test(parti[i]) && i < parti.length - 1;
+    const resto = parti.slice(i + 1).join(' ').length;
+    if (fineFrase && n > 45 && resto > 30) { chiudi(i + 1); n = 0; }
+  }
+  if (da < parti.length) chiudi(parti.length);
+});
+/* ============================================================ fine CONFIG ======= */
+
+(function () {
+  'use strict';
+  const M3 = window.Motore3D, IMP = window.IMP, THREE = window.THREE;
+  const P = new URLSearchParams(location.search);
+  const formato = P.get('formato') || CONFIG.formato, ente = CONFIG.ente;
+  const L = IMP.layout(formato), W = L.W, H = L.H, ORIZ = formato === 'orizzontale';
+  const SC = TEMPI.scene, TOTAL = TEMPI.totale || SC[SC.length - 1].inizio + SC[SC.length - 1].durata;
+  const S = i => SC[i].inizio, D = i => SC[i].durata, E = i => SC[i].inizio + SC[i].durata;
+  window.TOTAL = TOTAL; window.STAGE_W = W; window.STAGE_H = H;
+  document.title = CONFIG.titolo;
+  const { clamp, prog, mix, ease, hash } = M3;
+  const fin = M3.finestra;
+  const V = (x, y, z) => new THREE.Vector3(x, y, z);
+  const liscia = x => { x = clamp(x); return x * x * (3 - 2 * x); };
+  const esplodi = u => { u = clamp(u); return u * u * u * (u * (6 * u - 15) + 10); };   // parte e arriva piano
+
+  /* istante di una parola detta nella scena k (dai sottotitoli), con riserva in proporzione */
+  const norma = w => String(w).toLowerCase().normalize('NFC').replace(/[^\p{L}\p{N}]+/gu, '');
+  function parola(k, w, n = 0, riserva = 0.5) {
+    const f = SOTT[k];
+    if (f && f.parole) {
+      let c = 0;
+      for (const p of f.parole) if (norma(p.w) === norma(w) || norma(p.w).startsWith(norma(w)) && norma(w).length > 3) { if (c === n) return p.t0; c++; }
+    }
+    return S(k) + D(k) * riserva;
+  }
+  const dopo = (k, w, minimo, anticipo = .3, n = 0, riserva = .5) => Math.max(parola(k, w, n, riserva) - anticipo, minimo);
+  const fineVoce = k => { const f = SOTT[k]; return f && f.parole && f.parole.length ? f.parole[f.parole.length - 1].t1 : E(k) - 1.5; };
+
+  const stage = document.getElementById('stage');
+  const nCap = CONFIG.capitoli.length;
+  const stato = IMP.monta(stage, { ente, formato, hud: CONFIG.hud[0], passiHUD: nCap, nota: CONFIG.nota });
+  IMP.anteprima(stage);
+  const velo = document.getElementById('velo');
+  velo.style.width = W + 'px'; velo.style.height = H + 'px';
+
+  /* ---------------------------------------------------------------- cielo (gradiente) disegnato in 2D */
+  const cielo = document.getElementById('cielo');
+  cielo.width = 4; cielo.height = 256; cielo.style.width = W + 'px'; cielo.style.height = H + 'px';
+  const gCielo = cielo.getContext('2d');
+  let cieloChiave = '';
+  function dipingiCielo(alto, medio, basso) {
+    const k = alto + medio + basso;
+    if (k === cieloChiave) return;
+    cieloChiave = k;
+    const g = gCielo.createLinearGradient(0, 0, 0, 256);
+    g.addColorStop(0, alto); g.addColorStop(.55, medio); g.addColorStop(1, basso);
+    gCielo.fillStyle = g; gCielo.fillRect(0, 0, 4, 256);
+  }
+
+  const vicino = M3.creaRenderer(document.getElementById('livello-scena'), W, H, { scala: 0.8 });
+  const scena = new THREE.Scene();
+  const camera = M3.creaCamera(W, H, { fov: 30, zona: L.zona });
+
+  /* ---------------------------------------------------------------- luci */
+  const emi = new THREE.HemisphereLight(0xdfe9ff, 0x1a2236, 1.0); scena.add(emi);
+  const sole = new THREE.DirectionalLight(0xffffff, 1.4); sole.position.set(3, 7, 5); scena.add(sole);
+  const contro = new THREE.DirectionalLight(0x7fb4ff, 0.5); contro.position.set(-4, 3, -4); scena.add(contro);
+  function luci(cEmi, iEmi, cTerra, cSole, iSole, dirSole, iContro = .5) {
+    emi.color.set(cEmi); emi.groundColor.set(cTerra); emi.intensity = iEmi * 1.55;
+    sole.color.set(cSole); sole.intensity = iSole * 1.7; sole.position.set(dirSole[0], dirSole[1], dirSole[2]);
+    contro.intensity = iContro;
+  }
+
+  /* ================================================================ PERSONE: mani con cinque dita (quattro e il pollice) */
+  const PERSONE = [];
+  const matPelleM = new THREE.MeshStandardMaterial({ color: 0xd9a27a, roughness: .7 });
+  function manoD(lato) {
+    const g = new THREE.Group();
+    const palmo = new THREE.Mesh(new THREE.BoxGeometry(.075, .085, .045), matPelleM); palmo.position.y = -.045; g.add(palmo);
+    for (let d = 0; d < 4; d++) {
+      const f = new THREE.Mesh(new THREE.CapsuleGeometry(.011, .035, 3, 6), matPelleM);
+      f.position.set(.02, -.105, -.027 + d * .018); f.rotation.z = .25; g.add(f);
+    }
+    const pol = new THREE.Mesh(new THREE.CapsuleGeometry(.012, .03, 3, 6), matPelleM);
+    pol.position.set(.045, -.04, lato * .03); pol.rotation.z = -.8; g.add(pol);
+    g.userData.dita = 5;
+    return g;
+  }
+
+  /* ================================================================ CASA (x 5000, metri): la stessa del video «terremoto in casa» */
+  const XC = 5000;
+  const gCasa = new THREE.Group(); gCasa.position.set(XC, 0, 0); scena.add(gCasa);
+/*CASA*/
+  // stato di partenza degli oggetti che nel video «terremoto in casa» erano posati dall'animazione
+  scatola.position.copy(scatolaSu); vaso.position.copy(vasoSu);
+  biadesivi.forEach(b => { b.visible = false; });
+  cinghie.visible = staffaPiede.visible = false;
+  fermi.forEach(f => { f.fe.visible = false; });
+  aloni.forEach(a => { a.visible = false; });
+  zaino.parent.visible = false;                                    // il kit qui non serve
+  cartello.visible = false;
+  palo.position.z = -.08;
+  // bicchiere d'acqua e telefono sul tavolo (scena 0)
+  const bicchiere = new THREE.Group(); bicchiere.position.set(TX - .35, TH, TZ + .12); casa.add(bicchiere);
+  const vetro = cil(.04, .033, .12, tinta(0xdbeafe, { transparent: true, opacity: .45, roughness: .05 }), 16); vetro.position.y = .06; bicchiere.add(vetro);
+  const acquaB = cil(.036, .031, .075, tinta(0x7cc4f0, { transparent: true, opacity: .7, roughness: .1 }), 16); acquaB.position.y = .04; bicchiere.add(acquaB);
+  const telefono = new THREE.Group(); telefono.position.set(TX + .3, TH + .006, TZ + .05); telefono.rotation.y = .3; casa.add(telefono);
+  const telCorpo = box(.08, .009, .16, tinta(0x111827, { roughness: .4 })); telefono.add(telCorpo);
+  const matSchermo = base(0x0b1220);
+  const telSchermo = new THREE.Mesh(new THREE.PlaneGeometry(.07, .145), matSchermo); telSchermo.rotation.x = -Math.PI / 2; telSchermo.position.y = .005; telefono.add(telSchermo);
+  // le persone della scena «durante» e «dopo»
+  const adulto = persona(0x2e6da4, 1, 0x26324a); casa.add(adulto.root);
+  const ospite = persona(0x2e6da4, 1, 0x26324a); gCasa.add(ospite.root);
+  // fuori, all'area di attesa (scena 15): cartello e persone del quartiere
+  cartello.position.set(4.4, YT, 6.2);
+  const fuori = [persona(0x2e6da4, 1, 0x26324a), persona(0xb45309, 1, 0x334155), persona(0x15803d, .95, 0x1f2937), persona(0x9d174d, .72, 0x3b4b6b)];
+  fuori.forEach(p => { quartiere.add(p.root); p.scarpe(true); });
+  const POS_FUORI = [[3.2, 5.6, -.5], [5.0, 5.2, -.9], [3.9, 4.5, -.2], [4.4, 5.9, -.6]];
+
+  /* ---------------------------------------------------------------- aiuti */
+  function istanze(geo, mat, n, padre = scena) {
+    const m = new THREE.InstancedMesh(geo, mat, n); m.frustumCulled = false; padre.add(m);
+    const f = new THREE.Object3D();
+    return {
+      m, n,
+      metti(i, x, y, z, s = 1) { f.position.set(x, y, z); f.rotation.set(0, 0, 0); f.scale.setScalar(Math.max(s, 1e-4)); f.updateMatrix(); m.setMatrixAt(i, f.matrix); },
+      nascondi(i) { f.position.set(0, -5000, 0); f.scale.setScalar(1e-4); f.updateMatrix(); m.setMatrixAt(i, f.matrix); },
+      fine() { m.instanceMatrix.needsUpdate = true; }
+    };
+  }
+  function freccia(colore, lung = 1, r = .08) {
+    const g = new THREE.Group(), m = base(colore, { transparent: true, opacity: 0, depthWrite: false });
+    const st = new THREE.Mesh(new THREE.CylinderGeometry(r, r, 1, 12), m); g.add(st);
+    const pu = new THREE.Mesh(new THREE.ConeGeometry(r * 2.8, r * 6, 16), m); g.add(pu);
+    g.userData = { m };
+    g.lunghezza = l => { l = Math.max(l, .001); st.scale.y = l; st.position.y = l / 2; pu.position.y = l + r * 3; };
+    g.lunghezza(lung);
+    return g;
+  }
+
+  /* ================================================================ RILIEVO VERO (origine, km): i Colli Albani */
+  const datiRilievo = RILIEVO || M3.rilievoDiProva();
+  const ril = M3.rilievo(datiRilievo, Object.assign({}, CONFIG.rilievo));
+  scena.add(ril.gruppo);
+  const taglio = ril.taglio({ lungo: 'parallelo', tieni: 'nord' });
+  const LAT_TAGLIO = 41.738;
+  // luoghi da OpenStreetMap (Nominatim, 10/12/2026)
+  const LUO = { genzano: [41.70676, 12.68983], albano: [41.72889, 12.65827], nemi: [41.72002, 12.7134], ariccia: [41.72071, 12.67135],
+                castel: [41.74252, 12.64888], rocca: [41.76076, 12.70961], marino: [41.76979, 12.65861], velletri: [41.6867, 12.77704],
+                cavo: [41.75217, 12.71009] };
+  const LAGO_A = [41.750, 12.665], LAGO_N = [41.716, 12.701];
+  const EPI_1806 = [41.72, 12.73];                                  // CPTI15, epicentro stimato
+  const R = (lat, lon, m = 0) => ril.sopra(lat, lon, m).toArray();
+  const sulR = (lat, lon, m) => () => ril.sopra(lat, lon, m);
+
+  // confine del Comune di Genzano di Roma (OpenStreetMap), un tubo posato sul rilievo
+  const confine = (() => {
+    const pts = (CONFINE && CONFINE.confine) || [[41.70, 12.67], [41.70, 12.72], [41.66, 12.72], [41.66, 12.67]];
+    const v = pts.map(([la, lo]) => ril.sopra(la, lo, 25));
+    const curva = new THREE.CatmullRomCurve3(v, true, 'catmullrom', .1);
+    const mat = base(0xf97316, { transparent: true, opacity: 0, depthWrite: false });
+    const m = new THREE.Mesh(new THREE.TubeGeometry(curva, 600, .045, 6, true), mat); m.renderOrder = 4; scena.add(m);
+    let la = 0, lo = 0; pts.forEach(p => { la += p[0]; lo += p[1]; });
+    return { m, mat, centro: [la / pts.length, lo / pts.length] };
+  })();
+
+  // punti delle scosse (sciami): piccole sfere posate sul rilievo, che compaiono con un lampo
+  const NPU = 260;
+  const punti = istanze(new THREE.SphereGeometry(.06, 10, 8), base(0xfacc15, { transparent: true, opacity: .92 }), NPU);
+  const PUNTI4 = [], PUNTI5 = [];
+  for (let i = 0; i < NPU; i++) {
+    // scena 4: sciami generici sparsi sul vulcano, a gruppi vicini nel tempo
+    const gruppo = Math.floor(i / 40), cG = [[41.745, 12.655], [41.715, 12.715], [41.765, 12.69], [41.73, 12.64], [41.70, 12.68], [41.755, 12.725], [41.735, 12.695]][gruppo % 7];
+    PUNTI4.push({ lat: cG[0] + (hash(i * 1.7) - .5) * .022, lon: cG[1] + (hash(i * 2.9) - .5) * .028, t: gruppo * 1.15 + hash(i * 4.3) * .8, s: .45 + hash(i * 5.1) * .9 });
+    // scena 5: lo sciame del 1989 sotto il settore occidentale, vicino al Lago Albano (posizioni indicative)
+    const a = hash(i * 3.3) * Math.PI * 2, r = Math.sqrt(hash(i * 7.7));
+    PUNTI5.push({ lat: 41.748 + Math.sin(a) * r * .02, lon: 12.648 + Math.cos(a) * r * .022, t: hash(i * 9.1), s: .4 + Math.pow(hash(i * 6.3), 3) * 1.3 });
+  }
+  // anelli d'onda sul rilievo (1806): una linea che segue il terreno, ricalcolata a ogni fotogramma
+  function anelloRil(colore) {
+    const n = 150, pal = istanze(new THREE.SphereGeometry(.07, 8, 6), base(colore, { transparent: true, opacity: 0, depthWrite: false }), n);
+    pal.m.renderOrder = 5;
+    return {
+      m: pal.m, mat: pal.m.material,
+      metti(lat, lon, rKm) {
+        const kLat = 1 / 111.2, kLon = 1 / (111.2 * Math.cos(lat * Math.PI / 180));
+        for (let i = 0; i < n; i++) {
+          const a = i / n * Math.PI * 2, la = lat + Math.sin(a) * rKm * kLat, lo = lon + Math.cos(a) * rKm * kLon;
+          if (la < 41.621 || la > 41.799 || lo < 12.581 || lo > 12.779) { pal.nascondi(i); continue; }
+          const p = ril.sopra(la, lo, 40); pal.metti(i, p.x, p.y, p.z, 1);
+        }
+        pal.fine();
+      }
+    };
+  }
+  const ANELLI = [0, 1, 2, 3].map(() => anelloRil(0xef4444));
+  const stella = new THREE.Mesh(new THREE.OctahedronGeometry(.16, 0), base(0xef4444)); scena.add(stella);
+
+  // sotto terra (scena 3): acque calde e gas che risalgono nella faccia del taglio
+  const NB = 120;
+  const bolle = istanze(new THREE.SphereGeometry(.05, 8, 6), base(0xfb923c, { transparent: true, opacity: .9 }), NB);
+  const bolleGas = istanze(new THREE.SphereGeometry(.045, 8, 6), base(0xe2e8f0, { transparent: true, opacity: .8 }), NB);
+  const frecceSu = [12.635, 12.65, 12.665].map(() => { const f = freccia(0x22c55e, .5, .03); scena.add(f); return f; });
+  const SU_LAT = 41.745;
+  // stazioni GPS (posizioni indicative, vicino ai paesi) e un satellite
+  const GPS = [LUO.marino, LUO.nemi, LUO.rocca, LUO.castel].map(p => {
+    const g = new THREE.Group();
+    const palo = cil(.012, .012, .3, tinta(0xe2e8f0, { metalness: .5 }), 8); palo.position.y = .15; g.add(palo);
+    const antenna = cil(.07, .05, .04, tinta(0xf8fafc, { emissive: 0x38bdf8, emissiveIntensity: .6 }), 16); antenna.position.y = .32; g.add(antenna);
+    g.position.copy(ril.sopra(p[0], p[1], 0)); g.scale.setScalar(.001); scena.add(g); return g;
+  });
+  const satellite = new THREE.Group(); scena.add(satellite);
+  const satCorpo = box(.25, .18, .18, tinta(0xd4d4d8, { metalness: .6, roughness: .3 })); satellite.add(satCorpo);
+  [-1, 1].forEach(s => { const pa = box(.5, .02, .22, tinta(0x1e3a8a, { metalness: .4, roughness: .3, emissive: 0x1e40af, emissiveIntensity: .3 })); pa.position.x = s * .4; satellite.add(pa); });
+  const fascio = new THREE.Mesh(new THREE.ConeGeometry(1.4, 3, 32, 1, true), base(0x38bdf8, { transparent: true, opacity: 0, depthWrite: false, side: THREE.DoubleSide }));
+  fascio.position.y = -1.6; satellite.add(fascio);
+
+  /* ================================================================ SCHEMA MAGNITUDO E INTENSITÀ (x 3000, metri) */
+  const XM = 3000;
+  const gM = new THREE.Group(); gM.position.set(XM, 0, 0); scena.add(gM);
+  const texStrati = (() => {
+    const c = document.createElement('canvas'); c.width = 64; c.height = 256; const g = c.getContext('2d');
+    [['#8b6b4a', 0, 26], ['#a58a64', 26, 70], ['#6b5a4c', 70, 140], ['#4b4440', 140, 256]].forEach(([col, a, b]) => { g.fillStyle = col; g.fillRect(0, a, 64, b - a); });
+    return new THREE.CanvasTexture(c);
+  })();
+  const matStrati = new THREE.MeshStandardMaterial({ map: texStrati, roughness: 1 });
+  const PROF = 14;
+  // blocco di terreno in spaccato: sopra prato, ai lati gli strati; la collina e il terreno soffice sono a destra
+  const bloccoM = new THREE.Mesh(new THREE.BoxGeometry(60, PROF, 26), [matStrati, matStrati, tinta(0x6f9a4c, { roughness: 1 }), matStrati, matStrati, matStrati]);
+  bloccoM.position.set(14, -PROF / 2, -13); gM.add(bloccoM);
+  const morbido = box(13, .2, 6, tinta(0xc9a86a, { roughness: 1 })); morbido.position.set(31, .05, -11); gM.add(morbido);
+  const collina = new THREE.Mesh(new THREE.ConeGeometry(7, 4.5, 40), tinta(0x6a9447, { roughness: 1 })); collina.position.set(32, 2.25, -20); gM.add(collina);
+  const IPO = V(-2, -9, .08), EPI = V(-2, 0, -.9);
+  const ipocentro = new THREE.Mesh(new THREE.SphereGeometry(.7, 20, 14), base(0xffd54a)); ipocentro.position.copy(IPO); gM.add(ipocentro);
+  const guscio = new THREE.Mesh(new THREE.RingGeometry(.84, 1, 64), base(0xfacc15, { transparent: true, opacity: 0, depthWrite: false, side: THREE.DoubleSide })); guscio.position.copy(IPO); gM.add(guscio);
+  const tratteggio = new THREE.Group(); gM.add(tratteggio);
+  for (let i = 0; i < 8; i++) { const s = box(.18, .7, .18, base(0xf8fafc)); s.position.set(IPO.x, IPO.y + .6 + i * 1.05, .1); tratteggio.add(s); }
+  const epicentro = new THREE.Mesh(new THREE.RingGeometry(.6, 1.0, 32), base(0xef4444, { side: THREE.DoubleSide })); epicentro.rotation.x = -Math.PI / 2; epicentro.position.set(EPI.x, .08, 0); gM.add(epicentro);
+  const ondeM = [0, 1, 2, 3].map(() => { const m = new THREE.Mesh(new THREE.RingGeometry(.94, 1, 64, 1, 0, Math.PI), base(0xfacc15, { transparent: true, opacity: 0, depthWrite: false, side: THREE.DoubleSide })); m.rotation.x = -Math.PI / 2; m.position.set(EPI.x, .12, 0); gM.add(m); return m; });
+  // le case dello schema: vicina, lontana sulla roccia, lontana sul terreno soffice, lontana in cima alla collina
+  function casetta(colTetto) {
+    const g = new THREE.Group();
+    const muri = box(2.4, 2.2, 2.2, tinta(0xf1ede4, { roughness: .9 })); muri.position.y = 1.1; g.add(muri);
+    const t = new THREE.Mesh(new THREE.ConeGeometry(1.9, 1.2, 4), tinta(colTetto, { roughness: .8 })); t.position.y = 2.8; t.rotation.y = Math.PI / 4; g.add(t);
+    [-1, 1].forEach(s => { const f = box(.5, .55, .04, base(0x9cc6ea)); f.position.set(s * .6, 1.3, 1.11); g.add(f); });
+    const alone = new THREE.Mesh(new THREE.CircleGeometry(2.3, 40), base(0xffffff, { transparent: true, opacity: 0, depthWrite: false })); alone.rotation.x = -Math.PI / 2; alone.position.y = .15; g.add(alone);
+    g.userData.alone = alone; return g;
+  }
+  const CASE = [
+    { x: 7, y: 0, z: -6, a: 1.0, col: 0xef4444, nome: 'vicina' },
+    { x: 31, y: 0, z: -3.6, a: .28, col: 0xfacc15, nome: 'roccia' },
+    { x: 31, y: .15, z: -11, a: .62, col: 0xf97316, nome: 'soffice' },
+    { x: 32, y: 4.4, z: -20, a: .62, col: 0xf97316, nome: 'cima' }
+  ].map(c => { const g = casetta(0xb4533a); g.position.set(c.x, c.y, c.z); gM.add(g); return Object.assign(c, { g }); });
+
+  /* ================================================================ TELECAMERA */
+  scena.updateMatrixWorld(true);
+  const K = [];
+  const chiave = (t, b, az, el, d, extra = {}) => K.push(Object.assign({ t, bersaglio: b, az, el, dist: d, fov: b[0] > 1500 ? 40 : 30 }, extra));
+  const tieni = (k, b, az, el, d) => chiave(E(k) - .12, b, az, el, d);
+  const CUT = [];
+  const taglia = (tc, prima, dopo2) => { CUT.push(tc); chiave(tc - .05, ...prima); chiave(tc + .05, ...dopo2); };
+  const cs = (x, y, z) => [XC + x, y, z];
+  const ms = (x, y, z) => [XM + x, y, z];
+  // 0: la stanza di notte, il tavolo col bicchiere
+  const tVib = dopo(0, 'bicchiere', S(0) + 1.4, .2), tOsc = dopo(0, 'lampadario', tVib + 1, .2), tChat = dopo(0, 'chat', tOsc + 1.2, .2);
+  const v0 = [cs(TX - .05, .85, TZ + .05), 335, 32, 4.4], v0b = [cs(TX - .05, .8, TZ + .1), 338, 40, 3.0];
+  chiave(0, ...v0);
+  chiave(tChat - .6, ...v0b);
+  tieni(0, ...v0b);
+  // 1: il volo sul rilievo, dall'alto verso i laghi
+  const vLarga = [R(41.715, 12.68, 0), 0, 50, 58], vLaghi = [R(41.728, 12.684, 0), 10, 46, 30];
+  taglia(S(1), v0b, vLarga);
+  const tColli = dopo(1, 'Colli', S(1) + 2.4, .2), tLaghi = dopo(1, 'laghi', tColli + 2.2, .4), tGenz = dopo(1, 'Genzano', tLaghi + 2.6, .4);
+  chiave(tColli - .2, ...vLarga);
+  chiave(tLaghi - .2, ...vLaghi);
+  const vGenz = [R(41.712, 12.695, 0), 18, 44, 16];
+  chiave(tGenz - 1.6, ...vLaghi);
+  chiave(tGenz - .2, ...vGenz);
+  tieni(1, ...vGenz);
+  // 2: l'ultima eruzione e il vulcano quiescente: orbita lenta e larga
+  const t36 = dopo(2, '36.000', S(2) + 1.4, .5), tQuie = dopo(2, 'quiescente', t36 + 2.4, .5);
+  const v2 = [R(41.74, 12.68, 0), 330, 40, 40], v2b = [R(41.74, 12.68, 0), 345, 42, 37];
+  chiave(S(2) + 1.2, ...v2);
+  chiave(tQuie - 1.2, ...v2);
+  chiave(tQuie - .2, ...v2b);
+  tieni(2, ...v2b);
+  // 3: lo spaccato sotto il Lago Albano, poi in superficie con GPS e satellite
+  const tAcque = dopo(3, 'acque', S(3) + 1.6, .4), tSoll = dopo(3, 'solleva', tAcque + 2.6, .6), tGps = dopo(3, 'GPS', tSoll + 2.4, .8);
+  const vT = [R(LAT_TAGLIO, 12.66, -700), 0, 8, 27], vSu = [R(41.752, 12.655, 0), 12, 42, 21], vGps = [R(41.75, 12.68, 0), 5, 48, 33];
+  chiave(S(3) + .2, ...v2b);
+  chiave(S(3) + 1.5, ...vT);
+  chiave(tSoll - .6, ...vT);
+  chiave(tSoll + .6, ...vSu);
+  chiave(tGps - 1.0, ...vSu);
+  chiave(tGps + .2, ...vGps);
+  tieni(3, ...vGps);
+  // 4: sciami, vista dall'alto
+  const tSci = dopo(4, 'sciami', S(4) + 1.4, .3);
+  const v4 = [R(41.735, 12.68, 0), 0, 62, 40];
+  chiave(S(4) + 1.2, ...v4);
+  tieni(4, ...v4);
+  // 5: lo sciame del 1989, verso il settore occidentale
+  const t89 = dopo(5, '1989', S(5) + 1.2, .4), t39 = dopo(5, '3,9', t89 + 2.6, .6);
+  const v5 = [R(41.748, 12.652, 0), 8, 52, 22];
+  chiave(S(5) + .2, ...v4);
+  chiave(t89 - .3, ...v5);
+  tieni(5, ...v5);
+  // 6: il terremoto del 1806
+  const t1806 = dopo(6, '1806', S(6) + 1.6, .4), tOtt = dopo(6, 'ottavo', t1806 + 3, .6);
+  const v6 = [R(41.712, 12.71, 0), 352, 50, 27];
+  chiave(S(6) + .2, ...v5);
+  chiave(S(6) + 1.6, ...v6);
+  tieni(6, ...v6);
+  // 7: lo schema in spaccato: ipocentro, epicentro, energia
+  const tMag = dopo(7, 'magnitudo', S(7) + 2.0, .3), tSola = dopo(7, 'sola', tMag + 2.0, .5);
+  const v7 = [ms(4, -3, 0), 0, 14, 52], v8 = [ms(20, 0, -11), 346, 40, 92];
+  taglia(S(7), v6, v7);
+  chiave(S(7) + 1.0, ...v7);
+  tieni(7, ...v7);
+  // 8: le case: distanza, terreno soffice, cima
+  const tInt = dopo(8, "L'intensità", S(8) + .8, .3), tTer = dopo(8, 'terreno', tInt + 3.4, .6), tSof = dopo(8, 'soffici', tTer + 1.2, .5);
+  chiave(S(8) + 1.4, ...v8);
+  tieni(8, ...v8);
+  // 9: la previsione: il rilievo largo
+  const tPrev = dopo(9, 'prevedere', S(9) + 1.4, .6), tAnn = dopo(9, 'annuncia', tPrev + 2.4, .5);
+  const v9 = [R(41.715, 12.68, 0), 0, 38, 55], v9b = [R(41.715, 12.68, 0), 12, 42, 50];
+  taglia(S(9), v8, v9);
+  chiave(S(9) + .4, ...v9);
+  chiave(tAnn - 1.1, ...v9);
+  chiave(tAnn - .2, ...v9b);
+  tieni(9, ...v9b);
+  // 10: la pericolosità: il territorio di Genzano
+  const tZona = dopo(10, 'zona', S(10) + 2.2, .3), tForti = dopo(10, 'forti', tZona + 2.2, .6);
+  const v10 = [R(confine.centro[0], confine.centro[1], 0), 0, 56, 34];
+  chiave(S(10) + 1.6, ...v10);
+  tieni(10, ...v10);
+  // 11: le fonti ufficiali
+  const tIngv = dopo(11, 'terremoti.ingv.it', S(11) + 1.6, 1.4), tSoc = dopo(11, 'social', tIngv + 2.4, .6);
+  const v11 = [R(41.715, 12.68, 0), 350, 40, 50];
+  chiave(S(11) + 1.4, ...v11);
+  tieni(11, ...v11);
+  // 12: prima: la libreria fissata, gli oggetti pesanti in basso, gas acqua e luce
+  const tFissa = dopo(12, 'Fissa', S(12) + 1.4, .3), tPes = dopo(12, 'pesanti', tFissa + 2.2, .4), tGasK = dopo(12, 'gas', tPes + 2.0, .6);
+  const vLib = [cs(-1.5, 1.3, -1.8), 352, 18, 6.8], vGas = [cs(2.6, .65, .75), 90, 22, 3.4];
+  taglia(S(12), v11, vLib);
+  chiave(S(12) + .3, ...vLib);
+  chiave(tGasK - 1.3, ...vLib);
+  chiave(tGasK - .1, ...vGas);
+  tieni(12, ...vGas);
+  // 13: durante: la stanza intera dall'alto, la persona sotto il tavolo
+  const tCorr = dopo(13, 'correre', S(13) + 1.2, .4), tRip = dopo(13, 'riparati', tCorr + 1.2, .3), tAsp = dopo(13, 'aspetta', tRip + 2.6, .4);
+  const v13 = [cs(.2, .5, .4), 352, 46, 7.6];
+  taglia(S(13), vGas, v13);
+  chiave(S(13) + .3, ...v13);
+  tieni(13, ...v13);
+  // 14: dopo: valvole e scarpe, poi il pianerottolo con le scale, poi fuori verso l'area di attesa
+  const tChiudi = dopo(14, 'chiudi', S(14) + 1.0, .3), tScarpe = dopo(14, 'scarpe', tChiudi + 2.4, .4);
+  const tEsci = dopo(14, 'esci', tScarpe + 1.2, .3), tScale = dopo(14, 'scale', tEsci + 1.4, .4), tAtt = dopo(14, 'Raggiungi', tScale + 1.0, .3);
+  const v14 = [cs(2.1, .6, .6), 25, 40, 6.2], vPian = [cs(XP - .2, 1.0, .5), 345, 30, 6.4], vFuori = [cs(4.2, YT + 1.4, 5.0), 20, 30, 11];
+  chiave(S(14) + .2, ...v13);
+  chiave(S(14) + 1.0, ...v14);
+  chiave(tEsci - .1, ...v14);
+  taglia(tEsci + .2, v14, vPian);
+  chiave(tAtt - .2, ...vPian);
+  taglia(tAtt, vPian, vFuori);
+  tieni(14, ...vFuori);
+  // 15: all'area di attesa: il telefono e il 112
+  const tTel = dopo(15, 'telefono', S(15) + 1.0, .5), t112 = dopo(15, '112', tTel + 1.6, .5);
+  const tFineVoce = fineVoce(15), tChiusura = Math.max(tFineVoce + .4, E(15) - 3.6);
+  const v15 = [cs(4.1, YT + 1.3, 5.4), 15, 22, 7.5];
+  chiave(S(15) + 1.0, ...v15);
+  chiave(TOTAL, ...v15);
+  const cam = M3.telecamera(camera, K, { estensione: 260 });
+
+  /* ================================================================ SCHEDE */
+  const SCH = [];
+  const scheda = (id, titolo, sotto, punto, verso, inizio, fine, colore, cy = null) => SCH.push({ id, titolo, sotto, punto, verso, inizio, fine, colore, cy });
+  const vs = (dx, dy) => ORIZ ? { dx: dx * 1.4, dy: dy * .7 } : { dx, dy };
+  const inG = (g, x, y, z) => () => g.localToWorld(V(x, y, z));
+  const ROSSO = '#ef4444', VERDE = '#22c55e', AMBRA = '#facc15', AZZURRO = '#38bdf8', ARANCIO = '#f97316';
+  // 1
+  scheda('colli', 'Colli Albani', 'UN VULCANO SOTTO I CASTELLI ROMANI', null, null, tColli, tLaghi - .45, ARANCIO);
+  scheda('genzano', 'Genzano', 'SUL BORDO DEL CRATERE DI NEMI', sulR(LUO.genzano[0], LUO.genzano[1], 30), vs(-160, 260), tGenz, E(1) - .3, ARANCIO);
+  // 2
+  scheda('eruzione', 'Ultima eruzione', 'CIRCA 36.000 ANNI FA', null, null, t36, tQuie - 1.35, ARANCIO);
+  scheda('quiescente', 'Quiescente, non spento', 'COSÌ LO DEFINISCE L’INGV', null, null, tQuie, E(2) - .3, ROSSO);
+  // 3
+  scheda('acque', 'Acque calde e gas', 'RISALGONO DAL PROFONDO', null, null, tAcque + .2, tSoll - .75, ARANCIO, 'alto');
+  scheda('suolo', 'Il suolo si solleva', 'IN ALCUNI PUNTI, PIANO PIANO', sulR(SU_LAT, 12.65, 150), vs(-150, -280), tSoll + .75, tGps - 1.15, VERDE);
+  scheda('gps', 'Stazioni GPS e satelliti', 'L’INGV MISURA OGNI MOVIMENTO', sulR(LUO.marino[0], LUO.marino[1], 160), vs(150, -300), tGps + .35, E(3) - .3, AZZURRO);
+  // 4
+  scheda('sciami', 'Sciami sismici', 'TANTE SCOSSE, DI SOLITO PICCOLE', null, null, tSci, E(4) - .3, AMBRA);
+  // 5
+  scheda('s1989', 'Lo sciame del 1989', 'OLTRE 3.000 SCOSSE IN CIRCA UN ANNO', sulR(41.748, 12.648, 60), vs(-120, -330), t89, t39 - .2, AMBRA);
+  scheda('m39', 'Magnitudo massima 3,9', 'LE SCOSSE PIÙ FORTI', null, null, t39, E(5) - .3, AMBRA, 'basso');
+  // 6
+  scheda('s1806', '26 agosto 1806', 'MAGNITUDO 5,6 · EPICENTRO STIMATO', sulR(EPI_1806[0], EPI_1806[1], 120), vs(120, -320), t1806, tOtt - .2, ROSSO);
+  scheda('viii', 'Genzano: VIII grado Mercalli', 'GRAVI DANNI, CON MORTI E FERITI', sulR(LUO.genzano[0], LUO.genzano[1], 30), vs(-140, 280), tOtt, E(6) - .3, ROSSO);
+  // 7
+  scheda('ipo', 'Magnitudo', 'L’ENERGIA LIBERATA', inG(gM, IPO.x, IPO.y, IPO.z), vs(230, -170), tMag, E(7) - .3, AMBRA);
+  scheda('sola', 'Una sola', 'PER OGNI TERREMOTO', null, null, tSola, E(7) - .3, AMBRA, 'alto');
+  // 8
+  scheda('int', 'Intensità', 'GLI EFFETTI, PAESE PER PAESE', inG(gM, 7, 3.6, -6), vs(-120, -300), tInt + .4, tTer - .2, ARANCIO);
+  scheda('soffice', 'Terreno soffice e cime', 'LO SCUOTIMENTO È MAGGIORE', inG(gM, 31, 1.8, -11), vs(-140, 300), tSof, E(8) - .3, ARANCIO);
+  // 9
+  scheda('prev', 'Nessuno può prevederlo', 'QUANDO, DOVE, CON QUALE FORZA', null, null, tPrev, tAnn - 1.25, ROSSO);
+  scheda('annuncio', 'Scossa annunciata per un giorno?', 'NESSUNA BASE SCIENTIFICA', null, null, tAnn + .1, E(9) - .3, ROSSO, 'basso');
+  // 10
+  scheda('zona', 'Zona sismica 2', 'SOTTOZONA 2B', sulR(confine.centro[0], confine.centro[1], 60), vs(-150, -320), tZona, E(10) - .3, ARANCIO);
+  scheda('forti', 'Forti terremoti', 'QUI SONO POSSIBILI', null, null, tForti, E(10) - .3, ROSSO, 'basso');
+  // 11
+  scheda('ingv', 'terremoti.ingv.it', 'I DATI UFFICIALI DOPO UNA SCOSSA', null, null, tIngv, E(11) - .3, AZZURRO);
+  scheda('social', 'Non le voci sui social', '', null, null, tSoc, E(11) - .3, ROSSO, 'basso');
+  // 12
+  scheda('staffe', 'Fissa i mobili alti', 'CON STAFFE E TASSELLI', () => casa.localToWorld(V(LBX + .42, LBH - .1, -2.4)), vs(170, -230), tFissa + .9, tGasK - 1.45, VERDE);
+  scheda('pesanti', 'Oggetti pesanti in basso', '', () => scatola.getWorldPosition(V(0, 0, 0)), vs(-120, 230), tPes + 1.4, tGasK - 1.45, VERDE);
+  scheda('valvole', 'Gas, acqua e luce', 'IMPARA DOVE SI CHIUDONO', () => gas.localToWorld(V(-.13, .42, 0)), vs(-150, -260), tGasK + .3, E(12) - .3, AMBRA);
+  // 13
+  scheda('fuori', 'Non correre fuori', 'DURANTE LA SCOSSA', null, null, tCorr, tRip - .15, ROSSO, 'alto');
+  scheda('tavolo', 'Sotto un tavolo robusto', 'O VICINO A UN MURO PORTANTE', () => casa.localToWorld(V(TX, TH + .05, TZ)), vs(110, -300), tRip + .1, E(13) - .3, VERDE);
+  scheda('aspetta', 'Aspetta che finisca', '', null, null, tAsp, E(13) - .3, VERDE, 'basso');
+  // 14
+  scheda('chiudi', 'Chiudi gas, acqua e luce', 'POI METTI LE SCARPE', () => gas.localToWorld(V(-.13, .42, 0)), vs(-160, -260), tChiudi + .3, tEsci - .2, AMBRA);
+  scheda('noasc', 'Niente ascensore', 'ATTENTO ALLE SCALE', () => xAsc.getWorldPosition(V(0, 0, 0)), vs(-120, -260), tEsci + .9, tAtt - .2, ROSSO);
+  scheda('attesa', 'Area di attesa', 'LA PIÙ VICINA', () => cartello.localToWorld(V(0, 2.2, 0)), vs(-160, -240), tAtt + .9, E(14) - .3, VERDE);
+  // 15
+  scheda('tel', 'Telefono', 'IL MENO POSSIBILE', null, null, tTel, t112 - .2, AZZURRO, 'alto');
+  scheda('n112', '112 solo per emergenze', 'LE LINEE SERVONO AI SOCCORSI', null, null, t112, tChiusura - .2, ROSSO, 'alto');
+  scheda('aree', 'Le aree di attesa di Genzano', 'PROTEZIONECIVILEGENZANO.IT', null, null, tChiusura + .2, TOTAL + 1, VERDE, 'alto');
+  const PROBLEMI_TEMPI = M3.controllaTempi(cam, SCH.map(s => ({ id: s.id, inizio: s.inizio, fine: s.fine })), []);
+  PROBLEMI_TEMPI.forEach(p => console.warn('Controllo tempi:', p.chi.join(', '), '·', p.dettagli));
+
+  const fonte = document.getElementById('fonte');
+  fonte.style.fontFamily = IMP.ENTI[ente].font.testo;
+  // etichette 2D leggibili (testo vero sopra il 3D, mai meno di 34 px)
+  const ET = [];
+  const et2d = (testo, punto, op, classe = '', fisso = null) => {
+    const el = document.createElement('div'); el.className = 'et2d' + (classe ? ' ' + classe : ''); el.textContent = testo;
+    el.dataset.componente = 'etichetta-3d'; document.getElementById('stage').appendChild(el); ET.push({ el, punto, op, fisso }); return el;
+  };
+  et2d('L’avete sentita?', () => telefono.localToWorld(V(0, .02, 0)), (t, k) => k === 0 ? fin(t, tChat + .1, E(0) - .2, .3, .3) : 0, 'chat');
+  const tAlb = dopo(1, 'Albano', tLaghi, .3), tNem = dopo(1, 'Nemi', tAlb + .4, .3);
+  et2d('Lago Albano', sulR(LAGO_A[0], LAGO_A[1], 80), (t, k) => k === 1 ? fin(t, tAlb, tGenz - 1.7, .3, .3) : 0);
+  et2d('Lago di Nemi', sulR(LAGO_N[0] + .004, LAGO_N[1], 80), (t, k) => k === 1 ? fin(t, tNem, tGenz - 1.7, .3, .3) : 0);
+  const luogo = (nome, p, kk, da, a) => et2d(nome, sulR(p[0], p[1], 120), (t, k) => kk.includes(k) ? fin(t, da(k), a(k), .4, .3) : 0);
+  luogo('Albano', LUO.albano, [2, 9], k => k === 2 ? S(2) + 1.3 : S(9) + .5, k => E(k) - .3);
+  luogo('Genzano', LUO.genzano, [2, 4, 9, 11], k => S(k) + (k === 4 ? 1.3 : k === 2 ? 1.3 : .6), k => E(k) - .3);
+  luogo('Velletri', LUO.velletri, [6], k => S(6) + 1.8, k => t1806 - .3);
+  luogo('Marino', LUO.marino, [2, 9], k => S(k) + 1.3, k => E(k) - .3);
+  luogo('Rocca di Papa', LUO.rocca, [2], k => S(2) + 1.3, k => E(2) - .3);
+  et2d('Comune di Genzano di Roma', sulR(41.66, 12.70, 100), (t, k) => k === 10 ? fin(t, S(10) + 1.7, tZona - .3, .4, .3) : 0);
+  // schema: ipocentro ed epicentro, e le condizioni delle case
+  et2d('ipocentro', inG(gM, IPO.x + 4.6, IPO.y, 0), (t, k) => k === 7 ? fin(t, S(7) + 1.1, tMag - .2, .4, .3) : 0);
+  et2d('epicentro', inG(gM, EPI.x, 2.2, 0), (t, k) => k === 7 ? fin(t, S(7) + 1.1, tMag - .2, .4, .3) : 0);
+  et2d('vicino', inG(gM, 7, 4.6, -6), (t, k) => k === 8 ? fin(t, S(8) + 1.5, tInt + .1, .4, .3) : 0);
+  et2d('lontano', inG(gM, 31, 4.6, -3.6), (t, k) => k === 8 ? fin(t, S(8) + 1.5, tInt + .1, .4, .3) : 0);
+  et2d('roccia', inG(gM, 31, -1.0, -1.2), (t, k) => k === 8 ? fin(t, tTer, E(8) - .3, .4, .3) : 0);
+  et2d('terreno soffice', inG(gM, 31, .7, -7.2), (t, k) => k === 8 ? fin(t, tTer, tSof - .15, .4, .3) : 0);
+  et2d('in cima', inG(gM, 32, 8.6, -20), (t, k) => k === 8 ? fin(t, tTer, E(8) - .3, .4, .3) : 0);
+  const sceneA = t => { let k = 0; SC.forEach((s, i) => { if (t >= s.inizio) k = i; }); return k; };
+  let tAttuale = 0, proiezioni = {};
+
+  /* ================================================================ ANIMAZIONE (tutto calcolato da t) */
+  function cammina(p, a, b, t, t0, dur) {          // posizione e fase del passo lungo il segmento a→b
+    const u = prog(t, t0, dur), s = ease.morbida(u);
+    p.set(mix(a.x, b.x, s), a.y || 0, mix(a.z, b.z, s));
+    return u > 0 && u < 1 ? (t - t0) * 9 : 0;
+  }
+  const tremito = (t, a, k) => V(a * (.05 * Math.sin(t * 14.5 + k) + .03 * Math.sin(t * 23.3 + 1.7 + k)), a * .012 * Math.sin(t * 31 + k),
+                                 a * (.035 * Math.sin(t * 17.9 + 2.1 + k) + .025 * Math.sin(t * 27.1 + k)));
+  const lampeggio = (t, t0, dur) => fin(t, t0 - .1, t0 + dur, .25, .4) * (.55 + .45 * Math.sin((t - t0) * 9));
+  const tScossa = tCorr - .6, tFine13 = tAsp + 2.2;
+  function ampiezza(t, k) {
+    if (k === 0) return .18 * fin(t, tVib - .2, tChat + .8, .5, 1.2);
+    if (k === 13) return liscia(prog(t, S(13) + .3, .6)) * (1 - liscia(prog(t, tFine13, 1.6)));
+    return 0;
+  }
+  function nascondiTutto() {
+    ril.gruppo.visible = confine.m.visible = punti.m.visible = stella.visible = false;
+    bolle.m.visible = bolleGas.m.visible = satellite.visible = false;
+    ANELLI.forEach(a => { a.m.visible = false; });
+    frecceSu.forEach(f => { f.visible = false; });
+    GPS.forEach(g => { g.visible = false; });
+    gM.visible = gCasa.visible = false;
+    taglio.aggiorna(null);
+  }
+  function animaRilievo(t, k) {
+    ril.gruppo.visible = true;
+    // 3: spaccato sotto il Lago Albano con acque calde e gas; poi frecce del sollevamento, GPS e satellite
+    if (k === 3) {
+      const ap = ease.morbida(prog(t, S(3) + .4, 1.2)) * (1 - ease.morbida(prog(t, tSoll - .4, 1.0)));
+      taglio.aggiorna(ap > .001 ? mix(41.80, LAT_TAGLIO, ap) : null);
+      bolle.m.visible = bolleGas.m.visible = ap > .5;
+      for (let i = 0; i < NB; i++) {
+        const lon = 12.625 + hash(i * 3.1) * .065, ciclo = 5 + hash(i * 1.3) * 3, u = ((t - S(3)) / ciclo + hash(i * 7.9)) % 1;
+        const q = mix(-1350, -120, u);
+        const p = ril.posizione(LAT_TAGLIO - .0012, lon, q);
+        if (i % 2) bolle.metti(i, p.x, p.y, p.z, (.7 + hash(i) * .8) * Math.sin(u * Math.PI)); else bolle.nascondi(i);
+        if (!(i % 2)) bolleGas.metti(i, p.x + .02, p.y, p.z, (.6 + hash(i + 3) * .7) * Math.sin(u * Math.PI)); else bolleGas.nascondi(i);
+      }
+      bolle.fine(); bolleGas.fine();
+      const su = fin(t, tSoll + .2, tGps + .4, .5, .4);
+      frecceSu.forEach((f, i) => {
+        f.visible = su > 0; f.userData.m.opacity = su * .95;
+        f.position.copy(ril.sopra(SU_LAT, [12.635, 12.65, 12.665][i], 40)); f.lunghezza(.25 + .2 * ease.morbida(prog(t, tSoll + .3 + i * .15, 1.4)) + .05 * Math.sin(t * 3 + i));
+      });
+      const gp = t >= tGps - .3;
+      GPS.forEach((g, i) => { g.visible = gp; const u = clamp(prog(t, tGps - .3 + i * .12, .4)); g.scale.setScalar(Math.max(.001, ease.morbida(u))); });
+      satellite.visible = gp;
+      const ps = ril.sopra(41.75, 12.60 + .12 * prog(t, tGps - .3, E(3) - tGps + .3), 4200);
+      satellite.position.copy(ps); satellite.rotation.y = .4;
+      fascio.material.opacity = gp ? .12 * fin(t, tGps, E(3), .5, .3) : 0;
+    }
+    // 4 e 5: le scosse degli sciami
+    if (k === 4 || k === 5) {
+      punti.m.visible = true;
+      const L4 = k === 4 ? PUNTI4 : PUNTI5;
+      const t0 = k === 4 ? S(4) + 1.0 : t89 - .2, durata = k === 4 ? 0 : Math.max(D(5) - 3.0, 4);
+      for (let i = 0; i < NPU; i++) {
+        const q = L4[i], ti = k === 4 ? t0 + q.t : t0 + q.t * durata;
+        if (t < ti) { punti.nascondi(i); continue; }
+        const dt = t - ti, lampo = 1 + 1.6 * Math.exp(-dt * 5);
+        const p = ril.sopra(q.lat, q.lon, 30);
+        punti.metti(i, p.x, p.y, p.z, q.s * lampo);
+      }
+      punti.fine();
+    }
+    // 6: il 1806: onde dall'epicentro stimato
+    if (k === 6) {
+      stella.visible = t > t1806 - .2;
+      stella.position.copy(ril.sopra(EPI_1806[0], EPI_1806[1], 200)); stella.rotation.y = t * 1.5;
+      ANELLI.forEach((a, i) => {
+        const ciclo = 3.2, u = ((t - t1806) / ciclo - i * .25);
+        const f = u - Math.floor(u);
+        a.m.visible = t > t1806 + i * .8 && u > 0;
+        a.metti(EPI_1806[0], EPI_1806[1], .3 + f * 7.5); a.mat.opacity = (1 - f) * .9;
+      });
+    }
+    // 10-11: il confine del Comune
+    if (k === 10 || k === 11) {
+      confine.m.visible = true;
+      confine.mat.opacity = k === 10 ? .95 * ease.morbida(prog(t, S(10) + 1.4, 1.0)) : .95 * (1 - ease.morbida(prog(t, S(11), 1.2)));
+    }
+  }
+  function animaSchema(t, k) {
+    gM.visible = true;
+    // 7: l'energia parte dall'ipocentro; 8: le onde arrivano alle case
+    const tE = k === 7 ? tMag - .2 : S(8) + 1.0;
+    const u = ((t - tE) / 2.6) % 1, on = t > tE;
+    guscio.visible = k === 7 && on;
+    guscio.scale.setScalar(.8 + u * 8); guscio.material.opacity = on ? (1 - u) * .55 : 0;
+    ipocentro.scale.setScalar(1 + (k === 7 && on ? .25 * Math.sin(t * 8) : 0));
+    tratteggio.visible = epicentro.visible = true;
+    ondeM.forEach((o, i) => {
+      const f = (((t - tE) / 3.2) - i * .25) % 1, ff = f < 0 ? f + 1 : f;
+      o.visible = on && t > tE + i * .8; o.scale.setScalar(1 + ff * 38); o.material.opacity = (1 - ff) * .7;
+    });
+    CASE.forEach((c, i) => {
+      const arrivo = tE + 1.0 + (c.x / 34) * 1.6, a = k === 8 ? c.a * fin(t, arrivo, E(8) - .6, .4, .8) : 0;
+      const s = tremito(t * 1.2, a * 3.0, i * 2.1);
+      c.g.position.set(c.x + s.x, c.y + Math.abs(s.y) * 2, c.z + s.z); c.g.rotation.z = a * .05 * Math.sin(t * 15 + i);
+      const al = c.g.userData.alone;
+      al.material.color.set(c.col); al.material.opacity = k === 8 ? .75 * fin(t, tInt + .2 + i * .15, E(8) - .4, .4, .3) : 0;
+    });
+  }
+  function animaCasa(t, k) {
+    gCasa.visible = true;
+    const A = ampiezza(t, k);
+    quartiere.position.copy(tremito(t, A, 0));
+    // il lampadario oscilla con la scossa (e piano nella scena 0)
+    const osc = k === 0 ? .1 * fin(t, tOsc - .2, E(0), .6, 1.4) * Math.sin((t - tOsc) * 3.2) : A * .32 * Math.sin(t * 3.4);
+    lampPerno.rotation.set(osc * .6, 0, osc);
+    // bicchiere e telefono (scena 0)
+    bicchiere.visible = telefono.visible = k === 0;
+    bicchiere.rotation.z = k === 0 ? .03 * fin(t, tVib - .1, E(0), .3, 1) * Math.sin(t * 38) : 0;
+    acquaB.scale.y = 1 + .06 * Math.sin(t * 41) * (k === 0 ? fin(t, tVib - .1, E(0), .3, 1) : 0);
+    matSchermo.color.set(k === 0 && t > tChat - .1 ? 0x93c5fd : 0x0b1220);
+    // 12: staffe, scatola in basso, gas acqua e luce
+    const prep = k >= 12;
+    staffe.forEach(s => {
+      const u = esplodi(prog(t, tFissa - .1, 1.0)), resp = .12 * Math.sin(prog(t, tFissa + .9, 1.2) * Math.PI);
+      s.g.visible = prep && (k > 12 || t >= tFissa - .4);
+      s.g.position.copy(s.base).add(V(0, .55 * (1 - u) + .02 * resp, .9 * (1 - u)));
+      s.tassello.position.copy(s.tasBase).add(V(0, 0, .3 * (1 - esplodi(prog(t, tFissa - .3, .7)))));
+      s.vite.position.copy(s.viteBase).add(V(0, 0, .28 * (1 - esplodi(prog(t, tFissa + .6, .6)))));
+    });
+    const sg = prep ? esplodi(prog(t, tPes + .1, 1.2)) : 0;
+    scatola.position.set(mix(scatolaSu.x, scatolaGiu.x, sg), mix(scatolaSu.y, scatolaGiu.y, sg) + Math.sin(sg * Math.PI) * .28, mix(scatolaSu.z, scatolaGiu.z, sg));
+    matLevaGas.emissiveIntensity = k === 12 ? .9 * lampeggio(t, tGasK + .2, 1.6) : k === 14 ? .9 * lampeggio(t, tChiudi + .3, 1.2) : 0;
+    matRub.emissiveIntensity = k === 12 ? .9 * lampeggio(t, tGasK + .7, 1.4) : 0;
+    matInt.emissiveIntensity = k === 12 ? 1.2 * lampeggio(t, tGasK + 1.2, 1.2) : 0;
+    [0, .5, 1.0].forEach((d, i) => {
+      const u = k === 12 ? fin(t, tGasK + d, E(12) - .2, .3, .3) : 0, p = (t - tGasK) * 1.6 % 1;
+      aloni[i].visible = u > 0; aloni[i].material.opacity = u * (1 - .6 * p); aloni[i].scale.setScalar(1 + .5 * p);
+    });
+    // chiusure nella scena 14: leva del gas di traverso, rubinetto chiuso, interruttore giù
+    const chiuso = k === 14 && t > tChiudi + .6;
+    valvola.rotation.y = chiuso ? Math.PI / 2 * ease.morbida(prog(t, tChiudi + .6, .5)) : 0;
+    rubinetto.rotation.y = k === 14 ? Math.PI / 2 * ease.morbida(prog(t, tChiudi + 1.1, .5)) : 0;
+    interruttore.rotation.z = k === 14 && t > tChiudi + 1.6 ? .6 : -.4;
+    // persone
+    adulto.root.visible = k === 13 || (k === 14 && t < tEsci + .2);
+    adulto.scarpe(k === 14 && t >= tScarpe + .2);
+    const aFuori = V(.75, 0, 1.45), aSotto = V(.55, 0, .42), gasP = V(2.45, 0, .5);
+    if (k === 13) {
+      const pa = cammina(adulto.root.position, aFuori, aSotto, t, tRip - .1, 1.2);
+      const c = liscia(prog(t, tRip - .2, 1.1)), cop = liscia(prog(t, tRip + .7, .7)), tn = liscia(prog(t, tRip + 1.3, .6));
+      const volta = Math.sin(prog(t, tCorr - .2, 1.4) * Math.PI);
+      adulto.root.rotation.y = Math.PI + 1.1 * volta;
+      const esce = liscia(prog(t, tFine13 + .8, 1.0));
+      adulto.posa(c * (1 - esce), cop * (1 - esce), tn * (1 - esce), pa);
+    } else if (k === 14) {
+      const pa = cammina(adulto.root.position, V(.55, 0, 1.2), gasP, t, S(14) + .2, 1.2);
+      adulto.root.rotation.y = t < S(14) + 1.4 ? Math.PI / 2 + .3 : Math.PI / 2;
+      adulto.posa(0, 0, liscia(prog(t, tChiudi + .3, .4)) * (1 - liscia(prog(t, tChiudi + 2, .4))), pa);
+    }
+    // pianerottolo (scena 14): croce sull'ascensore, la persona scende le scale tenendosi al corrimano
+    pianerottolo.visible = xAsc.visible = xScale.visible = ospite.root.visible = k === 14 && t > tEsci && t < tAtt + .1;
+    xScale.visible = false;
+    xAsc.position.set(XP - .85, 1.2, -1.4); xAsc.scale.setScalar(Math.max(.001, liscia(prog(t, tEsci + .5, .4))));
+    if (ospite.root.visible) {
+      const u = prog(t, tEsci + .6, tAtt - tEsci - .7);
+      const sc = ease.morbida(u) * 6;
+      ospite.root.position.set(XP + .7 + .05, -.17 * sc + .0, -.2 + .3 + sc * .3 + .15);
+      ospite.root.rotation.y = 0;
+      ospite.scarpe(true);
+      ospite.posa(0, 0, .5, u > 0 && u < 1 ? (t - tEsci) * 7 : 0);
+    }
+    // fuori, all'area di attesa
+    const vediFuori = (k === 14 && t > tAtt) || k === 15;
+    cartello.visible = vediFuori;
+    fuori.forEach((p, i) => {
+      p.root.visible = vediFuori;
+      if (!vediFuori) return;
+      const [x, z, r] = POS_FUORI[i];
+      if (k === 14) { const pa = cammina(p.root.position, V(x - 2.5 - i * .3, YT, z - 3.2), V(x, YT, z), t, tAtt + .1 + i * .2, 2.0); p.root.position.y = YT; p.root.rotation.y = .6; p.posa(0, 0, 0, pa); }
+      else { p.root.position.set(x, YT, z); p.root.rotation.y = r; p.posa(0, 0, i === 0 ? liscia(prog(t, tTel - .2, .5)) * .8 : 0, 0); }
+    });
+  }
+
+  function anima(t, k) {
+    nascondiTutto();
+    const RIL = [1, 2, 3, 4, 5, 6, 9, 10, 11].includes(k), CASA = [0, 12, 13, 14, 15].includes(k), NOTTE = k === 0;
+    if (NOTTE) { dipingiCielo('#060b18', '#0b1428', '#101b33'); luci(0x9fb4e0, .62, 0x141a30, 0xc8d4ff, .55, [-2, 6, -6], .35); matMuro.emissiveIntensity = .2; }
+    else if (CASA) {
+      if (k === 15 || (k === 14 && t > tAtt)) dipingiCielo('#5b9bd5', '#a9cbe8', '#e4eef6'); else dipingiCielo('#1d2d4f', '#14213b', '#0a1220');
+      luci(0xeef3ff, .85, 0x2a3346, 0xfff4e6, 1.0, [4, 8, 6], .6); matMuro.emissiveIntensity = .55;
+    }
+    else if (RIL) { dipingiCielo('#7aa7cf', '#bcd5e8', '#e3eef6'); luci(0xeaf2ff, .95, 0x3a3a32, 0xfff4e0, 1.0, [-3, 6, 4]); }
+    else { dipingiCielo('#7fa6c4', '#a9c3d7', '#cbd9e4'); luci(0xeaf2ff, 1.0, 0x3a3a40, 0xffffff, 1.0, [2, 6, 7]); }
+    if (RIL) animaRilievo(t, k);
+    if (k === 7 || k === 8) animaSchema(t, k);
+    if (CASA) animaCasa(t, k);
+    // velo chiaro ai tagli
+    let w = 0;
+    for (const c of CUT) w = Math.max(w, 1 - liscia(Math.max(0, Math.abs(t - c) - .12) / .55));
+    velo.style.opacity = w.toFixed(3);
+  }
+
+  function render(t) {
+    t = clamp(t, 0, TOTAL); tAttuale = t;
+    const k = sceneA(t);
+    cam.applica(t);
+    anima(t, k);
+    scena.updateMatrixWorld(true);
+    vicino.disegna(scena, camera);
+    const c = CONFIG.capitoloDi[k], sc = SC[k];
+    const primaDelCap = CONFIG.capitoloDi.indexOf(c);
+    const sulRil = [1, 2, 3, 4, 5, 6, 9, 10, 11].includes(k);
+    const nota = k === 3 ? 'SCHEMA · RILIEVO ×2 · NON IN SCALA' : (k === 4 || k === 5 || k === 6) ? 'SCHEMA · POSIZIONI INDICATIVE · RILIEVO ×2'
+      : sulRil ? 'RILIEVO ×2 · NON IN SCALA' : (k === 7 || k === 8) ? 'SCHEMA · NON IN SCALA' : 'SIMULAZIONE · NON IN SCALA';
+    IMP.aggiorna(stato, t, { passoHUD: c + (k === 0 ? 1 : (k === primaDelCap ? clamp((t - sc.inizio) / .4) : 1)), hud: CONFIG.hud[k], notaVisibile: true, nota });
+    IMP.sottotitoli(stato, t, FRASI, { modo: CONFIG.modo });
+    proiezioni = {};
+    for (const s of SCH) {
+      let punto = null, vis = true, p = null;
+      if (s.punto && t > s.inizio - .3 && t < s.fine + .3) {
+        p = M3.proietta(s.punto(), camera, { zona: L.zonaSchede, margine: L.margine });
+        punto = p.punto; vis = p.visibile;
+      }
+      proiezioni[s.id] = p;
+      IMP.scheda(stato, t, { id: s.id, titolo: s.titolo, sotto: s.sotto, colore: s.colore, punto, verso: s.verso,
+        inizio: s.inizio, fine: s.fine, visibile: vis,
+        centro: s.punto ? null : { x: W / 2, y: s.cy === 'basso' ? L.zona.basso - 230 : s.cy === 'alto' ? L.zona.alto + 150 : (L.zona.alto + L.zona.basso) / 2 - (ORIZ ? 200 : 300) } });
+    }
+    for (const e of ET) {
+      const o = t > E(k) - .1 ? 0 : e.op(t, k);       // spariscono prima del taglio di scena
+      if (o <= .001) { e.el.style.opacity = 0; continue; }
+      if (e.fisso) { e.el.style.left = e.fisso.x + 'px'; e.el.style.top = e.fisso.y + 'px'; }
+      else { const v = e.punto().clone().project(camera);
+        e.el.style.left = ((v.x + 1) / 2 * W).toFixed(1) + 'px'; e.el.style.top = ((1 - v.y) / 2 * H).toFixed(1) + 'px'; }
+      e.el.style.opacity = o.toFixed(3);
+    }
+    // crediti
+    let testo = '';
+    if (k === 15 && t > tChiusura + .3) testo = CONFIG.fonteFinale;
+    else if (sulRil) testo = CONFIG.fonteRilievo;
+    else if (k === 7 || k === 8) testo = 'INGV · Dipartimento della Protezione Civile · schema';
+    if (fonte.textContent !== testo) fonte.textContent = testo;
+    fonte.style.fontSize = testo === CONFIG.fonteRilievo ? '17px' : '24px';
+    fonte.style.display = testo ? '' : 'none';
+    fonte.style.left = L.margine + 'px';
+    fonte.style.top = (L.zona.basso - fonte.offsetHeight - 6) + 'px';
+  }
+
+  // controllo delle dita: ogni mano di ogni persona ha cinque dita; se no, il render si ferma
+  const DITA_OK = PERSONE.length > 0 && PERSONE.every(p => p.mani.length === 2 && p.mani.every(m => m.userData.dita === 5 && m.children.length === 6));
+  if (!DITA_OK) throw new Error('Controllo dita: una mano non ha cinque dita');
+
+  window.renderFrame = t => render(t);
+  window.__controlli = () => IMP.controlli(stato)
+    .concat(M3.controlliSchede(tAttuale, SCH.filter(s => s.punto).map(s => ({ id: s.id, inizio: s.inizio, fine: s.fine, proiezione: proiezioni[s.id], attivo: true }))))
+    .concat(PROBLEMI_TEMPI.filter(p => tAttuale >= p.inizio && tAttuale <= p.fine));
+  IMP.caricaFont().then(() => { scena.updateMatrixWorld(true); render(0); window.__ready = true; });
+})();
+</script>
+</body>
+</html>
