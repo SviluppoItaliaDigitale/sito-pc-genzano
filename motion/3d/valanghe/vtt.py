@@ -20,6 +20,6 @@ for f in frasi:
             fine = f['fine'] if i == len(P) - 1 else P[i + 1]['t0'] - 0.05
             righe += [str(n), f"{tc(P[da]['t0'])} --> {tc(fine)}", ' '.join(q['w'] for q in P[da:i + 1]), '']
             da = i + 1
-(out / '2026-12-15-nebbia-video-3d.vtt').write_text('\n'.join(righe), encoding='utf-8')
-(out / '2026-12-15-nebbia-video-3d-trascrizione.txt').write_text('\n'.join(f['testo'] for f in frasi) + '\n', encoding='utf-8')
+(out / '2026-12-29-valanghe-video-3d.vtt').write_text('\n'.join(righe), encoding='utf-8')
+(out / '2026-12-29-valanghe-video-3d-trascrizione.txt').write_text('\n'.join(f['testo'] for f in frasi) + '\n', encoding='utf-8')
 print(n, 'battute')
