@@ -11,7 +11,7 @@ Ficogrande, Scari, Spiaggia Longa e Sciara del Fuoco da OpenStreetMap, con piant
 ## Testo della voce (16 frasi, circa 340 parole)
 
 1. Una spiaggia d'estate. All'improvviso il mare si ritira e lascia scoperto il fondale per decine di metri. Non è una curiosità: è un avvertimento.
-2. Genzano non è sul mare, ma d'estate molti di noi vanno ad Anzio, a Nettuno, a Torvaianica. Quello che segue vale su ogni costa.
+2. Anche chi vive lontano dal mare ci passa l'estate o le vacanze. Quello che segue vale su ogni costa.
 3. Un maremoto è una serie di onde che nasce quando una grande massa d'acqua viene spostata di colpo, dal basso.
 4. Il più delle volte la causa è un forte terremoto sotto il mare: il fondale si alza o si abbassa lungo una faglia e spinge tutta l'acqua che ha sopra.
 5. Può nascere anche da una frana che finisce in mare, o da un vulcano. È successo il trenta dicembre duemiladue, a Stromboli: due frane si staccarono dalla Sciara del Fuoco.
@@ -29,7 +29,7 @@ Ficogrande, Scari, Spiaggia Longa e Sciara del Fuoco da OpenStreetMap, con piant
 
 Note sulla voce: a schermo «30 dicembre 2002», «11 m» (10,9 m nella scheda), «700-800 km/h», «30-40 cm»;
 nella voce in lettere. Parole da controllare sul DiPI con l'agente controllo-pronuncia: maremoto, Stromboli,
-Sciara, Ficogrande, Torvaianica, Nettuno, Anzio, faglia, entroterra, tsunami, INGV (si legge «i, enne, gi, vu»).
+Sciara, Ficogrande, faglia, entroterra, tsunami, INGV (si legge «i, enne, gi, vu»).
 
 ## Scaletta delle scene (cosa si vede · telecamera · schede · suoni)
 
@@ -72,6 +72,6 @@ Sciara, Ficogrande, Torvaianica, Nettuno, Anzio, faglia, entroterra, tsunami, IN
   voce; resta nella pagina del sito).
 - Rilievo: Mapzen Terrain Tiles (AWS Open Data) da EU-DEM (Copernicus), ETOPO1 (NOAA), SRTM e GMTED (USGS).
 
-## Da decidere con Alessandro
+## Approvazione
 
-- La frase 2 nomina Anzio, Nettuno e Torvaianica come spiagge dei Castelli: va bene, o preferisci restare generico?
+Testo e scaletta approvati da Alessandro il 10/12/2026, con la frase 2 generica («Generico»).
