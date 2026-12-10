@@ -626,10 +626,12 @@ SOTT.forEach(f => {
   tieni(2, ...vF);
   chiave(S(3) + 1.3, ...vFb);
   const tFagl = Math.max(parola(3, 'faglia') - .4, S(3) + 2.4);
-  chiave(tFagl + 4.6, ...vFb);
+  const vFb2 = [[XF + 14, 6, 0], 0, 6, ins(41)];
+  chiave(tFagl - .3, ...vFb2);   // avvicinamento lento prima che la faglia si muova (nessuna scheda)
+  chiave(tFagl + 4.6, ...vFb2);
   const vFc = [[XF + 10, 10, 0], 0, 8, ins(62)];
   chiave(tFagl + 6.4, ...vFc);
-  tieni(3, [[XF + 10, 10, 0], 5, 8, ins(59)]);   // orbita lenta mentre le onde si allontanano
+  tieni(3, ...vFc);
   // 4-5: Stromboli, rilievo vero
   const vCima = R(LUO.cima[0], LUO.cima[1], 0), vSci = R(LUO.sciara[0], LUO.sciara[1], 0);
   taglia(S(4), vFc, [vCima, 70, 30, 15]);
@@ -672,7 +674,7 @@ SOTT.forEach(f => {
   const v10 = [sp(40, 3, 0), 92, 9, 70];
   taglia(S(10), vG, v10);
   chiave(S(10) + 1.6, ...v10);
-  tieni(10, sp(40, 3, 0), 97, 9, 66);   // avvicinamento lento
+  tieni(10, ...v10);
   // 11: i tre segnali
   const v11 = [sp(10, 2, -3), 96, 20, 73];
   chiave(S(11) + 1.4, ...v11);
@@ -701,7 +703,7 @@ SOTT.forEach(f => {
   taglia(S(15), v14, v15);
   chiave(S(15) + 1.4, ...v15);
   const tStrada = Math.max(parola(15, 'spiaggia') - .6, S(15) + 6);
-  chiave(tStrada - .2, sp(-120, 18, -10), 294, 28, 76);   // avvicinamento lento
+  chiave(tStrada - .2, ...v15);
   const v15b = [sp(-60, 8, -10), 280, 36, 160];
   chiave(tStrada + 2.0, ...v15b);
   chiave(TOTAL, ...v15b);
