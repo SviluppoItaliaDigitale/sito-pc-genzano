@@ -44,7 +44,7 @@
   <canvas id="livello-scena"></canvas>
   <div id="velo"></div>
   <div id="fonte" data-componente="fonte-3d"></div>
-  <div id="legenda" data-componente="legenda-pendenze"><i style="background:#f97316"></i>30–50°<br><i style="background:#9a3412"></i>oltre 50°<small>pendenze calcolate dal rilievo · indicative</small></div>
+  <div id="legenda" data-componente="legenda-pendenze"><i style="background:#f97316"></i>pendii tra 30° e 50°<small>pendenze calcolate dal rilievo · indicative</small></div>
 </div>
 <script type="application/json" id="dato-rilievo">/*DATO:rilievo*/</script>
 <script type="application/json" id="dato-tempi">/*DATO:tempi*/</script>
@@ -316,7 +316,7 @@ SOTT.forEach(f => {
     } else if (tipo === 'chino') {                         // con la sonda o la pala in mano
       d.bastoni.forEach(b => { b.visible = false; });
       [0, 1].forEach(i => { d.spalla[i].rotation.z = 1.0 + .25 * Math.sin(f) * (i ? 1 : -1); d.gomito[i].rotation.z = .9; d.anca[i].rotation.z = .5; d.ginocchio[i].rotation.z = -.8; });
-      d.busto.rotation.z = -.55; d.corpo.position.y = -.12;
+      d.busto.rotation.z = -.65; d.corpo.position.y = -.2;
     }
   }
 
@@ -538,7 +538,7 @@ SOTT.forEach(f => {
     c.needsUpdate = true;
   }
   const rocceV = istanze(new THREE.DodecahedronGeometry(1, 0), tinta(0x57534e, { roughness: .9 }), 14, gV);
-  for (let i = 0; i < 14; i++) { const x = -28 + i * 4.2 + hash(i) * 1.5, z = 16 + (hash(i + .5) - .5) * 3; rocceV.metti(i, x, hV(x, z) + .2, z, .5 + hash(i + .7) * .5, hash(i), hash(i + .2), 0, .45); }
+  for (let i = 0; i < 14; i++) { const x = -28 + i * 4.2 + hash(i) * 1.5, z = 18.8 + hash(i + .5) * 1.6; rocceV.metti(i, x, hV(x, z) + .2, z, .45 + hash(i + .7) * .35, hash(i), hash(i + .2), 0, .45); }
   rocceV.fine();
   const sentiero = (() => {
     const pts = []; for (let x = 34; x >= -34; x -= 2) { const z = 16 + 1.3 * Math.sin(x * .12) - 1.2; pts.push(v3(x, hV(x, z) + .12, z)); }
@@ -548,7 +548,7 @@ SOTT.forEach(f => {
   })();
   const escV = [persona(0xdc2626, 0x1e3a8a), persona(0x2563eb, 0xf59e0b)]; escV.forEach(p => gV.add(p));
   const cornV = new THREE.Mesh(new THREE.CylinderGeometry(1.4, 1.4, 22, 16, 1, false, 0, Math.PI), tinta(0xf8fbff, { roughness: .9 }));
-  cornV.rotation.x = Math.PI / 2; cornV.rotation.y = Math.PI / 2; cornV.position.set(-36, hV(-36, -15) + .5, -15); gV.add(cornV);
+  cornV.rotation.x = Math.PI / 2; cornV.rotation.y = Math.PI / 2; cornV.position.set(-36, hV(-36, -15) + .5, -15); cornV.visible = false; gV.add(cornV);
 
   /* ================================================================ BOLLETTINO (x 3400, metri): la scala da 1 a 5 */
   const XB = 3400;
@@ -625,7 +625,7 @@ SOTT.forEach(f => {
   const pala = new THREE.Group(); gZ.add(pala);
   (() => {
     const lama = cubo(.26, .32, .02, tinta(0x9ca3af, { metalness: .7, roughness: .35 })); lama.position.y = .16; pala.add(lama);
-    const man = cil(.016, .62, tinta(0x1f2937, { metalness: .4 }), 8); man.position.y = .62; pala.add(man);
+    const man = cil(.026, .62, tinta(0x1f2937, { metalness: .4 }), 8); man.position.y = .62; pala.add(man);
     const imp = cil(.018, .13, tinta(0x1f2937), 8); imp.rotation.z = Math.PI / 2; imp.position.y = .94; pala.add(imp);
   })();
   const ondeA = [0, 1, 2].map(() => { const o = new THREE.Mesh(new THREE.TorusGeometry(.2, .006, 6, 40), base(0x22d3ee, { transparent: true, opacity: 0, depthWrite: false })); gZ.add(o); return o; });
@@ -798,7 +798,7 @@ SOTT.forEach(f => {
   // 3
   const tVen = Math.max(parola(3, 'vento') - .2, S(3) + 1.8), tSot = Math.max(parola(3, 'sottovento') - .4, tVen + 2.0);
   const tEsposto = Math.max(parola(3, 'esposto') - .3, tVen + .8);
-  scheda('vento', 'Vento', 'SPOSTA LA NEVE', inG(gC, -14, 19.6, PZ + .6), vs(-20, -230), tVen, E(3) - .3, '#38bdf8');
+  scheda('vento', 'Vento', 'SPOSTA LA NEVE', inG(gC, -14, 17.7, PZ + .6), vs(-20, -250), tVen, E(3) - .3, '#38bdf8');
   scheda('sottovento', 'Sottovento: accumulo', 'QUI SI FORMANO I LASTRONI', inG(gC, 6, hCresta(6, 0) + 1.6, PZ), vs(60, 280), tSot, E(3) - .3, '#ef4444');
   // 4
   const tCar = Math.max(parola(4, 'carico') - .5, S(4) + 1.5);
@@ -846,7 +846,7 @@ SOTT.forEach(f => {
   // 14
   const tSub = Math.max(parola(14, 'subito') - .4, S(14) + 1.8), tCro = Math.max(parola(14, '15') - .5, tSub + 2.6);
   scheda('subito', 'Estratti subito', 'PIÙ DI 9 SU 10 VIVI', inG(gG, 0, surv(0) * KY, 0), vs(160, -260), tSub, E(14) - .3, '#22c55e');
-  scheda('crolla', 'Tra 15 e 45 minuti', 'SCENDE FINO AL 25%', inG(gG, 45 * KX, surv(45) * KY, 0), vs(150, 270), tCro + .6, E(14) - .3, '#ef4444');
+  scheda('crolla', 'Tra 15 e 45 minuti', 'SCENDE FINO AL 25%', inG(gG, 45 * KX, surv(45) * KY, 0), vs(170, 200), tCro + .6, E(14) - .3, '#ef4444');
   // 15
   const t112 = Math.max(parola(15, '112') - .4, S(15) + 1.4), tRic = Math.max(parola(15, 'ARTVA') - .4, t112 + 2.4);
   const tSon2 = Math.max(parola(15, 'sonda') - .4, tRic + 1.6), tPal2 = Math.max(parola(15, 'pala') - .4, tSon2 + 1.6);
@@ -878,7 +878,7 @@ SOTT.forEach(f => {
   document.getElementById('stage').appendChild(scalaLeg);
   // curva della sopravvivenza: assi e valori
   [[0, '0'], [15, '15'], [45, '45'], [60, '60']].forEach(([m, s2]) => et2d(s2, () => gG.localToWorld(v3(m * KX, -.75, 0)), (t, k) => k === 14 ? ease.morbida(prog(t, S(14) + .4, .5)) : 0));
-  et2d('minuti dal seppellimento', () => gG.localToWorld(v3(6, -1.9, 0)), (t, k) => k === 14 ? ease.morbida(prog(t, S(14) + .4, .5)) : 0);
+  et2d('minuti', () => gG.localToWorld(v3(4.5, -1.9, 0)), (t, k) => k === 14 ? ease.morbida(prog(t, S(14) + .4, .5)) : 0);
   [[90, '90%'], [25, '25%']].forEach(([q, s2]) => et2d(s2, () => gG.localToWorld(v3(-1.5, q * KY, 0)), (t, k) => k === 14 ? ease.morbida(prog(t, S(14) + .4, .5)) : 0));
   et2d('15–45 minuti', () => gG.localToWorld(v3(30 * KX, 7.6, 0)), (t, k) => k === 14 ? ease.morbida(prog(t, tCro - .2, .8)) : 0);
   // cresta: i due versanti
@@ -1093,8 +1093,8 @@ SOTT.forEach(f => {
       SCAL.forEach((g, i) => {
         const tIn = S(8) + .5 + i * .35, u = ease.outBack(prog(t, tIn, .6));
         g.scale.set(1, Math.max(u, .001), 1);
-        g.position.x = (i === 2 && k >= 9) ? -.9 * ease.morbida(prog(t, tG3 - .3, .8)) : 0;
-        g.position.y = (i === 2 && k >= 9) ? .35 * ease.morbida(prog(t, tG3 - .3, .8)) : 0;
+        g.position.x = (i === 2 && k === 9) ? -.9 * ease.morbida(prog(t, tG3 - .3, .8)) : 0;
+        g.position.y = (i === 2 && k === 9) ? .35 * ease.morbida(prog(t, tG3 - .3, .8)) : 0;
       });
       bordo3.position.copy(SCAL[2].position).add(v3(0, SCAL[2].userData.h / 2 * SCAL[2].scale.y, 0));
       bordo3.scale.set(1, SCAL[2].userData.h * SCAL[2].scale.y, 1);
@@ -1130,7 +1130,7 @@ SOTT.forEach(f => {
       tacche.fine();
       // ARTVA in trasmissione: onde
       ondeA.forEach((o, i) => {
-        const f = frac((t - tTra) * .9 + i / 3); o.position.copy(artva.position); o.scale.setScalar(.6 + 2.2 * f);
+        const f = frac((t - tTra) * .9 + i / 3); o.position.copy(artva.position); o.scale.setScalar(.5 + 1.3 * f);
         o.material.opacity = t > tTra ? .8 * (1 - f) : 0; o.rotation.set(Math.PI / 2, 0, 0);
       });
       gruppo3.forEach((p, i) => { posa(p, 'ferma', 0, 1); p.visible = t < tPush + .6; });
@@ -1151,7 +1151,7 @@ SOTT.forEach(f => {
     if (k === 15 && t < tChiusura) {
       gS.visible = true;
       sepolto.position.set(.55, -DEPTH - .12, -.15); sepolto.rotation.set(0, 0, Math.PI / 2 - .12);
-      posa(sepolto, 'ferma', 0, 1);
+      posa(sepolto, 'ferma', 0, 1); sepolto.userData.bastoni.forEach(b => { b.visible = false; });
       const uScavo = ease.morbida(prog(t, tPal2 + .4, 3.0));
       sopra.scale.set(1, 1, 1); sopra.position.set(0, -.225, -.15);
       buca.visible = uScavo > .01; buca.scale.set(1, Math.max(uScavo, .01), 1); buca.position.set(-.3, -uScavo * .5, -.15);
@@ -1169,14 +1169,24 @@ SOTT.forEach(f => {
       });
       const uSo = ease.morbida(prog(t, tSon2 + .2, .9));
       sondaS.visible = t > tSon2 - .1;
-      sondaS.position.set(-.2, mix(1.6, .38, uSo), -.15);
+      sondaS.position.set(.15, mix(1.6, .38, uSo), .46);
       const uPa = t > tPal2 - .1;
-      palaS.visible = uPa; palaS.position.set(-.45, .05 - .4 * uScavo, .05); palaS.rotation.set(.0, 0, .5 + .25 * Math.sin(t * 5));
+      palaS.visible = uPa;
+      if (uPa) {
+        socc.updateMatrixWorld(true);
+        const mano = socc.userData.gomito[1].localToWorld(v3(.03, -.3, 0)), m = gS.worldToLocal(mano);
+        const lama = v3(-.42 + .1 * Math.sin(t * 5), -.02 - .25 * uScavo, .2);
+        const dd = m.clone().sub(lama), lun = dd.length(), dir = dd.normalize(), sc = clamp(lun / .94, .85, 1.2);
+        palaS.quaternion.setFromUnitVectors(v3(0, 1, 0), dir); palaS.scale.set(1, sc, 1);
+        palaS.position.copy(m).addScaledVector(dir, -.94 * sc);
+      }
       righello.visible = t > tMetro - .5; righello.position.set(1.0, 0, .45);
       for (let i = 0; i < 40; i++) {
         const tt = (t - tPal2 - .5 - i * .07);
         if (tt < 0 || tt > 1.2) { zollaS.nascondi(i); continue; }
-        zollaS.metti(i, -.4 + tt * (1.4 + hash(i) * .8), .1 + tt * 2.2 - tt * tt * 3, -.1 + (hash(i + .3) - .5) * .6, .8 + hash(i + .6) * .6);
+        const yz = .1 + tt * 2.2 - tt * tt * 3;
+        if (yz < .05) { zollaS.nascondi(i); continue; }
+        zollaS.metti(i, -.4 + tt * (1.4 + hash(i) * .8), yz, -.1 + (hash(i + .3) - .5) * .6, .8 + hash(i + .6) * .6);
       }
       zollaS.fine();
     }
@@ -1199,7 +1209,7 @@ SOTT.forEach(f => {
     const primaDelCap = CONFIG.capitoloDi.indexOf(c);
     const sulRil = (k === 0 && t < tCut0) || k === 6 || (k === 15 && t >= tChiusura);
     const pendio = (k === 0 && t >= tCut0) || [4, 5, 7, 13].includes(k);
-    IMP.aggiorna(stato, t, { passoHUD: c + (k === 0 ? 1 : (k === primaDelCap ? clamp((t - sc.inizio) / .4) : 1)), hud: CONFIG.hud[k], notaVisibile: true,
+    IMP.aggiorna(stato, t, { passoHUD: c + (k === 0 ? 1 : (k === primaDelCap ? clamp((t - sc.inizio) / .4) : 1)), hud: (k === 15 && t >= tChiusura) ? 'PRIMA DI PARTIRE' : CONFIG.hud[k], notaVisibile: true,
       nota: sulRil ? 'SCHEMA · RILIEVO ×1,5 · NON IN SCALA' : pendio ? 'SIMULAZIONE · NON IN SCALA' : 'SCHEMA · NON IN SCALA' });
     IMP.sottotitoli(stato, t, FRASI, { modo: CONFIG.modo });
     proiezioni = {};
