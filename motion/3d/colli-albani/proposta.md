@@ -1,5 +1,7 @@
 # Video 3D «Colli Albani e terremoti» — proposta di testo e scaletta (10/12/2026)
 
+Approvata da Alessandro il 10/12/2026 («Ok»).
+
 Articolo: «Le scosse dei Colli Albani spiegate semplice» (21/01/2027). Verticale 1080×1920, circa 3 minuti e mezzo, voce gratuita Damien.
 Non ripete i video già pubblicati: «Il vulcano dei Colli Albani» (gas e cantine), «Il terremoto dalla A alla Z» (storia d'Italia e placche), «Il terremoto in casa».
 Terreno: rilievo vero dei Colli Albani con i laghi di Albano e di Nemi; posizione di Genzano, dell'epicentro del 1806 e delle aree di attesa da dati veri (OpenStreetMap, CPTI15, data/aree_emergenza.yaml).
