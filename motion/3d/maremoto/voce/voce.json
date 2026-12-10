@@ -1,0 +1,2194 @@
+[
+ {
+  "n": 1,
+  "testo": "Una spiaggia d'estate. All'improvviso il mare si ritira e lascia scopèrto il fondale per decine di mètri. Non è una curiosità: è un avvertiménto!",
+  "schermo": "Una spiaggia d'estate. All'improvviso il mare si ritira e lascia scoperto il fondale per decine di metri. Non è una curiosità: è un avvertimento.",
+  "file": "line_1.wav",
+  "ripresa": "line_1_take_1.wav",
+  "durata": 10.65,
+  "somiglianza": 1.0,
+  "sentito": "una spiaggia d'estate. All'improvviso il mare si ritira e lascia scoperto il fondale per decine di metri. Non è una curiosità, è un avvertimento.",
+  "parole": [
+   {
+    "w": "Una",
+    "t0": 0.0,
+    "t1": 0.283
+   },
+   {
+    "w": "spiaggia",
+    "t0": 0.283,
+    "t1": 0.921
+   },
+   {
+    "w": "d'estate.",
+    "t0": 0.921,
+    "t1": 1.629
+   },
+   {
+    "w": "All'improvviso",
+    "t0": 1.629,
+    "t1": 2.691
+   },
+   {
+    "w": "il",
+    "t0": 2.691,
+    "t1": 2.904
+   },
+   {
+    "w": "mare",
+    "t0": 2.904,
+    "t1": 3.258
+   },
+   {
+    "w": "si",
+    "t0": 3.258,
+    "t1": 3.47
+   },
+   {
+    "w": "ritira",
+    "t0": 3.47,
+    "t1": 3.966
+   },
+   {
+    "w": "e",
+    "t0": 3.966,
+    "t1": 4.108
+   },
+   {
+    "w": "lascia",
+    "t0": 4.108,
+    "t1": 4.603
+   },
+   {
+    "w": "scopèrto",
+    "t0": 4.603,
+    "t1": 5.241
+   },
+   {
+    "w": "il",
+    "t0": 5.241,
+    "t1": 5.453
+   },
+   {
+    "w": "fondale",
+    "t0": 5.453,
+    "t1": 6.02
+   },
+   {
+    "w": "per",
+    "t0": 6.02,
+    "t1": 6.303
+   },
+   {
+    "w": "decine",
+    "t0": 6.303,
+    "t1": 6.799
+   },
+   {
+    "w": "di",
+    "t0": 6.799,
+    "t1": 7.011
+   },
+   {
+    "w": "mètri.",
+    "t0": 7.011,
+    "t1": 7.507
+   },
+   {
+    "w": "Non",
+    "t0": 7.507,
+    "t1": 7.79
+   },
+   {
+    "w": "è",
+    "t0": 7.79,
+    "t1": 7.932
+   },
+   {
+    "w": "una",
+    "t0": 7.932,
+    "t1": 8.215
+   },
+   {
+    "w": "curiosità:",
+    "t0": 8.215,
+    "t1": 8.994
+   },
+   {
+    "w": "è",
+    "t0": 8.994,
+    "t1": 9.136
+   },
+   {
+    "w": "un",
+    "t0": 9.136,
+    "t1": 9.348
+   },
+   {
+    "w": "avvertiménto!",
+    "t0": 9.348,
+    "t1": 10.34
+   }
+  ]
+ },
+ {
+  "n": 2,
+  "testo": "Anche chi vive lontano dal mare ci passa l'estate o le vacanze. Qüéllo che segue vale su ógni còsta.",
+  "schermo": "Anche chi vive lontano dal mare ci passa l'estate o le vacanze. Quello che segue vale su ogni costa.",
+  "file": "line_2.wav",
+  "ripresa": "line_2_take_2.wav",
+  "durata": 6.17,
+  "somiglianza": 1.0,
+  "sentito": "Anche chi vive lontano dal mare ci passa l'estate o le vacanze. Quello che segue vale su ogni costa.",
+  "parole": [
+   {
+    "w": "Anche",
+    "t0": 0.0,
+    "t1": 0.359
+   },
+   {
+    "w": "chi",
+    "t0": 0.359,
+    "t1": 0.598
+   },
+   {
+    "w": "vive",
+    "t0": 0.598,
+    "t1": 0.897
+   },
+   {
+    "w": "lontano",
+    "t0": 0.897,
+    "t1": 1.375
+   },
+   {
+    "w": "dal",
+    "t0": 1.375,
+    "t1": 1.615
+   },
+   {
+    "w": "mare",
+    "t0": 1.615,
+    "t1": 1.914
+   },
+   {
+    "w": "ci",
+    "t0": 1.914,
+    "t1": 2.093
+   },
+   {
+    "w": "passa",
+    "t0": 2.093,
+    "t1": 2.452
+   },
+   {
+    "w": "l'estate",
+    "t0": 2.452,
+    "t1": 2.99
+   },
+   {
+    "w": "o",
+    "t0": 2.99,
+    "t1": 3.11
+   },
+   {
+    "w": "le",
+    "t0": 3.11,
+    "t1": 3.289
+   },
+   {
+    "w": "vacanze.",
+    "t0": 3.289,
+    "t1": 3.827
+   },
+   {
+    "w": "Qüéllo",
+    "t0": 3.827,
+    "t1": 4.246
+   },
+   {
+    "w": "che",
+    "t0": 4.246,
+    "t1": 4.485
+   },
+   {
+    "w": "segue",
+    "t0": 4.485,
+    "t1": 4.844
+   },
+   {
+    "w": "vale",
+    "t0": 4.844,
+    "t1": 5.143
+   },
+   {
+    "w": "su",
+    "t0": 5.143,
+    "t1": 5.322
+   },
+   {
+    "w": "ógni",
+    "t0": 5.322,
+    "t1": 5.621
+   },
+   {
+    "w": "còsta.",
+    "t0": 5.621,
+    "t1": 6.04
+   }
+  ]
+ },
+ {
+  "n": 3,
+  "testo": "Un maremòto è una sèrie di ónde che nasce qüando una grande massa d'acqüa viène spostata di cólpo, dal basso!",
+  "schermo": "Un maremoto è una serie di onde che nasce quando una grande massa d'acqua viene spostata di colpo, dal basso.",
+  "file": "line_3.wav",
+  "ripresa": "line_3_take_1.wav",
+  "durata": 5.8,
+  "somiglianza": 1.0,
+  "sentito": "Un maremoto è una serie di onde che nasce quando una grande massa d'acqua viene spostata di colpo dal basso.",
+  "parole": [
+   {
+    "w": "Un",
+    "t0": 0.0,
+    "t1": 0.154
+   },
+   {
+    "w": "maremòto",
+    "t0": 0.154,
+    "t1": 0.615
+   },
+   {
+    "w": "è",
+    "t0": 0.615,
+    "t1": 0.718
+   },
+   {
+    "w": "una",
+    "t0": 0.718,
+    "t1": 0.923
+   },
+   {
+    "w": "sèrie",
+    "t0": 0.923,
+    "t1": 1.231
+   },
+   {
+    "w": "di",
+    "t0": 1.231,
+    "t1": 1.384
+   },
+   {
+    "w": "ónde",
+    "t0": 1.384,
+    "t1": 1.641
+   },
+   {
+    "w": "che",
+    "t0": 1.641,
+    "t1": 1.846
+   },
+   {
+    "w": "nasce",
+    "t0": 1.846,
+    "t1": 2.153
+   },
+   {
+    "w": "qüando",
+    "t0": 2.153,
+    "t1": 2.512
+   },
+   {
+    "w": "una",
+    "t0": 2.512,
+    "t1": 2.717
+   },
+   {
+    "w": "grande",
+    "t0": 2.717,
+    "t1": 3.076
+   },
+   {
+    "w": "massa",
+    "t0": 3.076,
+    "t1": 3.384
+   },
+   {
+    "w": "d'acqüa",
+    "t0": 3.384,
+    "t1": 3.794
+   },
+   {
+    "w": "viène",
+    "t0": 3.794,
+    "t1": 4.102
+   },
+   {
+    "w": "spostata",
+    "t0": 4.102,
+    "t1": 4.563
+   },
+   {
+    "w": "di",
+    "t0": 4.563,
+    "t1": 4.717
+   },
+   {
+    "w": "cólpo,",
+    "t0": 4.717,
+    "t1": 5.076
+   },
+   {
+    "w": "dal",
+    "t0": 5.076,
+    "t1": 5.281
+   },
+   {
+    "w": "basso!",
+    "t0": 5.281,
+    "t1": 5.64
+   }
+  ]
+ },
+ {
+  "n": 4,
+  "testo": "Il più delle vòlte la causa è un fòrte terremòto sôtto il mare: il fondale si alza o si abbassa lungo una faglia e spinge tutta l'acqüa che ha sopra.",
+  "schermo": "Il più delle volte la causa è un forte terremoto sotto il mare: il fondale si alza o si abbassa lungo una faglia e spinge tutta l'acqua che ha sopra.",
+  "file": "line_4.wav",
+  "ripresa": "line_4_take_1.wav",
+  "durata": 9.72,
+  "somiglianza": 1.0,
+  "sentito": "Il più delle volte la causa è un forte terremoto sotto il mare. Il fondale si alza o si abbassa lungo una faglia e spinge tutta l'acqua che ha sopra.",
+  "parole": [
+   {
+    "w": "Il",
+    "t0": 0.0,
+    "t1": 0.189
+   },
+   {
+    "w": "più",
+    "t0": 0.189,
+    "t1": 0.441
+   },
+   {
+    "w": "delle",
+    "t0": 0.441,
+    "t1": 0.818
+   },
+   {
+    "w": "vòlte",
+    "t0": 0.818,
+    "t1": 1.196
+   },
+   {
+    "w": "la",
+    "t0": 1.196,
+    "t1": 1.385
+   },
+   {
+    "w": "causa",
+    "t0": 1.385,
+    "t1": 1.762
+   },
+   {
+    "w": "è",
+    "t0": 1.762,
+    "t1": 1.888
+   },
+   {
+    "w": "un",
+    "t0": 1.888,
+    "t1": 2.077
+   },
+   {
+    "w": "fòrte",
+    "t0": 2.077,
+    "t1": 2.454
+   },
+   {
+    "w": "terremòto",
+    "t0": 2.454,
+    "t1": 3.084
+   },
+   {
+    "w": "sôtto",
+    "t0": 3.084,
+    "t1": 3.461
+   },
+   {
+    "w": "il",
+    "t0": 3.461,
+    "t1": 3.65
+   },
+   {
+    "w": "mare:",
+    "t0": 3.65,
+    "t1": 4.028
+   },
+   {
+    "w": "il",
+    "t0": 4.028,
+    "t1": 4.217
+   },
+   {
+    "w": "fondale",
+    "t0": 4.217,
+    "t1": 4.72
+   },
+   {
+    "w": "si",
+    "t0": 4.72,
+    "t1": 4.909
+   },
+   {
+    "w": "alza",
+    "t0": 4.909,
+    "t1": 5.223
+   },
+   {
+    "w": "o",
+    "t0": 5.223,
+    "t1": 5.349
+   },
+   {
+    "w": "si",
+    "t0": 5.349,
+    "t1": 5.538
+   },
+   {
+    "w": "abbassa",
+    "t0": 5.538,
+    "t1": 6.042
+   },
+   {
+    "w": "lungo",
+    "t0": 6.042,
+    "t1": 6.419
+   },
+   {
+    "w": "una",
+    "t0": 6.419,
+    "t1": 6.671
+   },
+   {
+    "w": "faglia",
+    "t0": 6.671,
+    "t1": 7.111
+   },
+   {
+    "w": "e",
+    "t0": 7.111,
+    "t1": 7.237
+   },
+   {
+    "w": "spinge",
+    "t0": 7.237,
+    "t1": 7.678
+   },
+   {
+    "w": "tutta",
+    "t0": 7.678,
+    "t1": 8.055
+   },
+   {
+    "w": "l'acqüa",
+    "t0": 8.055,
+    "t1": 8.559
+   },
+   {
+    "w": "che",
+    "t0": 8.559,
+    "t1": 8.811
+   },
+   {
+    "w": "ha",
+    "t0": 8.811,
+    "t1": 8.999
+   },
+   {
+    "w": "sopra.",
+    "t0": 8.999,
+    "t1": 9.44
+   }
+  ]
+ },
+ {
+  "n": 5,
+  "testo": "Può nàscere anche da una frana che finisce in mare, o da un vulcàno. È succèsso il trénta dicèmbre duemìladue, a Strómboli: due frane si stàccarono dalla Sciara del Fuòco!",
+  "schermo": "Può nascere anche da una frana che finisce in mare, o da un vulcano. È successo il 30 dicembre 2002, a Stromboli: due frane si staccarono dalla Sciara del Fuoco.",
+  "file": "line_5.wav",
+  "ripresa": "line_5_take_1.wav",
+  "durata": 12.07,
+  "somiglianza": 0.99,
+  "sentito": "a nascere anche da una frana che finisce in mare o da un vulcano. È successo il 30 dicembre 2002, a Stromboli. Due frane si staccarono dalla sciara del fuoco.",
+  "parole": [
+   {
+    "w": "Può",
+    "t0": 0.0,
+    "t1": 0.26
+   },
+   {
+    "w": "nàscere",
+    "t0": 0.26,
+    "t1": 0.7
+   },
+   {
+    "w": "anche",
+    "t0": 0.7,
+    "t1": 0.92
+   },
+   {
+    "w": "da",
+    "t0": 0.92,
+    "t1": 1.14
+   },
+   {
+    "w": "una",
+    "t0": 1.14,
+    "t1": 1.32
+   },
+   {
+    "w": "frana",
+    "t0": 1.32,
+    "t1": 1.7
+   },
+   {
+    "w": "che",
+    "t0": 1.7,
+    "t1": 2.14
+   },
+   {
+    "w": "finisce",
+    "t0": 2.14,
+    "t1": 2.66
+   },
+   {
+    "w": "in",
+    "t0": 2.66,
+    "t1": 2.78
+   },
+   {
+    "w": "mare,",
+    "t0": 2.78,
+    "t1": 3.06
+   },
+   {
+    "w": "o",
+    "t0": 3.06,
+    "t1": 3.68
+   },
+   {
+    "w": "da",
+    "t0": 3.68,
+    "t1": 3.86
+   },
+   {
+    "w": "un",
+    "t0": 3.86,
+    "t1": 4.0
+   },
+   {
+    "w": "vulcàno.",
+    "t0": 4.0,
+    "t1": 4.56
+   },
+   {
+    "w": "È",
+    "t0": 5.56,
+    "t1": 5.78
+   },
+   {
+    "w": "succèsso",
+    "t0": 5.78,
+    "t1": 6.3
+   },
+   {
+    "w": "il",
+    "t0": 6.3,
+    "t1": 6.4
+   },
+   {
+    "w": "trénta",
+    "t0": 6.4,
+    "t1": 6.68
+   },
+   {
+    "w": "dicèmbre",
+    "t0": 6.68,
+    "t1": 7.18
+   },
+   {
+    "w": "duemìladue,",
+    "t0": 7.18,
+    "t1": 7.78
+   },
+   {
+    "w": "a",
+    "t0": 8.24,
+    "t1": 8.34
+   },
+   {
+    "w": "Strómboli:",
+    "t0": 8.34,
+    "t1": 8.92
+   },
+   {
+    "w": "due",
+    "t0": 9.34,
+    "t1": 9.52
+   },
+   {
+    "w": "frane",
+    "t0": 9.52,
+    "t1": 9.96
+   },
+   {
+    "w": "si",
+    "t0": 9.96,
+    "t1": 10.14
+   },
+   {
+    "w": "stàccarono",
+    "t0": 10.14,
+    "t1": 10.7
+   },
+   {
+    "w": "dalla",
+    "t0": 10.7,
+    "t1": 10.88
+   },
+   {
+    "w": "Sciara",
+    "t0": 10.88,
+    "t1": 11.24
+   },
+   {
+    "w": "del",
+    "t0": 11.24,
+    "t1": 11.42
+   },
+   {
+    "w": "Fuòco!",
+    "t0": 11.42,
+    "t1": 11.84
+   }
+  ]
+ },
+ {
+  "n": 6,
+  "testo": "In tre minuti l'acqüa invase la spiaggia di Ficogrande; sull'ìsola l'ónda risalì la còsta fino a quasi ùndici mètri.",
+  "schermo": "In 3 minuti l'acqua invase la spiaggia di Ficogrande; sull'isola l'onda risalì la costa fino a quasi 11 metri.",
+  "file": "line_6.wav",
+  "ripresa": "line_6_take_2.wav",
+  "durata": 7.67,
+  "somiglianza": 0.99,
+  "sentito": "In tre minuti l'acqua invase la spiaggia di Ficogrande, sull'isola l'onda risalilla costa fino a quasi 11 metri.",
+  "parole": [
+   {
+    "w": "In",
+    "t0": 0.0,
+    "t1": 0.192
+   },
+   {
+    "w": "tre",
+    "t0": 0.192,
+    "t1": 0.449
+   },
+   {
+    "w": "minuti",
+    "t0": 0.449,
+    "t1": 0.897
+   },
+   {
+    "w": "l'acqüa",
+    "t0": 0.897,
+    "t1": 1.41
+   },
+   {
+    "w": "invase",
+    "t0": 1.41,
+    "t1": 1.859
+   },
+   {
+    "w": "la",
+    "t0": 1.859,
+    "t1": 2.051
+   },
+   {
+    "w": "spiaggia",
+    "t0": 2.051,
+    "t1": 2.628
+   },
+   {
+    "w": "di",
+    "t0": 2.628,
+    "t1": 2.821
+   },
+   {
+    "w": "Ficogrande;",
+    "t0": 2.821,
+    "t1": 3.59
+   },
+   {
+    "w": "sull'ìsola",
+    "t0": 3.59,
+    "t1": 4.295
+   },
+   {
+    "w": "l'ónda",
+    "t0": 4.295,
+    "t1": 4.744
+   },
+   {
+    "w": "risalì",
+    "t0": 4.744,
+    "t1": 5.192
+   },
+   {
+    "w": "la",
+    "t0": 5.192,
+    "t1": 5.385
+   },
+   {
+    "w": "còsta",
+    "t0": 5.385,
+    "t1": 5.769
+   },
+   {
+    "w": "fino",
+    "t0": 5.769,
+    "t1": 6.09
+   },
+   {
+    "w": "a",
+    "t0": 6.09,
+    "t1": 6.218
+   },
+   {
+    "w": "quasi",
+    "t0": 6.218,
+    "t1": 6.603
+   },
+   {
+    "w": "ùndici",
+    "t0": 6.603,
+    "t1": 7.051
+   },
+   {
+    "w": "mètri.",
+    "t0": 7.051,
+    "t1": 7.5
+   }
+  ]
+ },
+ {
+  "n": 7,
+  "testo": "In mare apèrto l'ónda è bassa, da pòchi centìmetri a qualche decina, e quasi non si véde. Ma córre: anche settecènto, ottocènto chilòmetri all'óra.",
+  "schermo": "In mare aperto l'onda è bassa, da pochi centimetri a qualche decina, e quasi non si vede. Ma corre: anche 700-800 chilometri all'ora.",
+  "file": "line_7.wav",
+  "ripresa": "line_7_take_1.wav",
+  "durata": 10.96,
+  "somiglianza": 0.99,
+  "sentito": "il mare aperto l'onda è bassa, da pochi centimetri a qualche decina, e quasi non si vede, ma corre anche 700-800 chilometri all'ora.",
+  "parole": [
+   {
+    "w": "In",
+    "t0": 0.0,
+    "t1": 0.217
+   },
+   {
+    "w": "mare",
+    "t0": 0.217,
+    "t1": 0.579
+   },
+   {
+    "w": "apèrto",
+    "t0": 0.579,
+    "t1": 1.086
+   },
+   {
+    "w": "l'ónda",
+    "t0": 1.086,
+    "t1": 1.594
+   },
+   {
+    "w": "è",
+    "t0": 1.594,
+    "t1": 1.738
+   },
+   {
+    "w": "bassa,",
+    "t0": 1.738,
+    "t1": 2.245
+   },
+   {
+    "w": "da",
+    "t0": 2.245,
+    "t1": 2.463
+   },
+   {
+    "w": "pòchi",
+    "t0": 2.463,
+    "t1": 2.897
+   },
+   {
+    "w": "centìmetri",
+    "t0": 2.897,
+    "t1": 3.694
+   },
+   {
+    "w": "a",
+    "t0": 3.694,
+    "t1": 3.839
+   },
+   {
+    "w": "qualche",
+    "t0": 3.839,
+    "t1": 4.418
+   },
+   {
+    "w": "decina,",
+    "t0": 4.418,
+    "t1": 4.998
+   },
+   {
+    "w": "e",
+    "t0": 4.998,
+    "t1": 5.143
+   },
+   {
+    "w": "quasi",
+    "t0": 5.143,
+    "t1": 5.577
+   },
+   {
+    "w": "non",
+    "t0": 5.577,
+    "t1": 5.867
+   },
+   {
+    "w": "si",
+    "t0": 5.867,
+    "t1": 6.084
+   },
+   {
+    "w": "véde.",
+    "t0": 6.084,
+    "t1": 6.519
+   },
+   {
+    "w": "Ma",
+    "t0": 6.519,
+    "t1": 6.736
+   },
+   {
+    "w": "córre:",
+    "t0": 6.736,
+    "t1": 7.243
+   },
+   {
+    "w": "anche",
+    "t0": 7.243,
+    "t1": 7.678
+   },
+   {
+    "w": "settecènto,",
+    "t0": 7.678,
+    "t1": 8.547
+   },
+   {
+    "w": "ottocènto",
+    "t0": 8.547,
+    "t1": 9.271
+   },
+   {
+    "w": "chilòmetri",
+    "t0": 9.271,
+    "t1": 10.068
+   },
+   {
+    "w": "all'óra.",
+    "t0": 10.068,
+    "t1": 10.72
+   }
+  ]
+ },
+ {
+  "n": 8,
+  "testo": "Vicino alla còsta il fondale risale: l'ónda rallenta e cresce in altezza, fino a decine di mètri nei casi più gravi.",
+  "schermo": "Vicino alla costa il fondale risale: l'onda rallenta e cresce in altezza, fino a decine di metri nei casi più gravi.",
+  "file": "line_8.wav",
+  "ripresa": "line_8_take_1.wav",
+  "durata": 7.27,
+  "somiglianza": 1.0,
+  "sentito": "vicino alla costa il fondale risale. L'onda rallenta e cresce in altezza, fino a decine di metri nei casi più gravi.",
+  "parole": [
+   {
+    "w": "Vicino",
+    "t0": 0.0,
+    "t1": 0.425
+   },
+   {
+    "w": "alla",
+    "t0": 0.425,
+    "t1": 0.728
+   },
+   {
+    "w": "còsta",
+    "t0": 0.728,
+    "t1": 1.092
+   },
+   {
+    "w": "il",
+    "t0": 1.092,
+    "t1": 1.274
+   },
+   {
+    "w": "fondale",
+    "t0": 1.274,
+    "t1": 1.76
+   },
+   {
+    "w": "risale:",
+    "t0": 1.76,
+    "t1": 2.245
+   },
+   {
+    "w": "l'ónda",
+    "t0": 2.245,
+    "t1": 2.67
+   },
+   {
+    "w": "rallenta",
+    "t0": 2.67,
+    "t1": 3.216
+   },
+   {
+    "w": "e",
+    "t0": 3.216,
+    "t1": 3.338
+   },
+   {
+    "w": "cresce",
+    "t0": 3.338,
+    "t1": 3.762
+   },
+   {
+    "w": "in",
+    "t0": 3.762,
+    "t1": 3.944
+   },
+   {
+    "w": "altezza,",
+    "t0": 3.944,
+    "t1": 4.491
+   },
+   {
+    "w": "fino",
+    "t0": 4.491,
+    "t1": 4.794
+   },
+   {
+    "w": "a",
+    "t0": 4.794,
+    "t1": 4.915
+   },
+   {
+    "w": "decine",
+    "t0": 4.915,
+    "t1": 5.34
+   },
+   {
+    "w": "di",
+    "t0": 5.34,
+    "t1": 5.522
+   },
+   {
+    "w": "mètri",
+    "t0": 5.522,
+    "t1": 5.886
+   },
+   {
+    "w": "nei",
+    "t0": 5.886,
+    "t1": 6.129
+   },
+   {
+    "w": "casi",
+    "t0": 6.129,
+    "t1": 6.432
+   },
+   {
+    "w": "più",
+    "t0": 6.432,
+    "t1": 6.675
+   },
+   {
+    "w": "gravi.",
+    "t0": 6.675,
+    "t1": 7.1
+   }
+  ]
+ },
+ {
+  "n": 9,
+  "testo": "Non è un'ónda côme quelle del vènto. È una massa d'acqüa che entra nell'entrotèrra per centinaia di mètri e trascina tutto. Bàstano trénta, quaranta centìmetri per travòlgere un adulto!",
+  "schermo": "Non è un'onda come quelle del vento. È una massa d'acqua che entra nell'entroterra per centinaia di metri e trascina tutto. Bastano 30-40 centimetri per travolgere un adulto.",
+  "file": "line_9.wav",
+  "ripresa": "line_9_take_1.wav",
+  "durata": 13.37,
+  "somiglianza": 0.98,
+  "sentito": "non è un'onda come quelle del vento, è una massa d'acqua che entra nell'entroterra per centinaia di metri e trascina tutto. Bastano 30-40 cm per travolgere un adulto.",
+  "parole": [
+   {
+    "w": "Non",
+    "t0": 0.0,
+    "t1": 0.284
+   },
+   {
+    "w": "è",
+    "t0": 0.284,
+    "t1": 0.426
+   },
+   {
+    "w": "un'ónda",
+    "t0": 0.426,
+    "t1": 0.994
+   },
+   {
+    "w": "côme",
+    "t0": 0.994,
+    "t1": 1.348
+   },
+   {
+    "w": "quelle",
+    "t0": 1.348,
+    "t1": 1.845
+   },
+   {
+    "w": "del",
+    "t0": 1.845,
+    "t1": 2.129
+   },
+   {
+    "w": "vènto.",
+    "t0": 2.129,
+    "t1": 2.626
+   },
+   {
+    "w": "È",
+    "t0": 2.626,
+    "t1": 2.768
+   },
+   {
+    "w": "una",
+    "t0": 2.768,
+    "t1": 3.052
+   },
+   {
+    "w": "massa",
+    "t0": 3.052,
+    "t1": 3.477
+   },
+   {
+    "w": "d'acqüa",
+    "t0": 3.477,
+    "t1": 4.045
+   },
+   {
+    "w": "che",
+    "t0": 4.045,
+    "t1": 4.329
+   },
+   {
+    "w": "entra",
+    "t0": 4.329,
+    "t1": 4.755
+   },
+   {
+    "w": "nell'entrotèrra",
+    "t0": 4.755,
+    "t1": 5.89
+   },
+   {
+    "w": "per",
+    "t0": 5.89,
+    "t1": 6.174
+   },
+   {
+    "w": "centinaia",
+    "t0": 6.174,
+    "t1": 6.884
+   },
+   {
+    "w": "di",
+    "t0": 6.884,
+    "t1": 7.097
+   },
+   {
+    "w": "mètri",
+    "t0": 7.097,
+    "t1": 7.523
+   },
+   {
+    "w": "e",
+    "t0": 7.523,
+    "t1": 7.665
+   },
+   {
+    "w": "trascina",
+    "t0": 7.665,
+    "t1": 8.303
+   },
+   {
+    "w": "tutto.",
+    "t0": 8.303,
+    "t1": 8.8
+   },
+   {
+    "w": "Bàstano",
+    "t0": 8.8,
+    "t1": 9.368
+   },
+   {
+    "w": "trénta,",
+    "t0": 9.368,
+    "t1": 9.935
+   },
+   {
+    "w": "quaranta",
+    "t0": 9.935,
+    "t1": 10.574
+   },
+   {
+    "w": "centìmetri",
+    "t0": 10.574,
+    "t1": 11.355
+   },
+   {
+    "w": "per",
+    "t0": 11.355,
+    "t1": 11.639
+   },
+   {
+    "w": "travòlgere",
+    "t0": 11.639,
+    "t1": 12.419
+   },
+   {
+    "w": "un",
+    "t0": 12.419,
+    "t1": 12.632
+   },
+   {
+    "w": "adulto!",
+    "t0": 12.632,
+    "t1": 13.2
+   }
+  ]
+ },
+ {
+  "n": 10,
+  "testo": "E non arriva da sóla: la prima ónda può non èssere la più grande, e tra un'ónda e l'altra pòssono passare divèrsi minuti.",
+  "schermo": "E non arriva da sola: la prima onda può non essere la più grande, e tra un'onda e l'altra possono passare diversi minuti.",
+  "file": "line_10.wav",
+  "ripresa": "line_10_take_1.wav",
+  "durata": 7.81,
+  "somiglianza": 1.0,
+  "sentito": "e non arriva da sola. La prima onda può non essere la più grande e tra un onda e l'altra possono passare diversi minuti.",
+  "parole": [
+   {
+    "w": "E",
+    "t0": 0.0,
+    "t1": 0.126
+   },
+   {
+    "w": "non",
+    "t0": 0.126,
+    "t1": 0.378
+   },
+   {
+    "w": "arriva",
+    "t0": 0.378,
+    "t1": 0.818
+   },
+   {
+    "w": "da",
+    "t0": 0.818,
+    "t1": 1.007
+   },
+   {
+    "w": "sóla:",
+    "t0": 1.007,
+    "t1": 1.385
+   },
+   {
+    "w": "la",
+    "t0": 1.385,
+    "t1": 1.574
+   },
+   {
+    "w": "prima",
+    "t0": 1.574,
+    "t1": 1.951
+   },
+   {
+    "w": "ónda",
+    "t0": 1.951,
+    "t1": 2.266
+   },
+   {
+    "w": "può",
+    "t0": 2.266,
+    "t1": 2.518
+   },
+   {
+    "w": "non",
+    "t0": 2.518,
+    "t1": 2.77
+   },
+   {
+    "w": "èssere",
+    "t0": 2.77,
+    "t1": 3.21
+   },
+   {
+    "w": "la",
+    "t0": 3.21,
+    "t1": 3.399
+   },
+   {
+    "w": "più",
+    "t0": 3.399,
+    "t1": 3.651
+   },
+   {
+    "w": "grande,",
+    "t0": 3.651,
+    "t1": 4.155
+   },
+   {
+    "w": "e",
+    "t0": 4.155,
+    "t1": 4.281
+   },
+   {
+    "w": "tra",
+    "t0": 4.281,
+    "t1": 4.532
+   },
+   {
+    "w": "un'ónda",
+    "t0": 4.532,
+    "t1": 5.036
+   },
+   {
+    "w": "e",
+    "t0": 5.036,
+    "t1": 5.162
+   },
+   {
+    "w": "l'altra",
+    "t0": 5.162,
+    "t1": 5.666
+   },
+   {
+    "w": "pòssono",
+    "t0": 5.666,
+    "t1": 6.169
+   },
+   {
+    "w": "passare",
+    "t0": 6.169,
+    "t1": 6.673
+   },
+   {
+    "w": "divèrsi",
+    "t0": 6.673,
+    "t1": 7.176
+   },
+   {
+    "w": "minuti.",
+    "t0": 7.176,
+    "t1": 7.68
+   }
+  ]
+ },
+ {
+  "n": 11,
+  "testo": "Nel Mediterraneo i maremòti nàscono vicino alle còste: le ónde arrìvano in pòchi minuti, e le autorità potrébbero non avére il tèmpo di dare l'allèrta.",
+  "schermo": "Nel Mediterraneo i maremoti nascono vicino alle coste: le onde arrivano in pochi minuti, e le autorità potrebbero non avere il tempo di dare l'allerta.",
+  "file": "line_11.wav",
+  "ripresa": "line_11_take_1.wav",
+  "durata": 8.71,
+  "somiglianza": 1.0,
+  "sentito": "Nel Mediterraneo i maremoti nascono vicino alle coste, le onde arrivano in pochi minuti e le autorità potrebbero non avere il tempo di dare l'allerta.",
+  "parole": [
+   {
+    "w": "Nel",
+    "t0": 0.0,
+    "t1": 0.223
+   },
+   {
+    "w": "Mediterraneo",
+    "t0": 0.223,
+    "t1": 0.946
+   },
+   {
+    "w": "i",
+    "t0": 0.946,
+    "t1": 1.058
+   },
+   {
+    "w": "maremòti",
+    "t0": 1.058,
+    "t1": 1.558
+   },
+   {
+    "w": "nàscono",
+    "t0": 1.558,
+    "t1": 2.004
+   },
+   {
+    "w": "vicino",
+    "t0": 2.004,
+    "t1": 2.393
+   },
+   {
+    "w": "alle",
+    "t0": 2.393,
+    "t1": 2.672
+   },
+   {
+    "w": "còste:",
+    "t0": 2.672,
+    "t1": 3.061
+   },
+   {
+    "w": "le",
+    "t0": 3.061,
+    "t1": 3.228
+   },
+   {
+    "w": "ónde",
+    "t0": 3.228,
+    "t1": 3.506
+   },
+   {
+    "w": "arrìvano",
+    "t0": 3.506,
+    "t1": 4.007
+   },
+   {
+    "w": "in",
+    "t0": 4.007,
+    "t1": 4.174
+   },
+   {
+    "w": "pòchi",
+    "t0": 4.174,
+    "t1": 4.508
+   },
+   {
+    "w": "minuti,",
+    "t0": 4.508,
+    "t1": 4.954
+   },
+   {
+    "w": "e",
+    "t0": 4.954,
+    "t1": 5.065
+   },
+   {
+    "w": "le",
+    "t0": 5.065,
+    "t1": 5.232
+   },
+   {
+    "w": "autorità",
+    "t0": 5.232,
+    "t1": 5.733
+   },
+   {
+    "w": "potrébbero",
+    "t0": 5.733,
+    "t1": 6.345
+   },
+   {
+    "w": "non",
+    "t0": 6.345,
+    "t1": 6.568
+   },
+   {
+    "w": "avére",
+    "t0": 6.568,
+    "t1": 6.902
+   },
+   {
+    "w": "il",
+    "t0": 6.902,
+    "t1": 7.069
+   },
+   {
+    "w": "tèmpo",
+    "t0": 7.069,
+    "t1": 7.403
+   },
+   {
+    "w": "di",
+    "t0": 7.403,
+    "t1": 7.569
+   },
+   {
+    "w": "dare",
+    "t0": 7.569,
+    "t1": 7.848
+   },
+   {
+    "w": "l'allèrta.",
+    "t0": 7.848,
+    "t1": 8.46
+   }
+  ]
+ },
+ {
+  "n": 12,
+  "testo": "Per qüésto cóntano i segnali naturali: un terremòto fòrte, il mare che si ritira o si alza all'improvviso, un rumóre cupo che cresce dal mare, côme un trèno!",
+  "schermo": "Per questo contano i segnali naturali: un terremoto forte, il mare che si ritira o si alza all'improvviso, un rumore cupo che cresce dal mare, come un treno.",
+  "file": "line_12.wav",
+  "ripresa": "line_12_take_1.wav",
+  "durata": 10.88,
+  "somiglianza": 1.0,
+  "sentito": "Per questo contano i segnali naturali. Un terremoto forte, il mare che si ritira o si alza all'improvviso. Un rumore cupo che cresce dal mare, come un treno.",
+  "parole": [
+   {
+    "w": "Per",
+    "t0": 0.0,
+    "t1": 0.272
+   },
+   {
+    "w": "qüésto",
+    "t0": 0.272,
+    "t1": 0.748
+   },
+   {
+    "w": "cóntano",
+    "t0": 0.748,
+    "t1": 1.292
+   },
+   {
+    "w": "i",
+    "t0": 1.292,
+    "t1": 1.427
+   },
+   {
+    "w": "segnali",
+    "t0": 1.427,
+    "t1": 1.971
+   },
+   {
+    "w": "naturali:",
+    "t0": 1.971,
+    "t1": 2.651
+   },
+   {
+    "w": "un",
+    "t0": 2.651,
+    "t1": 2.855
+   },
+   {
+    "w": "terremòto",
+    "t0": 2.855,
+    "t1": 3.535
+   },
+   {
+    "w": "fòrte,",
+    "t0": 3.535,
+    "t1": 4.011
+   },
+   {
+    "w": "il",
+    "t0": 4.011,
+    "t1": 4.214
+   },
+   {
+    "w": "mare",
+    "t0": 4.214,
+    "t1": 4.554
+   },
+   {
+    "w": "che",
+    "t0": 4.554,
+    "t1": 4.826
+   },
+   {
+    "w": "si",
+    "t0": 4.826,
+    "t1": 5.03
+   },
+   {
+    "w": "ritira",
+    "t0": 5.03,
+    "t1": 5.506
+   },
+   {
+    "w": "o",
+    "t0": 5.506,
+    "t1": 5.642
+   },
+   {
+    "w": "si",
+    "t0": 5.642,
+    "t1": 5.846
+   },
+   {
+    "w": "alza",
+    "t0": 5.846,
+    "t1": 6.186
+   },
+   {
+    "w": "all'improvviso,",
+    "t0": 6.186,
+    "t1": 7.273
+   },
+   {
+    "w": "un",
+    "t0": 7.273,
+    "t1": 7.477
+   },
+   {
+    "w": "rumóre",
+    "t0": 7.477,
+    "t1": 7.953
+   },
+   {
+    "w": "cupo",
+    "t0": 7.953,
+    "t1": 8.293
+   },
+   {
+    "w": "che",
+    "t0": 8.293,
+    "t1": 8.565
+   },
+   {
+    "w": "cresce",
+    "t0": 8.565,
+    "t1": 9.041
+   },
+   {
+    "w": "dal",
+    "t0": 9.041,
+    "t1": 9.313
+   },
+   {
+    "w": "mare,",
+    "t0": 9.313,
+    "t1": 9.72
+   },
+   {
+    "w": "côme",
+    "t0": 9.72,
+    "t1": 10.06
+   },
+   {
+    "w": "un",
+    "t0": 10.06,
+    "t1": 10.264
+   },
+   {
+    "w": "trèno!",
+    "t0": 10.264,
+    "t1": 10.74
+   }
+  ]
+ },
+ {
+  "n": 13,
+  "testo": "Se li nòti, allontanati sùbito dalla spiaggia, a piedi, e raggiungi un punto alto: una collina, o i piani alti di un edificio sòlido. Avvisa chi hai vicino!",
+  "schermo": "Se li noti, allontanati subito dalla spiaggia, a piedi, e raggiungi un punto alto: una collina, o i piani alti di un edificio solido. Avvisa chi hai vicino.",
+  "file": "line_13.wav",
+  "ripresa": "line_13_take_2.wav",
+  "durata": 11.94,
+  "somiglianza": 1.0,
+  "sentito": "Se li noti, allontanati subito dalla spiaggia, a piedi e raggiungi un punto alto, una collina o i piani alti di un edificio solido. Avvisa chi hai vicino.",
+  "parole": [
+   {
+    "w": "Se",
+    "t0": 0.0,
+    "t1": 0.18
+   },
+   {
+    "w": "li",
+    "t0": 0.18,
+    "t1": 0.3
+   },
+   {
+    "w": "nòti,",
+    "t0": 0.3,
+    "t1": 0.84
+   },
+   {
+    "w": "allontanati",
+    "t0": 1.12,
+    "t1": 1.82
+   },
+   {
+    "w": "sùbito",
+    "t0": 1.82,
+    "t1": 2.22
+   },
+   {
+    "w": "dalla",
+    "t0": 2.22,
+    "t1": 2.42
+   },
+   {
+    "w": "spiaggia,",
+    "t0": 2.42,
+    "t1": 3.02
+   },
+   {
+    "w": "a",
+    "t0": 3.26,
+    "t1": 3.4
+   },
+   {
+    "w": "piedi,",
+    "t0": 3.4,
+    "t1": 4.02
+   },
+   {
+    "w": "e",
+    "t0": 4.02,
+    "t1": 4.16
+   },
+   {
+    "w": "raggiungi",
+    "t0": 4.16,
+    "t1": 4.64
+   },
+   {
+    "w": "un",
+    "t0": 4.64,
+    "t1": 4.76
+   },
+   {
+    "w": "punto",
+    "t0": 4.76,
+    "t1": 4.98
+   },
+   {
+    "w": "alto:",
+    "t0": 4.98,
+    "t1": 5.4
+   },
+   {
+    "w": "una",
+    "t0": 5.94,
+    "t1": 6.16
+   },
+   {
+    "w": "collina,",
+    "t0": 6.16,
+    "t1": 6.74
+   },
+   {
+    "w": "o",
+    "t0": 6.74,
+    "t1": 7.04
+   },
+   {
+    "w": "i",
+    "t0": 7.04,
+    "t1": 7.16
+   },
+   {
+    "w": "piani",
+    "t0": 7.16,
+    "t1": 7.4
+   },
+   {
+    "w": "alti",
+    "t0": 7.4,
+    "t1": 7.76
+   },
+   {
+    "w": "di",
+    "t0": 7.76,
+    "t1": 7.86
+   },
+   {
+    "w": "un",
+    "t0": 7.86,
+    "t1": 7.98
+   },
+   {
+    "w": "edificio",
+    "t0": 7.98,
+    "t1": 8.42
+   },
+   {
+    "w": "sòlido.",
+    "t0": 8.42,
+    "t1": 8.9
+   },
+   {
+    "w": "Avvisa",
+    "t0": 9.78,
+    "t1": 10.38
+   },
+   {
+    "w": "chi",
+    "t0": 10.38,
+    "t1": 10.56
+   },
+   {
+    "w": "hai",
+    "t0": 10.56,
+    "t1": 10.68
+   },
+   {
+    "w": "vicino!",
+    "t0": 10.68,
+    "t1": 11.2
+   }
+  ]
+ },
+ {
+  "n": 14,
+  "testo": "Non prèndere l'auto: può diventare una tràppola. E non sciéndere a guardare il mare.",
+  "schermo": "Non prendere l'auto: può diventare una trappola. E non scendere a guardare il mare.",
+  "file": "line_14.wav",
+  "ripresa": "line_14_take_1.wav",
+  "durata": 6.14,
+  "somiglianza": 1.0,
+  "sentito": "Non prendere l'auto può diventare una trappola e non scendere a guardare il mare.",
+  "parole": [
+   {
+    "w": "Non",
+    "t0": 0.0,
+    "t1": 0.275
+   },
+   {
+    "w": "prèndere",
+    "t0": 0.275,
+    "t1": 0.893
+   },
+   {
+    "w": "l'auto:",
+    "t0": 0.893,
+    "t1": 1.443
+   },
+   {
+    "w": "può",
+    "t0": 1.443,
+    "t1": 1.718
+   },
+   {
+    "w": "diventare",
+    "t0": 1.718,
+    "t1": 2.405
+   },
+   {
+    "w": "una",
+    "t0": 2.405,
+    "t1": 2.68
+   },
+   {
+    "w": "tràppola.",
+    "t0": 2.68,
+    "t1": 3.367
+   },
+   {
+    "w": "E",
+    "t0": 3.367,
+    "t1": 3.504
+   },
+   {
+    "w": "non",
+    "t0": 3.504,
+    "t1": 3.779
+   },
+   {
+    "w": "sciéndere",
+    "t0": 3.779,
+    "t1": 4.466
+   },
+   {
+    "w": "a",
+    "t0": 4.466,
+    "t1": 4.603
+   },
+   {
+    "w": "guardare",
+    "t0": 4.603,
+    "t1": 5.222
+   },
+   {
+    "w": "il",
+    "t0": 5.222,
+    "t1": 5.428
+   },
+   {
+    "w": "mare.",
+    "t0": 5.428,
+    "t1": 5.84
+   }
+  ]
+ },
+ {
+  "n": 15,
+  "testo": "Se sei in barca e sai di un terremòto, vai al largo. Se sei in pòrto, lascia la barca e sali in alto, a piedi.",
+  "schermo": "Se sei in barca e sai di un terremoto, vai al largo. Se sei in porto, lascia la barca e sali in alto, a piedi.",
+  "file": "line_15.wav",
+  "ripresa": "line_15_take_1.wav",
+  "durata": 8.61,
+  "somiglianza": 0.99,
+  "sentito": "Se sei in barca e sei di un terremoto, vai a largo. Se sei in porto, lascia la barca e salì in alto, a piedi.",
+  "parole": [
+   {
+    "w": "Se",
+    "t0": 0.0,
+    "t1": 0.14
+   },
+   {
+    "w": "sei",
+    "t0": 0.14,
+    "t1": 0.3
+   },
+   {
+    "w": "in",
+    "t0": 0.3,
+    "t1": 0.4
+   },
+   {
+    "w": "barca",
+    "t0": 0.4,
+    "t1": 0.64
+   },
+   {
+    "w": "e",
+    "t0": 0.64,
+    "t1": 0.78
+   },
+   {
+    "w": "sai",
+    "t0": 0.78,
+    "t1": 0.86
+   },
+   {
+    "w": "di",
+    "t0": 0.86,
+    "t1": 0.98
+   },
+   {
+    "w": "un",
+    "t0": 0.98,
+    "t1": 1.06
+   },
+   {
+    "w": "terremòto,",
+    "t0": 1.06,
+    "t1": 1.58
+   },
+   {
+    "w": "vai",
+    "t0": 2.06,
+    "t1": 2.24
+   },
+   {
+    "w": "al",
+    "t0": 2.24,
+    "t1": 2.42
+   },
+   {
+    "w": "largo.",
+    "t0": 2.42,
+    "t1": 2.62
+   },
+   {
+    "w": "Se",
+    "t0": 3.68,
+    "t1": 4.06
+   },
+   {
+    "w": "sei",
+    "t0": 4.06,
+    "t1": 4.28
+   },
+   {
+    "w": "in",
+    "t0": 4.28,
+    "t1": 4.46
+   },
+   {
+    "w": "pòrto,",
+    "t0": 4.46,
+    "t1": 5.3
+   },
+   {
+    "w": "lascia",
+    "t0": 5.66,
+    "t1": 6.06
+   },
+   {
+    "w": "la",
+    "t0": 6.06,
+    "t1": 6.16
+   },
+   {
+    "w": "barca",
+    "t0": 6.16,
+    "t1": 6.54
+   },
+   {
+    "w": "e",
+    "t0": 6.54,
+    "t1": 6.68
+   },
+   {
+    "w": "sali",
+    "t0": 6.68,
+    "t1": 6.96
+   },
+   {
+    "w": "in",
+    "t0": 6.96,
+    "t1": 7.04
+   },
+   {
+    "w": "alto,",
+    "t0": 7.04,
+    "t1": 7.3
+   },
+   {
+    "w": "a",
+    "t0": 7.9,
+    "t1": 8.0
+   },
+   {
+    "w": "piedi.",
+    "t0": 8.0,
+    "t1": 8.46
+   }
+  ]
+ },
+ {
+  "n": 16,
+  "testo": "Rèsta lassù finché le autorità non danno il cessato allarme. Intanto il Cèntro Allèrta Tsunàmi dell'i, ènne, gi, vu valùta ógni fòrte terremòto in mare e avvisa la proteziône civile. E qüando arrivi in spiaggia, cérca sùbito la strada per salire.",
+  "schermo": "Resta lassù finché le autorità non danno il cessato allarme. Intanto il Centro Allerta Tsunami dell'INGV valuta ogni forte terremoto in mare e avvisa la protezione civile. E quando arrivi in spiaggia, cerca subito la strada per salire.",
+  "file": "line_16.wav",
+  "ripresa": "line_16_take_2.wav",
+  "durata": 18.09,
+  "somiglianza": 0.78,
+  "sentito": "Resta lassù finché le autorità non danno il cessato all'arme. Intanto il centro all'alerta tsunami dell'I, HEN, G, vu valuta ogni forte terremoto in mare e avvisa la protezione civile. E quando arrivi in spiaggia, cerca subito la strada per salire.",
+  "parole": [
+   {
+    "w": "Rèsta",
+    "t0": 0.0,
+    "t1": 0.433
+   },
+   {
+    "w": "lassù",
+    "t0": 0.433,
+    "t1": 0.867
+   },
+   {
+    "w": "finché",
+    "t0": 0.867,
+    "t1": 1.372
+   },
+   {
+    "w": "le",
+    "t0": 1.372,
+    "t1": 1.589
+   },
+   {
+    "w": "autorità",
+    "t0": 1.589,
+    "t1": 2.239
+   },
+   {
+    "w": "non",
+    "t0": 2.239,
+    "t1": 2.528
+   },
+   {
+    "w": "danno",
+    "t0": 2.528,
+    "t1": 2.961
+   },
+   {
+    "w": "il",
+    "t0": 2.961,
+    "t1": 3.178
+   },
+   {
+    "w": "cessato",
+    "t0": 3.178,
+    "t1": 3.756
+   },
+   {
+    "w": "allarme.",
+    "t0": 3.756,
+    "t1": 4.406
+   },
+   {
+    "w": "Intanto",
+    "t0": 4.406,
+    "t1": 4.984
+   },
+   {
+    "w": "il",
+    "t0": 4.984,
+    "t1": 5.2
+   },
+   {
+    "w": "Cèntro",
+    "t0": 5.2,
+    "t1": 5.706
+   },
+   {
+    "w": "Allèrta",
+    "t0": 5.706,
+    "t1": 6.284
+   },
+   {
+    "w": "Tsunàmi",
+    "t0": 6.284,
+    "t1": 6.862
+   },
+   {
+    "w": "dell'i,",
+    "t0": 6.862,
+    "t1": 7.439
+   },
+   {
+    "w": "ènne,",
+    "t0": 7.439,
+    "t1": 7.873
+   },
+   {
+    "w": "gi,",
+    "t0": 7.873,
+    "t1": 8.162
+   },
+   {
+    "w": "vu",
+    "t0": 8.162,
+    "t1": 8.378
+   },
+   {
+    "w": "valùta",
+    "t0": 8.378,
+    "t1": 8.884
+   },
+   {
+    "w": "ógni",
+    "t0": 8.884,
+    "t1": 9.245
+   },
+   {
+    "w": "fòrte",
+    "t0": 9.245,
+    "t1": 9.678
+   },
+   {
+    "w": "terremòto",
+    "t0": 9.678,
+    "t1": 10.401
+   },
+   {
+    "w": "in",
+    "t0": 10.401,
+    "t1": 10.617
+   },
+   {
+    "w": "mare",
+    "t0": 10.617,
+    "t1": 10.978
+   },
+   {
+    "w": "e",
+    "t0": 10.978,
+    "t1": 11.123
+   },
+   {
+    "w": "avvisa",
+    "t0": 11.123,
+    "t1": 11.629
+   },
+   {
+    "w": "la",
+    "t0": 11.629,
+    "t1": 11.845
+   },
+   {
+    "w": "proteziône",
+    "t0": 11.845,
+    "t1": 12.64
+   },
+   {
+    "w": "civile.",
+    "t0": 12.64,
+    "t1": 13.217
+   },
+   {
+    "w": "E",
+    "t0": 13.217,
+    "t1": 13.362
+   },
+   {
+    "w": "qüando",
+    "t0": 13.362,
+    "t1": 13.868
+   },
+   {
+    "w": "arrivi",
+    "t0": 13.868,
+    "t1": 14.373
+   },
+   {
+    "w": "in",
+    "t0": 14.373,
+    "t1": 14.59
+   },
+   {
+    "w": "spiaggia,",
+    "t0": 14.59,
+    "t1": 15.312
+   },
+   {
+    "w": "cérca",
+    "t0": 15.312,
+    "t1": 15.745
+   },
+   {
+    "w": "sùbito",
+    "t0": 15.745,
+    "t1": 16.251
+   },
+   {
+    "w": "la",
+    "t0": 16.251,
+    "t1": 16.468
+   },
+   {
+    "w": "strada",
+    "t0": 16.468,
+    "t1": 16.973
+   },
+   {
+    "w": "per",
+    "t0": 16.973,
+    "t1": 17.262
+   },
+   {
+    "w": "salire.",
+    "t0": 17.262,
+    "t1": 17.84
+   }
+  ]
+ }
+]

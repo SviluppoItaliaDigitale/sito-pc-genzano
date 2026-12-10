@@ -1,0 +1,363 @@
+{
+ "voce": [
+  {
+   "file": "voce/line_1.wav",
+   "inizio": 0.45
+  },
+  {
+   "file": "voce/line_2.wav",
+   "inizio": 15.3
+  },
+  {
+   "file": "voce/line_3.wav",
+   "inizio": 24.67
+  },
+  {
+   "file": "voce/line_4.wav",
+   "inizio": 34.07
+  },
+  {
+   "file": "voce/line_5.wav",
+   "inizio": 48.59
+  },
+  {
+   "file": "voce/line_6.wav",
+   "inizio": 65.46
+  },
+  {
+   "file": "voce/line_7.wav",
+   "inizio": 77.13
+  },
+  {
+   "file": "voce/line_8.wav",
+   "inizio": 92.29
+  },
+  {
+   "file": "voce/line_9.wav",
+   "inizio": 103.56
+  },
+  {
+   "file": "voce/line_10.wav",
+   "inizio": 121.13
+  },
+  {
+   "file": "voce/line_11.wav",
+   "inizio": 132.74
+  },
+  {
+   "file": "voce/line_12.wav",
+   "inizio": 145.05
+  },
+  {
+   "file": "voce/line_13.wav",
+   "inizio": 159.73
+  },
+  {
+   "file": "voce/line_14.wav",
+   "inizio": 175.67
+  },
+  {
+   "file": "voce/line_15.wav",
+   "inizio": 185.21
+  },
+  {
+   "file": "voce/line_16.wav",
+   "inizio": 197.62
+  }
+ ],
+ "durata": 221.46,
+ "scene": [
+  {
+   "inizio": 0.0,
+   "durata": 14.85
+  },
+  {
+   "inizio": 14.85,
+   "durata": 9.37
+  },
+  {
+   "inizio": 24.22,
+   "durata": 9.4
+  },
+  {
+   "inizio": 33.62,
+   "durata": 14.52
+  },
+  {
+   "inizio": 48.14,
+   "durata": 16.87
+  },
+  {
+   "inizio": 65.01,
+   "durata": 11.67
+  },
+  {
+   "inizio": 76.68,
+   "durata": 15.16
+  },
+  {
+   "inizio": 91.84,
+   "durata": 11.27
+  },
+  {
+   "inizio": 103.11,
+   "durata": 17.57
+  },
+  {
+   "inizio": 120.68,
+   "durata": 11.61
+  },
+  {
+   "inizio": 132.29,
+   "durata": 12.31
+  },
+  {
+   "inizio": 144.6,
+   "durata": 14.68
+  },
+  {
+   "inizio": 159.28,
+   "durata": 15.94
+  },
+  {
+   "inizio": 175.22,
+   "durata": 9.54
+  },
+  {
+   "inizio": 184.76,
+   "durata": 12.41
+  },
+  {
+   "inizio": 197.17,
+   "durata": 24.29
+  }
+ ],
+ "musica": [
+  {
+   "file": "/root/.cache/suoni/Healing.mp3",
+   "inizio": 0,
+   "fine": 221.46,
+   "da": 0,
+   "entrata": 2.0,
+   "uscita": 3.5
+  }
+ ],
+ "effetti": [
+  {
+   "file": "suoni/risacca.wav",
+   "inizio": 0,
+   "fine": 3.72,
+   "tipo": "ambiente",
+   "entrata": 1,
+   "uscita": 1.2
+  },
+  {
+   "file": "suoni/ritiro.wav",
+   "evento": 3.32,
+   "tipo": "colpo",
+   "volume": -4
+  },
+  {
+   "file": "suoni/passaggio.wav",
+   "evento": 24.22,
+   "tipo": "colpo",
+   "volume": -4
+  },
+  {
+   "file": "suoni/pop.wav",
+   "evento": 27.45,
+   "tipo": "colpo",
+   "volume": -7
+  },
+  {
+   "file": "suoni/sisma.wav",
+   "evento": 40.84,
+   "tipo": "colpo",
+   "volume": -4
+  },
+  {
+   "file": "suoni/onda.wav",
+   "evento": 42.54,
+   "tipo": "colpo",
+   "volume": -9
+  },
+  {
+   "file": "suoni/passaggio.wav",
+   "evento": 48.14,
+   "tipo": "colpo",
+   "volume": -4
+  },
+  {
+   "file": "suoni/frana.wav",
+   "evento": 59.07,
+   "tipo": "colpo",
+   "volume": -3
+  },
+  {
+   "file": "suoni/onda.wav",
+   "evento": 61.07,
+   "tipo": "colpo",
+   "volume": -8
+  },
+  {
+   "file": "suoni/frana.wav",
+   "evento": 61.47,
+   "tipo": "colpo",
+   "volume": -6
+  },
+  {
+   "file": "suoni/pop.wav",
+   "evento": 67.68,
+   "tipo": "colpo",
+   "volume": -7
+  },
+  {
+   "file": "suoni/pop.wav",
+   "evento": 71.56,
+   "tipo": "colpo",
+   "volume": -7
+  },
+  {
+   "file": "suoni/passaggio.wav",
+   "evento": 76.68,
+   "tipo": "colpo",
+   "volume": -4
+  },
+  {
+   "file": "suoni/pop.wav",
+   "evento": 86.77,
+   "tipo": "colpo",
+   "volume": -7
+  },
+  {
+   "file": "suoni/onda.wav",
+   "evento": 95.24,
+   "tipo": "colpo",
+   "volume": -5
+  },
+  {
+   "file": "suoni/passaggio.wav",
+   "evento": 103.11,
+   "tipo": "colpo",
+   "volume": -4
+  },
+  {
+   "file": "suoni/risacca.wav",
+   "inizio": 103.31,
+   "fine": 106.31,
+   "tipo": "ambiente",
+   "entrata": 1,
+   "uscita": 1.2
+  },
+  {
+   "file": "suoni/onda.wav",
+   "evento": 105.52,
+   "tipo": "colpo",
+   "volume": -4
+  },
+  {
+   "file": "suoni/pop.wav",
+   "evento": 114.13,
+   "tipo": "colpo",
+   "volume": -6
+  },
+  {
+   "file": "suoni/passaggio.wav",
+   "evento": 120.68,
+   "tipo": "colpo",
+   "volume": -4
+  },
+  {
+   "file": "suoni/pop.wav",
+   "evento": 122.68,
+   "tipo": "colpo",
+   "volume": -7
+  },
+  {
+   "file": "suoni/pop.wav",
+   "evento": 124.38,
+   "tipo": "colpo",
+   "volume": -7
+  },
+  {
+   "file": "suoni/passaggio.wav",
+   "evento": 132.29,
+   "tipo": "colpo",
+   "volume": -4
+  },
+  {
+   "file": "suoni/risacca.wav",
+   "inizio": 132.49,
+   "fine": 159.08,
+   "tipo": "ambiente",
+   "entrata": 1,
+   "uscita": 1.2
+  },
+  {
+   "file": "suoni/sisma.wav",
+   "evento": 147.5,
+   "tipo": "colpo",
+   "volume": -5
+  },
+  {
+   "file": "suoni/ritiro.wav",
+   "evento": 149.58,
+   "tipo": "colpo",
+   "volume": -5
+  },
+  {
+   "file": "suoni/rombo.wav",
+   "evento": 151.83,
+   "tipo": "colpo",
+   "volume": -3
+  },
+  {
+   "file": "suoni/passaggio.wav",
+   "evento": 159.28,
+   "tipo": "colpo",
+   "volume": -4
+  },
+  {
+   "file": "suoni/pop.wav",
+   "evento": 162.73,
+   "tipo": "colpo",
+   "volume": -7
+  },
+  {
+   "file": "suoni/pop.wav",
+   "evento": 176.82,
+   "tipo": "colpo",
+   "volume": -6
+  },
+  {
+   "file": "suoni/passaggio.wav",
+   "evento": 184.76,
+   "tipo": "colpo",
+   "volume": -4
+  },
+  {
+   "file": "suoni/pop.wav",
+   "evento": 187.13,
+   "tipo": "colpo",
+   "volume": -7
+  },
+  {
+   "file": "suoni/pop.wav",
+   "evento": 189.27,
+   "tipo": "colpo",
+   "volume": -7
+  },
+  {
+   "file": "suoni/passaggio.wav",
+   "evento": 197.17,
+   "tipo": "colpo",
+   "volume": -4
+  },
+  {
+   "file": "suoni/pop.wav",
+   "evento": 200.35,
+   "tipo": "colpo",
+   "volume": -7
+  }
+ ]
+}

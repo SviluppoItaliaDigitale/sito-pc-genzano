@@ -31,7 +31,7 @@ colpo('pop', parola(5, '11') - .5, -7)
 colpo('pop', max(parola(6, 'corre') - .4, S(6) + 4.6) + 2.6, -7)
 colpo('onda', S(7) + 3.4, -5)
 # 8: onda del vento e maremoto
-tEnt = max(parola(8, 'entroterra') - .6, S(8) + 3.5)
+tEnt = max(parola(8, "nell'entroterra") - .6, S(8) + 3.5)
 amb('risacca', S(8) + .2, tEnt - 1.4); colpo('onda', max(tEnt - 2.2, S(8) + 1.6), -4)
 colpo('pop', max(parola(8, '30-40') - .6, S(8) + 6) + 1.8, -6)
 # 9: più onde
@@ -43,7 +43,7 @@ colpo('ritiro', max(parola(11, 'ritira') - .5, S(11) + 3.6), -5)
 colpo('rombo', max(parola(11, 'rumore') - .4, S(11) + 5.2) - .3, -3)
 # 12-15: che cosa fare
 colpo('pop', max(parola(12, 'piedi') - .4, S(12) + 1.8), -7)
-colpo('pop', max(parola(13, 'auto') - .4, S(13) + 1.4) + .2, -6)
+colpo('pop', max(parola(13, "l'auto") - .4, S(13) + 1.4) + .2, -6)
 colpo('pop', max(parola(14, 'largo') - .5, S(14) + 2.2), -7); colpo('pop', parola(14, 'porto') - .4, -7)
 colpo('pop', max(parola(15, 'cessato') - .6, S(15) + 1.6), -7)
 col['effetti'] = sorted(ef, key=lambda e: e.get('evento', e.get('inizio')))
