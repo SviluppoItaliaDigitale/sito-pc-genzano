@@ -57,11 +57,14 @@ const CONFIG = {
         'QUANTO SI VEDE', 'LUCE NELLE GOCCE', 'GLI ABBAGLIANTI', 'FARI BASSI', 'LUCE ANTINEBBIA',
         'LA VELOCITÀ', "L'ASFALTO BAGNATO", 'LA DISTANZA', 'I PALETTI', 'I RILIEVI', 'IL LIMITE', 'I SORPASSI', 'SE DEVI FERMARTI', 'IL SOLE', 'PRIMA DI PARTIRE'],
   nota: 'SCHEMA · RILIEVO ×2 · NON IN SCALA',
-  fonteFinale: 'Fonti: WMO, International Cloud Atlas · Met Office · Dipartimento della Protezione Civile\n' +
-               'Codice della Strada, artt. 141, 153, 162 e 176 · Regolamento, artt. 141 e 173\n' +
-               'Direttiva Ministero dei lavori pubblici 335/1993 · Polizia di Stato\n' +
-               'Rilievo: Mapzen Terrain Tiles (AWS Open Data) da EU-DEM (Copernicus),\nETOPO1 (NOAA), SRTM e GMTED (USGS) · strade e ferrovia © OpenStreetMap\n' +
-               'protezionecivilegenzano.it',
+  fonteFinale: 'Fonti: WMO, International Cloud Atlas · Met Office\n' +
+               'Dipartimento della Protezione Civile · Polizia di Stato\n' +
+               'Codice della Strada, artt. 141, 153, 162 e 176\n' +
+               'Regolamento del Codice, artt. 141 e 173\n' +
+               'Direttiva Ministero dei lavori pubblici 335/1993\n' +
+               'Rilievo: Mapzen Terrain Tiles (AWS Open Data) da EU-DEM\n' +
+               '(Copernicus), ETOPO1 (NOAA), SRTM e GMTED (USGS)\n' +
+               'Strade e ferrovia © OpenStreetMap · protezionecivilegenzano.it',
   fonteRilievo: 'Rilievo: Mapzen Terrain Tiles (AWS Open Data) da EU-DEM (Copernicus),\nETOPO1 (NOAA), SRTM e GMTED (USGS) · strade e ferrovia © OpenStreetMap',
   chiave: ['nebbia', 'muro', 'bianco', 'sera', 'calore', 'spazio', 'fredda', 'conche', 'laghi', 'vapore', 'rugiada',
            'goccioline', 'gocciolina', 'centesimo', '0,01', 'capello', 'milioni', 'nuvola', 'chilometro', '1', '50',
@@ -356,12 +359,20 @@ SOTT.forEach(f => {
   const asf = new THREE.Mesh(new THREE.PlaneGeometry(RL, 7.4), tinta(0xffffff, { map: texAsf, roughness: .55, metalness: .1 }));
   asf.rotation.x = -Math.PI / 2; asf.position.set(90, 0, 0); gR.add(asf);
   [-1, 1].forEach(s => {
-    const b = new THREE.Mesh(new THREE.PlaneGeometry(RL, 9), tinta(0x3d5233, { roughness: 1 })); b.rotation.x = -Math.PI / 2; b.position.set(90, -.02, s * 8.2); gR.add(b);
+    const b = new THREE.Mesh(new THREE.PlaneGeometry(RL, 9), tinta(0x3d5233, { roughness: 1 })); b.rotation.x = -Math.PI / 2; b.position.set(90, .004, s * 8.12); gR.add(b);   // copre il bordo dell'asfalto: la sua texture lasciava una riga puntinata
     const l = new THREE.Mesh(new THREE.PlaneGeometry(RL, .15), tinta(0xe5e7eb, { roughness: .6 })); l.rotation.x = -Math.PI / 2; l.position.set(90, .012, s * 3.45); gR.add(l);
   });
   // piazzola di sosta a destra (scena 17)
   const piazzola = new THREE.Mesh(new THREE.PlaneGeometry(40, 3.2), tinta(0xffffff, { map: texAsf, roughness: .6 }));
-  piazzola.rotation.x = -Math.PI / 2; piazzola.position.set(60, .004, 5.2); gR.add(piazzola);
+  piazzola.rotation.x = -Math.PI / 2; piazzola.position.set(60, .008, 5.2); gR.add(piazzola);
+  piazzola.material.color.setHex(0xb4b9c2);                    // più chiara della carreggiata: si vede che è fuori
+  (() => {                                                     // bordo della piazzola: si vede dove finisce la carreggiata
+    const mb = tinta(0xe5e7eb, { roughness: .6 });
+    const lato = new THREE.Mesh(new THREE.PlaneGeometry(40, .15), mb); lato.rotation.x = -Math.PI / 2; lato.position.set(0, 0, .005); 
+    const g = new THREE.Group(); g.add(lato); lato.position.set(0, .002, 1.52);
+    [-1, 1].forEach(sx => { const c = new THREE.Mesh(new THREE.PlaneGeometry(.15, 3.2), mb); c.rotation.x = -Math.PI / 2; c.position.set(sx * 19.9, .002, 0); g.add(c); });
+    g.position.set(60, .01, 5.2); gR.add(g); piazzola.userData.bordo = g;
+  })();
   const matLinea = tinta(0xe5e7eb, { roughness: .6, emissive: 0x000000 });
   const trattini = istanze(new THREE.BoxGeometry(4.5, .02, .15), matLinea, 40, gR);
   const matDelin = tinta(0xf1f5f9, { roughness: .7 });
@@ -372,9 +383,9 @@ SOTT.forEach(f => {
   for (let m = 10; m <= 100; m += 10) {
     const g = new THREE.Group(); g.position.set(m, 0, 4.6); gR.add(g);
     const p = cubo(.12, 2.2, .12, tinta(0xf8fafc)); p.position.y = 1.1; g.add(p);
-    const tex = tela(256, 128, (c, w, h) => { c.fillStyle = '#facc15'; c.fillRect(0, 0, w, h); c.fillStyle = '#111827'; c.font = 'bold 70px sans-serif'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText(m + ' m', w / 2, h / 2 + 4); });
-    const cart = new THREE.Mesh(new THREE.PlaneGeometry(1.5, .75), tinta(0xffffff, { map: tex, roughness: .6 })); cart.position.set(0, 2.4, 0); cart.rotation.y = -Math.PI / 2; g.add(cart);
-    const cr = cubo(.04, .8, 1.56, tinta(0x111827)); cr.position.set(.03, 2.4, 0); g.add(cr);
+    const tex = tela(256, 128, (c, w, h) => { c.fillStyle = '#facc15'; c.fillRect(0, 0, w, h); c.fillStyle = '#111827'; c.font = 'bold 84px sans-serif'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText(m + ' m', w / 2, h / 2 + 4); });
+    const cart = new THREE.Mesh(new THREE.PlaneGeometry(2.0, 1.0), tinta(0xffffff, { map: tex, roughness: .6 })); cart.position.set(0, 2.5, 0); cart.rotation.y = -Math.PI / 2; g.add(cart);
+    const cr = cubo(.04, 1.06, 2.06, tinta(0x111827)); cr.position.set(.03, 2.5, 0); g.add(cr);
     PALI.push(g);
   }
   // le tre auto
@@ -632,11 +643,11 @@ SOTT.forEach(f => {
   chiave(tMil + 2.4, [XM + XH, 40, 0], 10, 22, ins(90));
   tieni(4, [XM + XH, 40, 0], 10, 22, ins(90));
   // 5: la strada con i paletti di misura, da dietro l'auto
-  taglia(S(5), [[XM + XH, 40, 0], 10, 22, ins(90)], [strM(30, 3, 0), 90, 16, 34]);
-  chiave(S(5) + 1.3, strM(32, 2.5, 0), 90, 14, 30);
-  tieni(5, strM(32, 2.5, 0), 90, 14, 30);
+  taglia(S(5), [[XM + XH, 40, 0], 10, 22, ins(90)], [strM(30, 3, 1.0), 90, 16, 34]);
+  chiave(S(5) + 1.3, strM(32, 2.5, 1.0), 90, 14, 30);
+  tieni(5, strM(32, 2.5, 1.0), 90, 14, 30);
   // 6: la luce nella goccia
-  taglia(S(6), [strM(32, 2.5, 0), 90, 14, 30], [[XL - 2.4, 1.9, 0], 0, 8, ins(4.4)]);
+  taglia(S(6), [strM(32, 2.5, 1.0), 90, 14, 30], [[XL - 2.4, 1.9, 0], 0, 8, ins(4.4)]);
   chiave(Math.max(parola(6, 'indietro') - 1.2, S(6) + 3), [XL - 2.4, 1.9, 0], 0, 8, ins(4.4));
   chiave(Math.max(parola(6, 'indietro') + .6, S(6) + 4.8), [XL - 2.4, 2.0, 0], 18, 14, ins(4.6));
   tieni(6, [XL - 2.4, 2.0, 0], 18, 14, ins(4.6));
@@ -714,7 +725,7 @@ SOTT.forEach(f => {
   scheda('milioni', 'Milioni in un metro cubo', 'UNA NUVOLA APPOGGIATA A TERRA', null, null, Math.max(parola(4, 'nuvola') - .6, tMil + 2.5), E(4) - .3);
   const t1km = Math.max(parola(5, 'chilometro') - .4, S(5) + .4), t50 = Math.max(parola(5, 'banco') - .2, t1km + 2.2);
   scheda('v1km', 'Nebbia: sotto 1 km', 'DI VISIBILITÀ', null, null, t1km, t50 - .2);
-  scheda('v50', 'Banco fitto: sotto 50 m', 'IN POCHI SECONDI', inG(gR, 50, 2.75, 4.6), vs(-230, 230), t50 + .6, E(5) - .3, '#facc15');
+  scheda('v50', 'Banco fitto: sotto 50 m', 'IN POCHI SECONDI', inG(gR, 50, 1.4, 4.6), vs(-230, 230), t50 + 1.7, E(5) - .3, '#facc15');
   const tDif = Math.max(parola(6, 'rimbalza') - .3, S(6) + 1.0), tInd = Math.max(parola(6, 'indietro') - .2, tDif + 1.4);
   scheda('diffusa', 'Luce diffusa', 'RIMBALZA IN TUTTE LE DIREZIONI', inG(gL, 0, 2.6, 0), vs(120, -300), tDif, tInd - 1.3, '#facc15');
   const tInd2 = Math.max(parola(6, 'indietro') + .7, S(6) + 4.9);
@@ -727,7 +738,7 @@ SOTT.forEach(f => {
   const tObb = Math.max(parola(9, 'accesa') - .4, S(9) + 1.6), tLegg = Math.max(parola(9, 'leggera') - .3, tObb + 2.5);
   const tViet = Math.max(parola(9, 'vietato') - .4, tLegg + 1.5);
   scheda('obbl', 'Sotto 50 m: obbligatoria', 'LUCE POSTERIORE ANTINEBBIA', () => autoA.localToWorld(v3(-2.2, .42, -.55)), vs(-170, -200), tObb, tLegg - .25, '#ef4444');
-  scheda('vietata', 'Sopra 50 m: vietata', 'ABBAGLIA CHI TI SEGUE', () => autoB.localToWorld(v3(1.0, 1.18, 0)), vs(-230, -190), tViet, E(9) - .3, '#ef4444');
+  scheda('vietata', 'Sopra 50 m: vietata', 'ABBAGLIA CHI TI SEGUE', () => autoA.localToWorld(v3(-2.2, .42, -.55)), vs(-230, -190), tViet, E(9) - .3, '#ef4444');
   scheda('fermati', 'Fermati dentro lo spazio che vedi', 'SE VEDI 50 m, FRENA IN MENO DI 50 m', inG(gR, 52.5, .2, 1.75), vs(-150, -300),
     Math.max(parola(10, 'regola') - .2, S(10) + 1.6), E(10) - .3, '#22c55e');
   scheda('presa', 'Asfalto bagnato: meno presa', 'LA FRENATA SI ALLUNGA', inG(gG, 0, .1, 1.2), vs(-80, 310), Math.max(parola(11, 'presa') - .6, S(11) + .5), E(11) - .3, '#60a5fa');
@@ -736,7 +747,7 @@ SOTT.forEach(f => {
   scheda('luci', 'Non seguire le sue luci', 'NON VEDE MEGLIO DI TE', () => autoB.localToWorld(v3(-2.2, .8, 0)), vs(200, 150), tLuc, E(12) - .3, '#ef4444');
   const tPal = Math.max(parola(13, 'paletti') - .3, S(13) + 1.6), tSucc = Math.max(parola(13, 'successivo') - .3, tPal + 2.4);
   scheda('paletti', 'Paletti del bordo', 'AL MASSIMO 50 m IN RETTILINEO', inG(gR, 14, 1.15, 4.3), vs(-260, -140), tPal, tSucc - .25, '#facc15');
-  scheda('successivo', 'Non vedi il successivo?', 'VEDI MENO DI 50 m', inG(gR, 64, 2.2, 4.3), vs(-220, 170), tSucc, E(13) - .3, '#facc15');
+  scheda('successivo', 'Non vedi il successivo?', 'VEDI MENO DI 50 m', inG(gR, 64, 1.0, 4.3), vs(-220, 170), tSucc, E(13) - .3, '#facc15');
   const tRil = Math.max(parola(14, 'rilievi') - .3, S(14) + 1.6), tAvv = Math.max(parola(14, 'avverte') - .3, tRil + 3.0);
   const tSulla = Math.max(parola(14, 'ruote') - .9, tRil + .6), tRitorno = Math.max(tAvv + 1.0, tSulla + 2.6);
   scheda('rilievi', 'Striscia con rilievi', "SE CI PASSI SOPRA, L'AUTO VIBRA", inG(gA, 1.0, .05, 5.75), vs(-200, -290), tRil, tAvv - .25, '#facc15');
@@ -890,7 +901,7 @@ SOTT.forEach(f => {
       const via = t < tMil + .9;
       capello.visible = scaglie.m.visible = goccia5.visible = via;
       milioni.m.visible = true; cuboM.visible = true;
-      const uM = ease.morbida(prog(t, tMil + .4, 2.4));
+      const uM = ease.morbida(prog(t, tMil + 1.7, 1.0));   // il cubo compare quando la telecamera ne è già fuori: da dentro i suoi spigoli sembravano una riga
       cuboM.material.opacity = .9 * uM;
       for (let i = 0; i < NM; i++) {
         const tl = tMil + .3 + hash(i + .21) * 2.0;
@@ -981,7 +992,7 @@ SOTT.forEach(f => {
         delin.metti(i, x, .52, z); catar.metti(i, x - .06 * Math.sign(z + .001) * 0 - .06, .95, z);
       }
       delin.fine(); catar.fine();
-      PALI.forEach(g => { g.visible = k === 5; });
+      PALI.forEach((g, i) => { g.visible = k === 5 && i >= 2; });   // da 30 m: i cartelli a 10 e 20 m uscivano dal bordo
       // giri delle ruote
       [autoA, autoB, autoC].forEach(a => a.userData.ruote.forEach(r => { r.rotation.y = -d / .34; }));
       // posizioni e luci
@@ -1001,7 +1012,7 @@ SOTT.forEach(f => {
       giubbotto.visible = false;
       fantasmaPal.material.opacity = 0;
       matLinea.emissive.setHex(0x000000);
-      piazzola.visible = k === 17;
+      piazzola.visible = piazzola.userData.bordo.visible = k === 17;
 
       if (k === 7) {                     // gli abbaglianti accesi: la nebbia rimanda la luce
         const uA = ease.morbida(prog(t, Math.max(parola(7, 'abbaglianti') - .2, S(7) + .6), .8));
@@ -1016,7 +1027,7 @@ SOTT.forEach(f => {
         matLinea.emissive.setHex(0x000000).lerp(colTmp.set(0x777766), uF);
       } else if (k === 9) {              // la luce posteriore antinebbia e chi segue
         autoB.visible = true; autoB.position.set(-12, 0, 1.75);
-        const acc = t > tObb - .5 && t < tViet + .3 ? 1 : 0;
+        const acc = ease.morbida(prog(t, Math.max(parola(9, 'antinebbia') - .4, S(9) + 1.0), .4));   // accesa per tutta la scena: prima giusta (40 m), poi vietata (150 m)
         luciAuto(autoA, { fari: .85, anti: acc * 1.0 });
         const uL = ease.morbida(prog(t, tLegg - .3, 1.6));
         riflessoRosso.material.opacity = 0;          // niente alone: dal punto di vista di chi segue sporgeva sopra il tetto
@@ -1048,7 +1059,7 @@ SOTT.forEach(f => {
         const tS0 = S(16) + 1.0, tFermo = Math.max(parola(16, 'ultimo') - .2, S(16) + 4.2);
         const fuori = ease.morbida(prog(t, tS0, 1.6)), rientro = ease.morbida(prog(t, tFermo + 1.0, 1.4));
         const lat = mix(1.75, -1.75, fuori * (1 - rientro));
-        const avanza = 8 * ease.morbida(prog(t, tS0, tFermo - tS0)) * (1 - rientro);
+        const avanza = 8 * ease.morbida(prog(t, tS0, tFermo - tS0)) ;   // rientra dietro chi la precede e resta in quadro
         autoA.position.set(avanza, 0, lat);
         autoA.rotation.y = .12 * Math.sin(Math.PI * clamp((t - tS0) / 1.6)) * (1 - rientro) - .1 * Math.sin(Math.PI * clamp((t - tFermo - 1.0) / 1.4));
         // l'auto che arriva di fronte: esce dalla nebbia e si ferma «congelata» prima dell'impatto
@@ -1066,7 +1077,7 @@ SOTT.forEach(f => {
         luciAuto(autoA, { fari: .85, frecce: lamp });
         const uG = ease.outBack(prog(t, tGiu, .7));
         giubbotto.visible = t > tGiu - .05;
-        giubbotto.position.set(58.2 + .2, mix(.9, 1.55, uG), 5.2 + 1.15); giubbotto.rotation.y = -Math.PI / 2;
+        giubbotto.position.set(58 - 3.6, .58 * Math.max(uG, .001), 5.6); giubbotto.rotation.y = Math.PI / 6;   // a terra dietro l'auto, sulla piazzola: non attraversa la carrozzeria
         giubbotto.scale.setScalar(Math.max(uG, .001) * 1.5);
       }
       autoB.visible = autoB.visible && (k === 9 || k === 12 || k === 16);
@@ -1172,6 +1183,7 @@ SOTT.forEach(f => {
     else if (k === 15) testo = 'Direttiva del Ministero dei lavori pubblici n. 335/1993';
     else if (k === 17) testo = 'Codice della Strada, artt. 162 e 176';
     if (fonte.textContent !== testo) fonte.textContent = testo;
+    fonte.style.fontSize = testo === CONFIG.fonteRilievo ? '17px' : '24px';   // fonti leggibili; l'attribuzione del rilievo resta nella misura dei crediti
     fonte.style.display = testo ? '' : 'none';
     fonte.style.left = L.margine + 'px';
     fonte.style.top = (L.zona.basso - fonte.offsetHeight - 6) + 'px';
