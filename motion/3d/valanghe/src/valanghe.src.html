@@ -1183,7 +1183,6 @@ SOTT.forEach(f => {
   }
 
   window.renderFrame = t => render(t);
-  window.__dbg = () => ({ cam: camera.position.toArray(), dir: camera.getWorldDirection(v3(0,0,0)).toArray(), p0: pW(-15,0,0), p1: pW(25,0,0), up: gP.localToWorld(v3(0,1,0)).sub(gP.position).toArray() });
   window.__controlli = () => IMP.controlli(stato)
     .concat(M3.controlliSchede(tAttuale, SCH.filter(s => s.punto).map(s => ({ id: s.id, inizio: s.inizio, fine: s.fine, proiezione: proiezioni[s.id], attivo: true }))))
     .concat(PROBLEMI_TEMPI.filter(p => tAttuale >= p.inizio && tAttuale <= p.fine));
