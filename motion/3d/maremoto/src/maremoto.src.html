@@ -52,7 +52,7 @@ const CONFIG = {
   capitoloDi: [0, 0, 1, 1, 1, 1, 2, 2, 2, 2, 2, 3, 4, 4, 4, 4],
   hud: ['IL SEGNALE', 'SU OGNI COSTA', "LA MASSA D'ACQUA", 'LA FAGLIA', 'STROMBOLI 2002', 'STROMBOLI 2002',
         'IN MARE APERTO', 'VICINO ALLA COSTA', 'LA FORZA', 'PIÙ ONDE', 'POCO TEMPO', 'I SEGNALI NATURALI',
-        'IN ALTO, A PIEDI', 'NIENTE AUTO', 'IN BARCA', 'IL CESSATO ALLARME'],
+        'IN ALTO, A PIEDI', 'NIENTE AUTO', 'IN BARCA', 'RESTA IN ALTO'],
   nota: 'SCHEMA · NON IN SCALA',
   fonteFinale: 'Fonti: Dipartimento della Protezione Civile, Io non rischio · Maremoto\n' +
                'INGV, Centro Allerta Tsunami\n' +
@@ -425,7 +425,7 @@ SOTT.forEach(f => {
   // persone sulla spiaggia: ognuna con un punto di partenza e un percorso verso l'alto (collina o edificio)
   const BAGN = [
     { p: nuovaPersona(0xef4444, 0x1e3a8a, 0x3b2314), da: [-9, -18], via: [[-30, -22], [-52, -26], ...STRADA.slice(1, 5)] },
-    { p: nuovaPersona(0x0ea5e9, 0x111827, 0x1c1917), da: [-12, -6], via: [[-30, -12], [-52, -24], ...STRADA.slice(1, 5).map(([x, z]) => [x + 3, z + 2.5])] },
+    { p: nuovaPersona(0x0ea5e9, 0x111827, 0x1c1917), da: [-4, -12], via: [[-30, -12], [-52, -24], ...STRADA.slice(1, 5).map(([x, z]) => [x + 3, z + 2.5])] },
     { p: nuovaPersona(0xfacc15, 0x065f46, 0x78350f), da: [-6, 6], via: [[-30, 14], [EDX + 7, EDZ - 6], [EDX + 6.4, EDZ - 1]] },
     { p: nuovaPersona(0xf472b6, 0x334155, 0x0f0a05), da: [-14, 12], via: [[-30, 18], [EDX + 7, EDZ - 4], [EDX + 6.4, EDZ + 1]] },
     { p: nuovaPersona(0x22c55e, 0x1e293b, 0x44403c), da: [-3, -28], via: [[-30, -30], [-52, -28], ...STRADA.slice(1, 4).map(([x, z]) => [x - 2, z - 2.5])] }
@@ -445,7 +445,7 @@ SOTT.forEach(f => {
   /* ================================================================ FAGLIA IN SPACCATO (x 3000, metri, schema) */
   const XF = 3000;
   const gF = new THREE.Group(); gF.position.set(XF, 0, 0); scena.add(gF);
-  const ZF = 9, PROF_F = 22, SP_F = 34;                     // mezza profondità della sezione, altezza dell'acqua, spessore del fondale
+  const ZF = 9, PROF_F = 22, SP_F = 160;                     // mezza profondità della sezione, altezza dell'acqua, spessore del fondale
   const matRoccia = [tinta(0x6b4f3a, { roughness: 1 }), tinta(0x8a6a4e, { roughness: 1 })];
   // blocco sinistro fermo, blocco destro che si alza lungo la faglia inclinata
   const formaBlocco = (lato) => {
@@ -472,7 +472,7 @@ SOTT.forEach(f => {
   })();
   const colonna = cubo(16, PROF_F, 2 * ZF, base(0x7dd3fc, { transparent: true, opacity: 0, depthWrite: false })); colonna.position.set(22, PROF_F / 2, 0); gF.add(colonna);
   const frSu = []; for (let i = 0; i < 3; i++) { const f = freccia(0xfacc15, 6, .5); f.rotation.z = Math.PI / 2; f.position.set(12 + i * 10, 2, ZF + 1); gF.add(f); frSu.push(f); }
-  const frLati = [freccia(0x0f3a5f, 12, 1.0), freccia(0x0f3a5f, 12, 1.0)]; frLati[1].rotation.y = Math.PI;
+  const frLati = [freccia(0x0f3a5f, 18, 1.5), freccia(0x0f3a5f, 18, 1.5)]; frLati[1].rotation.y = Math.PI;
   frLati.forEach(f => gF.add(f));
   // profilo dell'acqua nello spaccato: rigonfiamento sopra il blocco che si alza, poi due onde che si allontanano
   const ALZA = 3.2;
@@ -492,6 +492,9 @@ SOTT.forEach(f => {
   { const f = new THREE.Shape(); f.moveTo(-40, -110); for (let x = -40; x <= LP + 20; x += 2) f.lineTo(x, fondoP(Math.max(x, 0))); f.lineTo(LP + 20, -110); f.closePath();
     const g = new THREE.ExtrudeGeometry(f, { depth: 2 * ZP, bevelEnabled: false }); g.translate(0, 0, -ZP);
     gP.add(new THREE.Mesh(g, [tinta(0x8a6a4e, { roughness: 1 }), tinta(0xcdb98e, { roughness: 1 })])); }
+  // una casa sulla costa come riferimento per l'altezza dell'acqua
+  { const c = cubo(7, 6, 6, tinta(0xf1e4cf, { roughness: .9 })); c.position.set(398, fondoP(398) + 3, 0); gP.add(c);
+    const tt = new THREE.Mesh(new THREE.ConeGeometry(5.2, 2.6, 4), tinta(0xb45a3c, { roughness: .9 })); tt.position.set(398, fondoP(398) + 7.3, 0); tt.rotation.y = Math.PI / 4; gP.add(tt); }
   const supP = superficie(-40, LP + 20, ZP, 460, 4, 0x2b7aa0, gP, .72);
   const facciaP = (() => {
     const n = 461, geo = new THREE.BufferGeometry(), pos = new Float32Array(n * 2 * 3), idx = [];
@@ -516,7 +519,7 @@ SOTT.forEach(f => {
     let y = A * Math.exp(-d * d);
     if (xc > 345) {                              // la massa d'acqua sale sulla costa e la copre
       const r = clamp((xc - 345) / 60), front = 360 + 55 * r;
-      if (x > 330 && x < front) { const u = (x - 330) / (front - 330); y = Math.max(y, fondoP(Math.max(x, 0)) + (1 - u * u) * 4.5 * (1 - .3 * r)); }
+      if (x > 330 && x < front) { const u = (x - 330) / (front - 330); y = Math.max(y, fondoP(Math.max(x, 0)) + (1 - u * u) * 6.5 * (1 - .25 * r)); }
     }
     return Math.max(y, x > 360 ? fondoP(x) - .3 : -100);
   }
@@ -565,7 +568,7 @@ SOTT.forEach(f => {
     - .35 * Math.exp(-(((m - 43) / 2) ** 2)) + .55 * Math.exp(-(((m - 50) / 2.4) ** 2));
   { const m = base(0xcbd5e1); const ax = cubo(60 * KX + .4, .04, .04, m); ax.position.set(30 * KX, 0, 0); gG.add(ax);
     const ay = cubo(.04, 2 * KY + .9, .04, m); ay.position.set(0, .4, 0); gG.add(ay); }
-  const piano0 = new THREE.Mesh(new THREE.PlaneGeometry(60 * KX + 1.4, 8), base(0x0f2740, { transparent: true, opacity: .9 })); piano0.position.set(30 * KX, .3, -.05); gG.add(piano0);
+  const piano0 = new THREE.Mesh(new THREE.PlaneGeometry(60 * KX + 1.4, 9.6), base(0x0f2740, { transparent: true, opacity: .9 })); piano0.position.set(30 * KX, .9, -.05); gG.add(piano0);
   const curvaG = (() => {
     const pts = []; for (let m = 0; m <= 60; m += .25) pts.push(v3(m * KX, livello(m) * KY, 0));
     const curva = new THREE.CatmullRomCurve3(pts); const mesh = new THREE.Mesh(new THREE.TubeGeometry(curva, 480, .035, 8, false), base(0x38bdf8)); gG.add(mesh); return { mesh, geo: mesh.geometry, curva, tot: mesh.geometry.index.count };
@@ -624,7 +627,7 @@ SOTT.forEach(f => {
   chiave(S(3) + 1.3, ...vFb);
   const tFagl = Math.max(parola(3, 'faglia') - .4, S(3) + 2.4);
   chiave(tFagl + 4.6, ...vFb);
-  const vFc = [[XF + 10, 10, 0], 0, 8, ins(78)];
+  const vFc = [[XF + 10, 10, 0], 0, 8, ins(62)];
   chiave(tFagl + 6.4, ...vFc);
   tieni(3, ...vFc);
   // 4-5: Stromboli, rilievo vero
@@ -633,13 +636,13 @@ SOTT.forEach(f => {
   chiave(S(4) + 2.4, vCima, 118, 30, 12.5);
   const tSciara = Math.max(parola(4, 'Sciara') - .9, S(4) + 5.0);
   chiave(tSciara - 1.6, vCima, 118, 30, 12.5);
-  chiave(tSciara - .2, vSci, 128, 30, 9.5);
-  tieni(4, vSci, 128, 30, 9.5);
+  chiave(tSciara - .2, vSci, 128, 30, 10.5);
+  tieni(4, vSci, 128, 30, 10.5);
   const vR5 = [R(38.803, 15.222, 0), 190, 48, 17];
   chiave(S(5) + 1.6, ...vR5);
   tieni(5, ...vR5);
   // 6-7: il profilo dal largo alla costa (carrellata a tappe)
-  const vP = x => x > 300 ? [[XP + x, -6, 0], 0, 5, 210] : [[XP + x, -15, 0], 0, 5, 300];
+  const vP = x => x > 300 ? [[XP + x, -1, 0], 0, 5, 210] : [[XP + x, -15, 0], 0, 5, 300];
   taglia(S(6), vR5, vP(60));
   chiave(S(6) + 1.2, ...vP(60));
   const tCorre = Math.max(parola(6, 'corre') - .4, S(6) + 4.6);
@@ -648,12 +651,12 @@ SOTT.forEach(f => {
   tieni(6, ...vP(200));
   const tCre = Math.max(parola(7, 'cresce') - .4, S(7) + 3.8);
   chiave(S(7) + .3, ...vP(200));
-  chiave(tCre - .3, ...vP(345));
-  tieni(7, ...vP(345));
+  chiave(tCre - .3, ...vP(372));
+  tieni(7, ...vP(372));
   TAPPE_P = [[S(6) + .6, 10], [tCorre, 100], [tCorre + 2.4, 200], [E(6), 225], [tCre - .3, 330], [tCre + 1.4, 352], [E(7) - .6, 405]];
   // 8: confronto onda del vento e maremoto
   const vV = [[XV + 4, 0, 0], 270, 58, 125];
-  taglia(S(8), vP(345), vV);
+  taglia(S(8), vP(372), vV);
   chiave(S(8) + 1.2, ...vV);
   const tAst = Math.max(parola(8, '30-40') - .6, S(8) + 6);
   chiave(tAst - .2, ...vV);
@@ -687,7 +690,11 @@ SOTT.forEach(f => {
   const v14 = [[XB + 40, 0, 8], 90, 58, 280];
   taglia(S(14), v13, v14);
   chiave(S(14) + 1.2, ...v14);
-  tieni(14, ...v14);
+  const tPorC = Math.max(parola(14, 'porto') - .4, S(14) + 4.2);
+  chiave(tPorC - .3, ...v14);
+  const vMolo = [[XB - 14, 2, 30], 272, 18, 52];
+  chiave(tPorC + 1.1, ...vMolo);
+  tieni(14, ...vMolo);
   // 15: sulla collina, poi la strada per salire evidenziata
   const tFineVoce = fineVoce(15), tChiusura = Math.max(tFineVoce + .4, E(15) - 3.4);
   const v15 = [sp(-120, 18, -10), 290, 28, 80];
@@ -716,7 +723,7 @@ SOTT.forEach(f => {
   const tMas = Math.max(parola(2, 'massa') - .3, S(2) + 1.6), tBas = Math.max(parola(2, 'basso') - .5, tMas + 1.6);
   scheda('massa', "Una grande massa d'acqua", 'SPOSTATA DI COLPO', inG(gF, 22, PROF_F * .6, ZF), vs(-150, -320), tMas, E(2) - .3, '#38bdf8');
   // 3
-  scheda('faglia', 'Faglia', 'IL FONDALE SI ALZA', inG(gF, 1, -SP_F * .45, ZF), vs(-170, 250), tFagl, tFagl + 4.4, '#facc15');
+  scheda('faglia', 'Faglia', 'IL FONDALE SI ALZA', inG(gF, 1.5, -6, ZF), vs(-170, 250), tFagl, tFagl + 4.4, '#facc15');
   scheda('onde2', 'Onde in tutte le direzioni', 'TUTTA LA COLONNA D\'ACQUA SI MUOVE', null, null, tFagl + 6.6, E(3) - .3, '#38bdf8');
   // 4
   const tData = Math.max(parola(4, '30') - .4, S(4) + 2.6);
@@ -735,7 +742,7 @@ SOTT.forEach(f => {
   // 8
   const tVen = Math.max(parola(8, 'vento') - .4, S(8) + 1.3), tEnt = Math.max(parola(8, "nell'entroterra") - .6, tVen + 2.2);
   scheda('vento', 'Onda del vento', 'ARRIVA E TORNA INDIETRO', inG(gV, -2, 1.5, -12), vs(-60, 320), tVen, tAst - .2, '#94a3b8');
-  scheda('mare', 'Maremoto', 'ENTRA PER CENTINAIA DI METRI', inG(gV, -15, 1.2, 14), vs(-60, 300), tEnt, tAst - .2, '#ef4444');
+  scheda('mare', 'Maremoto', 'ENTRA PER CENTINAIA DI METRI', inG(gV, -15, 1.2, 14), vs(-150, 300), tEnt, tAst - .2, '#ef4444');
   scheda('adulto', '30-40 cm', 'BASTANO A TRAVOLGERE UN ADULTO', inG(gV, -19.5, hV(-19.5, 0) + .4, 11.7), vs(-250, 140), tAst + 1.8, E(8) - .3, '#facc15');
   // 9
   const tPri = Math.max(parola(9, 'prima') - .3, S(9) + 2.0), tGra = Math.max(parola(9, 'grande') - .4, tPri + 1.6), tMin = Math.max(parola(9, 'minuti') - .8, tGra + 1.8);
@@ -758,16 +765,16 @@ SOTT.forEach(f => {
   scheda('avvisa', 'Avvisa chi hai vicino', '', null, null, tAvvi, E(12) - .3, '#22c55e', 'basso');
   // 13
   const tAuto = Math.max(parola(13, "l'auto") - .4, S(13) + 1.4), tGua = Math.max(parola(13, 'guardare') - .9, tAuto + 2.4);
-  scheda('auto', 'Niente auto', 'PUÒ DIVENTARE UNA TRAPPOLA', inG(gS, -46, 2.4, -33.6), vs(-160, -330), tAuto, E(13) - .3, '#ef4444');
+  scheda('auto', 'Niente auto', 'PUÒ DIVENTARE UNA TRAPPOLA', inG(gS, -46, 2.4, -33.6), vs(-300, -150), tAuto, E(13) - .3, '#ef4444');
   scheda('guarda', 'Non scendere a guardare', '', null, null, tGua, E(13) - .3, '#ef4444', 'basso');
   // 14
-  const tLar = Math.max(parola(14, 'largo') - .5, S(14) + 2.2), tPor = Math.max(parola(14, 'porto') - .4, tLar + 1.8);
-  scheda('largo', 'In barca: vai al largo', 'SE SAI DI UN TERREMOTO', () => barcaL.localToWorld(v3(0, 2, 0)), vs(-160, -230), tLar, E(14) - .3, '#38bdf8');
-  scheda('porto', 'In porto: lascia la barca', 'E SALI IN ALTO, A PIEDI', inG(gB, -2, 2, 34.5), vs(-330, -60), tPor, E(14) - .3, '#22c55e');
+  const tLar = Math.max(parola(14, 'largo') - .5, S(14) + 2.2), tPor = tPorC;
+  scheda('largo', 'In barca: vai al largo', 'SE SAI DI UN TERREMOTO', () => barcaL.localToWorld(v3(0, 2, 0)), vs(-160, -230), tLar, tPor - .5, '#38bdf8');
+  scheda('porto', 'In porto: lascia la barca', 'E SALI IN ALTO, A PIEDI', inG(gB, -16, 3.4, 30), vs(-200, -300), tPor + 1.2, E(14) - .3, '#22c55e');
   // 15
   const tCes = Math.max(parola(15, 'cessato') - .6, S(15) + 1.6), tIngv = Math.max(parola(15, 'Centro') - .4, tCes + 2.4);
   scheda('cessato', 'Resta in alto', 'FINO AL CESSATO ALLARME', inG(gS, -118, hSp(-118, -10) + 4, -10), vs(-60, -330), tCes, tIngv - .2, '#22c55e');
-  scheda('ingv', 'Centro Allerta Tsunami · INGV', 'VALUTA I FORTI TERREMOTI IN MARE', null, null, tIngv, tStrada - .25, '#60a5fa');
+  scheda('ingv', 'Centro Allerta Tsunami · INGV', 'VALUTA I FORTI TERREMOTI IN MARE', null, null, tIngv, tStrada - .25, '#60a5fa', 'basso');
   scheda('strada', 'Cerca subito la strada per salire', 'QUANDO ARRIVI IN SPIAGGIA', null, null, tStrada + 2.2, TOTAL + 1, '#22c55e');
   const PROBLEMI_TEMPI = M3.controllaTempi(cam, SCH.map(s => ({ id: s.id, inizio: s.inizio, fine: s.fine })), []);
   PROBLEMI_TEMPI.forEach(p => console.warn('Controllo tempi:', p.chi.join(', '), '·', p.dettagli));
@@ -776,9 +783,9 @@ SOTT.forEach(f => {
   fonte.style.fontFamily = IMP.ENTI[ente].font.testo;
   // etichette 2D leggibili (testo vero sopra il 3D, mai meno di 34 px)
   const ET = [];
-  const et2d = (testo, punto, op, grande = false) => {
+  const et2d = (testo, punto, op, grande = false, fisso = null) => {
     const el = document.createElement('div'); el.className = 'et2d' + (grande ? ' grande' : ''); el.textContent = testo;
-    el.dataset.componente = 'etichetta-3d'; document.getElementById('stage').appendChild(el); ET.push({ el, punto, op }); return el;
+    el.dataset.componente = 'etichetta-3d'; document.getElementById('stage').appendChild(el); ET.push({ el, punto, op, fisso }); return el;
   };
   et2d('Stromboli', sulR(38.789, 15.214, 0), (t, k) => k === 4 ? fin(t, S(4) + 2.6, tSciara - .4, .4, .3) : 0);
   // grafico: assi
@@ -786,8 +793,8 @@ SOTT.forEach(f => {
   et2d('minuti', () => gG.localToWorld(v3(30 * KX, -2.9, 0)), (t, k) => k === 9 ? fin(t, S(9) + .4, tMin - .3, .5, .3) : 0);
   et2d('livello del mare', () => gG.localToWorld(v3(1.6, 3.9, 0)), (t, k) => k === 9 ? fin(t, S(9) + .4, tPri - .3, .5, .3) : 0);
   // confronto: le due metà
-  et2d('Onda del vento', () => gV.localToWorld(v3(-34, 5, -14)), (t, k) => k === 8 ? fin(t, S(8) + 1.3, tAst - .3, .4, .3) : 0);
-  et2d('Maremoto', () => gV.localToWorld(v3(-34, 5, 14)), (t, k) => k === 8 ? fin(t, S(8) + 1.3, tAst - .3, .4, .3) : 0);
+  et2d('Onda del vento', null, (t, k) => k === 8 ? fin(t, S(8) + 1.3, tAst - .3, .4, .3) : 0, false, { x: W * .74, y: L.zona.alto + 60 });
+  et2d('Maremoto', null, (t, k) => k === 8 ? fin(t, S(8) + 1.3, tAst - .3, .4, .3) : 0, false, { x: W * .26, y: L.zona.alto + 60 });
   const sceneA = t => { let k = 0; SC.forEach((s, i) => { if (t >= s.inizio) k = i; }); return k; };
   let tAttuale = 0, proiezioni = {};
 
@@ -936,7 +943,7 @@ SOTT.forEach(f => {
       for (let i = 0; i < scia.n; i++) { const d = i * 1.6; scia.metti(i, barcaL.position.x - 4 - d, .15, -22 + (hash(i) - .5) * (1 + d * .12), .6 + d * .05, 0, 0, 0, .3); }
       scia.fine();
       // il pescatore lascia la barca ormeggiata e va verso l'alto a piedi
-      const s = Math.max(0, t - tPor) * 3.6;
+      const s = Math.max(0, t - tPor - 1.0) * 2.6;
       const b = { pts: PERC_P, cum: [0] }; for (let i = 1; i < PERC_P.length; i++) b.cum.push(b.cum[i - 1] + Math.hypot(PERC_P[i][0] - PERC_P[i - 1][0], PERC_P[i][1] - PERC_P[i - 1][1]));
       const p = lungo(b, s), y = s < 4.7 ? .6 : (p.x < -20 ? hB(p.x, p.z) : 1.4);
       pescatore.position.set(p.x, y, p.z); pescatore.rotation.y = s > 0 ? p.ang : Math.PI;
@@ -978,8 +985,9 @@ SOTT.forEach(f => {
     for (const e of ET) {
       const o = t > E(k) - .1 ? 0 : e.op(t, k);       // spariscono prima del taglio di scena
       if (o <= .001) { e.el.style.opacity = 0; continue; }
-      const v = e.punto().clone().project(camera);
-      e.el.style.left = ((v.x + 1) / 2 * W).toFixed(1) + 'px'; e.el.style.top = ((1 - v.y) / 2 * H).toFixed(1) + 'px';
+      if (e.fisso) { e.el.style.left = e.fisso.x + 'px'; e.el.style.top = e.fisso.y + 'px'; }
+      else { const v = e.punto().clone().project(camera);
+        e.el.style.left = ((v.x + 1) / 2 * W).toFixed(1) + 'px'; e.el.style.top = ((1 - v.y) / 2 * H).toFixed(1) + 'px'; }
       e.el.style.opacity = o.toFixed(3);
     }
     // crediti
