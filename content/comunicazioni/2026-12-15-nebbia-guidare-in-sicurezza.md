@@ -18,7 +18,7 @@ lis_section: "allerte-meteo"
 social_citazione: "Nella nebbia gli abbaglianti non aiutano: la luce rimbalza sulle gocce e costruisce un muro bianco davanti a te."
 social_punti:
   - "Con la nebbia, se puoi, rinuncia all'auto: la tua sicurezza dipende anche da chi non vedi."
-  - "Anabbaglianti, fendinebbia anteriori e luce posteriore antinebbia: mai gli abbaglianti."
+  - "Anabbaglianti e fendinebbia anteriori; sotto i 50 metri di visibilità anche la luce antinebbia posteriore. Mai gli abbaglianti."
   - "Velocità bassa, distanza di sicurezza aumentata, niente sorpassi su strade a doppio senso."
   - "Se devi fermarti, esci dalla carreggiata e accendi le quattro frecce."
 ---
@@ -33,7 +33,7 @@ Se c'è nebbia o è prevista, chiediti se lo spostamento in auto è necessario. 
 
 - **Anabbaglianti accesi**, anche di giorno.
 - **Fendinebbia anteriori**: sono montati bassi e illuminano la strada dove la nebbia è più rada. Aiutano a vedere le strisce, meno gli ostacoli.
-- **Luce posteriore antinebbia** sempre accesa: serve a chi ti segue per vederti in tempo.
+- **Luce posteriore antinebbia** quando la visibilità scende sotto i **50 metri**: serve a chi ti segue per vederti in tempo. Il Codice della Strada la rende obbligatoria in quel caso, con la pioggia intensa e con la neve fitta; fuori da questi casi abbaglia chi sta dietro ed è vietata.
 - **Mai gli abbaglianti**: la luce si riflette sulle gocce e crea un muro luminoso davanti a te.
 
 ## Velocità, distanza, attenzione
@@ -47,7 +47,7 @@ Se c'è nebbia o è prevista, chiediti se lo spostamento in auto è necessario. 
 
 ## Se devi fermarti
 
-Esci dalla carreggiata rallentando gradualmente, accendi le **quattro frecce** e tieni accesa la luce posteriore antinebbia. Se è una sosta di emergenza, indossa il giubbotto ad alta visibilità prima di scendere.
+Esci dalla carreggiata rallentando gradualmente, accendi le **quattro frecce** e, se la visibilità è sotto i 50 metri, tieni accesa la luce posteriore antinebbia. Se è una sosta di emergenza, indossa il giubbotto ad alta visibilità prima di scendere.
 
 ## Informati
 
@@ -64,3 +64,4 @@ Se viaggi su strade di grande comunicazione, tieni la radio sulle informazioni d
 **Fonti istituzionali:**
 
 - [Dipartimento della Protezione Civile — Rischio meteo-idro: sei preparato? (cosa fare in caso di nebbia)](https://rischi.protezionecivile.gov.it/it/meteo-idro/sei-preparato)
+- [Codice della Strada, articolo 153: uso dei dispositivi di segnalazione visiva e di illuminazione](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art153)

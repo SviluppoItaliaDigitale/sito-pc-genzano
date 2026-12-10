@@ -55,7 +55,7 @@ Ma la nebbia può diventare **improvvisamente impenetrabile**. Il banco che si a
 ### Durante la guida
 - **luci** anabbaglianti **sempre accese**;
 - **fendinebbia** anteriori accesi;
-- **fendinebbia** posteriore acceso **solo** in nebbia densa (non in pioggia ordinaria, abbaglia dietro);
+- **luce posteriore antinebbia** accesa **solo** con nebbia sotto i **50 metri** di visibilità, pioggia intensa o neve fitta. Negli altri casi abbaglia chi è dietro ed è vietata (Codice della Strada, art. 153);
 - **velocità** molto ridotta;
 - **distanze** di sicurezza **triple** rispetto al normale;
 - **nessun sorpasso**;
@@ -78,9 +78,9 @@ Una **tabella** molto utile:
 | Condizione | Fari |
 |---|---|
 | Notte normale | anabbaglianti |
-| Notte pioggia | anabbaglianti + posteriori extra |
+| Notte con pioggia intensa | anabbaglianti + luce posteriore antinebbia |
 | Nebbia lieve | anabbaglianti + fendinebbia ant. |
-| Nebbia densa | anabbaglianti + fendinebbia ant. + post. |
+| Nebbia con visibilità sotto i 50 metri | anabbaglianti + fendinebbia ant. + luce posteriore antinebbia |
 | Nebbia sporadica di giorno | anabbaglianti |
 | Abbaglianti | **mai** in nebbia |
 
@@ -105,7 +105,7 @@ Chi si muove senza auto:
 
 ### Nebbia su autostrada
 - **maggior rischio** di tamponamento a catena;
-- **fendinebbia** sempre accesi;
+- **fendinebbia anteriori** accesi, e la luce posteriore antinebbia sotto i 50 metri di visibilità;
 - **uscire** alla prima possibilità se visibilità sotto i 50 metri;
 - **mai sostare** in corsia d'emergenza;
 - **seguire** pannelli a messaggio variabile.

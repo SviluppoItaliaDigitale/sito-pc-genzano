@@ -49,7 +49,7 @@ Segui queste regole:
 
 - Accendi sempre i fari bassi (detti anabbaglianti).
 - Accendi i fendinebbia anteriori. Sono i fari bassi davanti.
-- In nebbia fitta, accendi anche il fendinebbia posteriore. È la luce rossa dietro.
+- Se vedi meno di 50 metri, accendi anche la luce antinebbia dietro. È la luce rossa dietro. Se vedi di più, non accenderla.
 - Non usare mai i fari abbaglianti. La nebbia li riflette e vedi ancora meno.
 - Vai molto piano.
 - Lascia molto spazio dalla macchina davanti. Almeno il triplo del normale.
