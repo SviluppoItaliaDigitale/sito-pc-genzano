@@ -17,9 +17,9 @@ for k in (3, 5, 6, 11, 12, 16): colpo('passaggio', S(k), -3)          # tagli e 
 colpo('motore', S(0) + .6, -6)                                         # l'auto scende verso il lago
 colpo('goccia', parola(3, 'goccioline') - .1, -2)                      # il vapore diventa goccia
 colpo('goccia', parola(4, 'milioni') - .3, -6)
-for w in ('chilometro', 'cinquanta'): colpo('pop', parola(5, w) - .2, -6)
+for w in ('1', '50'): colpo('pop', parola(5, w) - .2, -6)
 colpo('pop', parola(7, 'muro') - .2, -6)
-colpo('pop', parola(9, 'cinquanta') - .2, -6)
+colpo('pop', parola(9, '50') - .2, -6)
 colpo('pop', parola(9, 'vietato') - .2, -6)
 colpo('pop', parola(10, 'regola') - .2, -6)
 colpo('frenata', parola(11, 'frenata') - .2, -4)

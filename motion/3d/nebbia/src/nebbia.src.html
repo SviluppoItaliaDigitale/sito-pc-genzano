@@ -387,7 +387,7 @@ SOTT.forEach(f => {
   fasciFendi.forEach((f, i) => punta(f, v3(1, -.05, i ? .25 : -.25)));
   const fasciC = [-.6, .6].map(z => { const f = fascio(30, 3.4, 0xfff6dc, autoC); f.position.set(2.2, .72, z); punta(f, v3(1, -.04, 0)); return f; });
   // muro di luce davanti al parabrezza (abbaglianti) e riflesso rosso sul parabrezza di chi segue (antinebbia)
-  const muro = bagliore(0xffffff, 1, gR); muro.scale.set(16, 9, 1);
+  const muro = bagliore(0xffffff, 1, gR); muro.scale.set(16, 5.4, 1);
   const riflessoRosso = bagliore(0xff2a2a, 2.4, autoB); riflessoRosso.position.set(1.0, 1.18, 0);
   // fascia del campo visivo (scena 11) e barre dello spazio di arresto
   const campo = new THREE.Mesh(new THREE.PlaneGeometry(50, 3.3), base(0x22c55e, { transparent: true, opacity: 0, depthWrite: false, fog: false }));
@@ -398,7 +398,7 @@ SOTT.forEach(f => {
   // giubbotto ad alta visibilità (scena 15)
   const giubbotto = new THREE.Group(); gR.add(giubbotto);
   (() => {
-    const mg = tinta(0xd9f99d, { emissive: 0x4d7c0f, emissiveIntensity: .35, roughness: .7 });
+    const mg = tinta(0xeaff2a, { emissive: 0xb8d400, emissiveIntensity: .9, roughness: .6 });   // giallo fluorescente
     const corpo = cubo(.62, .74, .1, mg); giubbotto.add(corpo);
     [-1, 1].forEach(s => { const sp = cubo(.16, .2, .1, mg); sp.position.set(s * .23, .45, 0); giubbotto.add(sp); });
     [-.12, .16].forEach(y => { const f = cubo(.64, .06, .11, tinta(0xe5e7eb, { metalness: .8, roughness: .2, emissive: 0x9ca3af, emissiveIntensity: .5 })); f.position.y = y; giubbotto.add(f); });
@@ -583,8 +583,7 @@ SOTT.forEach(f => {
   tieni(7, strM(6, 1.6, 1.75), 76, 16, 22);
   // 8: anabbaglianti e fendinebbia (davanti, carrellata frontale)
   chiave(S(8) + 1.4, strM(5, .9, 1.75), 240, 13, 15);
-  chiave(Math.max(parola(8, 'fendinebbia') - .6, S(8) + 3.6), strM(4, .8, 1.75), 255, 11, 13);
-  tieni(8, strM(4, .8, 1.75), 255, 11, 13);
+  tieni(8, strM(5, .9, 1.75), 240, 13, 15);              // telecamera ferma: le schede si leggono
   // 9: da dietro, la luce antinebbia e chi segue
   chiave(S(9) + 1.5, strM(-5, 1.0, 1.75), 78, 18, 32);
   tieni(9, strM(-5, 1.0, 1.75), 78, 18, 32);
@@ -650,13 +649,13 @@ SOTT.forEach(f => {
   const tObb = Math.max(parola(9, 'accesa') - .4, S(9) + 1.6), tLegg = Math.max(parola(9, 'leggera') - .3, tObb + 2.5);
   const tViet = Math.max(parola(9, 'vietato') - .4, tLegg + 1.5);
   scheda('obbl', 'Sotto 50 m: obbligatoria', 'LUCE POSTERIORE ANTINEBBIA', () => autoA.localToWorld(v3(-2.2, .42, -.55)), vs(-170, -200), tObb, tLegg - .25, '#ef4444');
-  scheda('vietata', 'Sopra 50 m: vietata', 'ABBAGLIA CHI TI SEGUE', () => autoB.localToWorld(v3(1.0, 1.18, 0)), vs(170, -230), tViet, E(9) - .3, '#ef4444');
+  scheda('vietata', 'Sopra 50 m: vietata', 'ABBAGLIA CHI TI SEGUE', () => autoB.localToWorld(v3(1.0, 1.18, 0)), vs(-230, -190), tViet, E(9) - .3, '#ef4444');
   scheda('fermati', 'Fermati dentro lo spazio che vedi', 'SE VEDI 50 m, FRENA IN MENO DI 50 m', inG(gR, 52.5, .2, 1.75), vs(-150, -300),
     Math.max(parola(10, 'regola') - .2, S(10) + 1.6), E(10) - .3, '#22c55e');
   scheda('presa', 'Asfalto bagnato: meno presa', 'LA FRENATA SI ALLUNGA', inG(gG, 0, .1, 1.2), vs(-80, 310), Math.max(parola(11, 'presa') - .6, S(11) + .5), E(11) - .3, '#60a5fa');
   const tDis = Math.max(parola(12, 'distanza') - .3, S(12) + .5), tLuc = Math.max(parola(12, 'luci') - .3, tDis + 1.6);
   scheda('distanza', 'Più distanza', 'DA CHI TI PRECEDE', () => barraDist.localToWorld(v3(0, 0, 0)), vs(-60, 310), tDis, E(12) - .3, '#facc15');
-  scheda('luci', 'Non seguire le sue luci', 'NON VEDE MEGLIO DI TE', () => autoB.localToWorld(v3(-2.2, .8, 0)), vs(-60, -320), tLuc, E(12) - .3, '#ef4444');
+  scheda('luci', 'Non seguire le sue luci', 'NON VEDE MEGLIO DI TE', () => autoB.localToWorld(v3(-2.2, .8, 0)), vs(200, 150), tLuc, E(12) - .3, '#ef4444');
   scheda('sorpassi', 'Niente sorpassi', "CHI ARRIVA COMPARE ALL'ULTIMO", null, null, Math.max(parola(13, 'sorpassi') - .3, S(13) + 1.5), E(13) - .3, '#ef4444');
   const tFre = Math.max(parola(14, 'frecce') - .4, S(14) + 4.0), tGiu = Math.max(parola(14, 'giubbotto') - .5, tFre + 1.8);
   scheda('frecce', 'Quattro frecce', 'FUORI DALLA CARREGGIATA', () => autoA.localToWorld(v3(2.15, .7, .82)), vs(-140, -310), tFre, tGiu - .2, '#f59e0b');
@@ -915,7 +914,8 @@ SOTT.forEach(f => {
         const uA = ease.morbida(prog(t, Math.max(parola(7, 'abbaglianti') - .2, S(7) + .6), .8));
         fasci(.42 * uA, .3 * (1 - uA), 0);
         luciAuto(autoA, { fari: .85 + .15 * uA });
-        muro.position.set(10, 2.6, 1.75); muro.material.opacity = .85 * ease.morbida(prog(t, tMuro - .6, 1.4));
+        muro.position.set(10, 2.7, 1.75);   // alto 5,4: il fondo resta sopra l'asfalto
+        muro.material.opacity = .85 * ease.morbida(prog(t, tMuro - .6, 1.4));
       } else if (k === 8) {              // anabbaglianti, poi fendinebbia sulle strisce
         const uF = ease.morbida(prog(t, Math.max(parola(8, 'fendinebbia') - .2, S(8) + 2.5), .8));
         fasci(0, .42, .5 * uF);
@@ -958,8 +958,10 @@ SOTT.forEach(f => {
         // l'auto che arriva di fronte: esce dalla nebbia e si ferma «congelata» prima dell'impatto
         const xC = t < tFermo ? mix(85, 22, liscia(prog(t, tFermo - 2.6, 2.6))) : 22 - 40 * ease.morbida(prog(t, tFermo + 1.5, 2.6)) * rientro;
         autoC.position.set(xC, 0, -1.75); autoC.rotation.y = Math.PI;
-        fasciC.forEach(f => { f.visible = true; f.userData.mat.uniforms.inten.value = .38; });
-        luciAuto(autoC, { fari: 1 });
+        const vicinoC = clamp((52 - xC) / 18);      // lontano resta dentro la nebbia: niente fari che galleggiano nel cielo
+        autoC.visible = xC < 60;
+        fasciC.forEach(f => { f.visible = true; f.userData.mat.uniforms.inten.value = .38 * vicinoC; });
+        luciAuto(autoC, { fari: vicinoC });
       } else if (k === 14) {             // esce dalla carreggiata, quattro frecce, giubbotto
         const tEsce = S(14) + .6, uE = ease.morbida(prog(t, tEsce, 3.0));
         autoA.position.set(mix(0, 58, uE), 0, mix(1.75, 5.2, ease.morbida(prog(t, tEsce + 1.0, 2.2))));
@@ -986,10 +988,19 @@ SOTT.forEach(f => {
     cam.applica(t);
     anima(t, k);
     scena.updateMatrixWorld(true);
+    // i fari si vedono solo da davanti e le luci posteriori solo da dietro: l'alone non passa attraverso la carrozzeria
+    for (const a of [autoA, autoB, autoC]) {
+      if (!a.visible) continue;
+      const lc = a.worldToLocal(camera.position.clone()), dir = lc.x / Math.max(lc.length(), 1e-6);
+      const davanti = clamp((dir + .15) / .35), dietro = clamp((-dir + .15) / .35), P = a.userData.P;
+      [...P.bFari, ...P.bFendi].forEach(b => { b.material.opacity *= davanti; });
+      [...P.bStop, P.bAnti].forEach(b => { b.material.opacity *= dietro; });
+    }
     vicino.disegna(scena, camera);
     const c = CONFIG.capitoloDi[k], sc = SC[k];
     const primaDelCap = CONFIG.capitoloDi.indexOf(c);
-    IMP.aggiorna(stato, t, { passoHUD: c + (k === 0 ? 1 : (k === primaDelCap ? clamp((t - sc.inizio) / .4) : 1)), hud: CONFIG.hud[k], notaVisibile: true });
+    IMP.aggiorna(stato, t, { passoHUD: c + (k === 0 ? 1 : (k === primaDelCap ? clamp((t - sc.inizio) / .4) : 1)), hud: CONFIG.hud[k], notaVisibile: true,
+      nota: [0, 1, 2, 15, 16].includes(k) ? 'SCHEMA · RILIEVO ×2 · NON IN SCALA' : [3, 4, 6].includes(k) ? 'SCHEMA · NON IN SCALA' : 'SIMULAZIONE · NON IN SCALA' });
     IMP.sottotitoli(stato, t, FRASI, { modo: CONFIG.modo });
     proiezioni = {};
     for (const s of SCH) {
@@ -1004,7 +1015,7 @@ SOTT.forEach(f => {
         centro: s.punto ? null : { x: W / 2, y: (L.zona.alto + L.zona.basso) / 2 - (ORIZ ? 200 : 300) } });
     }
     visib.style.left = (W - visib.offsetWidth) / 2 + 'px';
-    visib.style.top = (L.zona.alto + 14) + 'px';
+    visib.style.top = (k === 5 ? L.zona.basso - visib.offsetHeight - 70 : L.zona.alto + 14) + 'px';   // nella scena 5 in basso: in alto ci sono i cartelli
     // crediti: rilievo quando si vede, articoli del Codice nelle scene delle regole, tutte le fonti alla fine
     let testo = '';
     if (k === 16 && t > E(16) - 2.4) testo = CONFIG.fonteFinale;

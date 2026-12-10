@@ -1,0 +1,2296 @@
+[
+ {
+  "n": 1,
+  "testo": "Alba di dicembre ai Castelli Romani. La strada scende verso il lago e, dopo una curva, sparisce in un muro bianco. Da dove arriva? E come si guida là dentro?",
+  "schermo": "Alba di dicembre ai Castelli Romani. La strada scende verso il lago e, dopo una curva, sparisce in un muro bianco. Da dove arriva? E come si guida là dentro?",
+  "file": "line_1.wav",
+  "ripresa": "line_1_take_1.wav",
+  "durata": 12.54,
+  "somiglianza": 1.0,
+  "sentito": "Alba di dicembre ai castelli romani. La strada scende verso il lago e dopo una curva sparisce in un muro bianco. Da dove arriva? E come si guida là dentro?",
+  "parole": [
+   {
+    "w": "Alba",
+    "t0": 0.0,
+    "t1": 0.44
+   },
+   {
+    "w": "di",
+    "t0": 0.44,
+    "t1": 0.58
+   },
+   {
+    "w": "dicembre",
+    "t0": 0.58,
+    "t1": 1.18
+   },
+   {
+    "w": "ai",
+    "t0": 1.18,
+    "t1": 1.34
+   },
+   {
+    "w": "Castelli",
+    "t0": 1.34,
+    "t1": 1.8
+   },
+   {
+    "w": "Romani.",
+    "t0": 1.8,
+    "t1": 2.28
+   },
+   {
+    "w": "La",
+    "t0": 3.4,
+    "t1": 3.52
+   },
+   {
+    "w": "strada",
+    "t0": 3.52,
+    "t1": 3.84
+   },
+   {
+    "w": "scende",
+    "t0": 3.84,
+    "t1": 4.22
+   },
+   {
+    "w": "verso",
+    "t0": 4.22,
+    "t1": 4.48
+   },
+   {
+    "w": "il",
+    "t0": 4.48,
+    "t1": 4.7
+   },
+   {
+    "w": "lago",
+    "t0": 4.7,
+    "t1": 4.98
+   },
+   {
+    "w": "e,",
+    "t0": 4.98,
+    "t1": 5.18
+   },
+   {
+    "w": "dopo",
+    "t0": 5.18,
+    "t1": 5.92
+   },
+   {
+    "w": "una",
+    "t0": 5.92,
+    "t1": 6.2
+   },
+   {
+    "w": "curva,",
+    "t0": 6.2,
+    "t1": 6.56
+   },
+   {
+    "w": "sparisce",
+    "t0": 6.56,
+    "t1": 7.08
+   },
+   {
+    "w": "in",
+    "t0": 7.08,
+    "t1": 7.18
+   },
+   {
+    "w": "un",
+    "t0": 7.18,
+    "t1": 7.24
+   },
+   {
+    "w": "muro",
+    "t0": 7.24,
+    "t1": 7.4
+   },
+   {
+    "w": "bianco.",
+    "t0": 7.4,
+    "t1": 7.94
+   },
+   {
+    "w": "Da",
+    "t0": 8.94,
+    "t1": 9.16
+   },
+   {
+    "w": "dove",
+    "t0": 9.16,
+    "t1": 9.36
+   },
+   {
+    "w": "arriva?",
+    "t0": 9.36,
+    "t1": 9.84
+   },
+   {
+    "w": "E",
+    "t0": 10.84,
+    "t1": 11.02
+   },
+   {
+    "w": "come",
+    "t0": 11.02,
+    "t1": 11.3
+   },
+   {
+    "w": "si",
+    "t0": 11.3,
+    "t1": 11.46
+   },
+   {
+    "w": "guida",
+    "t0": 11.46,
+    "t1": 11.66
+   },
+   {
+    "w": "là",
+    "t0": 11.66,
+    "t1": 11.78
+   },
+   {
+    "w": "dentro?",
+    "t0": 11.78,
+    "t1": 12.16
+   }
+  ]
+ },
+ {
+  "n": 2,
+  "testo": "Tutto comincia la sera prima. Con il cielo sereno e senza vento, il terreno perde calore verso lo spazio e si raffredda in fretta.",
+  "schermo": "Tutto comincia la sera prima. Con il cielo sereno e senza vento, il terreno perde calore verso lo spazio e si raffredda in fretta.",
+  "file": "line_2.wav",
+  "ripresa": "line_2_take_1.wav",
+  "durata": 9.03,
+  "somiglianza": 1.0,
+  "sentito": "Tutto comincia la sera prima. Con il cielo sereno e senza vento, il terreno perde calore verso lo spazio e si raffredda in fretta.",
+  "parole": [
+   {
+    "w": "Tutto",
+    "t0": 0.0,
+    "t1": 0.34
+   },
+   {
+    "w": "comincia",
+    "t0": 0.34,
+    "t1": 0.7
+   },
+   {
+    "w": "la",
+    "t0": 0.7,
+    "t1": 0.8
+   },
+   {
+    "w": "sera",
+    "t0": 0.8,
+    "t1": 1.0
+   },
+   {
+    "w": "prima.",
+    "t0": 1.0,
+    "t1": 1.34
+   },
+   {
+    "w": "Con",
+    "t0": 2.42,
+    "t1": 2.6
+   },
+   {
+    "w": "il",
+    "t0": 2.6,
+    "t1": 2.74
+   },
+   {
+    "w": "cielo",
+    "t0": 2.74,
+    "t1": 2.98
+   },
+   {
+    "w": "sereno",
+    "t0": 2.98,
+    "t1": 3.5
+   },
+   {
+    "w": "e",
+    "t0": 3.5,
+    "t1": 3.62
+   },
+   {
+    "w": "senza",
+    "t0": 3.62,
+    "t1": 3.84
+   },
+   {
+    "w": "vento,",
+    "t0": 3.84,
+    "t1": 4.64
+   },
+   {
+    "w": "il",
+    "t0": 4.96,
+    "t1": 5.02
+   },
+   {
+    "w": "terreno",
+    "t0": 5.02,
+    "t1": 5.38
+   },
+   {
+    "w": "perde",
+    "t0": 5.38,
+    "t1": 5.62
+   },
+   {
+    "w": "calore",
+    "t0": 5.62,
+    "t1": 6.08
+   },
+   {
+    "w": "verso",
+    "t0": 6.08,
+    "t1": 6.32
+   },
+   {
+    "w": "lo",
+    "t0": 6.32,
+    "t1": 6.5
+   },
+   {
+    "w": "spazio",
+    "t0": 6.5,
+    "t1": 7.06
+   },
+   {
+    "w": "e",
+    "t0": 7.06,
+    "t1": 7.48
+   },
+   {
+    "w": "si",
+    "t0": 7.48,
+    "t1": 7.64
+   },
+   {
+    "w": "raffredda",
+    "t0": 7.64,
+    "t1": 8.22
+   },
+   {
+    "w": "in",
+    "t0": 8.22,
+    "t1": 8.32
+   },
+   {
+    "w": "fretta.",
+    "t0": 8.32,
+    "t1": 8.82
+   }
+  ]
+ },
+ {
+  "n": 3,
+  "testo": "Raffredda anche l'aria che lo tocca. L'aria fredda pesa di più: scivola giù dai pendii e si raccoglie nelle conche, nelle valli e intorno ai laghi.",
+  "schermo": "Raffredda anche l'aria che lo tocca. L'aria fredda pesa di più: scivola giù dai pendii e si raccoglie nelle conche, nelle valli e intorno ai laghi.",
+  "file": "line_3.wav",
+  "ripresa": "line_3_take_1.wav",
+  "durata": 9.76,
+  "somiglianza": 1.0,
+  "sentito": "Raffredda anche l'aria che lo tocca. L'aria fredda pesa di più, scivola giù dai pendì e si raccoglie nelle conche, nelle valli e intorno ai laghi.",
+  "parole": [
+   {
+    "w": "Raffredda",
+    "t0": 0.0,
+    "t1": 0.65
+   },
+   {
+    "w": "anche",
+    "t0": 0.65,
+    "t1": 1.04
+   },
+   {
+    "w": "l'aria",
+    "t0": 1.04,
+    "t1": 1.495
+   },
+   {
+    "w": "che",
+    "t0": 1.495,
+    "t1": 1.755
+   },
+   {
+    "w": "lo",
+    "t0": 1.755,
+    "t1": 1.95
+   },
+   {
+    "w": "tocca.",
+    "t0": 1.95,
+    "t1": 2.405
+   },
+   {
+    "w": "L'aria",
+    "t0": 2.405,
+    "t1": 2.86
+   },
+   {
+    "w": "fredda",
+    "t0": 2.86,
+    "t1": 3.315
+   },
+   {
+    "w": "pesa",
+    "t0": 3.315,
+    "t1": 3.64
+   },
+   {
+    "w": "di",
+    "t0": 3.64,
+    "t1": 3.835
+   },
+   {
+    "w": "più:",
+    "t0": 3.835,
+    "t1": 4.16
+   },
+   {
+    "w": "scivola",
+    "t0": 4.16,
+    "t1": 4.68
+   },
+   {
+    "w": "giù",
+    "t0": 4.68,
+    "t1": 4.94
+   },
+   {
+    "w": "dai",
+    "t0": 4.94,
+    "t1": 5.2
+   },
+   {
+    "w": "pendii",
+    "t0": 5.2,
+    "t1": 5.655
+   },
+   {
+    "w": "e",
+    "t0": 5.655,
+    "t1": 5.785
+   },
+   {
+    "w": "si",
+    "t0": 5.785,
+    "t1": 5.98
+   },
+   {
+    "w": "raccoglie",
+    "t0": 5.98,
+    "t1": 6.63
+   },
+   {
+    "w": "nelle",
+    "t0": 6.63,
+    "t1": 7.02
+   },
+   {
+    "w": "conche,",
+    "t0": 7.02,
+    "t1": 7.54
+   },
+   {
+    "w": "nelle",
+    "t0": 7.54,
+    "t1": 7.93
+   },
+   {
+    "w": "valli",
+    "t0": 7.93,
+    "t1": 8.32
+   },
+   {
+    "w": "e",
+    "t0": 8.32,
+    "t1": 8.45
+   },
+   {
+    "w": "intorno",
+    "t0": 8.45,
+    "t1": 8.97
+   },
+   {
+    "w": "ai",
+    "t0": 8.97,
+    "t1": 9.165
+   },
+   {
+    "w": "laghi.",
+    "t0": 9.165,
+    "t1": 9.62
+   }
+  ]
+ },
+ {
+  "n": 4,
+  "testo": "L'aria contiene vapore acqueo, invisibile. Più si raffredda, meno vapore riesce a tenere. Quando arriva al punto di rugiada, il vapore si condensa in goccioline.",
+  "schermo": "L'aria contiene vapore acqueo, invisibile. Più si raffredda, meno vapore riesce a tenere. Quando arriva al punto di rugiada, il vapore si condensa in goccioline.",
+  "file": "line_4.wav",
+  "ripresa": "line_4_take_1.wav",
+  "durata": 12.02,
+  "somiglianza": 1.0,
+  "sentito": "L'aria contiene vapore acque o invisibile, più si raffredda meno vapore riesce a tenere. Quando arriva al punto di rugiada, il vapore si condensa in goccioline.",
+  "parole": [
+   {
+    "w": "L'aria",
+    "t0": 0.0,
+    "t1": 0.508
+   },
+   {
+    "w": "contiene",
+    "t0": 0.508,
+    "t1": 1.161
+   },
+   {
+    "w": "vapore",
+    "t0": 1.161,
+    "t1": 1.67
+   },
+   {
+    "w": "acqueo,",
+    "t0": 1.67,
+    "t1": 2.25
+   },
+   {
+    "w": "invisibile.",
+    "t0": 2.25,
+    "t1": 3.121
+   },
+   {
+    "w": "Più",
+    "t0": 3.121,
+    "t1": 3.412
+   },
+   {
+    "w": "si",
+    "t0": 3.412,
+    "t1": 3.63
+   },
+   {
+    "w": "raffredda,",
+    "t0": 3.63,
+    "t1": 4.428
+   },
+   {
+    "w": "meno",
+    "t0": 4.428,
+    "t1": 4.791
+   },
+   {
+    "w": "vapore",
+    "t0": 4.791,
+    "t1": 5.299
+   },
+   {
+    "w": "riesce",
+    "t0": 5.299,
+    "t1": 5.807
+   },
+   {
+    "w": "a",
+    "t0": 5.807,
+    "t1": 5.953
+   },
+   {
+    "w": "tenere.",
+    "t0": 5.953,
+    "t1": 6.533
+   },
+   {
+    "w": "Quando",
+    "t0": 6.533,
+    "t1": 7.041
+   },
+   {
+    "w": "arriva",
+    "t0": 7.041,
+    "t1": 7.55
+   },
+   {
+    "w": "al",
+    "t0": 7.55,
+    "t1": 7.767
+   },
+   {
+    "w": "punto",
+    "t0": 7.767,
+    "t1": 8.203
+   },
+   {
+    "w": "di",
+    "t0": 8.203,
+    "t1": 8.421
+   },
+   {
+    "w": "rugiada,",
+    "t0": 8.421,
+    "t1": 9.074
+   },
+   {
+    "w": "il",
+    "t0": 9.074,
+    "t1": 9.292
+   },
+   {
+    "w": "vapore",
+    "t0": 9.292,
+    "t1": 9.8
+   },
+   {
+    "w": "si",
+    "t0": 9.8,
+    "t1": 10.018
+   },
+   {
+    "w": "condensa",
+    "t0": 10.018,
+    "t1": 10.671
+   },
+   {
+    "w": "in",
+    "t0": 10.671,
+    "t1": 10.889
+   },
+   {
+    "w": "goccioline.",
+    "t0": 10.889,
+    "t1": 11.76
+   }
+  ]
+ },
+ {
+  "n": 5,
+  "testo": "Ogni gocciolina misura circa un centesimo di millimetro, molto meno di un capello. Ma in un metro cubo ce ne sono milioni: è una nuvola appoggiata a terra.",
+  "schermo": "Ogni gocciolina misura circa 0,01 millimetri, molto meno di un capello. Ma in un metro cubo ce ne sono milioni: è una nuvola appoggiata a terra.",
+  "file": "line_5.wav",
+  "ripresa": "line_5_take_1.wav",
+  "durata": 10.02,
+  "somiglianza": 1.0,
+  "sentito": "Ogni gocciolina misura circa un centesimo di millimetro, molto meno di un capello. Ma in un metro cubo ce ne sono milioni. È una nuvola appoggiata a terra.",
+  "parole": [
+   {
+    "w": "Ogni",
+    "t0": 0.0,
+    "t1": 0.28
+   },
+   {
+    "w": "gocciolina",
+    "t0": 0.28,
+    "t1": 0.74
+   },
+   {
+    "w": "misura",
+    "t0": 0.74,
+    "t1": 1.06
+   },
+   {
+    "w": "circa",
+    "t0": 1.06,
+    "t1": 1.24
+   },
+   {
+    "w": "un",
+    "t0": 1.24,
+    "t1": 1.56
+   },
+   {
+    "w": "centesimo",
+    "t0": 1.56,
+    "t1": 2.12
+   },
+   {
+    "w": "di",
+    "t0": 2.12,
+    "t1": 2.2
+   },
+   {
+    "w": "millimetro,",
+    "t0": 2.2,
+    "t1": 2.82
+   },
+   {
+    "w": "molto",
+    "t0": 3.06,
+    "t1": 3.38
+   },
+   {
+    "w": "meno",
+    "t0": 3.38,
+    "t1": 3.72
+   },
+   {
+    "w": "di",
+    "t0": 3.72,
+    "t1": 3.96
+   },
+   {
+    "w": "un",
+    "t0": 3.96,
+    "t1": 4.06
+   },
+   {
+    "w": "capello.",
+    "t0": 4.06,
+    "t1": 4.6
+   },
+   {
+    "w": "Ma",
+    "t0": 5.32,
+    "t1": 5.76
+   },
+   {
+    "w": "in",
+    "t0": 5.76,
+    "t1": 5.86
+   },
+   {
+    "w": "un",
+    "t0": 5.86,
+    "t1": 5.98
+   },
+   {
+    "w": "metro",
+    "t0": 5.98,
+    "t1": 6.16
+   },
+   {
+    "w": "cubo",
+    "t0": 6.16,
+    "t1": 6.58
+   },
+   {
+    "w": "ce",
+    "t0": 6.58,
+    "t1": 6.68
+   },
+   {
+    "w": "ne",
+    "t0": 6.68,
+    "t1": 6.76
+   },
+   {
+    "w": "sono",
+    "t0": 6.76,
+    "t1": 6.94
+   },
+   {
+    "w": "milioni:",
+    "t0": 6.94,
+    "t1": 7.52
+   },
+   {
+    "w": "è",
+    "t0": 7.96,
+    "t1": 8.14
+   },
+   {
+    "w": "una",
+    "t0": 8.14,
+    "t1": 8.32
+   },
+   {
+    "w": "nuvola",
+    "t0": 8.32,
+    "t1": 8.78
+   },
+   {
+    "w": "appoggiata",
+    "t0": 8.78,
+    "t1": 9.24
+   },
+   {
+    "w": "a",
+    "t0": 9.24,
+    "t1": 9.4
+   },
+   {
+    "w": "terra.",
+    "t0": 9.4,
+    "t1": 9.7
+   }
+  ]
+ },
+ {
+  "n": 6,
+  "testo": "I meteorologi la chiamano nebbia quando non si vede oltre un chilometro. In un banco fitto la visibilità scende sotto i cinquanta metri in pochi secondi.",
+  "schermo": "I meteorologi la chiamano nebbia quando non si vede oltre 1 chilometro. In un banco fitto la visibilità scende sotto i 50 metri in pochi secondi.",
+  "file": "line_6.wav",
+  "ripresa": "line_6_take_2.wav",
+  "durata": 10.01,
+  "somiglianza": 1.0,
+  "sentito": "I meteorologi la chiamano Nebbia quando non si vede oltre un chilometro. In un banco fitto, la visibilità scende sotto i 50 metri in pochi secondi.",
+  "parole": [
+   {
+    "w": "I",
+    "t0": 0.0,
+    "t1": 0.12
+   },
+   {
+    "w": "meteorologi",
+    "t0": 0.12,
+    "t1": 0.94
+   },
+   {
+    "w": "la",
+    "t0": 0.94,
+    "t1": 1.08
+   },
+   {
+    "w": "chiamano",
+    "t0": 1.08,
+    "t1": 1.46
+   },
+   {
+    "w": "nebbia",
+    "t0": 1.46,
+    "t1": 1.9
+   },
+   {
+    "w": "quando",
+    "t0": 1.9,
+    "t1": 2.1
+   },
+   {
+    "w": "non",
+    "t0": 2.1,
+    "t1": 2.42
+   },
+   {
+    "w": "si",
+    "t0": 2.42,
+    "t1": 2.58
+   },
+   {
+    "w": "vede",
+    "t0": 2.58,
+    "t1": 2.84
+   },
+   {
+    "w": "oltre",
+    "t0": 2.84,
+    "t1": 3.12
+   },
+   {
+    "w": "un",
+    "t0": 3.12,
+    "t1": 3.24
+   },
+   {
+    "w": "chilometro.",
+    "t0": 3.24,
+    "t1": 3.9
+   },
+   {
+    "w": "In",
+    "t0": 4.56,
+    "t1": 5.0
+   },
+   {
+    "w": "un",
+    "t0": 5.0,
+    "t1": 5.1
+   },
+   {
+    "w": "banco",
+    "t0": 5.1,
+    "t1": 5.3
+   },
+   {
+    "w": "fitto",
+    "t0": 5.3,
+    "t1": 5.78
+   },
+   {
+    "w": "la",
+    "t0": 6.3,
+    "t1": 6.46
+   },
+   {
+    "w": "visibilità",
+    "t0": 6.46,
+    "t1": 6.96
+   },
+   {
+    "w": "scende",
+    "t0": 6.96,
+    "t1": 7.48
+   },
+   {
+    "w": "sotto",
+    "t0": 7.48,
+    "t1": 8.02
+   },
+   {
+    "w": "i",
+    "t0": 8.02,
+    "t1": 8.26
+   },
+   {
+    "w": "cinquanta",
+    "t0": 8.26,
+    "t1": 8.54
+   },
+   {
+    "w": "metri",
+    "t0": 8.54,
+    "t1": 8.98
+   },
+   {
+    "w": "in",
+    "t0": 8.98,
+    "t1": 9.1
+   },
+   {
+    "w": "pochi",
+    "t0": 9.1,
+    "t1": 9.32
+   },
+   {
+    "w": "secondi.",
+    "t0": 9.32,
+    "t1": 9.9
+   }
+  ]
+ },
+ {
+  "n": 7,
+  "testo": "Perché non si vede? La luce colpisce le goccioline e rimbalza in tutte le direzioni. Una parte torna indietro, verso chi guarda.",
+  "schermo": "Perché non si vede? La luce colpisce le goccioline e rimbalza in tutte le direzioni. Una parte torna indietro, verso chi guarda.",
+  "file": "line_7.wav",
+  "ripresa": "line_7_take_1.wav",
+  "durata": 9.26,
+  "somiglianza": 1.0,
+  "sentito": "perché non si vede. La luce colpisce le goccioline e rimbalza in tutte le direzioni. Una parte torna indietro verso chi guarda.",
+  "parole": [
+   {
+    "w": "Perché",
+    "t0": 0.0,
+    "t1": 0.3
+   },
+   {
+    "w": "non",
+    "t0": 0.3,
+    "t1": 0.62
+   },
+   {
+    "w": "si",
+    "t0": 0.62,
+    "t1": 0.84
+   },
+   {
+    "w": "vede?",
+    "t0": 0.84,
+    "t1": 1.18
+   },
+   {
+    "w": "La",
+    "t0": 1.86,
+    "t1": 2.44
+   },
+   {
+    "w": "luce",
+    "t0": 2.44,
+    "t1": 2.74
+   },
+   {
+    "w": "colpisce",
+    "t0": 2.74,
+    "t1": 3.2
+   },
+   {
+    "w": "le",
+    "t0": 3.2,
+    "t1": 3.3
+   },
+   {
+    "w": "goccioline",
+    "t0": 3.3,
+    "t1": 3.82
+   },
+   {
+    "w": "e",
+    "t0": 3.82,
+    "t1": 3.96
+   },
+   {
+    "w": "rimbalza",
+    "t0": 3.96,
+    "t1": 4.48
+   },
+   {
+    "w": "in",
+    "t0": 4.48,
+    "t1": 4.62
+   },
+   {
+    "w": "tutte",
+    "t0": 4.62,
+    "t1": 4.76
+   },
+   {
+    "w": "le",
+    "t0": 4.76,
+    "t1": 4.96
+   },
+   {
+    "w": "direzioni.",
+    "t0": 4.96,
+    "t1": 5.58
+   },
+   {
+    "w": "Una",
+    "t0": 6.52,
+    "t1": 6.8
+   },
+   {
+    "w": "parte",
+    "t0": 6.8,
+    "t1": 7.06
+   },
+   {
+    "w": "torna",
+    "t0": 7.06,
+    "t1": 7.46
+   },
+   {
+    "w": "indietro,",
+    "t0": 7.46,
+    "t1": 8.04
+   },
+   {
+    "w": "verso",
+    "t0": 8.04,
+    "t1": 8.36
+   },
+   {
+    "w": "chi",
+    "t0": 8.36,
+    "t1": 8.62
+   },
+   {
+    "w": "guarda.",
+    "t0": 8.62,
+    "t1": 9.12
+   }
+  ]
+ },
+ {
+  "n": 8,
+  "testo": "Ecco perché gli abbaglianti peggiorano le cose: mandano luce in alto e lontano, proprio dentro la nebbia, che la rimanda agli occhi come un muro luminoso.",
+  "schermo": "Ecco perché gli abbaglianti peggiorano le cose: mandano luce in alto e lontano, proprio dentro la nebbia, che la rimanda agli occhi come un muro luminoso.",
+  "file": "line_8.wav",
+  "ripresa": "line_8_take_1.wav",
+  "durata": 12.25,
+  "somiglianza": 1.0,
+  "sentito": "Ecco perché gli abbaglianti peggiorano le cose, mandano luce in alto e lontano proprio dentro la nebbia, che la rimanda agli occhi come un muro luminoso.",
+  "parole": [
+   {
+    "w": "Ecco",
+    "t0": 0.0,
+    "t1": 0.42
+   },
+   {
+    "w": "perché",
+    "t0": 0.42,
+    "t1": 0.66
+   },
+   {
+    "w": "gli",
+    "t0": 0.66,
+    "t1": 0.88
+   },
+   {
+    "w": "abbaglianti",
+    "t0": 0.88,
+    "t1": 1.56
+   },
+   {
+    "w": "peggiorano",
+    "t0": 1.56,
+    "t1": 2.04
+   },
+   {
+    "w": "le",
+    "t0": 2.04,
+    "t1": 2.2
+   },
+   {
+    "w": "cose:",
+    "t0": 2.2,
+    "t1": 2.5
+   },
+   {
+    "w": "mandano",
+    "t0": 3.3,
+    "t1": 3.88
+   },
+   {
+    "w": "luce",
+    "t0": 3.88,
+    "t1": 4.24
+   },
+   {
+    "w": "in",
+    "t0": 4.24,
+    "t1": 4.38
+   },
+   {
+    "w": "alto",
+    "t0": 4.38,
+    "t1": 4.68
+   },
+   {
+    "w": "e",
+    "t0": 4.68,
+    "t1": 4.84
+   },
+   {
+    "w": "lontano,",
+    "t0": 4.84,
+    "t1": 5.56
+   },
+   {
+    "w": "proprio",
+    "t0": 5.56,
+    "t1": 6.52
+   },
+   {
+    "w": "dentro",
+    "t0": 6.52,
+    "t1": 7.12
+   },
+   {
+    "w": "la",
+    "t0": 7.12,
+    "t1": 7.46
+   },
+   {
+    "w": "nebbia,",
+    "t0": 7.46,
+    "t1": 8.34
+   },
+   {
+    "w": "che",
+    "t0": 8.36,
+    "t1": 8.6
+   },
+   {
+    "w": "la",
+    "t0": 8.6,
+    "t1": 8.78
+   },
+   {
+    "w": "rimanda",
+    "t0": 8.78,
+    "t1": 9.3
+   },
+   {
+    "w": "agli",
+    "t0": 9.3,
+    "t1": 9.56
+   },
+   {
+    "w": "occhi",
+    "t0": 9.56,
+    "t1": 9.88
+   },
+   {
+    "w": "come",
+    "t0": 9.88,
+    "t1": 10.3
+   },
+   {
+    "w": "un",
+    "t0": 10.3,
+    "t1": 10.72
+   },
+   {
+    "w": "muro",
+    "t0": 10.72,
+    "t1": 11.16
+   },
+   {
+    "w": "luminoso.",
+    "t0": 11.16,
+    "t1": 11.98
+   }
+  ]
+ },
+ {
+  "n": 9,
+  "testo": "Gli anabbaglianti illuminano più in basso. I fendinebbia anteriori sono montati ancora più giù e con un fascio largo: aiutano a vedere le strisce, meno gli ostacoli.",
+  "schermo": "Gli anabbaglianti illuminano più in basso. I fendinebbia anteriori sono montati ancora più giù e con un fascio largo: aiutano a vedere le strisce, meno gli ostacoli.",
+  "file": "line_9.wav",
+  "ripresa": "line_9_take_1.wav",
+  "durata": 11.43,
+  "somiglianza": 0.99,
+  "sentito": "Gli anabaglianti illuminano più in basso. I fendi nebbi anteriori sono montati ancora più giù e con un fascio largo. Aiutano a vedere le strisce meno gli ostacoli.",
+  "parole": [
+   {
+    "w": "Gli",
+    "t0": 0.0,
+    "t1": 0.271
+   },
+   {
+    "w": "anabbaglianti",
+    "t0": 0.271,
+    "t1": 1.221
+   },
+   {
+    "w": "illuminano",
+    "t0": 1.221,
+    "t1": 1.967
+   },
+   {
+    "w": "più",
+    "t0": 1.967,
+    "t1": 2.238
+   },
+   {
+    "w": "in",
+    "t0": 2.238,
+    "t1": 2.442
+   },
+   {
+    "w": "basso.",
+    "t0": 2.442,
+    "t1": 2.917
+   },
+   {
+    "w": "I",
+    "t0": 2.917,
+    "t1": 3.052
+   },
+   {
+    "w": "fendinebbia",
+    "t0": 3.052,
+    "t1": 3.866
+   },
+   {
+    "w": "anteriori",
+    "t0": 3.866,
+    "t1": 4.545
+   },
+   {
+    "w": "sono",
+    "t0": 4.545,
+    "t1": 4.884
+   },
+   {
+    "w": "montati",
+    "t0": 4.884,
+    "t1": 5.427
+   },
+   {
+    "w": "ancora",
+    "t0": 5.427,
+    "t1": 5.901
+   },
+   {
+    "w": "più",
+    "t0": 5.901,
+    "t1": 6.173
+   },
+   {
+    "w": "giù",
+    "t0": 6.173,
+    "t1": 6.444
+   },
+   {
+    "w": "e",
+    "t0": 6.444,
+    "t1": 6.58
+   },
+   {
+    "w": "con",
+    "t0": 6.58,
+    "t1": 6.851
+   },
+   {
+    "w": "un",
+    "t0": 6.851,
+    "t1": 7.054
+   },
+   {
+    "w": "fascio",
+    "t0": 7.054,
+    "t1": 7.529
+   },
+   {
+    "w": "largo:",
+    "t0": 7.529,
+    "t1": 8.004
+   },
+   {
+    "w": "aiutano",
+    "t0": 8.004,
+    "t1": 8.547
+   },
+   {
+    "w": "a",
+    "t0": 8.547,
+    "t1": 8.682
+   },
+   {
+    "w": "vedere",
+    "t0": 8.682,
+    "t1": 9.157
+   },
+   {
+    "w": "le",
+    "t0": 9.157,
+    "t1": 9.361
+   },
+   {
+    "w": "strisce,",
+    "t0": 9.361,
+    "t1": 9.971
+   },
+   {
+    "w": "meno",
+    "t0": 9.971,
+    "t1": 10.31
+   },
+   {
+    "w": "gli",
+    "t0": 10.31,
+    "t1": 10.582
+   },
+   {
+    "w": "ostacoli.",
+    "t0": 10.582,
+    "t1": 11.26
+   }
+  ]
+ },
+ {
+  "n": 10,
+  "testo": "Dietro c'è la luce posteriore antinebbia, rossa e molto forte. Il Codice della Strada la vuole accesa quando la visibilità scende sotto i cinquanta metri. Con la nebbia più leggera abbaglia chi ti segue, e accenderla è vietato.",
+  "schermo": "Dietro c'è la luce posteriore antinebbia, rossa e molto forte. Il Codice della Strada la vuole accesa quando la visibilità scende sotto i 50 metri. Con la nebbia più leggera abbaglia chi ti segue, e accenderla è vietato.",
+  "file": "line_10.wav",
+  "ripresa": "line_10_take_1.wav",
+  "durata": 15.56,
+  "somiglianza": 1.0,
+  "sentito": "dietro c'è la luce posteriore antinebbia, rossa e molto forte. Il codice della strada la vuole accesa quando la visibilità scende sotto i 50 metri. Con la nebbia più leggera a baglia chi ti segue, e accenderla è vietato.",
+  "parole": [
+   {
+    "w": "Dietro",
+    "t0": 0.0,
+    "t1": 0.469
+   },
+   {
+    "w": "c'è",
+    "t0": 0.469,
+    "t1": 0.737
+   },
+   {
+    "w": "la",
+    "t0": 0.737,
+    "t1": 0.938
+   },
+   {
+    "w": "luce",
+    "t0": 0.938,
+    "t1": 1.273
+   },
+   {
+    "w": "posteriore",
+    "t0": 1.273,
+    "t1": 2.011
+   },
+   {
+    "w": "antinebbia,",
+    "t0": 2.011,
+    "t1": 2.815
+   },
+   {
+    "w": "rossa",
+    "t0": 2.815,
+    "t1": 3.217
+   },
+   {
+    "w": "e",
+    "t0": 3.217,
+    "t1": 3.351
+   },
+   {
+    "w": "molto",
+    "t0": 3.351,
+    "t1": 3.753
+   },
+   {
+    "w": "forte.",
+    "t0": 3.753,
+    "t1": 4.222
+   },
+   {
+    "w": "Il",
+    "t0": 4.222,
+    "t1": 4.423
+   },
+   {
+    "w": "Codice",
+    "t0": 4.423,
+    "t1": 4.892
+   },
+   {
+    "w": "della",
+    "t0": 4.892,
+    "t1": 5.294
+   },
+   {
+    "w": "Strada",
+    "t0": 5.294,
+    "t1": 5.764
+   },
+   {
+    "w": "la",
+    "t0": 5.764,
+    "t1": 5.965
+   },
+   {
+    "w": "vuole",
+    "t0": 5.965,
+    "t1": 6.367
+   },
+   {
+    "w": "accesa",
+    "t0": 6.367,
+    "t1": 6.836
+   },
+   {
+    "w": "quando",
+    "t0": 6.836,
+    "t1": 7.305
+   },
+   {
+    "w": "la",
+    "t0": 7.305,
+    "t1": 7.506
+   },
+   {
+    "w": "visibilità",
+    "t0": 7.506,
+    "t1": 8.243
+   },
+   {
+    "w": "scende",
+    "t0": 8.243,
+    "t1": 8.712
+   },
+   {
+    "w": "sotto",
+    "t0": 8.712,
+    "t1": 9.114
+   },
+   {
+    "w": "i",
+    "t0": 9.114,
+    "t1": 9.248
+   },
+   {
+    "w": "cinquanta",
+    "t0": 9.248,
+    "t1": 9.919
+   },
+   {
+    "w": "metri.",
+    "t0": 9.919,
+    "t1": 10.388
+   },
+   {
+    "w": "Con",
+    "t0": 10.388,
+    "t1": 10.656
+   },
+   {
+    "w": "la",
+    "t0": 10.656,
+    "t1": 10.857
+   },
+   {
+    "w": "nebbia",
+    "t0": 10.857,
+    "t1": 11.326
+   },
+   {
+    "w": "più",
+    "t0": 11.326,
+    "t1": 11.594
+   },
+   {
+    "w": "leggera",
+    "t0": 11.594,
+    "t1": 12.13
+   },
+   {
+    "w": "abbaglia",
+    "t0": 12.13,
+    "t1": 12.733
+   },
+   {
+    "w": "chi",
+    "t0": 12.733,
+    "t1": 13.001
+   },
+   {
+    "w": "ti",
+    "t0": 13.001,
+    "t1": 13.202
+   },
+   {
+    "w": "segue,",
+    "t0": 13.202,
+    "t1": 13.672
+   },
+   {
+    "w": "e",
+    "t0": 13.672,
+    "t1": 13.806
+   },
+   {
+    "w": "accenderla",
+    "t0": 13.806,
+    "t1": 14.543
+   },
+   {
+    "w": "è",
+    "t0": 14.543,
+    "t1": 14.677
+   },
+   {
+    "w": "vietato.",
+    "t0": 14.677,
+    "t1": 15.28
+   }
+  ]
+ },
+ {
+  "n": 11,
+  "testo": "Poi la velocità. La regola è una sola: devi poterti fermare entro lo spazio che vedi. Se vedi cinquanta metri, devi fermarti in meno di cinquanta metri.",
+  "schermo": "Poi la velocità. La regola è una sola: devi poterti fermare entro lo spazio che vedi. Se vedi 50 metri, devi fermarti in meno di 50 metri.",
+  "file": "line_11.wav",
+  "ripresa": "line_11_take_2.wav",
+  "durata": 11.11,
+  "somiglianza": 1.0,
+  "sentito": "poi la velocità. La regola è una sola, devi poterti fermare entro lo spazio che vedi. Se vedi 50 metri, devi fermarti in meno di 50 metri.",
+  "parole": [
+   {
+    "w": "Poi",
+    "t0": 0.0,
+    "t1": 0.22
+   },
+   {
+    "w": "la",
+    "t0": 0.22,
+    "t1": 0.36
+   },
+   {
+    "w": "velocità.",
+    "t0": 0.36,
+    "t1": 0.86
+   },
+   {
+    "w": "La",
+    "t0": 1.78,
+    "t1": 2.04
+   },
+   {
+    "w": "regola",
+    "t0": 2.04,
+    "t1": 2.44
+   },
+   {
+    "w": "è",
+    "t0": 2.44,
+    "t1": 2.72
+   },
+   {
+    "w": "una",
+    "t0": 2.72,
+    "t1": 2.9
+   },
+   {
+    "w": "sola:",
+    "t0": 2.9,
+    "t1": 3.2
+   },
+   {
+    "w": "devi",
+    "t0": 3.64,
+    "t1": 3.96
+   },
+   {
+    "w": "poterti",
+    "t0": 3.96,
+    "t1": 4.42
+   },
+   {
+    "w": "fermare",
+    "t0": 4.42,
+    "t1": 4.82
+   },
+   {
+    "w": "entro",
+    "t0": 4.82,
+    "t1": 5.12
+   },
+   {
+    "w": "lo",
+    "t0": 5.12,
+    "t1": 5.22
+   },
+   {
+    "w": "spazio",
+    "t0": 5.22,
+    "t1": 5.64
+   },
+   {
+    "w": "che",
+    "t0": 5.64,
+    "t1": 5.78
+   },
+   {
+    "w": "vedi.",
+    "t0": 5.78,
+    "t1": 6.2
+   },
+   {
+    "w": "Se",
+    "t0": 7.12,
+    "t1": 7.42
+   },
+   {
+    "w": "vedi",
+    "t0": 7.42,
+    "t1": 7.72
+   },
+   {
+    "w": "cinquanta",
+    "t0": 7.72,
+    "t1": 8.04
+   },
+   {
+    "w": "metri,",
+    "t0": 8.04,
+    "t1": 8.7
+   },
+   {
+    "w": "devi",
+    "t0": 8.88,
+    "t1": 9.04
+   },
+   {
+    "w": "fermarti",
+    "t0": 9.04,
+    "t1": 9.62
+   },
+   {
+    "w": "in",
+    "t0": 9.62,
+    "t1": 9.78
+   },
+   {
+    "w": "meno",
+    "t0": 9.78,
+    "t1": 9.94
+   },
+   {
+    "w": "di",
+    "t0": 9.94,
+    "t1": 10.08
+   },
+   {
+    "w": "cinquanta",
+    "t0": 10.08,
+    "t1": 10.4
+   },
+   {
+    "w": "metri.",
+    "t0": 10.4,
+    "t1": 10.94
+   }
+  ]
+ },
+ {
+  "n": 12,
+  "testo": "E la nebbia bagna l'asfalto: le gomme fanno meno presa e lo spazio di frenata si allunga.",
+  "schermo": "E la nebbia bagna l'asfalto: le gomme fanno meno presa e lo spazio di frenata si allunga.",
+  "file": "line_12.wav",
+  "ripresa": "line_12_take_1.wav",
+  "durata": 5.12,
+  "somiglianza": 1.0,
+  "sentito": "e la nebbia bagna l'asfalto. Le gomme fanno meno presa e lo spazio di frenata si allunga.",
+  "parole": [
+   {
+    "w": "E",
+    "t0": 0.0,
+    "t1": 0.109
+   },
+   {
+    "w": "la",
+    "t0": 0.109,
+    "t1": 0.272
+   },
+   {
+    "w": "nebbia",
+    "t0": 0.272,
+    "t1": 0.653
+   },
+   {
+    "w": "bagna",
+    "t0": 0.653,
+    "t1": 0.98
+   },
+   {
+    "w": "l'asfalto:",
+    "t0": 0.98,
+    "t1": 1.579
+   },
+   {
+    "w": "le",
+    "t0": 1.579,
+    "t1": 1.742
+   },
+   {
+    "w": "gomme",
+    "t0": 1.742,
+    "t1": 2.069
+   },
+   {
+    "w": "fanno",
+    "t0": 2.069,
+    "t1": 2.396
+   },
+   {
+    "w": "meno",
+    "t0": 2.396,
+    "t1": 2.668
+   },
+   {
+    "w": "presa",
+    "t0": 2.668,
+    "t1": 2.994
+   },
+   {
+    "w": "e",
+    "t0": 2.994,
+    "t1": 3.103
+   },
+   {
+    "w": "lo",
+    "t0": 3.103,
+    "t1": 3.267
+   },
+   {
+    "w": "spazio",
+    "t0": 3.267,
+    "t1": 3.648
+   },
+   {
+    "w": "di",
+    "t0": 3.648,
+    "t1": 3.811
+   },
+   {
+    "w": "frenata",
+    "t0": 3.811,
+    "t1": 4.247
+   },
+   {
+    "w": "si",
+    "t0": 4.247,
+    "t1": 4.41
+   },
+   {
+    "w": "allunga.",
+    "t0": 4.41,
+    "t1": 4.9
+   }
+  ]
+ },
+ {
+  "n": 13,
+  "testo": "Aumenta la distanza da chi ti precede. Non seguire le sue luci: chi sta davanti non vede meglio di te.",
+  "schermo": "Aumenta la distanza da chi ti precede. Non seguire le sue luci: chi sta davanti non vede meglio di te.",
+  "file": "line_13.wav",
+  "ripresa": "line_13_take_1.wav",
+  "durata": 7.97,
+  "somiglianza": 1.0,
+  "sentito": "aumenta la distanza da chi ti precede. Non seguire le sue luci, chi sta davanti non vede meglio di te.",
+  "parole": [
+   {
+    "w": "Aumenta",
+    "t0": 0.0,
+    "t1": 0.52
+   },
+   {
+    "w": "la",
+    "t0": 0.52,
+    "t1": 0.62
+   },
+   {
+    "w": "distanza",
+    "t0": 0.62,
+    "t1": 1.24
+   },
+   {
+    "w": "da",
+    "t0": 1.24,
+    "t1": 1.4
+   },
+   {
+    "w": "chi",
+    "t0": 1.4,
+    "t1": 1.6
+   },
+   {
+    "w": "ti",
+    "t0": 1.6,
+    "t1": 1.76
+   },
+   {
+    "w": "precede.",
+    "t0": 1.76,
+    "t1": 2.6
+   },
+   {
+    "w": "Non",
+    "t0": 3.06,
+    "t1": 3.54
+   },
+   {
+    "w": "seguire",
+    "t0": 3.54,
+    "t1": 4.02
+   },
+   {
+    "w": "le",
+    "t0": 4.02,
+    "t1": 4.16
+   },
+   {
+    "w": "sue",
+    "t0": 4.16,
+    "t1": 4.3
+   },
+   {
+    "w": "luci:",
+    "t0": 4.3,
+    "t1": 4.72
+   },
+   {
+    "w": "chi",
+    "t0": 5.16,
+    "t1": 5.34
+   },
+   {
+    "w": "sta",
+    "t0": 5.34,
+    "t1": 5.54
+   },
+   {
+    "w": "davanti",
+    "t0": 5.54,
+    "t1": 6.08
+   },
+   {
+    "w": "non",
+    "t0": 6.08,
+    "t1": 6.58
+   },
+   {
+    "w": "vede",
+    "t0": 6.58,
+    "t1": 7.0
+   },
+   {
+    "w": "meglio",
+    "t0": 7.0,
+    "t1": 7.36
+   },
+   {
+    "w": "di",
+    "t0": 7.36,
+    "t1": 7.58
+   },
+   {
+    "w": "te.",
+    "t0": 7.58,
+    "t1": 7.76
+   }
+  ]
+ },
+ {
+  "n": 14,
+  "testo": "Niente sorpassi sulle strade a doppio senso senza spartitraffico: chi arriva di fronte compare all'ultimo momento.",
+  "schermo": "Niente sorpassi sulle strade a doppio senso senza spartitraffico: chi arriva di fronte compare all'ultimo momento.",
+  "file": "line_14.wav",
+  "ripresa": "line_14_take_1.wav",
+  "durata": 6.72,
+  "somiglianza": 1.0,
+  "sentito": "Niente sorpassi sulle strade a doppio senso senza sparti traffico. Chi arriva di fronte compare all'ultimo momento.",
+  "parole": [
+   {
+    "w": "Niente",
+    "t0": 0.0,
+    "t1": 0.383
+   },
+   {
+    "w": "sorpassi",
+    "t0": 0.383,
+    "t1": 0.877
+   },
+   {
+    "w": "sulle",
+    "t0": 0.877,
+    "t1": 1.205
+   },
+   {
+    "w": "strade",
+    "t0": 1.205,
+    "t1": 1.589
+   },
+   {
+    "w": "a",
+    "t0": 1.589,
+    "t1": 1.698
+   },
+   {
+    "w": "doppio",
+    "t0": 1.698,
+    "t1": 2.082
+   },
+   {
+    "w": "senso",
+    "t0": 2.082,
+    "t1": 2.41
+   },
+   {
+    "w": "senza",
+    "t0": 2.41,
+    "t1": 2.739
+   },
+   {
+    "w": "spartitraffico:",
+    "t0": 2.739,
+    "t1": 3.616
+   },
+   {
+    "w": "chi",
+    "t0": 3.616,
+    "t1": 3.835
+   },
+   {
+    "w": "arriva",
+    "t0": 3.835,
+    "t1": 4.218
+   },
+   {
+    "w": "di",
+    "t0": 4.218,
+    "t1": 4.383
+   },
+   {
+    "w": "fronte",
+    "t0": 4.383,
+    "t1": 4.766
+   },
+   {
+    "w": "compare",
+    "t0": 4.766,
+    "t1": 5.204
+   },
+   {
+    "w": "all'ultimo",
+    "t0": 5.204,
+    "t1": 5.807
+   },
+   {
+    "w": "momento.",
+    "t0": 5.807,
+    "t1": 6.3
+   }
+  ]
+ },
+ {
+  "n": 15,
+  "testo": "Se devi fermarti, esci dalla carreggiata rallentando piano e accendi le quattro frecce. Prima di scendere, indossa il giubbotto ad alta visibilità.",
+  "schermo": "Se devi fermarti, esci dalla carreggiata rallentando piano e accendi le quattro frecce. Prima di scendere, indossa il giubbotto ad alta visibilità.",
+  "file": "line_15.wav",
+  "ripresa": "line_15_take_1.wav",
+  "durata": 9.29,
+  "somiglianza": 1.0,
+  "sentito": "Se devi fermarti, esci dalla carreggiata rallentando piano e accendi le quattro frecce. Prima di scendere, indossa il giubbotto ad alta visibilità.",
+  "parole": [
+   {
+    "w": "Se",
+    "t0": 0.0,
+    "t1": 0.18
+   },
+   {
+    "w": "devi",
+    "t0": 0.18,
+    "t1": 0.38
+   },
+   {
+    "w": "fermarti,",
+    "t0": 0.38,
+    "t1": 1.04
+   },
+   {
+    "w": "esci",
+    "t0": 1.34,
+    "t1": 1.62
+   },
+   {
+    "w": "dalla",
+    "t0": 1.62,
+    "t1": 1.8
+   },
+   {
+    "w": "carreggiata",
+    "t0": 1.8,
+    "t1": 2.4
+   },
+   {
+    "w": "rallentando",
+    "t0": 2.4,
+    "t1": 3.06
+   },
+   {
+    "w": "piano",
+    "t0": 3.06,
+    "t1": 3.4
+   },
+   {
+    "w": "e",
+    "t0": 3.4,
+    "t1": 3.78
+   },
+   {
+    "w": "accendi",
+    "t0": 3.78,
+    "t1": 4.12
+   },
+   {
+    "w": "le",
+    "t0": 4.12,
+    "t1": 4.26
+   },
+   {
+    "w": "quattro",
+    "t0": 4.26,
+    "t1": 4.58
+   },
+   {
+    "w": "frecce.",
+    "t0": 4.58,
+    "t1": 4.98
+   },
+   {
+    "w": "Prima",
+    "t0": 5.64,
+    "t1": 6.28
+   },
+   {
+    "w": "di",
+    "t0": 6.28,
+    "t1": 6.42
+   },
+   {
+    "w": "scendere,",
+    "t0": 6.42,
+    "t1": 6.92
+   },
+   {
+    "w": "indossa",
+    "t0": 7.14,
+    "t1": 7.46
+   },
+   {
+    "w": "il",
+    "t0": 7.46,
+    "t1": 7.64
+   },
+   {
+    "w": "giubbotto",
+    "t0": 7.64,
+    "t1": 8.02
+   },
+   {
+    "w": "ad",
+    "t0": 8.02,
+    "t1": 8.16
+   },
+   {
+    "w": "alta",
+    "t0": 8.16,
+    "t1": 8.34
+   },
+   {
+    "w": "visibilità.",
+    "t0": 8.34,
+    "t1": 9.02
+   }
+  ]
+ },
+ {
+  "n": 16,
+  "testo": "A metà mattina il sole scalda il terreno, l'aria si riscalda e le goccioline tornano vapore. La nebbia si alza da sola.",
+  "schermo": "A metà mattina il sole scalda il terreno, l'aria si riscalda e le goccioline tornano vapore. La nebbia si alza da sola.",
+  "file": "line_16.wav",
+  "ripresa": "line_16_take_1.wav",
+  "durata": 8.18,
+  "somiglianza": 1.0,
+  "sentito": "A metà mattina il sole scalda il terreno, l'aria si riscalda e le goccioline tornano vapore. La nebbia si alza da sola.",
+  "parole": [
+   {
+    "w": "A",
+    "t0": 0.0,
+    "t1": 0.131
+   },
+   {
+    "w": "metà",
+    "t0": 0.131,
+    "t1": 0.46
+   },
+   {
+    "w": "mattina",
+    "t0": 0.46,
+    "t1": 0.985
+   },
+   {
+    "w": "il",
+    "t0": 0.985,
+    "t1": 1.182
+   },
+   {
+    "w": "sole",
+    "t0": 1.182,
+    "t1": 1.51
+   },
+   {
+    "w": "scalda",
+    "t0": 1.51,
+    "t1": 1.97
+   },
+   {
+    "w": "il",
+    "t0": 1.97,
+    "t1": 2.167
+   },
+   {
+    "w": "terreno,",
+    "t0": 2.167,
+    "t1": 2.758
+   },
+   {
+    "w": "l'aria",
+    "t0": 2.758,
+    "t1": 3.218
+   },
+   {
+    "w": "si",
+    "t0": 3.218,
+    "t1": 3.415
+   },
+   {
+    "w": "riscalda",
+    "t0": 3.415,
+    "t1": 4.006
+   },
+   {
+    "w": "e",
+    "t0": 4.006,
+    "t1": 4.137
+   },
+   {
+    "w": "le",
+    "t0": 4.137,
+    "t1": 4.334
+   },
+   {
+    "w": "goccioline",
+    "t0": 4.334,
+    "t1": 5.056
+   },
+   {
+    "w": "tornano",
+    "t0": 5.056,
+    "t1": 5.582
+   },
+   {
+    "w": "vapore.",
+    "t0": 5.582,
+    "t1": 6.107
+   },
+   {
+    "w": "La",
+    "t0": 6.107,
+    "t1": 6.304
+   },
+   {
+    "w": "nebbia",
+    "t0": 6.304,
+    "t1": 6.764
+   },
+   {
+    "w": "si",
+    "t0": 6.764,
+    "t1": 6.961
+   },
+   {
+    "w": "alza",
+    "t0": 6.961,
+    "t1": 7.289
+   },
+   {
+    "w": "da",
+    "t0": 7.289,
+    "t1": 7.486
+   },
+   {
+    "w": "sola.",
+    "t0": 7.486,
+    "t1": 7.88
+   }
+  ]
+ },
+ {
+  "n": 17,
+  "testo": "Per questo la prima domanda resta: devo partire adesso? Se puoi, aspetta o prendi il treno. In emergenza chiama l'uno, uno, due.",
+  "schermo": "Per questo la prima domanda resta: devo partire adesso? Se puoi, aspetta o prendi il treno. In emergenza chiama il 112.",
+  "file": "line_17.wav",
+  "ripresa": "line_17_take_1.wav",
+  "durata": 11.1,
+  "somiglianza": 1.0,
+  "sentito": "per questo la prima domanda resta. Devo partire adesso. Se puoi aspetta o prendi il treno. In emergenza, chiama l'1, 1, 2.",
+  "parole": [
+   {
+    "w": "Per",
+    "t0": 0.0,
+    "t1": 0.334
+   },
+   {
+    "w": "questo",
+    "t0": 0.334,
+    "t1": 0.919
+   },
+   {
+    "w": "la",
+    "t0": 0.919,
+    "t1": 1.17
+   },
+   {
+    "w": "prima",
+    "t0": 1.17,
+    "t1": 1.671
+   },
+   {
+    "w": "domanda",
+    "t0": 1.671,
+    "t1": 2.34
+   },
+   {
+    "w": "resta:",
+    "t0": 2.34,
+    "t1": 2.925
+   },
+   {
+    "w": "devo",
+    "t0": 2.925,
+    "t1": 3.343
+   },
+   {
+    "w": "partire",
+    "t0": 3.343,
+    "t1": 4.011
+   },
+   {
+    "w": "adesso?",
+    "t0": 4.011,
+    "t1": 4.68
+   },
+   {
+    "w": "Se",
+    "t0": 4.68,
+    "t1": 4.93
+   },
+   {
+    "w": "puoi,",
+    "t0": 4.93,
+    "t1": 5.432
+   },
+   {
+    "w": "aspetta",
+    "t0": 5.432,
+    "t1": 6.1
+   },
+   {
+    "w": "o",
+    "t0": 6.1,
+    "t1": 6.267
+   },
+   {
+    "w": "prendi",
+    "t0": 6.267,
+    "t1": 6.852
+   },
+   {
+    "w": "il",
+    "t0": 6.852,
+    "t1": 7.103
+   },
+   {
+    "w": "treno.",
+    "t0": 7.103,
+    "t1": 7.688
+   },
+   {
+    "w": "In",
+    "t0": 7.688,
+    "t1": 7.939
+   },
+   {
+    "w": "emergenza",
+    "t0": 7.939,
+    "t1": 8.774
+   },
+   {
+    "w": "chiama",
+    "t0": 8.774,
+    "t1": 9.359
+   },
+   {
+    "w": "l'uno,",
+    "t0": 9.359,
+    "t1": 9.944
+   },
+   {
+    "w": "uno,",
+    "t0": 9.944,
+    "t1": 10.362
+   },
+   {
+    "w": "due.",
+    "t0": 10.362,
+    "t1": 10.78
+   }
+  ]
+ }
+]
