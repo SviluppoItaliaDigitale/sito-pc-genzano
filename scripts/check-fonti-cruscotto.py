@@ -319,8 +319,17 @@ def chk_gdacs():
     # Dall'08/12/2026 stesso User-Agent dello script che scarica lo snapshot
     # (genera-gdacs-eventi.py): con quello del controllo il server rispondeva 400 (ipotesi: filtro sul User-Agent)
     # dal runner di GitHub (2 giri su 2), con quello dello snapshot 200.
-    ok, det, _, j = _get(url, expect_json=True, timeout=90,
-                         ua="PCGenzanoBot/1.0 (+https://www.protezionecivilegenzano.it/)")
+    # Dal 10/12/2026: il server risponde 400 a intermittenza anche con lo stesso User-Agent
+    # dello snapshot (08/12 22:05 verde, 10/12 01:08 rosso; lo snapshot, nello stesso periodo,
+    # si rigenerava regolarmente). Il 400 di GDACS si ritenta tre volte a 15 s di distanza prima
+    # di dichiarare la fonte guasta; qualsiasi altro errore resta definitivo.
+    for tentativo in range(3):
+        ok, det, _, j = _get(url, expect_json=True, timeout=90,
+                             ua="PCGenzanoBot/1.0 (+https://www.protezionecivilegenzano.it/)")
+        if ok or det != "HTTP 400":
+            break
+        if tentativo < 2:
+            time.sleep(15)
     if ok and isinstance(j, dict) and isinstance(j.get("features"), list):
         return True, f"{det} · {len(j['features'])} eventi correnti"
     return False, det if not ok else "Risposta JSON inattesa (manca 'features')"
