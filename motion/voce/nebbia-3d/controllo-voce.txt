@@ -1,0 +1,135 @@
+== 2026-12-15-nebbia-video-3d.mp4
+DA RIASCOLTARE   0.45 parole 1.00 fonemi 0.95 | Alba di dicembre ai Castelli Romani.
+      fonemi: dicembre: I→∅; Romani: I→E
+DA RIASCOLTARE   3.85 parole 1.00 fonemi 0.96 | La strada scende verso il lago e, dopo una curva, sparisce in un muro bianco.
+      fonemi: un: U→O
+DA RIASCOLTARE   9.39 parole 1.00 fonemi 0.87 | Da dove arriva?
+      fonemi: Da: d→pl
+DA RIASCOLTARE  11.29 parole 1.00 fonemi 0.92 | E come si guida là dentro?
+      fonemi: guida: GU→b
+OK   16.59 parole 1.00 fonemi 1.00 | Tutto comincia la sera prima.
+DA RIASCOLTARE  19.01 parole 1.00 fonemi 0.99 | Con il cielo sereno e senza vento, il terreno perde calore verso lo spazio e si raffredda in fretta.
+      fonemi: senza: ʦ→S
+OK   28.82 parole 1.00 fonemi 0.98 | Raffredda anche l'aria che lo tocca.
+DA RIASCOLTARE  31.23 parole 1.00 fonemi 0.84 | L'aria fredda pesa di più:
+      fonemi: fredda: E→I; più: IU→∅
+DA RIASCOLTARE  32.98 parole 1.00 fonemi 0.94 | scivola giù dai pendii e si raccoglie nelle conche, nelle valli e intorno ai laghi.
+      fonemi: scivola: ∅→dIpIO
+OK   42.18 parole 1.00 fonemi 0.97 | L'aria contiene vapore acqueo, invisibile.
+DA RIASCOLTARE  45.30 parole 0.88 fonemi 0.93 | Più si raffredda, meno vapore riesce a tenere.
+      sentito: Più si raffredda, meno vapore riesce a tenerlo.
+      differenze: [(['tenere'], ['tenerlo'])]
+      fonemi: raffredda: E→I; riesce: ∅→ʧ; tenere: RE→∅
+DA RIASCOLTARE  48.71 parole 1.00 fonemi 0.92 | Quando arriva al punto di rugiada, il vapore si condensa in goccioline.
+      fonemi: Quando: ∅→ENERE; rugiada: U→O; il: I→E
+DA RIASCOLTARE  58.00 parole 0.72 fonemi 1.00 | Ogni gocciolina misura circa 0,01 millimetri, molto meno di un capello.
+      sentito: Ogni gocciolina misura circa un centesimo di millimetro, molto meno di un capello
+      differenze: [(['zero', 'uno', 'millimetri'], ['un', 'centesimo', 'di', 'millimetro'])]
+DA RIASCOLTARE  62.82 parole 0.89 fonemi 0.93 | Ma in un metro cubo ce ne sono milioni:
+      sentito: ma in un metro cubo ce ne sono migliori.
+      differenze: [(['milioni'], ['migliori'])]
+      fonemi: ce: ʧ→ʃ; milioni: NI→∅
+DA RIASCOLTARE  65.49 parole 1.00 fonemi 0.91 | è una nuvola appoggiata a terra.
+      fonemi: è: ∅→IONI
+DA RIASCOLTARE  71.82 parole 0.92 fonemi 0.93 | I meteorologi la chiamano nebbia quando non si vede oltre 1 chilometro.
+      sentito: I meteorologi la chiamano nebbia quando non si vede oltre un chilometro.
+      differenze: [(['uno'], ['un'])]
+      fonemi: chiamano: k→t; oltre: l→∅; un: UNk→ʧ
+DA RIASCOLTARE  76.38 parole 1.00 fonemi 0.99 | In un banco fitto la visibilità scende sotto i 50 metri in pochi secondi.
+      fonemi: visibilità: ∅→t
+DA RIASCOLTARE  85.43 parole 1.00 fonemi 0.89 | Perché non si vede?
+      fonemi: vede: v→b
+DA RIASCOLTARE  87.29 parole 1.00 fonemi 0.98 | La luce colpisce le goccioline e rimbalza in tutte le direzioni.
+      fonemi: rimbalza: a→E
+DA RIASCOLTARE  91.95 parole 1.00 fonemi 0.97 | Una parte torna indietro, verso chi guarda.
+      fonemi: guarda: G→b
+DA RIASCOLTARE  98.29 parole 1.00 fonemi 0.94 | Ecco perché gli abbaglianti peggiorano le cose:
+      fonemi: abbaglianti: ʎ→lI
+OK  101.59 parole 1.00 fonemi 0.99 | mandano luce in alto e lontano, proprio dentro la nebbia, che la rimanda agli occhi come un muro luminoso.
+DA RIASCOLTARE 114.14 parole 0.83 fonemi 0.92 | Gli anabbaglianti illuminano più in basso.
+      sentito: Gli anabaglianti illuminano più in basso
+      differenze: [(['anabbaglianti'], ['anabaglianti'])]
+      fonemi: anabbaglianti: ʎ→lI; anabbaglianti: ∅→E
+DA RIASCOLTARE 117.06 parole 0.92 fonemi 0.98 | I fendinebbia anteriori sono montati ancora più giù e con un fascio largo:
+      sentito: I fendinebbi anteriori sono montati ancora più giù e con un fascio largo
+      differenze: [(['fendinebbia'], ['fendinebbi'])]
+      fonemi: fendinebbia: d→l
+DA RIASCOLTARE 122.14 parole 1.00 fonemi 0.92 | aiutano a vedere le strisce, meno gli ostacoli.
+      fonemi: aiutano: ∅→O; le: E→I; gli: IO→U
+DA RIASCOLTARE 128.97 parole 1.00 fonemi 0.95 | Dietro c'è la luce posteriore antinebbia, rossa e molto forte.
+      fonemi: e: E→I; forte: tE→∅
+DA RIASCOLTARE 133.19 parole 1.00 fonemi 0.92 | Il Codice della Strada la vuole accesa quando la visibilità scende sotto i 50 metri.
+      fonemi: Il: ∅→RtE; vuole: v→b; vuole: ∅→I; scende: E→IO; sotto: O→U
+DA RIASCOLTARE 139.36 parole 1.00 fonemi 0.95 | Con la nebbia più leggera abbaglia chi ti segue, e accenderla è vietato.
+      fonemi: abbaglia: ∅→l; chi: ∅→p; vietato: v→b
+OK  148.33 parole 1.00 fonemi 1.00 | Poi la velocità.
+OK  150.11 parole 1.00 fonemi 1.00 | La regola è una sola:
+DA RIASCOLTARE 151.97 parole 1.00 fonemi 0.97 | devi poterti fermare entro lo spazio che vedi.
+      fonemi: fermare: E→∅; che: ∅→b
+DA RIASCOLTARE 155.45 parole 1.00 fonemi 0.98 | Se vedi 50 metri, devi fermarti in meno di 50 metri.
+      fonemi: devi: v→b
+OK  163.24 parole 1.00 fonemi 0.95 | E la nebbia bagna l'asfalto:
+DA RIASCOLTARE 164.82 parole 1.00 fonemi 0.96 | le gomme fanno meno presa e lo spazio di frenata si allunga.
+      fonemi: le: ∅→tO; e: E→I
+DA RIASCOLTARE 171.76 parole 1.00 fonemi 0.97 | Aumenta la distanza da chi ti precede.
+      fonemi: ti: t→l
+OK  174.82 parole 1.00 fonemi 0.97 | Non seguire le sue luci:
+DA RIASCOLTARE 176.92 parole 1.00 fonemi 0.91 | chi sta davanti non vede meglio di te.
+      fonemi: vede: v→b; meglio: ʎ→lʤ
+DA RIASCOLTARE 183.13 parole 1.00 fonemi 0.98 | Per orientarti, segui la striscia bianca di destra e i paletti bianchi del bordo.
+      fonemi: segui: GU→b
+DA RIASCOLTARE 188.80 parole 1.00 fonemi 0.97 | Fuori città, in rettilineo, stanno al massimo a 50 metri l'uno dall'altro:
+      fonemi: stanno: ∅→d
+DA RIASCOLTARE 194.47 parole 1.00 fonemi 0.95 | se non vedi il successivo, vedi meno di 50 metri.
+      fonemi: se: ∅→RO; vedi: v→b
+DA RIASCOLTARE 202.38 parole 1.00 fonemi 0.97 | In autostrada, nelle zone di nebbia, la striscia di destra può avere piccoli rilievi.
+      fonemi: zone: ʣ→ʦ; rilievi: I→∅
+DA RIASCOLTARE 207.99 parole 0.96 fonemi 0.84 | Se le ruote ci passano sopra, l'auto vibra e fa rumore:
+      sentito: se le ruote ci passano sopra l 'auto vibra e fa
+      differenze: [(['rumore'], [])]
+      fonemi: auto: U→∅; vibra: v→b; fa: aRUNORE→∅
+DA RIASCOLTARE 211.63 parole 0.94 fonemi 0.88 | ti avverte che stai uscendo di corsia, anche in un momento di distrazione o di sonno.
+      sentito: fa rumore. Ti avverte che stai uscendo di corsia, anche in un momento di distrazione o di sonno.
+      differenze: [([], ['fa', 'rumore'])]
+      fonemi: ti: tI→Ef; avverte: ∅→RUNOREdab; anche: ∅→N; o: ∅→v; sonno: ∅→l
+DA RIASCOLTARE 221.64 parole 0.90 fonemi 0.94 | Nei tratti più colpiti dalla nebbia, quando la visibilità scende sotto i 100 metri, il limite diventa 50 km/h.
+      sentito: Nei tratti più colpiti dalla nebbia, quando la visibilità scende sotto i 100 metri, il limite diventa 50 all 'ora.
+      differenze: [(['km', 'h'], ['all', 'ora'])]
+      fonemi: visibilità: ∅→t; chilometri: kI→∅; chilometri: ONEtRI→∅; orari: RI→∅
+DA RIASCOLTARE 230.06 parole 1.00 fonemi 0.97 | Lo indicano i cartelli e i pannelli luminosi.
+      fonemi: e: E→a
+DA RIASCOLTARE 236.85 parole 0.89 fonemi 0.95 | Niente sorpassi sulle strade a doppio senso senza spartitraffico:
+      sentito: Niente sorpassi sulle strade a doppio senso senza spartitrarvi.
+      differenze: [(['spartitraffico'], ['spartitrarvi'])]
+      fonemi: senza: ʦ→S; spartitraffico: IkO→∅
+DA RIASCOLTARE 240.47 parole 1.00 fonemi 0.93 | chi arriva di fronte compare all'ultimo momento.
+      fonemi: chi: ∅→RafIkO
+OK  247.37 parole 1.00 fonemi 1.00 | Se devi fermarti, esci dalla carreggiata rallentando piano e accendi le quattro frecce.
+DA RIASCOLTARE 253.33 parole 0.97 fonemi 0.95 | In autostrada fermati solo se è necessario, nella corsia di emergenza o in una piazzola.
+      sentito: In autostrada fermati solo se necessario, nella corsia di emergenza o in una piazzola.
+      differenze: [(['e'], [])]
+      fonemi: fermati: E→I; di: d→ð; o: O→U; piazzola: ∅→t
+DA RIASCOLTARE 259.59 parole 1.00 fonemi 0.94 | Prima di scendere, indossa il giubbotto ad alta visibilità:
+      fonemi: indossa: aI→E; visibilità: I→∅
+OK  263.21 parole 1.00 fonemi 1.00 | fuori città, con la nebbia, è obbligatorio.
+DA RIASCOLTARE 270.14 parole 0.97 fonemi 0.99 | A metà mattina il sole scalda il terreno, l'aria si riscalda e le goccioline tornano vapore.
+      sentito: A metà mattina il sole scalda il terreno, l 'aria si riscalda e le goccioline tornano a vapore
+      differenze: [([], ['a'])]
+OK  276.25 parole 1.00 fonemi 1.00 | La nebbia si alza da sola.
+DA RIASCOLTARE 281.92 parole 0.86 fonemi 0.81 | Per questo la prima domanda resta:
+      sentito: Per questo la prima domanda resta, devo partire?
+      differenze: [([], ['devo', 'partire'])]
+      fonemi: questo: E→I; resta: ∅→dEvOpaRtIRE
+DA RIASCOLTARE 284.65 parole 0.50 fonemi 0.69 | devo partire adesso?
+      sentito: Adesso
+      differenze: [(['devo', 'partire'], [])]
+      fonemi: devo: EvOpaRt→∅; adesso: ∅→p
+DA RIASCOLTARE 286.30 parole 0.87 fonemi 0.91 | Prima informati sul traffico, anche con il numero Viaggiare informati:
+      sentito: Prima informati sul traffico, anche con il numero viaggiare informati. 1 5 1
+      differenze: [([], ['uno', 'cinque', 'uno'])]
+      fonemi: informati: ∅→UNOʧINkUEUN
+DA RIASCOLTARE 291.84 parole 0.82 fonemi 0.85 | 1518. Se puoi, aspetta o prendi il treno.
+      sentito: 1, 8, se puoi aspetta o prendi il treno
+      differenze: [(['millecinquecentodicotto'], ['uno', 'otto'])]
+      fonemi: uno: UNOʧINkUE→∅; puoi: U→∅
+OK  296.53 parole 1.00 fonemi 0.96 | In emergenza chiama il 112.
