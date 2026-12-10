@@ -1,0 +1,1004 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maremoto: come nasce e che cosa fare al mare</title>
+<!-- maremoto.src.html — video 3D divulgativo sul maremoto (Protezione Civile Genzano di Roma).
+     Scritto per Alessandro Cuollo il 10/12/2026 sul modello della skill video-3d, senza codice di terzi.
+     Si costruisce con costruisci.py di video-3d (three.js 0.181.2 MIT, motore 3D, impaginazione comune, font)
+     con i dati rilievo (rilievo.py + unisci-fondale.py: Stromboli con il fondale), tempi e sottotitoli.
+     render(t) deterministico. Il rilievo vero sta all'origine (unità: km); gli ambienti schematici stanno
+     lontano lungo x (unità: metri): 2000 la spiaggia, 3000 lo spaccato della faglia, 4000 il profilo dal mare
+     aperto alla costa, 5000 il confronto con l'onda del vento, 6000 il grafico delle onde, 7000 barca e porto.
+     Fra un ambiente e l'altro si passa attraverso un velo chiaro. -->
+<!--FONT-->
+<style>
+  html, body { margin: 0; background: #05080f; overflow: hidden; }
+  #stage { position: absolute; left: 0; top: 0; overflow: hidden; background: #0a1220; }
+  #stage canvas { position: absolute; left: 0; top: 0; display: block; }
+  #cielo { z-index: 0; }
+  #livello-scena { z-index: 2; }
+  #velo { position: absolute; left: 0; top: 0; z-index: 3; background: #eaf2f8; opacity: 0; pointer-events: none; }
+  #fonte { position: absolute; z-index: 30; font-family: 'Titillium Web', sans-serif; font-weight: 400; font-size: 17px;
+           line-height: 1.3; color: rgba(238, 242, 247, .9); white-space: pre; padding: 5px 12px; border-radius: 10px;
+           background: rgba(10, 18, 32, .66); text-shadow: 0 1px 3px rgba(0, 0, 0, .8); }
+  .et2d { position: absolute; z-index: 24; transform: translate(-50%, -50%); opacity: 0; white-space: nowrap; pointer-events: none;
+          font-family: 'Titillium Web', sans-serif; font-weight: 700; font-size: 36px; line-height: 1.1; color: #f8fafc;
+          background: rgba(10, 18, 32, .84); padding: 5px 16px 7px; border-radius: 12px; }
+  .et2d.grande { font-size: 50px; padding: 4px 18px 6px; }
+</style>
+</head>
+<body>
+<div id="stage">
+  <canvas id="cielo"></canvas>
+  <canvas id="livello-scena"></canvas>
+  <div id="velo"></div>
+  <div id="fonte" data-componente="fonte-3d"></div>
+</div>
+<script type="application/json" id="dato-rilievo">/*DATO:rilievo*/</script>
+<script type="application/json" id="dato-tempi">/*DATO:tempi*/</script>
+<script type="application/json" id="dato-sottotitoli">/*DATO:sottotitoli*/</script>
+<!--LIBRERIE-->
+<!--THREE-->
+<!--MOTORE3D-->
+<script>
+/* ============================================================ CONFIG ============ */
+const CONFIG = {
+  titolo: 'Maremoto: come nasce e che cosa fare al mare',
+  ente: 'pc-genzano',
+  formato: 'verticale',
+  capitoli: ['IL MAREMOTO', 'COME NASCE', 'LE ONDE', 'I SEGNALI', 'COSA FARE'],
+  capitoloDi: [0, 0, 1, 1, 1, 1, 2, 2, 2, 2, 2, 3, 4, 4, 4, 4],
+  hud: ['IL SEGNALE', 'SU OGNI COSTA', "LA MASSA D'ACQUA", 'LA FAGLIA', 'STROMBOLI 2002', 'STROMBOLI 2002',
+        'IN MARE APERTO', 'VICINO ALLA COSTA', 'LA FORZA', 'PIÙ ONDE', 'POCO TEMPO', 'I SEGNALI NATURALI',
+        'IN ALTO, A PIEDI', 'NIENTE AUTO', 'IN BARCA', 'IL CESSATO ALLARME'],
+  nota: 'SCHEMA · NON IN SCALA',
+  fonteFinale: 'Fonti: Dipartimento della Protezione Civile, Io non rischio · Maremoto\n' +
+               'INGV, Centro Allerta Tsunami\n' +
+               'Stromboli 2002: DPC; Tinti e altri (2005, 2006); Maramai e altri (2005)\n' +
+               'Rilievo: Mapzen Terrain Tiles (AWS Open Data) da EU-DEM\n' +
+               '(Copernicus), ETOPO1 (NOAA), SRTM e GMTED (USGS)\n' +
+               'Luoghi: © OpenStreetMap (ODbL)\n' +
+               'protezionecivilegenzano.it',
+  fonteRilievo: 'Rilievo: Mapzen Terrain Tiles (AWS Open Data) da EU-DEM (Copernicus),\nETOPO1 (NOAA), SRTM e GMTED (USGS) · Luoghi: © OpenStreetMap',
+  chiave: ['mare', 'ritira', 'fondale', 'avvertimento', 'costa', 'maremoto', 'onde', 'massa', 'basso', 'terremoto',
+           'faglia', 'frana', 'vulcano', 'Stromboli', 'Sciara', 'Fuoco', 'tre', 'minuti', 'Ficogrande', 'undici', '11',
+           'bassa', 'corre', 'settecento', 'ottocento', '700-800', 'rallenta', 'cresce', 'metri', 'entroterra', 'trascina',
+           'trenta', 'quaranta', '30-40', 'adulto', 'prima', 'grande', 'pochi', 'allerta', 'segnali', 'rumore',
+           'treno', 'subito', 'piedi', 'alto', 'collina', 'edificio', 'auto', 'trappola', 'guardare', 'largo', 'porto',
+           'barca', 'cessato', 'allarme', 'INGV', 'salire'],
+  modo: 'parole',
+  rilievo: { esagerazione: 1.5, campi: false,
+    rampa: [[-1900, '#0e2a44'], [-900, '#18466a'], [-200, '#2a6a8c'], [-10, '#4f8ea6'], [0, '#7a6e5e'], [60, '#6b6350'],
+            [250, '#5d5f4a'], [500, '#5a5246'], [700, '#4a4340'], [930, '#3a3433']] }
+};
+function dato(nome) {
+  const e = document.getElementById('dato-' + nome), s = e ? e.textContent.trim() : '';
+  return !s || s.startsWith('/*DATO:') ? null : JSON.parse(s);
+}
+const RILIEVO = dato('rilievo');
+const TEMPI = dato('tempi') || { scene: [13, 9, 10, 13, 13, 12, 13, 11, 15, 11, 12, 14, 14, 9, 11, 22].reduce((a, d) => { const s = a.length ? a[a.length - 1].inizio + a[a.length - 1].durata : 0; a.push({ inizio: s, durata: d }); return a; }, []), totale: 212 };
+const SOTT = dato('sottotitoli') || [];
+// le frasi lunghe si mostrano a pezzi (frasi intere, al massimo ~130 caratteri), così il sottotitolo resta su tre righe
+const FRASI = [];
+SOTT.forEach(f => {
+  const chiave = (f.chiave || []).concat(CONFIG.chiave), P = f.parole || [];
+  const parti = String(f.testo).trim().split(/\s+/);
+  if (f.testo.length <= 130 || P.length !== parti.length) { FRASI.push(Object.assign({}, f, { chiave })); return; }
+  let da = 0, n = 0;
+  const chiudi = (a) => {
+    FRASI.push({ inizio: da === 0 ? f.inizio : P[da].t0, fine: a === parti.length ? f.fine : P[a].t0 - .02,
+      testo: parti.slice(da, a).join(' '), parole: P.slice(da, a), chiave });
+    da = a;
+  };
+  for (let i = 0; i < parti.length; i++) {
+    n += parti[i].length + 1;
+    const fineFrase = /[.:;?!,]$/.test(parti[i]) && i < parti.length - 1;
+    const resto = parti.slice(i + 1).join(' ').length;
+    if (fineFrase && n > 45 && resto > 30) { chiudi(i + 1); n = 0; }
+  }
+  if (da < parti.length) chiudi(parti.length);
+});
+/* ============================================================ fine CONFIG ======= */
+
+(function () {
+  'use strict';
+  const M3 = window.Motore3D, IMP = window.IMP, THREE = window.THREE;
+  const P = new URLSearchParams(location.search);
+  const formato = P.get('formato') || CONFIG.formato, ente = CONFIG.ente;
+  const L = IMP.layout(formato), W = L.W, H = L.H, ORIZ = formato === 'orizzontale';
+  const SC = TEMPI.scene, TOTAL = TEMPI.totale || SC[SC.length - 1].inizio + SC[SC.length - 1].durata;
+  const S = i => SC[i].inizio, D = i => SC[i].durata, E = i => SC[i].inizio + SC[i].durata;
+  window.TOTAL = TOTAL; window.STAGE_W = W; window.STAGE_H = H;
+  document.title = CONFIG.titolo;
+  const { clamp, prog, mix, ease, hash } = M3;
+  const fin = M3.finestra;
+  const v3 = (x, y, z) => new THREE.Vector3(x, y, z);
+  const liscia = x => { x = clamp(x); return x * x * (3 - 2 * x); };
+  const GR = Math.PI / 180;
+
+  /* istante di una parola detta nella scena k (dai sottotitoli), con riserva in proporzione */
+  const norma = w => String(w).toLowerCase().normalize('NFC').replace(/[^\p{L}\p{N}]+/gu, '');
+  function parola(k, w, n = 0, riserva = 0.5) {
+    const f = SOTT[k];
+    if (f && f.parole) {
+      let c = 0;
+      for (const p of f.parole) if (norma(p.w) === norma(w) || norma(p.w).startsWith(norma(w)) && norma(w).length > 3) { if (c === n) return p.t0; c++; }
+    }
+    return S(k) + D(k) * riserva;
+  }
+  const fineVoce = k => { const f = SOTT[k]; return f && f.parole && f.parole.length ? f.parole[f.parole.length - 1].t1 : E(k) - 1.5; };
+
+  const stage = document.getElementById('stage');
+  const nCap = CONFIG.capitoli.length;
+  const stato = IMP.monta(stage, { ente, formato, hud: CONFIG.hud[0], passiHUD: nCap, nota: CONFIG.nota });
+  IMP.anteprima(stage);
+  const velo = document.getElementById('velo');
+  velo.style.width = W + 'px'; velo.style.height = H + 'px';
+
+  /* ---------------------------------------------------------------- cielo (gradiente) disegnato in 2D */
+  const cielo = document.getElementById('cielo');
+  cielo.width = 4; cielo.height = 256; cielo.style.width = W + 'px'; cielo.style.height = H + 'px';
+  const gCielo = cielo.getContext('2d');
+  let cieloChiave = '';
+  function dipingiCielo(alto, medio, basso) {
+    const k = alto + medio + basso;
+    if (k === cieloChiave) return;
+    cieloChiave = k;
+    const g = gCielo.createLinearGradient(0, 0, 0, 256);
+    g.addColorStop(0, alto); g.addColorStop(.55, medio); g.addColorStop(1, basso);
+    gCielo.fillStyle = g; gCielo.fillRect(0, 0, 4, 256);
+  }
+
+  const vicino = M3.creaRenderer(document.getElementById('livello-scena'), W, H, { scala: 0.8 });
+  const scena = new THREE.Scene();
+  const camera = M3.creaCamera(W, H, { fov: 30, zona: L.zona });
+
+  /* ---------------------------------------------------------------- luci */
+  const emi = new THREE.HemisphereLight(0xdfe9ff, 0x1a2236, 1.0); scena.add(emi);
+  const sole = new THREE.DirectionalLight(0xffffff, 1.4); sole.position.set(3, 7, 5); scena.add(sole);
+  const contro = new THREE.DirectionalLight(0x7fb4ff, 0.5); contro.position.set(-4, 3, -4); scena.add(contro);
+  function luci(cEmi, iEmi, cTerra, cSole, iSole, dirSole) {
+    emi.color.set(cEmi); emi.groundColor.set(cTerra); emi.intensity = iEmi * 1.55;
+    sole.color.set(cSole); sole.intensity = iSole * 1.7; sole.position.set(dirSole[0], dirSole[1], dirSole[2]);
+  }
+
+  /* ---------------------------------------------------------------- materiali e aiuti */
+  const tinta = (c, o = {}) => new THREE.MeshStandardMaterial(Object.assign({ color: c, metalness: 0.02, roughness: 0.7 }, o));
+  const base = (c, o = {}) => new THREE.MeshBasicMaterial(Object.assign({ color: c }, o));
+  const cubo = (w, h, d, m) => new THREE.Mesh(new THREE.BoxGeometry(w, h, d), m);
+  const cil = (r, h, m, seg = 14) => new THREE.Mesh(new THREE.CylinderGeometry(r, r, h, seg), m);
+  const fantoccio = new THREE.Object3D();
+  function istanze(geo, mat, n, padre = scena) {
+    const m = new THREE.InstancedMesh(geo, mat, n); m.frustumCulled = false; padre.add(m);
+    return {
+      m, n,
+      metti(i, x, y, z, s = 1, rx = 0, ry = 0, rz = 0, sy = null) {
+        fantoccio.position.set(x, y, z); fantoccio.rotation.set(rx, ry, rz);
+        fantoccio.scale.set(Math.max(s, 1e-4), Math.max(sy == null ? s : sy, 1e-4), Math.max(s, 1e-4));
+        fantoccio.updateMatrix(); m.setMatrixAt(i, fantoccio.matrix);
+      },
+      nascondi(i) { fantoccio.position.set(0, -5000, 0); fantoccio.scale.setScalar(1e-4); fantoccio.updateMatrix(); m.setMatrixAt(i, fantoccio.matrix); },
+      fine() { m.instanceMatrix.needsUpdate = true; }
+    };
+  }
+  // freccia 3D (asta + punta) lungo +x, nel gruppo restituito
+  function freccia(colore, lung = 1, r = .08) {
+    const g = new THREE.Group(), m = base(colore, { transparent: true, opacity: 0, depthWrite: false });
+    const st = new THREE.Mesh(new THREE.CylinderGeometry(r, r, 1, 12), m); st.rotation.z = -Math.PI / 2; g.add(st);
+    const pu = new THREE.Mesh(new THREE.ConeGeometry(r * 2.8, r * 6, 16), m); pu.rotation.z = -Math.PI / 2; g.add(pu);
+    g.userData = { m, st, pu, r };
+    g.lunghezza = l => { l = Math.max(l, .001); st.scale.y = l; st.position.x = l / 2; pu.position.x = l + r * 3; };
+    g.lunghezza(lung);
+    return g;
+  }
+  // superficie d'acqua a griglia: x da x0 a x1, z da -z1 a z1, quota scritta da una funzione a ogni fotogramma
+  function superficie(x0, x1, zMezza, nx, nz, colore, padre, opacita = .86) {
+    const geo = new THREE.PlaneGeometry(x1 - x0, 2 * zMezza, nx, nz); geo.rotateX(-Math.PI / 2); geo.translate((x0 + x1) / 2, 0, 0);
+    const mat = new THREE.MeshStandardMaterial({ color: colore, roughness: .25, metalness: .05, transparent: true, opacity: opacita, vertexColors: true });
+    const col = new Float32Array(geo.attributes.position.count * 3).fill(1);
+    geo.setAttribute('color', new THREE.BufferAttribute(col, 3));
+    const m = new THREE.Mesh(geo, mat); m.frustumCulled = false; padre.add(m);
+    const pos = geo.attributes.position, X = [], Z = [];
+    for (let i = 0; i < pos.count; i++) { X.push(pos.getX(i)); Z.push(pos.getZ(i)); }
+    return {
+      m, mat,
+      // f(x, z) → [quota, schiuma 0-1]
+      aggiorna(f) {
+        for (let i = 0; i < pos.count; i++) {
+          const r = f(X[i], Z[i]); pos.setY(i, r[0]);
+          const s = r[1] || 0; col[i * 3] = 1 + s * 1.4; col[i * 3 + 1] = 1 + s * 1.1; col[i * 3 + 2] = 1 + s * .7;
+        }
+        pos.needsUpdate = true; geo.attributes.color.needsUpdate = true; geo.computeVertexNormals();
+      }
+    };
+  }
+  // terreno a griglia con la quota data da una funzione e il colore da un'altra (fatto una volta)
+  function terreno(x0, x1, z0, z1, nx, nz, h, c, padre) {
+    const geo = new THREE.PlaneGeometry(x1 - x0, z1 - z0, nx, nz); geo.rotateX(-Math.PI / 2); geo.translate((x0 + x1) / 2, 0, (z0 + z1) / 2);
+    const pos = geo.attributes.position, col = new Float32Array(pos.count * 3), cc = new THREE.Color();
+    for (let i = 0; i < pos.count; i++) { const x = pos.getX(i), z = pos.getZ(i); pos.setY(i, h(x, z)); cc.set(c(x, z, h(x, z))); col.set([cc.r, cc.g, cc.b], i * 3); }
+    geo.setAttribute('color', new THREE.BufferAttribute(col, 3)); geo.computeVertexNormals();
+    const m = new THREE.Mesh(geo, new THREE.MeshStandardMaterial({ vertexColors: true, roughness: .95, metalness: 0 })); padre.add(m); return m;
+  }
+
+  /* ================================================================ PERSONA (metri, guarda verso +x, piedi a terra)
+     Figura schematica d'estate: maglietta, pantaloncini, mani con quattro dita e il pollice (cinque dita). */
+  const matPelle = tinta(0xd9a27e, { roughness: .6 });
+  function mano(lato) {
+    const g = new THREE.Group();
+    const palmo = cubo(.075, .085, .045, matPelle); palmo.position.y = -.045; g.add(palmo);
+    for (let d = 0; d < 4; d++) {                           // quattro dita leggermente piegate
+      const f = new THREE.Mesh(new THREE.CapsuleGeometry(.011, .035, 3, 6), matPelle);
+      f.position.set(.02, -.105, -.027 + d * .018); f.rotation.z = .25; g.add(f);
+    }
+    const pol = new THREE.Mesh(new THREE.CapsuleGeometry(.012, .03, 3, 6), matPelle);  // pollice
+    pol.position.set(.045, -.04, lato * .03); pol.rotation.z = -.8; g.add(pol);
+    g.userData.dita = 5;
+    return g;
+  }
+  function persona(maglia, calzoni, capelli) {
+    const g = new THREE.Group(), mg = tinta(maglia, { roughness: .7 }), mk = tinta(calzoni, { roughness: .8 }), mh = tinta(capelli, { roughness: .9 });
+    const corpo = new THREE.Group(); g.add(corpo);
+    const anca = [], ginocchio = [], spalla = [], gomito = [], mani = [];
+    [-1, 1].forEach(s => {
+      const a = new THREE.Group(); a.position.set(0, .93, s * .1); corpo.add(a);
+      const co = cil(.075, .3, mk, 10); co.position.y = -.15; a.add(co);
+      const cos = cil(.06, .16, matPelle, 10); cos.position.y = -.37; a.add(cos);
+      const gi = new THREE.Group(); gi.position.y = -.45; a.add(gi);
+      const st = cil(.055, .43, matPelle, 10); st.position.y = -.215; gi.add(st);
+      const sc = cubo(.25, .07, .1, tinta(0x1e3a8a, { roughness: .8 })); sc.position.set(.05, -.45, 0); gi.add(sc);
+      anca.push(a); ginocchio.push(gi);
+    });
+    const busto = new THREE.Group(); busto.position.y = .93; corpo.add(busto);
+    const tronco = new THREE.Mesh(new THREE.CapsuleGeometry(.16, .36, 4, 12), mg); tronco.position.y = .33; busto.add(tronco);
+    const collo = cil(.05, .1, matPelle, 10); collo.position.y = .66; busto.add(collo);
+    const testa = new THREE.Group(); testa.position.y = .8; busto.add(testa);
+    const viso = new THREE.Mesh(new THREE.SphereGeometry(.115, 18, 14), matPelle); testa.add(viso);
+    const chioma = new THREE.Mesh(new THREE.SphereGeometry(.122, 18, 10, 0, Math.PI * 2, 0, Math.PI * .5), mh); chioma.position.set(-.01, .015, 0); testa.add(chioma);
+    [-1, 1].forEach(s => {
+      const sp = new THREE.Group(); sp.position.set(0, .56, s * .21); busto.add(sp);
+      const br = cil(.06, .14, mg, 10); br.position.y = -.07; sp.add(br);
+      const brp = cil(.048, .16, matPelle, 10); brp.position.y = -.21; sp.add(brp);
+      const go = new THREE.Group(); go.position.y = -.3; sp.add(go);
+      const av = cil(.044, .26, matPelle, 10); av.position.y = -.13; go.add(av);
+      const ma = mano(s); ma.position.y = -.26; go.add(ma);
+      spalla.push(sp); gomito.push(go); mani.push(ma);
+    });
+    g.userData = { corpo, anca, ginocchio, spalla, gomito, busto, testa, mani };
+    return g;
+  }
+  // pose: cammina (fase in radianti), ferma, indica (braccio verso +x), sbilanciata
+  function posa(p, tipo, f = 0, u = 1) {
+    const d = p.userData;
+    d.corpo.rotation.set(0, 0, 0); d.corpo.position.set(0, 0, 0); d.busto.rotation.set(0, 0, 0);
+    [0, 1].forEach(i => {
+      d.anca[i].rotation.set(0, 0, 0); d.ginocchio[i].rotation.set(0, 0, 0);
+      d.spalla[i].rotation.set(0, 0, 0); d.gomito[i].rotation.set(0, 0, 0);
+    });
+    if (tipo === 'cammina') {
+      [0, 1].forEach(i => {
+        const s = i ? 1 : -1, a = Math.sin(f) * s * .45 * u;
+        d.anca[i].rotation.z = a; d.ginocchio[i].rotation.z = -Math.max(0, Math.sin(f + (i ? 0 : Math.PI) - .6)) * .7 * u;
+        d.spalla[i].rotation.z = -a * .8; d.gomito[i].rotation.z = .3;
+      });
+      d.busto.rotation.z = -.08 * u;
+    } else if (tipo === 'ferma') {
+      [0, 1].forEach(i => { d.spalla[i].rotation.z = .05; d.gomito[i].rotation.z = .15; d.spalla[i].rotation.x = (i ? 1 : -1) * .08; });
+    } else if (tipo === 'indica') {
+      d.spalla[1].rotation.z = mix(.05, 1.5, u); d.gomito[1].rotation.z = .1; d.spalla[0].rotation.z = .05;
+    } else if (tipo === 'sbilanciata') {
+      [0, 1].forEach(i => { d.spalla[i].rotation.z = mix(.05, 1.3, u) + (i ? .3 : -.2) * u; d.spalla[i].rotation.x = (i ? 1 : -1) * .5 * u; d.gomito[i].rotation.z = .5 * u; });
+      d.anca[0].rotation.z = .35 * u; d.ginocchio[0].rotation.z = -.4 * u;
+      d.corpo.rotation.z = -.32 * u;
+    }
+  }
+  // controllo automatico delle mani: ogni mano ha cinque dita (quattro e il pollice)
+  const PERSONE = [];
+  const nuovaPersona = (...a) => { const p = persona(...a); PERSONE.push(p); return p; };
+
+  /* ================================================================ RILIEVO VERO (origine, km): Stromboli col fondale */
+  const datiRilievo = RILIEVO || M3.rilievoDiProva();
+  const ril = M3.rilievo(datiRilievo, Object.assign({}, CONFIG.rilievo));
+  scena.add(ril.gruppo);
+  const bb = datiRilievo.riquadro;
+  // luoghi da OpenStreetMap (Nominatim, 10/12/2026)
+  const LUO = { cima: [38.79302, 15.21085], sciara: [38.79983, 15.20686], ficogrande: [38.80621, 15.23810],
+                scari: [38.80112, 15.24172], ginostra: [38.78658, 15.19109] };
+  // la frana scende lungo la Sciara del Fuoco dalla parte alta fino al mare (verso nord-ovest)
+  const FRANA = [[38.7965, 15.2085], [38.7998, 15.2069], [38.8028, 15.2035], [38.8055, 15.1995], [38.8085, 15.1955]];
+  const ENTRATA = [38.8062, 15.1985];                                // dove la frana entra in mare: centro delle onde
+  const pEntr = ril.posizione(ENTRATA[0], ENTRATA[1], 0);
+  // acqua del mare sopra il rilievo (km): anelli di onde che partono dalla frana
+  const XR0 = ril.posizione(bb.lat_max, bb.lon_min, 0), XR1 = ril.posizione(bb.lat_min, bb.lon_max, 0);
+  const mareR = (() => {
+    const lx = XR1.x - XR0.x, lz = XR1.z - XR0.z;
+    const geo = new THREE.PlaneGeometry(lx * 3, lz * 3, 260, 260); geo.rotateX(-Math.PI / 2); geo.translate((XR0.x + XR1.x) / 2, 0, (XR0.z + XR1.z) / 2);
+    const mat = new THREE.ShaderMaterial({
+      transparent: true, depthWrite: false,
+      uniforms: { centro: { value: new THREE.Vector2(pEntr.x, pEntr.z) }, R: { value: -10 }, amp: { value: 0 }, luce: { value: new THREE.Vector3(-.4, .8, .45).normalize() } },
+      vertexShader: `uniform vec2 centro; uniform float R, amp; varying float vS; varying vec3 vN; varying float vD;
+        float h(vec2 p) { float r = distance(p, centro); float s = 0.0;
+          for (int i = 0; i < 4; i++) { float ri = R - float(i) * 0.75; float d = (r - ri) / 0.16;
+            s += exp(-d * d) * (1.0 - 0.18 * float(i)) * step(0.0, ri) / (1.0 + 0.35 * max(ri, 0.0)); }
+          return s; }
+        void main() { vec3 p = position; float s = h(p.xz); p.y = 0.002 + amp * 0.06 * s; vS = s; vD = distance(p.xz, centro);
+          float e = 0.02; vN = normalize(vec3(-(h(p.xz + vec2(e, 0.0)) - h(p.xz - vec2(e, 0.0))) * amp * 1.5, 1.0, -(h(p.xz + vec2(0.0, e)) - h(p.xz - vec2(0.0, e))) * amp * 1.5));
+          gl_Position = projectionMatrix * modelViewMatrix * vec4(p, 1.0); }`,
+      fragmentShader: `uniform vec3 luce; uniform float amp; varying float vS; varying vec3 vN; varying float vD;
+        void main() { float l = clamp(dot(normalize(vN), luce), 0.0, 1.0);
+          vec3 c = mix(vec3(0.07, 0.25, 0.40), vec3(0.20, 0.48, 0.66), 0.35 + 0.65 * l);
+          c = mix(c, vec3(0.93, 0.97, 1.0), clamp(vS * amp * 0.9, 0.0, 0.85));
+          gl_FragColor = vec4(c, 0.80); }`
+    });
+    const m = new THREE.Mesh(geo, mat); m.frustumCulled = false; m.renderOrder = 3; scena.add(m);
+    return { m, mat };
+  })();
+  // la frana: rocce e polvere che scendono lungo la Sciara
+  const NFR = 140;
+  const rocce = istanze(new THREE.DodecahedronGeometry(.028, 0), tinta(0x3b3330, { roughness: 1 }), NFR);
+  const NPF = 90;
+  const nubeF = istanze(new THREE.SphereGeometry(.05, 8, 6), tinta(0x9b918a, { roughness: 1, transparent: true, opacity: .55 }), NPF);
+  const puntoFrana = u => {                         // u 0-1 lungo il percorso della frana
+    const n = FRANA.length - 1, i = Math.min(Math.floor(u * n), n - 1), f = u * n - i;
+    return [mix(FRANA[i][0], FRANA[i + 1][0], f), mix(FRANA[i][1], FRANA[i + 1][1], f)];
+  };
+
+  /* ================================================================ SPIAGGIA (x 2000, metri): x verso il mare, z lungo la riva */
+  const XS = 2000;
+  const gS = new THREE.Group(); gS.position.set(XS, 0, 0); scena.add(gS);
+  // profilo: battigia e fondale in pendenza, muretto e lungomare a 1,6 m, collina alle spalle con una strada in salita
+  const hSp = (x, z) => {
+    if (x > -24) return -0.034 * x - .03 * Math.sin(z * .3 + x * .2) * clamp(-x / 6 + 1);
+    if (x > -27) return mix(.82, 1.6, (-24 - x) / 3);
+    if (x > -58) return 1.6;
+    return 1.6 + 26 * liscia((-58 - x) / 95) + 2.5 * Math.sin(z * .05) * clamp((-58 - x) / 30);
+  };
+  // la strada in salita: dal lungomare (x -58, z -26) alla cima della collina (x -150, z -8)
+  const STRADA = [[-50, -26], [-62, -26], [-85, -20], [-105, -12], [-125, -10], [-150, -8]];
+  const distSeg = (x, z, a, b) => { const dx = b[0] - a[0], dz = b[1] - a[1], u = clamp(((x - a[0]) * dx + (z - a[1]) * dz) / (dx * dx + dz * dz)); return Math.hypot(x - a[0] - u * dx, z - a[1] - u * dz); };
+  const vicinoStrada = (x, z) => { let d = 1e9; for (let i = 0; i < STRADA.length - 1; i++) d = Math.min(d, distSeg(x, z, STRADA[i], STRADA[i + 1])); return d; };
+  const terrS = terreno(-190, 120, -80, 80, 300, 150, hSp, (x, z, y) => {
+    if (x > -58 && x < -27 && Math.abs(z) < 80) return (x > -50 && x < -36) ? '#5b6068' : '#c9b89a';      // lungomare: strada e marciapiede
+    if (x <= -58 && vicinoStrada(x, z) < 3.2) return '#6b6f76';                                         // strada in salita
+    if (x <= -58) return y > 18 ? '#5f7d45' : '#6f8a4e';                                                  // collina con prato
+    if (x <= -24) return '#9aa1a6';                                                                      // muretto
+    if (y > .15) return '#e6d3a3';                                                                       // sabbia asciutta
+    if (y > -.6) return '#bfa77a';                                                                       // sabbia bagnata
+    return '#8a7f62';                                                                                     // fondale
+  }, gS);
+  // il mare: superficie che può ritirarsi, alzarsi e portare onde; e un piano lontano fino all'orizzonte
+  const mareS = superficie(-40, 1240, 80, 420, 40, 0x2b7aa0, gS);
+  const lontanoS = new THREE.Mesh(new THREE.PlaneGeometry(6000, 6000), tinta(0x2b7aa0, { roughness: .3 }));
+  lontanoS.rotation.x = -Math.PI / 2; lontanoS.position.set(3300, -.05, 0); gS.add(lontanoS);
+  // sassi e alghe sul fondale che resta scoperto quando il mare si ritira
+  const sassi = istanze(new THREE.DodecahedronGeometry(.35, 0), tinta(0x5b5346, { roughness: 1 }), 60, gS);
+  for (let i = 0; i < 60; i++) { const x = 8 + hash(i + .2) * 40, z = (hash(i + .5) - .5) * 150; sassi.metti(i, x, hSp(x, z) + .05, z, .5 + hash(i + .8), hash(i) * 3, hash(i + .1) * 3, 0); }
+  sassi.fine();
+  // ombrelloni
+  const OMB = [];
+  for (let r = 0; r < 3; r++) for (let c = 0; c < 6; c++) {
+    const g = new THREE.Group(), x = -20 + r * 5.5, z = -32 + c * 11 + (r % 2) * 4;
+    const asta = cil(.04, 2.4, tinta(0xe5e7eb), 8); asta.position.y = 1.2; g.add(asta);
+    const tela = new THREE.Mesh(new THREE.ConeGeometry(1.25, .55, 16, 1, true), tinta([0x2563eb, 0xf59e0b, 0x0ea5e9, 0xef4444][(r + c) % 4], { side: THREE.DoubleSide, roughness: .8 }));
+    tela.position.y = 2.45; g.add(tela);
+    g.position.set(x, hSp(x, z), z); gS.add(g); OMB.push(g);
+  }
+  // un edificio solido a più piani sul lungomare e qualche casa sulla collina
+  const EDX = -44, EDZ = 24;
+  const edificio = new THREE.Group(); edificio.position.set(EDX, 1.6, EDZ); gS.add(edificio);
+  { const m = tinta(0xe7dcc8, { roughness: .9 }), f = tinta(0x2b3440, { roughness: .4 }), t = tinta(0xb45a3c, { roughness: .9 });
+    const corpoE = cubo(12, 13, 14, m); corpoE.position.y = 6.5; edificio.add(corpoE);
+    const tetto = cubo(12.6, .5, 14.6, t); tetto.position.y = 13.25; edificio.add(tetto);
+    for (let p = 0; p < 4; p++) for (let j = 0; j < 4; j++) { const fi = cubo(.12, 1.3, 1.5, f); fi.position.set(6.02, 2 + p * 3.1, -5.2 + j * 3.4); edificio.add(fi); }
+    for (let p = 0; p < 4; p++) { const ba = cubo(1.2, .15, 12, m); ba.position.set(6.6, 1.2 + p * 3.1, 0); edificio.add(ba); } }
+  [[-160, -40], [-148, 20], [-175, -5], [-120, 34], [-135, -38]].forEach(([x, z], i) => {
+    const g = new THREE.Group(), hh = 4 + hash(i) * 3;
+    const c1 = cubo(7, hh, 6, tinta([0xf1e4cf, 0xe9d2b4, 0xf5efe6][i % 3], { roughness: .9 })); c1.position.y = hh / 2; g.add(c1);
+    const tt = new THREE.Mesh(new THREE.ConeGeometry(5.2, 2.2, 4), tinta(0xb45a3c, { roughness: .9 })); tt.position.y = hh + 1.1; tt.rotation.y = Math.PI / 4; g.add(tt);
+    g.position.set(x, hSp(x, z) - .2, z); gS.add(g);
+  });
+  // alberi sulla collina
+  const chiome = istanze(new THREE.SphereGeometry(1.6, 10, 8), tinta(0x3f6b34, { roughness: .9 }), 40, gS);
+  for (let i = 0; i < 40; i++) { const x = -70 - hash(i + .3) * 110, z = (hash(i + .6) - .5) * 150; if (vicinoStrada(x, z) < 6) { chiome.nascondi(i); continue; } chiome.metti(i, x, hSp(x, z) + 1.8, z, .8 + hash(i) * .6); }
+  chiome.fine();
+  // auto sul lungomare (in coda nella scena 13)
+  const AUTO = [];
+  for (let i = 0; i < 5; i++) {
+    const g = new THREE.Group(), cc = [0xdc2626, 0x1d4ed8, 0xf1f5f9, 0x334155, 0x16a34a][i];
+    const sc = cubo(4.2, 1.0, 1.8, tinta(cc, { roughness: .35, metalness: .3 })); sc.position.y = .75; g.add(sc);
+    const ab = cubo(2.3, .75, 1.6, tinta(0x1f2937, { roughness: .2, metalness: .4 })); ab.position.set(-.2, 1.55, 0); g.add(ab);
+    [[-1.3, .9], [1.3, .9], [-1.3, -.9], [1.3, -.9]].forEach(([a, b]) => { const r = cil(.36, .25, tinta(0x111827), 12); r.rotation.x = Math.PI / 2; r.position.set(a, .36, b); g.add(r); });
+    g.rotation.y = -Math.PI / 2; g.position.set(-46, 1.6, -40 + i * 6.2); gS.add(g); AUTO.push(g);
+  }
+  const croce = new THREE.Group(); gS.add(croce);
+  { const m = base(0xef4444, { transparent: true, opacity: 0, depthTest: false }); [1, -1].forEach(s => { const b = cubo(.7, 9, .7, m); b.rotation.x = s * Math.PI / 4; croce.add(b); }); croce.userData.m = m; croce.renderOrder = 9; }
+  croce.position.set(-46, 7, -28); croce.rotation.y = Math.PI / 2;
+  // la strada evidenziata (scena finale): nastro luminoso lungo il percorso
+  const nastro = (() => {
+    const pts = []; for (let i = 0; i < STRADA.length - 1; i++) for (let u = 0; u < 1; u += .05) { const x = mix(STRADA[i][0], STRADA[i + 1][0], u), z = mix(STRADA[i][1], STRADA[i + 1][1], u); pts.push(v3(x, hSp(x, z) + .5, z)); }
+    const curva = new THREE.CatmullRomCurve3(pts);
+    const m = new THREE.Mesh(new THREE.TubeGeometry(curva, 220, .9, 8, false), base(0x22c55e, { transparent: true, opacity: 0, depthWrite: false }));
+    gS.add(m); return m;
+  })();
+  // persone sulla spiaggia: ognuna con un punto di partenza e un percorso verso l'alto (collina o edificio)
+  const BAGN = [
+    { p: nuovaPersona(0xef4444, 0x1e3a8a, 0x3b2314), da: [-9, -18], via: [[-30, -22], [-52, -26], ...STRADA.slice(1, 5)] },
+    { p: nuovaPersona(0x0ea5e9, 0x111827, 0x1c1917), da: [-12, -6], via: [[-30, -12], [-52, -24], ...STRADA.slice(1, 5).map(([x, z]) => [x + 3, z + 2.5])] },
+    { p: nuovaPersona(0xfacc15, 0x065f46, 0x78350f), da: [-6, 6], via: [[-30, 14], [EDX + 7, EDZ - 6], [EDX + 6.4, EDZ - 1]] },
+    { p: nuovaPersona(0xf472b6, 0x334155, 0x0f0a05), da: [-14, 12], via: [[-30, 18], [EDX + 7, EDZ - 4], [EDX + 6.4, EDZ + 1]] },
+    { p: nuovaPersona(0x22c55e, 0x1e293b, 0x44403c), da: [-3, -28], via: [[-30, -30], [-52, -28], ...STRADA.slice(1, 4).map(([x, z]) => [x - 2, z - 2.5])] }
+  ];
+  BAGN.forEach(b => {
+    gS.add(b.p); b.p.scale.setScalar(1.9);                // un po' più grandi del vero per vederli dall'alto
+    const pts = [b.da, ...b.via]; b.pts = pts; b.cum = [0];
+    for (let i = 1; i < pts.length; i++) b.cum.push(b.cum[i - 1] + Math.hypot(pts[i][0] - pts[i - 1][0], pts[i][1] - pts[i - 1][1]));
+  });
+  const lungo = (b, s) => {                               // posizione e direzione lungo il percorso a distanza s
+    s = clamp(s, 0, b.cum[b.cum.length - 1]);
+    let i = 1; while (i < b.cum.length - 1 && b.cum[i] < s) i++;
+    const a = b.pts[i - 1], c = b.pts[i], f = (s - b.cum[i - 1]) / Math.max(b.cum[i] - b.cum[i - 1], 1e-6);
+    return { x: mix(a[0], c[0], f), z: mix(a[1], c[1], f), ang: Math.atan2(-(c[1] - a[1]), c[0] - a[0]) };
+  };
+
+  /* ================================================================ FAGLIA IN SPACCATO (x 3000, metri, schema) */
+  const XF = 3000;
+  const gF = new THREE.Group(); gF.position.set(XF, 0, 0); scena.add(gF);
+  const ZF = 9, PROF_F = 22, SP_F = 34;                     // mezza profondità della sezione, altezza dell'acqua, spessore del fondale
+  const matRoccia = [tinta(0x6b4f3a, { roughness: 1 }), tinta(0x8a6a4e, { roughness: 1 })];
+  // blocco sinistro fermo, blocco destro che si alza lungo la faglia inclinata
+  const formaBlocco = (lato) => {
+    const f = new THREE.Shape();
+    if (lato < 0) { f.moveTo(-140, -SP_F); f.lineTo(-4, -SP_F); f.lineTo(4, 0); f.lineTo(-140, 0); }
+    else { f.moveTo(-4, -SP_F); f.lineTo(140, -SP_F); f.lineTo(140, 0); f.lineTo(4, 0); }
+    f.closePath(); const g = new THREE.ExtrudeGeometry(f, { depth: 2 * ZF, bevelEnabled: false }); g.translate(0, 0, -ZF); return g;
+  };
+  const bloccoS = new THREE.Mesh(formaBlocco(-1), matRoccia); gF.add(bloccoS);
+  const bloccoD = new THREE.Mesh(formaBlocco(1), matRoccia); gF.add(bloccoD);
+  const stratiF = [];                                         // strati di roccia disegnati sulla faccia
+  [-4.5, -9].forEach(y => [-1, 1].forEach(s => { const m = cubo(136, .35, .05, tinta(0x5a3f2c, { roughness: 1 })); m.position.set(s * 72, y, ZF + .03); (s < 0 ? gF : bloccoD).add(m); if (s > 0) m.position.set(72, y, ZF + .03); stratiF.push(m); }));
+  const lineaFaglia = new THREE.Mesh(new THREE.BoxGeometry(.5, Math.hypot(8, SP_F) + 2, .06), base(0xfacc15, { transparent: true, opacity: 0 }));
+  lineaFaglia.position.set(0, -SP_F / 2, ZF + .05); lineaFaglia.rotation.z = -Math.atan2(8, SP_F); gF.add(lineaFaglia);
+  // l'acqua: superficie e faccia in sezione che segue la superficie
+  const supF = superficie(-140, 140, ZF, 280, 6, 0x2b7aa0, gF, .7);
+  const facciaF = (() => {
+    const n = 281, geo = new THREE.BufferGeometry(), pos = new Float32Array(n * 2 * 3), idx = [];
+    for (let i = 0; i < n; i++) { const x = -140 + i; pos.set([x, 0, ZF + .02], i * 6); pos.set([x, PROF_F, ZF + .02], i * 6 + 3); }
+    for (let i = 0; i < n - 1; i++) { const a = i * 2, b = a + 1, c = a + 2, d = a + 3; idx.push(a, c, b, b, c, d); }
+    geo.setAttribute('position', new THREE.BufferAttribute(pos, 3)); geo.setIndex(idx);
+    const m = new THREE.Mesh(geo, base(0x2a7db0, { transparent: true, opacity: .8, depthWrite: false })); m.frustumCulled = false; gF.add(m);
+    return { m, pos, n, geo };
+  })();
+  const colonna = cubo(16, PROF_F, 2 * ZF, base(0x7dd3fc, { transparent: true, opacity: 0, depthWrite: false })); colonna.position.set(22, PROF_F / 2, 0); gF.add(colonna);
+  const frSu = []; for (let i = 0; i < 3; i++) { const f = freccia(0xfacc15, 6, .5); f.rotation.z = Math.PI / 2; f.position.set(12 + i * 10, 2, ZF + 1); gF.add(f); frSu.push(f); }
+  const frLati = [freccia(0x0f3a5f, 9, .55), freccia(0x0f3a5f, 9, .55)]; frLati[1].rotation.y = Math.PI;
+  frLati.forEach(f => gF.add(f));
+  // profilo dell'acqua nello spaccato: rigonfiamento sopra il blocco che si alza, poi due onde che si allontanano
+  const ALZA = 3.2;
+  function acquaFaglia(x, u, tw) {               // u: sollevamento 0-1; tw: tempo dopo il sollevamento (s)
+    const centro = 26, larg = 34;
+    if (tw <= 0) return PROF_F + ALZA * u * Math.exp(-(((x - centro) / larg) ** 4));
+    const v = 11, a = ALZA * .5 * Math.max(.35, 1 - tw * .04);
+    return PROF_F + a * (Math.exp(-(((x - centro - v * tw) / (larg * .6)) ** 2)) + Math.exp(-(((x - centro + v * tw) / (larg * .6)) ** 2)))
+      + ALZA * Math.exp(-tw * 2.2) * Math.exp(-(((x - centro) / larg) ** 4)) * .3;
+  }
+
+  /* ================================================================ PROFILO DAL MARE APERTO ALLA COSTA (x 4000, metri, schema) */
+  const XP = 4000;
+  const gP = new THREE.Group(); gP.position.set(XP, 0, 0); scena.add(gP);
+  const LP = 420, ZP = 12;                                     // da x 0 (largo) a x 420; costa a x 360
+  const fondoP = x => x < 150 ? -60 : x < 360 ? mix(-60, 0, liscia((x - 150) / 210) * .4 + (x - 150) / 210 * .6) : (x - 360) * .12;
+  { const f = new THREE.Shape(); f.moveTo(-40, -80); for (let x = -40; x <= LP + 20; x += 2) f.lineTo(x, fondoP(Math.max(x, 0))); f.lineTo(LP + 20, -80); f.closePath();
+    const g = new THREE.ExtrudeGeometry(f, { depth: 2 * ZP, bevelEnabled: false }); g.translate(0, 0, -ZP);
+    gP.add(new THREE.Mesh(g, [tinta(0x8a6a4e, { roughness: 1 }), tinta(0xcdb98e, { roughness: 1 })])); }
+  const supP = superficie(-40, LP + 20, ZP, 460, 4, 0x2b7aa0, gP, .72);
+  const facciaP = (() => {
+    const n = 461, geo = new THREE.BufferGeometry(), pos = new Float32Array(n * 2 * 3), idx = [];
+    for (let i = 0; i < n; i++) { const x = -40 + i; pos.set([x, fondoP(Math.max(x, 0)), ZP + .02], i * 6); pos.set([x, 0, ZP + .02], i * 6 + 3); }
+    for (let i = 0; i < n - 1; i++) { const a = i * 2, b = a + 1, c = a + 2, d = a + 3; idx.push(a, c, b, b, c, d); }
+    geo.setAttribute('position', new THREE.BufferAttribute(pos, 3)); geo.setIndex(idx);
+    const m = new THREE.Mesh(geo, base(0x2a7db0, { transparent: true, opacity: .8, depthWrite: false })); m.frustumCulled = false; gP.add(m);
+    return { pos, n, geo };
+  })();
+  // posizione dell'onda nel tempo: velocità proporzionale alla radice della profondità (schema), tabella calcolata una volta
+  const TAB_P = (() => { const a = [0]; let x = 0; for (let i = 1; i <= 4000; i++) { const h = Math.max(-fondoP(Math.max(x, 0)), 1.2); x += .01 * 48 * Math.sqrt(h / 60); a.push(x); } return a; })();
+  const xOnda = s => { const i = clamp(s / .01, 0, TAB_P.length - 1), j = Math.floor(i); return mix(TAB_P[j], TAB_P[Math.min(j + 1, TAB_P.length - 1)], i - j); };
+  function acquaProfilo(x, s) {                  // s: secondi dall'inizio del viaggio
+    const xc = xOnda(s), h = Math.max(-fondoP(Math.max(xc, 0)), 1.2);
+    const A = Math.min(2.4 * Math.pow(60 / h, .5), 12), w = 28 * Math.sqrt(h / 60) + 6;
+    const d = (x - xc) / w;
+    let y = A * Math.exp(-d * d);
+    if (xc > 340) {                              // la massa d'acqua sale sulla costa
+      const r = clamp((xc - 340) / 50); const front = 360 + r * 52;
+      if (x > 330 && x < front) y = Math.max(y, mix(5, 1.2, (x - 330) / Math.max(front - 330, 1)) * (1 - .25 * r) + (x - 360) * .12 * (x > 360));
+    }
+    return Math.max(y, x > 360 ? fondoP(x) - .3 : -100);
+  }
+
+  /* ================================================================ ONDA DEL VENTO E MAREMOTO A CONFRONTO (x 5000, metri) */
+  const XV = 5000;
+  const gV = new THREE.Group(); gV.position.set(XV, 0, 0); scena.add(gV);
+  const hV = (x, z) => x > 0 ? -.05 * x : -.012 * x;
+  terreno(-90, 60, -26, 26, 150, 52, hV, (x, z, y) => Math.abs(z) < 1 ? '#f8fafc' : x > 0 ? '#bfa77a' : (x > -12 ? '#e6d3a3' : '#7a9a55'), gV);
+  const supV = superficie(-90, 160, 26, 250, 52, 0x2b7aa0, gV, .8);
+  const separatore = cubo(150, 3, .3, base(0xf8fafc, { transparent: true, opacity: .0 })); separatore.position.set(-15, 1.5, 0); gV.add(separatore);
+  // casette e alberi nell'entroterra, uguali nelle due metà
+  [-1, 1].forEach(s => [[-30, 10], [-48, 18], [-66, 8]].forEach(([x, z], i) => {
+    const g = new THREE.Group(), c1 = cubo(5, 4, 4.5, tinta(0xf1e4cf, { roughness: .9 })); c1.position.y = 2; g.add(c1);
+    const tt = new THREE.Mesh(new THREE.ConeGeometry(3.6, 1.8, 4), tinta(0xb45a3c)); tt.position.y = 4.9; tt.rotation.y = Math.PI / 4; g.add(tt);
+    g.position.set(x, hV(x, 0), s * z); gV.add(g);
+  }));
+  const omino = nuovaPersona(0x0ea5e9, 0x111827, 0x1c1917); omino.position.set(-20, hV(-20, 0), 11); omino.rotation.y = 0; gV.add(omino);
+  const asticella = new THREE.Group(); gV.add(asticella);
+  { const m = base(0xfacc15); const a = cubo(.05, .4, .05, m); a.position.y = .2; asticella.add(a);
+    [0, .4].forEach(y => { const t = cubo(.22, .03, .05, m); t.position.y = y; asticella.add(t); }); }
+  asticella.position.set(-19.5, hV(-19.5, 0), 11.7);
+  // acqua nelle due metà: z < 0 onda del vento (frange e torna indietro), z > 0 maremoto (entra e avanza)
+  function acquaConfronto(x, z, t0, t) {
+    const dt = Math.max(0, t - t0);
+    if (z < -.5) {                                // onde del vento: corte, arrivano e si ritirano sulla battigia
+      const y = .25 * Math.sin((x * .9 + dt * 4)) * clamp(x / 20 + .2);
+      const risalita = -4 - 3 * Math.max(0, Math.sin(dt * 1.6));
+      return x > risalita ? Math.max(y, hV(x, z) + .06 * (x < 0)) : hV(x, z) - .3;
+    }
+    if (z > .5) {                                 // il maremoto: un fronte che avanza per decine di metri e resta
+      const front = mix(4, -82, ease.outCubic(clamp(dt / 7)));
+      const prof = .38 + .04 * Math.sin(x * .3 + dt * 2);
+      if (x > front) return Math.max(hV(x, z) + prof * clamp((x - front) / 6), x > 0 ? .1 : hV(x, z) + .1);
+      return hV(x, z) - .3;
+    }
+    return x > 0 ? .1 : hV(x, z) - .3;
+  }
+
+  /* ================================================================ GRAFICO DEL LIVELLO DEL MARE (x 6000, metri, schema) */
+  const XG = 6000;
+  const gG = new THREE.Group(); gG.position.set(XG, 0, 0); scena.add(gG);
+  const KX = .13, KY = 2.2;                                  // 1 minuto = 0,13 m; 1 m di mare = 1,4 m sul grafico
+  const livello = m => -.6 * Math.exp(-(((m - 4) / 1.8) ** 2)) + 1.0 * Math.exp(-(((m - 9) / 2) ** 2)) - .5 * Math.exp(-(((m - 15) / 2) ** 2))
+    + 1.7 * Math.exp(-(((m - 22) / 2.2) ** 2)) - .6 * Math.exp(-(((m - 29) / 2) ** 2)) + .95 * Math.exp(-(((m - 36) / 2.2) ** 2))
+    - .35 * Math.exp(-(((m - 43) / 2) ** 2)) + .55 * Math.exp(-(((m - 50) / 2.4) ** 2));
+  { const m = base(0xcbd5e1); const ax = cubo(60 * KX + .4, .04, .04, m); ax.position.set(30 * KX, 0, 0); gG.add(ax);
+    const ay = cubo(.04, 2 * KY + .9, .04, m); ay.position.set(0, .4, 0); gG.add(ay); }
+  const piano0 = new THREE.Mesh(new THREE.PlaneGeometry(60 * KX + 1.4, 8), base(0x0f2740, { transparent: true, opacity: .9 })); piano0.position.set(30 * KX, .3, -.05); gG.add(piano0);
+  const curvaG = (() => {
+    const pts = []; for (let m = 0; m <= 60; m += .25) pts.push(v3(m * KX, livello(m) * KY, 0));
+    const curva = new THREE.CatmullRomCurve3(pts); const mesh = new THREE.Mesh(new THREE.TubeGeometry(curva, 480, .035, 8, false), base(0x38bdf8)); gG.add(mesh); return { mesh, geo: mesh.geometry, curva, tot: mesh.geometry.index.count };
+  })();
+  const puntoG = cil(.09, .04, base(0xfacc15), 16); puntoG.rotation.x = Math.PI / 2; gG.add(puntoG);
+
+  /* ================================================================ BARCA E PORTO (x 7000, metri) */
+  const XB = 7000;
+  const gB = new THREE.Group(); gB.position.set(XB, 0, 0); scena.add(gB);
+  const hB = (x, z) => x < -20 ? 1.4 + 6 * liscia((-20 - x) / 60) : -.05 * (x + 20) - .2;
+  terreno(-120, 60, -90, 90, 120, 120, hB, (x, z, y) => y > 1.2 ? (y > 4 ? '#6f8a4e' : '#c9b89a') : '#8a7f62', gB);
+  const supB = superficie(-40, 900, 90, 300, 50, 0x2b7aa0, gB, .86);
+  const lontanoB = new THREE.Mesh(new THREE.PlaneGeometry(6000, 6000), tinta(0x2b7aa0, { roughness: .3 })); lontanoB.rotation.x = -Math.PI / 2; lontanoB.position.set(3800, -.05, 0); gB.add(lontanoB);
+  // il molo con due barche ormeggiate (z > 0) e una barca al largo (z < 0)
+  const molo = cubo(46, 1.6, 4, tinta(0xa8a29e, { roughness: 1 })); molo.position.set(3, .6, 30); gB.add(molo);
+  function barca(colore) {
+    const g = new THREE.Group();
+    const sc = new THREE.Mesh(new THREE.CylinderGeometry(1.2, .7, 6.5, 10, 1, false, 0, Math.PI), tinta(colore, { roughness: .5, side: THREE.DoubleSide }));
+    sc.rotation.z = Math.PI / 2; sc.rotation.y = Math.PI / 2; sc.scale.set(1, 1, .9); sc.position.y = .5; g.add(sc);
+    const ponte = cubo(6.2, .12, 2.1, tinta(0xf5f5f4)); ponte.position.y = .55; g.add(ponte);
+    const cab = cubo(2, 1.3, 1.5, tinta(0xf8fafc, { roughness: .4 })); cab.position.set(-.6, 1.2, 0); g.add(cab);
+    return g;
+  }
+  const barcaL = barca(0x1d4ed8); gB.add(barcaL);
+  const BARCHE_P = [barca(0xdc2626), barca(0x0f766e)]; BARCHE_P.forEach((b, i) => { b.position.set(-2 + i * 12, 0, 34.5); gB.add(b); });
+  const scia = istanze(new THREE.SphereGeometry(.32, 8, 6), base(0xf8fafc, { transparent: true, opacity: .8 }), 40, gB);
+  const pescatore = nuovaPersona(0xf97316, 0x1e293b, 0x292524); pescatore.scale.setScalar(1.9); gB.add(pescatore);
+  const PERC_P = [[8, 34.5], [6, 30], [-12, 30], [-24, 30], [-40, 26], [-62, 20]];
+
+  /* ================================================================ TELECAMERA */
+  scena.updateMatrixWorld(true);
+  const ins = (r) => M3.distanzaPerInquadrare(r, camera, .9);
+  const K = [];
+  const chiave = (t, b, az, el, d, extra = {}) => K.push(Object.assign({ t, bersaglio: b, az, el, dist: d, fov: b[0] > 1500 ? 40 : 30 }, extra));
+  const tieni = (k, b, az, el, d) => chiave(E(k) - .12, b, az, el, d);
+  const R = (lat, lon, m = 0) => ril.sopra(lat, lon, m).toArray();
+  const CUT = [];
+  const taglia = (tc, prima, dopo) => { CUT.push(tc); chiave(tc - .05, ...prima); chiave(tc + .05, ...dopo); };
+  const sp = (x, y, z) => [XS + x, y, z];
+  // 0: la spiaggia vista dalla collina verso il mare, il mare si ritira
+  const tRit = Math.max(parola(0, 'ritira') - .6, S(0) + 1.2);
+  const v0 = [sp(12, 1, 0), 96, 24, 78], v0b = [sp(16, 0, 2), 98, 22, 66];
+  chiave(0, ...v0);
+  chiave(tRit - .1, ...v0);
+  chiave(tRit + 2.6, ...v0b);
+  tieni(0, ...v0b);
+  // 1: più larga, su tutta la costa
+  const v1 = [sp(-20, 4, 0), 104, 30, 150];
+  chiave(S(1) + 2.2, ...v1);
+  tieni(1, ...v1);
+  // 2-3: lo spaccato del fondale
+  const vF = [[XF + 10, 8, 0], 0, 8, ins(50)], vFb = [[XF + 14, 6, 0], 0, 6, ins(44)];
+  taglia(S(2), v1, vF);
+  chiave(S(2) + 1.4, ...vF);
+  tieni(2, ...vF);
+  chiave(S(3) + 1.3, ...vFb);
+  const tFagl = Math.max(parola(3, 'faglia') - .4, S(3) + 2.4);
+  chiave(tFagl + 4.6, ...vFb);
+  const vFc = [[XF + 10, 10, 0], 0, 8, ins(78)];
+  chiave(tFagl + 6.4, ...vFc);
+  tieni(3, ...vFc);
+  // 4-5: Stromboli, rilievo vero
+  const vCima = R(LUO.cima[0], LUO.cima[1], 0), vSci = R(LUO.sciara[0], LUO.sciara[1], 0);
+  taglia(S(4), vFc, [vCima, 70, 30, 15]);
+  chiave(S(4) + 2.4, vCima, 118, 30, 12.5);
+  const tSciara = Math.max(parola(4, 'Sciara') - .9, S(4) + 3.4);
+  chiave(tSciara - .2, vSci, 128, 30, 9.5);
+  tieni(4, vSci, 128, 30, 9.5);
+  const vR5 = [R(38.803, 15.222, 0), 190, 48, 17];
+  chiave(S(5) + 1.6, ...vR5);
+  tieni(5, ...vR5);
+  // 6-7: il profilo dal largo alla costa (carrellata a tappe)
+  const vP = x => [[XP + x, -8, 0], 62, 20, 230];
+  taglia(S(6), vR5, vP(150));
+  chiave(S(6) + 1.2, ...vP(150));
+  const tCorre = Math.max(parola(6, 'corre') - .4, S(6) + 4.6);
+  chiave(tCorre - .1, ...vP(150));
+  chiave(tCorre + 2.4, ...vP(220));
+  tieni(6, ...vP(220));
+  chiave(S(7) + 1.0, ...vP(240));
+  chiave(S(7) + 3.6, ...vP(300));
+  tieni(7, ...vP(310));
+  // 8: confronto onda del vento e maremoto
+  const vV = [[XV + 4, 0, 0], 270, 58, 125];
+  taglia(S(8), vP(320), vV);
+  chiave(S(8) + 1.2, ...vV);
+  const tAst = Math.max(parola(8, 'trenta') - .6, S(8) + 6);
+  chiave(tAst - .2, ...vV);
+  const vV2 = [[XV - 20, 1, 11.4], 248, 14, 8];
+  chiave(tAst + 1.6, ...vV2);
+  tieni(8, ...vV2);
+  // 9: il grafico delle onde
+  const vG = [[XG + 30 * KX, .3, 0], 0, 4, 26];
+  taglia(S(9), vV2, vG);
+  chiave(S(9) + 1.2, ...vG);
+  tieni(9, ...vG);
+  // 10: la spiaggia, l'onda lontana sull'orizzonte
+  const v10 = [sp(40, 3, 0), 92, 9, 70];
+  taglia(S(10), vG, v10);
+  chiave(S(10) + 1.6, ...v10);
+  tieni(10, ...v10);
+  // 11: i tre segnali
+  const v11 = [sp(10, 2, 0), 96, 20, 66];
+  chiave(S(11) + 1.4, ...v11);
+  tieni(11, ...v11);
+  // 12: la fuga a piedi verso l'alto (gru dall'alto, guardando verso terra)
+  const v12 = [sp(-60, 8, -4), 282, 38, 125];
+  taglia(S(12), v11, v12);
+  chiave(S(12) + 1.6, ...v12);
+  tieni(12, ...v12);
+  // 13: le auto in coda sul lungomare
+  const v13 = [sp(-46, 3, -28), 270, 32, 58];
+  chiave(S(13) + 1.4, ...v13);
+  tieni(13, ...v13);
+  // 14: barca al largo e barca in porto
+  const v14 = [[XB + 40, 0, 8], 90, 58, 280];
+  taglia(S(14), v13, v14);
+  chiave(S(14) + 1.2, ...v14);
+  tieni(14, ...v14);
+  // 15: sulla collina, poi la strada per salire evidenziata
+  const tFineVoce = fineVoce(15), tChiusura = Math.max(tFineVoce + .4, E(15) - 3.4);
+  const v15 = [sp(-120, 18, -10), 290, 28, 80];
+  taglia(S(15), v14, v15);
+  chiave(S(15) + 1.4, ...v15);
+  const tStrada = Math.max(parola(15, 'spiaggia') - .6, S(15) + 6);
+  chiave(tStrada - .2, ...v15);
+  const v15b = [sp(-60, 8, -10), 280, 36, 160];
+  chiave(tStrada + 2.0, ...v15b);
+  chiave(TOTAL, ...v15b);
+  const cam = M3.telecamera(camera, K, { estensione: 260 });
+
+  /* ================================================================ SCHEDE */
+  const SCH = [];
+  const scheda = (id, titolo, sotto, punto, verso, inizio, fine, colore, cy = null) => SCH.push({ id, titolo, sotto, punto, verso, inizio, fine, colore, cy });
+  const vs = (dx, dy) => ORIZ ? { dx: dx * 1.4, dy: dy * .7 } : { dx, dy };
+  const inG = (g, x, y, z) => () => g.localToWorld(v3(x, y, z));
+  const sulR = (lat, lon, m) => () => ril.sopra(lat, lon, m);
+  // 0
+  const tAvv = Math.max(parola(0, 'avvertimento') - .5, tRit + 2.8);
+  scheda('ritiro', 'Il mare si ritira', 'IL FONDALE RESTA SCOPERTO', inG(gS, 30, hSp(30, -10) + .3, -10), vs(-140, -300), tRit + 2.8, tAvv - .15, '#38bdf8');
+  scheda('segnale', 'È un segnale', 'PUÒ ARRIVARE UN MAREMOTO', null, null, tAvv, E(0) - .3, '#ef4136');
+  // 1
+  scheda('costa', 'Vale su ogni costa', 'IN ITALIA E ALL\'ESTERO', null, null, S(1) + 2.4, E(1) - .3, '#60a5fa');
+  // 2
+  const tMas = Math.max(parola(2, 'massa') - .3, S(2) + 1.6), tBas = Math.max(parola(2, 'basso') - .5, tMas + 1.6);
+  scheda('massa', "Una grande massa d'acqua", 'SPOSTATA DI COLPO', inG(gF, 22, PROF_F * .6, ZF), vs(-150, -320), tMas, E(2) - .3, '#38bdf8');
+  // 3
+  scheda('faglia', 'Faglia', 'IL FONDALE SI ALZA', inG(gF, 1, -SP_F * .45, ZF), vs(-170, 250), tFagl, tFagl + 4.4, '#facc15');
+  scheda('onde2', 'Onde in tutte le direzioni', 'TUTTA LA COLONNA D\'ACQUA SI MUOVE', null, null, tFagl + 6.6, E(3) - .3, '#38bdf8');
+  // 4
+  const tData = Math.max(parola(4, 'trenta') - .4, S(4) + 3.0);
+  scheda('sciara', 'Sciara del Fuoco', 'IL FIANCO NORD-OVEST DEL VULCANO', sulR(LUO.sciara[0], LUO.sciara[1], 60), vs(-150, -300), tSciara + .2, E(4) - .3, '#f97316');
+  scheda('data', '30 dicembre 2002', 'STROMBOLI, ISOLE EOLIE', null, null, tData, tSciara - .2, '#f97316', 'basso');
+  // 5
+  const tFico = Math.max(parola(5, 'Ficogrande') - .6, S(5) + 2.6), tUndici = Math.max(parola(5, 'undici') - .5, tFico + 2.2);
+  scheda('fico', 'Ficogrande', 'L\'ACQUA ARRIVA DOPO 3 MINUTI', sulR(LUO.ficogrande[0], LUO.ficogrande[1], 30), vs(-200, -280), tFico, E(5) - .3, '#ef4444');
+  scheda('m11', 'Fino a 10,9 metri', 'L\'ONDA RISALÌ LA COSTA DELL\'ISOLA', null, null, tUndici, E(5) - .3, '#ef4444', 'basso');
+  // 6
+  const tBass = Math.max(parola(6, 'bassa') - .4, S(6) + 1.4);
+  scheda('bassa', 'In mare aperto', 'ALTA POCHI CENTIMETRI', inG(gP, 30, 3, ZP), vs(60, -330), tBass, tCorre - .2, '#38bdf8');
+  scheda('veloce', '700-800 km/h', 'VELOCE COME UN AEREO DI LINEA', null, null, tCorre + 2.6, E(6) - .3, '#38bdf8');
+  // 7
+  const tCre = Math.max(parola(7, 'cresce') - .4, S(7) + 3.8);
+  scheda('cresce', 'Vicino alla costa', 'RALLENTA E CRESCE', null, null, tCre, E(7) - .3, '#ef4444');
+  // 8
+  const tVen = Math.max(parola(8, 'vento') - .4, S(8) + 1.3), tEnt = Math.max(parola(8, 'entroterra') - .6, tVen + 2.2);
+  scheda('vento', 'Onda del vento', 'ARRIVA E TORNA INDIETRO', inG(gV, -2, 1.5, -12), vs(-60, 320), tVen, tAst - .2, '#94a3b8');
+  scheda('mare', 'Maremoto', 'ENTRA PER CENTINAIA DI METRI', inG(gV, -40, 2.4, 14), vs(60, -330), tEnt, tAst - .2, '#ef4444');
+  scheda('adulto', '30-40 cm', 'BASTANO A TRAVOLGERE UN ADULTO', inG(gV, -19.5, .4, 11.7), vs(-170, -300), tAst + 1.8, E(8) - .3, '#facc15');
+  // 9
+  const tPri = Math.max(parola(9, 'prima') - .3, S(9) + 2.0), tGra = Math.max(parola(9, 'grande') - .4, tPri + 1.6), tMin = Math.max(parola(9, 'minuti') - .8, tGra + 1.8);
+  scheda('prima', 'Prima onda', '', inG(gG, 9 * KX, livello(9) * KY + .1, 0), vs(-120, -260), tPri, E(9) - .3, '#38bdf8');
+  scheda('grande', 'La più grande', 'PUÒ ARRIVARE DOPO', inG(gG, 22 * KX, livello(22) * KY + .1, 0), vs(110, -300), tGra, E(9) - .3, '#ef4444');
+  scheda('fra', 'Fra un\'onda e l\'altra', 'ANCHE DIVERSI MINUTI', null, null, tMin, E(9) - .3, '#38bdf8', 'basso');
+  // 10
+  const tPoc = Math.max(parola(10, 'pochi') - .4, S(10) + 2.4), tAll = Math.max(parola(10, 'allerta') - .9, tPoc + 1.8);
+  scheda('pochi', 'Pochi minuti', 'NEL MEDITERRANEO LE COSTE SONO VICINE', null, null, tPoc, tAll - .2, '#ef4444');
+  scheda('allerta', 'L\'allerta può non arrivare', 'IN TEMPO', null, null, tAll, E(10) - .3, '#ef4444');
+  // 11
+  const tTer = Math.max(parola(11, 'terremoto') - .4, S(11) + 2.0), tRi2 = Math.max(parola(11, 'ritira') - .5, tTer + 1.6), tRum = Math.max(parola(11, 'rumore') - .4, tRi2 + 1.6);
+  scheda('s1', '1 · Un terremoto forte', 'SE LO SENTI O NE HAI NOTIZIA', null, null, tTer, tRi2 - .15, '#facc15');
+  scheda('s2', '2 · Il mare si ritira o si alza', 'ALL\'IMPROVVISO', inG(gS, 30, hSp(30, -10) + .3, -10), vs(-120, -300), tRi2, tRum - .15, '#facc15');
+  scheda('s3', '3 · Un rumore cupo dal mare', 'COME UN TRENO', null, null, tRum, E(11) - .3, '#facc15');
+  // 12
+  const tPie = Math.max(parola(12, 'piedi') - .4, S(12) + 1.8), tEdi = Math.max(parola(12, 'edificio') - .6, tPie + 2.2), tAvvi = Math.max(parola(12, 'avvisa') - .3, tEdi + 1.8);
+  scheda('piedi', 'A piedi, verso l\'alto', 'SUBITO, SENZA ASPETTARE', inG(gS, -105, hSp(-105, -12) + 3, -12), vs(150, -300), tPie, E(12) - .3, '#22c55e');
+  scheda('edi', 'Piani alti', 'DI UN EDIFICIO SOLIDO', inG(edificio, 0, 13.5, 0), vs(-140, 280), tEdi, E(12) - .3, '#22c55e');
+  scheda('avvisa', 'Avvisa chi hai vicino', '', null, null, tAvvi, E(12) - .3, '#22c55e', 'basso');
+  // 13
+  const tAuto = Math.max(parola(13, 'auto') - .4, S(13) + 1.4), tGua = Math.max(parola(13, 'guardare') - .9, tAuto + 2.4);
+  scheda('auto', 'Niente auto', 'PUÒ DIVENTARE UNA TRAPPOLA', inG(gS, -46, 2.4, -34), vs(-120, -320), tAuto, E(13) - .3, '#ef4444');
+  scheda('guarda', 'Non scendere a guardare', '', null, null, tGua, E(13) - .3, '#ef4444', 'basso');
+  // 14
+  const tLar = Math.max(parola(14, 'largo') - .5, S(14) + 2.2), tPor = Math.max(parola(14, 'porto') - .4, tLar + 1.8);
+  scheda('largo', 'In barca: vai al largo', 'SE SAI DI UN TERREMOTO', () => barcaL.localToWorld(v3(0, 2, 0)), vs(-160, -230), tLar, E(14) - .3, '#38bdf8');
+  scheda('porto', 'In porto: lascia la barca', 'E SALI IN ALTO, A PIEDI', inG(gB, -2, 2, 34.5), vs(-330, -60), tPor, E(14) - .3, '#22c55e');
+  // 15
+  const tCes = Math.max(parola(15, 'cessato') - .6, S(15) + 1.6), tIngv = Math.max(parola(15, 'Centro') - .4, tCes + 2.4);
+  scheda('cessato', 'Resta in alto', 'FINO AL CESSATO ALLARME', inG(gS, -118, hSp(-118, -10) + 4, -10), vs(-60, -330), tCes, tIngv - .2, '#22c55e');
+  scheda('ingv', 'Centro Allerta Tsunami · INGV', 'VALUTA I FORTI TERREMOTI IN MARE', null, null, tIngv, tStrada - .25, '#60a5fa');
+  scheda('strada', 'Cerca subito la strada per salire', 'QUANDO ARRIVI IN SPIAGGIA', null, null, tStrada + 2.2, TOTAL + 1, '#22c55e');
+  const PROBLEMI_TEMPI = M3.controllaTempi(cam, SCH.map(s => ({ id: s.id, inizio: s.inizio, fine: s.fine })), []);
+  PROBLEMI_TEMPI.forEach(p => console.warn('Controllo tempi:', p.chi.join(', '), '·', p.dettagli));
+
+  const fonte = document.getElementById('fonte');
+  fonte.style.fontFamily = IMP.ENTI[ente].font.testo;
+  // etichette 2D leggibili (testo vero sopra il 3D, mai meno di 34 px)
+  const ET = [];
+  const et2d = (testo, punto, op, grande = false) => {
+    const el = document.createElement('div'); el.className = 'et2d' + (grande ? ' grande' : ''); el.textContent = testo;
+    el.dataset.componente = 'etichetta-3d'; document.getElementById('stage').appendChild(el); ET.push({ el, punto, op }); return el;
+  };
+  et2d('Stromboli', sulR(38.789, 15.214, 0), (t, k) => k === 4 ? fin(t, S(4) + 2.6, tSciara - .4, .4, .3) : 0);
+  // grafico: assi
+  [[0, '0'], [20, '20'], [40, '40'], [60, '60']].forEach(([m, s2]) => et2d(s2, () => gG.localToWorld(v3(m * KX, -2.1, 0)), (t, k) => k === 9 ? fin(t, S(9) + .4, tMin - .3, .5, .3) : 0));
+  et2d('minuti', () => gG.localToWorld(v3(30 * KX, -2.9, 0)), (t, k) => k === 9 ? fin(t, S(9) + .4, tMin - .3, .5, .3) : 0);
+  et2d('livello del mare', () => gG.localToWorld(v3(1.6, 3.9, 0)), (t, k) => k === 9 ? fin(t, S(9) + .4, tPri - .3, .5, .3) : 0);
+  // confronto: le due metà
+  et2d('Onda del vento', () => gV.localToWorld(v3(-8, 5, -14)), (t, k) => k === 8 ? fin(t, S(8) + 1.3, tAst - .3, .4, .3) : 0);
+  et2d('Maremoto', () => gV.localToWorld(v3(-8, 5, 14)), (t, k) => k === 8 ? fin(t, S(8) + 1.3, tAst - .3, .4, .3) : 0);
+  const sceneA = t => { let k = 0; SC.forEach((s, i) => { if (t >= s.inizio) k = i; }); return k; };
+  let tAttuale = 0, proiezioni = {};
+
+  /* ================================================================ ANIMAZIONE (tutto calcolato da t) */
+  function nascondiTutto() {
+    ril.gruppo.visible = mareR.m.visible = rocce.m.visible = nubeF.m.visible = false;
+    gS.visible = gF.visible = gP.visible = gV.visible = gG.visible = gB.visible = false;
+  }
+  // livello del mare sulla spiaggia: 0 normale, negativo quando si ritira; onda lontana sull'orizzonte
+  function mareSpiaggia(t, k) {
+    let ritiro = 0, onda = -1, scuoti = 0;
+    if (k === 0) ritiro = ease.morbida(prog(t, tRit, 3.2));
+    if (k === 10) onda = prog(t, S(10) + 1.0, D(10) - 1.5);
+    if (k === 11) { scuoti = fin(t, tTer - .1, tRi2 - .3, .3, .4); ritiro = ease.morbida(prog(t, tRi2, 2.6)); onda = prog(t, tRum - .4, E(11) - tRum + .4) * .6; }
+    if (k >= 12 && k <= 13) { ritiro = 1; onda = .6 + prog(t, S(12), E(13) - S(12)) * .25; }
+    if (k === 15) ritiro = 0;
+    const L0 = -1.7 * ritiro;
+    const xO = 900 - 620 * clamp(onda);                       // la cresta lontana avanza verso riva, ma non arriva
+    mareS.aggiorna((x, z) => {
+      const ondine = .06 * Math.sin(x * .35 + t * 1.7 + z * .05) + .04 * Math.sin(z * .4 - t * 1.1);
+      let y = L0 + ondine * (1 - ritiro * .7), s = 0;
+      if (onda >= 0) { const d = (x - xO) / 18; const c = Math.exp(-d * d); y += 2.2 * c; s = c * .8; }
+      const fondo = hSp(x, z);
+      if (x < 10 && y < fondo + .05) s = Math.max(s, .5 * clamp(1 - (fondo - y) * 4));     // schiuma sulla battigia
+      return [y, s];
+    });
+    lontanoS.position.y = L0 - .06;
+    OMB.forEach((o, i) => { o.rotation.z = scuoti * .06 * Math.sin(t * 22 + i); o.rotation.x = scuoti * .05 * Math.sin(t * 19 + i * 2); });
+    return { xO, onda };
+  }
+  function animaBagnanti(t, k) {
+    BAGN.forEach((b, i) => {
+      let s = 0, cammina = false;
+      if (k >= 12) { const t0 = S(12) + 1.0 + i * .25; s = Math.max(0, t - t0) * 4.2; cammina = s > 0 && s < b.cum[b.cum.length - 1]; }
+      if (k >= 14) s = b.cum[b.cum.length - 1];
+      const p = lungo(b, s);
+      const hh = (b.pts[b.pts.length - 1][0] === EDX + 6.4 || b.pts[b.pts.length - 1][0] === EDX + 6.4) && s >= b.cum[b.cum.length - 1] - .01 ? 0 : 0;
+      b.p.position.set(p.x, hSp(p.x, p.z) + hh, p.z);
+      b.p.rotation.y = s > 0 ? p.ang : (k === 11 || k === 0 || k === 10 ? 0 : Math.PI);
+      if (cammina) posa(b.p, 'cammina', t * 7 + i);
+      else if (k === 0 && i === 1) posa(b.p, 'indica', 0, ease.morbida(prog(t, tRit + 2.2, .8)));
+      else posa(b.p, 'ferma');
+      // chi va verso l'edificio sale ai piani alti: arrivati, si vedono sul balcone del terzo piano
+      const versoEd = b.pts[b.pts.length - 1][0] === EDX + 6.4;
+      if (versoEd && s >= b.cum[b.cum.length - 1] - .01) { b.p.position.set(EDX + 6.7, 1.6 + 3 * 3.1 + 1.35, EDZ + (i === 2 ? -3 : 3)); b.p.rotation.y = 0; posa(b.p, 'ferma'); }
+    });
+  }
+
+  function anima(t, k) {
+    nascondiTutto();
+    const STR = k === 4 || k === 5, SPI = [0, 1, 10, 11, 12, 13, 15].includes(k);
+    // cielo e luci
+    if (STR) { dipingiCielo('#7aa7cf', '#bcd5e8', '#e3eef6'); luci(0xeaf2ff, .95, 0x3a3a32, 0xfff4e0, 1.0, [-3, 6, 4]); }
+    else if (SPI || k === 8 || k === 14) { dipingiCielo('#5b9bd5', '#a9cbe8', '#e4eef6'); luci(0xeaf2ff, 1.0, 0x6b5f4a, 0xfff3dc, 1.05, [-4, 7, 3]); }
+    else { dipingiCielo('#7fa6c4', '#a9c3d7', '#cbd9e4'); luci(0xeaf2ff, 1.0, 0x3a3a40, 0xffffff, 1.0, [2, 6, 7]); }
+
+    if (SPI) {
+      gS.visible = true;
+      mareSpiaggia(t, k);
+      animaBagnanti(t, k);
+      AUTO.forEach((a, i) => { a.visible = k >= 13 || (k === 12 && t > S(12) + 4); });
+      croce.userData.m.opacity = k === 13 ? fin(t, tAuto + .2, E(13) - .1, .3, .2) * .92 : 0;
+      nastro.material.opacity = k === 15 ? .75 * ease.morbida(prog(t, tStrada + 1.0, 1.0)) : 0;
+      if (k === 15) {                            // tutti in alto, il mare è tornato al suo posto
+        BAGN.forEach((b, i) => { const p = lungo(b, 1e9); if (b.pts[b.pts.length - 1][0] !== EDX + 6.4) { b.p.position.set(p.x, hSp(p.x, p.z), p.z); b.p.rotation.y = Math.PI; posa(b.p, 'ferma'); } });
+      }
+    }
+    if (k === 2 || k === 3) {
+      gF.visible = true;
+      let u = 0, tw = 0;
+      if (k === 2) { const t0 = Math.max(tBas - .2, S(2) + 3.0); u = ease.outCubic(prog(t, t0, 1.2)); tw = 0; }
+      else { const t0 = tFagl + .6; u = ease.outCubic(prog(t, t0, 1.4)); tw = Math.max(0, t - (t0 + 1.4)); }
+      bloccoD.position.y = k === 3 ? ALZA * u * .9 : 0;
+      bloccoD.position.x = k === 3 ? -ALZA * u * .5 : 0;
+      lineaFaglia.material.opacity = k === 3 ? fin(t, tFagl - .2, E(3), .4, .3) : 0;
+      colonna.material.opacity = k === 2 ? .28 * fin(t, tMas, E(2), .4, .3) : 0;
+      const spinta = k === 2 ? fin(t, Math.max(tBas - .5, S(2) + 2.6), E(2) - .2, .3, .4) : fin(t, tFagl + .5, tFagl + 3.2, .3, .4);
+      frSu.forEach((f, i) => { f.userData.m.opacity = spinta * .95; f.lunghezza(5 + 2 * Math.sin(t * 6 + i)); f.position.y = (k === 3 ? ALZA * u * .9 : 0) + 3; });
+      const lati = k === 3 ? fin(t, tFagl + 3.6, E(3) - .1, .4, .3) : 0;
+      frLati[0].position.set(36 + tw * 11 - 4, PROF_F + 4.5, ZF + 1); frLati[1].position.set(16 - tw * 11 + 4, PROF_F + 4.5, ZF + 1);
+      frLati.forEach(f => { f.userData.m.opacity = lati * .95; });
+      const yAcqua = x => k === 2 ? (PROF_F + ALZA * u * Math.exp(-(((x - 22) / 12) ** 4))) : acquaFaglia(x, u, tw);
+      supF.aggiorna((x) => { const y = yAcqua(x); return [y, clamp((y - PROF_F) / ALZA) * .6]; });
+      for (let i = 0; i < facciaF.n; i++) { const x = -140 + i; const fondo = (k === 3 && x > 4) ? ALZA * u * .9 : 0; facciaF.pos[i * 6 + 1] = fondo; facciaF.pos[i * 6 + 4] = yAcqua(x); }
+      facciaF.geo.attributes.position.needsUpdate = true;
+    }
+    if (STR) {
+      ril.gruppo.visible = mareR.m.visible = true;
+      // la frana: due distacchi (il secondo più piccolo), le rocce scendono lungo la Sciara e spariscono in mare
+      const tF1 = tSciara + .5;
+      rocce.m.visible = nubeF.m.visible = true;
+      for (let i = 0; i < NFR; i++) {
+        const sec = i >= NFR * .7, t0 = tF1 + (sec ? 2.4 : 0) + hash(i + .3) * .7;
+        const dt = t - t0;
+        if (dt < 0 || k !== 4 && k !== 5) { rocce.nascondi(i); continue; }
+        const u = clamp(.06 * dt * dt * (1 + hash(i + .5) * .5));
+        if (u >= 1) { rocce.nascondi(i); continue; }
+        const [la, lo] = puntoFrana(u), lat = (hash(i + .9) - .5) * .0016;
+        const p = ril.sopra(la + lat * .6, lo + lat, 15 + hash(i + .1) * 25);
+        rocce.metti(i, p.x, p.y, p.z, .6 + hash(i) * 1.1, dt * 3, dt * 2, 0);
+      }
+      rocce.fine();
+      for (let i = 0; i < NPF; i++) {
+        const t0 = tF1 + .6 + hash(i + .7) * 2.4, dt = t - t0;
+        if (dt < 0) { nubeF.nascondi(i); continue; }
+        const u = clamp(.05 * (dt + 1) ** 2 * (.6 + hash(i) * .5)), [la, lo] = puntoFrana(u);
+        const p = ril.sopra(la + (hash(i + .2) - .5) * .002, lo + (hash(i + .4) - .5) * .002, 40 + dt * 18);
+        nubeF.metti(i, p.x, p.y, p.z, (.5 + dt * .18) * (.6 + hash(i + .6) * .5));
+      }
+      nubeF.fine();
+      nubeF.m.material.opacity = .5 * (1 - clamp((t - tF1 - 7) / 4));
+      // le onde: partono quando la frana entra in mare e si allargano; arrivano a Ficogrande (circa 3,5 km) in ~4 s
+      const tOnde = tF1 + 2.0;
+      const R0 = Math.max(0, t - tOnde) * .9;
+      mareR.mat.uniforms.R.value = t >= tOnde ? R0 : -10;
+      mareR.mat.uniforms.amp.value = t >= tOnde ? 1 : 0;
+    }
+    if (k === 6 || k === 7) {
+      gP.visible = true;
+      const t0 = Math.max(tBass - 1.2, S(6) + .6);
+      const sOnda = Math.max(0, t - t0) * (k === 7 ? 1 : 1);
+      supP.aggiorna(x => { const y = acquaProfilo(x, sOnda); return [y, clamp((y - .3) / 4) * .7]; });
+      for (let i = 0; i < facciaP.n; i++) { const x = -40 + i; facciaP.pos[i * 6 + 4] = Math.max(acquaProfilo(x, sOnda), fondoP(Math.max(x, 0))); }
+      facciaP.geo.attributes.position.needsUpdate = true;
+    }
+    if (k === 8) {
+      gV.visible = true;
+      const t0 = Math.max(tEnt - 2.2, S(8) + 1.6);
+      supV.aggiorna((x, z) => { const y = acquaConfronto(x, z, t0, t); return [y, (z > .5 && x < 5) ? .35 : (z < -.5 && x < 6 && x > -8 ? .5 : 0)]; });
+      separatore.material.opacity = .0;
+      // l'acqua alta 30-40 cm attorno all'omino, che perde l'equilibrio (schema)
+      const u = ease.morbida(prog(t, tAst + 1.0, 1.0));
+      omino.position.set(-20, hV(-20, 0), 11); posa(omino, 'sbilanciata', 0, u);
+      asticella.visible = t > tAst - .3;
+    }
+    if (k === 9) {
+      gG.visible = true;
+      const u = ease.morbida(prog(t, S(9) + .8, Math.max(D(9) - 2.6, 3)));
+      curvaG.geo.setDrawRange(0, Math.floor(curvaG.tot * u / 6) * 6);
+      const pg = curvaG.curva.getPointAt(Math.min(u, 1)); puntoG.position.set(pg.x, pg.y, .03);
+    }
+    if (k === 14) {
+      gB.visible = true;
+      supB.aggiorna((x, z) => [.07 * Math.sin(x * .3 + t * 1.6 + z * .07) + .05 * Math.sin(z * .25 - t), 0]);
+      const u = prog(t, S(14) + 1.0, D(14) - 1.2);
+      barcaL.position.set(30 + u * 45, .05, -22); barcaL.rotation.y = 0; barcaL.rotation.z = .03 * Math.sin(t * 2);
+      for (let i = 0; i < scia.n; i++) { const d = i * 1.6; scia.metti(i, barcaL.position.x - 4 - d, .15, -22 + (hash(i) - .5) * (1 + d * .12), .6 + d * .05, 0, 0, 0, .3); }
+      scia.fine();
+      // il pescatore lascia la barca ormeggiata e va verso l'alto a piedi
+      const s = Math.max(0, t - tPor) * 3.6;
+      const b = { pts: PERC_P, cum: [0] }; for (let i = 1; i < PERC_P.length; i++) b.cum.push(b.cum[i - 1] + Math.hypot(PERC_P[i][0] - PERC_P[i - 1][0], PERC_P[i][1] - PERC_P[i - 1][1]));
+      const p = lungo(b, s), y = s < 4.7 ? .6 : (p.x < -20 ? hB(p.x, p.z) : 1.4);
+      pescatore.position.set(p.x, y, p.z); pescatore.rotation.y = s > 0 ? p.ang : Math.PI;
+      if (s > 0 && s < b.cum[b.cum.length - 1]) posa(pescatore, 'cammina', t * 7); else posa(pescatore, 'ferma');
+    }
+
+    // ------------------------------------------------ velo chiaro ai tagli
+    let w = 0;
+    for (const c of CUT) w = Math.max(w, 1 - liscia(Math.max(0, Math.abs(t - c) - .12) / .55));
+    velo.style.opacity = w.toFixed(3);
+  }
+
+  function render(t) {
+    t = clamp(t, 0, TOTAL); tAttuale = t;
+    const k = sceneA(t);
+    cam.applica(t);
+    anima(t, k);
+    scena.updateMatrixWorld(true);
+    vicino.disegna(scena, camera);
+    const c = CONFIG.capitoloDi[k], sc = SC[k];
+    const primaDelCap = CONFIG.capitoloDi.indexOf(c);
+    const sulRil = k === 4 || k === 5;
+    const ricostr = [0, 10, 11, 12, 13, 14, 15].includes(k);
+    IMP.aggiorna(stato, t, { passoHUD: c + (k === 0 ? 1 : (k === primaDelCap ? clamp((t - sc.inizio) / .4) : 1)), hud: CONFIG.hud[k], notaVisibile: true,
+      nota: sulRil ? 'SIMULAZIONE · RILIEVO ×1,5 · NON IN SCALA' : ricostr ? 'SIMULAZIONE · NON IN SCALA' : 'SCHEMA · NON IN SCALA' });
+    IMP.sottotitoli(stato, t, FRASI, { modo: CONFIG.modo });
+    proiezioni = {};
+    for (const s of SCH) {
+      let punto = null, vis = true, p = null;
+      if (s.punto && t > s.inizio - .3 && t < s.fine + .3) {
+        p = M3.proietta(s.punto(), camera, { zona: L.zonaSchede, margine: L.margine });
+        punto = p.punto; vis = p.visibile;
+      }
+      proiezioni[s.id] = p;
+      IMP.scheda(stato, t, { id: s.id, titolo: s.titolo, sotto: s.sotto, colore: s.colore, punto, verso: s.verso,
+        inizio: s.inizio, fine: s.fine, visibile: vis,
+        centro: s.punto ? null : { x: W / 2, y: s.cy === 'basso' ? L.zona.basso - 230 : (L.zona.alto + L.zona.basso) / 2 - (ORIZ ? 200 : 300) } });
+    }
+    for (const e of ET) {
+      const o = t > E(k) - .1 ? 0 : e.op(t, k);       // spariscono prima del taglio di scena
+      if (o <= .001) { e.el.style.opacity = 0; continue; }
+      const v = e.punto().clone().project(camera);
+      e.el.style.left = ((v.x + 1) / 2 * W).toFixed(1) + 'px'; e.el.style.top = ((1 - v.y) / 2 * H).toFixed(1) + 'px';
+      e.el.style.opacity = o.toFixed(3);
+    }
+    // crediti
+    let testo = '';
+    if (k === 15 && t > tChiusura + .3) testo = CONFIG.fonteFinale;
+    else if (sulRil) testo = CONFIG.fonteRilievo;
+    else if ([6, 7, 8].includes(k)) testo = 'INGV, Centro Allerta Tsunami · schema';
+    else if ([0, 9, 10, 11, 12, 13, 14].includes(k)) testo = 'Dipartimento della Protezione Civile, Io non rischio';
+    if (fonte.textContent !== testo) fonte.textContent = testo;
+    fonte.style.fontSize = testo === CONFIG.fonteRilievo ? '17px' : '24px';
+    fonte.style.display = testo ? '' : 'none';
+    fonte.style.left = L.margine + 'px';
+    fonte.style.top = (L.zona.basso - fonte.offsetHeight - 6) + 'px';
+  }
+
+  // controllo delle dita: ogni mano di ogni persona ha cinque dita; se no, il render si ferma
+  const DITA_OK = PERSONE.every(p => p.userData.mani.length === 2 && p.userData.mani.every(m => m.userData.dita === 5 && m.children.length === 6));
+  if (!DITA_OK) throw new Error('Controllo dita: una mano non ha cinque dita');
+
+  window.renderFrame = t => render(t);
+  window.__controlli = () => IMP.controlli(stato)
+    .concat(M3.controlliSchede(tAttuale, SCH.filter(s => s.punto).map(s => ({ id: s.id, inizio: s.inizio, fine: s.fine, proiezione: proiezioni[s.id], attivo: true }))))
+    .concat(PROBLEMI_TEMPI.filter(p => tAttuale >= p.inizio && tAttuale <= p.fine));
+  IMP.caricaFont().then(() => { scena.updateMatrixWorld(true); render(0); window.__ready = true; });
+})();
+</script>
+</body>
+</html>
