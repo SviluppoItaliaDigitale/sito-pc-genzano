@@ -1,0 +1,99 @@
+== 2026-12-29-valanghe-video-3d.mp4
+OK    0.45 parole 1.00 fonemi 1.00 | Un pendio di neve fresca, silenzioso.
+DA RIASCOLTARE   4.11 parole 1.00 fonemi 0.93 | Basta il peso di una persona, e in un attimo si muove tutto.
+      fonemi: il: I→E; di: I→E; muove: U→∅; tutto: ∅→k
+DA RIASCOLTARE   8.71 parole 1.00 fonemi 0.67 | Ma perché?
+      fonemi: perché: p→b; perché: ∅→Obad
+DA RIASCOLTARE  13.14 parole 1.00 fonemi 0.96 | La neve a terra non è un blocco unico.
+      fonemi: neve: E→I
+OK   15.74 parole 1.00 fonemi 1.00 | È fatta a strati, come le pagine di un libro:
+DA RIASCOLTARE  19.60 parole 1.00 fonemi 0.95 | ogni nevicata, ogni giornata di vento o di sole ne lascia uno.
+      fonemi: uno: ∅→pOpOp
+DA RIASCOLTARE  27.22 parole 1.00 fonemi 0.99 | A volte, sotto uno strato compatto, ne resta uno fragile, che tiene poco.
+      fonemi: sotto: ∅→l
+OK   32.92 parole 1.00 fonemi 0.98 | Sopra c'è una lastra, appoggiata male.
+OK   39.59 parole 1.00 fonemi 0.97 | Il vento ci mette del suo:
+DA RIASCOLTARE  41.39 parole 1.00 fonemi 0.99 | prende la neve dal versante esposto e la accumula dietro le creste, sul lato sottovento.
+      fonemi: dietro: d→p
+OK   47.35 parole 1.00 fonemi 1.00 | Lì si formano i lastroni.
+DA RIASCOLTARE  53.10 parole 0.90 fonemi 0.94 | Quando uno sciatore o un escursionista passa sopra, aggiunge carico.
+      sentito: Quando uno sciatore o un escursionista passa sopra, aggiunge Keriko.
+      differenze: [(['carico'], ['keriko'])]
+      fonemi: sciatore: I→∅; sciatore: E→I; sopra: ∅→d; carico: a→E
+DA RIASCOLTARE  57.66 parole 1.00 fonemi 0.99 | Lo strato fragile si rompe, la frattura corre per decine di metri e l'intera lastra scivola a valle.
+      fonemi: frattura: ∅→k
+DA RIASCOLTARE  68.64 parole 0.44 fonemi 1.00 | È la valanga a lastroni.
+      sentito: è la Balanga Alastroni
+      differenze: [(['valanga', 'a', 'lastroni'], ['balanga', 'alastroni'])]
+DA RIASCOLTARE  70.74 parole 1.00 fonemi 0.99 | Nella maggior parte dei casi a staccarla è il passaggio delle persone stesse.
+      fonemi: staccarla: ∅→I
+DA RIASCOLTARE  79.21 parole 0.57 fonemi 0.83 | Conta la pendenza.
+      sentito: Com 'ta la pendenza?
+      differenze: [(['conta'], ['com', 'ta'])]
+      fonemi: pendenza: E→I; pendenza: ʦa→S
+DA RIASCOLTARE  80.51 parole 0.92 fonemi 0.95 | Perché una valanga parta servono almeno 30 gradi; i lastroni si staccano più spesso tra 30 e 50.
+      sentito: perché una valanga aparta servono almeno 30 gradi e i lastroni si staccano più spesso tra 30 e 50
+      differenze: [(['parta'], ['aparta']), ([], ['e'])]
+      fonemi: Perché: ∅→Nʦa; gradi: d→v; più: U→O; e: E→I
+OK   91.87 parole 1.00 fonemi 1.00 | Poi il caldo.
+OK   93.67 parole 1.00 fonemi 1.00 | Il sole o la pioggia bagnano la neve, che diventa pesante.
+OK   98.05 parole 1.00 fonemi 0.99 | Le valanghe di neve bagnata sono più lente, ma spingono a valle tutto quello che incontrano.
+OK  107.16 parole 1.00 fonemi 0.99 | Per questo, prima di partire, si legge il bollettino valanghe.
+DA RIASCOLTARE 111.22 parole 1.00 fonemi 0.95 | Il pericolo va da 1, debole, a 5, molto forte.
+      fonemi: a: ∅→t; cinque: U→∅; molto: O→U
+DA RIASCOLTARE 118.46 parole 1.00 fonemi 0.96 | Il grado 3, marcato, sembra a metà scala, ma non lo è:
+      fonemi: lo: OE→∅
+DA RIASCOLTARE 122.36 parole 0.92 fonemi 0.93 | su molti pendii ripidi basta un piccolo carico per il distacco.
+      sentito: lo è. Su molti pendii ripidi basta un piccolo carico per il distacco.
+      differenze: [([], ['lo', 'e'])]
+      fonemi: su: ∅→NOlOE; molti: O→U
+OK  130.42 parole 1.00 fonemi 0.97 | Leggi anche il testo:
+DA RIASCOLTARE 131.84 parole 0.90 fonemi 0.95 | dice a quali quote, su quali versanti e per quali motivi la neve è instabile.
+      sentito: Dice a quali quote, su quali versanti e per quali motivi la neve è in stanza.
+      differenze: [(['instabile'], ['in', 'stanza'])]
+      fonemi: quote: O→a; instabile: bIlE→∅
+DA RIASCOLTARE 136.88 parole 0.70 fonemi 0.86 | Per l'Appennino lo pubblica il servizio Meteomont dei Carabinieri.
+      sentito: Per la Pennino lo pubblica il servizio Meteomonte dei Carabinieri
+      differenze: [(['l', 'appennino'], ['la', 'pennino']), (['meteomont'], ['meteomonte'])]
+      fonemi: Per: ∅→StabIlE; il: Il→E; Meteomont: E→I; Meteomont: ∅→E
+DA RIASCOLTARE 145.21 parole 1.00 fonemi 0.96 | Fuori pista non andare mai da solo.
+      fonemi: Fuori: O→a
+DA RIASCOLTARE 147.88 parole 1.00 fonemi 0.96 | Ognuno porta ARTVA, sonda e pala, e sa usarli.
+      fonemi: Ognuno: ∅→N; e: E→I
+DA RIASCOLTARE 151.38 parole 1.00 fonemi 0.91 | L'ARTVA si accende in trasmissione alla partenza.
+      fonemi: L: E→R; L: E→Il; accende: E→ə
+DA RIASCOLTARE 158.92 parole 0.87 fonemi 0.97 | Sul terreno evita pendii ripidi molto innevati, canaloni e zone sottovento.
+      sentito: Sul terreno evita pendii ripidi molto innevati, canaloni e zone sotto vento.
+      differenze: [(['sottovento'], ['sotto', 'vento'])]
+      fonemi: pendii: ∅→h; zone: ʣ→ʦ
+DA RIASCOLTARE 164.94 parole 0.80 fonemi 0.93 | Scegli dossi, rocce affioranti, tratti meno ripidi.
+      sentito: se gli dossi rocce affioranti tratti meno ripidi
+      differenze: [(['scegli'], ['se', 'gli'])]
+      fonemi: Scegli: ʃ→S; Scegli: ʎ→l
+DA RIASCOLTARE 169.06 parole 1.00 fonemi 0.99 | Nei punti delicati passate uno alla volta, a distanza.
+      fonemi: distanza: ∅→I
+DA RIASCOLTARE 177.43 parole 0.92 fonemi 0.98 | Se la valanga ti travolge, cerca una via di fuga di lato.
+      sentito: Se la balanga ti travolge, cerca una via di fuga di lato.
+      differenze: [(['valanga'], ['balanga'])]
+      fonemi: cerca: ʧ→S
+DA RIASCOLTARE 181.49 parole 1.00 fonemi 0.90 | Muovi braccia e gambe come per nuotare.
+      fonemi: Muovi: U→∅; braccia: ʧ→tʃ; nuotare: U→∅
+DA RIASCOLTARE 185.27 parole 1.00 fonemi 0.98 | Quando rallenta, fatti spazio davanti alla bocca e al petto.
+      fonemi: e: E→I
+DA RIASCOLTARE 192.88 parole 1.00 fonemi 0.92 | Il tempo è tutto.
+      fonemi: Il: l→v
+DA RIASCOLTARE 194.94 parole 1.00 fonemi 0.99 | Chi viene estratto subito è vivo in più di nove casi su dieci; tra 15 e 45 minuti la sopravvivenza crolla fino a una persona su quattro.
+      fonemi: a: aU→∅; una: ∅→l
+DA RIASCOLTARE 206.99 parole 0.91 fonemi 0.90 | Per questo chi resta fuori chiama subito il 112 e comincia a cercare:
+      sentito: Per questo, chi resta fuori chiama subito l '1 -1 -2 e comincia a cercare. ART VA I -
+      differenze: [([], ['art', 'va', 'i'])]
+      fonemi: fuori: U→∅; fuori: R→l; cercare: ∅→aRtvaI
+DA RIASCOLTARE 212.34 parole 0.89 fonemi 0.84 | ARTVA in ricerca, poi la sonda, poi la pala.
+      sentito: va in ricerca, poi la sonda, poi la pala.
+      differenze: [(['artva'], ['va'])]
+      fonemi: ARTVA: aR→∅; in: ∅→a; ricerca: ʧ→S; poi: p→b; pala: p→f
+OK  215.39 parole 1.00 fonemi 1.00 | In genere chi è sepolto si trova a circa un metro.
+DA RIASCOLTARE 218.84 parole 0.93 fonemi 0.96 | Con la pala bastano alcuni minuti; a mani nude può servire più di un'ora.
+      sentito: Con la palla bastano alcuni minuti, a mani nude può servire più di un 'ora.
+      differenze: [(['pala'], ['palla'])]
+      fonemi: Con: ∅→tRO; può: U→∅
