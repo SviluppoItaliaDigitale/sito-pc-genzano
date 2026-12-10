@@ -542,10 +542,22 @@ def fetch_normattiva(cutoff, errori):
     cli = Cliente()
     try:
         anno = oggi_roma().year
-        pagina = cli.get(f'{NORMATTIVA_BASE}/ricerca/elencoPerData/anno/{anno}')
-        blocchi = re.findall(r'<div id="collapseDiv_\d+" class="collapse-div boxAtto[^"]*"[^>]*>(.*?)(?=<div id="collapseDiv_|<!-- fine lista|</section>)', pagina, flags=re.S)
+        # Dal 10/12/2026: dal runner di GitHub la pagina arrivava senza atti a intermittenza
+        # (09/12, 08/12, 07/12) mentre da altre reti la struttura è invariata (19-20 atti).
+        # Si riprova fino a 3 volte con pause crescenti e, se la pagina resta vuota, l'errore
+        # riporta dimensione e titolo della risposta, per distinguere una pagina di blocco
+        # da un cambio di struttura.
+        blocchi, pagina = [], ''
+        for tentativo in range(3):
+            pagina = cli.get(f'{NORMATTIVA_BASE}/ricerca/elencoPerData/anno/{anno}')
+            blocchi = re.findall(r'<div id="collapseDiv_\d+" class="collapse-div boxAtto[^"]*"[^>]*>(.*?)(?=<div id="collapseDiv_|<!-- fine lista|</section>)', pagina, flags=re.S)
+            if blocchi:
+                break
+            time.sleep(20 * (tentativo + 1))
         if not blocchi:
-            raise RuntimeError('nessun atto nella pagina: struttura cambiata?')
+            titolo_p = re.search(r'<title[^>]*>(.*?)</title>', pagina, flags=re.S | re.I)
+            raise RuntimeError('nessun atto nella pagina dopo 3 tentativi: struttura cambiata? '
+                               f'(risposta di {len(pagina)} caratteri, titolo «{(titolo_p.group(1).strip() if titolo_p else "assente")[:80]}»)')
         for b in blocchi:
             href = re.search(r'href="(/atto/caricaDettaglioAtto\?[^"]+)"', b)
             testo = solo_testo(b)
