@@ -647,7 +647,7 @@ SOTT.forEach(f => {
   const vV = [[XV + 4, 0, 0], 270, 58, 125];
   taglia(S(8), vP(320), vV);
   chiave(S(8) + 1.2, ...vV);
-  const tAst = Math.max(parola(8, 'trenta') - .6, S(8) + 6);
+  const tAst = Math.max(parola(8, '30-40') - .6, S(8) + 6);
   chiave(tAst - .2, ...vV);
   const vV2 = [[XV - 20, 1, 11.4], 248, 14, 8];
   chiave(tAst + 1.6, ...vV2);
@@ -711,11 +711,11 @@ SOTT.forEach(f => {
   scheda('faglia', 'Faglia', 'IL FONDALE SI ALZA', inG(gF, 1, -SP_F * .45, ZF), vs(-170, 250), tFagl, tFagl + 4.4, '#facc15');
   scheda('onde2', 'Onde in tutte le direzioni', 'TUTTA LA COLONNA D\'ACQUA SI MUOVE', null, null, tFagl + 6.6, E(3) - .3, '#38bdf8');
   // 4
-  const tData = Math.max(parola(4, 'trenta') - .4, S(4) + 3.0);
+  const tData = Math.max(parola(4, '30') - .4, S(4) + 3.0);
   scheda('sciara', 'Sciara del Fuoco', 'IL FIANCO NORD-OVEST DEL VULCANO', sulR(LUO.sciara[0], LUO.sciara[1], 60), vs(-150, -300), tSciara + .2, E(4) - .3, '#f97316');
   scheda('data', '30 dicembre 2002', 'STROMBOLI, ISOLE EOLIE', null, null, tData, tSciara - .2, '#f97316', 'basso');
   // 5
-  const tFico = Math.max(parola(5, 'Ficogrande') - .6, S(5) + 2.6), tUndici = Math.max(parola(5, 'undici') - .5, tFico + 2.2);
+  const tFico = Math.max(parola(5, 'Ficogrande') - .6, S(5) + 2.6), tUndici = Math.max(parola(5, '11') - .5, tFico + 2.2);
   scheda('fico', 'Ficogrande', 'L\'ACQUA ARRIVA DOPO 3 MINUTI', sulR(LUO.ficogrande[0], LUO.ficogrande[1], 30), vs(-200, -280), tFico, E(5) - .3, '#ef4444');
   scheda('m11', 'Fino a 10,9 metri', 'L\'ONDA RISALÌ LA COSTA DELL\'ISOLA', null, null, tUndici, E(5) - .3, '#ef4444', 'basso');
   // 6
