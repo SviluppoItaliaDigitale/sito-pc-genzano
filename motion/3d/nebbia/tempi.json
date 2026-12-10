@@ -54,20 +54,32 @@
   },
   {
    "inizio": 182.68,
+   "durata": 19.25
+  },
+  {
+   "inizio": 201.93,
+   "durata": 20.41
+  },
+  {
+   "inizio": 222.34,
+   "durata": 15.21
+  },
+  {
+   "inizio": 237.55,
    "durata": 10.52
   },
   {
-   "inizio": 193.2,
-   "durata": 13.09
+   "inizio": 248.07,
+   "durata": 22.77
   },
   {
-   "inizio": 206.29,
+   "inizio": 270.84,
    "durata": 11.78
   },
   {
-   "inizio": 218.07,
-   "durata": 15.9
+   "inizio": 282.62,
+   "durata": 22.58
   }
  ],
- "totale": 233.97
+ "totale": 305.2
 }

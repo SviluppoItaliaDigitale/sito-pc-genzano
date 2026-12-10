@@ -1837,10 +1837,566 @@
  },
  {
   "n": 14,
-  "testo": "Niente sorpassi sulle strade a doppio senso senza spartitraffico: chi arriva di fronte compare all'ultimo momento.",
-  "schermo": "Niente sorpassi sulle strade a doppio senso senza spartitraffico: chi arriva di fronte compare all'ultimo momento.",
+  "testo": "Per orientarti, segui la striscia bianca di destra e i paletti bianchi del bordo. Fuori città, in rettilineo, stanno al massimo a cinquanta metri l'uno dall'altro: se non vedi il successivo, vedi meno di cinquanta metri.",
+  "schermo": "Per orientarti, segui la striscia bianca di destra e i paletti bianchi del bordo. Fuori città, in rettilineo, stanno al massimo a 50 metri l'uno dall'altro: se non vedi il successivo, vedi meno di 50 metri.",
   "file": "line_14.wav",
   "ripresa": "line_14_take_1.wav",
+  "durata": 15.45,
+  "somiglianza": 1.0,
+  "sentito": "Per orientarti, segui la striscia bianca di destra e i paletti bianchi del bordo. Fuori città, in rettilineo, stanno al massimo a 50 metri l'uno dall'altro. Se non vedi il successivo, vedi meno di 50 metri.",
+  "parole": [
+   {
+    "w": "Per",
+    "t0": 0.0,
+    "t1": 0.277
+   },
+   {
+    "w": "orientarti,",
+    "t0": 0.277,
+    "t1": 1.106
+   },
+   {
+    "w": "segui",
+    "t0": 1.106,
+    "t1": 1.521
+   },
+   {
+    "w": "la",
+    "t0": 1.521,
+    "t1": 1.729
+   },
+   {
+    "w": "striscia",
+    "t0": 1.729,
+    "t1": 2.351
+   },
+   {
+    "w": "bianca",
+    "t0": 2.351,
+    "t1": 2.835
+   },
+   {
+    "w": "di",
+    "t0": 2.835,
+    "t1": 3.042
+   },
+   {
+    "w": "destra",
+    "t0": 3.042,
+    "t1": 3.526
+   },
+   {
+    "w": "e",
+    "t0": 3.526,
+    "t1": 3.664
+   },
+   {
+    "w": "i",
+    "t0": 3.664,
+    "t1": 3.803
+   },
+   {
+    "w": "paletti",
+    "t0": 3.803,
+    "t1": 4.356
+   },
+   {
+    "w": "bianchi",
+    "t0": 4.356,
+    "t1": 4.909
+   },
+   {
+    "w": "del",
+    "t0": 4.909,
+    "t1": 5.186
+   },
+   {
+    "w": "bordo.",
+    "t0": 5.186,
+    "t1": 5.67
+   },
+   {
+    "w": "Fuori",
+    "t0": 5.67,
+    "t1": 6.084
+   },
+   {
+    "w": "città,",
+    "t0": 6.084,
+    "t1": 6.568
+   },
+   {
+    "w": "in",
+    "t0": 6.568,
+    "t1": 6.776
+   },
+   {
+    "w": "rettilineo,",
+    "t0": 6.776,
+    "t1": 7.605
+   },
+   {
+    "w": "stanno",
+    "t0": 7.605,
+    "t1": 8.089
+   },
+   {
+    "w": "al",
+    "t0": 8.089,
+    "t1": 8.297
+   },
+   {
+    "w": "massimo",
+    "t0": 8.297,
+    "t1": 8.85
+   },
+   {
+    "w": "a",
+    "t0": 8.85,
+    "t1": 8.988
+   },
+   {
+    "w": "cinquanta",
+    "t0": 8.988,
+    "t1": 9.68
+   },
+   {
+    "w": "metri",
+    "t0": 9.68,
+    "t1": 10.094
+   },
+   {
+    "w": "l'uno",
+    "t0": 10.094,
+    "t1": 10.509
+   },
+   {
+    "w": "dall'altro:",
+    "t0": 10.509,
+    "t1": 11.339
+   },
+   {
+    "w": "se",
+    "t0": 11.339,
+    "t1": 11.546
+   },
+   {
+    "w": "non",
+    "t0": 11.546,
+    "t1": 11.823
+   },
+   {
+    "w": "vedi",
+    "t0": 11.823,
+    "t1": 12.169
+   },
+   {
+    "w": "il",
+    "t0": 12.169,
+    "t1": 12.376
+   },
+   {
+    "w": "successivo,",
+    "t0": 12.376,
+    "t1": 13.206
+   },
+   {
+    "w": "vedi",
+    "t0": 13.206,
+    "t1": 13.551
+   },
+   {
+    "w": "meno",
+    "t0": 13.551,
+    "t1": 13.897
+   },
+   {
+    "w": "di",
+    "t0": 13.897,
+    "t1": 14.105
+   },
+   {
+    "w": "cinquanta",
+    "t0": 14.105,
+    "t1": 14.796
+   },
+   {
+    "w": "metri.",
+    "t0": 14.796,
+    "t1": 15.28
+   }
+  ]
+ },
+ {
+  "n": 15,
+  "testo": "In autostrada, nelle zone di nebbia, la striscia di destra può avere piccoli rilievi. Se le ruote ci passano sopra, l'auto vibra e fa rumore: ti avverte che stai uscendo di corsia, anche in un momento di distrazione o di sonno.",
+  "schermo": "In autostrada, nelle zone di nebbia, la striscia di destra può avere piccoli rilievi. Se le ruote ci passano sopra, l'auto vibra e fa rumore: ti avverte che stai uscendo di corsia, anche in un momento di distrazione o di sonno.",
+  "file": "line_15.wav",
+  "ripresa": "line_15_take_1.wav",
+  "durata": 16.21,
+  "somiglianza": 1.0,
+  "sentito": "In autostrada, nelle zone di nebbia, la striscia di destra può avere piccoli rilievi. Se le ruote ci passano sopra, l'auto vibra e fa rumore. Ti avverte che stai uscendo di corsia, anche in un momento di distrazione o di sonno.",
+  "parole": [
+   {
+    "w": "In",
+    "t0": 0.0,
+    "t1": 0.21
+   },
+   {
+    "w": "autostrada,",
+    "t0": 0.21,
+    "t1": 1.049
+   },
+   {
+    "w": "nelle",
+    "t0": 1.049,
+    "t1": 1.468
+   },
+   {
+    "w": "zone",
+    "t0": 1.468,
+    "t1": 1.818
+   },
+   {
+    "w": "di",
+    "t0": 1.818,
+    "t1": 2.027
+   },
+   {
+    "w": "nebbia,",
+    "t0": 2.027,
+    "t1": 2.587
+   },
+   {
+    "w": "la",
+    "t0": 2.587,
+    "t1": 2.796
+   },
+   {
+    "w": "striscia",
+    "t0": 2.796,
+    "t1": 3.426
+   },
+   {
+    "w": "di",
+    "t0": 3.426,
+    "t1": 3.635
+   },
+   {
+    "w": "destra",
+    "t0": 3.635,
+    "t1": 4.125
+   },
+   {
+    "w": "può",
+    "t0": 4.125,
+    "t1": 4.404
+   },
+   {
+    "w": "avere",
+    "t0": 4.404,
+    "t1": 4.824
+   },
+   {
+    "w": "piccoli",
+    "t0": 4.824,
+    "t1": 5.383
+   },
+   {
+    "w": "rilievi.",
+    "t0": 5.383,
+    "t1": 6.012
+   },
+   {
+    "w": "Se",
+    "t0": 6.012,
+    "t1": 6.222
+   },
+   {
+    "w": "le",
+    "t0": 6.222,
+    "t1": 6.432
+   },
+   {
+    "w": "ruote",
+    "t0": 6.432,
+    "t1": 6.851
+   },
+   {
+    "w": "ci",
+    "t0": 6.851,
+    "t1": 7.061
+   },
+   {
+    "w": "passano",
+    "t0": 7.061,
+    "t1": 7.62
+   },
+   {
+    "w": "sopra,",
+    "t0": 7.62,
+    "t1": 8.11
+   },
+   {
+    "w": "l'auto",
+    "t0": 8.11,
+    "t1": 8.599
+   },
+   {
+    "w": "vibra",
+    "t0": 8.599,
+    "t1": 9.019
+   },
+   {
+    "w": "e",
+    "t0": 9.019,
+    "t1": 9.159
+   },
+   {
+    "w": "fa",
+    "t0": 9.159,
+    "t1": 9.368
+   },
+   {
+    "w": "rumore:",
+    "t0": 9.368,
+    "t1": 9.928
+   },
+   {
+    "w": "ti",
+    "t0": 9.928,
+    "t1": 10.137
+   },
+   {
+    "w": "avverte",
+    "t0": 10.137,
+    "t1": 10.697
+   },
+   {
+    "w": "che",
+    "t0": 10.697,
+    "t1": 10.976
+   },
+   {
+    "w": "stai",
+    "t0": 10.976,
+    "t1": 11.326
+   },
+   {
+    "w": "uscendo",
+    "t0": 11.326,
+    "t1": 11.885
+   },
+   {
+    "w": "di",
+    "t0": 11.885,
+    "t1": 12.095
+   },
+   {
+    "w": "corsia,",
+    "t0": 12.095,
+    "t1": 12.654
+   },
+   {
+    "w": "anche",
+    "t0": 12.654,
+    "t1": 13.074
+   },
+   {
+    "w": "in",
+    "t0": 13.074,
+    "t1": 13.283
+   },
+   {
+    "w": "un",
+    "t0": 13.283,
+    "t1": 13.493
+   },
+   {
+    "w": "momento",
+    "t0": 13.493,
+    "t1": 14.052
+   },
+   {
+    "w": "di",
+    "t0": 14.052,
+    "t1": 14.262
+   },
+   {
+    "w": "distrazione",
+    "t0": 14.262,
+    "t1": 15.101
+   },
+   {
+    "w": "o",
+    "t0": 15.101,
+    "t1": 15.241
+   },
+   {
+    "w": "di",
+    "t0": 15.241,
+    "t1": 15.451
+   },
+   {
+    "w": "sonno.",
+    "t0": 15.451,
+    "t1": 15.94
+   }
+  ]
+ },
+ {
+  "n": 16,
+  "testo": "Nei tratti più colpiti dalla nebbia, quando la visibilità scende sotto i cento metri, il limite diventa cinquanta all'ora. Lo indicano i cartelli e i pannelli luminosi.",
+  "schermo": "Nei tratti più colpiti dalla nebbia, quando la visibilità scende sotto i 100 metri, il limite diventa 50 km/h. Lo indicano i cartelli e i pannelli luminosi.",
+  "file": "line_16.wav",
+  "ripresa": "line_16_take_1.wav",
+  "durata": 11.21,
+  "somiglianza": 1.0,
+  "sentito": "nei tratti più colpiti dalla nebbia, quando la visibilità scende sotto i cento metri. Il limite diventa 50 allora. Lo indicano i cartelli e i pannelli luminosi.",
+  "parole": [
+   {
+    "w": "Nei",
+    "t0": 0.0,
+    "t1": 0.18
+   },
+   {
+    "w": "tratti",
+    "t0": 0.18,
+    "t1": 0.52
+   },
+   {
+    "w": "più",
+    "t0": 0.52,
+    "t1": 0.7
+   },
+   {
+    "w": "colpiti",
+    "t0": 0.7,
+    "t1": 1.1
+   },
+   {
+    "w": "dalla",
+    "t0": 1.1,
+    "t1": 1.3
+   },
+   {
+    "w": "nebbia,",
+    "t0": 1.3,
+    "t1": 1.86
+   },
+   {
+    "w": "quando",
+    "t0": 2.06,
+    "t1": 2.46
+   },
+   {
+    "w": "la",
+    "t0": 2.46,
+    "t1": 2.78
+   },
+   {
+    "w": "visibilità",
+    "t0": 2.78,
+    "t1": 3.38
+   },
+   {
+    "w": "scende",
+    "t0": 3.38,
+    "t1": 3.8
+   },
+   {
+    "w": "sotto",
+    "t0": 3.8,
+    "t1": 4.04
+   },
+   {
+    "w": "i",
+    "t0": 4.04,
+    "t1": 4.32
+   },
+   {
+    "w": "cento",
+    "t0": 4.32,
+    "t1": 4.68
+   },
+   {
+    "w": "metri,",
+    "t0": 4.68,
+    "t1": 5.14
+   },
+   {
+    "w": "il",
+    "t0": 5.56,
+    "t1": 5.76
+   },
+   {
+    "w": "limite",
+    "t0": 5.76,
+    "t1": 6.04
+   },
+   {
+    "w": "diventa",
+    "t0": 6.04,
+    "t1": 6.42
+   },
+   {
+    "w": "cinquanta",
+    "t0": 6.42,
+    "t1": 6.84
+   },
+   {
+    "w": "all'ora.",
+    "t0": 6.84,
+    "t1": 7.38
+   },
+   {
+    "w": "Lo",
+    "t0": 8.42,
+    "t1": 8.68
+   },
+   {
+    "w": "indicano",
+    "t0": 8.68,
+    "t1": 9.16
+   },
+   {
+    "w": "i",
+    "t0": 9.16,
+    "t1": 9.32
+   },
+   {
+    "w": "cartelli",
+    "t0": 9.32,
+    "t1": 9.82
+   },
+   {
+    "w": "e",
+    "t0": 9.82,
+    "t1": 9.98
+   },
+   {
+    "w": "i",
+    "t0": 9.98,
+    "t1": 10.08
+   },
+   {
+    "w": "pannelli",
+    "t0": 10.08,
+    "t1": 10.54
+   },
+   {
+    "w": "luminosi.",
+    "t0": 10.54,
+    "t1": 11.04
+   }
+  ]
+ },
+ {
+  "n": 17,
+  "testo": "Niente sorpassi sulle strade a doppio senso senza spartitraffico: chi arriva di fronte compare all'ultimo momento.",
+  "schermo": "Niente sorpassi sulle strade a doppio senso senza spartitraffico: chi arriva di fronte compare all'ultimo momento.",
+  "file": "line_17.wav",
+  "ripresa": "line_17_take_1.wav",
   "durata": 6.72,
   "somiglianza": 1.0,
   "sentito": "Niente sorpassi sulle strade a doppio senso senza sparti traffico. Chi arriva di fronte compare all'ultimo momento.",
@@ -1928,133 +2484,243 @@
   ]
  },
  {
-  "n": 15,
-  "testo": "Se devi fermarti, esci dalla carreggiata rallentando piano e accendi le quattro frecce. Prima di scendere, indossa il giubbotto ad alta visibilità.",
-  "schermo": "Se devi fermarti, esci dalla carreggiata rallentando piano e accendi le quattro frecce. Prima di scendere, indossa il giubbotto ad alta visibilità.",
-  "file": "line_15.wav",
-  "ripresa": "line_15_take_1.wav",
-  "durata": 9.29,
+  "n": 18,
+  "testo": "Se devi fermarti, esci dalla carreggiata rallentando piano e accendi le quattro frecce. In autostrada fermati solo se è necessario, nella corsia di emergenza o in una piazzola. Prima di scendere, indossa il giubbotto ad alta visibilità: fuori città, con la nebbia, è obbligatorio.",
+  "schermo": "Se devi fermarti, esci dalla carreggiata rallentando piano e accendi le quattro frecce. In autostrada fermati solo se è necessario, nella corsia di emergenza o in una piazzola. Prima di scendere, indossa il giubbotto ad alta visibilità: fuori città, con la nebbia, è obbligatorio.",
+  "file": "line_18.wav",
+  "ripresa": "line_18_take_1.wav",
+  "durata": 18.97,
   "somiglianza": 1.0,
-  "sentito": "Se devi fermarti, esci dalla carreggiata rallentando piano e accendi le quattro frecce. Prima di scendere, indossa il giubbotto ad alta visibilità.",
+  "sentito": "Se devi fermarti, esci dalla carreggiata rallentando piano e accendi le quattro frecce. In autostrada fermati solo se è necessario, nella corsia di emergenza o in una piazzola. Prima di scendere indossa il giubbotto ad alta visibilità, fuori città con la nebbia è obbligatorio.",
   "parole": [
    {
     "w": "Se",
     "t0": 0.0,
-    "t1": 0.18
+    "t1": 0.22
    },
    {
     "w": "devi",
-    "t0": 0.18,
-    "t1": 0.38
+    "t0": 0.22,
+    "t1": 0.44
    },
    {
     "w": "fermarti,",
-    "t0": 0.38,
-    "t1": 1.04
+    "t0": 0.44,
+    "t1": 1.14
    },
    {
     "w": "esci",
-    "t0": 1.34,
-    "t1": 1.62
+    "t0": 1.48,
+    "t1": 1.78
    },
    {
     "w": "dalla",
-    "t0": 1.62,
-    "t1": 1.8
+    "t0": 1.78,
+    "t1": 1.94
    },
    {
     "w": "carreggiata",
-    "t0": 1.8,
-    "t1": 2.4
+    "t0": 1.94,
+    "t1": 2.52
    },
    {
     "w": "rallentando",
-    "t0": 2.4,
-    "t1": 3.06
+    "t0": 2.52,
+    "t1": 3.14
    },
    {
     "w": "piano",
-    "t0": 3.06,
-    "t1": 3.4
+    "t0": 3.14,
+    "t1": 3.44
    },
    {
     "w": "e",
-    "t0": 3.4,
-    "t1": 3.78
+    "t0": 3.44,
+    "t1": 3.86
    },
    {
     "w": "accendi",
-    "t0": 3.78,
-    "t1": 4.12
+    "t0": 3.86,
+    "t1": 4.24
    },
    {
     "w": "le",
-    "t0": 4.12,
-    "t1": 4.26
+    "t0": 4.24,
+    "t1": 4.4
    },
    {
     "w": "quattro",
-    "t0": 4.26,
-    "t1": 4.58
+    "t0": 4.4,
+    "t1": 4.72
    },
    {
     "w": "frecce.",
-    "t0": 4.58,
-    "t1": 4.98
+    "t0": 4.72,
+    "t1": 5.12
    },
    {
-    "w": "Prima",
-    "t0": 5.64,
-    "t1": 6.28
+    "w": "In",
+    "t0": 5.96,
+    "t1": 6.3
+   },
+   {
+    "w": "autostrada",
+    "t0": 6.3,
+    "t1": 6.8
+   },
+   {
+    "w": "fermati",
+    "t0": 6.8,
+    "t1": 7.28
+   },
+   {
+    "w": "solo",
+    "t0": 7.28,
+    "t1": 7.5
+   },
+   {
+    "w": "se",
+    "t0": 7.5,
+    "t1": 7.72
+   },
+   {
+    "w": "è",
+    "t0": 7.72,
+    "t1": 7.8
+   },
+   {
+    "w": "necessario,",
+    "t0": 7.8,
+    "t1": 8.48
+   },
+   {
+    "w": "nella",
+    "t0": 8.8,
+    "t1": 8.98
+   },
+   {
+    "w": "corsia",
+    "t0": 8.98,
+    "t1": 9.42
    },
    {
     "w": "di",
-    "t0": 6.28,
-    "t1": 6.42
+    "t0": 9.42,
+    "t1": 9.56
+   },
+   {
+    "w": "emergenza",
+    "t0": 9.56,
+    "t1": 10.16
+   },
+   {
+    "w": "o",
+    "t0": 10.16,
+    "t1": 10.32
+   },
+   {
+    "w": "in",
+    "t0": 10.32,
+    "t1": 10.46
+   },
+   {
+    "w": "una",
+    "t0": 10.46,
+    "t1": 10.64
+   },
+   {
+    "w": "piazzola.",
+    "t0": 10.64,
+    "t1": 11.22
+   },
+   {
+    "w": "Prima",
+    "t0": 12.22,
+    "t1": 12.5
+   },
+   {
+    "w": "di",
+    "t0": 12.5,
+    "t1": 12.64
    },
    {
     "w": "scendere,",
-    "t0": 6.42,
-    "t1": 6.92
+    "t0": 12.64,
+    "t1": 13.14
    },
    {
     "w": "indossa",
-    "t0": 7.14,
-    "t1": 7.46
+    "t0": 13.14,
+    "t1": 13.68
    },
    {
     "w": "il",
-    "t0": 7.46,
-    "t1": 7.64
+    "t0": 13.68,
+    "t1": 13.84
    },
    {
     "w": "giubbotto",
-    "t0": 7.64,
-    "t1": 8.02
+    "t0": 13.84,
+    "t1": 14.24
    },
    {
     "w": "ad",
-    "t0": 8.02,
-    "t1": 8.16
+    "t0": 14.24,
+    "t1": 14.38
    },
    {
     "w": "alta",
-    "t0": 8.16,
-    "t1": 8.34
+    "t0": 14.38,
+    "t1": 14.56
    },
    {
-    "w": "visibilità.",
-    "t0": 8.34,
-    "t1": 9.02
+    "w": "visibilità:",
+    "t0": 14.56,
+    "t1": 15.22
+   },
+   {
+    "w": "fuori",
+    "t0": 15.84,
+    "t1": 16.18
+   },
+   {
+    "w": "città,",
+    "t0": 16.18,
+    "t1": 16.66
+   },
+   {
+    "w": "con",
+    "t0": 16.66,
+    "t1": 16.98
+   },
+   {
+    "w": "la",
+    "t0": 16.98,
+    "t1": 17.12
+   },
+   {
+    "w": "nebbia,",
+    "t0": 17.12,
+    "t1": 17.6
+   },
+   {
+    "w": "è",
+    "t0": 17.6,
+    "t1": 18.04
+   },
+   {
+    "w": "obbligatorio.",
+    "t0": 18.04,
+    "t1": 18.66
    }
   ]
  },
  {
-  "n": 16,
+  "n": 19,
   "testo": "A metà mattina il sole scalda il terreno, l'aria si riscalda e le goccioline tornano vapore. La nebbia si alza da sola.",
   "schermo": "A metà mattina il sole scalda il terreno, l'aria si riscalda e le goccioline tornano vapore. La nebbia si alza da sola.",
-  "file": "line_16.wav",
-  "ripresa": "line_16_take_1.wav",
+  "file": "line_19.wav",
+  "ripresa": "line_19_take_1.wav",
   "durata": 8.18,
   "somiglianza": 1.0,
   "sentito": "A metà mattina il sole scalda il terreno, l'aria si riscalda e le goccioline tornano vapore. La nebbia si alza da sola.",
@@ -2172,124 +2838,194 @@
   ]
  },
  {
-  "n": 17,
-  "testo": "Per questo la prima domanda resta: devo partire adesso? Se puoi, aspetta o prendi il treno. In emergenza chiama l'uno, uno, due.",
-  "schermo": "Per questo la prima domanda resta: devo partire adesso? Se puoi, aspetta o prendi il treno. In emergenza chiama il 112.",
-  "file": "line_17.wav",
-  "ripresa": "line_17_take_1.wav",
-  "durata": 11.1,
+  "n": 20,
+  "testo": "Per questo la prima domanda resta: devo partire adesso? Prima informati sul traffico, anche con il numero Viaggiare informati: uno, cinque, uno, otto. Se puoi, aspetta o prendi il treno. In emergenza chiama l'uno, uno, due.",
+  "schermo": "Per questo la prima domanda resta: devo partire adesso? Prima informati sul traffico, anche con il numero Viaggiare informati: 1518. Se puoi, aspetta o prendi il treno. In emergenza chiama il 112.",
+  "file": "line_20.wav",
+  "ripresa": "line_20_take_1.wav",
+  "durata": 17.78,
   "somiglianza": 1.0,
-  "sentito": "per questo la prima domanda resta. Devo partire adesso. Se puoi aspetta o prendi il treno. In emergenza, chiama l'1, 1, 2.",
+  "sentito": "per questo la prima domanda resta. Devo partire adesso? Prima informati sul traffico anche con il numero viaggiare informati 1-5-1-8 se puoi aspetta o prendi il treno. In emergenza chiama l'1-1-2.",
   "parole": [
    {
     "w": "Per",
     "t0": 0.0,
-    "t1": 0.334
+    "t1": 0.312
    },
    {
     "w": "questo",
-    "t0": 0.334,
-    "t1": 0.919
+    "t0": 0.312,
+    "t1": 0.859
    },
    {
     "w": "la",
-    "t0": 0.919,
-    "t1": 1.17
+    "t0": 0.859,
+    "t1": 1.094
    },
    {
     "w": "prima",
-    "t0": 1.17,
-    "t1": 1.671
+    "t0": 1.094,
+    "t1": 1.562
    },
    {
     "w": "domanda",
-    "t0": 1.671,
-    "t1": 2.34
+    "t0": 1.562,
+    "t1": 2.188
    },
    {
     "w": "resta:",
-    "t0": 2.34,
-    "t1": 2.925
+    "t0": 2.188,
+    "t1": 2.734
    },
    {
     "w": "devo",
-    "t0": 2.925,
-    "t1": 3.343
+    "t0": 2.734,
+    "t1": 3.125
    },
    {
     "w": "partire",
-    "t0": 3.343,
-    "t1": 4.011
+    "t0": 3.125,
+    "t1": 3.75
    },
    {
     "w": "adesso?",
-    "t0": 4.011,
-    "t1": 4.68
+    "t0": 3.75,
+    "t1": 4.375
    },
    {
-    "w": "Se",
-    "t0": 4.68,
-    "t1": 4.93
+    "w": "Prima",
+    "t0": 4.375,
+    "t1": 4.844
    },
    {
-    "w": "puoi,",
-    "t0": 4.93,
-    "t1": 5.432
+    "w": "informati",
+    "t0": 4.844,
+    "t1": 5.625
    },
    {
-    "w": "aspetta",
-    "t0": 5.432,
-    "t1": 6.1
+    "w": "sul",
+    "t0": 5.625,
+    "t1": 5.938
    },
    {
-    "w": "o",
-    "t0": 6.1,
-    "t1": 6.267
+    "w": "traffico,",
+    "t0": 5.938,
+    "t1": 6.719
    },
    {
-    "w": "prendi",
-    "t0": 6.267,
-    "t1": 6.852
+    "w": "anche",
+    "t0": 6.719,
+    "t1": 7.188
+   },
+   {
+    "w": "con",
+    "t0": 7.188,
+    "t1": 7.5
    },
    {
     "w": "il",
-    "t0": 6.852,
-    "t1": 7.103
+    "t0": 7.5,
+    "t1": 7.734
    },
    {
-    "w": "treno.",
-    "t0": 7.103,
-    "t1": 7.688
+    "w": "numero",
+    "t0": 7.734,
+    "t1": 8.281
    },
    {
-    "w": "In",
-    "t0": 7.688,
-    "t1": 7.939
+    "w": "Viaggiare",
+    "t0": 8.281,
+    "t1": 9.062
    },
    {
-    "w": "emergenza",
-    "t0": 7.939,
-    "t1": 8.774
-   },
-   {
-    "w": "chiama",
-    "t0": 8.774,
-    "t1": 9.359
-   },
-   {
-    "w": "l'uno,",
-    "t0": 9.359,
-    "t1": 9.944
+    "w": "informati:",
+    "t0": 9.062,
+    "t1": 9.922
    },
    {
     "w": "uno,",
-    "t0": 9.944,
-    "t1": 10.362
+    "t0": 9.922,
+    "t1": 10.312
+   },
+   {
+    "w": "cinque,",
+    "t0": 10.312,
+    "t1": 10.938
+   },
+   {
+    "w": "uno,",
+    "t0": 10.938,
+    "t1": 11.328
+   },
+   {
+    "w": "otto.",
+    "t0": 11.328,
+    "t1": 11.797
+   },
+   {
+    "w": "Se",
+    "t0": 11.797,
+    "t1": 12.031
+   },
+   {
+    "w": "puoi,",
+    "t0": 12.031,
+    "t1": 12.5
+   },
+   {
+    "w": "aspetta",
+    "t0": 12.5,
+    "t1": 13.125
+   },
+   {
+    "w": "o",
+    "t0": 13.125,
+    "t1": 13.281
+   },
+   {
+    "w": "prendi",
+    "t0": 13.281,
+    "t1": 13.828
+   },
+   {
+    "w": "il",
+    "t0": 13.828,
+    "t1": 14.062
+   },
+   {
+    "w": "treno.",
+    "t0": 14.062,
+    "t1": 14.609
+   },
+   {
+    "w": "In",
+    "t0": 14.609,
+    "t1": 14.844
+   },
+   {
+    "w": "emergenza",
+    "t0": 14.844,
+    "t1": 15.625
+   },
+   {
+    "w": "chiama",
+    "t0": 15.625,
+    "t1": 16.172
+   },
+   {
+    "w": "l'uno,",
+    "t0": 16.172,
+    "t1": 16.719
+   },
+   {
+    "w": "uno,",
+    "t0": 16.719,
+    "t1": 17.109
    },
    {
     "w": "due.",
-    "t0": 10.362,
-    "t1": 10.78
+    "t0": 17.109,
+    "t1": 17.5
    }
   ]
  }
