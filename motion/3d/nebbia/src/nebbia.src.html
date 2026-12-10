@@ -1,0 +1,1029 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nebbia: come nasce e come si guida dentro</title>
+<!-- nebbia.src.html — video 3D divulgativo sulla nebbia (Protezione Civile Genzano di Roma).
+     Scritto per Alessandro Cuollo il 10/12/2026 sul modello della skill video-3d, senza codice di terzi.
+     Si costruisce con costruisci.py di video-3d (three.js 0.181.2 MIT, motore 3D, impaginazione comune, font)
+     con i dati rilievo (rilievo.py), tracciati (OpenStreetMap, ODbL), tempi e sottotitoli. render(t) deterministico.
+     Il rilievo vero dei Colli Albani sta all'origine (unità: km); gli ambienti ravvicinati stanno lontano lungo x
+     (unità: metri): 2000 le molecole e la gocciolina, 2040 la luce nella goccia, 2080 la gomma sull'asfalto,
+     2300 la strada nella nebbia. Fra un ambiente e l'altro si passa attraverso un velo bianco (la nebbia). -->
+<!--FONT-->
+<style>
+  html, body { margin: 0; background: #05080f; overflow: hidden; }
+  #stage { position: absolute; left: 0; top: 0; overflow: hidden; background: #0a1220; }
+  #stage canvas { position: absolute; left: 0; top: 0; display: block; }
+  #cielo { z-index: 0; }
+  #stelle { z-index: 1; }
+  #livello-scena { z-index: 2; }
+  #velo { position: absolute; left: 0; top: 0; z-index: 3; background: #e9eef2; opacity: 0; pointer-events: none; }
+  #fonte { position: absolute; z-index: 30; font-family: 'Titillium Web', sans-serif; font-weight: 400; font-size: 17px;
+           line-height: 1.3; color: rgba(238, 242, 247, .9); white-space: pre; padding: 5px 12px; border-radius: 10px;
+           background: rgba(10, 18, 32, .66); text-shadow: 0 1px 3px rgba(0, 0, 0, .8); }
+  #visib { position: absolute; z-index: 25; padding: 12px 22px; border-radius: 16px; box-sizing: border-box;
+           background: rgba(10, 18, 32, .8); border: 2px solid rgba(255, 255, 255, .28); opacity: 0; white-space: nowrap;
+           font-family: 'Roboto Mono', monospace; font-size: 30px; letter-spacing: 1.5px; color: #eef2f7; }
+  #visib b { color: #facc15; font-weight: 700; }
+</style>
+</head>
+<body>
+<div id="stage">
+  <canvas id="cielo"></canvas>
+  <canvas id="stelle"></canvas>
+  <canvas id="livello-scena"></canvas>
+  <div id="velo"></div>
+  <div id="fonte" data-componente="fonte-3d"></div>
+  <div id="visib" data-componente="visibilita"></div>
+</div>
+<script type="application/json" id="dato-rilievo">/*DATO:rilievo*/</script>
+<script type="application/json" id="dato-tracciati">/*DATO:tracciati*/</script>
+<script type="application/json" id="dato-tempi">/*DATO:tempi*/</script>
+<script type="application/json" id="dato-sottotitoli">/*DATO:sottotitoli*/</script>
+<!--LIBRERIE-->
+<!--THREE-->
+<!--MOTORE3D-->
+<script>
+/* ============================================================ CONFIG ============ */
+const CONFIG = {
+  titolo: 'Nebbia: come nasce e come si guida dentro',
+  ente: 'pc-genzano',
+  formato: 'verticale',
+  capitoli: ['LA NEBBIA', 'COME NASCE', 'PERCHÉ NON SI VEDE', 'LE LUCI', 'LA GUIDA', 'IL SOLE'],
+  capitoloDi: [0, 1, 1, 1, 1, 1, 2, 2, 3, 3, 3, 4, 4, 4, 4, 4, 5],
+  hud: ['ALBA AI CASTELLI', 'LA SERA PRIMA', 'ARIA FREDDA', 'PUNTO DI RUGIADA', 'LE GOCCIOLINE',
+        'QUANTO SI VEDE', 'LUCE NELLE GOCCE', 'GLI ABBAGLIANTI', 'FARI BASSI', 'LUCE ANTINEBBIA',
+        'LA VELOCITÀ', "L'ASFALTO BAGNATO", 'LA DISTANZA', 'I SORPASSI', 'SE DEVI FERMARTI', 'IL SOLE', 'PRIMA DI PARTIRE'],
+  nota: 'SCHEMA · RILIEVO ×2 · NON IN SCALA',
+  fonteFinale: 'Fonti: WMO, International Cloud Atlas · Met Office · Dipartimento della Protezione Civile\n' +
+               'Codice della Strada, artt. 141, 153 e 162 · Polizia di Stato\n' +
+               'Rilievo: Mapzen Terrain Tiles (AWS Open Data) da EU-DEM (Copernicus),\nETOPO1 (NOAA), SRTM e GMTED (USGS) · strade e ferrovia © OpenStreetMap\n' +
+               'protezionecivilegenzano.it',
+  fonteRilievo: 'Rilievo: Mapzen Terrain Tiles (AWS Open Data) da EU-DEM (Copernicus),\nETOPO1 (NOAA), SRTM e GMTED (USGS) · strade e ferrovia © OpenStreetMap',
+  chiave: ['nebbia', 'muro', 'bianco', 'sera', 'calore', 'spazio', 'fredda', 'conche', 'laghi', 'vapore', 'rugiada',
+           'goccioline', 'gocciolina', 'centesimo', '0,01', 'capello', 'milioni', 'nuvola', 'chilometro', '1', '50',
+           'cinquanta', 'luce', 'indietro', 'abbaglianti', 'anabbaglianti', 'fendinebbia', 'antinebbia', 'vietato',
+           'fermare', 'presa', 'frenata', 'distanza', 'luci', 'sorpassi', 'frecce', 'giubbotto', 'sole', 'vapore',
+           'treno', '112', 'adesso'],
+  modo: 'parole',
+  rilievo: { esagerazione: 2, laghi: [
+    { nome: 'Lago Albano', lat: 41.750, lon: 12.665, profondita: 167 },
+    { nome: 'Lago di Nemi', lat: 41.715, lon: 12.700, profondita: 33 } ] }
+};
+function dato(nome) {
+  const e = document.getElementById('dato-' + nome), s = e ? e.textContent.trim() : '';
+  return !s || s.startsWith('/*DATO:') ? null : JSON.parse(s);
+}
+const RILIEVO = dato('rilievo'), TRACCIATI = dato('tracciati');
+const TEMPI = dato('tempi') || { scene: [12, 10, 11, 12, 12, 12, 10, 11, 12, 15, 11, 8, 8, 9, 11, 10, 12].reduce((a, d) => { const s = a.length ? a[a.length - 1].inizio + a[a.length - 1].durata : 0; a.push({ inizio: s, durata: d }); return a; }, []), totale: 186 };
+const SOTT = dato('sottotitoli') || [];
+// le frasi lunghe si mostrano a pezzi (frasi intere, al massimo ~130 caratteri), così il sottotitolo resta su tre righe
+const FRASI = [];
+SOTT.forEach(f => {
+  const chiave = (f.chiave || []).concat(CONFIG.chiave), P = f.parole || [];
+  const parti = String(f.testo).trim().split(/\s+/);
+  if (f.testo.length <= 130 || P.length !== parti.length) { FRASI.push(Object.assign({}, f, { chiave })); return; }
+  let da = 0, n = 0;
+  const chiudi = (a) => {
+    FRASI.push({ inizio: da === 0 ? f.inizio : P[da].t0, fine: a === parti.length ? f.fine : P[a].t0 - .02,
+      testo: parti.slice(da, a).join(' '), parole: P.slice(da, a), chiave });
+    da = a;
+  };
+  for (let i = 0; i < parti.length; i++) {
+    n += parti[i].length + 1;
+    const fineFrase = /[.:;?!,]$/.test(parti[i]) && i < parti.length - 1;
+    const resto = parti.slice(i + 1).join(' ').length;
+    if (fineFrase && n > 45 && resto > 30) { chiudi(i + 1); n = 0; }
+  }
+  if (da < parti.length) chiudi(parti.length);
+});
+/* ============================================================ fine CONFIG ======= */
+
+(function () {
+  'use strict';
+  const M3 = window.Motore3D, IMP = window.IMP, THREE = window.THREE;
+  const P = new URLSearchParams(location.search);
+  const formato = P.get('formato') || CONFIG.formato, ente = CONFIG.ente;
+  const L = IMP.layout(formato), W = L.W, H = L.H, ORIZ = formato === 'orizzontale';
+  const SC = TEMPI.scene, TOTAL = TEMPI.totale || SC[SC.length - 1].inizio + SC[SC.length - 1].durata;
+  const S = i => SC[i].inizio, D = i => SC[i].durata, E = i => SC[i].inizio + SC[i].durata;
+  window.TOTAL = TOTAL; window.STAGE_W = W; window.STAGE_H = H;
+  document.title = CONFIG.titolo;
+  const { clamp, prog, mix, ease, hash } = M3;
+  const fin = M3.finestra;
+  const v3 = (x, y, z) => new THREE.Vector3(x, y, z);
+  const liscia = x => { x = clamp(x); return x * x * (3 - 2 * x); };
+
+  /* istante di una parola detta nella scena k (dai sottotitoli), con riserva in proporzione */
+  const norma = w => String(w).toLowerCase().normalize('NFC').replace(/[^\p{L}\p{N}]+/gu, '');
+  function parola(k, w, n = 0, riserva = 0.5) {
+    const f = SOTT[k];
+    if (f && f.parole) {
+      let c = 0;
+      for (const p of f.parole) if (norma(p.w) === norma(w) || norma(p.w).startsWith(norma(w)) && norma(w).length > 3) { if (c === n) return p.t0; c++; }
+    }
+    return S(k) + D(k) * riserva;
+  }
+
+  const stage = document.getElementById('stage');
+  const nCap = CONFIG.capitoli.length;
+  const stato = IMP.monta(stage, { ente, formato, hud: CONFIG.hud[0], passiHUD: nCap, nota: CONFIG.nota });
+  IMP.anteprima(stage);
+  const velo = document.getElementById('velo');
+  velo.style.width = W + 'px'; velo.style.height = H + 'px';
+
+  /* ---------------------------------------------------------------- cielo (gradiente) e stelle, disegnati in 2D */
+  const cielo = document.getElementById('cielo');
+  cielo.width = 4; cielo.height = 256; cielo.style.width = W + 'px'; cielo.style.height = H + 'px';
+  const gCielo = cielo.getContext('2d');
+  let cieloChiave = '';
+  function dipingiCielo(alto, medio, basso) {
+    const k = alto + medio + basso;
+    if (k === cieloChiave) return;
+    cieloChiave = k;
+    const g = gCielo.createLinearGradient(0, 0, 0, 256);
+    g.addColorStop(0, alto); g.addColorStop(.55, medio); g.addColorStop(1, basso);
+    gCielo.fillStyle = g; gCielo.fillRect(0, 0, 4, 256);
+  }
+  const stelle = document.getElementById('stelle');
+  stelle.width = W / 2; stelle.height = H / 2; stelle.style.width = W + 'px'; stelle.style.height = H + 'px';
+  (function () {
+    const g = stelle.getContext('2d');
+    for (let k = 0; k < 380; k++) {
+      const a = 0.25 + 0.6 * hash(k * 3.3 + 1);
+      g.fillStyle = 'rgba(220,232,255,' + a.toFixed(2) + ')';
+      g.beginPath(); g.arc(hash(k * 1.7) * W / 2, hash(k * 2.9 + 4) * H / 4, 0.4 + 1.1 * hash(k * 5.1), 0, 6.283); g.fill();
+    }
+  })();
+
+  const vicino = M3.creaRenderer(document.getElementById('livello-scena'), W, H, { scala: 0.8 });
+  const scena = new THREE.Scene();
+  const camera = M3.creaCamera(W, H, { fov: 30, zona: L.zona });
+
+  /* ---------------------------------------------------------------- luci (cambiano con l'ora del giorno) */
+  const emi = new THREE.HemisphereLight(0xdfe9ff, 0x1a2236, 1.0); scena.add(emi);
+  const sole = new THREE.DirectionalLight(0xffffff, 1.4); sole.position.set(3, 7, 5); scena.add(sole);
+  const contro = new THREE.DirectionalLight(0x7fb4ff, 0.6); contro.position.set(-4, 3, -4); scena.add(contro);
+  const colTmp = new THREE.Color();
+  function luci(cEmi, iEmi, cTerra, cSole, iSole, dirSole) {
+    emi.color.set(cEmi); emi.groundColor.set(cTerra); emi.intensity = iEmi;
+    sole.color.set(cSole); sole.intensity = iSole; sole.position.set(dirSole[0], dirSole[1], dirSole[2]);
+  }
+
+  /* ---------------------------------------------------------------- materiali */
+  function tela(w, h, disegna) {
+    const c = document.createElement('canvas'); c.width = w; c.height = h;
+    disegna(c.getContext('2d'), w, h);
+    const t = new THREE.CanvasTexture(c); t.anisotropy = 1; return t;
+  }
+  const tinta = (c, o = {}) => new THREE.MeshStandardMaterial(Object.assign({ color: c, metalness: 0.05, roughness: 0.6 }, o));
+  const base = (c, o = {}) => new THREE.MeshBasicMaterial(Object.assign({ color: c }, o));
+  const cubo = (w, h, d, m) => new THREE.Mesh(new THREE.BoxGeometry(w, h, d), m);
+  const alone = tela(128, 128, (g, w) => {
+    const r = g.createRadialGradient(w / 2, w / 2, 0, w / 2, w / 2, w / 2);
+    r.addColorStop(0, 'rgba(255,255,255,1)'); r.addColorStop(.25, 'rgba(255,255,255,.55)'); r.addColorStop(1, 'rgba(255,255,255,0)');
+    g.fillStyle = r; g.fillRect(0, 0, w, w);
+  });
+  function bagliore(colore, scala, padre) {
+    const m = new THREE.SpriteMaterial({ map: alone, color: colore, transparent: true, depthWrite: false,
+      blending: THREE.AdditiveBlending, fog: false, opacity: 0 });
+    const s = new THREE.Sprite(m); s.scale.setScalar(scala); padre.add(s); return s;
+  }
+  const fantoccio = new THREE.Object3D();
+  function istanze(geo, mat, n, padre = scena) {
+    const m = new THREE.InstancedMesh(geo, mat, n); m.frustumCulled = false; padre.add(m);
+    return {
+      m, n,
+      metti(i, x, y, z, s = 1, rx = 0, ry = 0, rz = 0, sy = null) {
+        fantoccio.position.set(x, y, z); fantoccio.rotation.set(rx, ry, rz);
+        fantoccio.scale.set(Math.max(s, 1e-4), Math.max(sy == null ? s : sy, 1e-4), Math.max(s, 1e-4));
+        fantoccio.updateMatrix(); m.setMatrixAt(i, fantoccio.matrix);
+      },
+      nascondi(i) { fantoccio.position.set(0, -5000, 0); fantoccio.scale.setScalar(1e-4); fantoccio.updateMatrix(); m.setMatrixAt(i, fantoccio.matrix); },
+      fine() { m.instanceMatrix.needsUpdate = true; }
+    };
+  }
+
+  /* ================================================================ RILIEVO VERO (origine, km) */
+  const datiRilievo = RILIEVO || M3.rilievoDiProva();
+  const opzRilievo = Object.assign({}, CONFIG.rilievo);
+  if (!RILIEVO) opzRilievo.laghi = [Object.assign({ profondita: 60 }, datiRilievo.lagoDiProva)];
+  const ril = M3.rilievo(datiRilievo, opzRilievo);
+  scena.add(ril.gruppo);
+  const bb = datiRilievo.riquadro;
+  const yDi = (() => {            // quota in metri → y del mondo (lineare: due misure bastano)
+    const a = ril.posizione(41.73, 12.68, 0).y, b = ril.posizione(41.73, 12.68, 1000).y;
+    return q => a + (b - a) * q / 1000;
+  })();
+
+  // velo di nebbia/aria fredda: una superficie piatta alla quota «livello» che c'è solo dove il terreno sta più in basso
+  const NG = { c: 170, r: 160 };
+  const geoNebbia = new THREE.PlaneGeometry(1, 1, NG.c - 1, NG.r - 1);
+  const posN = geoNebbia.attributes.position, suolo = new Float32Array(posN.count);
+  for (let i = 0; i < NG.r; i++) for (let j = 0; j < NG.c; j++) {
+    const k = i * NG.c + j;
+    const lat = bb.lat_max - (bb.lat_max - bb.lat_min) * i / (NG.r - 1) * .995 - (bb.lat_max - bb.lat_min) * .0025;
+    const lon = bb.lon_min + (bb.lon_max - bb.lon_min) * j / (NG.c - 1) * .995 + (bb.lon_max - bb.lon_min) * .0025;
+    const p = ril.posizione(lat, lon);
+    posN.setXYZ(k, p.x, p.y, p.z); suolo[k] = p.y;
+  }
+  geoNebbia.setAttribute('suolo', new THREE.BufferAttribute(suolo, 1));
+  const matNebbia = new THREE.ShaderMaterial({
+    transparent: true, depthWrite: false, side: THREE.DoubleSide,
+    uniforms: { livello: { value: -1 }, colore: { value: new THREE.Color(0xeef2f6) }, opac: { value: 0 },
+                spessore: { value: .06 }, tempo: { value: 0 }, luce: { value: 1 } },
+    vertexShader: `attribute float suolo; uniform float livello; varying float vSp; varying vec2 vXZ;
+      void main() { vec3 p = position; p.y = max(suolo, livello) + 0.004; vSp = livello - suolo; vXZ = p.xz;
+        gl_Position = projectionMatrix * modelViewMatrix * vec4(p, 1.0); }`,
+    fragmentShader: `uniform vec3 colore; uniform float opac, spessore, tempo, luce; varying float vSp; varying vec2 vXZ;
+      void main() { float a = opac * smoothstep(0.0, spessore, vSp);
+        float n = 0.86 + 0.14 * sin(vXZ.x * 1.7 + tempo * 0.35) * sin(vXZ.y * 2.3 - tempo * 0.27);
+        a *= n; if (a < 0.003) discard; gl_FragColor = vec4(colore * luce, a); }`
+  });
+  const nebbiaRil = new THREE.Mesh(geoNebbia, matNebbia); nebbiaRil.frustumCulled = false; nebbiaRil.renderOrder = 5;
+  scena.add(nebbiaRil);
+  // velo colorato sul terreno (caldo → freddo nella scena della sera)
+  const matTerreno = new THREE.ShaderMaterial({
+    transparent: true, depthWrite: false,
+    uniforms: { colore: { value: new THREE.Color(0xf97316) }, opac: { value: 0 } },
+    vertexShader: `attribute float suolo; void main() { vec3 p = position; p.y = suolo + 0.012;
+        gl_Position = projectionMatrix * modelViewMatrix * vec4(p, 1.0); }`,
+    fragmentShader: `uniform vec3 colore; uniform float opac; void main() { gl_FragColor = vec4(colore, opac); }`
+  });
+  const veloTerreno = new THREE.Mesh(geoNebbia, matTerreno); veloTerreno.frustumCulled = false; veloTerreno.renderOrder = 4;
+  scena.add(veloTerreno);
+
+  // tracciati veri (OpenStreetMap): la strada che scende al lago di Nemi e la ferrovia per Velletri
+  function nastro(punti, raggio, colore, sopra) {
+    const pts = punti.map(([la, lo]) => ril.sopra(la, lo, sopra));
+    const curva = new THREE.CatmullRomCurve3(pts);
+    const m = new THREE.Mesh(new THREE.TubeGeometry(curva, Math.min(600, pts.length * 3), raggio, 5, false), tinta(colore, { roughness: .7 }));
+    scena.add(m); return { m, curva };
+  }
+  const sottocampiona = (a, n) => a.filter((_, i) => i % n === 0 || i === a.length - 1);
+  let percorsoStrada = TRACCIATI ? TRACCIATI.tempio.slice() : [[41.7228, 12.7082], [41.7175, 12.7065]];
+  if (ril.quota(percorsoStrada[0][0], percorsoStrada[0][1]) < ril.quota(percorsoStrada[percorsoStrada.length - 1][0], percorsoStrada[percorsoStrada.length - 1][1])) percorsoStrada.reverse();
+  const strada = nastro(sottocampiona(percorsoStrada, 2), .012, 0x3b3f46, 6);
+  const percorsoTreno = TRACCIATI ? sottocampiona(TRACCIATI.treno, 3) : [[41.79, 12.60], [41.68, 12.77]];
+  const ferrovia = nastro(percorsoTreno, .006, 0x57534e, 3);
+  const traversine = istanze(new THREE.BoxGeometry(.026, .004, .006), tinta(0x6b5a45), 900);
+  for (let i = 0; i < traversine.n; i++) {
+    const u = i / (traversine.n - 1), p = ferrovia.curva.getPointAt(u), tg = ferrovia.curva.getTangentAt(u);
+    traversine.metti(i, p.x, p.y + .008, p.z, 1, 0, Math.atan2(-tg.z, tg.x) + Math.PI / 2, 0);
+  }
+  traversine.fine();
+
+  /* ================================================================ AUTOMOBILE (metri, muso verso +x) */
+  const matFaro = base(0xfff6d6), matStop = base(0x7f1d1d), matFreccia = base(0x7c4a03), matAnti = base(0x4a0b0b);
+  function automobile(colore) {
+    const g = new THREE.Group(), m = tinta(colore, { metalness: .4, roughness: .32 });
+    const sc = cubo(4.3, .62, 1.78, m); sc.position.y = .58; g.add(sc);
+    const ca = cubo(2.3, .58, 1.6, m); ca.position.set(-.25, 1.18, 0); g.add(ca);
+    const pa = cubo(.04, .5, 1.5, tinta(0x9cc3e6, { roughness: .08, metalness: .3 })); pa.position.set(.92, 1.16, 0); pa.rotation.z = -.5; g.add(pa);
+    const lu = cubo(.04, .46, 1.5, tinta(0x9cc3e6, { roughness: .08, metalness: .3 })); lu.position.set(-1.42, 1.16, 0); lu.rotation.z = .45; g.add(lu);
+    [-1, 1].forEach(s => { const f = cubo(2.0, .4, .02, tinta(0x9cc3e6, { roughness: .08, metalness: .3 })); f.position.set(-.25, 1.2, s * .81); g.add(f); });
+    const ruote = [];
+    [[1.35, .82], [-1.35, .82], [1.35, -.82], [-1.35, -.82]].forEach(([x, z]) => {
+      const r = new THREE.Mesh(new THREE.CylinderGeometry(.34, .34, .26, 22), tinta(0x111827, { roughness: .9 }));
+      r.rotation.x = Math.PI / 2; r.position.set(x, .34, z); g.add(r); ruote.push(r);
+      const c = new THREE.Mesh(new THREE.CylinderGeometry(.2, .2, .27, 16), tinta(0x9ca3af, { metalness: .7, roughness: .3 }));
+      c.rotation.x = Math.PI / 2; c.position.copy(r.position); g.add(c);
+    });
+    const P = {};
+    P.fari = [-.6, .6].map(z => { const f = cubo(.05, .14, .34, matFaro); f.position.set(2.16, .72, z); g.add(f); return f; });
+    P.fendi = [-.68, .68].map(z => { const f = new THREE.Mesh(new THREE.CylinderGeometry(.07, .07, .05, 14), base(0x9a9a8a)); f.rotation.z = Math.PI / 2; f.position.set(2.16, .38, z); g.add(f); return f; });
+    P.stop = [-.66, .66].map(z => { const f = cubo(.05, .13, .3, matStop.clone()); f.position.set(-2.16, .76, z); g.add(f); return f; });
+    P.anti = (() => { const f = cubo(.05, .1, .16, matAnti.clone()); f.position.set(-2.16, .42, -.55); g.add(f); return f; })();  // a sinistra
+    P.frecce = [[2.15, -.82], [2.15, .82], [-2.15, -.82], [-2.15, .82]].map(([x, z]) => { const f = cubo(.08, .1, .12, matFreccia.clone()); f.position.set(x, .62, z * .98); g.add(f); return f; });
+    // bagliori (sprite) per luci accese
+    P.bFari = P.fari.map(f => { const b = bagliore(0xfff4cf, 1.1, g); b.position.copy(f.position).add(v3(.15, 0, 0)); return b; });
+    P.bFendi = P.fendi.map(f => { const b = bagliore(0xfffbe8, .9, g); b.position.copy(f.position).add(v3(.15, 0, 0)); return b; });
+    P.bStop = P.stop.map(f => { const b = bagliore(0xff3030, .7, g); b.position.copy(f.position).add(v3(-.12, 0, 0)); return b; });
+    P.bAnti = (() => { const b = bagliore(0xff1a1a, 1.6, g); b.position.copy(P.anti.position).add(v3(-.14, 0, 0)); return b; })();
+    P.bFrecce = P.frecce.map(f => { const b = bagliore(0xffa21a, .9, g); b.position.copy(f.position).add(v3(Math.sign(f.position.x) * .12, 0, 0)); return b; });
+    // targhe vuote (nessun marchio)
+    [2.17, -2.17].forEach(x => { const t = cubo(.02, .12, .52, base(0xe5e7eb)); t.position.set(x, .45, 0); g.add(t); });
+    g.userData = { ruote, P };
+    return g;
+  }
+  function luciAuto(a, o) {
+    const P = a.userData.P;
+    P.bFari.forEach(b => { b.material.opacity = o.fari || 0; });
+    P.fari.forEach(f => f.material.color.setHex((o.fari || 0) > .05 ? 0xfffbe8 : 0x9a9a8a));
+    P.bFendi.forEach(b => { b.material.opacity = o.fendi || 0; });
+    P.fendi.forEach(f => f.material.color.setHex((o.fendi || 0) > .05 ? 0xfffde8 : 0x9a9a8a));
+    P.bStop.forEach(b => { b.material.opacity = (o.posizione == null ? .45 : o.posizione); });
+    P.stop.forEach(f => f.material.color.setHex(0xd11a1a));
+    P.bAnti.material.opacity = o.anti || 0;
+    P.anti.material.color.setHex((o.anti || 0) > .05 ? 0xff2a2a : 0x4a0b0b);
+    P.bFrecce.forEach(b => { b.material.opacity = o.frecce || 0; });
+    P.frecce.forEach(f => f.material.color.setHex((o.frecce || 0) > .05 ? 0xffb020 : 0x7c4a03));
+  }
+
+  /* fascio di luce: cono con l'apice sul faro, più chiaro vicino e più tenue lontano */
+  const matFascio = (colore) => new THREE.ShaderMaterial({
+    transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, side: THREE.DoubleSide,
+    uniforms: { colore: { value: new THREE.Color(colore) }, inten: { value: 0 }, h: { value: 1 } },
+    vertexShader: `uniform float h; varying float vU; varying vec3 vN; varying vec3 vV;
+      void main() { vU = (h * 0.5 - position.y) / h; vec4 mv = modelViewMatrix * vec4(position, 1.0);
+        vN = normalize(normalMatrix * normal); vV = normalize(-mv.xyz); gl_Position = projectionMatrix * mv; }`,
+    fragmentShader: `uniform vec3 colore; uniform float inten; varying float vU; varying vec3 vN; varying vec3 vV;
+      void main() { float a = inten * pow(1.0 - clamp(vU, 0.0, 1.0), 1.3) * pow(abs(dot(vN, vV)), 1.4);
+        gl_FragColor = vec4(colore * a, a); }`
+  });
+  function fascio(lung, raggio, colore, padre) {
+    const geo = new THREE.ConeGeometry(raggio, lung, 28, 1, true);
+    const mat = matFascio(colore); mat.uniforms.h.value = lung;
+    const m = new THREE.Mesh(geo, mat); m.frustumCulled = false;
+    const g = new THREE.Group(); g.add(m); m.position.y = -lung / 2;      // apice nell'origine del gruppo, cono lungo -y
+    g.userData.mat = mat; padre.add(g); return g;
+  }
+  const punta = (g, dir) => { g.quaternion.setFromUnitVectors(v3(0, -1, 0), dir.clone().normalize()); };
+
+  /* ================================================================ STRADA NELLA NEBBIA (x 2300, metri) */
+  const XR = 2300;
+  const gR = new THREE.Group(); gR.position.x = XR; scena.add(gR);
+  const texAsf = tela(256, 256, (g, w) => {
+    g.fillStyle = '#34383f'; g.fillRect(0, 0, w, w);
+    for (let i = 0; i < 1600; i++) { const v = 62 + Math.floor(hash(i) * 60); g.fillStyle = `rgb(${v},${v},${v + 5})`; g.fillRect(hash(i + .3) * w, hash(i + .7) * w, 1 + hash(i + .9) * 2.2, 1 + hash(i + .11) * 2.2); }
+  });
+  texAsf.wrapS = texAsf.wrapT = THREE.RepeatWrapping; texAsf.repeat.set(80, 3);
+  const RL = 420;                                            // lunghezza della strada da -120 a +300
+  const asf = new THREE.Mesh(new THREE.PlaneGeometry(RL, 7.4), tinta(0xffffff, { map: texAsf, roughness: .55, metalness: .1 }));
+  asf.rotation.x = -Math.PI / 2; asf.position.set(90, 0, 0); gR.add(asf);
+  [-1, 1].forEach(s => {
+    const b = new THREE.Mesh(new THREE.PlaneGeometry(RL, 9), tinta(0x3d5233, { roughness: 1 })); b.rotation.x = -Math.PI / 2; b.position.set(90, -.02, s * 8.2); gR.add(b);
+    const l = new THREE.Mesh(new THREE.PlaneGeometry(RL, .15), tinta(0xe5e7eb, { roughness: .6 })); l.rotation.x = -Math.PI / 2; l.position.set(90, .012, s * 3.45); gR.add(l);
+  });
+  // piazzola di sosta a destra (scena 15)
+  const piazzola = new THREE.Mesh(new THREE.PlaneGeometry(40, 3.2), tinta(0xffffff, { map: texAsf, roughness: .6 }));
+  piazzola.rotation.x = -Math.PI / 2; piazzola.position.set(60, .004, 5.2); gR.add(piazzola);
+  const matLinea = tinta(0xe5e7eb, { roughness: .6, emissive: 0x000000 });
+  const trattini = istanze(new THREE.BoxGeometry(4.5, .02, .15), matLinea, 40, gR);
+  const matDelin = tinta(0xf1f5f9, { roughness: .7 });
+  const delin = istanze(new THREE.BoxGeometry(.1, 1.05, .1), matDelin, 20, gR);
+  const catar = istanze(new THREE.BoxGeometry(.03, .14, .08), base(0xffb020), 20, gR);
+  // paletti di misura (scena 6) ogni 10 m, con il numero
+  const PALI = [];
+  for (let m = 10; m <= 100; m += 10) {
+    const g = new THREE.Group(); g.position.set(m, 0, 4.6); gR.add(g);
+    const p = cubo(.12, 2.2, .12, tinta(0xf8fafc)); p.position.y = 1.1; g.add(p);
+    const tex = tela(256, 128, (c, w, h) => { c.fillStyle = '#facc15'; c.fillRect(0, 0, w, h); c.fillStyle = '#111827'; c.font = 'bold 70px sans-serif'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText(m + ' m', w / 2, h / 2 + 4); });
+    const cart = new THREE.Mesh(new THREE.PlaneGeometry(1.5, .75), tinta(0xffffff, { map: tex, roughness: .6 })); cart.position.set(0, 2.4, 0); cart.rotation.y = -Math.PI / 2; g.add(cart);
+    const cr = cubo(.04, .8, 1.56, tinta(0x111827)); cr.position.set(.03, 2.4, 0); g.add(cr);
+    PALI.push(g);
+  }
+  // le tre auto
+  const autoA = automobile(0x1d4ed8), autoB = automobile(0x9ca3af), autoC = automobile(0xb45309);
+  [autoA, autoB, autoC].forEach(a => gR.add(a));
+  // fasci di luce dell'auto blu
+  const fasciAbb = [-.6, .6].map(z => { const f = fascio(70, 9, 0xfff6dc, autoA); f.position.set(2.2, .72, z); return f; });
+  const fasciAnab = [-.6, .6].map(z => { const f = fascio(32, 3.6, 0xfff6dc, autoA); f.position.set(2.2, .72, z); return f; });
+  const fasciFendi = [-.68, .68].map(z => { const f = fascio(14, 5.5, 0xfffbe8, autoA); f.position.set(2.2, .38, z); return f; });
+  fasciAbb.forEach(f => punta(f, v3(1, .035, 0)));
+  fasciAnab.forEach(f => punta(f, v3(1, -.04, 0)));
+  fasciFendi.forEach((f, i) => punta(f, v3(1, -.05, i ? .25 : -.25)));
+  const fasciC = [-.6, .6].map(z => { const f = fascio(30, 3.4, 0xfff6dc, autoC); f.position.set(2.2, .72, z); punta(f, v3(1, -.04, 0)); return f; });
+  // muro di luce davanti al parabrezza (abbaglianti) e riflesso rosso sul parabrezza di chi segue (antinebbia)
+  const muro = bagliore(0xffffff, 1, gR); muro.scale.set(16, 9, 1);
+  const riflessoRosso = bagliore(0xff2a2a, 2.4, autoB); riflessoRosso.position.set(1.0, 1.18, 0);
+  // fascia del campo visivo (scena 11) e barre dello spazio di arresto
+  const campo = new THREE.Mesh(new THREE.PlaneGeometry(50, 3.3), base(0x22c55e, { transparent: true, opacity: 0, depthWrite: false, fog: false }));
+  campo.rotation.x = -Math.PI / 2; gR.add(campo);
+  const lineaCampo = cubo(.35, .06, 3.5, base(0xfacc15, { fog: false })); gR.add(lineaCampo);
+  const barraArr = cubo(1, .1, .5, base(0xef4444, { fog: false })); gR.add(barraArr);
+  const barraDist = cubo(1, .08, .25, base(0xfacc15, { fog: false })); gR.add(barraDist);
+  // giubbotto ad alta visibilità (scena 15)
+  const giubbotto = new THREE.Group(); gR.add(giubbotto);
+  (() => {
+    const mg = tinta(0xd9f99d, { emissive: 0x4d7c0f, emissiveIntensity: .35, roughness: .7 });
+    const corpo = cubo(.62, .74, .1, mg); giubbotto.add(corpo);
+    [-1, 1].forEach(s => { const sp = cubo(.16, .2, .1, mg); sp.position.set(s * .23, .45, 0); giubbotto.add(sp); });
+    [-.12, .16].forEach(y => { const f = cubo(.64, .06, .11, tinta(0xe5e7eb, { metalness: .8, roughness: .2, emissive: 0x9ca3af, emissiveIntensity: .5 })); f.position.y = y; giubbotto.add(f); });
+    const scollo = cubo(.2, .28, .12, tinta(0x1f2937)); scollo.position.set(0, .26, 0); giubbotto.add(scollo);
+  })();
+  const nebbia = new THREE.FogExp2(0xc7cfd6, .03);
+  const densita = V => 1.732 / V;                // FogExp2: contrasto al 5% quando densità × distanza = √3
+
+  /* ================================================================ MOLECOLE E GOCCIOLINA (x 2000) */
+  const XM = 2000;
+  const gM = new THREE.Group(); gM.position.x = XM; scena.add(gM);
+  const bolla = new THREE.Mesh(new THREE.SphereGeometry(1.6, 40, 28), tinta(0xbfe3ff, { transparent: true, opacity: .12, roughness: .1, depthWrite: false, side: THREE.DoubleSide }));
+  bolla.position.y = 1.6; gM.add(bolla);
+  const NV = 70;
+  const vapore = istanze(new THREE.SphereGeometry(.085, 12, 10), tinta(0x93c5fd, { roughness: .25, emissive: 0x1e3a8a, emissiveIntensity: .35 }), NV, gM);
+  const vaporeH = istanze(new THREE.SphereGeometry(.05, 10, 8), tinta(0xf1f5f9, { roughness: .3 }), NV * 2, gM);
+  const goccia = new THREE.Mesh(new THREE.SphereGeometry(1, 40, 28), tinta(0x7cc4ff, { transparent: true, opacity: .78, roughness: .05, metalness: .15 }));
+  gM.add(goccia);
+  const termM = (() => {           // termometro: tubo, bulbo, colonna rossa e tacca del punto di rugiada
+    const g = new THREE.Group(), h = 2.2;
+    const tubo = new THREE.Mesh(new THREE.CylinderGeometry(.08, .08, h, 16, 1, true), tinta(0xdfefff, { transparent: true, opacity: .25, depthWrite: false, side: THREE.DoubleSide }));
+    tubo.position.y = h / 2 + .14; g.add(tubo);
+    const bulbo = new THREE.Mesh(new THREE.SphereGeometry(.14, 16, 12), tinta(0xdc2626, { roughness: .3 })); bulbo.position.y = .08; g.add(bulbo);
+    const col = new THREE.Mesh(new THREE.CylinderGeometry(.045, .045, 1, 10), tinta(0xdc2626, { roughness: .3, emissive: 0x5a0000 })); g.add(col);
+    for (let i = 0; i <= 10; i++) { const t = cubo(i % 5 ? .07 : .13, .012, .012, base(0xe2e8f0)); t.position.set(.14, .14 + h * i / 10, 0); g.add(t); }
+    const rug = cubo(.3, .03, .03, base(0x38bdf8)); rug.position.set(.06, .14 + h * .32, 0); g.add(rug);
+    g.userData = { h, col, rug };
+    g.livello = u => { const hh = Math.max(.02, h * clamp(u)); col.scale.y = hh; col.position.y = .14 + hh / 2; };
+    g.punto = u => g.localToWorld(v3(0, .14 + h * clamp(u), 0));
+    return g;
+  })();
+  termM.position.set(2.5, .3, 0); gM.add(termM);
+  const U_RUG = .32;
+  // capello (sezione) e milioni di gocce (scena 5)
+  const XH = 14;
+  const capello = new THREE.Mesh(new THREE.CylinderGeometry(3.5, 3.5, 22, 48), tinta(0x5b3a1e, { roughness: .55 }));
+  capello.rotation.z = Math.PI / 2; capello.position.set(XH, 3.5, -4.2); gM.add(capello);
+  const scaglie = istanze(new THREE.TorusGeometry(3.52, .06, 6, 48), tinta(0x4a2e16, { roughness: .6 }), 14, gM);
+  for (let i = 0; i < 14; i++) scaglie.metti(i, XH - 10 + i * 1.5, 3.5, -4.2, 1, 0, Math.PI / 2, 0);
+  scaglie.fine();
+  const goccia5 = new THREE.Mesh(new THREE.SphereGeometry(.5, 32, 22), tinta(0x9fd3ff, { transparent: true, opacity: .9, roughness: .05, metalness: .1, emissive: 0x2563eb, emissiveIntensity: .55 }));
+  goccia5.position.set(XH + 1, .5, 1.2); gM.add(goccia5);
+  const NM = 2600;
+  const milioni = istanze(new THREE.SphereGeometry(.5, 8, 6), tinta(0xcfe8ff, { roughness: .2, emissive: 0x335577, emissiveIntensity: .3 }), NM, gM);
+  const cuboM = new THREE.LineSegments(new THREE.EdgesGeometry(new THREE.BoxGeometry(80, 80, 80)), new THREE.LineBasicMaterial({ color: 0xfacc15, transparent: true, opacity: 0 }));
+  cuboM.position.set(XH, 40, 0); gM.add(cuboM);
+
+  /* ================================================================ LUCE NELLA GOCCIA (x 2040) */
+  const XL = 2040;
+  const gL = new THREE.Group(); gL.position.x = XL; scena.add(gL);
+  const gocciaL = new THREE.Mesh(new THREE.SphereGeometry(1, 48, 32), tinta(0x9fd3ff, { transparent: true, opacity: .55, roughness: .02, metalness: .2, depthWrite: false }));
+  gocciaL.position.y = 1.6; gL.add(gocciaL);
+  const nucleo = bagliore(0xfff3c4, 1.6, gL); nucleo.position.copy(gocciaL.position);
+  const lampada = new THREE.Group(); lampada.position.set(-6.5, 1.6, 0); gL.add(lampada);
+  (() => {
+    const c = new THREE.Mesh(new THREE.CylinderGeometry(.5, .32, .8, 24, 1, true), tinta(0x6b7280, { metalness: .7, roughness: .3, side: THREE.DoubleSide }));
+    c.rotation.z = -Math.PI / 2; lampada.add(c);
+    const v = new THREE.Mesh(new THREE.CircleGeometry(.48, 24), base(0xfff3c4)); v.rotation.y = Math.PI / 2; v.position.x = .41; lampada.add(v);
+  })();
+  const bLampada = bagliore(0xfff3c4, 2.2, lampada); bLampada.position.x = .5;
+  const matRaggio = (c) => base(c, { transparent: true, opacity: 0, depthWrite: false, blending: THREE.AdditiveBlending });
+  const raggioIn = new THREE.Mesh(new THREE.CylinderGeometry(.06, .06, 1, 10), matRaggio(0xffe9a8)); gL.add(raggioIn);
+  const NR = 22, DIR_R = [];
+  for (let i = 0; i < NR; i++) {
+    // direzioni spalmate sulla sfera (spirale di Fibonacci), la numero 0 torna indietro verso la lampada
+    const yy = 1 - 2 * (i + .5) / NR, r = Math.sqrt(1 - yy * yy), a = i * 2.39996;
+    DIR_R.push(i === 0 ? v3(-1, 0, 0) : v3(Math.cos(a) * r, yy, Math.sin(a) * r));
+  }
+  const raggiOut = DIR_R.map((d, i) => {
+    const m = new THREE.Mesh(new THREE.CylinderGeometry(.03, .03, 1, 8), matRaggio(i === 0 ? 0xffb020 : 0xfff3c4));
+    gL.add(m); return m;
+  });
+  function metteRaggio(m, da, a) {
+    const d = a.clone().sub(da), l = Math.max(d.length(), 1e-4);
+    m.scale.set(1, l, 1); m.position.copy(da).add(a).multiplyScalar(.5);
+    m.quaternion.setFromUnitVectors(v3(0, 1, 0), d.normalize());
+  }
+  const occhio = new THREE.Group(); occhio.position.set(-6.5, 3.3, 0); gL.add(occhio);
+  (() => {        // segno dell'occhio di chi guarda (schema, sopra la lampada)
+    const sc = new THREE.Mesh(new THREE.SphereGeometry(.32, 24, 16), tinta(0xf8fafc, { roughness: .3 })); sc.scale.set(1, .62, 1); occhio.add(sc);
+    const ir = new THREE.Mesh(new THREE.CircleGeometry(.15, 20), base(0x2563eb)); ir.rotation.y = Math.PI / 2; ir.position.x = .33; occhio.add(ir);
+    const pu = new THREE.Mesh(new THREE.CircleGeometry(.07, 16), base(0x0b1220)); pu.rotation.y = Math.PI / 2; pu.position.x = .335; occhio.add(pu);
+  })();
+  const NGL = 160;
+  const gocceL = istanze(new THREE.SphereGeometry(.09, 8, 6), tinta(0xcfe8ff, { transparent: true, opacity: .6, roughness: .1 }), NGL, gL);
+  for (let i = 0; i < NGL; i++) {
+    const x = -4 + hash(i + .1) * 11, y = hash(i + .2) * 4, z = -4 + hash(i + .3) * 8;
+    if (Math.hypot(x, y - 1.6, z) < 1.6) gocceL.nascondi(i); else gocceL.metti(i, x, y, z, .6 + hash(i + .4) * .8);
+  }
+  gocceL.fine();
+
+  /* ================================================================ GOMMA E ASFALTO (x 2080) */
+  const XG = 2080;
+  const gG = new THREE.Group(); gG.position.x = XG; scena.add(gG);
+  const lastra = cubo(7, .8, 3.2, tinta(0x3a3e45, { roughness: .9 })); lastra.position.y = -.4; gG.add(lastra);
+  const sassi = istanze(new THREE.DodecahedronGeometry(.09, 0), tinta(0x6b7280, { roughness: .8 }), 220, gG);
+  for (let i = 0; i < 220; i++) sassi.metti(i, -3.4 + hash(i + .5) * 6.8, -.02 + hash(i + .6) * .03, -1.5 + hash(i + .7) * 3, .6 + hash(i + .8) * .9, hash(i) * 3, hash(i + .2) * 3, 0);
+  sassi.fine();
+  const velo2 = cubo(7, .06, 3.2, tinta(0x60a5fa, { transparent: true, opacity: 0, roughness: .03, metalness: .1, depthWrite: false })); velo2.position.y = .05; gG.add(velo2);
+  const ruota = new THREE.Group(); ruota.position.set(0, 3.0, 0); gG.add(ruota);
+  (() => {
+    const g = new THREE.Mesh(new THREE.TorusGeometry(2.3, .72, 20, 64), tinta(0x1f2937, { roughness: .85 })); ruota.add(g);
+    for (let i = 0; i < 40; i++) {                      // tasselli del battistrada (scolpitura)
+      const a = i / 40 * 6.283, b = cubo(.36, .24, 1.3, tinta(0x111827, { roughness: .9 }));
+      b.position.set(Math.cos(a) * 3.02, Math.sin(a) * 3.02, 0); b.rotation.z = a; ruota.add(b);
+    }
+    const cer = new THREE.Mesh(new THREE.CylinderGeometry(1.6, 1.6, 1.0, 40), tinta(0x9ca3af, { metalness: .75, roughness: .3 }));
+    cer.rotation.x = Math.PI / 2; ruota.add(cer);
+  })();
+  const gocceG = istanze(new THREE.SphereGeometry(.07, 8, 6), tinta(0x93c5fd, { roughness: .05, transparent: true, opacity: .85 }), 60, gG);
+  const frecciaPresa = (() => {
+    const g = new THREE.Group(), m = base(0x22c55e, { transparent: true, opacity: 0 });
+    const st = new THREE.Mesh(new THREE.CylinderGeometry(.08, .08, 1.6, 10), m); st.rotation.z = Math.PI / 2; g.add(st);
+    const pu = new THREE.Mesh(new THREE.ConeGeometry(.22, .45, 14), m); pu.rotation.z = -Math.PI / 2; pu.position.x = 1.0; g.add(pu);
+    g.userData.m = m; g.position.set(-1.0, .5, 1.8); gG.add(g); return g;
+  })();
+  const frecciaFren = (() => {
+    const g = new THREE.Group(), m = base(0xef4444, { transparent: true, opacity: 0 });
+    const st = new THREE.Mesh(new THREE.CylinderGeometry(.08, .08, 1, 10), m); st.rotation.z = Math.PI / 2; st.position.x = .5; g.add(st);
+    const pu = new THREE.Mesh(new THREE.ConeGeometry(.22, .45, 14), m); pu.rotation.z = -Math.PI / 2; pu.position.x = 1.2; g.add(pu);
+    g.userData = { m, st, pu }; g.position.set(-1.0, .9, 1.8); gG.add(g); return g;
+  })();
+
+  /* ================================================================ TRENO (sul rilievo, scena 17) */
+  const treno = new THREE.Group(); scena.add(treno);
+  const vagoni = [0, 1, 2, 3].map(i => {
+    const v = new THREE.Group();
+    const c = cubo(.075, .03, .026, tinta(i === 0 ? 0x1d4ed8 : 0xe5e7eb, { roughness: .5 })); c.position.y = .018; v.add(c); c.scale.set(1.6, 1.6, 1.6);
+    const f = cubo(.072, .008, .027, tinta(0x1d4ed8)); f.position.y = .025; v.add(f);
+    treno.add(v); return v;
+  });
+  const bTreno = bagliore(0xfff4cf, .05, treno);
+  // auto sul rilievo (scena 1): stessa auto, ingrandita (schema)
+  const autoRil = automobile(0x1d4ed8); autoRil.scale.setScalar(.008); scena.add(autoRil);
+  const bAutoRil = bagliore(0xfff4cf, .09, scena);
+
+  /* ================================================================ TELECAMERA */
+  const ins = (r) => M3.distanzaPerInquadrare(r, camera, .9);
+  const K = [];
+  const chiave = (t, b, az, el, d, extra = {}) => K.push(Object.assign({ t, bersaglio: b, az, el, dist: d, fov: b[0] > 2200 ? 40 : 30 }, extra));
+  const tieni = (k, b, az, el, d) => chiave(E(k) - .12, b, az, el, d);
+  const R = (lat, lon, m = 0) => ril.sopra(lat, lon, m).toArray();
+  const strM = (x, y, z) => [XR + x, y, z];
+  const CUT = [];                                     // tagli: si passa attraverso il velo bianco
+  const taglia = (tc, prima, dopo) => { CUT.push(tc); chiave(tc - .05, ...prima); chiave(tc + .05, ...dopo); };
+  // la strada del lago di Nemi: punto di mezzo per inquadrarla
+  const pMezzo = percorsoStrada[Math.floor(percorsoStrada.length * .5)];
+  // 0: alba, la strada scende verso il lago di Nemi e sparisce nel banco
+  chiave(0, R(pMezzo[0], pMezzo[1], 60), 206, 40, 8.5);
+  chiave(Math.min(parola(0, 'curva') + .5, E(0) - 2.5), R(pMezzo[0], pMezzo[1], 30), 214, 32, 6.2);
+  tieni(0, R(pMezzo[0], pMezzo[1], 30), 214, 32, 6.2);
+  // 1: la sera prima, orbita lenta sui Colli Albani
+  chiave(S(1) + 1.6, R(41.728, 12.685, 0), 4, 44, 15.5);
+  chiave(Math.max(parola(1, 'perde') - .5, S(1) + 3.2), R(41.728, 12.685, 0), 16, 44, 15.0);
+  tieni(1, R(41.728, 12.685, 0), 16, 44, 15.0);
+  // 2: l'aria fredda scende nelle conche (carrellata), poi ferma per la scheda
+  chiave(S(2) + 1.4, R(41.722, 12.688, 0), 8, 40, 9.5);
+  chiave(Math.min(parola(2, 'scivola') - .3, E(2) - 4), R(41.719, 12.690, 0), 24, 38, 8.6);
+  tieni(2, R(41.719, 12.690, 0), 24, 38, 8.6);
+  // 3: dentro una bolla d'aria (molecole, termometro)
+  taglia(S(3), [R(41.719, 12.690, 0), 24, 38, 8.6], [[XM + .9, 1.7, 0], 0, 10, ins(2.7)]);
+  chiave(S(3) + 1.2, [XM + .9, 1.7, 0], 6, 10, ins(2.5));
+  tieni(3, [XM + .9, 1.7, 0], 6, 10, ins(2.5));
+  // 4: gocciolina e capello, poi gru all'indietro sui milioni di gocce
+  chiave(S(4) + 1.4, [XM + XH, 3.2, 0], 0, 14, ins(10));
+  const tMil = Math.max(parola(4, 'milioni') - .8, S(4) + 4.5);
+  chiave(tMil, [XM + XH, 3.2, 0], 0, 14, ins(10));
+  chiave(tMil + 2.4, [XM + XH, 40, 0], 10, 22, ins(90));
+  tieni(4, [XM + XH, 40, 0], 10, 22, ins(90));
+  // 5: la strada con i paletti di misura, da dietro l'auto
+  taglia(S(5), [[XM + XH, 40, 0], 10, 22, ins(90)], [strM(30, 3, 0), 90, 16, 34]);
+  chiave(S(5) + 1.3, strM(32, 2.5, 0), 90, 14, 30);
+  tieni(5, strM(32, 2.5, 0), 90, 14, 30);
+  // 6: la luce nella goccia
+  taglia(S(6), [strM(32, 2.5, 0), 90, 14, 30], [[XL - 2.4, 1.9, 0], 0, 8, ins(4.4)]);
+  chiave(Math.max(parola(6, 'indietro') - 1.2, S(6) + 3), [XL - 2.4, 1.9, 0], 0, 8, ins(4.4));
+  chiave(Math.max(parola(6, 'indietro') + .6, S(6) + 4.8), [XL - 2.4, 2.0, 0], 18, 14, ins(4.6));
+  tieni(6, [XL - 2.4, 2.0, 0], 18, 14, ins(4.6));
+  // 7: abbaglianti (orbita da dietro di lato)
+  taglia(S(7), [[XL - 2.4, 2.0, 0], 18, 14, ins(4.6)], [strM(5, 1.6, 1.75), 68, 16, 23]);
+  chiave(S(7) + 2.2, strM(6, 1.6, 1.75), 76, 16, 22);
+  tieni(7, strM(6, 1.6, 1.75), 76, 16, 22);
+  // 8: anabbaglianti e fendinebbia (davanti, carrellata frontale)
+  chiave(S(8) + 1.4, strM(5, .9, 1.75), 240, 13, 15);
+  chiave(Math.max(parola(8, 'fendinebbia') - .6, S(8) + 3.6), strM(4, .8, 1.75), 255, 11, 13);
+  tieni(8, strM(4, .8, 1.75), 255, 11, 13);
+  // 9: da dietro, la luce antinebbia e chi segue
+  chiave(S(9) + 1.5, strM(-5, 1.0, 1.75), 78, 18, 32);
+  tieni(9, strM(-5, 1.0, 1.75), 78, 18, 32);
+  // 10: dall'alto, lo spazio che vedi e lo spazio di arresto
+  chiave(S(10) + 1.5, strM(26, 0, 1.75), 90, 20, 75);
+  tieni(10, strM(26, 0, 1.75), 90, 20, 75);
+  // 11: la gomma sull'asfalto bagnato
+  taglia(S(11), [strM(26, 0, 1.75), 90, 20, 75], [[XG, 1.2, 0], 20, 14, ins(4.2)]);
+  chiave(S(11) + 1.2, [XG, 1.0, 0], 28, 12, ins(3.8));
+  tieni(11, [XG, 1.0, 0], 28, 12, ins(3.8));
+  // 12-14: di nuovo sulla strada
+  taglia(S(12), [[XG, 1.0, 0], 28, 12, ins(3.8)], [strM(14, 1, 1.75), 72, 22, 36]);
+  chiave(S(12) + 1.2, strM(16, 1, 1.75), 80, 22, 36);
+  tieni(12, strM(16, 1, 1.75), 80, 22, 36);
+  chiave(S(13) + 1.4, strM(16, 1, 0), 84, 24, 38);
+  tieni(13, strM(16, 1, 0), 84, 24, 38);
+  chiave(S(14) + 1.4, strM(52, 1, 3.8), 50, 22, 30);
+  chiave(S(14) + 3.8, strM(58, 1, 4.6), 330, 20, 22);
+  tieni(14, strM(58, 1, 4.6), 330, 20, 22);
+  // 15: il sole sui Colli Albani (orbita larga)
+  taglia(S(15), [strM(58, 1, 4.6), 330, 20, 22], [R(41.728, 12.685, 0), 350, 40, 15.5]);
+  chiave(Math.max(parola(15, 'goccioline') - .7, S(15) + 2.6), R(41.728, 12.685, 0), 10, 40, 15.5);
+  tieni(15, R(41.728, 12.685, 0), 10, 40, 15.5);
+  // 16: il treno, poi la chiusura
+  const pTreno = ferrovia.curva.getPointAt(.545).toArray();
+  chiave(S(16) + 1.6, pTreno, 30, 36, 9);
+  chiave(TOTAL, pTreno, 30, 36, 9);
+  const cam = M3.telecamera(camera, K, { estensione: 260 });
+
+  /* ================================================================ SCHEDE */
+  const SCH = [];
+  const scheda = (id, titolo, sotto, punto, verso, inizio, fine, colore) => SCH.push({ id, titolo, sotto, punto, verso, inizio, fine, colore });
+  const vs = (dx, dy) => ORIZ ? { dx: dx * 1.4, dy: dy * .7 } : { dx, dy };
+  const inG = (g, x, y, z) => () => g.localToWorld(v3(x, y, z));
+  const sulR = (lat, lon, m) => () => ril.sopra(lat, lon, m);
+  const fermo0 = Math.min(parola(0, 'curva') + .5, E(0) - 2.5);
+  scheda('domanda', 'Da dove arriva?', 'E COME SI GUIDA LÀ DENTRO?', null, null, Math.max(parola(0, 'arriva') - .3, fermo0 + .1), E(0) - .3);
+  scheda('terreno', 'Il terreno si raffredda', 'PERDE CALORE VERSO LO SPAZIO', sulR(41.735, 12.672, 0), vs(-120, -300),
+    Math.max(parola(1, 'perde') - .3, S(1) + 1.7), E(1) - .5, '#2e90fa');
+  const fermo2 = Math.min(parola(2, 'scivola') - .3, E(2) - 4);
+  scheda('scende', "L'aria fredda scende", 'E SI RACCOGLIE NELLE CONCHE', sulR(41.715, 12.700, 15), vs(160, -280),
+    fermo2 + .1, E(2) - .3, '#60a5fa');
+  const tVap = Math.max(parola(3, 'vapore') - .2, S(3) + .4), tRug = Math.max(parola(3, 'rugiada') - .3, tVap + 2.2);
+  scheda('vapore', 'Vapore acqueo', 'INVISIBILE', inG(gM, -1.1, 2.7, 0), vs(-170, -300), tVap, tRug - .2, '#60a5fa');
+  scheda('rugiada', 'Punto di rugiada', 'IL VAPORE DIVENTA ACQUA', () => termM.punto(U_RUG), vs(-260, -260), tRug, E(3) - .3, '#38bdf8');
+  scheda('goccia', 'Goccioline', 'ACQUA LIQUIDA', inG(gM, 0, 2.3, 0), vs(-60, 320), Math.max(parola(3, 'goccioline') - .1, tRug + 1), E(3) - .3, '#2e90fa');
+  const tMis = Math.max(parola(4, 'misura') - .3, S(4) + 1.5), tCap = Math.max(parola(4, 'capello') - .3, tMis + 1.4);
+  scheda('misura', 'Circa 0,01 mm', 'UN CENTESIMO DI MILLIMETRO', inG(gM, XH + 1, 1.0, 1.2), vs(-150, 300), tMis, tMil - .1, '#2e90fa');
+  scheda('capello', 'Un capello', 'MOLTO PIÙ GROSSO', inG(gM, XH - 4, 7.0, -4.2), vs(-60, -300), tCap, tMil - .1, '#a16207');
+  scheda('milioni', 'Milioni in un metro cubo', 'UNA NUVOLA APPOGGIATA A TERRA', null, null, Math.max(parola(4, 'nuvola') - .6, tMil + 2.5), E(4) - .3);
+  const t1km = Math.max(parola(5, 'chilometro') - .4, S(5) + .4), t50 = Math.max(parola(5, 'banco') - .2, t1km + 2.2);
+  scheda('v1km', 'Nebbia: sotto 1 km', 'DI VISIBILITÀ', null, null, t1km, t50 - .2);
+  scheda('v50', 'Banco fitto: sotto 50 m', 'IN POCHI SECONDI', inG(gR, 50, 2.75, 4.6), vs(-230, 230), t50 + .6, E(5) - .3, '#facc15');
+  const tDif = Math.max(parola(6, 'rimbalza') - .3, S(6) + 1.0), tInd = Math.max(parola(6, 'indietro') - .2, tDif + 1.4);
+  scheda('diffusa', 'Luce diffusa', 'RIMBALZA IN TUTTE LE DIREZIONI', inG(gL, 0, 2.6, 0), vs(120, -300), tDif, tInd - 1.3, '#facc15');
+  const tInd2 = Math.max(parola(6, 'indietro') + .7, S(6) + 4.9);
+  scheda('indietro', 'Una parte torna indietro', 'VERSO CHI GUARDA', inG(gL, -6.5, 3.6, 0), vs(160, -260), tInd2, E(6) - .3, '#f59e0b');
+  const tMuro = Math.max(parola(7, 'muro') - .8, S(7) + 2.4);
+  scheda('abbaglianti', 'Abbaglianti: muro di luce', 'LA NEBBIA LA RIMANDA AGLI OCCHI', inG(gR, 12, 2.2, 1.75), vs(-60, -330), tMuro, E(7) - .3, '#facc15');
+  const tAnab = Math.max(parola(8, 'anabbaglianti') - .2, S(8) + 1.5), tFen = Math.max(parola(8, 'fendinebbia') + 1.2, S(8) + 4.0);
+  scheda('anab', 'Anabbaglianti', 'FASCIO PIÙ BASSO', () => autoA.localToWorld(v3(2.2, .8, -.6)), vs(-120, -300), tAnab, tFen - 1.4, '#facc15');
+  scheda('fendi', 'Fendinebbia anteriori', 'AIUTANO A VEDERE LE STRISCE', () => autoA.localToWorld(v3(2.2, .38, .68)), vs(-90, 300), tFen, E(8) - .3, '#facc15');
+  const tObb = Math.max(parola(9, 'accesa') - .4, S(9) + 1.6), tLegg = Math.max(parola(9, 'leggera') - .3, tObb + 2.5);
+  const tViet = Math.max(parola(9, 'vietato') - .4, tLegg + 1.5);
+  scheda('obbl', 'Sotto 50 m: obbligatoria', 'LUCE POSTERIORE ANTINEBBIA', () => autoA.localToWorld(v3(-2.2, .42, -.55)), vs(-170, -200), tObb, tLegg - .25, '#ef4444');
+  scheda('vietata', 'Sopra 50 m: vietata', 'ABBAGLIA CHI TI SEGUE', () => autoB.localToWorld(v3(1.0, 1.18, 0)), vs(170, -230), tViet, E(9) - .3, '#ef4444');
+  scheda('fermati', 'Fermati dentro lo spazio che vedi', 'SE VEDI 50 m, FRENA IN MENO DI 50 m', inG(gR, 52.5, .2, 1.75), vs(-150, -300),
+    Math.max(parola(10, 'regola') - .2, S(10) + 1.6), E(10) - .3, '#22c55e');
+  scheda('presa', 'Asfalto bagnato: meno presa', 'LA FRENATA SI ALLUNGA', inG(gG, 0, .1, 1.2), vs(-80, 310), Math.max(parola(11, 'presa') - .6, S(11) + .5), E(11) - .3, '#60a5fa');
+  const tDis = Math.max(parola(12, 'distanza') - .3, S(12) + .5), tLuc = Math.max(parola(12, 'luci') - .3, tDis + 1.6);
+  scheda('distanza', 'Più distanza', 'DA CHI TI PRECEDE', () => barraDist.localToWorld(v3(0, 0, 0)), vs(-60, 310), tDis, E(12) - .3, '#facc15');
+  scheda('luci', 'Non seguire le sue luci', 'NON VEDE MEGLIO DI TE', () => autoB.localToWorld(v3(-2.2, .8, 0)), vs(-60, -320), tLuc, E(12) - .3, '#ef4444');
+  scheda('sorpassi', 'Niente sorpassi', "CHI ARRIVA COMPARE ALL'ULTIMO", null, null, Math.max(parola(13, 'sorpassi') - .3, S(13) + 1.5), E(13) - .3, '#ef4444');
+  const tFre = Math.max(parola(14, 'frecce') - .4, S(14) + 4.0), tGiu = Math.max(parola(14, 'giubbotto') - .5, tFre + 1.8);
+  scheda('frecce', 'Quattro frecce', 'FUORI DALLA CARREGGIATA', () => autoA.localToWorld(v3(2.15, .7, .82)), vs(-140, -310), tFre, tGiu - .2, '#f59e0b');
+  scheda('giubbotto', 'Giubbotto ad alta visibilità', 'PRIMA DI SCENDERE', () => giubbotto.localToWorld(v3(0, .3, 0)), vs(-120, -300), tGiu + .4, E(14) - .3, '#84cc16');
+  scheda('sole', 'Il sole la dissolve', 'LE GOCCE TORNANO VAPORE', sulR(41.715, 12.700, 20), vs(150, -290), Math.max(parola(15, 'goccioline') - .4, S(15) + 2.4), E(15) - .3, '#f59e0b');
+  const tTreno = Math.max(parola(16, 'treno') - .5, S(16) + 2.0), t112 = Math.max(parola(16, 'emergenza') - .2, tTreno + 1.6);
+  scheda('partire', 'Devo partire adesso?', 'SE PUOI, ASPETTA O PRENDI IL TRENO', null, null, Math.max(parola(16, 'partire') - .3, S(16) + 1.7), t112 - .2);
+  scheda('112', 'In emergenza chiama il 112', 'NUMERO UNICO DI EMERGENZA', null, null, t112, E(16) - 2.4, '#ef4136');
+  scheda('fine', 'Protezione Civile', 'GRUPPO COMUNALE · GENZANO DI ROMA', null, null, E(16) - 2.2, TOTAL + 1);
+  const PROBLEMI_TEMPI = M3.controllaTempi(cam, SCH.map(s => ({ id: s.id, inizio: s.inizio, fine: s.fine })), []);
+  PROBLEMI_TEMPI.forEach(p => console.warn('Controllo tempi:', p.chi.join(', '), '·', p.dettagli));
+
+  const fonte = document.getElementById('fonte');
+  fonte.style.fontFamily = IMP.ENTI[ente].font.testo;
+  const visib = document.getElementById('visib');
+  const sceneA = t => { let k = 0; SC.forEach((s, i) => { if (t >= s.inizio) k = i; }); return k; };
+  let tAttuale = 0, proiezioni = {};
+
+  /* ================================================================ ANIMAZIONE (tutto calcolato da t) */
+  const frac = x => x - Math.floor(x);
+  // velocità dell'auto blu (m/s) nelle scene di strada: le strisce e i paletti scorrono all'indietro
+  function velocita(t) {
+    if (t < S(7)) return 0;
+    if (t < S(10)) return 12;
+    if (t < S(12)) return 0;
+    if (t < S(14)) return 10;
+    return 10 * (1 - liscia(prog(t, S(14) + .4, 2.6)));
+  }
+  function percorso(t) {          // metri percorsi dall'inizio della scena 7 (integrale a passi fissi, deterministico)
+    if (t <= S(7)) return 0;
+    let d = 0;
+    for (let x = S(7); x < t; x += .05) d += velocita(Math.min(x + .025, t)) * Math.min(.05, t - x);
+    return d;
+  }
+  // fase dell'agitazione delle molecole: veloce col caldo, lenta col freddo (integrale)
+  const tFreddo0 = S(3) + .6, tFreddo1 = () => parola(3, 'rugiada');
+  const caldo = t => 1 - liscia(prog(t, tFreddo0, Math.max(tFreddo1() - tFreddo0, 1)));
+  function faseMol(t) { let f = 0; for (let x = S(3); x < t; x += .05) f += (.35 + 1.6 * caldo(x)) * Math.min(.05, t - x); return f; }
+  const BASE_V = [];
+  for (let i = 0; i < NV; i++) {
+    const u = hash(i + .13) * 2 - 1, a = hash(i + .37) * 6.283, r = Math.cbrt(hash(i + .71)) * 1.3;
+    BASE_V.push(v3(Math.sqrt(1 - u * u) * Math.cos(a) * r, 1.6 + u * r, Math.sqrt(1 - u * u) * Math.sin(a) * r));
+  }
+
+  function nascondiTutto() {
+    ril.gruppo.visible = nebbiaRil.visible = veloTerreno.visible = false;
+    strada.m.visible = ferrovia.m.visible = traversine.m.visible = treno.visible = autoRil.visible = bAutoRil.visible = false;
+    gR.visible = gM.visible = gL.visible = gG.visible = false;
+  }
+
+  function anima(t, k) {
+    nascondiTutto();
+    const RIL = k <= 2 || k >= 15, STR = [5, 7, 8, 9, 10, 12, 13, 14].includes(k);
+    scena.fog = STR ? nebbia : null;
+    scena.background = STR ? nebbia.color : null;
+    stelle.style.opacity = 0;
+    matNebbia.uniforms.tempo.value = t;
+
+    // ------------------------------------------------ cielo e luci
+    if (k === 0) { dipingiCielo('#3b4a6b', '#c9a7a0', '#f3d9b8'); luci(0xd9e2f2, .9, 0x2a2f3d, 0xffd1a1, 1.1, [-6, 2.2, -2]); }
+    else if (k === 1 || k === 2) {
+      dipingiCielo('#050a18', '#0b1630', '#13213f'); luci(0x8aa2d8, .55, 0x0b1020, 0x9fb7ff, .35, [2, 6, -3]);
+      stelle.style.opacity = 1;
+    } else if (k >= 15) {
+      const u = k === 15 ? liscia(prog(t, S(15), 4)) : 1;
+      dipingiCielo(u > .5 ? '#3f7fc4' : '#4a5c80', u > .5 ? '#9cc4e8' : '#d6b49f', u > .5 ? '#e8f1f8' : '#f2d7b5');
+      luci(0xeaf2ff, mix(.85, 1.05, u), 0x2a3326, 0xfff1d6, mix(1.0, 1.6, u), [-5, mix(2.5, 7, u), -2]);
+    } else if (STR) { dipingiCielo('#c7cfd6', '#c7cfd6', '#c7cfd6'); luci(0xe5ebf2, 1.0, 0x3a4048, 0xdde4ea, .55, [3, 7, 5]); }
+    else { dipingiCielo('#13213f', '#0e1a33', '#08101f'); luci(0xdfe9ff, 1.05, 0x1a2236, 0xffffff, 1.5, [3, 7, 5]); }
+
+    // ------------------------------------------------ rilievo
+    if (RIL) {
+      ril.gruppo.visible = nebbiaRil.visible = true;
+      strada.m.visible = k === 0;
+      ferrovia.m.visible = traversine.m.visible = k === 16;
+      let liv = -1, op = 0, col = 0xeef2f6, sp = 60, lum = 1;
+      if (k === 0) {                      // alba: banchi nelle conche, la strada ci entra
+        liv = 420; op = .93; sp = 45; lum = 1.02;
+        autoRil.visible = bAutoRil.visible = true;
+        const u = .1 + .82 * ease.morbida(prog(t, S(0) + .6, Math.max(parola(0, 'bianco') - S(0) - .2, 3)));
+        const p = strada.curva.getPointAt(u), q = strada.curva.getPointAt(Math.min(u + .01, 1));
+        autoRil.position.copy(p).add(v3(0, .004, 0));
+        autoRil.rotation.set(0, Math.atan2(-(q.z - p.z), q.x - p.x), 0);
+        luciAuto(autoRil, { fari: 0 });
+        bAutoRil.position.copy(p).add(v3(q.x - p.x, .01, q.z - p.z).normalize().multiplyScalar(.035)).add(v3(0, .008, 0));
+        bAutoRil.material.opacity = .95;
+      } else if (k === 1) {               // la sera: niente nebbia, il terreno si raffredda
+        veloTerreno.visible = true;
+        const u = liscia(prog(t, Math.max(parola(1, 'raffredda') - 2.5, S(1) + 1.5), 3.5));
+        matTerreno.uniforms.colore.value.set(0xf97316).lerp(colTmp.set(0x3b82f6), u);
+        matTerreno.uniforms.opac.value = .3 * fin(t, S(1) + .6, E(1) + .5, .8, .5);
+      } else if (k === 2) {               // l'aria fredda riempie le conche (velo azzurro che sale)
+        const u = liscia(prog(t, Math.max(parola(2, 'scivola') - .6, S(2) + 1.5), 5.0));
+        liv = mix(250, 430, u); op = .55; col = 0x7fb4ff; sp = 40; lum = .9;
+      } else if (k === 15) {              // il sole scalda: la nebbia si alza e sparisce
+        const u = liscia(prog(t, S(15) + 1.4, Math.max(D(15) - 2.4, 3)));
+        liv = mix(420, 470, u); op = .93 * (1 - u); sp = mix(45, 120, u);
+        lum = 1.05;
+      }
+      matNebbia.uniforms.livello.value = yDi(liv);
+      matNebbia.uniforms.opac.value = op;
+      matNebbia.uniforms.colore.value.set(col);
+      matNebbia.uniforms.spessore.value = yDi(sp) - yDi(0);
+      matNebbia.uniforms.luce.value = lum;
+      nebbiaRil.visible = op > .001;
+      if (k === 16) {                      // il treno corre sulla ferrovia vera
+        treno.visible = true;
+        const u0 = .52 + (t - S(16)) * .006;
+        vagoni.forEach((v, i) => {
+          const u = clamp(u0 - i * .0052, 0, 1), p = ferrovia.curva.getPointAt(u), q = ferrovia.curva.getPointAt(Math.min(u + .002, 1));
+          v.position.copy(p).add(v3(0, .012, 0)); v.rotation.set(0, Math.atan2(-(q.z - p.z), q.x - p.x), 0);
+        });
+        const p0 = vagoni[0].position, d0 = vagoni[0].rotation.y;
+        bTreno.position.set(p0.x + Math.cos(d0) * .045, p0.y + .02, p0.z - Math.sin(d0) * .045); bTreno.material.opacity = .8;
+      }
+    }
+
+    // ------------------------------------------------ bolla d'aria: vapore → gocciolina (scena 3)
+    if (k === 3 || k === 4) gM.visible = true;
+    if (k === 3) {
+      const f = faseMol(t), tC = parola(3, 'condensa') - .4, uC = ease.morbida(prog(t, tC, 2.0));
+      const rG = .55 * uC;
+      goccia.visible = uC > .01; goccia.scale.setScalar(Math.max(rG, .001)); goccia.position.set(0, 1.6, 0);
+      bolla.visible = true; bolla.material.opacity = .12;
+      for (let i = 0; i < NV; i++) {
+        const b = BASE_V[i], ph = f * 2.4 + i * 1.7, amp = .55;
+        const x0 = b.x + amp * Math.sin(ph * 1.3 + i), y0 = b.y + amp * Math.sin(ph * 1.1 + i * .7) * .8, z0 = b.z + amp * Math.cos(ph * .9 + i * 1.3);
+        // con la condensa le molecole si raccolgono al centro, dentro la gocciolina
+        const pull = clamp(uC * 1.25 - hash(i + .9) * .25);
+        const x = mix(x0, 0, pull), y = mix(clamp(y0, .2, 3.0), 1.6, pull), z = mix(z0, 0, pull);
+        const s = 1 - .7 * pull;
+        vapore.metti(i, x, y, z, s);
+        const a = ph * .7 + i;
+        vaporeH.metti(2 * i, x + .07 * Math.cos(a) * s, y + .05 * s, z + .07 * Math.sin(a) * s, s);
+        vaporeH.metti(2 * i + 1, x - .07 * Math.cos(a) * s, y + .05 * s, z - .07 * Math.sin(a) * s, s);
+      }
+      vapore.fine(); vaporeH.fine();
+      const uT = mix(.82, U_RUG, liscia(prog(t, S(3) + .6, Math.max(parola(3, 'rugiada') - S(3) - .5, 2))));
+      termM.livello(uT); termM.visible = true;
+      capello.visible = false; goccia5.visible = false; milioni.m.visible = false; cuboM.visible = false; scaglie.m.visible = false;
+    } else if (k === 4) {
+      bolla.visible = goccia.visible = termM.visible = false; vapore.m.visible = vaporeH.m.visible = false;
+      const via = t < tMil + .9;
+      capello.visible = scaglie.m.visible = goccia5.visible = via;
+      milioni.m.visible = true; cuboM.visible = true;
+      const uM = ease.morbida(prog(t, tMil + .4, 2.4));
+      cuboM.material.opacity = .9 * uM;
+      for (let i = 0; i < NM; i++) {
+        const tl = tMil + .3 + hash(i + .21) * 2.0;
+        if (t < tl) { milioni.nascondi(i); continue; }
+        const x = XH - 40 + hash(i + .31) * 80, y = hash(i + .41) * 80, z = -40 + hash(i + .51) * 80;
+        if (Math.hypot(x - XH, y - 3.5) < 6 && Math.abs(z + 4.2) < 6) { milioni.nascondi(i); continue; }
+        milioni.metti(i, x, y, z, .7 * ease.outBack(prog(t, tl, .5)));
+      }
+      milioni.fine();
+    } else { vapore.m.visible = vaporeH.m.visible = true; }
+
+    // ------------------------------------------------ luce nella goccia (scena 6)
+    if (k === 6) {
+      gL.visible = true;
+      const tR = S(6) + .7, uIn = ease.morbida(prog(t, tR, .9));
+      const da = v3(-6.0, 1.6, 0), aGo = v3(-6.0 + 5.0 * uIn, 1.6, 0);
+      metteRaggio(raggioIn, da, aGo); raggioIn.material.opacity = uIn > .01 ? .9 : 0;
+      bLampada.material.opacity = .9;
+      const uOut = ease.outCubic(prog(t, tDif - .4, 1.4));
+      nucleo.material.opacity = .7 * uOut;
+      raggiOut.forEach((m, i) => {
+        const lung = i === 0 ? 5.0 * ease.outCubic(prog(t, tInd - .4, 1.4)) : (1.4 + hash(i + .6) * 2.4) * uOut;
+        const c = v3(0, 1.6, 0), dir = DIR_R[i];
+        metteRaggio(m, c.clone().add(dir.clone().multiplyScalar(1.0)), c.clone().add(dir.clone().multiplyScalar(1.0 + Math.max(lung, .001))));
+        m.material.opacity = i === 0 ? .95 * (lung > .05 ? 1 : 0) : .55 * uOut;
+      });
+      occhio.visible = t > tInd - .6;
+    }
+
+    // ------------------------------------------------ gomma e asfalto (scena 11)
+    if (k === 11) {
+      gG.visible = true;
+      const uV = ease.morbida(prog(t, S(11) + .4, 1.4));
+      velo2.material.opacity = .55 * uV;
+      ruota.rotation.z = -(t - S(11)) * .25;
+      for (let i = 0; i < gocceG.n; i++) {
+        const tl = S(11) + .2 + hash(i + .3) * 1.4, u = prog(t, tl, .5);
+        if (t < tl) { gocceG.nascondi(i); continue; }
+        const x = -3.2 + hash(i + .4) * 6.4, z = -1.4 + hash(i + .5) * 2.8;
+        gocceG.metti(i, x, mix(2.2, .09, ease.inCubic ? ease.inCubic(u) : u * u), z, u < 1 ? 1 : .8, 0, 0, 0, u < 1 ? 1.4 : .35);
+      }
+      gocceG.fine();
+      const tP = Math.max(parola(11, 'presa') - .4, S(11) + .6);
+      const uP = ease.morbida(prog(t, tP, 1.2));
+      frecciaPresa.userData.m.opacity = .9 * (1 - uP) + .25 * uP;
+      frecciaPresa.scale.set(mix(1, .45, uP), 1, 1);
+      const tF = Math.max(parola(11, 'frenata') - .3, tP + 1.2), uF = ease.outCubic(prog(t, tF, 1.2));
+      frecciaFren.userData.m.opacity = .95 * (t > tF - .1 ? 1 : 0);
+      frecciaFren.userData.st.scale.y = mix(1, 3.2, uF); frecciaFren.userData.st.position.x = .5 * mix(1, 3.2, uF);
+      frecciaFren.userData.pu.position.x = mix(1, 3.2, uF) + .2;
+    }
+
+    // ------------------------------------------------ la strada nella nebbia
+    let V = 0;
+    visib.style.opacity = 0;
+    if (STR) {
+      gR.visible = true;
+      // visibilità (m) per scena
+      if (k === 5) {
+        const u1 = liscia(prog(t, t1km - .8, 1.6)), u2 = ease.morbida(prog(t, t50 - .2, 2.0));
+        V = Math.exp(mix(Math.log(1000), Math.log(1000), u1) * (1 - u2) + Math.log(42) * u2);
+        visib.style.opacity = fin(t, S(5) + .5, E(5) + .2, .4, .3);
+      } else if (k === 9) {
+        const uL = ease.morbida(prog(t, tLegg - .3, 1.6));
+        V = Math.exp(mix(Math.log(40), Math.log(150), uL));
+        visib.style.opacity = fin(t, S(9) + .6, E(9) + .2, .4, .3);
+      } else if (k === 10) V = 70;
+      else if (k === 7 || k === 8) V = 60;
+      else V = 55;
+      nebbia.density = densita(V);
+      if (k === 10) nebbia.density = densita(150);          // vista dall'alto: si vede lo schema, la nebbia resta leggera
+      const vTxt = V >= 100 ? Math.round(V / 50) * 50 : Math.round(V / 5) * 5;
+      const testoV = 'VISIBILITÀ ≈ <b>' + (V >= 950 ? '1 km' : vTxt + ' m') + '</b>';
+      if (visib.innerHTML !== testoV) visib.innerHTML = testoV;
+      // strisce e paletti che scorrono
+      const d = percorso(t);
+      for (let i = 0; i < trattini.n; i++) {
+        const x = -60 + i * 12 - (d % 12);
+        trattini.metti(i, x, .012, 0);
+      }
+      trattini.fine();
+      for (let i = 0; i < delin.n; i++) {
+        const x = -100 + i * 25 - (d % 25);
+        const z = i % 2 ? 4.3 : -4.3;
+        delin.metti(i, x, .52, z); catar.metti(i, x - .06 * Math.sign(z + .001) * 0 - .06, .95, z);
+      }
+      delin.fine(); catar.fine();
+      PALI.forEach(g => { g.visible = k === 5; });
+      // giri delle ruote
+      [autoA, autoB, autoC].forEach(a => a.userData.ruote.forEach(r => { r.rotation.y = -d / .34; }));
+      // posizioni e luci
+      autoA.visible = true; autoA.position.set(0, 0, 1.75); autoA.rotation.set(0, 0, 0);
+      autoB.visible = false; autoC.visible = false;
+      luciAuto(autoA, { fari: .85 });
+      luciAuto(autoB, { fari: .85 }); luciAuto(autoC, { fari: .9 });
+      const fasci = (abb, anab, fen) => {
+        fasciAbb.forEach(f => { f.visible = abb > .01; f.userData.mat.uniforms.inten.value = abb; });
+        fasciAnab.forEach(f => { f.visible = anab > .01; f.userData.mat.uniforms.inten.value = anab; });
+        fasciFendi.forEach(f => { f.visible = fen > .01; f.userData.mat.uniforms.inten.value = fen; });
+      };
+      fasci(0, .3, 0);
+      fasciC.forEach(f => { f.visible = false; });
+      muro.material.opacity = 0; riflessoRosso.material.opacity = 0;
+      campo.material.opacity = 0; lineaCampo.visible = barraArr.visible = barraDist.visible = false;
+      giubbotto.visible = false;
+      matLinea.emissive.setHex(0x000000);
+      piazzola.visible = k === 14;
+
+      if (k === 7) {                     // gli abbaglianti accesi: la nebbia rimanda la luce
+        const uA = ease.morbida(prog(t, Math.max(parola(7, 'abbaglianti') - .2, S(7) + .6), .8));
+        fasci(.42 * uA, .3 * (1 - uA), 0);
+        luciAuto(autoA, { fari: .85 + .15 * uA });
+        muro.position.set(10, 2.6, 1.75); muro.material.opacity = .85 * ease.morbida(prog(t, tMuro - .6, 1.4));
+      } else if (k === 8) {              // anabbaglianti, poi fendinebbia sulle strisce
+        const uF = ease.morbida(prog(t, Math.max(parola(8, 'fendinebbia') - .2, S(8) + 2.5), .8));
+        fasci(0, .42, .5 * uF);
+        luciAuto(autoA, { fari: .9, fendi: .95 * uF });
+        matLinea.emissive.setHex(0x000000).lerp(colTmp.set(0x777766), uF);
+      } else if (k === 9) {              // la luce posteriore antinebbia e chi segue
+        autoB.visible = true; autoB.position.set(-12, 0, 1.75);
+        const acc = t > tObb - .5 && t < tViet + .3 ? 1 : 0;
+        luciAuto(autoA, { fari: .85, anti: acc * 1.0 });
+        const uL = ease.morbida(prog(t, tLegg - .3, 1.6));
+        riflessoRosso.material.opacity = acc * .9 * uL;
+      } else if (k === 10) {             // dall'alto: lo spazio che vedi e lo spazio di arresto
+        const tR = Math.max(parola(10, 'regola') - .4, S(10) + 1.6);
+        campo.material.opacity = .32 * ease.morbida(prog(t, tR - .8, .8));
+        campo.position.set(2.2 + 25, .03, 1.75);
+        lineaCampo.visible = t > tR - .8; lineaCampo.position.set(52.2, .06, 1.75);
+        const tBar = Math.max(parola(10, 'vedi', 1) - .2, tR + 1.2);
+        const lunga = 68, corta = 40, uB = ease.outCubic(prog(t, tBar, 1.4));
+        const uRid = ease.morbida(prog(t, Math.max(parola(10, 'fermarti', 1) - .4, tBar + 2.0), 1.4));
+        const L0 = mix(lunga, corta, uRid) * uB;
+        barraArr.visible = uB > .01;
+        barraArr.scale.x = Math.max(L0, .01); barraArr.position.set(2.2 + L0 / 2, .1, 2.9);
+        barraArr.material.color.setHex(uRid > .5 ? 0x22c55e : 0xef4444);
+      } else if (k === 12) {             // due auto in fila: la distanza aumenta
+        autoB.visible = true;
+        const gap = mix(12, 32, ease.morbida(prog(t, tDis - .2, 2.2)));
+        autoB.position.set(4.3 + gap, 0, 1.75);
+        luciAuto(autoB, { fari: .85, posizione: .9 });
+        barraDist.visible = t > tDis - .4;
+        barraDist.scale.x = Math.max(gap, .01); barraDist.position.set(2.15 + gap / 2, .1, 3.1);
+      } else if (k === 13) {             // il sorpasso: chi arriva compare all'ultimo, poi si torna indietro
+        autoB.visible = autoC.visible = true;
+        autoB.position.set(18, 0, 1.75);
+        const tS0 = S(13) + 1.0, tFermo = Math.max(parola(13, 'ultimo') - .2, S(13) + 4.2);
+        const fuori = ease.morbida(prog(t, tS0, 1.6)), rientro = ease.morbida(prog(t, tFermo + 1.0, 1.4));
+        const lat = mix(1.75, -1.75, fuori * (1 - rientro));
+        const avanza = 8 * ease.morbida(prog(t, tS0, tFermo - tS0)) * (1 - rientro);
+        autoA.position.set(avanza, 0, lat);
+        autoA.rotation.y = .12 * Math.sin(Math.PI * clamp((t - tS0) / 1.6)) * (1 - rientro) - .1 * Math.sin(Math.PI * clamp((t - tFermo - 1.0) / 1.4));
+        // l'auto che arriva di fronte: esce dalla nebbia e si ferma «congelata» prima dell'impatto
+        const xC = t < tFermo ? mix(85, 22, liscia(prog(t, tFermo - 2.6, 2.6))) : 22 - 40 * ease.morbida(prog(t, tFermo + 1.5, 2.6)) * rientro;
+        autoC.position.set(xC, 0, -1.75); autoC.rotation.y = Math.PI;
+        fasciC.forEach(f => { f.visible = true; f.userData.mat.uniforms.inten.value = .38; });
+        luciAuto(autoC, { fari: 1 });
+      } else if (k === 14) {             // esce dalla carreggiata, quattro frecce, giubbotto
+        const tEsce = S(14) + .6, uE = ease.morbida(prog(t, tEsce, 3.0));
+        autoA.position.set(mix(0, 58, uE), 0, mix(1.75, 5.2, ease.morbida(prog(t, tEsce + 1.0, 2.2))));
+        autoA.rotation.y = -.22 * Math.sin(Math.PI * clamp((t - tEsce - 1.0) / 2.2));
+        const lamp = t > tFre - .3 ? (Math.floor((t - tFre) * 2.6) % 2 === 0 ? 1 : 0) : 0;
+        luciAuto(autoA, { fari: .85, frecce: lamp });
+        const uG = ease.outBack(prog(t, tGiu, .7));
+        giubbotto.visible = t > tGiu - .05;
+        giubbotto.position.set(58.2 + .2, mix(.9, 1.55, uG), 5.2 + 1.15); giubbotto.rotation.y = -Math.PI / 2;
+        giubbotto.scale.setScalar(Math.max(uG, .001) * 1.5);
+      }
+      autoB.visible = autoB.visible && (k === 9 || k === 12 || k === 13);
+    }
+    // ------------------------------------------------ velo bianco ai tagli
+    let w = 0;
+    for (const c of CUT) w = Math.max(w, 1 - liscia(Math.max(0, Math.abs(t - c) - .12) / .55));
+    velo.style.opacity = w.toFixed(3);
+    return V;
+  }
+
+  function render(t) {
+    t = clamp(t, 0, TOTAL); tAttuale = t;
+    const k = sceneA(t);
+    cam.applica(t);
+    anima(t, k);
+    scena.updateMatrixWorld(true);
+    vicino.disegna(scena, camera);
+    const c = CONFIG.capitoloDi[k], sc = SC[k];
+    const primaDelCap = CONFIG.capitoloDi.indexOf(c);
+    IMP.aggiorna(stato, t, { passoHUD: c + (k === 0 ? 1 : (k === primaDelCap ? clamp((t - sc.inizio) / .4) : 1)), hud: CONFIG.hud[k], notaVisibile: true });
+    IMP.sottotitoli(stato, t, FRASI, { modo: CONFIG.modo });
+    proiezioni = {};
+    for (const s of SCH) {
+      let punto = null, vis = true, p = null;
+      if (s.punto && t > s.inizio - .3 && t < s.fine + .3) {
+        p = M3.proietta(s.punto(), camera, { zona: L.zonaSchede, margine: L.margine });
+        punto = p.punto; vis = p.visibile;
+      }
+      proiezioni[s.id] = p;
+      IMP.scheda(stato, t, { id: s.id, titolo: s.titolo, sotto: s.sotto, colore: s.colore, punto, verso: s.verso,
+        inizio: s.inizio, fine: s.fine, visibile: vis,
+        centro: s.punto ? null : { x: W / 2, y: (L.zona.alto + L.zona.basso) / 2 - (ORIZ ? 200 : 300) } });
+    }
+    visib.style.left = (W - visib.offsetWidth) / 2 + 'px';
+    visib.style.top = (L.zona.alto + 14) + 'px';
+    // crediti: rilievo quando si vede, articoli del Codice nelle scene delle regole, tutte le fonti alla fine
+    let testo = '';
+    if (k === 16 && t > E(16) - 2.4) testo = CONFIG.fonteFinale;
+    else if (k <= 2 || k >= 15) testo = CONFIG.fonteRilievo;
+    else if (k === 9) testo = 'Codice della Strada, art. 153';
+    else if (k === 10) testo = 'Codice della Strada, art. 141';
+    else if (k === 14) testo = 'Codice della Strada, art. 162';
+    if (fonte.textContent !== testo) fonte.textContent = testo;
+    fonte.style.display = testo ? '' : 'none';
+    fonte.style.left = L.margine + 'px';
+    fonte.style.top = (L.zona.basso - fonte.offsetHeight - 6) + 'px';
+  }
+
+  window.renderFrame = t => render(t);
+  window.__controlli = () => IMP.controlli(stato)
+    .concat(M3.controlliSchede(tAttuale, SCH.filter(s => s.punto).map(s => ({ id: s.id, inizio: s.inizio, fine: s.fine, proiezione: proiezioni[s.id], attivo: true }))))
+    .concat(PROBLEMI_TEMPI.filter(p => tAttuale >= p.inizio && tAttuale <= p.fine));
+  IMP.caricaFont().then(() => { scena.updateMatrixWorld(true); render(0); window.__ready = true; });
+})();
+</script>
+</body>
+</html>
