@@ -63,3 +63,13 @@ DA RIASCOLTARE 147.70 parole 1.00 fonemi 0.25 | un terremoto forte, il mare che 
       fonemi: Resta: ∅→UNtE; Resta: S→NO; Resta: ∅→OfORtEIlN; lassù: laSUfIN→RE; le: lEaUtO→SI; autorità: ∅→IR; autorità: ∅→OSIalʦalINpROvISOUNRU; non: N→REkUpOkEkREʃE; danno: ∅→lNaREkONEUNtRE; il: IlʧESatOalaRNE→∅
 DA RIASCOLTARE 159.73 parole 1.00 fonemi 0.23 | Se li noti, allontanati subito dalla spiaggia, a piedi, e raggiungi un punto alto:
       fonemi: Intanto: ∅→SEl; Intanto: ∅→NOtIalO; Intanto: ∅→atISUbI; Intanto: ∅→dalaSp; il: lʧ→aʤapI; Centro: ∅→dIERaʤUNʤIUNpU; Centro: R→∅; Allerta: ERtaʦUNaNIdElINGvalUtaOɲIfORtEtERENO→∅; in: INaREavISalapROtEʦIONEʧIvIlE→∅
+DA RIASCOLTARE 165.67 parole 1.00 fonemi 0.31 | una collina, o i piani alti di un edificio solido.
+      fonemi: E: E→UNa; quando: UaNd→∅; arrivi: aRIv→l; spiaggia: S→aOI; spiaggia: ʤ→NI; spiaggia: ∅→ltIdIUNEdIfI; cerca: ERka→O; subito: UbIt→∅; la: aStRa→I; strada: apERSalIRE→O
+Traceback (most recent call last):
+  File "/home/user/sito-pc-genzano/scripts/controlla-voce-video.py", line 158, in <module>
+    main()
+    ~~~~^^
+  File "/home/user/sito-pc-genzano/scripts/controlla-voce-video.py", line 147, in main
+    fr, fp = confronta_fonemi(voce[i] if voce else testo, ipa(pezzo))
+                              ~~~~^^^
+IndexError: list index out of range
