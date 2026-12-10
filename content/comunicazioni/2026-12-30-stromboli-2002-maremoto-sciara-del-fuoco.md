@@ -14,6 +14,8 @@ allegati: []
 draft: false
 tts: true
 lis_section: "maremoto"
+social_video: "/video/2026-12-30-maremoto-video-3d.mp4"
+social_crediti: "Musica: «Healing» di Kevin MacLeod (incompetech.com), licenza CC BY 4.0. Voce sintetica: modello distribuito con licenza Coqui Public Model License (huggingface.co/coqui/XTTS-v2/blob/main/LICENSE.txt). Rilievo: Mapzen Terrain Tiles (AWS Open Data) da EU-DEM (Copernicus), ETOPO1 (NOAA), SRTM e GMTED (USGS), produced using Copernicus data and information funded by the European Union - EU-DEM layers. Luoghi: © OpenStreetMap contributors, ODbL."
 social_citazione: "Dopo soli tre minuti l'acqua invase la spiaggia di Ficogrande."
 social_punti:
   - "Il 30 dicembre 2002 due frane sulla Sciara del Fuoco generarono un maremoto sulle coste di Stromboli."
@@ -23,6 +25,29 @@ social_punti:
 ---
 
 Il **30 dicembre 2002**, poco dopo le 13, due frane si staccarono dalla **Sciara del Fuoco** di **Stromboli**, nelle isole Eolie. È il fianco nord-occidentale del vulcano. La roccia finita in mare generò un **maremoto**. Le onde colpirono la costa dell'isola in pochi minuti e arrivarono fino alla Sicilia, alla Calabria e alla Campania.
+
+Questo **video in 3D di quasi quattro minuti** mostra come nasce un maremoto e perché l'onda cresce vicino alla costa. Spiega i segnali naturali e che cosa fare se sei in spiaggia o in porto. Ricostruisce anche il maremoto di Stromboli del 2002. Una voce legge il testo e i sottotitoli restano sempre visibili, così si capisce anche senza audio.
+
+{{< video src="/video/2026-12-30-maremoto-video-3d.mp4"
+          poster="/video/2026-12-30-maremoto-video-3d-poster.webp"
+          verticale="true"
+          titolo="Video con voce e sottotitoli: come nasce un maremoto e come ci si mette in salvo"
+          caption="Maremoto: come nasce e come ci si mette in salvo. Schema e simulazione in 3D, non in scala. Video: Gruppo Comunale Volontari di Protezione Civile di Genzano di Roma." >}}
+
+<details class="faq-item">
+<summary><strong>Trascrizione del video</strong></summary>
+
+Una spiaggia d'estate. All'improvviso il mare si ritira e lascia scoperto il fondale per decine di metri. Non è una curiosità: è un avvertimento. Anche chi vive lontano dal mare ci passa l'estate o le vacanze. Quello che segue vale su ogni costa.
+
+Un maremoto è una serie di onde che nasce quando una grande massa d'acqua viene spostata di colpo, dal basso. Il più delle volte la causa è un forte terremoto sotto il mare: il fondale si alza o si abbassa lungo una faglia e spinge tutta l'acqua che ha sopra. Può nascere anche da una frana che finisce in mare, o da un vulcano. È successo il 30 dicembre 2002, a Stromboli: due frane si staccarono dalla Sciara del Fuoco. In 3 minuti l'acqua invase la spiaggia di Ficogrande; sull'isola l'onda risalì la costa fino a quasi 11 metri.
+
+In mare aperto l'onda è bassa, da pochi centimetri a qualche decina, e quasi non si vede. Ma corre: anche 700-800 chilometri all'ora. Vicino alla costa il fondale risale: l'onda rallenta e cresce in altezza, fino a decine di metri nei casi più gravi. Non è un'onda simile a quelle del vento. È una massa d'acqua che entra nell'entroterra per centinaia di metri e trascina tutto. Anche 30-40 centimetri d'acqua possono travolgere un adulto. E non arriva da sola: la prima onda può non essere la più grande, e tra un'onda e l'altra possono passare diversi minuti.
+
+Nel Mediterraneo i maremoti nascono vicino alle coste: le onde arrivano in pochi minuti, e le autorità potrebbero non avere il tempo di dare l'allerta. Per questo contano i segnali naturali: un terremoto forte, il mare che si ritira o si alza all'improvviso, un rumore cupo che cresce dal mare, simile a un treno.
+
+Se li noti, lascia subito la spiaggia, a piedi, e raggiungi un punto alto: una collina, o i piani alti di un edificio solido. Avvisa chi hai vicino. Non prendere l'auto, che può diventare una trappola, e non scendere a guardare il mare. Se sei in barca e sai di un terremoto vai al largo; se sei in porto, lascia la barca e sali in alto, a piedi. Resta lassù finché le autorità non danno il cessato allarme. Intanto il Centro Allerta Tsunami dell'INGV controlla ogni forte terremoto in mare e avvisa la protezione civile. E quando arrivi in spiaggia, cerca subito la strada per salire.
+
+</details>
 
 ## Due frane a sette minuti di distanza
 
@@ -77,3 +102,13 @@ Le regole complete sono nella nostra pagina sul [rischio maremoto](/rischi-preve
 - [INGV, archivio delle pubblicazioni — Maramai e altri, il rilievo degli effetti del maremoto vicino e lontano da Stromboli (2005)](https://www.earth-prints.org/handle/2122/485)
 - [Università di Bologna — Tinti e altri, la sequenza degli eventi del 30 dicembre 2002 ricostruita dai testimoni (2005)](https://nhess.copernicus.org/articles/5/763/2005/)
 - [Regione Siciliana, Protezione civile — Rischio tsunami](https://regione.sicilia.it/istituzioni/regione/strutture-regionali/presidenza-regione/dipartimento-protezione-civile/previsione-e-prevenzione/rischio-vulcanico/rischi-del-territorio/rischio-tsunami)
+
+## Crediti del video
+
+Musica: «Healing» di Kevin MacLeod ([incompetech.com](https://incompetech.com/)), con licenza [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), adattata per il video.
+
+Voce sintetica: modello distribuito con licenza Coqui Public Model License ([testo della licenza](https://huggingface.co/coqui/XTTS-v2/blob/main/LICENSE.txt)).
+
+Rilievo: Mapzen Terrain Tiles (AWS Open Data) da EU-DEM (Copernicus), ETOPO1 (NOAA), SRTM e GMTED (USGS), con l'attribuzione richiesta da EU-DEM: «<span lang="en">produced using Copernicus data and information funded by the European Union - EU-DEM layers</span>».
+
+Posizione dei luoghi: © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors, licenza ODbL.
