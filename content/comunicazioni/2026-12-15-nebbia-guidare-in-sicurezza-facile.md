@@ -29,7 +29,7 @@ Se c'è nebbia, chiediti: devo partire in auto? Il treno, se c'è, è più sicur
 
 - Tieni sempre accesi gli anabbaglianti, anche di giorno.
 - Usa i fendinebbia davanti quando c'è nebbia. Sono luci basse. Illuminano la strada vicino a te.
-- Tieni accesa la luce antinebbia dietro. Aiuta chi guida dietro di te a vederti.
+- Se vedi meno di 50 metri davanti a te, accendi la luce antinebbia dietro. Aiuta chi guida dietro di te a vederti. Se la nebbia è meno fitta, non accenderla: abbaglia chi è dietro.
 - Non usare mai gli abbaglianti. La luce degli abbaglianti rimbalza sulle gocce d'acqua. Così vedi una luce bianca e non vedi la strada.
 
 ## Vai piano e tieni la distanza
@@ -40,12 +40,12 @@ Se c'è nebbia, chiediti: devo partire in auto? Il treno, se c'è, è più sicur
 - Guida alla velocità che ti fa sentire sicuro.
 - Rispetta i cartelli con i limiti di velocità.
 - Guarda lontano, non solo pochi metri davanti a te.
-- Non sorpassare se la strada ha un solo senso per lato.
+- Non sorpassare se la strada ha i due sensi di marcia senza uno spartitraffico in mezzo.
 - Non guidare sulla striscia laterale della strada. Lì puoi non vedere un'auto ferma o una moto.
 
 ## Se ti devi fermare
 
-Esci dalla strada, se puoi. Rallenta piano, non di colpo. Accendi le quattro frecce. Tieni accesa la luce antinebbia dietro. Se scendi dall'auto, indossa il giubbotto giallo o arancione. Questo giubbotto si vede bene anche con la nebbia.
+Esci dalla strada, se puoi. Rallenta piano, non di colpo. Accendi le quattro frecce. Se vedi meno di 50 metri, tieni accesa anche la luce antinebbia dietro. Se scendi dall'auto, indossa il giubbotto giallo o arancione. Questo giubbotto si vede bene anche con la nebbia.
 
 ## Ascolta le informazioni sul traffico
 

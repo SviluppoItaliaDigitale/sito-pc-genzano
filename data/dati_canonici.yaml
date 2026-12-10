@@ -1427,3 +1427,15 @@ dati:
         perche: "Nell'alfabeto fonetico internazionale W si scrive «Whiskey» (SERA.14020, tabella S14-2; verificato il 07/12/2026)."
         contesto: 'alfabeto|fonetic|radio|spelling|compitare'
         finestra: 400
+
+  - id: luce-posteriore-antinebbia
+    dato: "Quando si accende la luce posteriore per nebbia"
+    valore: "obbligatoria con nebbia e visibilità sotto i 50 metri, pioggia intensa o fitta nevicata; fuori da questi casi l'uso è improprio e sanzionato"
+    fonti:
+      - nome: "Codice della Strada (D.Lgs. 285/1992), art. 153, commi 8 e 11"
+        url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art153"
+    vietati:
+      - regex: '(?:posterior[ei]|dietro|retronebbia)[^.\n]{0,40}sempre\s+acces[aeio]|sempre\s+acces[aeio][^.\n]{0,40}(?:posterior[ei]|antinebbia dietro|retronebbia)|[Tt]ieni\s+accesa\s+la\s+luce\s+antinebbia\s+dietro\.'
+        perche: "Il Codice della Strada (art. 153, c. 8 e 11) vuole la luce posteriore antinebbia solo con visibilità sotto i 50 metri, pioggia intensa o neve fitta: «sempre accesa» è un uso improprio e sanzionato (verificato il 10/12/2026)."
+        contesto: 'nebbia|antinebbia|fendinebbia'
+        finestra: 300
