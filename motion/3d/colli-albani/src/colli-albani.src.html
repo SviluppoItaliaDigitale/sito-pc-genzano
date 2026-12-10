@@ -917,7 +917,7 @@ SOTT.forEach(f => {
   // 15
   scheda('tel', 'Telefono', 'IL MENO POSSIBILE', null, null, tTel, t112 - .2, AZZURRO, 'alto');
   scheda('n112', '112 solo per emergenze', 'LE LINEE SERVONO AI SOCCORSI', null, null, t112, tChiusura - .2, ROSSO, 'alto');
-  scheda('aree', 'Le aree di attesa di Genzano', 'PROTEZIONECIVILEGENZANO.IT', null, null, tChiusura + .2, TOTAL + 1, VERDE, 'alto');
+  scheda('aree', 'Le aree di attesa di Genzano', 'PROTEZIONECIVILEGENZANO.IT/AREE-ATTESA', null, null, tChiusura + .2, TOTAL + 1, VERDE, 'alto');
   const PROBLEMI_TEMPI = M3.controllaTempi(cam, SCH.map(s => ({ id: s.id, inizio: s.inizio, fine: s.fine })), []);
   PROBLEMI_TEMPI.forEach(p => console.warn('Controllo tempi:', p.chi.join(', '), '·', p.dettagli));
 
@@ -946,7 +946,7 @@ SOTT.forEach(f => {
   et2d('vicino', inG(gM, 7, 4.6, -6), (t, k) => k === 8 ? fin(t, S(8) + 1.5, tInt + .1, .4, .3) : 0);
   et2d('lontano', inG(gM, 31, 4.6, -3.6), (t, k) => k === 8 ? fin(t, S(8) + 1.5, tInt + .1, .4, .3) : 0);
   et2d('roccia', inG(gM, 31, -1.0, -1.2), (t, k) => k === 8 ? fin(t, tTer, E(8) - .3, .4, .3) : 0);
-  et2d('terreno soffice', inG(gM, 39.5, .6, -11), (t, k) => k === 8 ? fin(t, tTer, tSof - .15, .4, .3) : 0);
+  et2d('terreno soffice', inG(gM, 31, .7, -7.2), (t, k) => k === 8 ? fin(t, tTer, tSof - .15, .4, .3) : 0);
   et2d('in cima', inG(gM, 32, 8.6, -20), (t, k) => k === 8 ? fin(t, tTer, E(8) - .3, .4, .3) : 0);
   const sceneA = t => { let k = 0; SC.forEach((s, i) => { if (t >= s.inizio) k = i; }); return k; };
   let tAttuale = 0, proiezioni = {};
