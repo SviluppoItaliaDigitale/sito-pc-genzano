@@ -1,0 +1,2309 @@
+[
+ {
+  "n": 1,
+  "testo": "Un pendìo di néve frésca, silenzioso. Basta il péso di una persóna, e in un àttimo si muòve tutto. Ma perché?",
+  "schermo": "Un pendio di neve fresca, silenzioso. Basta il peso di una persona, e in un attimo si muove tutto. Ma perché?",
+  "file": "line_1.wav",
+  "ripresa": "line_1_take_1.wav",
+  "durata": 9.09,
+  "somiglianza": 1.0,
+  "sentito": "Un pendio di neve fresca, silenzioso. Basta il peso di una persona, e in un attimo si muove tutto. Ma perché?",
+  "parole": [
+   {
+    "w": "Un",
+    "t0": 0.0,
+    "t1": 0.18
+   },
+   {
+    "w": "pendìo",
+    "t0": 0.18,
+    "t1": 0.72
+   },
+   {
+    "w": "di",
+    "t0": 0.72,
+    "t1": 0.86
+   },
+   {
+    "w": "néve",
+    "t0": 0.86,
+    "t1": 1.08
+   },
+   {
+    "w": "frésca,",
+    "t0": 1.08,
+    "t1": 1.62
+   },
+   {
+    "w": "silenzioso.",
+    "t0": 1.92,
+    "t1": 2.66
+   },
+   {
+    "w": "Basta",
+    "t0": 3.66,
+    "t1": 4.08
+   },
+   {
+    "w": "il",
+    "t0": 4.08,
+    "t1": 4.2
+   },
+   {
+    "w": "péso",
+    "t0": 4.2,
+    "t1": 4.36
+   },
+   {
+    "w": "di",
+    "t0": 4.36,
+    "t1": 4.52
+   },
+   {
+    "w": "una",
+    "t0": 4.52,
+    "t1": 4.66
+   },
+   {
+    "w": "persóna,",
+    "t0": 4.66,
+    "t1": 5.18
+   },
+   {
+    "w": "e",
+    "t0": 5.58,
+    "t1": 5.66
+   },
+   {
+    "w": "in",
+    "t0": 5.66,
+    "t1": 5.78
+   },
+   {
+    "w": "un",
+    "t0": 5.78,
+    "t1": 5.88
+   },
+   {
+    "w": "àttimo",
+    "t0": 5.88,
+    "t1": 6.26
+   },
+   {
+    "w": "si",
+    "t0": 6.26,
+    "t1": 6.4
+   },
+   {
+    "w": "muòve",
+    "t0": 6.4,
+    "t1": 6.72
+   },
+   {
+    "w": "tutto.",
+    "t0": 6.72,
+    "t1": 7.0
+   },
+   {
+    "w": "Ma",
+    "t0": 8.26,
+    "t1": 8.46
+   },
+   {
+    "w": "perché?",
+    "t0": 8.46,
+    "t1": 8.76
+   }
+  ]
+ },
+ {
+  "n": 2,
+  "testo": "La néve a tèrra non è un blòcco ùnico. È fatta a strati, côme le pàgine di un libro: ógni nevicata, ógni giornata di vènto o di sóle ne lascia uno.",
+  "schermo": "La neve a terra non è un blocco unico. È fatta a strati, come le pagine di un libro: ogni nevicata, ogni giornata di vento o di sole ne lascia uno.",
+  "file": "line_2.wav",
+  "ripresa": "line_2_take_1.wav",
+  "durata": 10.48,
+  "somiglianza": 1.0,
+  "sentito": "La neve a terra non è un blocco unico, è fatta a strati, come le pagine di un libro, ogni nevicata, ogni giornata di vento o di sole ne lascia uno.",
+  "parole": [
+   {
+    "w": "La",
+    "t0": 0.0,
+    "t1": 0.16
+   },
+   {
+    "w": "néve",
+    "t0": 0.16,
+    "t1": 0.46
+   },
+   {
+    "w": "a",
+    "t0": 0.46,
+    "t1": 0.58
+   },
+   {
+    "w": "tèrra",
+    "t0": 0.58,
+    "t1": 0.86
+   },
+   {
+    "w": "non",
+    "t0": 0.86,
+    "t1": 1.12
+   },
+   {
+    "w": "è",
+    "t0": 1.12,
+    "t1": 1.32
+   },
+   {
+    "w": "un",
+    "t0": 1.32,
+    "t1": 1.44
+   },
+   {
+    "w": "blòcco",
+    "t0": 1.44,
+    "t1": 1.74
+   },
+   {
+    "w": "ùnico.",
+    "t0": 1.74,
+    "t1": 2.2
+   },
+   {
+    "w": "È",
+    "t0": 2.6,
+    "t1": 3.36
+   },
+   {
+    "w": "fatta",
+    "t0": 3.36,
+    "t1": 3.68
+   },
+   {
+    "w": "a",
+    "t0": 3.68,
+    "t1": 3.82
+   },
+   {
+    "w": "strati,",
+    "t0": 3.82,
+    "t1": 4.2
+   },
+   {
+    "w": "côme",
+    "t0": 4.44,
+    "t1": 4.76
+   },
+   {
+    "w": "le",
+    "t0": 4.76,
+    "t1": 4.9
+   },
+   {
+    "w": "pàgine",
+    "t0": 4.9,
+    "t1": 5.24
+   },
+   {
+    "w": "di",
+    "t0": 5.24,
+    "t1": 5.4
+   },
+   {
+    "w": "un",
+    "t0": 5.4,
+    "t1": 5.5
+   },
+   {
+    "w": "libro:",
+    "t0": 5.5,
+    "t1": 5.78
+   },
+   {
+    "w": "ógni",
+    "t0": 6.46,
+    "t1": 6.68
+   },
+   {
+    "w": "nevicata,",
+    "t0": 6.68,
+    "t1": 7.36
+   },
+   {
+    "w": "ógni",
+    "t0": 7.64,
+    "t1": 7.84
+   },
+   {
+    "w": "giornata",
+    "t0": 7.84,
+    "t1": 8.3
+   },
+   {
+    "w": "di",
+    "t0": 8.3,
+    "t1": 8.42
+   },
+   {
+    "w": "vènto",
+    "t0": 8.42,
+    "t1": 8.82
+   },
+   {
+    "w": "o",
+    "t0": 8.82,
+    "t1": 8.86
+   },
+   {
+    "w": "di",
+    "t0": 8.86,
+    "t1": 9.0
+   },
+   {
+    "w": "sóle",
+    "t0": 9.0,
+    "t1": 9.26
+   },
+   {
+    "w": "ne",
+    "t0": 9.26,
+    "t1": 9.62
+   },
+   {
+    "w": "lascia",
+    "t0": 9.62,
+    "t1": 9.98
+   },
+   {
+    "w": "uno.",
+    "t0": 9.98,
+    "t1": 10.24
+   }
+  ]
+ },
+ {
+  "n": 3,
+  "testo": "A vòlte, sôtto uno strato compatto, ne rèsta uno fràgile, che tiène pòco. Sopra c'è una lastra, appoggiata male.",
+  "schermo": "A volte, sotto uno strato compatto, ne resta uno fragile, che tiene poco. Sopra c'è una lastra, appoggiata male.",
+  "file": "line_3.wav",
+  "ripresa": "line_3_take_1.wav",
+  "durata": 8.97,
+  "somiglianza": 1.0,
+  "sentito": "A volte sotto uno strato compatto ne resta uno fragile che tiene poco. Sopra c'è una lastra, appoggiata male.",
+  "parole": [
+   {
+    "w": "A",
+    "t0": 0.0,
+    "t1": 0.154
+   },
+   {
+    "w": "vòlte,",
+    "t0": 0.154,
+    "t1": 0.693
+   },
+   {
+    "w": "sôtto",
+    "t0": 0.693,
+    "t1": 1.155
+   },
+   {
+    "w": "uno",
+    "t0": 1.155,
+    "t1": 1.463
+   },
+   {
+    "w": "strato",
+    "t0": 1.463,
+    "t1": 2.002
+   },
+   {
+    "w": "compatto,",
+    "t0": 2.002,
+    "t1": 2.772
+   },
+   {
+    "w": "ne",
+    "t0": 2.772,
+    "t1": 3.003
+   },
+   {
+    "w": "rèsta",
+    "t0": 3.003,
+    "t1": 3.465
+   },
+   {
+    "w": "uno",
+    "t0": 3.465,
+    "t1": 3.773
+   },
+   {
+    "w": "fràgile,",
+    "t0": 3.773,
+    "t1": 4.465
+   },
+   {
+    "w": "che",
+    "t0": 4.465,
+    "t1": 4.773
+   },
+   {
+    "w": "tiène",
+    "t0": 4.773,
+    "t1": 5.235
+   },
+   {
+    "w": "pòco.",
+    "t0": 5.235,
+    "t1": 5.697
+   },
+   {
+    "w": "Sopra",
+    "t0": 5.697,
+    "t1": 6.159
+   },
+   {
+    "w": "c'è",
+    "t0": 6.159,
+    "t1": 6.467
+   },
+   {
+    "w": "una",
+    "t0": 6.467,
+    "t1": 6.775
+   },
+   {
+    "w": "lastra,",
+    "t0": 6.775,
+    "t1": 7.391
+   },
+   {
+    "w": "appoggiata",
+    "t0": 7.391,
+    "t1": 8.238
+   },
+   {
+    "w": "male.",
+    "t0": 8.238,
+    "t1": 8.7
+   }
+  ]
+ },
+ {
+  "n": 4,
+  "testo": "Il vènto ci métte del suo: prènde la néve dal versante espósto e la accùmula diètro le créste, sul lato sottovènto. Lì si fórmano i lastróni.",
+  "schermo": "Il vento ci mette del suo: prende la neve dal versante esposto e la accumula dietro le creste, sul lato sottovento. Lì si formano i lastroni.",
+  "file": "line_4.wav",
+  "ripresa": "line_4_take_1.wav",
+  "durata": 9.71,
+  "somiglianza": 1.0,
+  "sentito": "Il vento ci mette del suo, prende la neve dal versante sposto e la accumula dietro le creste sul lato sottovento. Lì si formano i lastroni.",
+  "parole": [
+   {
+    "w": "Il",
+    "t0": 0.0,
+    "t1": 0.18
+   },
+   {
+    "w": "vènto",
+    "t0": 0.18,
+    "t1": 0.54
+   },
+   {
+    "w": "ci",
+    "t0": 0.54,
+    "t1": 0.68
+   },
+   {
+    "w": "métte",
+    "t0": 0.68,
+    "t1": 0.96
+   },
+   {
+    "w": "del",
+    "t0": 0.96,
+    "t1": 1.1
+   },
+   {
+    "w": "suo:",
+    "t0": 1.1,
+    "t1": 1.38
+   },
+   {
+    "w": "prènde",
+    "t0": 1.8,
+    "t1": 2.2
+   },
+   {
+    "w": "la",
+    "t0": 2.2,
+    "t1": 2.28
+   },
+   {
+    "w": "néve",
+    "t0": 2.28,
+    "t1": 2.54
+   },
+   {
+    "w": "dal",
+    "t0": 2.54,
+    "t1": 2.68
+   },
+   {
+    "w": "versante",
+    "t0": 2.68,
+    "t1": 3.14
+   },
+   {
+    "w": "espósto",
+    "t0": 3.14,
+    "t1": 3.68
+   },
+   {
+    "w": "e",
+    "t0": 3.68,
+    "t1": 4.1
+   },
+   {
+    "w": "la",
+    "t0": 4.1,
+    "t1": 4.24
+   },
+   {
+    "w": "accùmula",
+    "t0": 4.24,
+    "t1": 4.74
+   },
+   {
+    "w": "diètro",
+    "t0": 4.74,
+    "t1": 5.12
+   },
+   {
+    "w": "le",
+    "t0": 5.12,
+    "t1": 5.26
+   },
+   {
+    "w": "créste,",
+    "t0": 5.26,
+    "t1": 5.66
+   },
+   {
+    "w": "sul",
+    "t0": 5.66,
+    "t1": 6.06
+   },
+   {
+    "w": "lato",
+    "t0": 6.06,
+    "t1": 6.32
+   },
+   {
+    "w": "sottovènto.",
+    "t0": 6.32,
+    "t1": 7.38
+   },
+   {
+    "w": "Lì",
+    "t0": 7.76,
+    "t1": 8.28
+   },
+   {
+    "w": "si",
+    "t0": 8.28,
+    "t1": 8.38
+   },
+   {
+    "w": "fórmano",
+    "t0": 8.38,
+    "t1": 8.84
+   },
+   {
+    "w": "i",
+    "t0": 8.84,
+    "t1": 8.96
+   },
+   {
+    "w": "lastróni.",
+    "t0": 8.96,
+    "t1": 9.58
+   }
+  ]
+ },
+ {
+  "n": 5,
+  "testo": "Qüando uno sciatóre o un escursionista passa sopra, aggiunge càrico. Lo strato fràgile si rómpe, la frattura córre per decine di mètri e l'intèra lastra scìvola a valle!",
+  "schermo": "Quando uno sciatore o un escursionista passa sopra, aggiunge carico. Lo strato fragile si rompe, la frattura corre per decine di metri e l'intera lastra scivola a valle.",
+  "file": "line_5.wav",
+  "ripresa": "line_5_take_2.wav",
+  "durata": 11.54,
+  "somiglianza": 0.99,
+  "sentito": "Quando uno sciatore o un escursionista passa sopra, aggiunge kerico. Lo strato fragile si rompe, la frattura corre per decine di metri e l'intera lastra scivola a valle.",
+  "parole": [
+   {
+    "w": "Qüando",
+    "t0": 0.0,
+    "t1": 0.463
+   },
+   {
+    "w": "uno",
+    "t0": 0.463,
+    "t1": 0.727
+   },
+   {
+    "w": "sciatóre",
+    "t0": 0.727,
+    "t1": 1.322
+   },
+   {
+    "w": "o",
+    "t0": 1.322,
+    "t1": 1.455
+   },
+   {
+    "w": "un",
+    "t0": 1.455,
+    "t1": 1.653
+   },
+   {
+    "w": "escursionista",
+    "t0": 1.653,
+    "t1": 2.579
+   },
+   {
+    "w": "passa",
+    "t0": 2.579,
+    "t1": 2.975
+   },
+   {
+    "w": "sopra,",
+    "t0": 2.975,
+    "t1": 3.438
+   },
+   {
+    "w": "aggiunge",
+    "t0": 3.438,
+    "t1": 4.033
+   },
+   {
+    "w": "càrico.",
+    "t0": 4.033,
+    "t1": 4.562
+   },
+   {
+    "w": "Lo",
+    "t0": 4.562,
+    "t1": 4.76
+   },
+   {
+    "w": "strato",
+    "t0": 4.76,
+    "t1": 5.223
+   },
+   {
+    "w": "fràgile",
+    "t0": 5.223,
+    "t1": 5.752
+   },
+   {
+    "w": "si",
+    "t0": 5.752,
+    "t1": 5.951
+   },
+   {
+    "w": "rómpe,",
+    "t0": 5.951,
+    "t1": 6.413
+   },
+   {
+    "w": "la",
+    "t0": 6.413,
+    "t1": 6.612
+   },
+   {
+    "w": "frattura",
+    "t0": 6.612,
+    "t1": 7.207
+   },
+   {
+    "w": "córre",
+    "t0": 7.207,
+    "t1": 7.604
+   },
+   {
+    "w": "per",
+    "t0": 7.604,
+    "t1": 7.868
+   },
+   {
+    "w": "decine",
+    "t0": 7.868,
+    "t1": 8.331
+   },
+   {
+    "w": "di",
+    "t0": 8.331,
+    "t1": 8.529
+   },
+   {
+    "w": "mètri",
+    "t0": 8.529,
+    "t1": 8.926
+   },
+   {
+    "w": "e",
+    "t0": 8.926,
+    "t1": 9.058
+   },
+   {
+    "w": "l'intèra",
+    "t0": 9.058,
+    "t1": 9.653
+   },
+   {
+    "w": "lastra",
+    "t0": 9.653,
+    "t1": 10.116
+   },
+   {
+    "w": "scìvola",
+    "t0": 10.116,
+    "t1": 10.645
+   },
+   {
+    "w": "a",
+    "t0": 10.645,
+    "t1": 10.777
+   },
+   {
+    "w": "valle!",
+    "t0": 10.777,
+    "t1": 11.24
+   }
+  ]
+ },
+ {
+  "n": 6,
+  "testo": "È la valanga a lastróni. Nella maggior parte dei casi a staccarla è il passaggio delle persóne stésse!",
+  "schermo": "È la valanga a lastroni. Nella maggior parte dei casi a staccarla è il passaggio delle persone stesse.",
+  "file": "line_6.wav",
+  "ripresa": "line_6_take_1.wav",
+  "durata": 6.37,
+  "somiglianza": 0.99,
+  "sentito": "è la valanga all'astroni. Nella maggior parte dei casi a staccarla è il passaggio delle persone stesse.",
+  "parole": [
+   {
+    "w": "È",
+    "t0": 0.0,
+    "t1": 0.12
+   },
+   {
+    "w": "la",
+    "t0": 0.12,
+    "t1": 0.24
+   },
+   {
+    "w": "valanga",
+    "t0": 0.24,
+    "t1": 0.64
+   },
+   {
+    "w": "a",
+    "t0": 0.64,
+    "t1": 0.78
+   },
+   {
+    "w": "lastróni.",
+    "t0": 0.78,
+    "t1": 1.38
+   },
+   {
+    "w": "Nella",
+    "t0": 2.1,
+    "t1": 2.58
+   },
+   {
+    "w": "maggior",
+    "t0": 2.58,
+    "t1": 2.84
+   },
+   {
+    "w": "parte",
+    "t0": 2.84,
+    "t1": 3.06
+   },
+   {
+    "w": "dei",
+    "t0": 3.06,
+    "t1": 3.24
+   },
+   {
+    "w": "casi",
+    "t0": 3.24,
+    "t1": 3.44
+   },
+   {
+    "w": "a",
+    "t0": 3.44,
+    "t1": 3.56
+   },
+   {
+    "w": "staccarla",
+    "t0": 3.56,
+    "t1": 4.12
+   },
+   {
+    "w": "è",
+    "t0": 4.12,
+    "t1": 4.24
+   },
+   {
+    "w": "il",
+    "t0": 4.24,
+    "t1": 4.82
+   },
+   {
+    "w": "passaggio",
+    "t0": 4.82,
+    "t1": 5.24
+   },
+   {
+    "w": "delle",
+    "t0": 5.24,
+    "t1": 5.38
+   },
+   {
+    "w": "persóne",
+    "t0": 5.38,
+    "t1": 5.7
+   },
+   {
+    "w": "stésse!",
+    "t0": 5.7,
+    "t1": 6.14
+   }
+  ]
+ },
+ {
+  "n": 7,
+  "testo": "Cónta la pendènza. Perché una valanga parta sèrvono alméno trénta gradi; i lastróni si stàccano più spésso tra trénta e cinquanta.",
+  "schermo": "Conta la pendenza. Perché una valanga parta servono almeno 30 gradi; i lastroni si staccano più spesso tra 30 e 50.",
+  "file": "line_7.wav",
+  "ripresa": "line_7_take_1.wav",
+  "durata": 9.06,
+  "somiglianza": 1.0,
+  "sentito": "Conta la pendenza Perché una valanga parta servono almeno 30 gradi I lastroni si staccano più spesso tra 30 e 50",
+  "parole": [
+   {
+    "w": "Cónta",
+    "t0": 0.0,
+    "t1": 0.5
+   },
+   {
+    "w": "la",
+    "t0": 0.5,
+    "t1": 0.6
+   },
+   {
+    "w": "pendènza.",
+    "t0": 0.6,
+    "t1": 1.3
+   },
+   {
+    "w": "Perché",
+    "t0": 1.3,
+    "t1": 2.52
+   },
+   {
+    "w": "una",
+    "t0": 2.52,
+    "t1": 2.78
+   },
+   {
+    "w": "valanga",
+    "t0": 2.78,
+    "t1": 3.16
+   },
+   {
+    "w": "parta",
+    "t0": 3.16,
+    "t1": 3.6
+   },
+   {
+    "w": "sèrvono",
+    "t0": 3.6,
+    "t1": 4.0
+   },
+   {
+    "w": "alméno",
+    "t0": 4.0,
+    "t1": 4.36
+   },
+   {
+    "w": "trénta",
+    "t0": 4.36,
+    "t1": 4.66
+   },
+   {
+    "w": "gradi;",
+    "t0": 4.66,
+    "t1": 5.66
+   },
+   {
+    "w": "i",
+    "t0": 5.66,
+    "t1": 5.82
+   },
+   {
+    "w": "lastróni",
+    "t0": 5.82,
+    "t1": 6.3
+   },
+   {
+    "w": "si",
+    "t0": 6.3,
+    "t1": 6.4
+   },
+   {
+    "w": "stàccano",
+    "t0": 6.4,
+    "t1": 6.8
+   },
+   {
+    "w": "più",
+    "t0": 6.8,
+    "t1": 6.96
+   },
+   {
+    "w": "spésso",
+    "t0": 6.96,
+    "t1": 7.4
+   },
+   {
+    "w": "tra",
+    "t0": 7.4,
+    "t1": 7.62
+   },
+   {
+    "w": "trénta",
+    "t0": 7.62,
+    "t1": 8.04
+   },
+   {
+    "w": "e",
+    "t0": 8.04,
+    "t1": 8.16
+   },
+   {
+    "w": "cinquanta.",
+    "t0": 8.16,
+    "t1": 8.52
+   }
+  ]
+ },
+ {
+  "n": 8,
+  "testo": "Poi il caldo. Il sóle o la piòggia bàgnano la néve, che divénta pesante. Le valanghe di néve bagnata sono più lènte, ma spìngono a valle tutto qüéllo che incóntrano.",
+  "schermo": "Poi il caldo. Il sole o la pioggia bagnano la neve, che diventa pesante. Le valanghe di neve bagnata sono più lente, ma spingono a valle tutto quello che incontrano.",
+  "file": "line_8.wav",
+  "ripresa": "line_8_take_1.wav",
+  "durata": 11.29,
+  "somiglianza": 1.0,
+  "sentito": "Poi il caldo. Il sole o la pioggia bagnano la neve, che diventa pesante. Le valange di neve bagnata sono più lente, ma spingono a valle tutto quello che incontrano.",
+  "parole": [
+   {
+    "w": "Poi",
+    "t0": 0.0,
+    "t1": 0.2
+   },
+   {
+    "w": "il",
+    "t0": 0.2,
+    "t1": 0.36
+   },
+   {
+    "w": "caldo.",
+    "t0": 0.36,
+    "t1": 0.88
+   },
+   {
+    "w": "Il",
+    "t0": 1.8,
+    "t1": 2.02
+   },
+   {
+    "w": "sóle",
+    "t0": 2.02,
+    "t1": 2.32
+   },
+   {
+    "w": "o",
+    "t0": 2.32,
+    "t1": 2.5
+   },
+   {
+    "w": "la",
+    "t0": 2.5,
+    "t1": 2.6
+   },
+   {
+    "w": "piòggia",
+    "t0": 2.6,
+    "t1": 2.94
+   },
+   {
+    "w": "bàgnano",
+    "t0": 2.94,
+    "t1": 3.3
+   },
+   {
+    "w": "la",
+    "t0": 3.3,
+    "t1": 3.48
+   },
+   {
+    "w": "néve,",
+    "t0": 3.48,
+    "t1": 3.78
+   },
+   {
+    "w": "che",
+    "t0": 4.06,
+    "t1": 4.24
+   },
+   {
+    "w": "divénta",
+    "t0": 4.24,
+    "t1": 4.66
+   },
+   {
+    "w": "pesante.",
+    "t0": 4.66,
+    "t1": 5.22
+   },
+   {
+    "w": "Le",
+    "t0": 6.18,
+    "t1": 6.42
+   },
+   {
+    "w": "valanghe",
+    "t0": 6.42,
+    "t1": 6.82
+   },
+   {
+    "w": "di",
+    "t0": 6.82,
+    "t1": 6.98
+   },
+   {
+    "w": "néve",
+    "t0": 6.98,
+    "t1": 7.24
+   },
+   {
+    "w": "bagnata",
+    "t0": 7.24,
+    "t1": 7.82
+   },
+   {
+    "w": "sono",
+    "t0": 7.82,
+    "t1": 8.08
+   },
+   {
+    "w": "più",
+    "t0": 8.08,
+    "t1": 8.3
+   },
+   {
+    "w": "lènte,",
+    "t0": 8.3,
+    "t1": 8.76
+   },
+   {
+    "w": "ma",
+    "t0": 8.88,
+    "t1": 8.98
+   },
+   {
+    "w": "spìngono",
+    "t0": 8.98,
+    "t1": 9.4
+   },
+   {
+    "w": "a",
+    "t0": 9.4,
+    "t1": 9.5
+   },
+   {
+    "w": "valle",
+    "t0": 9.5,
+    "t1": 9.66
+   },
+   {
+    "w": "tutto",
+    "t0": 9.66,
+    "t1": 9.86
+   },
+   {
+    "w": "qüéllo",
+    "t0": 9.86,
+    "t1": 10.22
+   },
+   {
+    "w": "che",
+    "t0": 10.22,
+    "t1": 10.44
+   },
+   {
+    "w": "incóntrano.",
+    "t0": 10.44,
+    "t1": 11.08
+   }
+  ]
+ },
+ {
+  "n": 9,
+  "testo": "Per qüésto, prima di partire, si lègge il bollettino valanghe. Il perìcolo va da uno, débole, a cinque, mólto fòrte.",
+  "schermo": "Per questo, prima di partire, si legge il bollettino valanghe. Il pericolo va da 1, debole, a 5, molto forte.",
+  "file": "line_9.wav",
+  "ripresa": "line_9_take_2.wav",
+  "durata": 7.9,
+  "somiglianza": 1.0,
+  "sentito": "Per questo, prima di partire, si legge il bollettino valange. Il pericolo va da 1, debole a 5, molto forte.",
+  "parole": [
+   {
+    "w": "Per",
+    "t0": 0.0,
+    "t1": 0.1
+   },
+   {
+    "w": "qüésto,",
+    "t0": 0.1,
+    "t1": 0.42
+   },
+   {
+    "w": "prima",
+    "t0": 0.6,
+    "t1": 0.74
+   },
+   {
+    "w": "di",
+    "t0": 0.74,
+    "t1": 0.92
+   },
+   {
+    "w": "partire,",
+    "t0": 0.92,
+    "t1": 1.34
+   },
+   {
+    "w": "si",
+    "t0": 1.46,
+    "t1": 1.56
+   },
+   {
+    "w": "lègge",
+    "t0": 1.56,
+    "t1": 1.86
+   },
+   {
+    "w": "il",
+    "t0": 1.86,
+    "t1": 1.96
+   },
+   {
+    "w": "bollettino",
+    "t0": 1.96,
+    "t1": 2.56
+   },
+   {
+    "w": "valanghe.",
+    "t0": 2.56,
+    "t1": 3.08
+   },
+   {
+    "w": "Il",
+    "t0": 4.06,
+    "t1": 4.28
+   },
+   {
+    "w": "perìcolo",
+    "t0": 4.28,
+    "t1": 4.7
+   },
+   {
+    "w": "va",
+    "t0": 4.7,
+    "t1": 4.88
+   },
+   {
+    "w": "da",
+    "t0": 4.88,
+    "t1": 4.98
+   },
+   {
+    "w": "uno,",
+    "t0": 4.98,
+    "t1": 5.22
+   },
+   {
+    "w": "débole,",
+    "t0": 5.66,
+    "t1": 6.08
+   },
+   {
+    "w": "a",
+    "t0": 6.08,
+    "t1": 6.16
+   },
+   {
+    "w": "cinque,",
+    "t0": 6.16,
+    "t1": 6.54
+   },
+   {
+    "w": "mólto",
+    "t0": 6.96,
+    "t1": 7.22
+   },
+   {
+    "w": "fòrte.",
+    "t0": 7.22,
+    "t1": 7.56
+   }
+  ]
+ },
+ {
+  "n": 10,
+  "testo": "Il grado tre, marcato, sémbra a metà scala, ma non lo è: su mólti pendìi rìpidi basta un pìccolo càrico per il distacco!",
+  "schermo": "Il grado 3, marcato, sembra a metà scala, ma non lo è: su molti pendii ripidi basta un piccolo carico per il distacco.",
+  "file": "line_10.wav",
+  "ripresa": "line_10_take_2.wav",
+  "durata": 8.56,
+  "somiglianza": 0.98,
+  "sentito": "Il grado 3, marcato, sembra metascala ma non lo è, su molti pendì ripidi basta un piccolo carico per il distacco.",
+  "parole": [
+   {
+    "w": "Il",
+    "t0": 0.0,
+    "t1": 0.205
+   },
+   {
+    "w": "grado",
+    "t0": 0.205,
+    "t1": 0.616
+   },
+   {
+    "w": "tre,",
+    "t0": 0.616,
+    "t1": 0.958
+   },
+   {
+    "w": "marcato,",
+    "t0": 0.958,
+    "t1": 1.574
+   },
+   {
+    "w": "sémbra",
+    "t0": 1.574,
+    "t1": 2.053
+   },
+   {
+    "w": "a",
+    "t0": 2.053,
+    "t1": 2.19
+   },
+   {
+    "w": "metà",
+    "t0": 2.19,
+    "t1": 2.532
+   },
+   {
+    "w": "scala,",
+    "t0": 2.532,
+    "t1": 3.011
+   },
+   {
+    "w": "ma",
+    "t0": 3.011,
+    "t1": 3.216
+   },
+   {
+    "w": "non",
+    "t0": 3.216,
+    "t1": 3.49
+   },
+   {
+    "w": "lo",
+    "t0": 3.49,
+    "t1": 3.695
+   },
+   {
+    "w": "è:",
+    "t0": 3.695,
+    "t1": 3.9
+   },
+   {
+    "w": "su",
+    "t0": 3.9,
+    "t1": 4.106
+   },
+   {
+    "w": "mólti",
+    "t0": 4.106,
+    "t1": 4.516
+   },
+   {
+    "w": "pendìi",
+    "t0": 4.516,
+    "t1": 4.995
+   },
+   {
+    "w": "rìpidi",
+    "t0": 4.995,
+    "t1": 5.474
+   },
+   {
+    "w": "basta",
+    "t0": 5.474,
+    "t1": 5.885
+   },
+   {
+    "w": "un",
+    "t0": 5.885,
+    "t1": 6.09
+   },
+   {
+    "w": "pìccolo",
+    "t0": 6.09,
+    "t1": 6.638
+   },
+   {
+    "w": "càrico",
+    "t0": 6.638,
+    "t1": 7.117
+   },
+   {
+    "w": "per",
+    "t0": 7.117,
+    "t1": 7.39
+   },
+   {
+    "w": "il",
+    "t0": 7.39,
+    "t1": 7.596
+   },
+   {
+    "w": "distacco!",
+    "t0": 7.596,
+    "t1": 8.28
+   }
+  ]
+ },
+ {
+  "n": 11,
+  "testo": "Lèggi anche il tèsto: dice a quali quòte, su quali versanti e per quali motivi la néve è instàbile. Per l'Appennino lo pùbblica il servizio Meteomont dei Carabinièri.",
+  "schermo": "Leggi anche il testo: dice a quali quote, su quali versanti e per quali motivi la neve è instabile. Per l'Appennino lo pubblica il servizio Meteomont dei Carabinieri.",
+  "file": "line_11.wav",
+  "ripresa": "line_11_take_2.wav",
+  "durata": 10.99,
+  "somiglianza": 1.0,
+  "sentito": "Leggi anche il testo. Dice a quali quote, su quali versanti, e per quali motivi la neve è instabile. Per l'appennino lo pubblica il Servizio Meteomont dei Carabinieri.",
+  "parole": [
+   {
+    "w": "Lèggi",
+    "t0": 0.0,
+    "t1": 0.387
+   },
+   {
+    "w": "anche",
+    "t0": 0.387,
+    "t1": 0.775
+   },
+   {
+    "w": "il",
+    "t0": 0.775,
+    "t1": 0.968
+   },
+   {
+    "w": "tèsto:",
+    "t0": 0.968,
+    "t1": 1.42
+   },
+   {
+    "w": "dice",
+    "t0": 1.42,
+    "t1": 1.743
+   },
+   {
+    "w": "a",
+    "t0": 1.743,
+    "t1": 1.872
+   },
+   {
+    "w": "quali",
+    "t0": 1.872,
+    "t1": 2.259
+   },
+   {
+    "w": "quòte,",
+    "t0": 2.259,
+    "t1": 2.711
+   },
+   {
+    "w": "su",
+    "t0": 2.711,
+    "t1": 2.905
+   },
+   {
+    "w": "quali",
+    "t0": 2.905,
+    "t1": 3.292
+   },
+   {
+    "w": "versanti",
+    "t0": 3.292,
+    "t1": 3.873
+   },
+   {
+    "w": "e",
+    "t0": 3.873,
+    "t1": 4.002
+   },
+   {
+    "w": "per",
+    "t0": 4.002,
+    "t1": 4.26
+   },
+   {
+    "w": "quali",
+    "t0": 4.26,
+    "t1": 4.648
+   },
+   {
+    "w": "motivi",
+    "t0": 4.648,
+    "t1": 5.1
+   },
+   {
+    "w": "la",
+    "t0": 5.1,
+    "t1": 5.293
+   },
+   {
+    "w": "néve",
+    "t0": 5.293,
+    "t1": 5.616
+   },
+   {
+    "w": "è",
+    "t0": 5.616,
+    "t1": 5.745
+   },
+   {
+    "w": "instàbile.",
+    "t0": 5.745,
+    "t1": 6.455
+   },
+   {
+    "w": "Per",
+    "t0": 6.455,
+    "t1": 6.713
+   },
+   {
+    "w": "l'Appennino",
+    "t0": 6.713,
+    "t1": 7.488
+   },
+   {
+    "w": "lo",
+    "t0": 7.488,
+    "t1": 7.682
+   },
+   {
+    "w": "pùbblica",
+    "t0": 7.682,
+    "t1": 8.263
+   },
+   {
+    "w": "il",
+    "t0": 8.263,
+    "t1": 8.456
+   },
+   {
+    "w": "servizio",
+    "t0": 8.456,
+    "t1": 9.037
+   },
+   {
+    "w": "Meteomont",
+    "t0": 9.037,
+    "t1": 9.683
+   },
+   {
+    "w": "dei",
+    "t0": 9.683,
+    "t1": 9.941
+   },
+   {
+    "w": "Carabinièri.",
+    "t0": 9.941,
+    "t1": 10.78
+   }
+  ]
+ },
+ {
+  "n": 12,
+  "testo": "Fuòri pista non andare mai da sôlo. Ognuno pòrta àrtva, sónda e pala, e sa usarli. L'àrtva si accende in trasmissione alla partènza.",
+  "schermo": "Fuori pista non andare mai da solo. Ognuno porta ARTVA, sonda e pala, e sa usarli. L'ARTVA si accende in trasmissione alla partenza.",
+  "file": "line_12.wav",
+  "ripresa": "line_12_take_1.wav",
+  "durata": 10.11,
+  "somiglianza": 0.99,
+  "sentito": "Fuori pista non andare mai da solo. Ognuno porta Artva a sonda e pala e sa usarli. L'Artva si accende in trasmissione alla partenza.",
+  "parole": [
+   {
+    "w": "Fuòri",
+    "t0": 0.0,
+    "t1": 0.446
+   },
+   {
+    "w": "pista",
+    "t0": 0.446,
+    "t1": 0.891
+   },
+   {
+    "w": "non",
+    "t0": 0.891,
+    "t1": 1.189
+   },
+   {
+    "w": "andare",
+    "t0": 1.189,
+    "t1": 1.709
+   },
+   {
+    "w": "mai",
+    "t0": 1.709,
+    "t1": 2.006
+   },
+   {
+    "w": "da",
+    "t0": 2.006,
+    "t1": 2.229
+   },
+   {
+    "w": "sôlo.",
+    "t0": 2.229,
+    "t1": 2.674
+   },
+   {
+    "w": "Ognuno",
+    "t0": 2.674,
+    "t1": 3.194
+   },
+   {
+    "w": "pòrta",
+    "t0": 3.194,
+    "t1": 3.64
+   },
+   {
+    "w": "àrtva,",
+    "t0": 3.64,
+    "t1": 4.16
+   },
+   {
+    "w": "sónda",
+    "t0": 4.16,
+    "t1": 4.606
+   },
+   {
+    "w": "e",
+    "t0": 4.606,
+    "t1": 4.754
+   },
+   {
+    "w": "pala,",
+    "t0": 4.754,
+    "t1": 5.2
+   },
+   {
+    "w": "e",
+    "t0": 5.2,
+    "t1": 5.349
+   },
+   {
+    "w": "sa",
+    "t0": 5.349,
+    "t1": 5.571
+   },
+   {
+    "w": "usarli.",
+    "t0": 5.571,
+    "t1": 6.166
+   },
+   {
+    "w": "L'àrtva",
+    "t0": 6.166,
+    "t1": 6.76
+   },
+   {
+    "w": "si",
+    "t0": 6.76,
+    "t1": 6.983
+   },
+   {
+    "w": "accende",
+    "t0": 6.983,
+    "t1": 7.577
+   },
+   {
+    "w": "in",
+    "t0": 7.577,
+    "t1": 7.8
+   },
+   {
+    "w": "trasmissione",
+    "t0": 7.8,
+    "t1": 8.766
+   },
+   {
+    "w": "alla",
+    "t0": 8.766,
+    "t1": 9.137
+   },
+   {
+    "w": "partènza.",
+    "t0": 9.137,
+    "t1": 9.88
+   }
+  ]
+ },
+ {
+  "n": 13,
+  "testo": "Sul terréno èvita pendìi rìpidi mólto innevati, canaloni e zòne sottovènto. Scégli dossi, ròcce affioranti, tratti méno rìpidi. Nei punti delicati passate uno alla vòlta, a distanza.",
+  "schermo": "Sul terreno evita pendii ripidi molto innevati, canaloni e zone sottovento. Scegli dossi, rocce affioranti, tratti meno ripidi. Nei punti delicati passate uno alla volta, a distanza.",
+  "file": "line_13.wav",
+  "ripresa": "line_13_take_2.wav",
+  "durata": 14.91,
+  "somiglianza": 0.98,
+  "sentito": "sul terreno evita pendì ripidi molto innevati, canaloni e zone sotto vento. Se gli dossi rocci affioranti tratti meno ripidi. Nei punti delicati passate uno alla volta a distanza.",
+  "parole": [
+   {
+    "w": "Sul",
+    "t0": 0.0,
+    "t1": 0.317
+   },
+   {
+    "w": "terréno",
+    "t0": 0.317,
+    "t1": 0.951
+   },
+   {
+    "w": "èvita",
+    "t0": 0.951,
+    "t1": 1.426
+   },
+   {
+    "w": "pendìi",
+    "t0": 1.426,
+    "t1": 1.981
+   },
+   {
+    "w": "rìpidi",
+    "t0": 1.981,
+    "t1": 2.536
+   },
+   {
+    "w": "mólto",
+    "t0": 2.536,
+    "t1": 3.011
+   },
+   {
+    "w": "innevati,",
+    "t0": 3.011,
+    "t1": 3.803
+   },
+   {
+    "w": "canaloni",
+    "t0": 3.803,
+    "t1": 4.516
+   },
+   {
+    "w": "e",
+    "t0": 4.516,
+    "t1": 4.675
+   },
+   {
+    "w": "zòne",
+    "t0": 4.675,
+    "t1": 5.071
+   },
+   {
+    "w": "sottovènto.",
+    "t0": 5.071,
+    "t1": 6.022
+   },
+   {
+    "w": "Scégli",
+    "t0": 6.022,
+    "t1": 6.577
+   },
+   {
+    "w": "dossi,",
+    "t0": 6.577,
+    "t1": 7.131
+   },
+   {
+    "w": "ròcce",
+    "t0": 7.131,
+    "t1": 7.607
+   },
+   {
+    "w": "affioranti,",
+    "t0": 7.607,
+    "t1": 8.557
+   },
+   {
+    "w": "tratti",
+    "t0": 8.557,
+    "t1": 9.112
+   },
+   {
+    "w": "méno",
+    "t0": 9.112,
+    "t1": 9.508
+   },
+   {
+    "w": "rìpidi.",
+    "t0": 9.508,
+    "t1": 10.142
+   },
+   {
+    "w": "Nei",
+    "t0": 10.142,
+    "t1": 10.459
+   },
+   {
+    "w": "punti",
+    "t0": 10.459,
+    "t1": 10.934
+   },
+   {
+    "w": "delicati",
+    "t0": 10.934,
+    "t1": 11.648
+   },
+   {
+    "w": "passate",
+    "t0": 11.648,
+    "t1": 12.281
+   },
+   {
+    "w": "uno",
+    "t0": 12.281,
+    "t1": 12.598
+   },
+   {
+    "w": "alla",
+    "t0": 12.598,
+    "t1": 12.995
+   },
+   {
+    "w": "vòlta,",
+    "t0": 12.995,
+    "t1": 13.549
+   },
+   {
+    "w": "a",
+    "t0": 13.549,
+    "t1": 13.708
+   },
+   {
+    "w": "distanza.",
+    "t0": 13.708,
+    "t1": 14.5
+   }
+  ]
+ },
+ {
+  "n": 14,
+  "testo": "Se la valanga ti travòlge, cérca una via di fuga di lato. Muòvi braccia e gambe côme per nuotare. Qüando rallenta, fatti spazio davanti alla bocca e al pètto!",
+  "schermo": "Se la valanga ti travolge, cerca una via di fuga di lato. Muovi braccia e gambe come per nuotare. Quando rallenta, fatti spazio davanti alla bocca e al petto.",
+  "file": "line_14.wav",
+  "ripresa": "line_14_take_2.wav",
+  "durata": 11.65,
+  "somiglianza": 1.0,
+  "sentito": "Se la valanga ti travolge, cerca una via di fuga di lato. Muovi braccia e gambe come per nuotare. Quando rallenta fatti spazio davanti alla bocca e al petto.",
+  "parole": [
+   {
+    "w": "Se",
+    "t0": 0.0,
+    "t1": 0.12
+   },
+   {
+    "w": "la",
+    "t0": 0.12,
+    "t1": 0.2
+   },
+   {
+    "w": "valanga",
+    "t0": 0.2,
+    "t1": 0.56
+   },
+   {
+    "w": "ti",
+    "t0": 0.56,
+    "t1": 0.74
+   },
+   {
+    "w": "travòlge,",
+    "t0": 0.74,
+    "t1": 1.34
+   },
+   {
+    "w": "cérca",
+    "t0": 1.54,
+    "t1": 1.88
+   },
+   {
+    "w": "una",
+    "t0": 1.88,
+    "t1": 2.14
+   },
+   {
+    "w": "via",
+    "t0": 2.14,
+    "t1": 2.34
+   },
+   {
+    "w": "di",
+    "t0": 2.34,
+    "t1": 2.52
+   },
+   {
+    "w": "fuga",
+    "t0": 2.52,
+    "t1": 2.76
+   },
+   {
+    "w": "di",
+    "t0": 2.76,
+    "t1": 2.9
+   },
+   {
+    "w": "lato.",
+    "t0": 2.9,
+    "t1": 3.32
+   },
+   {
+    "w": "Muòvi",
+    "t0": 4.06,
+    "t1": 4.72
+   },
+   {
+    "w": "braccia",
+    "t0": 4.72,
+    "t1": 5.3
+   },
+   {
+    "w": "e",
+    "t0": 5.3,
+    "t1": 5.42
+   },
+   {
+    "w": "gambe",
+    "t0": 5.42,
+    "t1": 5.76
+   },
+   {
+    "w": "côme",
+    "t0": 5.76,
+    "t1": 6.1
+   },
+   {
+    "w": "per",
+    "t0": 6.1,
+    "t1": 6.36
+   },
+   {
+    "w": "nuotare.",
+    "t0": 6.36,
+    "t1": 6.92
+   },
+   {
+    "w": "Qüando",
+    "t0": 7.84,
+    "t1": 8.18
+   },
+   {
+    "w": "rallenta,",
+    "t0": 8.18,
+    "t1": 8.94
+   },
+   {
+    "w": "fatti",
+    "t0": 8.94,
+    "t1": 9.28
+   },
+   {
+    "w": "spazio",
+    "t0": 9.28,
+    "t1": 9.74
+   },
+   {
+    "w": "davanti",
+    "t0": 9.74,
+    "t1": 10.12
+   },
+   {
+    "w": "alla",
+    "t0": 10.12,
+    "t1": 10.28
+   },
+   {
+    "w": "bocca",
+    "t0": 10.28,
+    "t1": 10.72
+   },
+   {
+    "w": "e",
+    "t0": 10.72,
+    "t1": 10.84
+   },
+   {
+    "w": "al",
+    "t0": 10.84,
+    "t1": 11.0
+   },
+   {
+    "w": "pètto!",
+    "t0": 11.0,
+    "t1": 11.48
+   }
+  ]
+ },
+ {
+  "n": 15,
+  "testo": "Il tèmpo è tutto. Chi viène estratto sùbito è vivo in più di nòve casi su dièci; tra quìndici e quarantacinque minuti la sopravvivenza cròlla fino a una persóna su quattro!",
+  "schermo": "Il tempo è tutto. Chi viene estratto subito è vivo in più di nove casi su dieci; tra 15 e 45 minuti la sopravvivenza crolla fino a una persona su quattro.",
+  "file": "line_15.wav",
+  "ripresa": "line_15_take_1.wav",
+  "durata": 10.31,
+  "somiglianza": 1.0,
+  "sentito": "Il tempo è tutto. Chi viene estratto subito è vivo in più di 9 casi su 10, tra 15 e 45 minuti la sopravvivenza crolla fino a una persona su 4.",
+  "parole": [
+   {
+    "w": "Il",
+    "t0": 0.0,
+    "t1": 0.16
+   },
+   {
+    "w": "tèmpo",
+    "t0": 0.16,
+    "t1": 0.42
+   },
+   {
+    "w": "è",
+    "t0": 0.42,
+    "t1": 0.62
+   },
+   {
+    "w": "tutto.",
+    "t0": 0.62,
+    "t1": 0.98
+   },
+   {
+    "w": "Chi",
+    "t0": 2.06,
+    "t1": 2.32
+   },
+   {
+    "w": "viène",
+    "t0": 2.32,
+    "t1": 2.58
+   },
+   {
+    "w": "estratto",
+    "t0": 2.58,
+    "t1": 3.1
+   },
+   {
+    "w": "sùbito",
+    "t0": 3.1,
+    "t1": 3.48
+   },
+   {
+    "w": "è",
+    "t0": 3.48,
+    "t1": 3.6
+   },
+   {
+    "w": "vivo",
+    "t0": 3.6,
+    "t1": 3.82
+   },
+   {
+    "w": "in",
+    "t0": 3.82,
+    "t1": 3.98
+   },
+   {
+    "w": "più",
+    "t0": 3.98,
+    "t1": 4.12
+   },
+   {
+    "w": "di",
+    "t0": 4.12,
+    "t1": 4.24
+   },
+   {
+    "w": "nòve",
+    "t0": 4.24,
+    "t1": 4.4
+   },
+   {
+    "w": "casi",
+    "t0": 4.4,
+    "t1": 4.72
+   },
+   {
+    "w": "su",
+    "t0": 4.72,
+    "t1": 4.96
+   },
+   {
+    "w": "dièci;",
+    "t0": 4.96,
+    "t1": 5.2
+   },
+   {
+    "w": "tra",
+    "t0": 5.6,
+    "t1": 5.68
+   },
+   {
+    "w": "quìndici",
+    "t0": 5.68,
+    "t1": 6.12
+   },
+   {
+    "w": "e",
+    "t0": 6.12,
+    "t1": 6.3
+   },
+   {
+    "w": "quarantacinque",
+    "t0": 6.3,
+    "t1": 6.82
+   },
+   {
+    "w": "minuti",
+    "t0": 6.82,
+    "t1": 7.34
+   },
+   {
+    "w": "la",
+    "t0": 7.34,
+    "t1": 7.4
+   },
+   {
+    "w": "sopravvivenza",
+    "t0": 7.4,
+    "t1": 8.16
+   },
+   {
+    "w": "cròlla",
+    "t0": 8.16,
+    "t1": 8.56
+   },
+   {
+    "w": "fino",
+    "t0": 8.56,
+    "t1": 8.76
+   },
+   {
+    "w": "a",
+    "t0": 8.76,
+    "t1": 8.9
+   },
+   {
+    "w": "una",
+    "t0": 8.9,
+    "t1": 9.06
+   },
+   {
+    "w": "persóna",
+    "t0": 9.06,
+    "t1": 9.48
+   },
+   {
+    "w": "su",
+    "t0": 9.48,
+    "t1": 9.66
+   },
+   {
+    "w": "quattro!",
+    "t0": 9.66,
+    "t1": 10.0
+   }
+  ]
+ },
+ {
+  "n": 16,
+  "testo": "Per qüésto chi rèsta fuòri chiama sùbito l'uno, uno, due e comincia a cercare: àrtva in ricérca, poi la sónda, poi la pala. In gènere chi è sepólto si tròva a circa un mètro. Con la pala bàstano alcuni minuti; a mani nude può servire più di un'óra.",
+  "schermo": "Per questo chi resta fuori chiama subito il 112 e comincia a cercare: ARTVA in ricerca, poi la sonda, poi la pala. In genere chi è sepolto si trova a circa un metro. Con la pala bastano alcuni minuti; a mani nude può servire più di un'ora.",
+  "file": "line_16.wav",
+  "ripresa": "line_16_take_2.wav",
+  "durata": 17.09,
+  "somiglianza": 0.99,
+  "sentito": "Per questo chi resta fuori chiama subito l'1-1-2 e comincia a cercare, art va in riserca, poi la sonda, poi la pala, in genere chi è se polto si trova a circa un metro, con la pala bastano alcuni minuti, a mani nude può servire più di un'ora.",
+  "parole": [
+   {
+    "w": "Per",
+    "t0": 0.0,
+    "t1": 0.271
+   },
+   {
+    "w": "qüésto",
+    "t0": 0.271,
+    "t1": 0.745
+   },
+   {
+    "w": "chi",
+    "t0": 0.745,
+    "t1": 1.016
+   },
+   {
+    "w": "rèsta",
+    "t0": 1.016,
+    "t1": 1.422
+   },
+   {
+    "w": "fuòri",
+    "t0": 1.422,
+    "t1": 1.828
+   },
+   {
+    "w": "chiama",
+    "t0": 1.828,
+    "t1": 2.302
+   },
+   {
+    "w": "sùbito",
+    "t0": 2.302,
+    "t1": 2.776
+   },
+   {
+    "w": "l'uno,",
+    "t0": 2.776,
+    "t1": 3.25
+   },
+   {
+    "w": "uno,",
+    "t0": 3.25,
+    "t1": 3.589
+   },
+   {
+    "w": "due",
+    "t0": 3.589,
+    "t1": 3.86
+   },
+   {
+    "w": "e",
+    "t0": 3.86,
+    "t1": 3.995
+   },
+   {
+    "w": "comincia",
+    "t0": 3.995,
+    "t1": 4.604
+   },
+   {
+    "w": "a",
+    "t0": 4.604,
+    "t1": 4.74
+   },
+   {
+    "w": "cercare:",
+    "t0": 4.74,
+    "t1": 5.349
+   },
+   {
+    "w": "àrtva",
+    "t0": 5.349,
+    "t1": 5.755
+   },
+   {
+    "w": "in",
+    "t0": 5.755,
+    "t1": 5.959
+   },
+   {
+    "w": "ricérca,",
+    "t0": 5.959,
+    "t1": 6.568
+   },
+   {
+    "w": "poi",
+    "t0": 6.568,
+    "t1": 6.839
+   },
+   {
+    "w": "la",
+    "t0": 6.839,
+    "t1": 7.042
+   },
+   {
+    "w": "sónda,",
+    "t0": 7.042,
+    "t1": 7.516
+   },
+   {
+    "w": "poi",
+    "t0": 7.516,
+    "t1": 7.787
+   },
+   {
+    "w": "la",
+    "t0": 7.787,
+    "t1": 7.99
+   },
+   {
+    "w": "pala.",
+    "t0": 7.99,
+    "t1": 8.396
+   },
+   {
+    "w": "In",
+    "t0": 8.396,
+    "t1": 8.599
+   },
+   {
+    "w": "gènere",
+    "t0": 8.599,
+    "t1": 9.073
+   },
+   {
+    "w": "chi",
+    "t0": 9.073,
+    "t1": 9.344
+   },
+   {
+    "w": "è",
+    "t0": 9.344,
+    "t1": 9.48
+   },
+   {
+    "w": "sepólto",
+    "t0": 9.48,
+    "t1": 10.021
+   },
+   {
+    "w": "si",
+    "t0": 10.021,
+    "t1": 10.224
+   },
+   {
+    "w": "tròva",
+    "t0": 10.224,
+    "t1": 10.631
+   },
+   {
+    "w": "a",
+    "t0": 10.631,
+    "t1": 10.766
+   },
+   {
+    "w": "circa",
+    "t0": 10.766,
+    "t1": 11.172
+   },
+   {
+    "w": "un",
+    "t0": 11.172,
+    "t1": 11.375
+   },
+   {
+    "w": "mètro.",
+    "t0": 11.375,
+    "t1": 11.849
+   },
+   {
+    "w": "Con",
+    "t0": 11.849,
+    "t1": 12.12
+   },
+   {
+    "w": "la",
+    "t0": 12.12,
+    "t1": 12.323
+   },
+   {
+    "w": "pala",
+    "t0": 12.323,
+    "t1": 12.662
+   },
+   {
+    "w": "bàstano",
+    "t0": 12.662,
+    "t1": 13.204
+   },
+   {
+    "w": "alcuni",
+    "t0": 13.204,
+    "t1": 13.678
+   },
+   {
+    "w": "minuti;",
+    "t0": 13.678,
+    "t1": 14.219
+   },
+   {
+    "w": "a",
+    "t0": 14.219,
+    "t1": 14.355
+   },
+   {
+    "w": "mani",
+    "t0": 14.355,
+    "t1": 14.693
+   },
+   {
+    "w": "nude",
+    "t0": 14.693,
+    "t1": 15.032
+   },
+   {
+    "w": "può",
+    "t0": 15.032,
+    "t1": 15.303
+   },
+   {
+    "w": "servire",
+    "t0": 15.303,
+    "t1": 15.844
+   },
+   {
+    "w": "più",
+    "t0": 15.844,
+    "t1": 16.115
+   },
+   {
+    "w": "di",
+    "t0": 16.115,
+    "t1": 16.318
+   },
+   {
+    "w": "un'óra.",
+    "t0": 16.318,
+    "t1": 16.86
+   }
+  ]
+ }
+]

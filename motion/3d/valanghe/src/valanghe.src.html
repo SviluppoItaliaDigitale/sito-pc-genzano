@@ -1,0 +1,1194 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Valanghe: come si staccano e come ci si protegge</title>
+<!-- valanghe.src.html — video 3D divulgativo sulle valanghe (Protezione Civile Genzano di Roma).
+     Scritto per Alessandro Cuollo il 10/12/2026 sul modello della skill video-3d, senza codice di terzi.
+     Si costruisce con costruisci.py di video-3d (three.js 0.181.2 MIT, motore 3D, impaginazione comune, font)
+     con i dati rilievo (rilievo.py: Monte Terminillo, solo come esempio di montagna), tempi e sottotitoli.
+     render(t) deterministico. Il rilievo vero sta all'origine (unità: km); gli ambienti ravvicinati stanno
+     lontano lungo x (unità: metri): 2000 il manto nevoso, 2300 la cresta col vento, 2600 il pendio, 3000 il
+     versante, 3400 il bollettino, 3800 lo zaino, 4200 la curva della sopravvivenza, 4600 l'autosoccorso.
+     Fra un ambiente e l'altro si passa attraverso un velo bianco (neve). -->
+<!--FONT-->
+<style>
+  html, body { margin: 0; background: #05080f; overflow: hidden; }
+  #stage { position: absolute; left: 0; top: 0; overflow: hidden; background: #0a1220; }
+  #stage canvas { position: absolute; left: 0; top: 0; display: block; }
+  #cielo { z-index: 0; }
+  #livello-scena { z-index: 2; }
+  #velo { position: absolute; left: 0; top: 0; z-index: 3; background: #f4f7fa; opacity: 0; pointer-events: none; }
+  #fonte { position: absolute; z-index: 30; font-family: 'Titillium Web', sans-serif; font-weight: 400; font-size: 17px;
+           line-height: 1.3; color: rgba(238, 242, 247, .9); white-space: pre; padding: 5px 12px; border-radius: 10px;
+           background: rgba(10, 18, 32, .66); text-shadow: 0 1px 3px rgba(0, 0, 0, .8); }
+  #legenda { position: absolute; z-index: 25; padding: 14px 22px; border-radius: 16px; box-sizing: border-box;
+             background: rgba(10, 18, 32, .84); border: 2px solid rgba(255, 255, 255, .28); opacity: 0;
+             font-family: 'Titillium Web', sans-serif; font-size: 30px; line-height: 1.35; color: #eef2f7; white-space: nowrap; }
+  #legenda i { display: inline-block; width: 30px; height: 22px; border-radius: 5px; margin-right: 14px; vertical-align: -2px; }
+  #legenda small { display: block; font-size: 24px; color: #cbd5e1; margin-top: 4px; }
+</style>
+</head>
+<body>
+<div id="stage">
+  <canvas id="cielo"></canvas>
+  <canvas id="livello-scena"></canvas>
+  <div id="velo"></div>
+  <div id="fonte" data-componente="fonte-3d"></div>
+  <div id="legenda" data-componente="legenda-pendenze"><i style="background:#f97316"></i>30–50°<br><i style="background:#9a3412"></i>oltre 50°<small>pendenze calcolate dal rilievo · indicative</small></div>
+</div>
+<script type="application/json" id="dato-rilievo">/*DATO:rilievo*/</script>
+<script type="application/json" id="dato-tempi">/*DATO:tempi*/</script>
+<script type="application/json" id="dato-sottotitoli">/*DATO:sottotitoli*/</script>
+<!--LIBRERIE-->
+<!--THREE-->
+<!--MOTORE3D-->
+<script>
+/* ============================================================ CONFIG ============ */
+const CONFIG = {
+  titolo: 'Valanghe: come si staccano e come ci si protegge',
+  ente: 'pc-genzano',
+  formato: 'verticale',
+  capitoli: ['LE VALANGHE', 'COME SI STACCANO', 'IL BOLLETTINO', 'PREVENZIONE', 'SE ACCADE'],
+  capitoloDi: [0, 1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 3, 3, 4, 4, 4],
+  hud: ['IL PENDIO', 'IL MANTO NEVOSO', 'LO STRATO DEBOLE', 'IL VENTO', 'IL DISTACCO', 'I LASTRONI',
+        'LA PENDENZA', 'LA NEVE BAGNATA', 'IL BOLLETTINO', 'IL GRADO 3', 'LEGGERE IL TESTO', 'MAI DA SOLI',
+        'SUL TERRENO', 'SE SEI TRAVOLTO', 'IL TEMPO', "L'AUTOSOCCORSO"],
+  nota: 'SCHEMA · RILIEVO ×1,5 · NON IN SCALA',
+  fonteFinale: 'Fonti: AINEVA, Le valanghe (2021)\n' +
+               'AINEVA, Il bollettino valanghe e la scala di pericolo (2021)\n' +
+               'Dipartimento della Protezione Civile\n' +
+               'Servizio Meteomont dei Carabinieri · Regione Lazio\n' +
+               'Rilievo: Mapzen Terrain Tiles (AWS Open Data) da EU-DEM\n' +
+               '(Copernicus), ETOPO1 (NOAA), SRTM e GMTED (USGS)\n' +
+               'protezionecivilegenzano.it',
+  fonteRilievo: 'Rilievo: Mapzen Terrain Tiles (AWS Open Data) da EU-DEM (Copernicus),\nETOPO1 (NOAA), SRTM e GMTED (USGS)',
+  chiave: ['valanga', 'peso', 'persona', 'strati', 'libro', 'fragile', 'lastra', 'vento', 'sottovento', 'lastroni',
+           'carico', 'frattura', 'metri', 'persone', 'pendenza', 'trenta', '30', 'cinquanta', '50', 'caldo', 'pesante',
+           'bagnata', 'bollettino', 'uno', 'cinque', 'tre', 'marcato', 'quote', 'versanti', 'motivi', 'Meteomont',
+           'solo', 'ARTVA', 'sonda', 'pala', 'canaloni', 'sottovento', 'dossi', 'rocce', 'distanza', 'lato', 'nuotare',
+           'spazio', 'tempo', 'subito', 'nove', 'dieci', 'quindici', 'quarantacinque', '15', '45', 'quattro',
+           '112', 'metro', 'minuti', 'ora'],
+  modo: 'parole',
+  rilievo: { esagerazione: 1.5, campi: false,
+    rampa: [[-1000, '#55606a'], [0, '#6e6a52'], [500, '#66694b'], [800, '#4d5a3b'], [1100, '#46553a'],
+            [1400, '#6f7466'], [1800, '#8b8c84'], [2400, '#a3a39c']] }
+};
+function dato(nome) {
+  const e = document.getElementById('dato-' + nome), s = e ? e.textContent.trim() : '';
+  return !s || s.startsWith('/*DATO:') ? null : JSON.parse(s);
+}
+const RILIEVO = dato('rilievo');
+const TEMPI = dato('tempi') || { scene: [12, 12, 9, 11, 12, 8, 10, 12, 9, 9, 13, 12, 14, 12, 13, 22].reduce((a, d) => { const s = a.length ? a[a.length - 1].inizio + a[a.length - 1].durata : 0; a.push({ inizio: s, durata: d }); return a; }, []), totale: 190 };
+const SOTT = dato('sottotitoli') || [];
+// le frasi lunghe si mostrano a pezzi (frasi intere, al massimo ~130 caratteri), così il sottotitolo resta su tre righe
+const FRASI = [];
+SOTT.forEach(f => {
+  const chiave = (f.chiave || []).concat(CONFIG.chiave), P = f.parole || [];
+  const parti = String(f.testo).trim().split(/\s+/);
+  if (f.testo.length <= 130 || P.length !== parti.length) { FRASI.push(Object.assign({}, f, { chiave })); return; }
+  let da = 0, n = 0;
+  const chiudi = (a) => {
+    FRASI.push({ inizio: da === 0 ? f.inizio : P[da].t0, fine: a === parti.length ? f.fine : P[a].t0 - .02,
+      testo: parti.slice(da, a).join(' '), parole: P.slice(da, a), chiave });
+    da = a;
+  };
+  for (let i = 0; i < parti.length; i++) {
+    n += parti[i].length + 1;
+    const fineFrase = /[.:;?!,]$/.test(parti[i]) && i < parti.length - 1;
+    const resto = parti.slice(i + 1).join(' ').length;
+    if (fineFrase && n > 45 && resto > 30) { chiudi(i + 1); n = 0; }
+  }
+  if (da < parti.length) chiudi(parti.length);
+});
+/* ============================================================ fine CONFIG ======= */
+
+(function () {
+  'use strict';
+  const M3 = window.Motore3D, IMP = window.IMP, THREE = window.THREE;
+  const P = new URLSearchParams(location.search);
+  const formato = P.get('formato') || CONFIG.formato, ente = CONFIG.ente;
+  const L = IMP.layout(formato), W = L.W, H = L.H, ORIZ = formato === 'orizzontale';
+  const SC = TEMPI.scene, TOTAL = TEMPI.totale || SC[SC.length - 1].inizio + SC[SC.length - 1].durata;
+  const S = i => SC[i].inizio, D = i => SC[i].durata, E = i => SC[i].inizio + SC[i].durata;
+  window.TOTAL = TOTAL; window.STAGE_W = W; window.STAGE_H = H;
+  document.title = CONFIG.titolo;
+  const { clamp, prog, mix, ease, hash } = M3;
+  const fin = M3.finestra;
+  const v3 = (x, y, z) => new THREE.Vector3(x, y, z);
+  const liscia = x => { x = clamp(x); return x * x * (3 - 2 * x); };
+  const GR = Math.PI / 180;
+
+  /* istante di una parola detta nella scena k (dai sottotitoli), con riserva in proporzione */
+  const norma = w => String(w).toLowerCase().normalize('NFC').replace(/[^\p{L}\p{N}]+/gu, '');
+  function parola(k, w, n = 0, riserva = 0.5) {
+    const f = SOTT[k];
+    if (f && f.parole) {
+      let c = 0;
+      for (const p of f.parole) if (norma(p.w) === norma(w) || norma(p.w).startsWith(norma(w)) && norma(w).length > 3) { if (c === n) return p.t0; c++; }
+    }
+    return S(k) + D(k) * riserva;
+  }
+  // fine della voce nella scena k (ultima parola), con riserva
+  const fineVoce = k => { const f = SOTT[k]; return f && f.parole && f.parole.length ? f.parole[f.parole.length - 1].t1 : E(k) - 1.5; };
+
+  const stage = document.getElementById('stage');
+  const nCap = CONFIG.capitoli.length;
+  const stato = IMP.monta(stage, { ente, formato, hud: CONFIG.hud[0], passiHUD: nCap, nota: CONFIG.nota });
+  IMP.anteprima(stage);
+  const velo = document.getElementById('velo');
+  velo.style.width = W + 'px'; velo.style.height = H + 'px';
+
+  /* ---------------------------------------------------------------- cielo (gradiente) disegnato in 2D */
+  const cielo = document.getElementById('cielo');
+  cielo.width = 4; cielo.height = 256; cielo.style.width = W + 'px'; cielo.style.height = H + 'px';
+  const gCielo = cielo.getContext('2d');
+  let cieloChiave = '';
+  function dipingiCielo(alto, medio, basso) {
+    const k = alto + medio + basso;
+    if (k === cieloChiave) return;
+    cieloChiave = k;
+    const g = gCielo.createLinearGradient(0, 0, 0, 256);
+    g.addColorStop(0, alto); g.addColorStop(.55, medio); g.addColorStop(1, basso);
+    gCielo.fillStyle = g; gCielo.fillRect(0, 0, 4, 256);
+  }
+
+  const vicino = M3.creaRenderer(document.getElementById('livello-scena'), W, H, { scala: 0.8 });
+  const scena = new THREE.Scene();
+  const camera = M3.creaCamera(W, H, { fov: 30, zona: L.zona });
+
+  /* ---------------------------------------------------------------- luci */
+  const emi = new THREE.HemisphereLight(0xdfe9ff, 0x1a2236, 1.0); scena.add(emi);
+  const sole = new THREE.DirectionalLight(0xffffff, 1.4); sole.position.set(3, 7, 5); scena.add(sole);
+  const contro = new THREE.DirectionalLight(0x7fb4ff, 0.5); contro.position.set(-4, 3, -4); scena.add(contro);
+  const colTmp = new THREE.Color();
+  function luci(cEmi, iEmi, cTerra, cSole, iSole, dirSole) {
+    emi.color.set(cEmi); emi.groundColor.set(cTerra); emi.intensity = iEmi * 1.55;
+    sole.color.set(cSole); sole.intensity = iSole * 1.7; sole.position.set(dirSole[0], dirSole[1], dirSole[2]);
+  }
+
+  /* ---------------------------------------------------------------- materiali e aiuti */
+  function tela(w, h, disegna) {
+    const c = document.createElement('canvas'); c.width = w; c.height = h;
+    disegna(c.getContext('2d'), w, h);
+    const t = new THREE.CanvasTexture(c); t.anisotropy = 1; return t;
+  }
+  const tinta = (c, o = {}) => new THREE.MeshStandardMaterial(Object.assign({ color: c, metalness: 0.02, roughness: 0.7 }, o));
+  const base = (c, o = {}) => new THREE.MeshBasicMaterial(Object.assign({ color: c }, o));
+  const cubo = (w, h, d, m) => new THREE.Mesh(new THREE.BoxGeometry(w, h, d), m);
+  const cil = (r, h, m, seg = 14) => new THREE.Mesh(new THREE.CylinderGeometry(r, r, h, seg), m);
+  const alone = tela(128, 128, (g, w) => {
+    const r = g.createRadialGradient(w / 2, w / 2, 0, w / 2, w / 2, w / 2);
+    r.addColorStop(0, 'rgba(255,255,255,1)'); r.addColorStop(.3, 'rgba(255,255,255,.55)'); r.addColorStop(1, 'rgba(255,255,255,0)');
+    g.fillStyle = r; g.fillRect(0, 0, w, w);
+  });
+  function bagliore(colore, scala, padre) {
+    const m = new THREE.SpriteMaterial({ map: alone, color: colore, transparent: true, depthWrite: false,
+      blending: THREE.AdditiveBlending, opacity: 0 });
+    const s = new THREE.Sprite(m); s.scale.setScalar(scala); padre.add(s); return s;
+  }
+  const fantoccio = new THREE.Object3D();
+  function istanze(geo, mat, n, padre = scena) {
+    const m = new THREE.InstancedMesh(geo, mat, n); m.frustumCulled = false; padre.add(m);
+    return {
+      m, n,
+      metti(i, x, y, z, s = 1, rx = 0, ry = 0, rz = 0, sy = null) {
+        fantoccio.position.set(x, y, z); fantoccio.rotation.set(rx, ry, rz);
+        fantoccio.scale.set(Math.max(s, 1e-4), Math.max(sy == null ? s : sy, 1e-4), Math.max(s, 1e-4));
+        fantoccio.updateMatrix(); m.setMatrixAt(i, fantoccio.matrix);
+      },
+      nascondi(i) { fantoccio.position.set(0, -5000, 0); fantoccio.scale.setScalar(1e-4); fantoccio.updateMatrix(); m.setMatrixAt(i, fantoccio.matrix); },
+      fine() { m.instanceMatrix.needsUpdate = true; }
+    };
+  }
+  // nuvola di neve polverosa (punti con alone), posizioni scritte a ogni fotogramma
+  function polvere(n, padre, dimensione = 1.6) {
+    const geo = new THREE.BufferGeometry(), pos = new Float32Array(n * 3);
+    geo.setAttribute('position', new THREE.BufferAttribute(pos, 3));
+    const mat = new THREE.PointsMaterial({ map: alone, color: 0xf8fbff, size: dimensione, transparent: true, opacity: 0, depthWrite: false });
+    const p = new THREE.Points(geo, mat); p.frustumCulled = false; padre.add(p);
+    return { p, pos, n, mat, fine() { geo.attributes.position.needsUpdate = true; } };
+  }
+  // freccia 3D (asta + punta) lungo +x, nel gruppo restituito
+  function freccia(colore, lung = 1, r = .08) {
+    const g = new THREE.Group(), m = base(colore, { transparent: true, opacity: 0, depthWrite: false });
+    const st = new THREE.Mesh(new THREE.CylinderGeometry(r, r, 1, 12), m); st.rotation.z = -Math.PI / 2; g.add(st);
+    const pu = new THREE.Mesh(new THREE.ConeGeometry(r * 2.8, r * 6, 16), m); pu.rotation.z = -Math.PI / 2; g.add(pu);
+    g.userData = { m, st, pu, r };
+    g.lunghezza = l => { l = Math.max(l, .001); st.scale.y = l; st.position.x = l / 2; pu.position.x = l + r * 3; };
+    g.lunghezza(lung);
+    return g;
+  }
+
+  /* ================================================================ PERSONA (metri, guarda verso +x, piedi a terra)
+     Figura schematica con giacca, zaino e guanti: in ogni guanto quattro dita chiuse e il pollice (cinque dita). */
+  const matPelle = tinta(0xd9a27e, { roughness: .6 });
+  const matPant = tinta(0x1f2937, { roughness: .8 }), matScarpe = tinta(0x111827, { roughness: .8 });
+  const matGuanto = tinta(0x111827, { roughness: .8 });
+  function mano(lato) {
+    const g = new THREE.Group();
+    const palmo = cubo(.075, .085, .045, matGuanto); palmo.position.y = -.045; g.add(palmo);
+    for (let d = 0; d < 4; d++) {                           // quattro dita chiuse a pugno
+      const f = new THREE.Mesh(new THREE.CapsuleGeometry(.011, .035, 3, 6), matGuanto);
+      f.position.set(.04, -.03 - d * .02, 0); f.rotation.z = Math.PI / 2; g.add(f);
+    }
+    const pol = new THREE.Mesh(new THREE.CapsuleGeometry(.012, .035, 3, 6), matGuanto);  // pollice
+    pol.position.set(.03, -.02, lato * .03); pol.rotation.x = lato * .9; g.add(pol);
+    return g;
+  }
+  function persona(giacca, cappello) {
+    const g = new THREE.Group(), mg = tinta(giacca, { roughness: .55 }), mc = tinta(cappello, { roughness: .7 });
+    const corpo = new THREE.Group(); g.add(corpo);
+    const anca = [], ginocchio = [], spalla = [], gomito = [], bastoni = [];
+    [-1, 1].forEach(s => {
+      const a = new THREE.Group(); a.position.set(0, .93, s * .1); corpo.add(a);
+      const co = cil(.07, .45, matPant, 10); co.position.y = -.225; a.add(co);
+      const gi = new THREE.Group(); gi.position.y = -.45; a.add(gi);
+      const st = cil(.06, .43, matPant, 10); st.position.y = -.215; gi.add(st);
+      const sc = cubo(.27, .12, .12, matScarpe); sc.position.set(.05, -.43, 0); gi.add(sc);
+      anca.push(a); ginocchio.push(gi);
+    });
+    const busto = new THREE.Group(); busto.position.y = .93; corpo.add(busto);
+    const tronco = new THREE.Mesh(new THREE.CapsuleGeometry(.17, .36, 4, 12), mg); tronco.position.y = .33; busto.add(tronco);
+    const zaino = cubo(.18, .46, .3, tinta(0x374151, { roughness: .8 })); zaino.position.set(-.22, .4, 0); busto.add(zaino);
+    const collo = cil(.05, .1, matPelle, 10); collo.position.y = .66; busto.add(collo);
+    const testa = new THREE.Group(); testa.position.y = .8; busto.add(testa);
+    const viso = new THREE.Mesh(new THREE.SphereGeometry(.115, 18, 14), matPelle); testa.add(viso);
+    const berr = new THREE.Mesh(new THREE.SphereGeometry(.122, 18, 10, 0, Math.PI * 2, 0, Math.PI * .55), mc); berr.position.y = .012; testa.add(berr);
+    const occh = cubo(.04, .045, .17, tinta(0x0f172a, { roughness: .2, metalness: .4 })); occh.position.set(.1, .015, 0); testa.add(occh);
+    [-1, 1].forEach(s => {
+      const sp = new THREE.Group(); sp.position.set(0, .56, s * .22); busto.add(sp);
+      const br = cil(.055, .3, mg, 10); br.position.y = -.15; sp.add(br);
+      const go = new THREE.Group(); go.position.y = -.3; sp.add(go);
+      const av = cil(.05, .27, mg, 10); av.position.y = -.135; go.add(av);
+      const ma = mano(s); ma.position.y = -.28; go.add(ma);
+      const ba = cil(.009, 1.15, tinta(0x9ca3af, { metalness: .6, roughness: .3 }), 6); ba.position.set(.04, -.58, 0); ma.add(ba);
+      spalla.push(sp); gomito.push(go); bastoni.push(ba);
+    });
+    g.userData = { corpo, anca, ginocchio, spalla, gomito, busto, testa, bastoni };
+    return g;
+  }
+  // pose: cammina (fase in radianti), nuota, proteggi (braccia davanti al viso), sdraiata, ferma
+  function posa(p, tipo, f = 0, u = 1) {
+    const d = p.userData;
+    d.corpo.rotation.set(0, 0, 0); d.corpo.position.set(0, 0, 0); d.busto.rotation.set(0, 0, 0);
+    d.bastoni.forEach(b => { b.visible = true; });
+    [0, 1].forEach(i => {
+      d.anca[i].rotation.set(0, 0, 0); d.ginocchio[i].rotation.set(0, 0, 0);
+      d.spalla[i].rotation.set(0, 0, 0); d.gomito[i].rotation.set(0, 0, 0);
+    });
+    if (tipo === 'cammina') {
+      [0, 1].forEach(i => {
+        const s = i ? 1 : -1, a = Math.sin(f) * s * .42 * u;
+        d.anca[i].rotation.z = a; d.ginocchio[i].rotation.z = -Math.max(0, Math.sin(f + (i ? 0 : Math.PI) - .6)) * .6 * u;
+        d.spalla[i].rotation.z = -a * .8 + .15; d.gomito[i].rotation.z = .35;
+      });
+      d.busto.rotation.z = -.06;
+    } else if (tipo === 'nuota') {
+      d.bastoni.forEach(b => { b.visible = false; });
+      [0, 1].forEach(i => {
+        const s = i ? 1 : -1;
+        d.spalla[i].rotation.z = f * 1.6 + (i ? Math.PI : 0); d.spalla[i].rotation.x = s * .35;
+        d.gomito[i].rotation.z = .4 + .3 * Math.sin(f * 1.6 + i * 2);
+        d.anca[i].rotation.z = .35 * Math.sin(f * 1.6 + (i ? 0 : Math.PI)); d.ginocchio[i].rotation.z = -.4;
+      });
+      d.corpo.rotation.z = -.35;
+    } else if (tipo === 'proteggi') {
+      d.bastoni.forEach(b => { b.visible = false; });
+      [0, 1].forEach(i => {
+        const s = i ? 1 : -1;
+        d.spalla[i].rotation.z = mix(0, 2.05, u); d.spalla[i].rotation.x = -s * .25 * u;
+        d.gomito[i].rotation.z = mix(.2, 1.55, u);
+        d.anca[i].rotation.z = .7 * u; d.ginocchio[i].rotation.z = -1.1 * u;
+      });
+      d.busto.rotation.z = -.35 * u; d.corpo.position.y = -.25 * u;
+    } else if (tipo === 'ferma') {
+      [0, 1].forEach(i => { d.spalla[i].rotation.z = .15; d.gomito[i].rotation.z = .3; });
+    } else if (tipo === 'chino') {                         // con la sonda o la pala in mano
+      d.bastoni.forEach(b => { b.visible = false; });
+      [0, 1].forEach(i => { d.spalla[i].rotation.z = 1.0 + .25 * Math.sin(f) * (i ? 1 : -1); d.gomito[i].rotation.z = .9; d.anca[i].rotation.z = .5; d.ginocchio[i].rotation.z = -.8; });
+      d.busto.rotation.z = -.55; d.corpo.position.y = -.12;
+    }
+  }
+
+  /* ================================================================ RILIEVO VERO (origine, km) con la neve */
+  const datiRilievo = RILIEVO || M3.rilievoDiProva();
+  const ril = M3.rilievo(datiRilievo, Object.assign({}, CONFIG.rilievo));
+  scena.add(ril.gruppo);
+  const bb = datiRilievo.riquadro;
+  const CIMA = { lat: 42.4734, lon: 12.9974 };                  // la quota più alta del riquadro (Monte Terminillo)
+  // copertura di neve e pendenze: una superficie sopra il rilievo, con pendenza in gradi veri (metri, senza esagerazione)
+  const NG = { c: 200, r: 166 };
+  const geoNeve = new THREE.PlaneGeometry(1, 1, NG.c - 1, NG.r - 1);
+  const posR = geoNeve.attributes.position, aQ = new Float32Array(posR.count), aPend = new Float32Array(posR.count);
+  const aNor = new Float32Array(posR.count * 3);
+  const latI = i => bb.lat_max - (bb.lat_max - bb.lat_min) * (.003 + .994 * i / (NG.r - 1));
+  const lonJ = j => bb.lon_min + (bb.lon_max - bb.lon_min) * (.003 + .994 * j / (NG.c - 1));
+  const mLat = 111320, mLon = 111320 * Math.cos((bb.lat_min + bb.lat_max) / 2 * GR);
+  for (let i = 0; i < NG.r; i++) for (let j = 0; j < NG.c; j++) {
+    const k = i * NG.c + j, la = latI(i), lo = lonJ(j);
+    const p = ril.posizione(la, lo); posR.setXYZ(k, p.x, p.y + .003, p.z);
+    aQ[k] = ril.quota(la, lo);
+  }
+  for (let i = 0; i < NG.r; i++) for (let j = 0; j < NG.c; j++) {
+    const k = i * NG.c + j;
+    const iN = Math.max(0, i - 1), iS = Math.min(NG.r - 1, i + 1), jW = Math.max(0, j - 1), jE = Math.min(NG.c - 1, j + 1);
+    const dzq = (aQ[iS * NG.c + j] - aQ[iN * NG.c + j]) / ((latI(iN) - latI(iS)) * mLat);
+    const dxq = (aQ[i * NG.c + jE] - aQ[i * NG.c + jW]) / ((lonJ(jE) - lonJ(jW)) * mLon);
+    aPend[k] = Math.atan(Math.hypot(dxq, dzq)) / GR;
+    const a = v3(posR.getX(i * NG.c + jE) - posR.getX(i * NG.c + jW), posR.getY(i * NG.c + jE) - posR.getY(i * NG.c + jW), posR.getZ(i * NG.c + jE) - posR.getZ(i * NG.c + jW));
+    const b = v3(posR.getX(iS * NG.c + j) - posR.getX(iN * NG.c + j), posR.getY(iS * NG.c + j) - posR.getY(iN * NG.c + j), posR.getZ(iS * NG.c + j) - posR.getZ(iN * NG.c + j));
+    const n = b.cross(a).normalize(); if (n.y < 0) n.multiplyScalar(-1);
+    aNor[k * 3] = n.x; aNor[k * 3 + 1] = n.y; aNor[k * 3 + 2] = n.z;
+  }
+  geoNeve.setAttribute('quota', new THREE.BufferAttribute(aQ, 1));
+  geoNeve.setAttribute('pend', new THREE.BufferAttribute(aPend, 1));
+  geoNeve.setAttribute('nor', new THREE.BufferAttribute(aNor, 3));
+  const matNeve = new THREE.ShaderMaterial({
+    transparent: true, depthWrite: false, polygonOffset: true, polygonOffsetFactor: -2, polygonOffsetUnits: -2,
+    uniforms: { liv: { value: 1250 }, opNeve: { value: 1 }, mostra: { value: 0 }, luce: { value: new THREE.Vector3(-.5, .7, .4).normalize() },
+                caldo: { value: 0 } },
+    vertexShader: `attribute float quota; attribute float pend; attribute vec3 nor; varying float vQ; varying float vP; varying vec3 vN;
+      void main() { vQ = quota; vP = pend; vN = nor; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }`,
+    fragmentShader: `uniform float liv, opNeve, mostra, caldo; uniform vec3 luce; varying float vQ; varying float vP; varying vec3 vN;
+      void main() {
+        float lam = clamp(dot(normalize(vN), luce), 0.0, 1.0);
+        vec3 neve = mix(vec3(0.58, 0.66, 0.78), vec3(1.0, 1.0, 1.0), 0.35 + 0.65 * lam);
+        neve = mix(neve, neve * vec3(1.0, 0.95, 0.86), caldo);
+        float aN = opNeve * smoothstep(liv - 140.0, liv + 140.0, vQ);
+        float p30 = smoothstep(29.0, 31.0, vP), p50 = smoothstep(49.0, 51.0, vP);
+        vec3 cP = mix(vec3(0.976, 0.451, 0.086), vec3(0.604, 0.204, 0.071), p50) * (0.7 + 0.3 * lam);
+        float aP = mostra * p30;
+        vec3 c = mix(neve, cP, aP);
+        float a = max(aN, aP * 0.92);
+        if (a < 0.004) discard;
+        gl_FragColor = vec4(c, a); }`
+  });
+  const neveRil = new THREE.Mesh(geoNeve, matNeve); neveRil.frustumCulled = false; neveRil.renderOrder = 4; scena.add(neveRil);
+  const QUOTE_PEND = (() => { let n = 0, n30 = 0; for (let k = 0; k < aPend.length; k++) { if (aQ[k] > 1000) { n++; if (aPend[k] >= 30) n30++; } } return { n, n30 }; })();
+  console.log('Celle sopra i 1000 m:', QUOTE_PEND.n, '· con pendenza ≥ 30°:', QUOTE_PEND.n30);
+
+  /* ================================================================ MANTO NEVOSO A STRATI (x 2000, metri) */
+  const XM = 2000;
+  const gM = new THREE.Group(); gM.position.x = XM; scena.add(gM);
+  // dall'alto: neve fresca, lastra (compattata dal vento), strato fragile, crosta, neve vecchia; sotto, il terreno
+  const STRATI = [
+    { nome: 'fresca', h: .30, c: 0xffffff }, { nome: 'lastra', h: .48, c: 0xdfe8f3 }, { nome: 'fragile', h: .12, c: 0x93a6bd },
+    { nome: 'crosta', h: .07, c: 0xc5e0f5 }, { nome: 'vecchia', h: .70, c: 0xc9d1db }];
+  const TERRA = .35, LARG = 4.2, PROF = 2.6;
+  const yStr = []; { let y = TERRA; for (let i = STRATI.length - 1; i >= 0; i--) { yStr[i] = y; y += STRATI[i].h; } }   // base di ogni strato
+  const terraM = cubo(LARG, TERRA, PROF, tinta(0x5b4636, { roughness: 1 })); terraM.position.y = TERRA / 2; gM.add(terraM);
+  const strM = STRATI.map((s, i) => {
+    const m = cubo(LARG, s.h, PROF, tinta(s.c, { roughness: s.nome === 'crosta' ? .25 : .85, metalness: 0, emissive: s.nome === 'fragile' ? 0x1d3557 : 0x000000, emissiveIntensity: .0 }));
+    m.position.y = yStr[i] + s.h / 2; gM.add(m); return m;
+  });
+  const bordoLastra = new THREE.LineSegments(new THREE.EdgesGeometry(new THREE.BoxGeometry(LARG + .02, STRATI[1].h + .02, PROF + .02)),
+    new THREE.LineBasicMaterial({ color: 0xfacc15, transparent: true, opacity: 0 }));
+  gM.add(bordoLastra);
+  // cristalli dello strato fragile (grani grossi e slegati) e legami che si rompono
+  const NCR = 90;
+  const cristalli = istanze(new THREE.OctahedronGeometry(.045, 0), tinta(0xe0f2fe, { roughness: .2, metalness: .1, emissive: 0x1e3a8a, emissiveIntensity: .25 }), NCR, gM);
+  const legami = istanze(new THREE.CylinderGeometry(.008, .008, 1, 6), base(0x38bdf8, { transparent: true, opacity: .9 }), NCR, gM);
+  const POS_CR = [];
+  for (let i = 0; i < NCR; i++) POS_CR.push(v3(-LARG / 2 + .1 + hash(i + .1) * (LARG - .2), 0, PROF / 2 - .03 - hash(i + .3) * .25));
+  // ambiente: un piano di neve lontano e qualche abete
+  const pianoM = new THREE.Mesh(new THREE.CircleGeometry(30, 48), tinta(0xe8eef5, { roughness: 1 })); pianoM.rotation.x = -Math.PI / 2; pianoM.position.y = -.002; gM.add(pianoM);
+
+  /* ================================================================ ABETE (metri) */
+  function abete(h) {
+    const g = new THREE.Group();
+    const tr = cil(h * .035, h * .25, tinta(0x4a3728), 8); tr.position.y = h * .125; g.add(tr);
+    for (let k = 0; k < 3; k++) {
+      const c = new THREE.Mesh(new THREE.ConeGeometry(h * (.32 - k * .07), h * .42, 10), tinta(k === 2 ? 0x2f5a3a : 0x264d32, { roughness: .9 }));
+      c.position.y = h * (.36 + k * .2); g.add(c);
+      const n = new THREE.Mesh(new THREE.ConeGeometry(h * (.27 - k * .06), h * .14, 10), tinta(0xf1f5f9, { roughness: 1 }));
+      n.position.y = h * (.5 + k * .2); g.add(n);
+    }
+    return g;
+  }
+  [[-9, -6], [-11, 3], [8, -9], [10, 5], [-6, 10], [7, 11]].forEach(([x, z], i) => { const a = abete(3 + hash(i) * 2); a.position.set(x, 0, z); gM.add(a); });
+
+  /* ================================================================ CRESTA COL VENTO (x 2300, metri) */
+  const XC = 2300;
+  const gC = new THREE.Group(); gC.position.x = XC; scena.add(gC);
+  const hCresta = (x, z) => {                     // versante sopravento dolce (x < 0), sottovento ripido (x > 0)
+    const y = x < 0 ? 14 + x * .42 : 14 - x * .78;
+    return Math.max(y, 0) + .6 * Math.sin(z * .21) * Math.sin(x * .17);
+  };
+  const geoCr = new THREE.PlaneGeometry(110, 120, 130, 100); geoCr.rotateX(-Math.PI / 2);
+  { const p = geoCr.attributes.position; for (let i = 0; i < p.count; i++) p.setY(i, hCresta(p.getX(i), p.getZ(i))); geoCr.computeVertexNormals(); }
+  const cresta = new THREE.Mesh(geoCr, tinta(0xf4f7fb, { roughness: .95 })); gC.add(cresta);
+  // accumulo sottovento (cuneo che cresce) e cornice sulla cresta
+  const accumulo = new THREE.Mesh(new THREE.CylinderGeometry(1, 1, 120, 24, 1, false, 0, Math.PI), tinta(0xe2ebf6, { roughness: .9 }));
+  accumulo.rotation.x = Math.PI / 2; accumulo.rotation.y = 0; gC.add(accumulo);
+  const cornice = new THREE.Mesh(new THREE.CylinderGeometry(1, 1, 120, 24, 1, false, 0, Math.PI), tinta(0xf8fbff, { roughness: .9 }));
+  cornice.rotation.x = Math.PI / 2; gC.add(cornice);
+  const NNV = 520;
+  const fiocchi = istanze(new THREE.SphereGeometry(.09, 6, 5), base(0xffffff), NNV, gC);
+  const frVento = freccia(0x38bdf8, 9, .45); frVento.position.set(-22, 21, -34); gC.add(frVento);
+  const zonaSott = new THREE.Mesh(new THREE.PlaneGeometry(18, 46), base(0xef4444, { transparent: true, opacity: 0, depthWrite: false }));
+  zonaSott.rotation.x = -Math.PI / 2; gC.add(zonaSott);
+
+  /* ================================================================ PENDIO (x 2600, metri): asse locale x verso valle */
+  const XP = 2600, ANG = 38;
+  const gP = new THREE.Group(); gP.position.set(XP, 0, 0); gP.rotation.z = -ANG * GR; scena.add(gP);
+  const CRX = -15, STX = 25, FZ = 12;              // corona (frattura in alto), piede della lastra, mezza larghezza
+  const tPendio = tinta(0x6b5a48, { roughness: 1 });
+  const fondo = cubo(110, 4, 60, tPendio); fondo.position.set(5, -2, 0); gP.add(fondo);
+  const matStrP = STRATI.map(s => tinta(s.c, { roughness: s.nome === 'crosta' ? .3 : .9 }));
+  const yP = []; { let y = 0; for (let i = STRATI.length - 1; i >= 0; i--) { yP[i] = y; y += STRATI[i].h; } }
+  const SPESS = yP[0] + STRATI[0].h;
+  function blocco(x0, x1, z0, z1, i0, i1, padre) {   // strati da i0 a i1 sopra il rettangolo
+    const g = new THREE.Group();
+    for (let i = i0; i <= i1; i++) {
+      const m = cubo(x1 - x0, STRATI[i].h, z1 - z0, matStrP[i]); m.position.set((x0 + x1) / 2, yP[i] + STRATI[i].h / 2, (z0 + z1) / 2); g.add(m);
+    }
+    padre.add(g); return g;
+  }
+  blocco(-50, CRX, -30, 30, 0, 4, gP);               // sopra la corona
+  blocco(CRX, STX, -30, -FZ, 0, 4, gP);              // fianchi
+  blocco(CRX, STX, FZ, 30, 0, 4, gP);
+  blocco(STX, 60, -30, 30, 0, 4, gP);               // sotto il piede
+  blocco(CRX, STX, -FZ, FZ, 2, 4, gP);              // sotto la lastra: strato fragile, crosta, neve vecchia
+  const matFrag = matStrP[2];
+  // la lastra divisa in blocchi (si spezza durante il moto)
+  const NBX = 8, NBZ = 6, BLX = (STX - CRX) / NBX, BLZ = 2 * FZ / NBZ;
+  const BLOCCHI = [];
+  for (let a = 0; a < NBX; a++) for (let b = 0; b < NBZ; b++) {
+    const g = new THREE.Group(); gP.add(g);
+    const cx = CRX + (a + .5) * BLX, cz = -FZ + (b + .5) * BLZ;
+    for (let i = 0; i <= 1; i++) { const m = cubo(BLX - .03, STRATI[i].h, BLZ - .03, matStrP[i]); m.position.y = yP[i] + STRATI[i].h / 2; g.add(m); }
+    g.userData = { cx, cz, a, b };
+    BLOCCHI.push(g);
+  }
+  // frattura della corona: un taglio scuro che corre ai lati da sotto i piedi
+  const crepa = cubo(.16, STRATI[0].h + STRATI[1].h + .02, 1, base(0x1e293b)); crepa.position.set(CRX, yP[1] + (STRATI[0].h + STRATI[1].h) / 2, 0); gP.add(crepa);
+  const polvP = polvere(700, gP, 2.2);
+  // abeti più in basso (neve bagnata) e la lingua di neve bagnata
+  const ABETI = [[30, -4], [33, 3], [36, -1], [31, 7], [38, 5]].map(([x, z], i) => { const a = abete(4 + hash(i + 3) * 1.5); a.position.set(x, SPESS, z); gP.add(a); a.userData = { x, z }; return a; });
+  const matBagnata = tinta(0xcfc8b8, { roughness: .55 });
+  const lingua = new THREE.Group(); gP.add(lingua);
+  const NLG = 60;
+  const zolle = istanze(new THREE.SphereGeometry(1, 12, 9), matBagnata, NLG, lingua);
+  // escursionista del pendio
+  const escP = persona(0xdc2626, 0x1e3a8a); gP.add(escP);
+  const bolla = new THREE.Mesh(new THREE.SphereGeometry(.32, 20, 14), base(0x7dd3fc, { transparent: true, opacity: 0, depthWrite: false })); gP.add(bolla);
+  const frLato = freccia(0x22c55e, 3, .1); gP.add(frLato);
+  const soleP = bagliore(0xfff1c1, 40, scena);
+  // contesto del pendio: abeti sui fianchi, cresta in alto, fondovalle e montagne lontane (danno la scala)
+  const BOSCO = [];
+  for (let i = 0; i < 34; i++) {
+    const lato = i % 2 ? 1 : -1, x = -44 + hash(i + .11) * 100, z = lato * (17 + hash(i + .37) * 14);
+    if (x > 26 && Math.abs(z) < 22) continue;
+    const a = abete(4 + hash(i + .53) * 3); a.position.set(x, SPESS, z); a.rotation.z = ANG * GR; gP.add(a); BOSCO.push(a);
+  }
+  const fondovalle = new THREE.Mesh(new THREE.PlaneGeometry(900, 900), tinta(0xeef3f8, { roughness: 1 }));
+  fondovalle.rotation.x = -Math.PI / 2; scena.add(fondovalle);
+  { const q = gP.localToWorld(v3(60, SPESS, 0)); fondovalle.position.set(q.x + 400, q.y - .05, 0); }
+  const MONTI = [];
+  [[-260, -120, 150, 140], [-300, 60, 190, 170], [-220, 200, 120, 120], [-340, -260, 160, 150], [120, -330, 140, 120], [160, 320, 130, 110]].forEach(([dx, dz, r, h], i) => {
+    const m = new THREE.Group();
+    const c = new THREE.Mesh(new THREE.ConeGeometry(r, h, 7, 1), tinta(0x8b93a1, { roughness: 1, flatShading: true })); c.position.y = h / 2; m.add(c);
+    const n = new THREE.Mesh(new THREE.ConeGeometry(r * .55, h * .55, 7, 1), tinta(0xf4f7fb, { roughness: 1, flatShading: true })); n.position.y = h * .725 + .5; m.add(n);
+    m.rotation.y = i; m.position.set(XP + dx, -40, dz); scena.add(m); MONTI.push(m);
+  });
+
+  /* ================================================================ VERSANTE (x 3000, metri): canalone e dosso */
+  const XV = 3000;
+  const gV = new THREE.Group(); gV.position.x = XV; scena.add(gV);
+  // salita verso -x; canalone al centro (z = 0), dosso con rocce a z = +16, conca sottovento in alto a sinistra (z = -14)
+  const hV = (x, z) => -x * .62 - 5.5 * Math.exp(-(z * z) / 30) * liscia((40 - x) / 25) + 3.6 * Math.exp(-((z - 16) ** 2) / 50)
+                       - 3 * Math.exp(-(((x + 26) ** 2) / 70 + ((z + 15) ** 2) / 60));
+  const geoV = new THREE.PlaneGeometry(90, 76, 140, 120); geoV.rotateX(-Math.PI / 2);
+  const colV = new Float32Array(geoV.attributes.position.count * 3);
+  { const p = geoV.attributes.position;
+    for (let i = 0; i < p.count; i++) { const x = p.getX(i), z = p.getZ(i); p.setY(i, hV(x, z)); }
+    geoV.computeVertexNormals();
+    for (let i = 0; i < p.count; i++) { colV[i * 3] = colV[i * 3 + 1] = colV[i * 3 + 2] = 1; }
+    geoV.setAttribute('color', new THREE.BufferAttribute(colV, 3)); }
+  const versante = new THREE.Mesh(geoV, tinta(0xffffff, { vertexColors: true, roughness: .95 })); gV.add(versante);
+  const maskCan = (x, z) => Math.exp(-(z * z) / 26) * liscia((38 - x) / 20);
+  const maskSot = (x, z) => Math.exp(-(((x + 26) ** 2) / 80 + ((z + 15) ** 2) / 70));
+  const maskDos = (x, z) => Math.exp(-((z - 16) ** 2) / 14);
+  function coloraVersante(uR, uG) {
+    const p = geoV.attributes.position, c = geoV.attributes.color;
+    for (let i = 0; i < p.count; i++) {
+      const x = p.getX(i), z = p.getZ(i), r = liscia((Math.max(maskCan(x, z), maskSot(x, z)) - .35) / .2) * uR, gq = liscia((maskDos(x, z) - .35) / .2) * uG * (1 - r);
+      c.setXYZ(i, 1 - .06 * r - .55 * gq, 1 - .62 * r - .12 * gq, 1 - .7 * r - .62 * gq);
+    }
+    c.needsUpdate = true;
+  }
+  const rocceV = istanze(new THREE.DodecahedronGeometry(1, 0), tinta(0x57534e, { roughness: .9 }), 14, gV);
+  for (let i = 0; i < 14; i++) { const x = -28 + i * 4.2 + hash(i) * 1.5, z = 16 + (hash(i + .5) - .5) * 3; rocceV.metti(i, x, hV(x, z) + .2, z, .5 + hash(i + .7) * .5, hash(i), hash(i + .2), 0, .45); }
+  rocceV.fine();
+  const sentiero = (() => {
+    const pts = []; for (let x = 34; x >= -34; x -= 2) { const z = 16 + 1.3 * Math.sin(x * .12) - 1.2; pts.push(v3(x, hV(x, z) + .12, z)); }
+    const curva = new THREE.CatmullRomCurve3(pts);
+    const m = new THREE.Mesh(new THREE.TubeGeometry(curva, 160, .14, 6, false), base(0x16a34a, { transparent: true, opacity: 0 })); gV.add(m);
+    return { m, curva };
+  })();
+  const escV = [persona(0xdc2626, 0x1e3a8a), persona(0x2563eb, 0xf59e0b)]; escV.forEach(p => gV.add(p));
+  const cornV = new THREE.Mesh(new THREE.CylinderGeometry(1.4, 1.4, 22, 16, 1, false, 0, Math.PI), tinta(0xf8fbff, { roughness: .9 }));
+  cornV.rotation.x = Math.PI / 2; cornV.rotation.y = Math.PI / 2; cornV.position.set(-36, hV(-36, -15) + .5, -15); gV.add(cornV);
+
+  /* ================================================================ BOLLETTINO (x 3400, metri): la scala da 1 a 5 */
+  const XB = 3400;
+  const gB = new THREE.Group(); gB.position.x = XB; scena.add(gB);
+  const GRADI = [
+    { n: 1, nome: 'DEBOLE', c: '#ccff66', t: '#1f2937' }, { n: 2, nome: 'MODERATO', c: '#ffff00', t: '#1f2937' },
+    { n: 3, nome: 'MARCATO', c: '#ff9900', t: '#1f2937' }, { n: 4, nome: 'FORTE', c: '#ff0000', t: '#ffffff' },
+    { n: 5, nome: 'MOLTO FORTE', c: 'scacchi', t: '#ffffff' }];
+  const SCAL = GRADI.map((g, i) => {
+    const h = .6 + i * .55, gr = new THREE.Group(); gr.position.set(0, 0, (i - 2) * 1.55); gB.add(gr);
+    const tex = tela(256, 256, (c, w) => {
+      if (g.c === 'scacchi') { for (let a = 0; a < 8; a++) for (let b = 0; b < 8; b++) { c.fillStyle = (a + b) % 2 ? '#111111' : '#e00000'; c.fillRect(a * 32, b * 32, 32, 32); } }
+      else { c.fillStyle = g.c; c.fillRect(0, 0, w, w); }
+    });
+    const blk = cubo(1.3, h, 1.4, tinta(0xffffff, { map: tex, roughness: .5 })); blk.position.y = h / 2; gr.add(blk);
+    const texN = tela(512, 256, (c, w, hh) => {
+      c.fillStyle = 'rgba(15,23,42,.88)'; c.beginPath(); c.roundRect(8, 8, w - 16, hh - 16, 26); c.fill();
+      c.fillStyle = '#ffffff'; c.textAlign = 'center'; c.textBaseline = 'middle';
+      c.font = 'bold 120px sans-serif'; c.fillText(String(g.n), w / 2, hh * .38);
+      c.font = 'bold 50px sans-serif'; c.fillText(g.nome, w / 2, hh * .78);
+    });
+    const tar = new THREE.Mesh(new THREE.PlaneGeometry(1.25, .62), base(0xffffff, { map: texN, transparent: true }));
+    tar.position.set(.66, h + .45, 0); tar.rotation.y = Math.PI / 2; gr.add(tar);
+    gr.userData = { h, blk, tar };
+    return gr;
+  });
+  const pedana = cubo(3.4, .1, 9, tinta(0x1e293b, { roughness: .8 })); pedana.position.y = -.05; gB.add(pedana);
+  const bGrado3 = bagliore(0xff9900, 4, gB);
+  // rosa delle esposizioni e montagna con la fascia di quota (ESEMPIO)
+  const rosa = new THREE.Group(); rosa.position.set(4.6, .02, -2.2); gB.add(rosa);
+  const texRosa = tela(512, 512, (c, w) => {
+    const r = w / 2 - 20, cx = w / 2, cy = w / 2, nomi = ['N', 'NE', 'E', 'SE', 'S', 'SO', 'O', 'NO'], si = [0, 1, 2];
+    for (let k = 0; k < 8; k++) {
+      const a0 = (k * 45 - 22.5 - 90) * GR, a1 = (k * 45 + 22.5 - 90) * GR;
+      c.fillStyle = si.includes(k) ? '#f97316' : '#e2e8f0'; c.beginPath(); c.moveTo(cx, cy); c.arc(cx, cy, r, a0, a1); c.closePath(); c.fill();
+      c.strokeStyle = '#334155'; c.lineWidth = 4; c.stroke();
+      const am = (k * 45 - 90) * GR; c.fillStyle = '#0f172a'; c.font = 'bold 44px sans-serif'; c.textAlign = 'center'; c.textBaseline = 'middle';
+      c.fillText(nomi[k], cx + Math.cos(am) * r * .68, cy + Math.sin(am) * r * .68);
+    }
+  });
+  const discoRosa = new THREE.Mesh(new THREE.CircleGeometry(1.7, 64), base(0xffffff, { map: texRosa, transparent: true }));
+  discoRosa.rotation.x = -Math.PI / 2; rosa.add(discoRosa);
+  const monte = new THREE.Group(); monte.position.set(4.6, 0, 2.6); gB.add(monte);
+  const cono = new THREE.Mesh(new THREE.ConeGeometry(1.8, 3.2, 32), tinta(0xe2e8f0, { roughness: .8 })); cono.position.y = 1.6; monte.add(cono);
+  const fascia = new THREE.Mesh(new THREE.ConeGeometry(1.8 * (1 - 1800 / 2200 * .9 + .0) * 0 + .63, 1.1, 32), tinta(0xf97316, { roughness: .7 }));
+  fascia.position.y = 2.65; monte.add(fascia);
+  const texQ = tela(384, 96, (c, w, h) => { c.fillStyle = '#0f172a'; c.fillRect(0, 0, w, h); c.fillStyle = '#ffffff'; c.font = 'bold 56px sans-serif'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText('1800 m', w / 2, h / 2 + 2); });
+  const cartQ = new THREE.Mesh(new THREE.PlaneGeometry(1.3, .33), base(0xffffff, { map: texQ })); cartQ.position.set(1.0, 2.1, 0); cartQ.rotation.y = Math.PI / 2; monte.add(cartQ);
+
+  /* ================================================================ ZAINO (x 3800, metri): ARTVA, sonda, pala */
+  const XZ = 3800;
+  const gZ = new THREE.Group(); gZ.position.x = XZ; scena.add(gZ);
+  const pianoZ = new THREE.Mesh(new THREE.CircleGeometry(14, 48), tinta(0xeef3f8, { roughness: 1 })); pianoZ.rotation.x = -Math.PI / 2; gZ.add(pianoZ);
+  const zainoG = new THREE.Group(); zainoG.position.set(0, 0, .05); gZ.add(zainoG);
+  const matZ = tinta(0xb91c1c, { roughness: .75 });
+  const zCorpo = cubo(.36, .56, .24, matZ); zCorpo.position.y = .28; zainoG.add(zCorpo);
+  const zPatta = cubo(.38, .14, .26, tinta(0x991b1b, { roughness: .75 })); zainoG.add(zPatta);
+  const zFronte = cubo(.03, .5, .22, tinta(0x991b1b, { roughness: .75 })); zainoG.add(zFronte);
+  // ARTVA: piccolo apparecchio giallo con schermo e freccia (nessun marchio)
+  const artva = new THREE.Group(); gZ.add(artva);
+  (() => {
+    const c = cubo(.13, .21, .045, tinta(0xfacc15, { roughness: .4 })); artva.add(c);
+    const tex = tela(128, 160, (g, w, h) => {
+      g.fillStyle = '#0b1220'; g.fillRect(0, 0, w, h); g.fillStyle = '#22d3ee'; g.beginPath(); g.moveTo(w / 2, 22); g.lineTo(w / 2 + 34, 70); g.lineTo(w / 2 + 12, 70); g.lineTo(w / 2 + 12, 112); g.lineTo(w / 2 - 12, 112); g.lineTo(w / 2 - 12, 70); g.lineTo(w / 2 - 34, 70); g.closePath(); g.fill();
+    });
+    const s = new THREE.Mesh(new THREE.PlaneGeometry(.09, .11), base(0xffffff, { map: tex })); s.position.set(0, .02, .0235); artva.add(s);
+  })();
+  const sonda = new THREE.Group(); gZ.add(sonda);
+  const sondaAsta = cil(.011, 1, tinta(0xd1d5db, { metalness: .7, roughness: .3 }), 8); sonda.add(sondaAsta);
+  const tacche = istanze(new THREE.CylinderGeometry(.013, .013, .012, 8), base(0xef4444), 24, sonda);
+  const pala = new THREE.Group(); gZ.add(pala);
+  (() => {
+    const lama = cubo(.26, .32, .02, tinta(0x9ca3af, { metalness: .7, roughness: .35 })); lama.position.y = .16; pala.add(lama);
+    const man = cil(.016, .62, tinta(0x1f2937, { metalness: .4 }), 8); man.position.y = .62; pala.add(man);
+    const imp = cil(.018, .13, tinta(0x1f2937), 8); imp.rotation.z = Math.PI / 2; imp.position.y = .94; pala.add(imp);
+  })();
+  const ondeA = [0, 1, 2].map(() => { const o = new THREE.Mesh(new THREE.TorusGeometry(.2, .006, 6, 40), base(0x22d3ee, { transparent: true, opacity: 0, depthWrite: false })); gZ.add(o); return o; });
+  const gruppo3 = [persona(0xdc2626, 0x1e3a8a), persona(0x2563eb, 0xf59e0b), persona(0x16a34a, 0x7c3aed)];
+  gruppo3.forEach((p, i) => { p.position.set(-7.5 - i * .3, 0, -2.2 + i * 1.6); p.rotation.y = .4; gZ.add(p); });
+
+  /* ================================================================ CURVA DELLA SOPRAVVIVENZA (x 4200) */
+  const XG = 4200;
+  const gG = new THREE.Group(); gG.position.x = XG; scena.add(gG);
+  const KX = 12 / 60, KY = 7 / 100;                 // 60 minuti → 12 m, 100% → 7 m
+  const surv = m => m <= 15 ? mix(95, 91, m / 15) : m <= 45 ? mix(91, 25, liscia((m - 15) / 30)) : mix(25, 21, (m - 45) / 15);  // SCHEMA: solo «più del 90%» e «fino al 25%» vengono dalla fonte
+  const assi = new THREE.Group(); gG.add(assi);
+  const mAssi = base(0xe2e8f0);
+  { const ax = cubo(12.6, .05, .05, mAssi); ax.position.set(6.3, 0, 0); assi.add(ax); const ay = cubo(.05, 7.4, .05, mAssi); ay.position.set(0, 3.7, 0); assi.add(ay); }
+  const etich = (testo, x, y, w = 1.6, sz = 64) => {
+    const tex = tela(512, 160, (c, ww, hh) => { c.fillStyle = '#e2e8f0'; c.font = `bold ${sz}px 'Titillium Web', sans-serif`; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText(testo, ww / 2, hh / 2); });
+    const m = new THREE.Mesh(new THREE.PlaneGeometry(w, w * 160 / 512), base(0xffffff, { map: tex, transparent: true, depthWrite: false })); m.position.set(x, y, 0); gG.add(m); return m;
+  };
+  [[0, '0'], [15, '15'], [45, '45'], [60, '60']].forEach(([m, s]) => { etich(s, m * KX, -.6, 2.4); const tk = cubo(.04, .25, .04, mAssi); tk.position.set(m * KX, -.1, 0); gG.add(tk); });
+  etich('minuti', 6, -1.45, 3.4, 70);
+  [[90, '90%'], [25, '25%']].forEach(([p, s]) => { etich(s, -1.3, p * KY, 2.4); const tk = cubo(.25, .04, .04, mAssi); tk.position.set(-.1, p * KY, 0); gG.add(tk); });
+  const ptsS = []; for (let m = 0; m <= 60; m += .5) ptsS.push(v3(m * KX, surv(m) * KY, 0));
+  const curvaS = new THREE.CatmullRomCurve3(ptsS);
+  const tuboS = new THREE.Mesh(new THREE.TubeGeometry(curvaS, 240, .09, 8, false), base(0xfacc15));
+  gG.add(tuboS);
+  const geoArea = (() => {           // area sotto la curva, colorata dal verde al rosso
+    const n = ptsS.length, pos = new Float32Array(n * 2 * 3), col = new Float32Array(n * 2 * 3), idx = [];
+    for (let i = 0; i < n; i++) {
+      const p = ptsS[i], c = new THREE.Color().setHSL(.33 * (surv(p.x / KX) - 20) / 75, .75, .45);
+      pos.set([p.x, 0, -.02, p.x, p.y, -.02], i * 6); col.set([c.r, c.g, c.b, c.r, c.g, c.b], i * 6);
+      if (i < n - 1) idx.push(i * 2, i * 2 + 2, i * 2 + 1, i * 2 + 1, i * 2 + 2, i * 2 + 3);
+    }
+    const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.BufferAttribute(pos, 3)); g.setAttribute('color', new THREE.BufferAttribute(col, 3)); g.setIndex(idx); return g;
+  })();
+  const area = new THREE.Mesh(geoArea, base(0xffffff, { vertexColors: true, transparent: true, opacity: .55, side: THREE.DoubleSide, depthWrite: false })); gG.add(area);
+  const cursore = new THREE.Mesh(new THREE.SphereGeometry(.22, 20, 14), base(0xffffff)); gG.add(cursore);
+  const bandaAsf = new THREE.Mesh(new THREE.PlaneGeometry(30 * KX, 7.2), base(0xef4444, { transparent: true, opacity: 0, depthWrite: false }));
+  bandaAsf.position.set(30 * KX, 3.6, -.05); gG.add(bandaAsf);
+  const etAsf = etich('15-45 min', 30 * KX, 7.0, 2.4, 64); etAsf.material.opacity = 0;
+
+  /* ================================================================ AUTOSOCCORSO (x 4600, metri) */
+  const XS = 4600;
+  const gS = new THREE.Group(); gS.position.x = XS; scena.add(gS);
+  const DEPTH = 1.0, YSUP = 0;                     // superficie dell'accumulo a y = 0, sepolto a circa 1 m
+  const retro = cubo(12, 3, 5, tinta(0xe8eef5, { roughness: 1 })); retro.position.set(0, -1.5, -2.5 - .45); gS.add(retro);
+  const sotto = cubo(12, 1.0, 1.1, tinta(0xdfe7f0, { roughness: 1 })); sotto.position.set(0, -2.5, -.15); gS.add(sotto);
+  const davanti = cubo(12, 3, .4, tinta(0xeef4fa, { roughness: 1, transparent: true, opacity: .12, depthWrite: false })); davanti.position.set(0, -1.5, .6); gS.add(davanti);
+  const sopra = cubo(12, .7, 1.1, tinta(0xf1f5f9, { roughness: 1 })); gS.add(sopra);   // neve sopra il sepolto (si toglie con la pala)
+  const buca = cubo(1.6, 1, 1.1, tinta(0xbfd0e2, { roughness: 1 })); gS.add(buca);
+  const pianoS = new THREE.Mesh(new THREE.PlaneGeometry(40, 30), tinta(0xf4f7fb, { roughness: 1 })); pianoS.rotation.x = -Math.PI / 2; pianoS.position.set(0, YSUP, -16); gS.add(pianoS);
+  const sepolto = persona(0xdc2626, 0x1e3a8a); gS.add(sepolto);
+  const socc = persona(0x2563eb, 0xf59e0b); gS.add(socc);
+  const artvaS = artva.clone(); socc.userData.gomito[0].children[1].add(artvaS);
+  const sondaS = cil(.012, 2.4, tinta(0xd1d5db, { metalness: .7 }), 8); gS.add(sondaS);
+  const palaS = pala.clone(); gS.add(palaS);
+  const ondeS = [0, 1, 2, 3].map(() => { const o = new THREE.Mesh(new THREE.TorusGeometry(.4, .025, 6, 48), base(0x22d3ee, { transparent: true, opacity: 0, depthWrite: false })); o.rotation.x = Math.PI / 2; gS.add(o); return o; });
+  const righello = new THREE.Group(); gS.add(righello);
+  { const a = cubo(.05, DEPTH, .05, base(0xfacc15)); a.position.y = -DEPTH / 2; righello.add(a);
+    [0, -DEPTH].forEach(y => { const t = cubo(.32, .05, .05, base(0xfacc15)); t.position.y = y; righello.add(t); }); }
+  const zollaS = istanze(new THREE.SphereGeometry(.09, 6, 5), base(0xffffff), 40, gS);
+
+  /* ================================================================ TELECAMERA */
+  scena.updateMatrixWorld(true);
+  const ins = (r) => M3.distanzaPerInquadrare(r, camera, .9);
+  const K = [];
+  const chiave = (t, b, az, el, d, extra = {}) => K.push(Object.assign({ t, bersaglio: b, az, el, dist: d, fov: b[0] > 1500 ? 40 : 30 }, extra));
+  const tieni = (k, b, az, el, d) => chiave(E(k) - .12, b, az, el, d);
+  const R = (lat, lon, m = 0) => ril.sopra(lat, lon, m).toArray();
+  const pW = (x, y, z) => gP.localToWorld(v3(x, y, z)).toArray();       // pendio: coordinate locali → mondo
+  const CUT = [];
+  const taglia = (tc, prima, dopo) => { CUT.push(tc); chiave(tc - .05, ...prima); chiave(tc + .05, ...dopo); };
+  const vCima = R(CIMA.lat, CIMA.lon, 0);
+  // 0: volo sul Terminillo innevato, poi il pendio con l'escursionista (anteprima del distacco)
+  const tCut0 = Math.max(parola(0, 'basta') - .4, S(0) + 4.2);
+  chiave(0, vCima, 22, 34, 19);
+  chiave(2.9, vCima, 22, 34, 19);
+  chiave(tCut0 - .3, vCima, 40, 30, 10.5);
+  const vP0 = [pW(-15, 1.4, -4), 338, 8, 15], vP0b = [pW(-11, 1, -3), 342, 10, 32];
+  taglia(tCut0, [vCima, 40, 30, 10.5], vP0);
+  chiave(tCut0 + 1.6, ...vP0b);
+  tieni(0, ...vP0b);
+  // 1: il manto a strati (vista esplosa)
+  const vM = [[XM, 1.6, 0], 22, 16, ins(3.6)];
+  taglia(S(1), vP0b, vM);
+  chiave(S(1) + 1.4, [XM - .9, 2.1, 0], 10, 16, ins(3.3));
+  tieni(1, [XM - .9, 2.1, 0], 10, 16, ins(3.3));
+  // 2: avvicinamento allo strato fragile
+  chiave(S(2) + 1.3, [XM + .6, 1.35, .9], 12, 10, ins(1.9));
+  tieni(2, [XM + .6, 1.35, .9], 12, 10, ins(1.9));
+  // 3: la cresta col vento (orbita lenta)
+  taglia(S(3), [[XM + .6, 1.35, .9], 12, 10, ins(1.9)], [[XC + 1, 7, 0], 196, 18, 96]);
+  chiave(S(3) + 1.6, [XC + 2, 7, 0], 202, 18, 90);
+  tieni(3, [XC + 2, 7, 0], 202, 18, 90);
+  // 4: il distacco (dal lato, poi più largo)
+  const vP4 = [pW(-15, 1.4, -5), 338, 8, 15];
+  taglia(S(4), [[XC + 2, 7, 0], 202, 18, 90], vP4);
+  chiave(S(4) + 1.3, pW(-15, 1.4, -3), 340, 8, 14.5);
+  const tFr4 = Math.max(parola(4, 'frattura') - .4, S(4) + 3.5);
+  chiave(tFr4, pW(-15, 1.4, -3), 340, 8, 14.5);
+  chiave(tFr4 + 2.2, pW(-2, 0, 0), 344, 12, 66);
+  tieni(4, pW(-2, 0, 0), 344, 12, 66);
+  // 5: la valanga a lastroni, vista da valle di lato
+  chiave(S(5) + 1.6, pW(20, 0, 0), 348, 12, 78);
+  tieni(5, pW(20, 0, 0), 348, 12, 78);
+  // 6: le pendenze sul rilievo vero (gru dall'alto)
+  taglia(S(6), [pW(20, 0, 0), 348, 12, 78], [vCima, 30, 40, 13]);
+  chiave(S(6) + 1.8, vCima, 20, 52, 12.5);
+  tieni(6, vCima, 20, 52, 12.5);
+  // 7: la neve bagnata (sole, pendio caldo)
+  taglia(S(7), [vCima, 20, 52, 12.5], [pW(10, 0, 0), 340, 12, 60]);
+  chiave(S(7) + 1.5, pW(18, 0, 0), 344, 12, 56);
+  tieni(7, pW(18, 0, 0), 344, 12, 56);
+  // 8-10: la scala del pericolo
+  taglia(S(8), [pW(18, 0, 0), 344, 12, 56], [[XB, 1.6, 0], 278, 20, ins(4.6)]);
+  chiave(S(8) + 1.4, [XB, 1.6, 0], 284, 18, ins(4.3));
+  tieni(8, [XB, 1.6, 0], 284, 18, ins(4.3));
+  chiave(S(9) + 1.2, [XB, 1.8, 0], 284, 14, ins(3.3));
+  tieni(9, [XB, 1.8, 0], 284, 14, ins(3.3));
+  chiave(S(10) + 1.6, [XB + 2.6, 1.5, 0], 290, 26, ins(4.4));
+  tieni(10, [XB + 2.6, 1.5, 0], 290, 26, ins(4.4));
+  // 11: lo zaino che si apre
+  taglia(S(11), [[XB + 2.6, 1.5, 0], 290, 26, ins(4.4)], [[XZ - .4, .7, -.3], 280, 18, ins(2.8)]);
+  chiave(S(11) + 1.4, [XZ - .3, .7, -.2], 286, 16, ins(2.7));
+  const tArtC = Math.max(parola(11, 'ARTVA') - .3, S(11) + 2.4), tPush = Math.max(S(11) + 1.5, tArtC - 2.0);
+  chiave(tPush, [XZ - .3, .7, -.2], 286, 16, ins(2.7));
+  const vZ = [[XZ + .6, .62, 0], 270, 16, 4.4];
+  chiave(tArtC - .35, ...vZ);
+  tieni(11, ...vZ);
+  // 12: il versante: dossi sì, canaloni e sottovento no
+  taglia(S(12), vZ, [[XV - 2, 2, 4], 318, 15, 96]);
+  chiave(S(12) + 1.6, [XV - 2, 2, 4], 312, 15, 92);
+  tieni(12, [XV - 2, 2, 4], 312, 15, 92);
+  // 13: travolto
+  taglia(S(13), [[XV - 2, 2, 4], 312, 15, 92], [pW(-3, 1, 3), 340, 10, 24]);
+  chiave(S(13) + 1.4, pW(2, 1, 4), 344, 12, 26);
+  tieni(13, pW(2, 1, 4), 344, 12, 26);
+  // 14: la curva della sopravvivenza
+  taglia(S(14), [pW(2, 1, 4), 344, 12, 26], [[XG + 5.6, 3.4, 0], 2, 6, ins(6.6)]);
+  chiave(S(14) + 1.4, [XG + 5.6, 3.4, 0], 0, 6, ins(6.3));
+  tieni(14, [XG + 5.6, 3.4, 0], 0, 6, ins(6.3));
+  // 15: l'autosoccorso nello spaccato, poi la chiusura sul rilievo
+  const tFineVoce = fineVoce(15), tChiusura = Math.max(tFineVoce + .4, E(15) - 3.4);
+  taglia(S(15), [[XG + 5.6, 3.4, 0], 0, 6, ins(6.3)], [[XS - .2, -.4, 0], 4, 6, 11.6]);
+  chiave(S(15) + 1.4, [XS - .2, -.4, 0], 0, 6, 11);
+  chiave(tChiusura - .1, [XS - .2, -.4, 0], 0, 6, 11);
+  taglia(tChiusura, [[XS - .2, -.4, 0], 0, 6, 11], [vCima, 200, 36, 20]);
+  chiave(tChiusura + .9, vCima, 210, 35, 19.5);
+  chiave(TOTAL, vCima, 210, 35, 19.5);
+  const cam = M3.telecamera(camera, K, { estensione: 260 });
+
+  /* ================================================================ SCHEDE */
+  const SCH = [];
+  const scheda = (id, titolo, sotto, punto, verso, inizio, fine, colore) => SCH.push({ id, titolo, sotto, punto, verso, inizio, fine, colore });
+  const vs = (dx, dy) => ORIZ ? { dx: dx * 1.4, dy: dy * .7 } : { dx, dy };
+  const inG = (g, x, y, z) => () => g.localToWorld(v3(x, y, z));
+  const sulR = (lat, lon, m) => () => ril.sopra(lat, lon, m);
+  // 0
+  scheda('esempio', 'Monte Terminillo', 'APPENNINO LAZIALE · ESEMPIO', sulR(CIMA.lat, CIMA.lon, 80), vs(-150, -290), S(0) + .5, 2.7, '#60a5fa');
+  scheda('domanda', 'Ma perché?', 'COME SI STACCA UNA VALANGA', null, null, Math.max(parola(0, 'perché') - .3, tCut0 + 3.4), E(0) - .3);
+  // 1: strati in colonna
+  const tEsp = S(1) + 1.6, tStr = Math.max(parola(1, 'strati') - .2, tEsp + .9);
+  const yEsp = i => yStr[i] + STRATI[i].h / 2 + (4 - i) * .62;          // centro dello strato nella vista esplosa
+  [[0, 'Neve fresca', "L'ULTIMA NEVICATA"], [1, 'Strato compatto', 'LAVORATO DAL VENTO'], [3, 'Crosta', 'SOLE E GELO'], [4, 'Neve vecchia', "DI INIZIO INVERNO"]]
+    .forEach(([i, ti, so], n) => scheda('s' + i, ti, so, inG(gM, -LARG / 2 + .15, yEsp(i), PROF / 2 - .1), vs(-210, [-40, -14, 14, 44][n]), tStr + n * .45, E(1) - .3, '#60a5fa'));
+  // 2
+  const tFrag = Math.max(parola(2, 'fragile') - .3, S(2) + 1.5), tLas = Math.max(parola(2, 'lastra') - .3, tFrag + 1.8);
+  scheda('fragile', 'Strato fragile', 'GRANI GROSSI, LEGAMI SCARSI', inG(gM, .2, yStr[2] + .06, PROF / 2), vs(-60, 290), tFrag, E(2) - .3, '#38bdf8');
+  scheda('lastra', 'Lastra compatta', 'APPOGGIATA MALE', inG(gM, .7, yStr[1] + .3, PROF / 2), vs(-80, -300), tLas, E(2) - .3, '#facc15');
+  // 3
+  const tVen = Math.max(parola(3, 'vento') - .2, S(3) + 1.8), tSot = Math.max(parola(3, 'sottovento') - .4, tVen + 2.0);
+  scheda('vento', 'Vento', 'SPOSTA LA NEVE', null, null, tVen, E(3) - .3, '#7dd3fc');
+  scheda('sottovento', 'Sottovento: accumulo', 'QUI SI FORMANO I LASTRONI', inG(gC, 7, hCresta(7, 0) + 1.2, 0), vs(60, 300), tSot, E(3) - .3, '#ef4444');
+  // 4
+  const tCar = Math.max(parola(4, 'carico') - .5, S(4) + 1.5);
+  scheda('carico', 'Sovraccarico', 'IL PESO DI UNA PERSONA', () => escP.localToWorld(v3(0, 1.9, 0)), vs(-120, -300), tCar, tFr4 - .15, '#f59e0b');
+  const tCorre = tFr4 + 2.4;
+  scheda('frattura', 'La frattura corre', 'PER DECINE DI METRI', inG(gP, CRX, SPESS + .3, 0), vs(120, 260), tCorre, E(4) - .3, '#ef4444');
+  // 5
+  scheda('lastroni', 'Valanga a lastroni', "SPESSO LA STACCA CHI CI PASSA", null, null, Math.max(parola(5, 'lastroni') - .4, S(5) + 1.8), E(5) - .3, '#ef4444');
+  // 6
+  const tP30 = Math.max(parola(6, '30') - .4, S(6) + 2.0), tP50 = Math.max(parola(6, '50') - .4, tP30 + 2.2);
+  scheda('p30', 'Almeno 30°', 'PERCHÉ UNA VALANGA PARTA', null, null, tP30, tP50 - .2, '#f97316');
+  scheda('p50', 'Lastroni: tra 30° e 50°', 'I PENDII PIÙ A RISCHIO', null, null, tP50, E(6) - .3, '#f97316');
+  // 7
+  const tBag = Math.max(parola(7, 'pesante') - .5, S(7) + 2.5), tSpi = Math.max(parola(7, 'spingono') - .5, tBag + 2.0);
+  scheda('bagnata', 'Neve bagnata', 'PESANTE', inG(gP, 16, SPESS + 1.4, 2), vs(-150, -290), tBag, tSpi - .2, '#d97706');
+  scheda('lenta', 'Più lenta: 30-50 km/h', 'MA SPINGE A VALLE TUTTO', null, null, tSpi, E(7) - .3, '#d97706');
+  // 8-10
+  scheda('scala', 'Scala europea del pericolo', 'DA 1 A 5', null, null, Math.max(parola(8, 'bollettino') - .2, S(8) + 1.6), E(8) - .3, '#60a5fa');
+  const tG3 = Math.max(parola(9, 'marcato') - .4, S(9) + 1.4), tCar3 = Math.max(parola(9, 'carico') - .6, tG3 + 2.0);
+  scheda('g3', '3 · Marcato', 'NON È A METÀ: GIÀ CRITICO', () => SCAL[2].localToWorld(v3(0, SCAL[2].userData.h + .2, 0)), vs(-150, -300), tG3, tCar3 - .2, '#ff9900');
+  scheda('g3b', 'Su molti pendii ripidi', 'BASTA UN PICCOLO CARICO', null, null, tCar3, E(9) - .3, '#ff9900');
+  const tQuo = Math.max(parola(10, 'quote') - .4, S(10) + 1.7), tVer = Math.max(parola(10, 'versanti') - .3, tQuo + 1.4);
+  const tMot = Math.max(parola(10, 'motivi') - .3, tVer + 1.4), tMet = Math.max(parola(10, 'Meteomont') - .8, tMot + 1.6);
+  scheda('quote', 'Quote', 'SOPRA I 1800 m · ESEMPIO', () => monte.localToWorld(v3(0, 2.7, 0)), vs(-210, -250), tQuo, tMot - .2, '#f97316');
+  scheda('versanti', 'Versanti', 'NORD ED EST · ESEMPIO', () => rosa.localToWorld(v3(0, .05, -.9)), vs(-230, 230), tVer, tMot - .2, '#f97316');
+  scheda('motivi', 'Motivi', 'NEVE VENTATA, STRATI DEBOLI', null, null, tMot, tMet - .2, '#f97316');
+  scheda('meteomont', 'Appennino: Meteomont', 'SERVIZIO DEI CARABINIERI', null, null, tMet, E(10) - .3, '#60a5fa');
+  // 11
+  const tArt = Math.max(parola(11, 'ARTVA') - .3, S(11) + 2.4), tSon = Math.max(parola(11, 'sonda') - .3, tArt + .9), tPal = Math.max(parola(11, 'pala') - .3, tSon + .9);
+  const tTra = Math.max(parola(11, 'trasmissione') - .6, tPal + 1.6);
+  scheda('artva', 'ARTVA', 'APPARECCHIO DI RICERCA', () => artva.localToWorld(v3(0, .12, 0)), vs(230, -250), tArt, E(11) - .3, '#facc15');
+  scheda('sonda', 'Sonda', 'TROVA IL PUNTO ESATTO', () => sonda.localToWorld(v3(0, 1.2, 0)), vs(-200, -230), tSon, E(11) - .3, '#e2e8f0');
+  scheda('pala', 'Pala', 'PER SCAVARE IN FRETTA', () => pala.localToWorld(v3(0, .3, 0)), vs(-220, 240), tPal, E(11) - .3, '#e2e8f0');
+  scheda('solo', 'Mai da soli', 'OGNUNO CON IL SUO KIT', null, null, Math.max(parola(11, 'solo') - .3, S(11) + 1.5), tPush - .15);
+  // 12
+  const tNo = Math.max(parola(12, 'canaloni') - .8, S(12) + 1.8), tSi = Math.max(parola(12, 'dossi') - .4, tNo + 2.2), tUno = Math.max(parola(12, 'uno') - .4, tSi + 2.0);
+  scheda('no', 'Da evitare', 'CANALONI E ZONE SOTTOVENTO', inG(gV, 4, hV(4, 0) + .5, 0), vs(-160, -300), tNo, E(12) - .3, '#ef4444');
+  scheda('si', 'Più sicuri', 'DOSSI E ROCCE AFFIORANTI', inG(gV, -6, hV(-6, 16) + 1.2, 16), vs(110, 300), tSi, E(12) - .3, '#22c55e');
+  scheda('uno', 'Uno alla volta', 'A DISTANZA', null, null, tUno, E(12) - .3, '#22c55e');
+  // 13
+  const tLat = Math.max(parola(13, 'lato') - .5, S(13) + 2.0), tNuo = Math.max(parola(13, 'nuotare') - .5, tLat + 1.8), tSpa = Math.max(parola(13, 'spazio') - .5, tNuo + 2.0);
+  scheda('n1', '1 · Fuga di lato', 'LA NEVE SI ACCUMULA AL CENTRO', null, null, tLat, tNuo - .15, '#22c55e');
+  scheda('n2', '2 · Come per nuotare', 'BRACCIA E GAMBE', null, null, tNuo, tSpa - .15, '#22c55e');
+  scheda('n3', '3 · Spazio davanti', 'A BOCCA E PETTO', () => bolla.localToWorld(v3(0, 0, 0)), vs(-180, -280), tSpa + .3, E(13) - .3, '#7dd3fc');
+  // 14
+  const tSub = Math.max(parola(14, 'subito') - .4, S(14) + 1.8), tCro = Math.max(parola(14, '15') - .5, tSub + 2.6);
+  scheda('subito', 'Estratti subito', 'PIÙ DI 9 SU 10 VIVI', inG(gG, 0, surv(0) * KY, 0), vs(160, -260), tSub, E(14) - .3, '#22c55e');
+  scheda('crolla', 'Tra 15 e 45 minuti', 'SCENDE FINO AL 25%', inG(gG, 45 * KX, surv(45) * KY, 0), vs(-120, 260), tCro + .6, E(14) - .3, '#ef4444');
+  // 15
+  const t112 = Math.max(parola(15, '112') - .4, S(15) + 1.4), tRic = Math.max(parola(15, 'ARTVA') - .4, t112 + 2.4);
+  const tSon2 = Math.max(parola(15, 'sonda') - .4, tRic + 1.6), tPal2 = Math.max(parola(15, 'pala') - .4, tSon2 + 1.6);
+  const tMetro = Math.max(parola(15, 'metro') - .6, tPal2 + 1.4), tOra = Math.max(parola(15, 'ora') - 1.2, tMetro + 2.0);
+  scheda('c112', '1 · Chiama il 112', 'NUMERO UNICO DI EMERGENZA', null, null, t112, tRic - .2, '#ef4136');
+  scheda('c2', '2 · ARTVA in ricerca', 'SEGUI IL SEGNALE', () => socc.localToWorld(v3(.2, 1.3, 0)), vs(-260, -330), tRic, tSon2 - .15, '#22d3ee');
+  scheda('c3', '3 · Sonda', 'TROVA IL PUNTO', () => sondaS.localToWorld(v3(0, .9, 0)), vs(230, -280), tSon2, tPal2 - .15, '#e2e8f0');
+  scheda('metro', 'Circa 1 metro', 'LA PROFONDITÀ PIÙ FREQUENTE', () => righello.localToWorld(v3(0, -DEPTH / 2, 0)), vs(-250, 150), tMetro, tChiusura - .3, '#facc15');
+  scheda('c4', '4 · Pala', 'MINUTI, NON ORE', () => palaS.localToWorld(v3(0, .4, 0)), vs(240, -240), tPal2, tChiusura - .3, '#e2e8f0');
+  scheda('fine', 'Prima di partire, leggi il bollettino', 'IN EMERGENZA CHIAMA IL 112', null, null, tChiusura + 1.0, TOTAL + 1, '#ef4136');
+  const PROBLEMI_TEMPI = M3.controllaTempi(cam, SCH.map(s => ({ id: s.id, inizio: s.inizio, fine: s.fine })), []);
+  PROBLEMI_TEMPI.forEach(p => console.warn('Controllo tempi:', p.chi.join(', '), '·', p.dettagli));
+
+  const fonte = document.getElementById('fonte');
+  fonte.style.fontFamily = IMP.ENTI[ente].font.testo;
+  const legenda = document.getElementById('legenda');
+  const sceneA = t => { let k = 0; SC.forEach((s, i) => { if (t >= s.inizio) k = i; }); return k; };
+  let tAttuale = 0, proiezioni = {};
+
+  /* ================================================================ ANIMAZIONE (tutto calcolato da t) */
+  const frac = x => x - Math.floor(x);
+  // il distacco della lastra: da t0 (frattura) con accelerazione a (m/s²); tutto da t, niente stato
+  function distacco(t, t0, a = 4.2, polvereSi = true) {
+    const dt = t - t0;
+    // crepa: corre dal centro ai lati in 0,6 s
+    const uc = clamp(dt / .6);
+    crepa.visible = dt > -.05 && dt < 1.4;
+    crepa.scale.z = Math.max(2 * FZ * ease.outCubic(uc), .01);
+    BLOCCHI.forEach((g, i) => {
+      const { cx, cz, a: ra, b } = g.userData;
+      const rit = .35 + ra * .05 + hash(i + .7) * .08, tt = Math.max(0, dt - rit);
+      const s0 = .5 * a * tt * tt * (1 + .08 * hash(i + .2));
+      // i blocchi si fermano nella zona di accumulo, a valle del piede (deposito)
+      const sMax = 34 + hash(i + .9) * 14 - cx, s = sMax * (1 - Math.exp(-s0 / sMax));
+      const fermo = clamp((s0 - sMax * 1.2) / sMax);
+      const giro = Math.min(s * .05, 1.6) * (hash(i + .4) - .5) * 2;
+      const salto = s > .01 ? Math.min(s * .03, .8) * Math.abs(Math.sin(s * .4 + i)) * (1 - fermo) : 0;
+      g.position.set(cx + s, salto + fermo * hash(i + .15) * 1.1 + clamp((cx + s - STX + 1) / 2) * (STRATI[0].h + STRATI[1].h), cz * (1 + (s / 40) * .35));
+      g.rotation.set(giro * .5, giro, giro * .7);
+      g.scale.setScalar(s > 8 ? mix(1, .62, clamp((s - 8) / 18)) : 1);
+      g.visible = true;
+    });
+    // polvere dal fronte
+    if (polvereSi) {
+      for (let i = 0; i < polvP.n; i++) {
+        const t0i = .9 + hash(i + .13) * 3.0, tt = dt - t0i;
+        if (tt < 0) { polvP.pos.set([0, -500, 0], i * 3); continue; }
+        const fronte = CRX + .5 * a * Math.max(dt - .4, 0) ** 2 + 4;
+        const x = Math.min(fronte - hash(i + .3) * 14, 46), z = (hash(i + .5) - .5) * 2 * FZ * (1 + tt * .12);
+        const y = SPESS + .4 + tt * (1.2 + 2.2 * hash(i + .7)) + Math.sin(tt * 2 + i) * .3;
+        polvP.pos.set([x, y, z], i * 3);
+      }
+      polvP.fine();
+      polvP.mat.opacity = .85 * clamp((dt - 1.0) / .8) * (1 - clamp((dt - 7) / 3));
+      polvP.p.visible = true;
+    } else polvP.p.visible = false;
+  }
+  function lastraFerma() {
+    crepa.visible = false; polvP.p.visible = false;
+    BLOCCHI.forEach(g => { g.visible = true; g.position.set(g.userData.cx, 0, g.userData.cz); g.rotation.set(0, 0, 0); g.scale.setScalar(1); });
+  }
+
+  function nascondiTutto() {
+    ril.gruppo.visible = neveRil.visible = false;
+    gM.visible = gC.visible = gP.visible = gV.visible = gB.visible = gZ.visible = gG.visible = gS.visible = false;
+    soleP.visible = false;
+    fondovalle.visible = false; MONTI.forEach(m => { m.visible = false; });
+  }
+
+  function anima(t, k) {
+    nascondiTutto();
+    const RIL = (k === 0 && t < tCut0) || k === 6 || (k === 15 && t >= tChiusura);
+    const PEN = (k === 0 && t >= tCut0) || k === 4 || k === 5 || k === 7 || k === 13;
+    legenda.style.opacity = 0;
+
+    // ------------------------------------------------ cielo e luci
+    if (RIL || PEN || k === 3 || k === 11 || k === 12 || k === 15) {
+      if (k === 7) { dipingiCielo('#2f6fb3', '#8fc1ea', '#f3e6cc'); luci(0xfdf6ec, .95, 0x5a5140, 0xfff3e0, 1.4, [7, 6, 5]); }
+      else if (PEN) { dipingiCielo('#2b5c9a', '#8db7e0', '#e6eef7'); luci(0xeef4ff, .9, 0x4a5568, 0xffffff, 1.35, [7, 6, 5]); }
+      else if (k === 3) { dipingiCielo('#2b5c9a', '#8db7e0', '#dfeaf5'); luci(0xdfe9ff, .9, 0x4a5568, 0xffffff, 1.3, [2, 8, -6]); }
+      else { dipingiCielo('#2b5c9a', '#8db7e0', '#dfeaf5'); luci(0xeef4ff, 1.0, 0x4a5568, 0xffffff, 1.4, [5, 7, 6]); }
+    } else { dipingiCielo('#13213f', '#0e1a33', '#08101f'); luci(0xdfe9ff, 1.05, 0x1a2236, 0xffffff, 1.5, [3, 7, 5]); }
+
+    // ------------------------------------------------ rilievo innevato e pendenze
+    if (RIL) {
+      ril.gruppo.visible = neveRil.visible = true;
+      matNeve.uniforms.mostra.value = k === 6 ? ease.morbida(prog(t, tP30 - .6, 1.2)) : 0;
+      matNeve.uniforms.opNeve.value = k === 6 ? mix(1, .55, ease.morbida(prog(t, tP30 - .6, 1.2))) : 1;
+      if (k === 6) legenda.style.opacity = fin(t, tP30 - .3, E(6) + .2, .4, .3);
+    }
+
+    // ------------------------------------------------ manto a strati (scene 1-2)
+    if (k === 1 || k === 2) {
+      gM.visible = true;
+      const uE = k === 1 ? ease.morbida(prog(t, tEsp, 1.4)) : 1 - ease.morbida(prog(t, S(2) + .2, 1.2));
+      const resp = k === 1 ? 1 + .12 * Math.sin((t - tEsp - 1.4) * 1.2) * clamp((t - tEsp - 1.4)) : 1;
+      strM.forEach((m, i) => { m.position.y = yStr[i] + STRATI[i].h / 2 + (4 - i) * .62 * uE * resp; });
+      bordoLastra.position.copy(strM[1].position);
+      bordoLastra.material.opacity = k === 2 ? .95 * ease.morbida(prog(t, tLas - .2, .6)) : 0;
+      const uF = k === 2 ? ease.morbida(prog(t, tFrag - .5, .8)) : 0;
+      strM[2].material.emissiveIntensity = .55 * uF * (.7 + .3 * Math.sin(t * 5));
+      cristalli.m.visible = legami.m.visible = k === 2;
+      if (k === 2) {
+        const yF = strM[2].position.y;
+        for (let i = 0; i < NCR; i++) {
+          const p = POS_CR[i]; cristalli.metti(i, p.x, yF + (hash(i + .9) - .5) * .06, p.z, .9 + hash(i + .2) * .7, hash(i) * 3, hash(i + .1) * 3, 0);
+          // legame verso il cristallo vicino: si spezza (si accorcia e sparisce)
+          const q = POS_CR[(i + 1) % NCR], rotto = ease.morbida(prog(t, tFrag + .4 + hash(i + .6) * 1.6, .5));
+          const dx = q.x - p.x, l = Math.min(Math.abs(dx), .25) * (1 - rotto);
+          if (l < .01) legami.nascondi(i); else legami.metti(i, p.x + Math.sign(dx) * l / 2, yF, p.z, 1, 0, 0, Math.PI / 2, l);
+        }
+        cristalli.fine(); legami.fine();
+      }
+    }
+
+    // ------------------------------------------------ cresta col vento (scena 3)
+    if (k === 3) {
+      gC.visible = true;
+      const uA = ease.morbida(prog(t, tVen - .5, Math.max(D(3) - (tVen - S(3)) - 1, 3)));
+      accumulo.scale.set(mix(.2, 3.2, uA), 1, mix(.2, 1.6, uA)); accumulo.position.set(4 + 2.2 * uA, hCresta(4 + 2.2 * uA, 0) - .4, 0);
+      cornice.scale.set(mix(.15, 1.3, uA), 1, mix(.15, .9, uA)); cornice.position.set(.6 * uA, 14.2, 0);
+      frVento.userData.m.opacity = .95 * ease.morbida(prog(t, tVen - .3, .5)); frVento.lunghezza(mix(2, 10, ease.morbida(prog(t, tVen - .3, 1.2))));
+      zonaSott.material.opacity = .28 * ease.morbida(prog(t, tSot - .2, .8)); zonaSott.position.set(9, hCresta(9, 0) - 2.5, 0); zonaSott.rotation.set(-Math.PI / 2, 0, 0);
+      zonaSott.visible = false;
+      const tt = t - S(3);
+      for (let i = 0; i < NNV; i++) {
+        const fase = frac(tt * (.22 + .12 * hash(i + .1)) + hash(i + .3));
+        const x = mix(-40, 16, fase), z = (hash(i + .5) - .5) * 80 - 10;
+        const terra = hCresta(Math.min(x, 0), z);
+        let y;
+        if (x < 0) y = terra + .4 + 2.2 * hash(i + .7) + .4 * Math.sin(tt * 3 + i);
+        else y = Math.max(15.2 + .5 * hash(i + .7) - x * x * .06, hCresta(x, z) + .1);
+        fiocchi.metti(i, x, y, z, .8 + hash(i + .9) * .8);
+      }
+      fiocchi.fine();
+    }
+
+    // ------------------------------------------------ pendio
+    if (PEN) {
+      gP.visible = true; fondovalle.visible = true; MONTI.forEach(m => { m.visible = true; });
+      soleP.visible = k === 7;
+      escP.visible = true; bolla.material.opacity = 0; frLato.userData.m.opacity = 0;
+      ABETI.forEach(a => { a.visible = k === 7; a.position.set(a.userData.x, SPESS, a.userData.z); a.rotation.set(0, 0, 0); });
+      lingua.visible = k === 7;
+      matStrP[0].color.setHex(0xffffff); matStrP[1].color.setHex(STRATI[1].c);
+      let tDist = null;
+      if (k === 0) tDist = Math.max(parola(0, 'attimo') - .3, tCut0 + 1.8);
+      if (k === 4) tDist = tFr4;
+      if (k === 5) tDist = tFr4;
+      if (k === 13) tDist = S(13) + .8;
+      if (tDist != null && t >= tDist - .05) distacco(t, tDist, k === 13 ? 2.2 : 4.2, k !== 13); else lastraFerma();
+      // escursionista: cammina lungo la corona (in 0 e 4), travolto in 13
+      if (k === 0 || k === 4 || k === 5) {
+        const tStop = tDist != null ? tDist : TOTAL;
+        const zE = mix(-7, -1, clamp((Math.min(t, tStop) - (k === 0 ? tCut0 : S(4))) / 6));
+        escP.position.set(CRX - .9, SPESS, zE); escP.rotation.set(0, -Math.PI / 2, 0);
+        const cam = t < tStop;
+        posa(escP, cam ? 'cammina' : 'ferma', (t - S(k)) * 5.2, 1);
+        escP.visible = !(k === 5 && t > S(5) + 4);
+      } else if (k === 13) {
+        const dt = t - S(13) - .8;
+        const giu = .5 * 2.2 * Math.max(dt - .6, 0) ** 2 * .55;
+        const uL = ease.morbida(prog(t, tLat - .2, 1.4));
+        const xE = -5 + 10 * (1 - Math.exp(-giu / 10)), zE = mix(0, 7.5, uL);
+        escP.position.set(xE, SPESS + .1, zE); escP.rotation.set(0, 0, 0);
+        if (t < tNuo - .2) posa(escP, 'cammina', (t - S(13)) * 4, .6);
+        else if (t < tSpa) posa(escP, 'nuota', t * 3.0, 1);
+        else posa(escP, 'proteggi', 0, ease.morbida(prog(t, tSpa, .8)));
+        frLato.position.set(xE, SPESS + .3, zE + .6); frLato.rotation.set(-Math.PI / 2, 0, 0); frLato.rotation.y = 0;
+        frLato.quaternion.setFromUnitVectors(v3(1, 0, 0), v3(0, 0, 1));
+        frLato.userData.m.opacity = .95 * fin(t, tLat - .2, tNuo, .3, .3); frLato.lunghezza(2.6);
+        bolla.position.copy(escP.localToWorld(v3(.42, 1.25, 0))); gP.worldToLocal(bolla.position);
+        bolla.material.opacity = .45 * ease.morbida(prog(t, tSpa + .4, .8));
+      } else escP.visible = false;
+      // neve bagnata (scena 7): la superficie si scurisce, una lingua lenta e densa spinge gli abeti
+      if (k === 7) {
+        const uW = ease.morbida(prog(t, S(7) + .5, 2.5));
+        matStrP[0].color.setHex(0xffffff).lerp(colTmp.set(0xeae3d4), uW); matStrP[1].color.setHex(STRATI[1].c).lerp(colTmp.set(0xddd5c4), uW);
+        soleP.position.copy(gP.localToWorld(v3(-30, 60, -40))); soleP.material.opacity = .9;
+        const t0 = Math.max(parola(7, 'bagnata') - .6, S(7) + 2.0), dt = Math.max(t - t0, 0);
+        const fronte = Math.min(-12 + 5.5 * dt, 44);             // lenta (schema: velocità non in scala)
+        for (let i = 0; i < NLG; i++) {
+          const u = hash(i + .1), x = mix(-14, fronte, u), z = (hash(i + .3) - .5) * mix(6, 12, u) * clamp(dt / 2);
+          const r = (1.1 + hash(i + .5) * .9) * clamp((fronte - x) / 3 + .3) * clamp(dt / 1.2);
+          if (r < .02 || fronte < -13) zolle.nascondi(i); else zolle.metti(i, x, SPESS + r * .5, z, r, 0, hash(i) * 3, 0, r * .6);
+        }
+        zolle.fine();
+        lingua.position.set(0, 0, 0);
+        ABETI.forEach((a, i) => {
+          const sp = clamp((fronte - a.userData.x + 1) / 6);
+          a.rotation.z = -sp * 1.1; a.position.x = a.userData.x + sp * 4.5; a.position.y = SPESS - sp * .3;
+        });
+        lingua.userData.fronte = fronte;
+        lingua.children[0] && (lingua.position.x = 0);
+      }
+    }
+
+    // ------------------------------------------------ versante (scena 12)
+    if (k === 12) {
+      gV.visible = true;
+      const uR = ease.morbida(prog(t, tNo - .3, 1.0)), uG = ease.morbida(prog(t, tSi - .3, 1.0));
+      if (gV.userData.ur !== uR || gV.userData.ug !== uG) { coloraVersante(uR, uG); gV.userData.ur = uR; gV.userData.ug = uG; }
+      sentiero.m.material.opacity = .9 * uG;
+      const avanza = (t - S(12)) * 1.1;
+      escV.forEach((p, i) => {
+        const u = clamp(.12 + (avanza - (i ? 0 : 16)) / 68 * (i ? 1 : 1) + (i ? 0 : .0), 0, .95);
+        const fermo = i === 1 && t > tUno - .2 && t < tUno + 3.2;          // il secondo aspetta: si passa uno alla volta
+        const uu = i === 1 ? clamp(.12 + (Math.min(avanza, (tUno - .2 - S(12)) * 1.1) + (t > tUno + 3.2 ? (t - tUno - 3.2) * 1.1 : 0)) / 68, 0, .95) : clamp(.12 + (avanza + 16) / 68, 0, .95);
+        const pt = sentiero.curva.getPointAt(uu), pt2 = sentiero.curva.getPointAt(Math.min(uu + .01, 1));
+        p.position.copy(pt); p.position.y -= .1;
+        p.rotation.set(0, Math.atan2(-(pt2.z - pt.z), pt2.x - pt.x), 0);
+        posa(p, fermo ? 'ferma' : 'cammina', t * 4.6 + i, 1);
+        p.scale.setScalar(1.6);
+      });
+    }
+
+    // ------------------------------------------------ bollettino (scene 8-10)
+    if (k >= 8 && k <= 10) {
+      gB.visible = true;
+      SCAL.forEach((g, i) => {
+        const tIn = S(8) + .5 + i * .35, u = ease.outBack(prog(t, tIn, .6));
+        g.scale.set(1, Math.max(u, .001), 1);
+        g.position.x = (i === 2 && k >= 9) ? -.9 * ease.morbida(prog(t, tG3 - .3, .8)) : 0;
+        g.position.y = (i === 2 && k >= 9) ? .35 * ease.morbida(prog(t, tG3 - .3, .8)) : 0;
+      });
+      bGrado3.position.copy(SCAL[2].position).add(v3(-.2, SCAL[2].userData.h / 2, 0));
+      bGrado3.material.opacity = k === 9 ? .55 * ease.morbida(prog(t, tG3 - .3, .8)) * (.85 + .15 * Math.sin(t * 4)) : 0;
+      rosa.visible = monte.visible = k === 10;
+      if (k === 10) {
+        rosa.scale.setScalar(Math.max(ease.outBack(prog(t, tVer - .5, .6)), .001));
+        monte.scale.setScalar(Math.max(ease.outBack(prog(t, tQuo - .5, .6)), .001));
+        fascia.material.emissive = fascia.material.emissive || new THREE.Color();
+      }
+    }
+
+    // ------------------------------------------------ zaino (scena 11)
+    if (k === 11) {
+      gZ.visible = true;
+      const uA = ease.morbida(prog(t, Math.max(parola(11, 'porta') - .4, S(11) + 1.6), 1.2));
+      zPatta.position.set(0, .58 + .25 * uA, 0); zPatta.rotation.z = -.6 * uA;
+      zFronte.position.set(.2 + .35 * uA, .28, 0);
+      const fuori = (o, i, dest, rot = 0) => {
+        const u = ease.morbida(prog(t, [tArt, tSon, tPal][i] - .5, .9)), resp = 1 + .1 * Math.sin((t - [tArt, tSon, tPal][i]) * 1.5) * clamp(t - [tArt, tSon, tPal][i]);
+        const da = v3(0, .3, .05);
+        o.position.set(mix(da.x, dest[0], u), mix(da.y, dest[1], u) * resp, mix(da.z, dest[2], u));
+        o.rotation.set(0, mix(0, rot, u), 0); o.scale.setScalar(Math.max(u, .001));
+      };
+      fuori(artva, 0, [.95, .7, -.42], Math.PI / 2 - .25);
+      fuori(sonda, 1, [.6, .02, 0], 0);
+      fuori(pala, 2, [.8, 0, .42], -.6);
+      // la sonda si allunga (da ripiegata a 2,4 m) restando in verticale; poi si appoggia
+      const uS = ease.morbida(prog(t, tSon + .3, 1.0)), lS = mix(.45, 1.5, uS);
+      sondaAsta.scale.y = lS; sondaAsta.position.y = lS / 2;
+      for (let i = 0; i < tacche.n; i++) { const y = (i + 1) * .1; if (y > lS) tacche.nascondi(i); else tacche.metti(i, 0, y, 0); }
+      tacche.fine();
+      // ARTVA in trasmissione: onde
+      ondeA.forEach((o, i) => {
+        const f = frac((t - tTra) * .9 + i / 3); o.position.copy(artva.position); o.scale.setScalar(.6 + 2.2 * f);
+        o.material.opacity = t > tTra ? .8 * (1 - f) : 0; o.rotation.set(Math.PI / 2, 0, 0);
+      });
+      gruppo3.forEach((p, i) => posa(p, 'ferma', 0, 1));
+    }
+
+    // ------------------------------------------------ curva della sopravvivenza (scena 14)
+    if (k === 14) {
+      gG.visible = true;
+      const uC = ease.morbida(prog(t, S(14) + .6, Math.max(tCro - S(14) + 1.2, 3)));
+      tuboS.geometry.setDrawRange(0, Math.floor(uC * tuboS.geometry.index.count / 3) * 3);
+      area.geometry.setDrawRange(0, Math.floor(uC * area.geometry.index.count / 6) * 6);
+      const mm = uC * 60; cursore.position.set(mm * KX, surv(mm) * KY, 0);
+      bandaAsf.material.opacity = .14 * ease.morbida(prog(t, tCro - .2, .8));
+      etAsf.material.opacity = ease.morbida(prog(t, tCro - .2, .8));
+    }
+
+    // ------------------------------------------------ autosoccorso (scena 15)
+    if (k === 15 && t < tChiusura) {
+      gS.visible = true;
+      sepolto.position.set(.55, -DEPTH - .05, -.15); sepolto.rotation.set(0, 0, Math.PI / 2 - .12);
+      posa(sepolto, 'ferma', 0, 1);
+      const uScavo = ease.morbida(prog(t, tPal2 + .4, 3.0));
+      sopra.scale.set(1, 1, 1); sopra.position.set(0, -.35, -.15);
+      buca.visible = uScavo > .01; buca.scale.set(1, Math.max(uScavo, .01), 1); buca.position.set(-.3, -uScavo * .5, -.15);
+      buca.material.color.setHex(0xbfd0e2);
+      // soccorritore: prima cammina con l'ARTVA, poi sonda, poi pala
+      const xS = mix(-3.2, -.9, ease.morbida(prog(t, tRic, 2.0)));
+      socc.position.set(xS, 0, -.4); socc.rotation.set(0, 0, 0);
+      if (t < tSon2) posa(socc, t > tRic && t < tRic + 2 ? 'cammina' : 'ferma', t * 4.4, 1);
+      else posa(socc, 'chino', t * (t > tPal2 ? 5 : 0), 1);
+      artvaS.visible = t >= tRic - .2 && t < tSon2;
+      artvaS.position.set(.05, -.06, 0); artvaS.rotation.set(0, Math.PI / 2, 0); artvaS.scale.setScalar(1);
+      ondeS.forEach((o, i) => {
+        const f = frac((t - tRic) * .8 + i / 4); o.position.set(-.3, -DEPTH, -.1); o.scale.setScalar(.5 + 4 * f);
+        o.material.opacity = t > tRic && t < tSon2 + 1 ? .75 * (1 - f) : 0;
+      });
+      const uSo = ease.morbida(prog(t, tSon2 + .2, .9));
+      sondaS.visible = t > tSon2 - .1;
+      sondaS.position.set(-.2, mix(1.3, .2 - DEPTH * .55, uSo), -.15);
+      const uPa = t > tPal2 - .1;
+      palaS.visible = uPa; palaS.position.set(-.45, .05 - .4 * uScavo, .05); palaS.rotation.set(.0, 0, .5 + .25 * Math.sin(t * 5));
+      righello.visible = t > tMetro - .5; righello.position.set(1.0, 0, .45);
+      for (let i = 0; i < 40; i++) {
+        const tt = (t - tPal2 - .5 - i * .07);
+        if (tt < 0 || tt > 1.2) { zollaS.nascondi(i); continue; }
+        zollaS.metti(i, -.4 + tt * (1.4 + hash(i) * .8), .1 + tt * 2.2 - tt * tt * 3, -.1 + (hash(i + .3) - .5) * .6, .8 + hash(i + .6) * .6);
+      }
+      zollaS.fine();
+    }
+    if (k === 15 && t >= tChiusura) { ril.gruppo.visible = neveRil.visible = true; matNeve.uniforms.mostra.value = 0; matNeve.uniforms.opNeve.value = 1; }
+
+    // ------------------------------------------------ velo bianco ai tagli
+    let w = 0;
+    for (const c of CUT) w = Math.max(w, 1 - liscia(Math.max(0, Math.abs(t - c) - .12) / .55));
+    velo.style.opacity = w.toFixed(3);
+  }
+
+  function render(t) {
+    t = clamp(t, 0, TOTAL); tAttuale = t;
+    const k = sceneA(t);
+    cam.applica(t);
+    anima(t, k);
+    scena.updateMatrixWorld(true);
+    vicino.disegna(scena, camera);
+    const c = CONFIG.capitoloDi[k], sc = SC[k];
+    const primaDelCap = CONFIG.capitoloDi.indexOf(c);
+    const sulRil = (k === 0 && t < tCut0) || k === 6 || (k === 15 && t >= tChiusura);
+    const pendio = (k === 0 && t >= tCut0) || [4, 5, 7, 13].includes(k);
+    IMP.aggiorna(stato, t, { passoHUD: c + (k === 0 ? 1 : (k === primaDelCap ? clamp((t - sc.inizio) / .4) : 1)), hud: CONFIG.hud[k], notaVisibile: true,
+      nota: sulRil ? 'SCHEMA · RILIEVO ×1,5 · NON IN SCALA' : pendio ? 'SIMULAZIONE · NON IN SCALA' : 'SCHEMA · NON IN SCALA' });
+    IMP.sottotitoli(stato, t, FRASI, { modo: CONFIG.modo });
+    proiezioni = {};
+    for (const s of SCH) {
+      let punto = null, vis = true, p = null;
+      if (s.punto && t > s.inizio - .3 && t < s.fine + .3) {
+        p = M3.proietta(s.punto(), camera, { zona: L.zonaSchede, margine: L.margine });
+        punto = p.punto; vis = p.visibile;
+      }
+      proiezioni[s.id] = p;
+      IMP.scheda(stato, t, { id: s.id, titolo: s.titolo, sotto: s.sotto, colore: s.colore, punto, verso: s.verso,
+        inizio: s.inizio, fine: s.fine, visibile: vis,
+        centro: s.punto ? null : { x: W / 2, y: (L.zona.alto + L.zona.basso) / 2 - (ORIZ ? 200 : 300) } });
+    }
+    legenda.style.left = (W - legenda.offsetWidth) / 2 + 'px';
+    legenda.style.top = (L.zona.basso - legenda.offsetHeight - 70) + 'px';
+    // crediti
+    let testo = '';
+    if (k === 15 && t > tChiusura + .3) testo = CONFIG.fonteFinale;
+    else if (sulRil) testo = CONFIG.fonteRilievo;
+    else if (k >= 8 && k <= 10) testo = 'Scala europea del pericolo valanghe · AINEVA';
+    else if (k === 14) testo = 'Curva della sopravvivenza: H. Brugger e M. Falk, da AINEVA · schema';
+    else if ([4, 5, 7, 15].includes(k)) testo = 'AINEVA, Le valanghe (2021)';
+    else if (k === 13) testo = 'Dipartimento della Protezione Civile';
+    if (fonte.textContent !== testo) fonte.textContent = testo;
+    fonte.style.fontSize = testo === CONFIG.fonteRilievo ? '17px' : '24px';
+    fonte.style.display = testo ? '' : 'none';
+    fonte.style.left = L.margine + 'px';
+    fonte.style.top = (L.zona.basso - fonte.offsetHeight - 6) + 'px';
+  }
+
+  window.renderFrame = t => render(t);
+  window.__dbg = () => ({ cam: camera.position.toArray(), dir: camera.getWorldDirection(v3(0,0,0)).toArray(), p0: pW(-15,0,0), p1: pW(25,0,0), up: gP.localToWorld(v3(0,1,0)).sub(gP.position).toArray() });
+  window.__controlli = () => IMP.controlli(stato)
+    .concat(M3.controlliSchede(tAttuale, SCH.filter(s => s.punto).map(s => ({ id: s.id, inizio: s.inizio, fine: s.fine, proiezione: proiezioni[s.id], attivo: true }))))
+    .concat(PROBLEMI_TEMPI.filter(p => tAttuale >= p.inizio && tAttuale <= p.fine));
+  IMP.caricaFont().then(() => { scena.updateMatrixWorld(true); render(0); window.__ready = true; });
+})();
+</script>
+</body>
+</html>
