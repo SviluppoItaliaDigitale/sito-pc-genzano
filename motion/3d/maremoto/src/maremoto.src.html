@@ -50,7 +50,7 @@ const CONFIG = {
   formato: 'verticale',
   capitoli: ['IL MAREMOTO', 'COME NASCE', 'LE ONDE', 'I SEGNALI', 'COSA FARE'],
   capitoloDi: [0, 0, 1, 1, 1, 1, 2, 2, 2, 2, 2, 3, 4, 4, 4, 4],
-  hud: ['IL SEGNALE', 'SU OGNI COSTA', "LA MASSA D'ACQUA", 'LA FAGLIA', 'STROMBOLI 2002', 'STROMBOLI 2002',
+  hud: ['IL SEGNALE', 'SU OGNI COSTA', "LA MASSA D’ACQUA", 'LA FAGLIA', 'STROMBOLI 2002', 'STROMBOLI 2002',
         'IN MARE APERTO', 'VICINO ALLA COSTA', 'LA FORZA', 'PIÙ ONDE', 'POCO TEMPO', 'I SEGNALI NATURALI',
         'IN ALTO, A PIEDI', 'NIENTE AUTO', 'IN BARCA', 'RESTA IN ALTO'],
   nota: 'SCHEMA · NON IN SCALA',
@@ -629,7 +629,7 @@ SOTT.forEach(f => {
   chiave(tFagl + 4.6, ...vFb);
   const vFc = [[XF + 10, 10, 0], 0, 8, ins(62)];
   chiave(tFagl + 6.4, ...vFc);
-  tieni(3, ...vFc);
+  tieni(3, [[XF + 10, 10, 0], 5, 8, ins(59)]);   // orbita lenta mentre le onde si allontanano
   // 4-5: Stromboli, rilievo vero
   const vCima = R(LUO.cima[0], LUO.cima[1], 0), vSci = R(LUO.sciara[0], LUO.sciara[1], 0);
   taglia(S(4), vFc, [vCima, 70, 30, 15]);
@@ -672,9 +672,9 @@ SOTT.forEach(f => {
   const v10 = [sp(40, 3, 0), 92, 9, 70];
   taglia(S(10), vG, v10);
   chiave(S(10) + 1.6, ...v10);
-  tieni(10, ...v10);
+  tieni(10, sp(40, 3, 0), 97, 9, 66);   // avvicinamento lento
   // 11: i tre segnali
-  const v11 = [sp(10, 2, 0), 96, 20, 66];
+  const v11 = [sp(10, 2, -3), 96, 20, 73];
   chiave(S(11) + 1.4, ...v11);
   tieni(11, ...v11);
   // 12: la fuga a piedi verso l'alto (gru dall'alto, guardando verso terra)
@@ -701,7 +701,7 @@ SOTT.forEach(f => {
   taglia(S(15), v14, v15);
   chiave(S(15) + 1.4, ...v15);
   const tStrada = Math.max(parola(15, 'spiaggia') - .6, S(15) + 6);
-  chiave(tStrada - .2, ...v15);
+  chiave(tStrada - .2, sp(-120, 18, -10), 294, 28, 76);   // avvicinamento lento
   const v15b = [sp(-60, 8, -10), 280, 36, 160];
   chiave(tStrada + 2.0, ...v15b);
   chiave(TOTAL, ...v15b);
@@ -718,21 +718,21 @@ SOTT.forEach(f => {
   scheda('ritiro', 'Il mare si ritira', 'IL FONDALE RESTA SCOPERTO', inG(gS, 14, hSp(14, 4) + .3, 4), vs(-140, -300), tRit + 2.8, tAvv - .15, '#38bdf8');
   scheda('segnale', 'È un segnale', 'PUÒ ARRIVARE UN MAREMOTO', null, null, tAvv, E(0) - .3, '#ef4136');
   // 1
-  scheda('costa', 'Vale su ogni costa', 'IN ITALIA E ALL\'ESTERO', null, null, S(1) + 2.4, E(1) - .3, '#60a5fa');
+  scheda('costa', 'Vale su ogni costa', 'IN ITALIA E ALL’ESTERO', null, null, S(1) + 2.4, E(1) - .3, '#60a5fa');
   // 2
   const tMas = Math.max(parola(2, 'massa') - .3, S(2) + 1.6), tBas = Math.max(parola(2, 'basso') - .5, tMas + 1.6);
-  scheda('massa', "Una grande massa d'acqua", 'SPOSTATA DI COLPO', inG(gF, 22, PROF_F * .6, ZF), vs(-150, -320), tMas, E(2) - .3, '#38bdf8');
+  scheda('massa', "Una grande massa d’acqua", 'SPOSTATA DI COLPO', inG(gF, 22, PROF_F * .6, ZF), vs(-150, -320), tMas, E(2) - .3, '#38bdf8');
   // 3
   scheda('faglia', 'Faglia', 'IL FONDALE SI ALZA', inG(gF, 1.5, -6, ZF), vs(-170, 250), tFagl, tFagl + 4.4, '#facc15');
-  scheda('onde2', 'Onde in tutte le direzioni', 'TUTTA LA COLONNA D\'ACQUA SI MUOVE', null, null, tFagl + 6.6, E(3) - .3, '#38bdf8');
+  scheda('onde2', 'Onde in tutte le direzioni', 'TUTTA LA COLONNA D’ACQUA SI MUOVE', null, null, tFagl + 6.6, E(3) - .3, '#38bdf8');
   // 4
   const tData = Math.max(parola(4, '30') - .4, S(4) + 2.6);
   scheda('sciara', 'Sciara del Fuoco', 'IL FIANCO NORD-OVEST DEL VULCANO', sulR(LUO.sciara[0], LUO.sciara[1], 60), vs(-150, -300), tSciara + .2, E(4) - .3, '#f97316');
   scheda('data', '30 dicembre 2002', 'STROMBOLI, ISOLE EOLIE', null, null, tData, tSciara - 1.8, '#f97316', 'basso');
   // 5
   const tFico = Math.max(parola(5, 'Ficogrande') - .6, S(5) + 2.6), tUndici = Math.max(parola(5, '11') - .5, tFico + 2.2);
-  scheda('fico', 'Ficogrande', 'L\'ACQUA ARRIVA DOPO 3 MINUTI', sulR(LUO.ficogrande[0], LUO.ficogrande[1], 30), vs(-200, -280), tFico, tUndici - .15, '#ef4444');
-  scheda('m11', 'Fino a 10,9 metri', 'L\'ONDA RISALÌ LA COSTA DELL\'ISOLA', null, null, tUndici, E(5) - .3, '#ef4444');
+  scheda('fico', 'Ficogrande', 'L’ACQUA ARRIVA DOPO 3 MINUTI', sulR(LUO.ficogrande[0], LUO.ficogrande[1], 30), vs(-200, -280), tFico, tUndici - .15, '#ef4444');
+  scheda('m11', 'Fino a 10,9 metri', 'L’ONDA RISALÌ LA COSTA DELL’ISOLA', null, null, tUndici, E(5) - .3, '#ef4444');
   // 6
   const tBass = Math.max(parola(6, 'bassa') - .4, S(6) + 1.4);
   scheda('bassa', 'In mare aperto', 'ALTA POCHI CENTIMETRI', () => gP.localToWorld(v3(xOnda(tAttuale), 2.6, ZP)), vs(-80, -300), tBass, tCorre - .2, '#38bdf8');
@@ -741,26 +741,26 @@ SOTT.forEach(f => {
   scheda('cresce', 'Vicino alla costa', 'RALLENTA E CRESCE', null, null, tCre, E(7) - .3, '#ef4444');
   // 8
   const tVen = Math.max(parola(8, 'vento') - .4, S(8) + 1.3), tEnt = Math.max(parola(8, "nell'entroterra") - .6, tVen + 2.2);
-  scheda('vento', 'Onda del vento', 'ARRIVA E TORNA INDIETRO', inG(gV, -2, 1.5, -12), vs(-60, 320), tVen, tAst - .2, '#94a3b8');
-  scheda('mare', 'Maremoto', 'ENTRA NELL\'ENTROTERRA', inG(gV, -15, 1.2, 14), vs(-150, 300), tEnt, tAst - .2, '#ef4444');
+  scheda('vento', 'Arriva e torna indietro', 'DURA POCHI SECONDI', inG(gV, -2, 1.5, -12), vs(-60, 320), tVen, tAst - .2, '#94a3b8');
+  scheda('mare', 'Entra nell’entroterra', 'PER CENTINAIA DI METRI', inG(gV, -15, 1.2, 14), vs(-150, 300), tEnt, tAst - .2, '#ef4444');
   scheda('adulto', '30-40 cm', 'BASTANO A TRAVOLGERE UN ADULTO', inG(gV, -19.5, hV(-19.5, 0) + .4, 11.7), vs(-250, 140), tAst + 1.8, E(8) - .3, '#facc15');
   // 9
   const tPri = Math.max(parola(9, 'prima') - .3, S(9) + 2.0), tGra = Math.max(parola(9, 'grande') - .4, tPri + 1.6), tMin = Math.max(parola(9, 'minuti') - .8, tGra + 1.8);
   scheda('prima', 'Prima onda', '', inG(gG, 9 * KX, livello(9) * KY + .1, 0), vs(-120, -260), tPri, E(9) - .3, '#38bdf8');
   scheda('grande', 'La più grande', 'PUÒ ARRIVARE DOPO', inG(gG, 22 * KX, livello(22) * KY + .1, 0), vs(230, 60), tGra, E(9) - .3, '#ef4444');
-  scheda('fra', 'Fra un\'onda e l\'altra', 'ANCHE DIVERSI MINUTI', null, null, tMin, E(9) - .3, '#38bdf8', 'basso');
+  scheda('fra', 'Fra un’onda e l’altra', 'ANCHE DIVERSI MINUTI', null, null, tMin, E(9) - .3, '#38bdf8', 'basso');
   // 10
   const tPoc = Math.max(parola(10, 'pochi') - .4, S(10) + 2.4), tAll = Math.max(parola(10, "l'allerta") - .9, tPoc + 1.8);
   scheda('pochi', 'Pochi minuti', 'NEL MEDITERRANEO LE COSTE SONO VICINE', null, null, tPoc, tAll - .2, '#ef4444', 'basso');
-  scheda('allerta', 'L\'allerta può non arrivare', 'IN TEMPO', null, null, tAll, E(10) - .3, '#ef4444', 'basso');
+  scheda('allerta', 'L’allerta può non arrivare', 'IN TEMPO', null, null, tAll, E(10) - .3, '#ef4444', 'basso');
   // 11
   const tTer = Math.max(parola(11, 'terremoto') - .4, S(11) + 2.0), tRi2 = Math.max(parola(11, 'ritira') - .5, tTer + 1.6), tRum = Math.max(parola(11, 'rumore') - .4, tRi2 + 1.6);
   scheda('s1', '1 · Un terremoto forte', 'SE LO SENTI O NE HAI NOTIZIA', null, null, tTer, tRi2 - .15, '#facc15');
-  scheda('s2', '2 · Il mare si ritira o si alza', 'ALL\'IMPROVVISO', inG(gS, 30, hSp(30, -10) + .3, -10), vs(-120, -300), tRi2, tRum - .15, '#facc15');
+  scheda('s2', '2 · Il mare si ritira o si alza', 'ALL’IMPROVVISO', inG(gS, 30, hSp(30, -10) + .3, -10), vs(-120, -300), tRi2, tRum - .15, '#facc15');
   scheda('s3', '3 · Un rumore cupo dal mare', 'COME UN TRENO', null, null, tRum, E(11) - .3, '#facc15');
   // 12
   const tPie = Math.max(parola(12, 'piedi') - .4, S(12) + 1.8), tEdi = Math.max(parola(12, 'edificio') - .6, tPie + 2.2), tAvvi = Math.max(parola(12, 'avvisa') - .3, tEdi + 1.8);
-  scheda('piedi', 'A piedi, verso l\'alto', 'SUBITO, SENZA ASPETTARE', inG(gS, -82, hSp(-82, -18) + 3, -18), vs(150, -300), tPie, E(12) - .3, '#22c55e');
+  scheda('piedi', 'A piedi, verso l’alto', 'SUBITO, SENZA ASPETTARE', inG(gS, -82, hSp(-82, -18) + 3, -18), vs(150, -300), tPie, E(12) - .3, '#22c55e');
   scheda('edi', 'Piani alti', 'DI UN EDIFICIO SOLIDO', inG(edificio, 0, 13.5, 0), vs(160, -160), tEdi, E(12) - .3, '#22c55e');
   scheda('avvisa', 'Avvisa chi hai vicino', '', null, null, tAvvi, E(12) - .3, '#22c55e', 'basso');
   // 13

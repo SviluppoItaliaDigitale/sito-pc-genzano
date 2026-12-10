@@ -2,7 +2,7 @@
  {
   "inizio": 0.45,
   "fine": 11.1,
-  "testo": "Una spiaggia d'estate. All'improvviso il mare si ritira e lascia scoperto il fondale per decine di metri. Non è una curiosità: è un avvertimento.",
+  "testo": "Una spiaggia d’estate. All’improvviso il mare si ritira e lascia scoperto il fondale per decine di metri. Non è una curiosità: è un avvertimento.",
   "parole": [
    {
     "w": "Una",
@@ -15,12 +15,12 @@
     "t1": 1.371
    },
    {
-    "w": "d'estate.",
+    "w": "d’estate.",
     "t0": 1.371,
     "t1": 2.079
    },
    {
-    "w": "All'improvviso",
+    "w": "All’improvviso",
     "t0": 2.079,
     "t1": 3.141
    },
@@ -129,7 +129,7 @@
  {
   "inizio": 15.3,
   "fine": 21.47,
-  "testo": "Anche chi vive lontano dal mare ci passa l'estate o le vacanze. Quello che segue vale su ogni costa.",
+  "testo": "Anche chi vive lontano dal mare ci passa l’estate o le vacanze. Quello che segue vale su ogni costa.",
   "parole": [
    {
     "w": "Anche",
@@ -172,7 +172,7 @@
     "t1": 17.752
    },
    {
-    "w": "l'estate",
+    "w": "l’estate",
     "t0": 17.752,
     "t1": 18.29
    },
@@ -231,7 +231,7 @@
  {
   "inizio": 24.67,
   "fine": 30.47,
-  "testo": "Un maremoto è una serie di onde che nasce quando una grande massa d'acqua viene spostata di colpo, dal basso.",
+  "testo": "Un maremoto è una serie di onde che nasce quando una grande massa d’acqua viene spostata di colpo, dal basso.",
   "parole": [
    {
     "w": "Un",
@@ -299,7 +299,7 @@
     "t1": 28.054
    },
    {
-    "w": "d'acqua",
+    "w": "d’acqua",
     "t0": 28.054,
     "t1": 28.464
    },
@@ -338,7 +338,7 @@
  {
   "inizio": 34.07,
   "fine": 43.79,
-  "testo": "Il più delle volte la causa è un forte terremoto sotto il mare: il fondale si alza o si abbassa lungo una faglia e spinge tutta l'acqua che ha sopra.",
+  "testo": "Il più delle volte la causa è un forte terremoto sotto il mare: il fondale si alza o si abbassa lungo una faglia e spinge tutta l’acqua che ha sopra.",
   "parole": [
    {
     "w": "Il",
@@ -471,7 +471,7 @@
     "t1": 42.125
    },
    {
-    "w": "l'acqua",
+    "w": "l’acqua",
     "t0": 42.125,
     "t1": 42.629
    },
@@ -652,7 +652,7 @@
  {
   "inizio": 65.46,
   "fine": 73.13,
-  "testo": "In 3 minuti l'acqua invase la spiaggia di Ficogrande; sull'isola l'onda risalì la costa fino a quasi 11 metri.",
+  "testo": "In 3 minuti l’acqua invase la spiaggia di Ficogrande; sull’isola l’onda risalì la costa fino a quasi 11 metri.",
   "parole": [
    {
     "w": "In",
@@ -670,7 +670,7 @@
     "t1": 66.357
    },
    {
-    "w": "l'acqua",
+    "w": "l’acqua",
     "t0": 66.357,
     "t1": 66.87
    },
@@ -700,12 +700,12 @@
     "t1": 69.05
    },
    {
-    "w": "sull'isola",
+    "w": "sull’isola",
     "t0": 69.05,
     "t1": 69.755
    },
    {
-    "w": "l'onda",
+    "w": "l’onda",
     "t0": 69.755,
     "t1": 70.204
    },
@@ -754,7 +754,7 @@
  {
   "inizio": 77.13,
   "fine": 88.09,
-  "testo": "In mare aperto l'onda è bassa, da pochi centimetri a qualche decina, e quasi non si vede. Ma corre: anche 700-800 chilometri all'ora.",
+  "testo": "In mare aperto l’onda è bassa, da pochi centimetri a qualche decina, e quasi non si vede. Ma corre: anche 700-800 chilometri all’ora.",
   "parole": [
    {
     "w": "In",
@@ -772,7 +772,7 @@
     "t1": 78.33
    },
    {
-    "w": "l'onda",
+    "w": "l’onda",
     "t0": 78.33,
     "t1": 78.89
    },
@@ -867,7 +867,7 @@
     "t1": 87.13
    },
    {
-    "w": "all'ora.",
+    "w": "all’ora.",
     "t0": 87.13,
     "t1": 87.85
    }
@@ -876,7 +876,7 @@
  {
   "inizio": 92.29,
   "fine": 99.56,
-  "testo": "Vicino alla costa il fondale risale: l'onda rallenta e cresce in altezza, fino a decine di metri nei casi più gravi.",
+  "testo": "Vicino alla costa il fondale risale: l’onda rallenta e cresce in altezza, fino a decine di metri nei casi più gravi.",
   "parole": [
    {
     "w": "Vicino",
@@ -909,7 +909,7 @@
     "t1": 94.535
    },
    {
-    "w": "l'onda",
+    "w": "l’onda",
     "t0": 94.535,
     "t1": 94.96
    },
@@ -988,7 +988,7 @@
  {
   "inizio": 103.56,
   "fine": 116.93,
-  "testo": "Non è un'onda come quelle del vento. È una massa d'acqua che entra nell'entroterra per centinaia di metri e trascina tutto. Bastano 30-40 centimetri per travolgere un adulto.",
+  "testo": "Non è un’onda come quelle del vento. È una massa d’acqua che entra nell’entroterra per centinaia di metri e trascina tutto. Bastano 30-40 centimetri per travolgere un adulto.",
   "parole": [
    {
     "w": "Non",
@@ -1001,7 +1001,7 @@
     "t1": 103.986
    },
    {
-    "w": "un'onda",
+    "w": "un’onda",
     "t0": 103.986,
     "t1": 104.554
    },
@@ -1041,7 +1041,7 @@
     "t1": 107.037
    },
    {
-    "w": "d'acqua",
+    "w": "d’acqua",
     "t0": 107.037,
     "t1": 107.605
    },
@@ -1056,7 +1056,7 @@
     "t1": 108.315
    },
    {
-    "w": "nell'entroterra",
+    "w": "nell’entroterra",
     "t0": 108.315,
     "t1": 109.45
    },
@@ -1135,7 +1135,7 @@
  {
   "inizio": 121.13,
   "fine": 128.94,
-  "testo": "E non arriva da sola: la prima onda può non essere la più grande, e tra un'onda e l'altra possono passare diversi minuti.",
+  "testo": "E non arriva da sola: la prima onda può non essere la più grande, e tra un’onda e l’altra possono passare diversi minuti.",
   "parole": [
    {
     "w": "E",
@@ -1218,7 +1218,7 @@
     "t1": 125.662
    },
    {
-    "w": "un'onda",
+    "w": "un’onda",
     "t0": 125.662,
     "t1": 126.166
    },
@@ -1228,7 +1228,7 @@
     "t1": 126.292
    },
    {
-    "w": "l'altra",
+    "w": "l’altra",
     "t0": 126.292,
     "t1": 126.796
    },
@@ -1257,7 +1257,7 @@
  {
   "inizio": 132.74,
   "fine": 141.45,
-  "testo": "Nel Mediterraneo i maremoti nascono vicino alle coste: le onde arrivano in pochi minuti, e le autorità potrebbero non avere il tempo di dare l'allerta.",
+  "testo": "Nel Mediterraneo i maremoti nascono vicino alle coste: le onde arrivano in pochi minuti, e le autorità potrebbero non avere il tempo di dare l’allerta.",
   "parole": [
    {
     "w": "Nel",
@@ -1380,7 +1380,7 @@
     "t1": 140.588
    },
    {
-    "w": "l'allerta.",
+    "w": "l’allerta.",
     "t0": 140.588,
     "t1": 141.2
    }
@@ -1389,7 +1389,7 @@
  {
   "inizio": 145.05,
   "fine": 155.93,
-  "testo": "Per questo contano i segnali naturali: un terremoto forte, il mare che si ritira o si alza all'improvviso, un rumore cupo che cresce dal mare, come un treno.",
+  "testo": "Per questo contano i segnali naturali: un terremoto forte, il mare che si ritira o si alza all’improvviso, un rumore cupo che cresce dal mare, come un treno.",
   "parole": [
    {
     "w": "Per",
@@ -1477,7 +1477,7 @@
     "t1": 151.236
    },
    {
-    "w": "all'improvviso,",
+    "w": "all’improvviso,",
     "t0": 151.236,
     "t1": 152.323
    },
@@ -1683,7 +1683,7 @@
  {
   "inizio": 175.67,
   "fine": 181.81,
-  "testo": "Non prendere l'auto: può diventare una trappola. E non scendere a guardare il mare.",
+  "testo": "Non prendere l’auto: può diventare una trappola. E non scendere a guardare il mare.",
   "parole": [
    {
     "w": "Non",
@@ -1696,7 +1696,7 @@
     "t1": 176.563
    },
    {
-    "w": "l'auto:",
+    "w": "l’auto:",
     "t0": 176.563,
     "t1": 177.113
    },
@@ -1892,7 +1892,7 @@
  {
   "inizio": 197.62,
   "fine": 215.71,
-  "testo": "Resta lassù finché le autorità non danno il cessato allarme. Intanto il Centro Allerta Tsunami dell'INGV valuta ogni forte terremoto in mare e avvisa la protezione civile. E quando arrivi in spiaggia, cerca subito la strada per salire.",
+  "testo": "Resta lassù finché le autorità non danno il cessato allarme. Intanto il Centro Allerta Tsunami dell’INGV valuta ogni forte terremoto in mare e avvisa la protezione civile. E quando arrivi in spiaggia, cerca subito la strada per salire.",
   "parole": [
    {
     "w": "Resta",
@@ -1970,7 +1970,7 @@
     "t1": 204.801
    },
    {
-    "w": "dell'INGV",
+    "w": "dell’INGV",
     "t0": 204.801,
     "t1": 205.557
    },
