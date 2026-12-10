@@ -21,6 +21,14 @@ tts: true
 
 Tra Natale e l'Epifania molte famiglie vanno in montagna. Vanno in Abruzzo, sull'Appennino o sulle Alpi. Sulle piste il pericolo valanghe è sotto controllo. Il pericolo vero è fuori pista. È pericoloso con le ciaspole o con gli sci da alpinismo. Ecco le regole della Protezione Civile.
 
+Qui c'è anche un **video di 4 minuti**. Il video ha una voce e le scritte. Lo capisci anche senza audio.
+
+{{< video src="/video/2026-12-29-valanghe-video-3d.mp4"
+          poster="/video/2026-12-29-valanghe-video-3d-poster.webp"
+          verticale="true"
+          titolo="Video con voce e sottotitoli: come nasce una valanga e come stare al sicuro"
+          caption="Valanghe: come nascono e come ci si protegge. Video: Gruppo Comunale Volontari di Protezione Civile di Genzano di Roma." >}}
+
 ## Prima di partire
 
 - Leggi il bollettino valanghe della zona. Il pericolo va da 1 a 5. Non guardare solo il numero. Leggi anche il testo.
@@ -63,3 +71,11 @@ Fonti ufficiali:
 
 - [Protezione Civile — Rischio meteo-idro: sei preparato?](https://rischi.protezionecivile.gov.it/it/meteo-idro/sei-preparato)
 - [Protezione Civile — In caso di escursione in montagna](https://www.protezionecivile.gov.it/it/approfondimento/in-caso-di-escursione-in-montagna)
+
+## Crediti del video
+
+Musica: «Spellbound» di Kevin MacLeod ([incompetech.com](https://incompetech.com/)), con licenza [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), adattata per il video.
+
+Voce sintetica: modello distribuito con licenza Coqui Public Model License ([testo della licenza](https://huggingface.co/coqui/XTTS-v2/blob/main/LICENSE.txt)).
+
+Rilievo: Mapzen Terrain Tiles (AWS Open Data) da EU-DEM (Copernicus), ETOPO1 (NOAA), SRTM e GMTED (USGS), con l'attribuzione richiesta da EU-DEM: «<span lang="en">produced using Copernicus data and information funded by the European Union - EU-DEM layers</span>».
