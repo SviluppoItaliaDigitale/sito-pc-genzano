@@ -62,26 +62,26 @@
   },
   {
    "file": "voce/line_16.wav",
-   "inizio": 222.79
+   "inizio": 221.64
   },
   {
    "file": "voce/line_17.wav",
-   "inizio": 238.0
+   "inizio": 236.85
   },
   {
    "file": "voce/line_18.wav",
-   "inizio": 248.52
+   "inizio": 247.37
   },
   {
    "file": "voce/line_19.wav",
-   "inizio": 271.29
+   "inizio": 270.14
   },
   {
    "file": "voce/line_20.wav",
-   "inizio": 283.07
+   "inizio": 281.92
   }
  ],
- "durata": 305.2,
+ "durata": 304.05,
  "scene": [
   {
    "inizio": 0.0,
@@ -141,26 +141,26 @@
   },
   {
    "inizio": 201.93,
-   "durata": 20.41
+   "durata": 19.26
   },
   {
-   "inizio": 222.34,
+   "inizio": 221.19,
    "durata": 15.21
   },
   {
-   "inizio": 237.55,
+   "inizio": 236.4,
    "durata": 10.52
   },
   {
-   "inizio": 248.07,
+   "inizio": 246.92,
    "durata": 22.77
   },
   {
-   "inizio": 270.84,
+   "inizio": 269.69,
    "durata": 11.78
   },
   {
-   "inizio": 282.62,
+   "inizio": 281.47,
    "durata": 22.58
   }
  ],
@@ -168,7 +168,7 @@
   {
    "file": "/root/.cache/suoni/Spellbound.mp3",
    "inizio": 0,
-   "fine": 305.2,
+   "fine": 304.05,
    "da": 0,
    "entrata": 2.0,
    "uscita": 3.5
@@ -242,7 +242,7 @@
   {
    "file": "suoni/nebbia.wav",
    "inizio": 97.84,
-   "fine": 270.84,
+   "fine": 269.69,
    "tipo": "ambiente",
    "entrata": 1,
    "uscita": 2
@@ -309,55 +309,55 @@
   },
   {
    "file": "suoni/rilievi.wav",
-   "evento": 208.51,
+   "evento": 208.08,
    "tipo": "colpo",
    "volume": -5
   },
   {
    "file": "suoni/passaggio.wav",
-   "evento": 222.34,
+   "evento": 221.19,
    "tipo": "colpo",
    "volume": -3
   },
   {
    "file": "suoni/pop.wav",
-   "evento": 228.25,
+   "evento": 227.1,
    "tipo": "colpo",
    "volume": -6
   },
   {
    "file": "suoni/passaggio.wav",
-   "evento": 237.55,
+   "evento": 236.4,
    "tipo": "colpo",
    "volume": -3
   },
   {
    "file": "suoni/motore.wav",
-   "evento": 238.35,
+   "evento": 237.2,
    "tipo": "colpo",
    "volume": -8
   },
   {
    "file": "suoni/frecce.wav",
-   "evento": 253.04,
+   "evento": 251.89,
    "tipo": "colpo",
    "volume": -6
   },
   {
    "file": "suoni/sole.wav",
-   "evento": 272.17,
+   "evento": 271.02,
    "tipo": "colpo",
    "volume": -4
   },
   {
    "file": "suoni/passaggio.wav",
-   "evento": 282.62,
+   "evento": 281.47,
    "tipo": "colpo",
    "volume": -3
   },
   {
    "file": "suoni/treno.wav",
-   "evento": 296.53,
+   "evento": 295.38,
    "tipo": "colpo",
    "volume": -6
   }

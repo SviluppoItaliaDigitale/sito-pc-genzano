@@ -2029,218 +2029,218 @@
  },
  {
   "n": 15,
-  "testo": "In autostrada, nelle zone di nebbia, la striscia di destra può avere piccoli rilievi. Se le ruote ci passano sopra, l'auto vibra e fa rumore: ti avverte che stai uscendo di corsia, anche in un momento di distrazione o di sonno.",
+  "testo": "In autostrada, nelle zone di nebbia, la striscia di destra può avere piccoli rilievi. Se le ruote ci passano sopra, l'auto vibra e fa rumore: ti avverte che stai uscendo di corsia, anche in un momento di distrazione o di sonno!",
   "schermo": "In autostrada, nelle zone di nebbia, la striscia di destra può avere piccoli rilievi. Se le ruote ci passano sopra, l'auto vibra e fa rumore: ti avverte che stai uscendo di corsia, anche in un momento di distrazione o di sonno.",
   "file": "line_15.wav",
   "ripresa": "line_15_take_1.wav",
-  "durata": 16.21,
+  "durata": 15.06,
   "somiglianza": 1.0,
   "sentito": "In autostrada, nelle zone di nebbia, la striscia di destra può avere piccoli rilievi. Se le ruote ci passano sopra, l'auto vibra e fa rumore. Ti avverte che stai uscendo di corsia, anche in un momento di distrazione o di sonno.",
   "parole": [
    {
     "w": "In",
     "t0": 0.0,
-    "t1": 0.21
+    "t1": 0.196
    },
    {
     "w": "autostrada,",
-    "t0": 0.21,
-    "t1": 1.049
+    "t0": 0.196,
+    "t1": 0.978
    },
    {
     "w": "nelle",
-    "t0": 1.049,
-    "t1": 1.468
+    "t0": 0.978,
+    "t1": 1.369
    },
    {
     "w": "zone",
-    "t0": 1.468,
-    "t1": 1.818
+    "t0": 1.369,
+    "t1": 1.695
    },
    {
     "w": "di",
-    "t0": 1.818,
-    "t1": 2.027
+    "t0": 1.695,
+    "t1": 1.89
    },
    {
     "w": "nebbia,",
-    "t0": 2.027,
-    "t1": 2.587
+    "t0": 1.89,
+    "t1": 2.411
    },
    {
     "w": "la",
-    "t0": 2.587,
-    "t1": 2.796
+    "t0": 2.411,
+    "t1": 2.607
    },
    {
     "w": "striscia",
-    "t0": 2.796,
-    "t1": 3.426
+    "t0": 2.607,
+    "t1": 3.194
    },
    {
     "w": "di",
-    "t0": 3.426,
-    "t1": 3.635
+    "t0": 3.194,
+    "t1": 3.389
    },
    {
     "w": "destra",
-    "t0": 3.635,
-    "t1": 4.125
+    "t0": 3.389,
+    "t1": 3.845
    },
    {
     "w": "può",
-    "t0": 4.125,
-    "t1": 4.404
+    "t0": 3.845,
+    "t1": 4.106
    },
    {
     "w": "avere",
-    "t0": 4.404,
-    "t1": 4.824
+    "t0": 4.106,
+    "t1": 4.497
    },
    {
     "w": "piccoli",
-    "t0": 4.824,
-    "t1": 5.383
+    "t0": 4.497,
+    "t1": 5.019
    },
    {
     "w": "rilievi.",
-    "t0": 5.383,
-    "t1": 6.012
+    "t0": 5.019,
+    "t1": 5.605
    },
    {
     "w": "Se",
-    "t0": 6.012,
-    "t1": 6.222
+    "t0": 5.605,
+    "t1": 5.801
    },
    {
     "w": "le",
-    "t0": 6.222,
-    "t1": 6.432
+    "t0": 5.801,
+    "t1": 5.996
    },
    {
     "w": "ruote",
-    "t0": 6.432,
-    "t1": 6.851
+    "t0": 5.996,
+    "t1": 6.387
    },
    {
     "w": "ci",
-    "t0": 6.851,
-    "t1": 7.061
+    "t0": 6.387,
+    "t1": 6.583
    },
    {
     "w": "passano",
-    "t0": 7.061,
-    "t1": 7.62
+    "t0": 6.583,
+    "t1": 7.104
    },
    {
     "w": "sopra,",
-    "t0": 7.62,
-    "t1": 8.11
+    "t0": 7.104,
+    "t1": 7.56
    },
    {
     "w": "l'auto",
-    "t0": 8.11,
-    "t1": 8.599
+    "t0": 7.56,
+    "t1": 8.017
    },
    {
     "w": "vibra",
-    "t0": 8.599,
-    "t1": 9.019
+    "t0": 8.017,
+    "t1": 8.408
    },
    {
     "w": "e",
-    "t0": 9.019,
-    "t1": 9.159
+    "t0": 8.408,
+    "t1": 8.538
    },
    {
     "w": "fa",
-    "t0": 9.159,
-    "t1": 9.368
+    "t0": 8.538,
+    "t1": 8.734
    },
    {
     "w": "rumore:",
-    "t0": 9.368,
-    "t1": 9.928
+    "t0": 8.734,
+    "t1": 9.255
    },
    {
     "w": "ti",
-    "t0": 9.928,
-    "t1": 10.137
+    "t0": 9.255,
+    "t1": 9.45
    },
    {
     "w": "avverte",
-    "t0": 10.137,
-    "t1": 10.697
+    "t0": 9.45,
+    "t1": 9.972
    },
    {
     "w": "che",
-    "t0": 10.697,
-    "t1": 10.976
+    "t0": 9.972,
+    "t1": 10.233
    },
    {
     "w": "stai",
-    "t0": 10.976,
-    "t1": 11.326
+    "t0": 10.233,
+    "t1": 10.558
    },
    {
     "w": "uscendo",
-    "t0": 11.326,
-    "t1": 11.885
+    "t0": 10.558,
+    "t1": 11.08
    },
    {
     "w": "di",
-    "t0": 11.885,
-    "t1": 12.095
+    "t0": 11.08,
+    "t1": 11.275
    },
    {
     "w": "corsia,",
-    "t0": 12.095,
-    "t1": 12.654
+    "t0": 11.275,
+    "t1": 11.797
    },
    {
     "w": "anche",
-    "t0": 12.654,
-    "t1": 13.074
+    "t0": 11.797,
+    "t1": 12.188
    },
    {
     "w": "in",
-    "t0": 13.074,
-    "t1": 13.283
+    "t0": 12.188,
+    "t1": 12.383
    },
    {
     "w": "un",
-    "t0": 13.283,
-    "t1": 13.493
+    "t0": 12.383,
+    "t1": 12.579
    },
    {
     "w": "momento",
-    "t0": 13.493,
-    "t1": 14.052
+    "t0": 12.579,
+    "t1": 13.1
    },
    {
     "w": "di",
-    "t0": 14.052,
-    "t1": 14.262
+    "t0": 13.1,
+    "t1": 13.296
    },
    {
     "w": "distrazione",
-    "t0": 14.262,
-    "t1": 15.101
+    "t0": 13.296,
+    "t1": 14.078
    },
    {
     "w": "o",
-    "t0": 15.101,
-    "t1": 15.241
+    "t0": 14.078,
+    "t1": 14.208
    },
    {
     "w": "di",
-    "t0": 15.241,
-    "t1": 15.451
+    "t0": 14.208,
+    "t1": 14.404
    },
    {
-    "w": "sonno.",
-    "t0": 15.451,
-    "t1": 15.94
+    "w": "sonno!",
+    "t0": 14.404,
+    "t1": 14.86
    }
   ]
  },
