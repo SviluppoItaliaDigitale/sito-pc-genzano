@@ -831,7 +831,7 @@ SOTT.forEach(f => {
   const tTra = Math.max(parola(11, 'trasmissione') - .6, tPal + 1.6);
   scheda('artva', 'ARTVA', 'APPARECCHIO DI RICERCA', () => artva.localToWorld(v3(0, .12, 0)), vs(20, -360), tArt, E(11) - .3, '#facc15');
   scheda('sonda', 'Sonda', 'TROVA IL PUNTO ESATTO', () => sonda.localToWorld(v3(0, .9, 0)), vs(60, 260), tSon, E(11) - .3, '#e2e8f0');
-  scheda('pala', 'Pala', 'PER SCAVARE IN FRETTA', () => pala.localToWorld(v3(0, .8, 0)), vs(-120, -330), tPal, E(11) - .3, '#e2e8f0');
+  scheda('pala', 'Pala', 'PER SCAVARE IN FRETTA', () => pala.localToWorld(v3(0, .8, 0)), vs(-40, -330), tPal, E(11) - .3, '#e2e8f0');
   scheda('solo', 'Mai da soli', 'OGNUNO CON IL SUO KIT', null, null, Math.max(parola(11, 'solo') - .3, S(11) + 1.5), tPush - .15);
   // 12
   const tNo = Math.max(parola(12, 'canaloni') - .8, S(12) + 1.8), tSi = Math.max(parola(12, 'dossi') - .4, tNo + 2.2), tUno = Math.max(parola(12, 'uno') - .4, tSi + 2.0);
@@ -1157,7 +1157,7 @@ SOTT.forEach(f => {
       buca.visible = uScavo > .01; buca.scale.set(1, Math.max(uScavo, .01), 1); buca.position.set(-.3, -uScavo * .5, -.15);
       buca.material.color.setHex(0xbfd0e2);
       // soccorritore: prima cammina con l'ARTVA, poi sonda, poi pala
-      const xS = mix(-3.2, -.9, ease.morbida(prog(t, tRic, 2.0)));
+      const xS = mix(-1.9, -.9, ease.morbida(prog(t, tRic, 2.0)));
       socc.position.set(xS, 0, -.4); socc.rotation.set(0, 0, 0);
       if (t < tSon2) posa(socc, t > tRic && t < tRic + 2 ? 'cammina' : 'ferma', t * 4.4, 1);
       else posa(socc, 'chino', t * (t > tPal2 ? 5 : 0), 1);
@@ -1225,7 +1225,7 @@ SOTT.forEach(f => {
         centro: s.punto ? null : { x: W / 2, y: s.cy === 'basso' ? L.zona.basso - 230 : (L.zona.alto + L.zona.basso) / 2 - (ORIZ ? 200 : 300) } });
     }
     for (const e of ET) {
-      const o = e.op(t, k);
+      const o = t > E(k) - .1 ? 0 : e.op(t, k);       // spariscono prima del taglio di scena
       if (o <= .001) { e.el.style.opacity = 0; continue; }
       const v = e.punto().clone().project(camera);
       e.el.style.left = ((v.x + 1) / 2 * W).toFixed(1) + 'px'; e.el.style.top = ((1 - v.y) / 2 * H).toFixed(1) + 'px';
