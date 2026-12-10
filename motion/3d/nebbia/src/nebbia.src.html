@@ -743,7 +743,7 @@ SOTT.forEach(f => {
     Math.max(parola(10, 'regola') - .2, S(10) + 1.6), E(10) - .3, '#22c55e');
   scheda('presa', 'Asfalto bagnato: meno presa', 'LA FRENATA SI ALLUNGA', inG(gG, 0, .1, 1.2), vs(-80, 310), Math.max(parola(11, 'presa') - .6, S(11) + .5), E(11) - .3, '#60a5fa');
   const tDis = Math.max(parola(12, 'distanza') - .3, S(12) + 1.4), tLuc = Math.max(parola(12, 'luci') - .3, tDis + 1.6);
-  scheda('distanza', 'Più distanza', 'DA CHI TI PRECEDE', () => barraDist.localToWorld(v3(0, 0, 0)), vs(-60, 310), tDis, E(12) - .3, '#facc15');
+  scheda('distanza', 'Più distanza', 'DA CHI TI PRECEDE', () => barraDist.localToWorld(v3(0, 0, 0)), vs(-60, 310), tDis + .5, E(12) - .3, '#facc15');
   scheda('luci', 'Non seguire le sue luci', 'NON VEDE MEGLIO DI TE', () => autoB.localToWorld(v3(-2.2, .8, 0)), vs(200, 150), tLuc, E(12) - .3, '#ef4444');
   const tPal = Math.max(parola(13, 'paletti') - .3, S(13) + 1.6), tSucc = Math.max(parola(13, 'successivo') - .3, tPal + 2.4);
   scheda('paletti', 'Paletti del bordo', 'AL MASSIMO 50 m IN RETTILINEO', inG(gR, 14, 1.15, 4.3), vs(-260, -140), tPal, tSucc - .25, '#facc15');
