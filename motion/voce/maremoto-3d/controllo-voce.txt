@@ -30,3 +30,52 @@ DA RIASCOLTARE  77.13 parole 0.85 fonemi 0.95 | In mare aperto l’onda è bassa
       sentito: Il mare aperto l 'onda è bassa, da pochi centimetri a qualche decina, e quasi non si vede. Ma cosa c 'è?
       differenze: [(['in'], ['il']), ([], ['ma', 'cosa', 'c', 'e'])]
       fonemi: vede: ∅→NakO
+DA RIASCOLTARE  84.33 parole 0.80 fonemi 0.95 | Ma corre: anche 700-800 chilometri all’ora.
+      sentito: Corre anche 700 -800 km all 'ora.
+      differenze: [(['ma'], []), (['chilometri'], ['km'])]
+      fonemi: Ma: Na→∅; chilometri: k→ʧ
+DA RIASCOLTARE  92.29 parole 1.00 fonemi 0.97 | Vicino alla costa il fondale risale:
+      fonemi: il: I→E
+DA RIASCOLTARE  94.53 parole 1.00 fonemi 0.91 | l’onda rallenta e cresce in altezza, fino a decine di metri nei casi più gravi.
+      fonemi: e: E→I; decine: E→a; nei: E→a; gravi: ∅→bE
+DA RIASCOLTARE 103.56 parole 1.00 fonemi 0.85 | Non è un’onda come quelle del vento.
+      fonemi: è: E→aI; quelle: ∅→Il; del: dEl→∅
+DA RIASCOLTARE 106.19 parole 1.00 fonemi 0.96 | È una massa d’acqua che entra nell’entroterra per centinaia di metri e trascina tutto.
+      fonemi: d: ̪I→∅; che: ∅→I; nell: ∅→N; entroterra: t→∅
+DA RIASCOLTARE 112.36 parole 0.88 fonemi 0.99 | Bastano 30-40 centimetri per travolgere un adulto.
+      sentito: Bastano 30 -40 cm per travolgere un adulto
+      differenze: [(['centimetri'], ['cm'])]
+      fonemi: adulto: ∅→I
+DA RIASCOLTARE 121.13 parole 1.00 fonemi 0.87 | E non arriva da sola:
+      fonemi: non: O→U; sola: l→R
+DA RIASCOLTARE 122.52 parole 1.00 fonemi 0.97 | la prima onda può non essere la più grande, e tra un’onda e l’altra possono passare diversi minuti.
+      fonemi: onda: O→U
+DA RIASCOLTARE 132.74 parole 1.00 fonemi 0.92 | Nel Mediterraneo i maremoti nascono vicino alle coste:
+      fonemi: Mediterraneo: E→I; maremoti: O→a; vicino: v→b
+DA RIASCOLTARE 135.80 parole 1.00 fonemi 0.98 | le onde arrivano in pochi minuti, e le autorità potrebbero non avere il tempo di dare l’allerta.
+      fonemi: le: ∅→E; e: ∅→N
+OK  145.05 parole 1.00 fonemi 0.98 | Per questo contano i segnali naturali:
+OK  147.70 parole 1.00 fonemi 1.00 | un terremoto forte, il mare che si ritira o si alza all’improvviso, un rumore cupo che cresce dal mare, come un treno.
+OK  159.73 parole 1.00 fonemi 1.00 | Se li noti, allontanati subito dalla spiaggia, a piedi, e raggiungi un punto alto:
+OK  165.67 parole 1.00 fonemi 1.00 | una collina, o i piani alti di un edificio solido.
+DA RIASCOLTARE 169.51 parole 1.00 fonemi 0.97 | Avvisa chi hai vicino.
+      fonemi: vicino: ∅→a
+OK  175.67 parole 1.00 fonemi 0.97 | Non prendere l’auto:
+DA RIASCOLTARE 177.11 parole 0.75 fonemi 0.95 | può diventare una trappola.
+      sentito: può diventare una trappolata.
+      differenze: [(['trappola'], ['trappolata'])]
+      fonemi: può: O→a
+DA RIASCOLTARE 179.04 parole 1.00 fonemi 0.91 | E non scendere a guardare il mare.
+      fonemi: E: ∅→la; mare: ∅→b
+DA RIASCOLTARE 185.21 parole 0.83 fonemi 0.94 | Se sei in barca e sai di un terremoto, vai al largo.
+      sentito: Se sei in barca e sei di un terremoto, vai a Largo.
+      differenze: [(['sai'], ['sei']), (['al'], ['a'])]
+      fonemi: e: E→I
+OK  188.89 parole 1.00 fonemi 1.00 | Se sei in porto, lascia la barca e sali in alto, a piedi.
+OK  197.62 parole 1.00 fonemi 0.98 | Resta lassù finché le autorità non danno il cessato allarme.
+DA RIASCOLTARE 202.23 parole 0.80 fonemi 0.97 | Intanto il Centro Allerta Tsunami dell’INGV valuta ogni forte terremoto in mare e avvisa la protezione civile.
+      sentito: Intanto il centro all 'alerta tsunami dell 'I, HEN, G, V valuta ogni forte terremoto in mare e avvisa la protezione civile
+      differenze: [(['allerta'], ['all', 'alerta']), (['ingv'], ['i', 'hen', 'g', 'v'])]
+      fonemi: Allerta: ∅→al; i: ∅→h; avvisa: ∅→b
+DA RIASCOLTARE 210.62 parole 1.00 fonemi 0.98 | E quando arrivi in spiaggia, cerca subito la strada per salire.
+      fonemi: cerca: ʧ→S
