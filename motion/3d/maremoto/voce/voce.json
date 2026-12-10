@@ -1032,158 +1032,168 @@
  },
  {
   "n": 9,
-  "testo": "Non è un'ónda côme quelle del vènto. È una massa d'acqüa che entra nell'entrotèrra per centinaia di mètri e trascina tutto. Bàstano trénta, quaranta centìmetri per travòlgere un adulto!",
-  "schermo": "Non è un'onda come quelle del vento. È una massa d'acqua che entra nell'entroterra per centinaia di metri e trascina tutto. Bastano 30-40 centimetri per travolgere un adulto.",
+  "testo": "Non è un'ónda sìmile a quelle del vènto. È una massa d'acqüa che entra nell'entrotèrra per centinaia di mètri e trascina tutto. Anche trénta, quaranta centìmetri d'acqüa pòssono travòlgere un adulto!",
+  "schermo": "Non è un'onda simile a quelle del vento. È una massa d'acqua che entra nell'entroterra per centinaia di metri e trascina tutto. Anche 30-40 centimetri d'acqua possono travolgere un adulto.",
   "file": "line_9.wav",
   "ripresa": "line_9_take_1.wav",
-  "durata": 13.37,
+  "durata": 12.82,
   "somiglianza": 0.98,
-  "sentito": "non è un'onda come quelle del vento, è una massa d'acqua che entra nell'entroterra per centinaia di metri e trascina tutto. Bastano 30-40 cm per travolgere un adulto.",
+  "sentito": "non è un'onda simile a quelle del vento, è una massa d'acqua che entra nell'entroterra per centinaia di metri e trascina tutto. Anche 30-40 cm d'acqua possono travolgere un adulto.",
   "parole": [
    {
     "w": "Non",
     "t0": 0.0,
-    "t1": 0.284
+    "t1": 0.253
    },
    {
     "w": "è",
-    "t0": 0.284,
-    "t1": 0.426
+    "t0": 0.253,
+    "t1": 0.379
    },
    {
     "w": "un'ónda",
-    "t0": 0.426,
-    "t1": 0.994
+    "t0": 0.379,
+    "t1": 0.885
    },
    {
-    "w": "côme",
-    "t0": 0.994,
-    "t1": 1.348
+    "w": "sìmile",
+    "t0": 0.885,
+    "t1": 1.327
+   },
+   {
+    "w": "a",
+    "t0": 1.327,
+    "t1": 1.454
    },
    {
     "w": "quelle",
-    "t0": 1.348,
-    "t1": 1.845
+    "t0": 1.454,
+    "t1": 1.896
    },
    {
     "w": "del",
-    "t0": 1.845,
-    "t1": 2.129
+    "t0": 1.896,
+    "t1": 2.149
    },
    {
     "w": "vènto.",
-    "t0": 2.129,
-    "t1": 2.626
+    "t0": 2.149,
+    "t1": 2.591
    },
    {
     "w": "È",
-    "t0": 2.626,
-    "t1": 2.768
+    "t0": 2.591,
+    "t1": 2.718
    },
    {
     "w": "una",
-    "t0": 2.768,
-    "t1": 3.052
+    "t0": 2.718,
+    "t1": 2.97
    },
    {
     "w": "massa",
-    "t0": 3.052,
-    "t1": 3.477
+    "t0": 2.97,
+    "t1": 3.35
    },
    {
     "w": "d'acqüa",
-    "t0": 3.477,
-    "t1": 4.045
+    "t0": 3.35,
+    "t1": 3.855
    },
    {
     "w": "che",
-    "t0": 4.045,
-    "t1": 4.329
+    "t0": 3.855,
+    "t1": 4.108
    },
    {
     "w": "entra",
-    "t0": 4.329,
-    "t1": 4.755
+    "t0": 4.108,
+    "t1": 4.487
    },
    {
     "w": "nell'entrotèrra",
-    "t0": 4.755,
-    "t1": 5.89
+    "t0": 4.487,
+    "t1": 5.498
    },
    {
     "w": "per",
-    "t0": 5.89,
-    "t1": 6.174
+    "t0": 5.498,
+    "t1": 5.751
    },
    {
     "w": "centinaia",
-    "t0": 6.174,
-    "t1": 6.884
+    "t0": 5.751,
+    "t1": 6.383
    },
    {
     "w": "di",
-    "t0": 6.884,
-    "t1": 7.097
+    "t0": 6.383,
+    "t1": 6.573
    },
    {
     "w": "mètri",
-    "t0": 7.097,
-    "t1": 7.523
+    "t0": 6.573,
+    "t1": 6.952
    },
    {
     "w": "e",
-    "t0": 7.523,
-    "t1": 7.665
+    "t0": 6.952,
+    "t1": 7.078
    },
    {
     "w": "trascina",
-    "t0": 7.665,
-    "t1": 8.303
+    "t0": 7.078,
+    "t1": 7.647
    },
    {
     "w": "tutto.",
-    "t0": 8.303,
-    "t1": 8.8
+    "t0": 7.647,
+    "t1": 8.09
    },
    {
-    "w": "Bàstano",
-    "t0": 8.8,
-    "t1": 9.368
+    "w": "Anche",
+    "t0": 8.09,
+    "t1": 8.469
    },
    {
     "w": "trénta,",
-    "t0": 9.368,
-    "t1": 9.935
+    "t0": 8.469,
+    "t1": 8.974
    },
    {
     "w": "quaranta",
-    "t0": 9.935,
-    "t1": 10.574
+    "t0": 8.974,
+    "t1": 9.543
    },
    {
     "w": "centìmetri",
-    "t0": 10.574,
-    "t1": 11.355
+    "t0": 9.543,
+    "t1": 10.238
    },
    {
-    "w": "per",
-    "t0": 11.355,
-    "t1": 11.639
+    "w": "d'acqüa",
+    "t0": 10.238,
+    "t1": 10.744
+   },
+   {
+    "w": "pòssono",
+    "t0": 10.744,
+    "t1": 11.25
    },
    {
     "w": "travòlgere",
-    "t0": 11.639,
-    "t1": 12.419
+    "t0": 11.25,
+    "t1": 11.945
    },
    {
     "w": "un",
-    "t0": 12.419,
-    "t1": 12.632
+    "t0": 11.945,
+    "t1": 12.134
    },
    {
     "w": "adulto!",
-    "t0": 12.632,
-    "t1": 13.2
+    "t0": 12.134,
+    "t1": 12.64
    }
   ]
  },
@@ -1453,741 +1463,751 @@
  },
  {
   "n": 12,
-  "testo": "Per qüésto cóntano i segnali naturali: un terremòto fòrte, il mare che si ritira o si alza all'improvviso, un rumóre cupo che cresce dal mare, côme un trèno!",
-  "schermo": "Per questo contano i segnali naturali: un terremoto forte, il mare che si ritira o si alza all'improvviso, un rumore cupo che cresce dal mare, come un treno.",
+  "testo": "Per qüésto cóntano i segnali naturali: un terremòto fòrte, il mare che si ritira o si alza all'improvviso, un rumóre cupo che cresce dal mare, sìmile a un trèno!",
+  "schermo": "Per questo contano i segnali naturali: un terremoto forte, il mare che si ritira o si alza all'improvviso, un rumore cupo che cresce dal mare, simile a un treno.",
   "file": "line_12.wav",
   "ripresa": "line_12_take_1.wav",
-  "durata": 10.88,
+  "durata": 12.7,
   "somiglianza": 1.0,
-  "sentito": "Per questo contano i segnali naturali. Un terremoto forte, il mare che si ritira o si alza all'improvviso. Un rumore cupo che cresce dal mare, come un treno.",
+  "sentito": "Per questo contano i segnali naturali, un terremoto forte, il mare che si ritira o si alza all'improvviso, un rumore cupo che cresce dal mare simile a un treno.",
   "parole": [
    {
     "w": "Per",
     "t0": 0.0,
-    "t1": 0.272
+    "t1": 0.267
    },
    {
     "w": "qüésto",
-    "t0": 0.272,
-    "t1": 0.748
+    "t0": 0.267,
+    "t1": 0.735
    },
    {
     "w": "cóntano",
-    "t0": 0.748,
-    "t1": 1.292
+    "t0": 0.735,
+    "t1": 1.269
    },
    {
     "w": "i",
-    "t0": 1.292,
-    "t1": 1.427
+    "t0": 1.269,
+    "t1": 1.403
    },
    {
     "w": "segnali",
-    "t0": 1.427,
-    "t1": 1.971
+    "t0": 1.403,
+    "t1": 1.937
    },
    {
     "w": "naturali:",
-    "t0": 1.971,
-    "t1": 2.651
+    "t0": 1.937,
+    "t1": 2.605
    },
    {
     "w": "un",
-    "t0": 2.651,
-    "t1": 2.855
+    "t0": 2.605,
+    "t1": 2.805
    },
    {
     "w": "terremòto",
-    "t0": 2.855,
-    "t1": 3.535
+    "t0": 2.805,
+    "t1": 3.473
    },
    {
     "w": "fòrte,",
-    "t0": 3.535,
-    "t1": 4.011
+    "t0": 3.473,
+    "t1": 3.941
    },
    {
     "w": "il",
-    "t0": 4.011,
-    "t1": 4.214
+    "t0": 3.941,
+    "t1": 4.141
    },
    {
     "w": "mare",
-    "t0": 4.214,
-    "t1": 4.554
+    "t0": 4.141,
+    "t1": 4.475
    },
    {
     "w": "che",
-    "t0": 4.554,
-    "t1": 4.826
+    "t0": 4.475,
+    "t1": 4.742
    },
    {
     "w": "si",
-    "t0": 4.826,
-    "t1": 5.03
+    "t0": 4.742,
+    "t1": 4.942
    },
    {
     "w": "ritira",
-    "t0": 5.03,
-    "t1": 5.506
+    "t0": 4.942,
+    "t1": 5.41
    },
    {
     "w": "o",
-    "t0": 5.506,
-    "t1": 5.642
+    "t0": 5.41,
+    "t1": 5.544
    },
    {
     "w": "si",
-    "t0": 5.642,
-    "t1": 5.846
+    "t0": 5.544,
+    "t1": 5.744
    },
    {
     "w": "alza",
-    "t0": 5.846,
-    "t1": 6.186
+    "t0": 5.744,
+    "t1": 6.078
    },
    {
     "w": "all'improvviso,",
-    "t0": 6.186,
-    "t1": 7.273
+    "t0": 6.078,
+    "t1": 7.147
    },
    {
     "w": "un",
-    "t0": 7.273,
-    "t1": 7.477
+    "t0": 7.147,
+    "t1": 7.347
    },
    {
     "w": "rumóre",
-    "t0": 7.477,
-    "t1": 7.953
+    "t0": 7.347,
+    "t1": 7.814
    },
    {
     "w": "cupo",
-    "t0": 7.953,
-    "t1": 8.293
+    "t0": 7.814,
+    "t1": 8.148
    },
    {
     "w": "che",
-    "t0": 8.293,
-    "t1": 8.565
+    "t0": 8.148,
+    "t1": 8.416
    },
    {
     "w": "cresce",
-    "t0": 8.565,
-    "t1": 9.041
+    "t0": 8.416,
+    "t1": 8.883
    },
    {
     "w": "dal",
-    "t0": 9.041,
-    "t1": 9.313
+    "t0": 8.883,
+    "t1": 9.15
    },
    {
     "w": "mare,",
-    "t0": 9.313,
-    "t1": 9.72
+    "t0": 9.15,
+    "t1": 9.551
    },
    {
-    "w": "côme",
-    "t0": 9.72,
-    "t1": 10.06
+    "w": "sìmile",
+    "t0": 9.551,
+    "t1": 10.019
+   },
+   {
+    "w": "a",
+    "t0": 10.019,
+    "t1": 10.152
    },
    {
     "w": "un",
-    "t0": 10.06,
-    "t1": 10.264
+    "t0": 10.152,
+    "t1": 10.352
    },
    {
     "w": "trèno!",
-    "t0": 10.264,
-    "t1": 10.74
+    "t0": 10.352,
+    "t1": 10.82
    }
   ]
  },
  {
   "n": 13,
-  "testo": "Se li nòti, allontanati sùbito dalla spiaggia, a piedi, e raggiungi un punto alto: una collina, o i piani alti di un edificio sòlido. Avvisa chi hai vicino!",
-  "schermo": "Se li noti, allontanati subito dalla spiaggia, a piedi, e raggiungi un punto alto: una collina, o i piani alti di un edificio solido. Avvisa chi hai vicino.",
+  "testo": "Se li nòti, lascia sùbito la spiaggia, a piedi, e raggiungi un punto alto: una collina, o i piani alti di un edificio sòlido. Avvisa chi hai vicino!",
+  "schermo": "Se li noti, lascia subito la spiaggia, a piedi, e raggiungi un punto alto: una collina, o i piani alti di un edificio solido. Avvisa chi hai vicino.",
   "file": "line_13.wav",
   "ripresa": "line_13_take_2.wav",
-  "durata": 11.94,
+  "durata": 11.78,
   "somiglianza": 1.0,
-  "sentito": "Se li noti, allontanati subito dalla spiaggia, a piedi e raggiungi un punto alto, una collina o i piani alti di un edificio solido. Avvisa chi hai vicino.",
+  "sentito": "Se li noti, lascia subito la spiaggia a piedi e raggiungi un punto alto, una collina o i piani alti di un edificio solido. Avvisa chi hai vicino!",
   "parole": [
    {
     "w": "Se",
     "t0": 0.0,
-    "t1": 0.18
+    "t1": 0.2
    },
    {
     "w": "li",
-    "t0": 0.18,
-    "t1": 0.3
+    "t0": 0.2,
+    "t1": 0.28
    },
    {
     "w": "nòti,",
-    "t0": 0.3,
-    "t1": 0.84
+    "t0": 0.28,
+    "t1": 0.82
    },
    {
-    "w": "allontanati",
-    "t0": 1.12,
-    "t1": 1.82
+    "w": "lascia",
+    "t0": 1.24,
+    "t1": 1.58
    },
    {
     "w": "sùbito",
-    "t0": 1.82,
-    "t1": 2.22
+    "t0": 1.58,
+    "t1": 1.92
    },
    {
-    "w": "dalla",
-    "t0": 2.22,
-    "t1": 2.42
+    "w": "la",
+    "t0": 1.92,
+    "t1": 2.06
    },
    {
     "w": "spiaggia,",
-    "t0": 2.42,
-    "t1": 3.02
+    "t0": 2.06,
+    "t1": 2.64
    },
    {
     "w": "a",
-    "t0": 3.26,
-    "t1": 3.4
+    "t0": 2.64,
+    "t1": 3.04
    },
    {
     "w": "piedi,",
-    "t0": 3.4,
-    "t1": 4.02
+    "t0": 3.04,
+    "t1": 3.78
    },
    {
     "w": "e",
-    "t0": 4.02,
-    "t1": 4.16
+    "t0": 3.78,
+    "t1": 3.92
    },
    {
     "w": "raggiungi",
-    "t0": 4.16,
-    "t1": 4.64
+    "t0": 3.92,
+    "t1": 4.36
    },
    {
     "w": "un",
-    "t0": 4.64,
-    "t1": 4.76
+    "t0": 4.36,
+    "t1": 4.46
    },
    {
     "w": "punto",
-    "t0": 4.76,
-    "t1": 4.98
+    "t0": 4.46,
+    "t1": 4.64
    },
    {
     "w": "alto:",
-    "t0": 4.98,
-    "t1": 5.4
+    "t0": 4.64,
+    "t1": 5.06
    },
    {
     "w": "una",
-    "t0": 5.94,
-    "t1": 6.16
+    "t0": 5.7,
+    "t1": 5.84
    },
    {
     "w": "collina,",
-    "t0": 6.16,
-    "t1": 6.74
+    "t0": 5.84,
+    "t1": 6.44
    },
    {
     "w": "o",
-    "t0": 6.74,
-    "t1": 7.04
+    "t0": 6.44,
+    "t1": 6.82
    },
    {
     "w": "i",
-    "t0": 7.04,
-    "t1": 7.16
+    "t0": 6.82,
+    "t1": 6.92
    },
    {
     "w": "piani",
-    "t0": 7.16,
-    "t1": 7.4
+    "t0": 6.92,
+    "t1": 7.1
    },
    {
     "w": "alti",
-    "t0": 7.4,
-    "t1": 7.76
+    "t0": 7.1,
+    "t1": 7.46
    },
    {
     "w": "di",
-    "t0": 7.76,
-    "t1": 7.86
+    "t0": 7.46,
+    "t1": 7.56
    },
    {
     "w": "un",
-    "t0": 7.86,
-    "t1": 7.98
+    "t0": 7.56,
+    "t1": 7.66
    },
    {
     "w": "edificio",
-    "t0": 7.98,
-    "t1": 8.42
+    "t0": 7.66,
+    "t1": 8.06
    },
    {
     "w": "sòlido.",
-    "t0": 8.42,
-    "t1": 8.9
+    "t0": 8.06,
+    "t1": 8.52
    },
    {
     "w": "Avvisa",
-    "t0": 9.78,
-    "t1": 10.38
+    "t0": 9.46,
+    "t1": 10.2
    },
    {
     "w": "chi",
-    "t0": 10.38,
-    "t1": 10.56
+    "t0": 10.2,
+    "t1": 10.94
    },
    {
     "w": "hai",
-    "t0": 10.56,
-    "t1": 10.68
+    "t0": 10.94,
+    "t1": 11.06
    },
    {
     "w": "vicino!",
-    "t0": 10.68,
-    "t1": 11.2
+    "t0": 11.06,
+    "t1": 11.5
    }
   ]
  },
  {
   "n": 14,
-  "testo": "Non prèndere l'auto: può diventare una tràppola. E non sciéndere a guardare il mare.",
-  "schermo": "Non prendere l'auto: può diventare una trappola. E non scendere a guardare il mare.",
+  "testo": "Non prèndere l'auto, che può diventare una tràppola, e non sciéndere a guardare il mare.",
+  "schermo": "Non prendere l'auto, che può diventare una trappola, e non scendere a guardare il mare.",
   "file": "line_14.wav",
   "ripresa": "line_14_take_1.wav",
-  "durata": 6.14,
+  "durata": 4.56,
   "somiglianza": 1.0,
-  "sentito": "Non prendere l'auto può diventare una trappola e non scendere a guardare il mare.",
+  "sentito": "Non prendere l'auto che può diventare una trappola e non scendere a guardare il mare.",
   "parole": [
    {
     "w": "Non",
     "t0": 0.0,
-    "t1": 0.275
+    "t1": 0.193
    },
    {
     "w": "prèndere",
-    "t0": 0.275,
-    "t1": 0.893
+    "t0": 0.193,
+    "t1": 0.628
    },
    {
-    "w": "l'auto:",
-    "t0": 0.893,
-    "t1": 1.443
+    "w": "l'auto,",
+    "t0": 0.628,
+    "t1": 1.015
+   },
+   {
+    "w": "che",
+    "t0": 1.015,
+    "t1": 1.208
    },
    {
     "w": "può",
-    "t0": 1.443,
-    "t1": 1.718
+    "t0": 1.208,
+    "t1": 1.401
    },
    {
     "w": "diventare",
-    "t0": 1.718,
-    "t1": 2.405
+    "t0": 1.401,
+    "t1": 1.884
    },
    {
     "w": "una",
-    "t0": 2.405,
-    "t1": 2.68
+    "t0": 1.884,
+    "t1": 2.078
    },
    {
-    "w": "tràppola.",
-    "t0": 2.68,
-    "t1": 3.367
+    "w": "tràppola,",
+    "t0": 2.078,
+    "t1": 2.561
    },
    {
-    "w": "E",
-    "t0": 3.367,
-    "t1": 3.504
+    "w": "e",
+    "t0": 2.561,
+    "t1": 2.657
    },
    {
     "w": "non",
-    "t0": 3.504,
-    "t1": 3.779
+    "t0": 2.657,
+    "t1": 2.851
    },
    {
     "w": "sciéndere",
-    "t0": 3.779,
-    "t1": 4.466
+    "t0": 2.851,
+    "t1": 3.334
    },
    {
     "w": "a",
-    "t0": 4.466,
-    "t1": 4.603
+    "t0": 3.334,
+    "t1": 3.43
    },
    {
     "w": "guardare",
-    "t0": 4.603,
-    "t1": 5.222
+    "t0": 3.43,
+    "t1": 3.865
    },
    {
     "w": "il",
-    "t0": 5.222,
-    "t1": 5.428
+    "t0": 3.865,
+    "t1": 4.01
    },
    {
     "w": "mare.",
-    "t0": 5.428,
-    "t1": 5.84
+    "t0": 4.01,
+    "t1": 4.3
    }
   ]
  },
  {
   "n": 15,
-  "testo": "Se sei in barca e sai di un terremòto, vai al largo. Se sei in pòrto, lascia la barca e sali in alto, a piedi.",
-  "schermo": "Se sei in barca e sai di un terremoto, vai al largo. Se sei in porto, lascia la barca e sali in alto, a piedi.",
+  "testo": "Se sei in barca e sai di un terremòto vai al largo; se sei in pòrto, lascia la barca e sali in alto, a piedi.",
+  "schermo": "Se sei in barca e sai di un terremoto vai al largo; se sei in porto, lascia la barca e sali in alto, a piedi.",
   "file": "line_15.wav",
-  "ripresa": "line_15_take_1.wav",
-  "durata": 8.61,
-  "somiglianza": 0.99,
-  "sentito": "Se sei in barca e sei di un terremoto, vai a largo. Se sei in porto, lascia la barca e salì in alto, a piedi.",
+  "ripresa": "line_15_take_2.wav",
+  "durata": 6.84,
+  "somiglianza": 1.0,
+  "sentito": "se sei in barca e sai di un terremoto vai a largo, se sei in porto lascia la barca e sali in alto, a piedi.",
   "parole": [
    {
     "w": "Se",
     "t0": 0.0,
-    "t1": 0.14
+    "t1": 0.12
    },
    {
     "w": "sei",
-    "t0": 0.14,
-    "t1": 0.3
+    "t0": 0.12,
+    "t1": 0.32
    },
    {
     "w": "in",
-    "t0": 0.3,
-    "t1": 0.4
+    "t0": 0.32,
+    "t1": 0.48
    },
    {
     "w": "barca",
-    "t0": 0.4,
-    "t1": 0.64
+    "t0": 0.48,
+    "t1": 0.84
    },
    {
     "w": "e",
-    "t0": 0.64,
-    "t1": 0.78
-   },
-   {
-    "w": "sai",
-    "t0": 0.78,
-    "t1": 0.86
-   },
-   {
-    "w": "di",
-    "t0": 0.86,
+    "t0": 0.84,
     "t1": 0.98
    },
    {
-    "w": "un",
+    "w": "sai",
     "t0": 0.98,
-    "t1": 1.06
+    "t1": 1.1
    },
    {
-    "w": "terremòto,",
-    "t0": 1.06,
-    "t1": 1.58
+    "w": "di",
+    "t0": 1.1,
+    "t1": 1.24
+   },
+   {
+    "w": "un",
+    "t0": 1.24,
+    "t1": 1.34
+   },
+   {
+    "w": "terremòto",
+    "t0": 1.34,
+    "t1": 1.82
    },
    {
     "w": "vai",
-    "t0": 2.06,
-    "t1": 2.24
+    "t0": 1.82,
+    "t1": 2.0
    },
    {
     "w": "al",
-    "t0": 2.24,
-    "t1": 2.42
+    "t0": 2.0,
+    "t1": 2.14
    },
    {
-    "w": "largo.",
-    "t0": 2.42,
-    "t1": 2.62
+    "w": "largo;",
+    "t0": 2.14,
+    "t1": 2.5
    },
    {
-    "w": "Se",
-    "t0": 3.68,
-    "t1": 4.06
+    "w": "se",
+    "t0": 2.9,
+    "t1": 3.14
    },
    {
     "w": "sei",
-    "t0": 4.06,
-    "t1": 4.28
+    "t0": 3.14,
+    "t1": 3.36
    },
    {
     "w": "in",
-    "t0": 4.28,
-    "t1": 4.46
+    "t0": 3.36,
+    "t1": 3.54
    },
    {
     "w": "pòrto,",
-    "t0": 4.46,
-    "t1": 5.3
+    "t0": 3.54,
+    "t1": 4.16
    },
    {
     "w": "lascia",
-    "t0": 5.66,
-    "t1": 6.06
+    "t0": 4.16,
+    "t1": 4.64
    },
    {
     "w": "la",
-    "t0": 6.06,
-    "t1": 6.16
+    "t0": 4.64,
+    "t1": 4.7
    },
    {
     "w": "barca",
-    "t0": 6.16,
-    "t1": 6.54
+    "t0": 4.7,
+    "t1": 5.1
    },
    {
     "w": "e",
-    "t0": 6.54,
-    "t1": 6.68
+    "t0": 5.1,
+    "t1": 5.22
    },
    {
     "w": "sali",
-    "t0": 6.68,
-    "t1": 6.96
+    "t0": 5.22,
+    "t1": 5.5
    },
    {
     "w": "in",
-    "t0": 6.96,
-    "t1": 7.04
+    "t0": 5.5,
+    "t1": 5.6
    },
    {
     "w": "alto,",
-    "t0": 7.04,
-    "t1": 7.3
+    "t0": 5.6,
+    "t1": 5.88
    },
    {
     "w": "a",
-    "t0": 7.9,
-    "t1": 8.0
+    "t0": 6.14,
+    "t1": 6.26
    },
    {
     "w": "piedi.",
-    "t0": 8.0,
-    "t1": 8.46
+    "t0": 6.26,
+    "t1": 6.68
    }
   ]
  },
  {
   "n": 16,
-  "testo": "Rèsta lassù finché le autorità non danno il cessato allarme. Intanto il Cèntro Allèrta Tsunàmi dell'i, ènne, gi, vu valùta ógni fòrte terremòto in mare e avvisa la proteziône civile. E qüando arrivi in spiaggia, cérca sùbito la strada per salire.",
-  "schermo": "Resta lassù finché le autorità non danno il cessato allarme. Intanto il Centro Allerta Tsunami dell'INGV valuta ogni forte terremoto in mare e avvisa la protezione civile. E quando arrivi in spiaggia, cerca subito la strada per salire.",
+  "testo": "Rèsta lassù finché le autorità non danno il cessato allarme. Intanto il Cèntro Allèrta Tsunàmi dell'i, ènne, gi, vu contròlla ógni fòrte terremòto in mare e avvisa la proteziône civile. E qüando arrivi in spiaggia, cérca sùbito la strada per salire.",
+  "schermo": "Resta lassù finché le autorità non danno il cessato allarme. Intanto il Centro Allerta Tsunami dell'INGV controlla ogni forte terremoto in mare e avvisa la protezione civile. E quando arrivi in spiaggia, cerca subito la strada per salire.",
   "file": "line_16.wav",
-  "ripresa": "line_16_take_2.wav",
-  "durata": 18.09,
-  "somiglianza": 0.78,
-  "sentito": "Resta lassù finché le autorità non danno il cessato all'arme. Intanto il centro all'alerta tsunami dell'I, HEN, G, vu valuta ogni forte terremoto in mare e avvisa la protezione civile. E quando arrivi in spiaggia, cerca subito la strada per salire.",
+  "ripresa": "line_16_take_1.wav",
+  "durata": 19.08,
+  "somiglianza": 0.79,
+  "sentito": "Resta lassù finché le autorità non danno il cessato all'arme. Intanto il centro allerta tsunami dell'I, N, G, V controlla ogni forte terremoto in mare e avvisa la protezione civile. E quando arrivi in spiaggia, cerca subito la strada per salire.",
   "parole": [
    {
     "w": "Rèsta",
     "t0": 0.0,
-    "t1": 0.433
+    "t1": 0.452
    },
    {
     "w": "lassù",
-    "t0": 0.433,
-    "t1": 0.867
+    "t0": 0.452,
+    "t1": 0.904
    },
    {
     "w": "finché",
-    "t0": 0.867,
-    "t1": 1.372
+    "t0": 0.904,
+    "t1": 1.432
    },
    {
     "w": "le",
-    "t0": 1.372,
-    "t1": 1.589
+    "t0": 1.432,
+    "t1": 1.658
    },
    {
     "w": "autorità",
-    "t0": 1.589,
-    "t1": 2.239
+    "t0": 1.658,
+    "t1": 2.336
    },
    {
     "w": "non",
-    "t0": 2.239,
-    "t1": 2.528
+    "t0": 2.336,
+    "t1": 2.638
    },
    {
     "w": "danno",
-    "t0": 2.528,
-    "t1": 2.961
+    "t0": 2.638,
+    "t1": 3.09
    },
    {
     "w": "il",
-    "t0": 2.961,
-    "t1": 3.178
+    "t0": 3.09,
+    "t1": 3.316
    },
    {
     "w": "cessato",
-    "t0": 3.178,
-    "t1": 3.756
+    "t0": 3.316,
+    "t1": 3.919
    },
    {
     "w": "allarme.",
-    "t0": 3.756,
-    "t1": 4.406
+    "t0": 3.919,
+    "t1": 4.597
    },
    {
     "w": "Intanto",
-    "t0": 4.406,
-    "t1": 4.984
-   },
-   {
-    "w": "il",
-    "t0": 4.984,
+    "t0": 4.597,
     "t1": 5.2
    },
    {
-    "w": "Cèntro",
+    "w": "il",
     "t0": 5.2,
-    "t1": 5.706
+    "t1": 5.426
+   },
+   {
+    "w": "Cèntro",
+    "t0": 5.426,
+    "t1": 5.953
    },
    {
     "w": "Allèrta",
-    "t0": 5.706,
-    "t1": 6.284
+    "t0": 5.953,
+    "t1": 6.556
    },
    {
     "w": "Tsunàmi",
-    "t0": 6.284,
-    "t1": 6.862
+    "t0": 6.556,
+    "t1": 7.159
    },
    {
     "w": "dell'i,",
-    "t0": 6.862,
-    "t1": 7.439
+    "t0": 7.159,
+    "t1": 7.762
    },
    {
     "w": "ènne,",
-    "t0": 7.439,
-    "t1": 7.873
+    "t0": 7.762,
+    "t1": 8.214
    },
    {
     "w": "gi,",
-    "t0": 7.873,
-    "t1": 8.162
+    "t0": 8.214,
+    "t1": 8.516
    },
    {
     "w": "vu",
-    "t0": 8.162,
-    "t1": 8.378
+    "t0": 8.516,
+    "t1": 8.742
    },
    {
-    "w": "valùta",
-    "t0": 8.378,
-    "t1": 8.884
+    "w": "contròlla",
+    "t0": 8.742,
+    "t1": 9.495
    },
    {
     "w": "ógni",
-    "t0": 8.884,
-    "t1": 9.245
+    "t0": 9.495,
+    "t1": 9.872
    },
    {
     "w": "fòrte",
-    "t0": 9.245,
-    "t1": 9.678
+    "t0": 9.872,
+    "t1": 10.324
    },
    {
     "w": "terremòto",
-    "t0": 9.678,
-    "t1": 10.401
+    "t0": 10.324,
+    "t1": 11.078
    },
    {
     "w": "in",
-    "t0": 10.401,
-    "t1": 10.617
+    "t0": 11.078,
+    "t1": 11.304
    },
    {
     "w": "mare",
-    "t0": 10.617,
-    "t1": 10.978
+    "t0": 11.304,
+    "t1": 11.681
    },
    {
     "w": "e",
-    "t0": 10.978,
-    "t1": 11.123
+    "t0": 11.681,
+    "t1": 11.832
    },
    {
     "w": "avvisa",
-    "t0": 11.123,
-    "t1": 11.629
+    "t0": 11.832,
+    "t1": 12.359
    },
    {
     "w": "la",
-    "t0": 11.629,
-    "t1": 11.845
+    "t0": 12.359,
+    "t1": 12.585
    },
    {
     "w": "proteziône",
-    "t0": 11.845,
-    "t1": 12.64
+    "t0": 12.585,
+    "t1": 13.414
    },
    {
     "w": "civile.",
-    "t0": 12.64,
-    "t1": 13.217
+    "t0": 13.414,
+    "t1": 14.017
    },
    {
     "w": "E",
-    "t0": 13.217,
-    "t1": 13.362
+    "t0": 14.017,
+    "t1": 14.168
    },
    {
     "w": "qüando",
-    "t0": 13.362,
-    "t1": 13.868
+    "t0": 14.168,
+    "t1": 14.695
    },
    {
     "w": "arrivi",
-    "t0": 13.868,
-    "t1": 14.373
+    "t0": 14.695,
+    "t1": 15.223
    },
    {
     "w": "in",
-    "t0": 14.373,
-    "t1": 14.59
+    "t0": 15.223,
+    "t1": 15.449
    },
    {
     "w": "spiaggia,",
-    "t0": 14.59,
-    "t1": 15.312
+    "t0": 15.449,
+    "t1": 16.202
    },
    {
     "w": "cérca",
-    "t0": 15.312,
-    "t1": 15.745
+    "t0": 16.202,
+    "t1": 16.655
    },
    {
     "w": "sùbito",
-    "t0": 15.745,
-    "t1": 16.251
+    "t0": 16.655,
+    "t1": 17.182
    },
    {
     "w": "la",
-    "t0": 16.251,
-    "t1": 16.468
+    "t0": 17.182,
+    "t1": 17.408
    },
    {
     "w": "strada",
-    "t0": 16.468,
-    "t1": 16.973
+    "t0": 17.408,
+    "t1": 17.936
    },
    {
     "w": "per",
-    "t0": 16.973,
-    "t1": 17.262
+    "t0": 17.936,
+    "t1": 18.237
    },
    {
     "w": "salire.",
-    "t0": 17.262,
-    "t1": 17.84
+    "t0": 18.237,
+    "t1": 18.84
    }
   ]
  }
