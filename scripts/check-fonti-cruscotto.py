@@ -330,6 +330,17 @@ def chk_gdacs():
             break
         if tentativo < 2:
             time.sleep(15)
+    if not ok and det == "HTTP 400":
+        # Ripiego dello snapshot (genera-gdacs-eventi.py, dal 11/12/2026): se EVENTS4APP
+        # resta in 400 ma SEARCH risponde, lo snapshot si rigenera e la fonte e' sana.
+        da = (datetime.date.today() - datetime.timedelta(days=14)).isoformat()
+        a = (datetime.date.today() + datetime.timedelta(days=1)).isoformat()
+        ok, det, _, j = _get("https://www.gdacs.org/gdacsapi/api/events/geteventlist/SEARCH"
+                             "?eventlist=EQ;TC;FL;VO;DR;WF&alertlevel=Green;Orange;Red"
+                             f"&fromdate={da}&todate={a}", expect_json=True, timeout=90,
+                             ua="PCGenzanoBot/1.0 (+https://www.protezionecivilegenzano.it/)")
+        if ok:
+            det += " (ripiego SEARCH)"
     if ok and isinstance(j, dict) and isinstance(j.get("features"), list):
         return True, f"{det} · {len(j['features'])} eventi correnti"
     return False, det if not ok else "Risposta JSON inattesa (manca 'features')"
