@@ -1,0 +1,113 @@
+== 2027-01-21-colli-albani-video-3d.mp4
+DA RIASCOLTARE   0.45 parole 0.50 fonemi 0.56 | Notte, a Genzano.
+      sentito: notte
+      differenze: [(['a', 'genzano'], [])]
+      fonemi: Genzano: ʤENʦaNO→d
+DA RIASCOLTARE   1.90 parole 0.90 fonemi 0.88 | Un bicchiere vibra, il lampadario oscilla per un attimo.
+      sentito: A Genzano. Un bicchiere vibra, il lampadario oscilla per un attimo.
+      differenze: [([], ['a', 'genzano'])]
+      fonemi: Un: ∅→aʤENSaNO
+DA RIASCOLTARE   6.51 parole 0.00 fonemi 0.50 | Poi, in chat:
+      sentito: 
+      differenze: [(['poi', 'in', 'chat'], [])]
+      fonemi: Poi: O→a; ciat: ʧat→ʃ
+DA RIASCOLTARE   7.64 parole 1.00 fonemi 0.81 | «l’avete sentita?».
+      fonemi: l: E→INʃa
+OK   12.86 parole 1.00 fonemi 1.00 | Qui la terra trema perché viviamo sopra un vulcano:
+OK   16.32 parole 1.00 fonemi 1.00 | i Colli Albani.
+DA RIASCOLTARE  18.24 parole 1.00 fonemi 0.96 | I laghi di Albano e di Nemi sono antichi crateri, e Genzano sta sul bordo di quello di Nemi.
+      fonemi: Albano: ∅→h; e: ∅→d; Genzano: ʦ→S
+DA RIASCOLTARE  28.09 parole 0.83 fonemi 0.87 | L’ultima eruzione risale a circa 36.000 anni fa.
+      sentito: L 'ultima eruzione risale a circa 36 .000 anni fa, per l 'I .N.
+      differenze: [([], ['per', 'l', 'i', 'n'])]
+      fonemi: eruzione: ʦ→S; trentaseimila: I→∅; fa: ∅→pERlIENE
+DA RIASCOLTARE  33.36 parole 0.36 fonemi 0.82 | Per l’INGV il vulcano è quiescente:
+      sentito: V, il vulcano equiescente.
+      differenze: [(['per', 'l', 'ingv'], ['v']), (['e', 'quiescente'], ['equiescente'])]
+      fonemi: per: pERElEIE→∅; quiescente: E→∅
+DA RIASCOLTARE  36.44 parole 1.00 fonemi 0.87 | non è spento.
+      fonemi: non: ∅→NtE
+DA RIASCOLTARE  40.76 parole 0.89 fonemi 0.94 | Sotto di noi circolano ancora acque calde e gas, e in alcuni punti il suolo si solleva piano.
+      sentito: Sotto di noi circolano ancora acqui calde e gas e in alcuni punti il suolo si solleva piano, l 'Ing.
+      differenze: [(['acque'], ['acqui']), ([], ['l', 'ing'])]
+      fonemi: acque: E→I; piano: ∅→lIENEʤ
+DA RIASCOLTARE  48.55 parole 0.61 fonemi 0.88 | L’INGV lo misura con stazioni GPS e con i satelliti.
+      sentito: G. Bulo misura con stazioni G, P, S e con i satelliti.
+      differenze: [(['l', 'ingv', 'lo'], ['g', 'bulo']), (['gps'], ['g', 'p', 's'])]
+      fonemi: l: ElEIENE→∅; vu: v→b; stazioni: I→E
+DA RIASCOLTARE  57.37 parole 0.89 fonemi 0.96 | Per questo qui la terra trema soprattutto a sciami:
+      sentito: Per questo qui la terra trema soprattutto a Shami.
+      differenze: [(['sciami'], ['shami'])]
+      fonemi: questo: E→I; qui: U→∅
+OK   60.15 parole 1.00 fonemi 1.00 | tante scosse, di solito piccole, vicine nel tempo.
+DA RIASCOLTARE  67.88 parole 0.86 fonemi 0.95 | Il più studiato è quello del 1989:
+      sentito: Il più studiato è quello del 1980.
+      differenze: [(['millenovecentottantanove'], ['millenovecentottanta'])]
+      fonemi: millenovecentoottantanove: NOvE→∅
+DA RIASCOLTARE  70.50 parole 1.00 fonemi 0.89 | più di 3.000 scosse in circa un anno.
+      fonemi: più: ∅→NtaNOvE
+DA RIASCOLTARE  73.36 parole 1.00 fonemi 0.90 | Le più forti ebbero magnitudo 3,9.
+      fonemi: le: ∅→NO; più: U→O; ebbero: E→a; nove: ∅→ab
+DA RIASCOLTARE  80.85 parole 1.00 fonemi 0.97 | Ma la storia ricorda anche scosse più forti.
+      fonemi: più: U→O
+DA RIASCOLTARE  84.36 parole 0.96 fonemi 0.90 | Il 26 agosto 1806 un terremoto di magnitudo 5,6 colpì i Colli Albani.
+      sentito: il 26 agosto 1806 un terremoto di magnitudo 5 ,6 colpì i colli
+      differenze: [(['albani'], [])]
+      fonemi: agosto: O→U; magnitudo: ɲ→N; virgola: v→b; Albani: albaNI→E
+DA RIASCOLTARE  89.81 parole 0.95 fonemi 0.87 | A Genzano raggiunse l’ottavo grado della scala Mercalli:
+      sentito: albani. A Genzano raggiunse l 'ottavo grado della scala Mercalli.
+      differenze: [([], ['albani'])]
+      fonemi: A: ∅→lIalbaNI; Genzano: ʦ→S; raggiunse: ʤ→∅
+DA RIASCOLTARE  94.26 parole 1.00 fonemi 0.96 | gravi danni, con morti e feriti.
+      fonemi: gravi: ∅→NI
+DA RIASCOLTARE 100.88 parole 1.00 fonemi 0.99 | Dopo una scossa leggiamo due numeri diversi.
+      fonemi: diversi: S→∅
+OK  104.37 parole 1.00 fonemi 0.98 | La magnitudo misura l’energia liberata:
+DA RIASCOLTARE 107.47 parole 1.00 fonemi 0.90 | è una sola per ogni terremoto.
+      fonemi: è: ∅→ata; terremoto: ∅→bE
+OK  113.55 parole 1.00 fonemi 0.98 | L’intensità descrive gli effetti su persone e case, e cambia da un paese all’altro.
+DA RIASCOLTARE 119.27 parole 1.00 fonemi 0.94 | Dipende dalla distanza, dalla profondità e dal terreno:
+      fonemi: distanza: ʦa→S; terreno: NO→∅
+DA RIASCOLTARE 123.08 parole 1.00 fonemi 0.94 | sui terreni soffici e in cima ai rilievi lo scuotimento è maggiore.
+      fonemi: sui: ∅→RENO; scuotimento: U→∅
+DA RIASCOLTARE 131.46 parole 1.00 fonemi 0.97 | Nessuno può prevedere quando, dove e con quale forza arriverà un terremoto.
+      fonemi: può: U→∅; prevedere: E→∅
+OK  137.40 parole 1.00 fonemi 1.00 | Chi annuncia una scossa per un giorno preciso non ha basi scientifiche.
+DA RIASCOLTARE 144.64 parole 1.00 fonemi 0.98 | Si può però stimare la pericolosità.
+      fonemi: pericolosità: O→∅
+DA RIASCOLTARE 147.22 parole 0.71 fonemi 0.90 | Genzano è in zona sismica 2, sottozona 2B:
+      sentito: Genzano è in zona sismica 2, sotto zona 2.
+      differenze: [(['sottozona', 'dueb'], ['sotto', 'zona', 'due'])]
+      fonemi: Genzano: ʦ→S; zona: ʣ→S; due: Eb→∅
+DA RIASCOLTARE 150.23 parole 0.91 fonemi 0.86 | qui forti terremoti sono possibili.
+      sentito: 2B. Qui forti terremoti sono possibili.
+      differenze: [([], ['dueb'])]
+      fonemi: qui: ∅→dUEbE; possibili: I→pab
+DA RIASCOLTARE 156.09 parole 0.47 fonemi 0.86 | Dopo una scossa, i dati giusti li dà l’INGV, su terremoti.ingv.it.
+      sentito: Dopo una scossa, i dati giusti lì dal lì, n, g, v, su terrenoti .privo, n, g, v, v,
+      differenze: [(['da', 'l', 'ingv'], ['dal', 'li', 'n', 'g', 'v']), (['terremoti', 'ingv', 'punto', 'it'], ['terrenoti', 'privo', 'n', 'g', 'v', 'v'])]
+      fonemi: punto: ∅→pR; i: ∅→vO; vu: vUpUNtOItI→∅
+DA RIASCOLTARE 163.38 parole 0.71 fonemi 0.77 | Non le voci sui social.
+      sentito: www .v .it non le voci sui social
+      differenze: [([], ['www', 'v', 'punto', 'it'])]
+      fonemi: non: ∅→vOpUNtOItI
+DA RIASCOLTARE 169.53 parole 0.57 fonemi 1.00 | Prepararsi conviene prima.
+      sentito: Preparare si conviene prima.
+      differenze: [(['prepararsi'], ['preparare', 'si'])]
+DA RIASCOLTARE 171.21 parole 0.95 fonemi 0.99 | Fissa al muro mobili alti e scaffali, metti gli oggetti pesanti in basso, e impara dove si chiudono gas, acqua e luce.
+      sentito: Fissa al muro mobili alti e scaffali, metti gli oggetti pesanti in basso e impara dove si chiudono gassa, acqua e luce.
+      differenze: [(['gas'], ['gassa'])]
+      fonemi: gli: ʎ→l
+DA RIASCOLTARE 182.10 parole 1.00 fonemi 0.98 | Durante la scossa non correre fuori:
+      fonemi: scossa: ∅→t
+OK  184.80 parole 1.00 fonemi 1.00 | riparati vicino a un muro portante o sotto un tavolo robusto, e aspetta che finisca.
+DA RIASCOLTARE 194.41 parole 1.00 fonemi 0.95 | Dopo, chiudi gas, acqua e luce, metti le scarpe ed esci senza ascensore, attento alle scale.
+      fonemi: e: E→I; metti: E→I; senza: ʦ→S
+DA RIASCOLTARE 199.81 parole 1.00 fonemi 0.93 | Raggiungi l’area di attesa più vicina.
+      fonemi: raggiungi: ∅→lE
+DA RIASCOLTARE 206.47 parole 0.94 fonemi 0.97 | Usa il telefono il meno possibile e chiama il 112 solo per un’emergenza:
+      sentito: Usa il telefono il meno possibile e chiama il 1 1 2 solo per un 'emergenza
+      differenze: [(['l'], ['il'])]
+      fonemi: un: ∅→a
+DA RIASCOLTARE 212.77 parole 1.00 fonemi 0.85 | le linee servono ai soccorsi.
+      fonemi: le: ∅→Nʦa; soccorsi: O→U; soccorsi: ∅→b
