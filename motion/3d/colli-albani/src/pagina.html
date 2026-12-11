@@ -362,7 +362,7 @@ SOTT.forEach(f => {
   const ms = (x, y, z) => [XM + x, y, z];
   // 0: la stanza di notte, il tavolo col bicchiere
   const tVib = dopo(0, 'bicchiere', S(0) + 1.4, .2), tOsc = dopo(0, 'lampadario', tVib + 1, .2), tChat = dopo(0, 'chat', tOsc + 1.2, .2);
-  const v0 = [cs(TX - .05, .85, TZ + .05), 335, 32, 4.4], v0b = [cs(TX - .05, .8, TZ + .1), 338, 40, 3.0];
+  const v0 = [cs(TX - .05, .82, TZ + .1), 335, 32, 3.6], v0b = [cs(TX - .05, .8, TZ + .12), 338, 40, 2.6];
   chiave(0, ...v0);
   chiave(tChat - .6, ...v0b);
   tieni(0, ...v0b);
@@ -370,8 +370,8 @@ SOTT.forEach(f => {
   const vLarga = [R(41.715, 12.68, 0), 0, 50, 58], vLaghi = [R(41.728, 12.684, 0), 10, 46, 30];
   taglia(S(1), v0b, vLarga);
   const tColli = dopo(1, 'Colli', S(1) + 2.4, .2), tLaghi = dopo(1, 'laghi', tColli + 2.2, .4), tGenz = dopo(1, 'Genzano', tLaghi + 2.6, .4);
-  chiave(tColli - .2, ...vLarga);
-  chiave(tLaghi - .2, ...vLaghi);
+  chiave(tLaghi - 1.4, ...vLarga);
+  chiave(tLaghi + .3, ...vLaghi);
   const vGenz = [R(41.712, 12.695, 0), 18, 44, 16];
   chiave(tGenz - 1.6, ...vLaghi);
   chiave(tGenz - .2, ...vGenz);
@@ -412,7 +412,7 @@ SOTT.forEach(f => {
   tieni(6, ...v6);
   // 7: lo schema in spaccato: ipocentro, epicentro, energia
   const tMag = dopo(7, 'magnitudo', S(7) + 2.0, .3), tSola = dopo(7, 'sola', tMag + 2.0, .5);
-  const v7 = [ms(4, -3, 0), 0, 14, 52], v8 = [ms(20, 0, -11), 346, 40, 92];
+  const v7 = [ms(4, -3, 0), 0, 14, 52], v8 = [ms(22, 0, -11), 346, 40, 96];
   taglia(S(7), v6, v7);
   chiave(S(7) + 1.0, ...v7);
   tieni(7, ...v7);
@@ -455,7 +455,7 @@ SOTT.forEach(f => {
   // 14: dopo: valvole e scarpe, poi il pianerottolo con le scale, poi fuori verso l'area di attesa
   const tChiudi = dopo(14, 'chiudi', S(14) + 1.0, .3), tScarpe = dopo(14, 'scarpe', tChiudi + 2.4, .4);
   const tEsci = dopo(14, 'esci', tScarpe + 1.2, .3), tScale = dopo(14, 'scale', tEsci + 1.4, .4), tAtt = dopo(14, 'Raggiungi', tScale + 1.0, .3);
-  const v14 = [cs(2.1, .6, .6), 25, 40, 6.2], vPian = [cs(XP - .2, 1.0, .5), 345, 30, 6.4], vFuori = [cs(4.2, YT + 1.4, 5.0), 20, 30, 11];
+  const v14 = [cs(2.1, .6, .6), 25, 40, 6.2], vPian = [cs(XP, .8, .4), 340, 34, 8.2], vFuori = [cs(4.2, YT + 1.4, 5.0), 20, 30, 11];
   chiave(S(14) + .2, ...v13);
   chiave(S(14) + 1.0, ...v14);
   chiave(tEsci - .1, ...v14);
@@ -478,7 +478,7 @@ SOTT.forEach(f => {
   const inG = (g, x, y, z) => () => g.localToWorld(V(x, y, z));
   const ROSSO = '#ef4444', VERDE = '#22c55e', AMBRA = '#facc15', AZZURRO = '#38bdf8', ARANCIO = '#f97316';
   // 1
-  scheda('colli', 'Colli Albani', 'UN VULCANO SOTTO I CASTELLI ROMANI', null, null, tColli, tLaghi - .45, ARANCIO);
+  scheda('colli', 'Colli Albani', 'UN VULCANO SOTTO I CASTELLI ROMANI', null, null, S(1) + 1.0, tLaghi - 1.55, ARANCIO);
   scheda('genzano', 'Genzano', 'SUL BORDO DEL CRATERE DI NEMI', sulR(LUO.genzano[0], LUO.genzano[1], 30), vs(-160, 260), tGenz, E(1) - .3, ARANCIO);
   // 2
   scheda('eruzione', 'Ultima eruzione', 'CIRCA 36.000 ANNI FA', null, null, t36, tQuie - 1.35, ARANCIO);
@@ -500,7 +500,7 @@ SOTT.forEach(f => {
   scheda('sola', 'Una sola', 'PER OGNI TERREMOTO', null, null, tSola, E(7) - .3, AMBRA, 'alto');
   // 8
   scheda('int', 'Intensità', 'GLI EFFETTI, PAESE PER PAESE', inG(gM, 7, 3.6, -6), vs(-120, -300), tInt + .4, tTer - .2, ARANCIO);
-  scheda('soffice', 'Terreno soffice e cime', 'LO SCUOTIMENTO È MAGGIORE', inG(gM, 31, 1.8, -11), vs(-140, 300), tSof, E(8) - .3, ARANCIO);
+  scheda('soffice', 'Terreno soffice e cime', 'LO SCUOTIMENTO È MAGGIORE', inG(gM, 31, 1.8, -11), vs(-200, -260), tSof, E(8) - .3, ARANCIO);
   // 9
   scheda('prev', 'Nessuno può prevederlo', 'QUANDO, DOVE, CON QUALE FORZA', null, null, tPrev, tAnn - 1.25, ROSSO);
   scheda('annuncio', 'Scossa annunciata per un giorno?', 'NESSUNA BASE SCIENTIFICA', null, null, tAnn + .1, E(9) - .3, ROSSO, 'basso');
@@ -520,7 +520,7 @@ SOTT.forEach(f => {
   scheda('aspetta', 'Aspetta che finisca', '', null, null, tAsp, E(13) - .3, VERDE, 'basso');
   // 14
   scheda('chiudi', 'Chiudi gas, acqua e luce', 'POI METTI LE SCARPE', () => gas.localToWorld(V(-.13, .42, 0)), vs(-160, -260), tChiudi + .3, tEsci - .2, AMBRA);
-  scheda('noasc', 'Niente ascensore', 'ATTENTO ALLE SCALE', () => xAsc.getWorldPosition(V(0, 0, 0)), vs(-120, -260), tEsci + .9, tAtt - .2, ROSSO);
+  scheda('noasc', 'Niente ascensore', 'ATTENTO ALLE SCALE', () => xAsc.getWorldPosition(V(0, 0, 0)), vs(250, 280), tEsci + .9, tAtt - .2, ROSSO);
   scheda('attesa', 'Area di attesa', 'LA PIÙ VICINA', () => cartello.localToWorld(V(0, 2.2, 0)), vs(-160, -240), tAtt + .9, E(14) - .3, VERDE);
   // 15
   scheda('tel', 'Telefono', 'IL MENO POSSIBILE', null, null, tTel, t112 - .2, AZZURRO, 'alto');
@@ -544,8 +544,7 @@ SOTT.forEach(f => {
   const luogo = (nome, p, kk, da, a) => et2d(nome, sulR(p[0], p[1], 120), (t, k) => kk.includes(k) ? fin(t, da(k), a(k), .4, .3) : 0);
   luogo('Albano', LUO.albano, [2, 9], k => k === 2 ? S(2) + 1.3 : S(9) + .5, k => E(k) - .3);
   luogo('Genzano', LUO.genzano, [2, 4, 9, 11], k => S(k) + (k === 4 ? 1.3 : k === 2 ? 1.3 : .6), k => E(k) - .3);
-  luogo('Velletri', LUO.velletri, [6], k => S(6) + 1.8, k => t1806 - .3);
-  luogo('Marino', LUO.marino, [2, 9], k => S(k) + 1.3, k => E(k) - .3);
+  luogo('Marino', LUO.marino, [9], k => S(k) + 1.3, k => E(k) - .3);
   luogo('Rocca di Papa', LUO.rocca, [2], k => S(2) + 1.3, k => E(2) - .3);
   et2d('Comune di Genzano di Roma', sulR(41.66, 12.70, 100), (t, k) => k === 10 ? fin(t, S(10) + 1.7, tZona - .3, .4, .3) : 0);
   // schema: ipocentro ed epicentro, e le condizioni delle case
@@ -740,7 +739,7 @@ SOTT.forEach(f => {
   function anima(t, k) {
     nascondiTutto();
     const RIL = [1, 2, 3, 4, 5, 6, 9, 10, 11].includes(k), CASA = [0, 12, 13, 14, 15].includes(k), NOTTE = k === 0;
-    if (NOTTE) { dipingiCielo('#060b18', '#0b1428', '#101b33'); luci(0x9fb4e0, .62, 0x141a30, 0xc8d4ff, .55, [-2, 6, -6], .35); matMuro.emissiveIntensity = .2; }
+    if (NOTTE) { dipingiCielo('#060b18', '#0b1428', '#101b33'); luci(0xa9bde6, .75, 0x18203a, 0xc8d4ff, .7, [-2, 6, -6], .4); matMuro.emissiveIntensity = .25; }
     else if (CASA) {
       if (k === 15 || (k === 14 && t > tAtt)) dipingiCielo('#5b9bd5', '#a9cbe8', '#e4eef6'); else dipingiCielo('#1d2d4f', '#14213b', '#0a1220');
       luci(0xeef3ff, .85, 0x2a3346, 0xfff4e6, 1.0, [4, 8, 6], .6); matMuro.emissiveIntensity = .55;
