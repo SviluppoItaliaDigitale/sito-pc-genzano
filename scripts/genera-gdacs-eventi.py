@@ -25,24 +25,49 @@ from __future__ import annotations
 
 import json
 import sys
+import time
 import urllib.error
 import urllib.request
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 API = "https://www.gdacs.org/gdacsapi/api/events/geteventlist/EVENTS4APP"
 OUT = Path(__file__).resolve().parent.parent / "static" / "open-data" / "gdacs-eventi.json"
 UA = "PCGenzanoBot/1.0 (+https://www.protezionecivilegenzano.it/)"
+# Dal 09/12/2026 EVENTS4APP risponde 400 ai runner di GitHub (200 da altre reti):
+# stesso elenco di eventi dall'endpoint SEARCH, tenuto come ripiego.
+API_RIPIEGO = (
+    "https://www.gdacs.org/gdacsapi/api/events/geteventlist/SEARCH"
+    "?eventlist=EQ;TC;FL;VO;DR;WF&alertlevel=Green;Orange;Red"
+)
 CAMPI = (
     "eventid", "episodeid", "eventtype", "eventname", "name", "description",
     "alertlevel", "country", "fromdate", "todate", "datemodified", "iso3",
 )
 
 
+def _leggi(url: str) -> dict:
+    ultimo: Exception | None = None
+    for tentativo in range(3):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/json"})
+            with urllib.request.urlopen(req, timeout=60) as r:
+                return json.load(r)
+        except (urllib.error.URLError, TimeoutError, OSError, json.JSONDecodeError) as e:
+            ultimo = e
+            if tentativo < 2:
+                time.sleep(10)
+    raise ultimo  # type: ignore[misc]
+
+
 def scarica() -> list[dict]:
-    req = urllib.request.Request(API, headers={"User-Agent": UA})
-    with urllib.request.urlopen(req, timeout=45) as r:
-        dati = json.load(r)
+    try:
+        dati = _leggi(API)
+    except (urllib.error.URLError, TimeoutError, OSError, json.JSONDecodeError) as e:
+        print(f"[warn] GDACS {API.rsplit('/', 1)[-1]} non risponde ({e}): provo il ripiego SEARCH.")
+        da = (datetime.now(timezone.utc) - timedelta(days=14)).strftime("%Y-%m-%d")
+        a = (datetime.now(timezone.utc) + timedelta(days=1)).strftime("%Y-%m-%d")
+        dati = _leggi(f"{API_RIPIEGO}&fromdate={da}&todate={a}")
     feats = dati.get("features")
     if not isinstance(feats, list):
         raise ValueError("risposta senza campo 'features'")
