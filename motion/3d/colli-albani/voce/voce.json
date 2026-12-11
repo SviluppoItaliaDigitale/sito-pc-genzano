@@ -1,98 +1,98 @@
 [
  {
   "n": 1,
-  "testo": "Nòtte, a Genzano. Un bicchière vibra, il lampadario oscilla per un àttimo. Poi, in ciàt: l'avéte sentita?",
+  "testo": "Nòtte, a Genzano. Un bicchière vibra, il lampadario oscilla per un àttimo. Poi, in tciàtt: l'avéte sentita?",
   "schermo": "Notte, a Genzano. Un bicchiere vibra, il lampadario oscilla per un attimo. Poi, in chat: «l'avete sentita?».",
   "file": "line_1.wav",
-  "ripresa": "line_1_take_3.wav",
-  "durata": 9.16,
+  "ripresa": "line_1_take_1.wav",
+  "durata": 9.86,
   "somiglianza": 0.98,
-  "sentito": "Notte, a genzano. Un bicchiere vibra, il lampadario o scilla per un attimo. Poi, in scia, l'avete sentita?",
+  "sentito": "Notte, agenza no. Un bicchiere vibra, il lampadario o scilla per un attimo. Poi in chat, l'avete sentita.",
   "parole": [
    {
     "w": "Nòtte,",
     "t0": 0.0,
-    "t1": 0.589
+    "t1": 0.622
    },
    {
     "w": "a",
-    "t0": 0.589,
-    "t1": 0.757
+    "t0": 0.622,
+    "t1": 0.8
    },
    {
     "w": "Genzano.",
-    "t0": 0.757,
-    "t1": 1.515
+    "t0": 0.8,
+    "t1": 1.6
    },
    {
     "w": "Un",
-    "t0": 1.515,
-    "t1": 1.767
+    "t0": 1.6,
+    "t1": 1.867
    },
    {
     "w": "bicchière",
-    "t0": 1.767,
-    "t1": 2.609
+    "t0": 1.867,
+    "t1": 2.756
    },
    {
     "w": "vibra,",
-    "t0": 2.609,
-    "t1": 3.198
+    "t0": 2.756,
+    "t1": 3.378
    },
    {
     "w": "il",
-    "t0": 3.198,
-    "t1": 3.45
+    "t0": 3.378,
+    "t1": 3.644
    },
    {
     "w": "lampadario",
-    "t0": 3.45,
-    "t1": 4.376
+    "t0": 3.644,
+    "t1": 4.622
    },
    {
     "w": "oscilla",
-    "t0": 4.376,
-    "t1": 5.049
+    "t0": 4.622,
+    "t1": 5.333
    },
    {
     "w": "per",
-    "t0": 5.049,
-    "t1": 5.386
+    "t0": 5.333,
+    "t1": 5.689
    },
    {
     "w": "un",
-    "t0": 5.386,
-    "t1": 5.638
+    "t0": 5.689,
+    "t1": 5.956
    },
    {
     "w": "àttimo.",
-    "t0": 5.638,
-    "t1": 6.311
+    "t0": 5.956,
+    "t1": 6.667
    },
    {
     "w": "Poi,",
-    "t0": 6.311,
-    "t1": 6.732
+    "t0": 6.667,
+    "t1": 7.111
    },
    {
     "w": "in",
-    "t0": 6.732,
-    "t1": 6.985
+    "t0": 7.111,
+    "t1": 7.378
    },
    {
-    "w": "ciàt:",
-    "t0": 6.985,
-    "t1": 7.489
+    "w": "tciàtt:",
+    "t0": 7.378,
+    "t1": 8.089
    },
    {
     "w": "l'avéte",
-    "t0": 7.489,
-    "t1": 8.163
+    "t0": 8.089,
+    "t1": 8.8
    },
    {
     "w": "sentita?",
-    "t0": 8.163,
-    "t1": 8.92
+    "t0": 8.8,
+    "t1": 9.6
    }
   ]
  },
