@@ -847,7 +847,7 @@ SOTT.forEach(f => {
   tieni(13, ...v13);
   // 14: dopo: valvole e scarpe, poi il pianerottolo con le scale, poi fuori verso l'area di attesa
   const tChiudi = dopo(14, 'chiudi', S(14) + 1.0, .3), tScarpe = dopo(14, 'scarpe', tChiudi + 2.4, .4);
-  const tEsci = dopo(14, 'esci', tScarpe + .5, .5), tScale = dopo(14, 'scale', tEsci + 1.4, .4), tAtt = dopo(14, 'Raggiungi', tScale + .4, .3);
+  const tEsci = dopo(14, 'esci', tScarpe + .5, .5), tScale = dopo(14, 'scale', tEsci + 1.4, .4), tAtt = Math.max(dopo(14, 'Raggiungi', tScale + .4, .3), tEsci + 3.2);   // «Niente ascensore» resta leggibile almeno 2 s
   const v14 = [cs(2.1, .6, .6), 25, 40, 6.2], vPian = [cs(XP + .1, .75, .7), 335, 33, 9.4], vFuori = [cs(4.2, YT + 1.4, 5.0), 20, 30, 11];
   chiave(S(14) + .2, ...v13);
   chiave(S(14) + 1.0, ...v14);
