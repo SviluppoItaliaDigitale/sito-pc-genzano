@@ -30,7 +30,7 @@ import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 
 FEED = "https://feeds.meteoalarm.org/feeds/meteoalarm-legacy-atom-italy"
-UA = "PCGenzanoBot/1.0 (+https://www.protezionecivilegenzano.it/)"
+UA = "PCGenzano-cruscotto/1.0 (+https://www.protezionecivilegenzano.it)"
 USCITA = pathlib.Path(__file__).resolve().parent.parent / "static" / "open-data" / "meteoalarm-italia.json"
 NS = {"a": "http://www.w3.org/2005/Atom", "cap": "urn:oasis:names:tc:emergency:cap:1.2"}
 
