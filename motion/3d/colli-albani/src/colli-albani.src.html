@@ -1114,7 +1114,9 @@ SOTT.forEach(f => {
         pa = cammina(adulto.root.position, aBordo, gasP, t, S(14) + .9, 1.0);
         adulto.root.rotation.y = Math.PI / 2;
       }
-      adulto.posa(c, cop, liscia(prog(t, tMano - .3, .4)) * (1 - liscia(prog(t, tMano + 1.5, .4))), pa);
+      const presa = liscia(prog(t, tMano - .5, .4)) * (1 - liscia(prog(t, tMano + 1.5, .4)));
+      if (t >= S(14) + .9) c = Math.max(c, .42 * presa);   // si piega per arrivare alla leva del gas, in basso
+      adulto.posa(c, cop, presa, pa);
     }
     // pianerottolo (scena 14): croce sull'ascensore, la persona scende le scale tenendosi al corrimano
     pianerottolo.visible = xAsc.visible = xScale.visible = ospite.root.visible = k === 14 && t > tEsci;
