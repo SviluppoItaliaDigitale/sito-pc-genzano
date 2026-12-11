@@ -4,95 +4,95 @@
   "testo": "Nòtte, a Genzano. Un bicchière vibra, il lampadario oscilla per un àttimo. Poi, in ciàt: l'avéte sentita?",
   "schermo": "Notte, a Genzano. Un bicchiere vibra, il lampadario oscilla per un attimo. Poi, in chat: «l'avete sentita?».",
   "file": "line_1.wav",
-  "ripresa": "line_1_take_2.wav",
-  "durata": 8.81,
-  "somiglianza": 0.99,
-  "sentito": "Notte a Genzano un bicchiere vibra il lampadario oscilla per un attimo poi in cia la avete sentita",
+  "ripresa": "line_1_take_3.wav",
+  "durata": 9.16,
+  "somiglianza": 0.98,
+  "sentito": "Notte, a genzano. Un bicchiere vibra, il lampadario o scilla per un attimo. Poi, in scia, l'avete sentita?",
   "parole": [
    {
     "w": "Nòtte,",
     "t0": 0.0,
-    "t1": 0.565
+    "t1": 0.589
    },
    {
     "w": "a",
-    "t0": 0.565,
-    "t1": 0.727
+    "t0": 0.589,
+    "t1": 0.757
    },
    {
     "w": "Genzano.",
-    "t0": 0.727,
-    "t1": 1.454
+    "t0": 0.757,
+    "t1": 1.515
    },
    {
     "w": "Un",
-    "t0": 1.454,
-    "t1": 1.696
+    "t0": 1.515,
+    "t1": 1.767
    },
    {
     "w": "bicchière",
-    "t0": 1.696,
-    "t1": 2.503
+    "t0": 1.767,
+    "t1": 2.609
    },
    {
     "w": "vibra,",
-    "t0": 2.503,
-    "t1": 3.069
+    "t0": 2.609,
+    "t1": 3.198
    },
    {
     "w": "il",
-    "t0": 3.069,
-    "t1": 3.311
+    "t0": 3.198,
+    "t1": 3.45
    },
    {
     "w": "lampadario",
-    "t0": 3.311,
-    "t1": 4.199
+    "t0": 3.45,
+    "t1": 4.376
    },
    {
     "w": "oscilla",
-    "t0": 4.199,
-    "t1": 4.845
+    "t0": 4.376,
+    "t1": 5.049
    },
    {
     "w": "per",
-    "t0": 4.845,
-    "t1": 5.168
+    "t0": 5.049,
+    "t1": 5.386
    },
    {
     "w": "un",
-    "t0": 5.168,
-    "t1": 5.411
+    "t0": 5.386,
+    "t1": 5.638
    },
    {
     "w": "àttimo.",
-    "t0": 5.411,
-    "t1": 6.057
+    "t0": 5.638,
+    "t1": 6.311
    },
    {
     "w": "Poi,",
-    "t0": 6.057,
-    "t1": 6.46
+    "t0": 6.311,
+    "t1": 6.732
    },
    {
     "w": "in",
-    "t0": 6.46,
-    "t1": 6.703
+    "t0": 6.732,
+    "t1": 6.985
    },
    {
     "w": "ciàt:",
-    "t0": 6.703,
-    "t1": 7.187
+    "t0": 6.985,
+    "t1": 7.489
    },
    {
     "w": "l'avéte",
-    "t0": 7.187,
-    "t1": 7.833
+    "t0": 7.489,
+    "t1": 8.163
    },
    {
     "w": "sentita?",
-    "t0": 7.833,
-    "t1": 8.56
+    "t0": 8.163,
+    "t1": 8.92
    }
   ]
  },
@@ -101,165 +101,165 @@
   "testo": "Qui la tèrra trema perché viviamo sopra un vulcàno: i Còlli Albani. I laghi di Albano e di Nèmi sono antichi cratèri, e Genzano sta sul bôrdo di qüéllo di Nèmi!",
   "schermo": "Qui la terra trema perché viviamo sopra un vulcano: i Colli Albani. I laghi di Albano e di Nemi sono antichi crateri, e Genzano sta sul bordo di quello di Nemi.",
   "file": "line_2.wav",
-  "ripresa": "line_2_take_1.wav",
-  "durata": 11.43,
+  "ripresa": "line_2_take_2.wav",
+  "durata": 10.91,
   "somiglianza": 0.99,
-  "sentito": "Qui la terra trema perché viviamo sopra un vulcano, i colli albani. I laghi di albano e di nemi sono antichi crateri, e Gensano sta sul bordo di quello di nemi.",
+  "sentito": "Qui la terra trema perché viviamo sopra un vulcano, i colli albani. I laghi di albano e di nemmi sono antichi crateri e Genzano sta sul bordo di quello di nemmi.",
   "parole": [
    {
     "w": "Qui",
     "t0": 0.0,
-    "t1": 0.18
+    "t1": 0.16
    },
    {
     "w": "la",
-    "t0": 0.18,
-    "t1": 0.36
+    "t0": 0.16,
+    "t1": 0.32
    },
    {
     "w": "tèrra",
-    "t0": 0.36,
-    "t1": 0.58
+    "t0": 0.32,
+    "t1": 0.52
    },
    {
     "w": "trema",
-    "t0": 0.58,
-    "t1": 1.0
+    "t0": 0.52,
+    "t1": 0.96
    },
    {
     "w": "perché",
-    "t0": 1.0,
-    "t1": 1.28
+    "t0": 0.96,
+    "t1": 1.18
    },
    {
     "w": "viviamo",
-    "t0": 1.28,
-    "t1": 1.7
+    "t0": 1.18,
+    "t1": 1.56
    },
    {
     "w": "sopra",
-    "t0": 1.7,
-    "t1": 2.02
+    "t0": 1.56,
+    "t1": 1.86
    },
    {
     "w": "un",
-    "t0": 2.02,
-    "t1": 2.14
+    "t0": 1.86,
+    "t1": 1.98
    },
    {
     "w": "vulcàno:",
-    "t0": 2.14,
-    "t1": 2.68
+    "t0": 1.98,
+    "t1": 2.5
    },
    {
     "w": "i",
-    "t0": 3.46,
-    "t1": 3.58
+    "t0": 3.02,
+    "t1": 3.14
    },
    {
     "w": "Còlli",
-    "t0": 3.58,
-    "t1": 3.82
+    "t0": 3.14,
+    "t1": 3.44
    },
    {
     "w": "Albani.",
-    "t0": 3.82,
-    "t1": 4.28
+    "t0": 3.44,
+    "t1": 3.9
    },
    {
     "w": "I",
-    "t0": 5.38,
-    "t1": 5.46
+    "t0": 4.94,
+    "t1": 5.06
    },
    {
     "w": "laghi",
-    "t0": 5.46,
-    "t1": 5.74
+    "t0": 5.06,
+    "t1": 5.32
    },
    {
     "w": "di",
-    "t0": 5.74,
-    "t1": 5.84
+    "t0": 5.32,
+    "t1": 5.42
    },
    {
     "w": "Albano",
-    "t0": 5.84,
-    "t1": 6.22
+    "t0": 5.42,
+    "t1": 5.8
    },
    {
     "w": "e",
-    "t0": 6.22,
-    "t1": 6.36
+    "t0": 5.8,
+    "t1": 5.88
    },
    {
     "w": "di",
-    "t0": 6.36,
-    "t1": 6.48
+    "t0": 5.88,
+    "t1": 6.0
    },
    {
     "w": "Nèmi",
-    "t0": 6.48,
-    "t1": 6.78
+    "t0": 6.0,
+    "t1": 6.34
    },
    {
     "w": "sono",
-    "t0": 6.78,
-    "t1": 7.02
+    "t0": 6.34,
+    "t1": 6.54
    },
    {
     "w": "antichi",
-    "t0": 7.02,
-    "t1": 7.38
+    "t0": 6.54,
+    "t1": 6.92
    },
    {
     "w": "cratèri,",
-    "t0": 7.38,
-    "t1": 8.12
+    "t0": 6.92,
+    "t1": 7.66
    },
    {
     "w": "e",
-    "t0": 8.82,
-    "t1": 8.9
+    "t0": 7.66,
+    "t1": 8.0
    },
    {
     "w": "Genzano",
-    "t0": 8.9,
-    "t1": 9.4
+    "t0": 8.0,
+    "t1": 8.48
    },
    {
     "w": "sta",
-    "t0": 9.4,
-    "t1": 9.58
+    "t0": 8.48,
+    "t1": 8.66
    },
    {
     "w": "sul",
-    "t0": 9.58,
-    "t1": 9.82
+    "t0": 8.66,
+    "t1": 8.88
    },
    {
     "w": "bôrdo",
-    "t0": 9.82,
-    "t1": 10.16
+    "t0": 8.88,
+    "t1": 9.24
    },
    {
     "w": "di",
-    "t0": 10.16,
-    "t1": 10.34
+    "t0": 9.24,
+    "t1": 9.42
    },
    {
     "w": "qüéllo",
-    "t0": 10.34,
-    "t1": 10.64
+    "t0": 9.42,
+    "t1": 9.7
    },
    {
     "w": "di",
-    "t0": 10.64,
-    "t1": 10.86
+    "t0": 9.7,
+    "t1": 9.9
    },
    {
     "w": "Nèmi!",
-    "t0": 10.86,
-    "t1": 11.2
+    "t0": 9.9,
+    "t1": 10.4
    }
   ]
  },
@@ -781,195 +781,195 @@
   "testo": "Ma la stòria ricòrda anche scòsse più fòrti. Il ventisèi agosto milleottocentosèi un terremòto di magnitudo cinque vìrgola sèi colpì i Còlli Albani. A Genzano raggiunse l'ottavo grado della scala Mercalli: gravi danni, con mòrti e feriti.",
   "schermo": "Ma la storia ricorda anche scosse più forti. Il 26 agosto 1806 un terremoto di magnitudo 5,6 colpì i Colli Albani. A Genzano raggiunse l'ottavo grado della scala Mercalli: gravi danni, con morti e feriti.",
   "file": "line_7.wav",
-  "ripresa": "line_7_take_1.wav",
-  "durata": 16.23,
+  "ripresa": "line_7_take_3.wav",
+  "durata": 18.41,
   "somiglianza": 1.0,
-  "sentito": "Ma la storia ricorda anche scosse più forti. Il 26 agosto 1806, un terremoto di magnitude 5,6 colpi i colli albani. A Genzano raggiunse l'ottavo grado della Scala Mercalli, gravi danni con morti e feriti.",
+  "sentito": "ma la storia ricorda anche scosse più forti. Il 26 agosto 1806, un terremoto di magnitudo 5,6 colpi colli albani. A Genzano raggiunse l'ottavo grado della Scala Mercalli, gravi danni con morti e feriti.",
   "parole": [
    {
     "w": "Ma",
     "t0": 0.0,
-    "t1": 0.16
+    "t1": 0.228
    },
    {
     "w": "la",
-    "t0": 0.16,
-    "t1": 0.26
+    "t0": 0.228,
+    "t1": 0.456
    },
    {
     "w": "stòria",
-    "t0": 0.26,
-    "t1": 0.6
+    "t0": 0.456,
+    "t1": 0.988
    },
    {
     "w": "ricòrda",
-    "t0": 0.6,
-    "t1": 1.02
+    "t0": 0.988,
+    "t1": 1.596
    },
    {
     "w": "anche",
-    "t0": 1.02,
-    "t1": 1.18
+    "t0": 1.596,
+    "t1": 2.052
    },
    {
     "w": "scòsse",
-    "t0": 1.18,
-    "t1": 1.6
+    "t0": 2.052,
+    "t1": 2.583
    },
    {
     "w": "più",
-    "t0": 1.6,
-    "t1": 1.76
+    "t0": 2.583,
+    "t1": 2.887
    },
    {
     "w": "fòrti.",
-    "t0": 1.76,
-    "t1": 2.38
+    "t0": 2.887,
+    "t1": 3.419
    },
    {
     "w": "Il",
-    "t0": 3.06,
-    "t1": 3.5
+    "t0": 3.419,
+    "t1": 3.647
    },
    {
     "w": "ventisèi",
-    "t0": 3.5,
-    "t1": 3.86
+    "t0": 3.647,
+    "t1": 4.331
    },
    {
     "w": "agosto",
-    "t0": 3.86,
-    "t1": 4.32
+    "t0": 4.331,
+    "t1": 4.863
    },
    {
     "w": "milleottocentosèi",
-    "t0": 4.32,
-    "t1": 5.32
+    "t0": 4.863,
+    "t1": 6.231
    },
    {
     "w": "un",
-    "t0": 5.48,
-    "t1": 5.58
+    "t0": 6.231,
+    "t1": 6.459
    },
    {
     "w": "terremòto",
-    "t0": 5.58,
-    "t1": 6.02
+    "t0": 6.459,
+    "t1": 7.218
    },
    {
     "w": "di",
-    "t0": 6.02,
-    "t1": 6.16
+    "t0": 7.218,
+    "t1": 7.446
    },
    {
     "w": "magnitudo",
-    "t0": 6.16,
-    "t1": 6.4
+    "t0": 7.446,
+    "t1": 8.206
    },
    {
     "w": "cinque",
-    "t0": 6.4,
-    "t1": 6.84
+    "t0": 8.206,
+    "t1": 8.738
    },
    {
     "w": "vìrgola",
-    "t0": 6.84,
-    "t1": 7.6
+    "t0": 8.738,
+    "t1": 9.346
    },
    {
     "w": "sèi",
-    "t0": 7.6,
-    "t1": 8.46
+    "t0": 9.346,
+    "t1": 9.65
    },
    {
     "w": "colpì",
-    "t0": 8.46,
-    "t1": 8.58
+    "t0": 9.65,
+    "t1": 10.106
    },
    {
     "w": "i",
-    "t0": 8.58,
-    "t1": 8.86
+    "t0": 10.106,
+    "t1": 10.258
    },
    {
     "w": "Còlli",
-    "t0": 8.86,
-    "t1": 9.36
+    "t0": 10.258,
+    "t1": 10.714
    },
    {
     "w": "Albani.",
-    "t0": 10.22,
-    "t1": 10.52
+    "t0": 10.714,
+    "t1": 11.322
    },
    {
     "w": "A",
-    "t0": 10.52,
-    "t1": 11.02
+    "t0": 11.322,
+    "t1": 11.473
    },
    {
     "w": "Genzano",
-    "t0": 11.02,
-    "t1": 11.48
+    "t0": 11.473,
+    "t1": 12.081
    },
    {
     "w": "raggiunse",
-    "t0": 11.48,
-    "t1": 11.58
+    "t0": 12.081,
+    "t1": 12.841
    },
    {
     "w": "l'ottavo",
-    "t0": 11.58,
-    "t1": 11.86
+    "t0": 12.841,
+    "t1": 13.525
    },
    {
     "w": "grado",
-    "t0": 11.86,
-    "t1": 12.2
+    "t0": 13.525,
+    "t1": 13.981
    },
    {
     "w": "della",
-    "t0": 12.2,
-    "t1": 12.4
+    "t0": 13.981,
+    "t1": 14.437
    },
    {
     "w": "scala",
-    "t0": 12.4,
-    "t1": 12.66
+    "t0": 14.437,
+    "t1": 14.893
    },
    {
     "w": "Mercalli:",
-    "t0": 12.66,
-    "t1": 13.34
+    "t0": 14.893,
+    "t1": 15.653
    },
    {
     "w": "gravi",
-    "t0": 13.66,
-    "t1": 14.28
+    "t0": 15.653,
+    "t1": 16.108
    },
    {
     "w": "danni,",
-    "t0": 14.28,
-    "t1": 14.84
+    "t0": 16.108,
+    "t1": 16.64
    },
    {
     "w": "con",
-    "t0": 14.84,
-    "t1": 14.98
+    "t0": 16.64,
+    "t1": 16.944
    },
    {
     "w": "mòrti",
-    "t0": 14.98,
-    "t1": 15.46
+    "t0": 16.944,
+    "t1": 17.4
    },
    {
     "w": "e",
-    "t0": 15.46,
-    "t1": 15.54
+    "t0": 17.4,
+    "t1": 17.552
    },
    {
     "w": "feriti.",
-    "t0": 15.54,
-    "t1": 15.98
+    "t0": 17.552,
+    "t1": 18.16
    }
   ]
  },
@@ -1395,43 +1395,43 @@
   "schermo": "Si può però stimare la pericolosità. Genzano è in zona sismica 2, sottozona 2B: qui forti terremoti sono possibili.",
   "file": "line_11.wav",
   "ripresa": "line_11_take_1.wav",
-  "durata": 8.25,
-  "somiglianza": 0.99,
-  "sentito": "Si può però stimare la pericolosità. Gensano è in zona sismica 2 sotto zona 2B, qui forti terremoti sono possibili.",
+  "durata": 8.61,
+  "somiglianza": 1.0,
+  "sentito": "Si può però stimare la pericolosità. Genzano è in zona sismica 2, sotto zona 2B. Qui forti terremoti sono possibili.",
   "parole": [
    {
     "w": "Si",
     "t0": 0.0,
-    "t1": 0.16
+    "t1": 0.14
    },
    {
     "w": "può",
-    "t0": 0.16,
-    "t1": 0.34
+    "t0": 0.14,
+    "t1": 0.32
    },
    {
     "w": "però",
-    "t0": 0.34,
-    "t1": 0.54
+    "t0": 0.32,
+    "t1": 0.48
    },
    {
     "w": "stimare",
-    "t0": 0.54,
-    "t1": 1.02
+    "t0": 0.48,
+    "t1": 0.98
    },
    {
     "w": "la",
-    "t0": 1.02,
-    "t1": 1.14
+    "t0": 0.98,
+    "t1": 1.12
    },
    {
     "w": "pericolosità.",
-    "t0": 1.14,
+    "t0": 1.12,
     "t1": 1.9
    },
    {
     "w": "Genzano",
-    "t0": 2.9,
+    "t0": 2.84,
     "t1": 3.46
    },
    {
@@ -1447,57 +1447,57 @@
    {
     "w": "zòna",
     "t0": 3.66,
-    "t1": 3.82
+    "t1": 3.84
    },
    {
     "w": "sìsmica",
-    "t0": 3.82,
-    "t1": 4.32
+    "t0": 3.84,
+    "t1": 4.36
    },
    {
     "w": "due,",
-    "t0": 4.32,
-    "t1": 4.6
+    "t0": 4.36,
+    "t1": 4.62
    },
    {
     "w": "sottozòna",
-    "t0": 4.6,
-    "t1": 4.88
+    "t0": 5.02,
+    "t1": 5.28
    },
    {
     "w": "due",
-    "t0": 4.88,
-    "t1": 5.24
+    "t0": 5.28,
+    "t1": 5.64
    },
    {
     "w": "bi:",
-    "t0": 5.24,
-    "t1": 5.7
+    "t0": 5.64,
+    "t1": 6.06
    },
    {
     "w": "qui",
-    "t0": 5.96,
-    "t1": 6.2
+    "t0": 6.58,
+    "t1": 6.8
    },
    {
     "w": "fòrti",
-    "t0": 6.2,
-    "t1": 6.74
+    "t0": 6.8,
+    "t1": 7.18
    },
    {
     "w": "terremòti",
-    "t0": 6.74,
-    "t1": 7.26
+    "t0": 7.18,
+    "t1": 7.62
    },
    {
     "w": "sono",
-    "t0": 7.26,
-    "t1": 7.48
+    "t0": 7.62,
+    "t1": 7.84
    },
    {
     "w": "possìbili.",
-    "t0": 7.48,
-    "t1": 8.1
+    "t0": 7.84,
+    "t1": 8.44
    }
   ]
  },
