@@ -1,17 +1,17 @@
 {
-  "aggiornato": "2026-12-11T00:05",
+  "aggiornato": "2026-12-11T01:06",
   "data_lunga": "venerdì 11 dicembre 2026",
-  "aggiornato_label": "venerdì 11 dicembre 2026, ore 00:05",
+  "aggiornato_label": "venerdì 11 dicembre 2026, ore 01:06",
   "alba": "07:25",
   "tramonto": "16:38",
   "corrente": {
-    "temp": 7.3,
-    "percepita": 5.7,
+    "temp": 6.8,
+    "percepita": 5.1,
     "cielo": "Coperto",
     "icona": "<g><g><ellipse cx=\"28.0\" cy=\"33.6\" rx=\"25.8\" ry=\"12.5\" fill=\"#cfd8e0\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><circle cx=\"16.8\" cy=\"28.0\" r=\"11.5\" fill=\"#cfd8e0\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><circle cx=\"36.8\" cy=\"25.6\" r=\"9.9\" fill=\"#cfd8e0\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><circle cx=\"28.0\" cy=\"20.8\" r=\"11.5\" fill=\"#cfd8e0\" stroke=\"#9aa7b4\" stroke-width=\"1\"/></g></g>",
-    "umidita": 86,
-    "vento": 3,
-    "raffiche": 17
+    "umidita": 88,
+    "vento": 4,
+    "raffiche": 23
   },
   "giorni": [
     {
@@ -21,9 +21,9 @@
       "tmax": 12,
       "tmin": 7,
       "pioggia": 95,
-      "pioggia_mm": 2.7,
-      "raffiche": 57,
-      "uv": 2,
+      "pioggia_mm": 4.3,
+      "raffiche": 53,
+      "uv": 1,
       "uv_label": "basso"
     },
     {
@@ -34,7 +34,7 @@
       "tmin": 4,
       "pioggia": 0,
       "pioggia_mm": 0,
-      "raffiche": 67,
+      "raffiche": 66,
       "uv": 2,
       "uv_label": "basso"
     },
@@ -59,7 +59,7 @@
       "pioggia": 18,
       "pioggia_mm": 0,
       "raffiche": 46,
-      "uv": 2,
+      "uv": 1,
       "uv_label": "basso"
     }
   ],
@@ -68,13 +68,13 @@
     {
       "nome": "Viterbo",
       "tmax": 13,
-      "tmin": 8,
+      "tmin": 7,
       "cielo": "Coperto"
     },
     {
       "nome": "Rieti",
-      "tmax": 13,
-      "tmin": 4,
+      "tmax": 12,
+      "tmin": 3,
       "cielo": "Pioggia debole"
     },
     {
@@ -87,7 +87,7 @@
       "nome": "Latina",
       "tmax": 14,
       "tmin": 6,
-      "cielo": "Pioggia debole"
+      "cielo": "Pioggia"
     },
     {
       "nome": "Frosinone",
