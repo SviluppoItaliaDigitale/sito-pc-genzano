@@ -56,7 +56,7 @@ const CONFIG = {
         'IL TERREMOTO 1806', 'LA MAGNITUDO', 'L’INTENSITÀ', 'LA PREVISIONE', 'LA PERICOLOSITÀ', 'LE FONTI UFFICIALI',
         'PRIMA', 'DURANTE', 'DOPO', 'IL TELEFONO'],
   nota: 'SIMULAZIONE · NON IN SCALA',
-  fonteFinale: 'Fonti: INGV, Osservatorio Vesuviano · Colli Albani;\n' +
+  fonteFinale: 'Fonti: INGV · Colli Albani: vulcano, sismicità, sorveglianza;\n' +
                'Dipartimento della Protezione Civile, Io non rischio · Terremoto\n' +
                'Sciame 1989: Amato e altri (1994) · 1806: CPTI15, DBMI15, CFTI5Med\n' +
                'Zona sismica: Regione Lazio, DGR 387/2009\n' +
@@ -590,6 +590,7 @@ SOTT.forEach(f => {
   zaino.parent.visible = false;                                    // il kit qui non serve
   cartello.visible = false;
   palo.position.z = -.08;
+  corrimano.visible = ringhiera.visible = false;
   // bicchiere d'acqua e telefono sul tavolo (scena 0)
   const bicchiere = new THREE.Group(); bicchiere.position.set(TX - .35, TH, TZ + .12); casa.add(bicchiere);
   const vetro = cil(.04, .033, .12, tinta(0xdbeafe, { transparent: true, opacity: .45, roughness: .05 }), 16); vetro.position.y = .06; bicchiere.add(vetro);
@@ -777,7 +778,7 @@ SOTT.forEach(f => {
   tieni(2, ...v2b);
   // 3: lo spaccato sotto il Lago Albano, poi in superficie con GPS e satellite
   const tAcque = dopo(3, 'acque', S(3) + 1.6, .4), tSoll = dopo(3, 'solleva', tAcque + 2.6, .6), tGps = dopo(3, 'GPS', tSoll + 2.4, .8);
-  const vT = [R(LAT_TAGLIO, 12.66, -700), 0, 8, 27], vSu = [R(41.752, 12.655, 0), 12, 42, 21], vGps = [R(41.75, 12.68, 0), 5, 48, 33];
+  const vT = [R(LAT_TAGLIO, 12.66, -350), 0, 8, 27], vSu = [R(41.752, 12.655, 0), 12, 42, 21], vGps = [R(41.75, 12.68, 0), 5, 48, 33];
   chiave(S(3) + .2, ...v2b);
   chiave(S(3) + 1.5, ...vT);
   chiave(tSoll - .6, ...vT);
@@ -832,7 +833,7 @@ SOTT.forEach(f => {
   tieni(11, ...v11);
   // 12: prima: la libreria fissata, gli oggetti pesanti in basso, gas acqua e luce
   const tFissa = dopo(12, 'Fissa', S(12) + 1.4, .3), tPes = dopo(12, 'pesanti', tFissa + 2.2, .4), tGasK = dopo(12, 'gas', tPes + 2.0, .6);
-  const vLib = [cs(-1.5, 1.3, -1.8), 352, 18, 6.8], vGas = [cs(2.6, .65, .75), 90, 22, 3.4];
+  const vLib = [cs(-1.5, 1.3, -1.8), 352, 18, 6.8], vGas = [cs(2.75, .55, .65), 60, 28, 2.8];
   taglia(S(12), v11, vLib);
   chiave(S(12) + .3, ...vLib);
   chiave(tGasK - 1.3, ...vLib);
@@ -846,19 +847,18 @@ SOTT.forEach(f => {
   tieni(13, ...v13);
   // 14: dopo: valvole e scarpe, poi il pianerottolo con le scale, poi fuori verso l'area di attesa
   const tChiudi = dopo(14, 'chiudi', S(14) + 1.0, .3), tScarpe = dopo(14, 'scarpe', tChiudi + 2.4, .4);
-  const tEsci = dopo(14, 'esci', tScarpe + 1.2, .3), tScale = dopo(14, 'scale', tEsci + 1.4, .4), tAtt = dopo(14, 'Raggiungi', tScale + 1.0, .3);
-  const v14 = [cs(2.1, .6, .6), 25, 40, 6.2], vPian = [cs(XP, .8, .4), 340, 34, 8.2], vFuori = [cs(4.2, YT + 1.4, 5.0), 20, 30, 11];
+  const tEsci = dopo(14, 'esci', tScarpe + .5, .5), tScale = dopo(14, 'scale', tEsci + 1.4, .4), tAtt = dopo(14, 'Raggiungi', tScale + .4, .3);
+  const v14 = [cs(2.1, .6, .6), 25, 40, 6.2], vPian = [cs(XP + .1, .75, .7), 335, 33, 9.4], vFuori = [cs(4.2, YT + 1.4, 5.0), 20, 30, 11];
   chiave(S(14) + .2, ...v13);
   chiave(S(14) + 1.0, ...v14);
   chiave(tEsci - .1, ...v14);
   taglia(tEsci + .2, v14, vPian);
-  chiave(tAtt - .2, ...vPian);
-  taglia(tAtt, vPian, vFuori);
-  tieni(14, ...vFuori);
+  tieni(14, ...vPian);
   // 15: all'area di attesa: il telefono e il 112
   const tTel = dopo(15, 'telefono', S(15) + 1.0, .5), t112 = dopo(15, '112', tTel + 1.6, .5);
   const tFineVoce = fineVoce(15), tChiusura = Math.max(tFineVoce + .4, E(15) - 3.6);
   const v15 = [cs(4.1, YT + 1.3, 5.4), 15, 22, 7.5];
+  taglia(S(15), vPian, vFuori);
   chiave(S(15) + 1.0, ...v15);
   chiave(TOTAL, ...v15);
   const cam = M3.telecamera(camera, K, { estensione: 260 });
@@ -883,7 +883,7 @@ SOTT.forEach(f => {
   scheda('sciami', 'Sciami sismici', 'TANTE SCOSSE, DI SOLITO PICCOLE', null, null, tSci, E(4) - .3, AMBRA);
   // 5
   scheda('s1989', 'Lo sciame del 1989', 'OLTRE 3.000 SCOSSE IN CIRCA UN ANNO', sulR(41.748, 12.648, 60), vs(-120, -330), t89, t39 - .2, AMBRA);
-  scheda('m39', 'Magnitudo massima 3,9', 'LE SCOSSE PIÙ FORTI', null, null, t39, E(5) - .3, AMBRA, 'basso');
+  scheda('m39', 'Magnitudo massima 3,9', 'LE SCOSSE PIÙ FORTI', null, null, t39, E(5) - .3, AMBRA, 'alto');
   // 6
   scheda('s1806', '26 agosto 1806', 'MAGNITUDO 5,6 · EPICENTRO STIMATO', sulR(EPI_1806[0], EPI_1806[1], 120), vs(120, -320), t1806, tOtt - .2, ROSSO);
   scheda('viii', 'Genzano: VIII grado Mercalli', 'GRAVI DANNI, CON MORTI E FERITI', sulR(LUO.genzano[0], LUO.genzano[1], 30), vs(-140, 280), tOtt, E(6) - .3, ROSSO);
@@ -912,12 +912,12 @@ SOTT.forEach(f => {
   scheda('aspetta', 'Aspetta che finisca', '', null, null, tAsp, E(13) - .3, VERDE, 'basso');
   // 14
   scheda('chiudi', 'Chiudi gas, acqua e luce', 'POI METTI LE SCARPE', () => gas.localToWorld(V(-.13, .42, 0)), vs(-160, -260), tChiudi + .3, tEsci - .2, AMBRA);
-  scheda('noasc', 'Niente ascensore', 'ATTENTO ALLE SCALE', () => xAsc.getWorldPosition(V(0, 0, 0)), vs(250, 280), tEsci + .9, tAtt - .2, ROSSO);
-  scheda('attesa', 'Area di attesa', 'LA PIÙ VICINA', () => cartello.localToWorld(V(0, 2.2, 0)), vs(-160, -240), tAtt + .9, E(14) - .3, VERDE);
+  scheda('noasc', 'Niente ascensore', 'ATTENTO ALLE SCALE', () => xAsc.getWorldPosition(V(0, 0, 0)), vs(-200, 380), tEsci + .9, tAtt - .2, ROSSO);
+  scheda('attesa', 'Raggiungi l’area di attesa', 'LA PIÙ VICINA', null, null, tAtt, E(14) - .3, VERDE, 'alto');
   // 15
   scheda('tel', 'Telefono', 'IL MENO POSSIBILE', null, null, tTel, t112 - .2, AZZURRO, 'alto');
   scheda('n112', '112 solo per emergenze', 'LE LINEE SERVONO AI SOCCORSI', null, null, t112, tChiusura - .2, ROSSO, 'alto');
-  scheda('aree', 'Le aree di attesa di Genzano', 'PROTEZIONECIVILEGENZANO.IT/AREE-ATTESA', null, null, tChiusura + .2, TOTAL + 1, VERDE, 'alto');
+  scheda('aree', 'Trova la tua area di attesa', 'SU PROTEZIONECIVILEGENZANO.IT', null, null, tChiusura + .2, TOTAL + 1, VERDE, 'alto');
   const PROBLEMI_TEMPI = M3.controllaTempi(cam, SCH.map(s => ({ id: s.id, inizio: s.inizio, fine: s.fine })), []);
   PROBLEMI_TEMPI.forEach(p => console.warn('Controllo tempi:', p.chi.join(', '), '·', p.dettagli));
 
@@ -935,7 +935,7 @@ SOTT.forEach(f => {
   et2d('Lago di Nemi', sulR(LAGO_N[0] + .004, LAGO_N[1], 80), (t, k) => k === 1 ? fin(t, tNem, tGenz - 1.7, .3, .3) : 0);
   const luogo = (nome, p, kk, da, a) => et2d(nome, sulR(p[0], p[1], 120), (t, k) => kk.includes(k) ? fin(t, da(k), a(k), .4, .3) : 0);
   luogo('Albano', LUO.albano, [2, 9], k => k === 2 ? S(2) + 1.3 : S(9) + .5, k => E(k) - .3);
-  luogo('Genzano', LUO.genzano, [2, 4, 9, 11], k => S(k) + (k === 4 ? 1.3 : k === 2 ? 1.3 : .6), k => E(k) - .3);
+  luogo('Genzano', [LUO.genzano[0] - .005, LUO.genzano[1] - .006], [2, 4, 9, 11], k => S(k) + (k === 4 ? 1.3 : k === 2 ? 1.3 : .6), k => E(k) - .3);
   luogo('Marino', LUO.marino, [9], k => S(k) + 1.3, k => E(k) - .3);
   luogo('Rocca di Papa', LUO.rocca, [2], k => S(2) + 1.3, k => E(2) - .3);
   et2d('Comune di Genzano di Roma', sulR(41.66, 12.70, 100), (t, k) => k === 10 ? fin(t, S(10) + 1.7, tZona - .3, .4, .3) : 0);
@@ -1093,23 +1093,28 @@ SOTT.forEach(f => {
     adulto.scarpe(k === 14 && t >= tScarpe + .2);
     const aFuori = V(.75, 0, 1.45), aSotto = V(.55, 0, .42), gasP = V(2.45, 0, .5);
     if (k === 13) {
-      const pa = cammina(adulto.root.position, aFuori, aSotto, t, tRip - .1, 1.2);
-      const c = liscia(prog(t, tRip - .2, 1.1)), cop = liscia(prog(t, tRip + .7, .7)), tn = liscia(prog(t, tRip + 1.3, .6));
+      const aBordo = V(.55, 0, 1.08);
+      let pa = 0;
+      if (t < tRip + .5) pa = cammina(adulto.root.position, aFuori, aBordo, t, tRip - .4, .6);
+      else if (t < tFine13 + .3) cammina(adulto.root.position, aBordo, aSotto, t, tRip + .7, .8);
+      else cammina(adulto.root.position, aSotto, aBordo, t, tFine13 + .4, .8);
+      const su = liscia(prog(t, tFine13 + 1.3, .8));
+      const c = liscia(prog(t, tRip + .1, .6)) * (1 - su), cop = liscia(prog(t, tRip + 1.0, .6)) * (1 - liscia(prog(t, tFine13 + .2, .4)));
+      const tn = liscia(prog(t, tRip + 1.5, .5)) * (1 - liscia(prog(t, tFine13 + .2, .4)));
       const volta = Math.sin(prog(t, tCorr - .2, 1.4) * Math.PI);
       adulto.root.rotation.y = Math.PI + 1.1 * volta;
-      const esce = liscia(prog(t, tFine13 + .8, 1.0));
-      adulto.posa(c * (1 - esce), cop * (1 - esce), tn * (1 - esce), pa);
+      adulto.posa(c, cop, tn, pa);
     } else if (k === 14) {
-      const pa = cammina(adulto.root.position, V(.55, 0, 1.2), gasP, t, S(14) + .2, 1.2);
+      const pa = cammina(adulto.root.position, V(.55, 0, 1.08), gasP, t, S(14) + .2, 1.2);
       adulto.root.rotation.y = t < S(14) + 1.4 ? Math.PI / 2 + .3 : Math.PI / 2;
       adulto.posa(0, 0, liscia(prog(t, tChiudi + .3, .4)) * (1 - liscia(prog(t, tChiudi + 2, .4))), pa);
     }
     // pianerottolo (scena 14): croce sull'ascensore, la persona scende le scale tenendosi al corrimano
-    pianerottolo.visible = xAsc.visible = xScale.visible = ospite.root.visible = k === 14 && t > tEsci && t < tAtt + .1;
+    pianerottolo.visible = xAsc.visible = xScale.visible = ospite.root.visible = k === 14 && t > tEsci;
     xScale.visible = false;
     xAsc.position.set(XP - .85, 1.2, -1.4); xAsc.scale.setScalar(Math.max(.001, liscia(prog(t, tEsci + .5, .4))));
     if (ospite.root.visible) {
-      const u = prog(t, tEsci + .6, tAtt - tEsci - .7);
+      const u = prog(t, tEsci + .6, Math.max(E(14) - tEsci - 1.2, 2));
       const sc = ease.morbida(u) * 6;
       ospite.root.position.set(XP + .7 + .05, -.17 * sc + .0, -.2 + .3 + sc * .3 + .15);
       ospite.root.rotation.y = 0;
@@ -1117,14 +1122,14 @@ SOTT.forEach(f => {
       ospite.posa(0, 0, .5, u > 0 && u < 1 ? (t - tEsci) * 7 : 0);
     }
     // fuori, all'area di attesa
-    const vediFuori = (k === 14 && t > tAtt) || k === 15;
+    const vediFuori = k === 15;
     cartello.visible = vediFuori;
     fuori.forEach((p, i) => {
       p.root.visible = vediFuori;
       if (!vediFuori) return;
       const [x, z, r] = POS_FUORI[i];
-      if (k === 14) { const pa = cammina(p.root.position, V(x - 2.5 - i * .3, YT, z - 3.2), V(x, YT, z), t, tAtt + .1 + i * .2, 2.0); p.root.position.y = YT; p.root.rotation.y = .6; p.posa(0, 0, 0, pa); }
-      else { p.root.position.set(x, YT, z); p.root.rotation.y = r; p.posa(0, 0, i === 0 ? liscia(prog(t, tTel - .2, .5)) * .8 : 0, 0); }
+      if (t < S(15) + 2.4) { const pa = cammina(p.root.position, V(x - 2.5 - i * .3, YT, z - 3.2), V(x, YT, z), t, S(15) + .1 + i * .2, 2.0); p.root.position.y = YT; p.root.rotation.y = .6; p.posa(0, 0, 0, pa); }
+      else { p.root.position.set(x, YT, z); p.root.rotation.y = r; p.posa(0, 0, 0, 0); }
     });
   }
 
@@ -1133,7 +1138,7 @@ SOTT.forEach(f => {
     const RIL = [1, 2, 3, 4, 5, 6, 9, 10, 11].includes(k), CASA = [0, 12, 13, 14, 15].includes(k), NOTTE = k === 0;
     if (NOTTE) { dipingiCielo('#060b18', '#0b1428', '#101b33'); luci(0xa9bde6, .75, 0x18203a, 0xc8d4ff, .7, [-2, 6, -6], .4); matMuro.emissiveIntensity = .25; }
     else if (CASA) {
-      if (k === 15 || (k === 14 && t > tAtt)) dipingiCielo('#5b9bd5', '#a9cbe8', '#e4eef6'); else dipingiCielo('#1d2d4f', '#14213b', '#0a1220');
+      if (k === 15) dipingiCielo('#5b9bd5', '#a9cbe8', '#e4eef6'); else dipingiCielo('#1d2d4f', '#14213b', '#0a1220');
       luci(0xeef3ff, .85, 0x2a3346, 0xfff4e6, 1.0, [4, 8, 6], .6); matMuro.emissiveIntensity = .55;
     }
     else if (RIL) { dipingiCielo('#7aa7cf', '#bcd5e8', '#e3eef6'); luci(0xeaf2ff, .95, 0x3a3a32, 0xfff4e0, 1.0, [-3, 6, 4]); }
