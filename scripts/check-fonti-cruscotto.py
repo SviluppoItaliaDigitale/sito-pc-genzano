@@ -34,7 +34,7 @@ import xml.etree.ElementTree as ET
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-UA = "PCGenzano-cruscotto-healthcheck/1.0 (+https://www.protezionecivilegenzano.it)"
+UA = "PCGenzano-cruscotto/1.0 (+https://www.protezionecivilegenzano.it)"  # dal 11/12/2026 senza «healthcheck»: EMSC e MeteoAlarm rispondono 500 a quella parola nello User-Agent
 TIMEOUT = 30
 
 
