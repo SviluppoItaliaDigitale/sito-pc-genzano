@@ -413,7 +413,7 @@ SOTT.forEach(f => {
   tieni(6, ...v6);
   // 7: lo schema in spaccato: ipocentro, epicentro, energia
   const tMag = dopo(7, 'magnitudo', S(7) + 2.0, .3), tSola = dopo(7, 'sola', tMag + 2.0, .5);
-  const v7 = [ms(4, -3, 0), 0, 14, 52], v8 = [ms(22, 0, -11), 346, 40, 96];
+  const v7 = [ms(4, -3, 0), 0, 14, 52], v8 = [ms(20.5, 0, -10), 346, 40, 106];
   taglia(S(7), v6, v7);
   chiave(S(7) + 1.0, ...v7);
   tieni(7, ...v7);
@@ -500,7 +500,7 @@ SOTT.forEach(f => {
   scheda('sola', 'Una sola', 'PER OGNI TERREMOTO', null, null, tSola, E(7) - .3, AMBRA, 'alto');
   // 8
   scheda('int', 'Intensità', 'GLI EFFETTI, PAESE PER PAESE', inG(gM, 7, 3.6, -6), vs(-120, -300), Math.max(tInt + .4, S(8) + 1.6), tTer - .2, ARANCIO);
-  scheda('soffice', 'Terreno soffice e cime', 'LO SCUOTIMENTO È MAGGIORE', inG(gM, 31, 1.8, -11), vs(-200, -260), tSof, E(8) - .3, ARANCIO);
+  scheda('soffice', 'Terreno soffice e cime', 'LO SCUOTIMENTO È MAGGIORE', inG(gM, 31, 1.8, -11), vs(-300, -230), tSof, E(8) - .3, ARANCIO);
   // 9
   scheda('prev', 'Nessuno può prevederlo', 'QUANDO, DOVE, CON QUALE FORZA', null, null, tPrev, tAnn - 1.25, ROSSO);
   scheda('annuncio', 'Scossa annunciata per un giorno?', 'NESSUNA BASE SCIENTIFICA', null, null, tAnn + .1, E(9) - .3, ROSSO, 'basso');
@@ -542,9 +542,9 @@ SOTT.forEach(f => {
   et2d('Lago Albano', sulR(LAGO_A[0], LAGO_A[1], 80), (t, k) => k === 1 ? fin(t, tAlb, tGenz - 1.7, .3, .3) : 0);
   et2d('Lago di Nemi', sulR(LAGO_N[0] + .004, LAGO_N[1], 80), (t, k) => k === 1 ? fin(t, tNem, tGenz - 1.7, .3, .3) : 0);
   const luogo = (nome, p, kk, da, a) => et2d(nome, sulR(p[0], p[1], 120), (t, k) => kk.includes(k) ? fin(t, da(k), a(k), .4, .3) : 0);
-  luogo('Albano', LUO.albano, [2, 9], k => k === 2 ? S(2) + 1.3 : S(9) + .5, k => E(k) - .3);
-  luogo('Genzano', [LUO.genzano[0] - .005, LUO.genzano[1] - .006], [2, 4, 9, 11], k => S(k) + (k === 4 ? 1.3 : k === 2 ? 1.3 : .6), k => E(k) - .3);
-  luogo('Marino', LUO.marino, [9], k => S(k) + 1.3, k => E(k) - .3);
+  luogo('Albano', LUO.albano, [2], k => k === 2 ? S(2) + 1.3 : S(9) + .5, k => E(k) - .3);
+  luogo('Genzano', [LUO.genzano[0] - .005, LUO.genzano[1] - .006], [2, 4, 11], k => S(k) + (k === 4 ? 1.3 : k === 2 ? 1.3 : .6), k => E(k) - .3);
+  luogo('Marino', LUO.marino, [], k => S(k) + 1.3, k => E(k) - .3);
   luogo('Rocca di Papa', LUO.rocca, [2], k => S(2) + 1.3, k => E(2) - .3);
   et2d('Comune di Genzano di Roma', sulR(41.66, 12.70, 100), (t, k) => k === 10 ? fin(t, S(10) + 1.7, tZona - .3, .4, .3) : 0);
   // schema: ipocentro ed epicentro, e le condizioni delle case
@@ -554,7 +554,7 @@ SOTT.forEach(f => {
   et2d('lontano', inG(gM, 31, 4.6, -3.6), (t, k) => k === 8 ? fin(t, S(8) + 1.5, tInt + .1, .4, .3) : 0);
   et2d('roccia', inG(gM, 31, -1.0, -1.2), (t, k) => k === 8 ? fin(t, tTer, E(8) - .3, .4, .3) : 0);
   et2d('terreno soffice', inG(gM, 31, .7, -7.2), (t, k) => k === 8 ? fin(t, tTer, tSof - .15, .4, .3) : 0);
-  et2d('in cima', inG(gM, 32, 8.6, -20), (t, k) => k === 8 ? fin(t, tTer, E(8) - .3, .4, .3) : 0);
+  et2d('in cima', inG(gM, 32, 9.2, -20), (t, k) => k === 8 ? fin(t, tTer, E(8) - .3, .4, .3) : 0);
   const sceneA = t => { let k = 0; SC.forEach((s, i) => { if (t >= s.inizio) k = i; }); return k; };
   let tAttuale = 0, proiezioni = {};
 
