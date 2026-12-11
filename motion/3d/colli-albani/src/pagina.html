@@ -214,7 +214,7 @@ SOTT.forEach(f => {
   cartello.position.set(4.4, YT, 6.2);
   const fuori = [persona(0x2e6da4, 1, 0x26324a), persona(0xb45309, 1, 0x334155), persona(0x15803d, .95, 0x1f2937), persona(0x9d174d, .72, 0x3b4b6b)];
   fuori.forEach(p => { quartiere.add(p.root); p.scarpe(true); });
-  const POS_FUORI = [[3.2, 5.6, -.5], [5.0, 5.2, -.9], [3.9, 4.5, -.2], [4.4, 5.9, -.6]];
+  const POS_FUORI = [[3.2, 5.6, -.5], [2.4, 4.8, -.7], [3.9, 4.5, -.2], [3.3, 6.7, -.4]];
 
   /* ---------------------------------------------------------------- aiuti */
   function istanze(geo, mat, n, padre = scena) {
@@ -444,8 +444,7 @@ SOTT.forEach(f => {
   const vLib = [cs(-1.5, 1.3, -1.8), 352, 18, 6.8], vGas = [cs(2.75, .55, .65), 60, 28, 2.8];
   taglia(S(12), v11, vLib);
   chiave(S(12) + .3, ...vLib);
-  chiave(tGasK - 1.3, ...vLib);
-  chiave(tGasK - .1, ...vGas);
+  taglia(tGasK - .4, vLib, vGas);
   tieni(12, ...vGas);
   // 13: durante: la stanza intera dall'alto, la persona sotto il tavolo
   const tCorr = dopo(13, 'correre', S(13) + 1.2, .4), tRip = dopo(13, 'riparati', tCorr + 1.2, .3), tAsp = dopo(13, 'aspetta', tRip + 2.6, .4);
@@ -513,7 +512,7 @@ SOTT.forEach(f => {
   // 12
   scheda('staffe', 'Fissa i mobili alti', 'CON STAFFE E TASSELLI', () => casa.localToWorld(V(LBX + .42, LBH - .1, -2.4)), vs(170, -230), tFissa + .9, tGasK - 1.45, VERDE);
   scheda('pesanti', 'Oggetti pesanti in basso', '', () => scatola.getWorldPosition(V(0, 0, 0)), vs(-120, 230), tPes + 1.4, tGasK - 1.45, VERDE);
-  scheda('valvole', 'Gas, acqua e luce', 'IMPARA DOVE SI CHIUDONO', () => gas.localToWorld(V(-.13, .42, 0)), vs(-150, -260), tGasK + .3, E(12) - .3, AMBRA);
+  scheda('valvole', 'Gas, acqua e luce', 'IMPARA DOVE SI CHIUDONO', () => gas.localToWorld(V(-.13, .42, 0)), vs(-150, -260), tGasK + .5, E(12) - .3, AMBRA);
   // 13
   scheda('fuori', 'Non correre fuori', 'DURANTE LA SCOSSA', null, null, tCorr, tRip - .15, ROSSO, 'alto');
   scheda('tavolo', 'Sotto un tavolo robusto', 'O VICINO A UN MURO PORTANTE', () => casa.localToWorld(V(TX, TH + .05, TZ)), vs(110, -300), tRip + .1, E(13) - .3, VERDE);
@@ -567,7 +566,7 @@ SOTT.forEach(f => {
   const tremito = (t, a, k) => V(a * (.05 * Math.sin(t * 14.5 + k) + .03 * Math.sin(t * 23.3 + 1.7 + k)), a * .012 * Math.sin(t * 31 + k),
                                  a * (.035 * Math.sin(t * 17.9 + 2.1 + k) + .025 * Math.sin(t * 27.1 + k)));
   const lampeggio = (t, t0, dur) => fin(t, t0 - .1, t0 + dur, .25, .4) * (.55 + .45 * Math.sin((t - t0) * 9));
-  const tScossa = tCorr - .6, tFine13 = tAsp + 2.2;
+  const tScossa = tCorr - .6, tFine13 = Math.min(tAsp + 1.4, E(13) - .3), tMano = Math.max(tChiudi + .6, S(14) + 2.0);
   function ampiezza(t, k) {
     if (k === 0) return .18 * fin(t, tVib - .2, tChat + .8, .5, 1.2);
     if (k === 13) return liscia(prog(t, S(13) + .3, .6)) * (1 - liscia(prog(t, tFine13, 1.6)));
@@ -684,7 +683,7 @@ SOTT.forEach(f => {
     });
     const sg = prep ? esplodi(prog(t, tPes + .1, 1.2)) : 0;
     scatola.position.set(mix(scatolaSu.x, scatolaGiu.x, sg), mix(scatolaSu.y, scatolaGiu.y, sg) + Math.sin(sg * Math.PI) * .28, mix(scatolaSu.z, scatolaGiu.z, sg));
-    matLevaGas.emissiveIntensity = k === 12 ? .9 * lampeggio(t, tGasK + .2, 1.6) : k === 14 ? .9 * lampeggio(t, tChiudi + .3, 1.2) : 0;
+    matLevaGas.emissiveIntensity = k === 12 ? .9 * lampeggio(t, tGasK + .2, 1.6) : k === 14 ? .9 * lampeggio(t, tMano - .2, 1.2) : 0;
     matRub.emissiveIntensity = k === 12 ? .9 * lampeggio(t, tGasK + .7, 1.4) : 0;
     matInt.emissiveIntensity = k === 12 ? 1.2 * lampeggio(t, tGasK + 1.2, 1.2) : 0;
     [0, .5, 1.0].forEach((d, i) => {
@@ -692,30 +691,36 @@ SOTT.forEach(f => {
       aloni[i].visible = u > 0; aloni[i].material.opacity = u * (1 - .6 * p); aloni[i].scale.setScalar(1 + .5 * p);
     });
     // chiusure nella scena 14: leva del gas di traverso, rubinetto chiuso, interruttore giù
-    const chiuso = k === 14 && t > tChiudi + .6;
-    valvola.rotation.y = chiuso ? Math.PI / 2 * ease.morbida(prog(t, tChiudi + .6, .5)) : 0;
-    rubinetto.rotation.y = k === 14 ? Math.PI / 2 * ease.morbida(prog(t, tChiudi + 1.1, .5)) : 0;
-    interruttore.rotation.z = k === 14 && t > tChiudi + 1.6 ? .6 : -.4;
+    const chiuso = k === 14 && t > tMano;
+    valvola.rotation.y = chiuso ? Math.PI / 2 * ease.morbida(prog(t, tMano, .5)) : 0;
+    rubinetto.rotation.y = k === 14 ? Math.PI / 2 * ease.morbida(prog(t, tMano + .5, .5)) : 0;
+    interruttore.rotation.z = k === 14 && t > tMano + 1.0 ? .6 : -.4;
     // persone
     adulto.root.visible = k === 13 || (k === 14 && t < tEsci + .2);
     adulto.scarpe(k === 14 && t >= tScarpe + .2);
-    const aFuori = V(.75, 0, 1.45), aSotto = V(.55, 0, .42), gasP = V(2.45, 0, .5);
+    const aFuori = V(.75, 0, 1.45), aSotto = V(.55, 0, .74), gasP = V(2.45, 0, .5);
+    const aBordo = V(.55, 0, 1.08);
     if (k === 13) {
-      const aBordo = V(.55, 0, 1.08);
+      // si accuccia al bordo, poi entra sotto il tavolo e resta lì, con le braccia a proteggere la testa
       let pa = 0;
       if (t < tRip + .5) pa = cammina(adulto.root.position, aFuori, aBordo, t, tRip - .4, .6);
-      else if (t < tFine13 + .3) cammina(adulto.root.position, aBordo, aSotto, t, tRip + .7, .8);
-      else cammina(adulto.root.position, aSotto, aBordo, t, tFine13 + .4, .8);
-      const su = liscia(prog(t, tFine13 + 1.3, .8));
-      const c = liscia(prog(t, tRip + .1, .6)) * (1 - su), cop = liscia(prog(t, tRip + 1.0, .6)) * (1 - liscia(prog(t, tFine13 + .2, .4)));
-      const tn = liscia(prog(t, tRip + 1.5, .5)) * (1 - liscia(prog(t, tFine13 + .2, .4)));
+      else cammina(adulto.root.position, aBordo, aSotto, t, tRip + .7, .8);
+      const c = liscia(prog(t, tRip + .1, .6)), cop = liscia(prog(t, tRip + 1.0, .6));
       const volta = Math.sin(prog(t, tCorr - .2, 1.4) * Math.PI);
       adulto.root.rotation.y = Math.PI + 1.1 * volta;
-      adulto.posa(c, cop, tn, pa);
+      adulto.posa(c, cop, 0, pa);
     } else if (k === 14) {
-      const pa = cammina(adulto.root.position, V(.55, 0, 1.08), gasP, t, S(14) + .2, 1.2);
-      adulto.root.rotation.y = t < S(14) + 1.4 ? Math.PI / 2 + .3 : Math.PI / 2;
-      adulto.posa(0, 0, liscia(prog(t, tChiudi + .3, .4)) * (1 - liscia(prog(t, tChiudi + 2, .4))), pa);
+      // esce accucciata, si alza, va alle valvole
+      let pa = 0, c = 0, cop = 0;
+      if (t < S(14) + .9) {
+        cammina(adulto.root.position, aSotto, aBordo, t, S(14) + .02, .5);
+        c = 1 - liscia(prog(t, S(14) + .5, .4)); cop = 1 - liscia(prog(t, S(14) + .02, .3));
+        adulto.root.rotation.y = Math.PI;
+      } else {
+        pa = cammina(adulto.root.position, aBordo, gasP, t, S(14) + .9, 1.0);
+        adulto.root.rotation.y = Math.PI / 2;
+      }
+      adulto.posa(c, cop, liscia(prog(t, tMano - .3, .4)) * (1 - liscia(prog(t, tMano + 1.5, .4))), pa);
     }
     // pianerottolo (scena 14): croce sull'ascensore, la persona scende le scale tenendosi al corrimano
     pianerottolo.visible = xAsc.visible = xScale.visible = ospite.root.visible = k === 14 && t > tEsci;
