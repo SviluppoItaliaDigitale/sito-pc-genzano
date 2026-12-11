@@ -891,7 +891,7 @@ SOTT.forEach(f => {
   scheda('ipo', 'Magnitudo', 'L’ENERGIA LIBERATA', inG(gM, IPO.x, IPO.y, IPO.z), vs(230, -170), tMag, E(7) - .3, AMBRA);
   scheda('sola', 'Una sola', 'PER OGNI TERREMOTO', null, null, tSola, E(7) - .3, AMBRA, 'alto');
   // 8
-  scheda('int', 'Intensità', 'GLI EFFETTI, PAESE PER PAESE', inG(gM, 7, 3.6, -6), vs(-120, -300), tInt + .4, tTer - .2, ARANCIO);
+  scheda('int', 'Intensità', 'GLI EFFETTI, PAESE PER PAESE', inG(gM, 7, 3.6, -6), vs(-120, -300), Math.max(tInt + .4, S(8) + 1.6), tTer - .2, ARANCIO);
   scheda('soffice', 'Terreno soffice e cime', 'LO SCUOTIMENTO È MAGGIORE', inG(gM, 31, 1.8, -11), vs(-200, -260), tSof, E(8) - .3, ARANCIO);
   // 9
   scheda('prev', 'Nessuno può prevederlo', 'QUANDO, DOVE, CON QUALE FORZA', null, null, tPrev, tAnn - 1.25, ROSSO);
