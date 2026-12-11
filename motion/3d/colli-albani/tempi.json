@@ -1,0 +1,69 @@
+{
+ "scene": [
+  {
+   "inizio": 0.0,
+   "durata": 13.46
+  },
+  {
+   "inizio": 13.46,
+   "durata": 14.71
+  },
+  {
+   "inizio": 28.17,
+   "durata": 12.67
+  },
+  {
+   "inizio": 40.84,
+   "durata": 16.61
+  },
+  {
+   "inizio": 57.45,
+   "durata": 10.51
+  },
+  {
+   "inizio": 67.96,
+   "durata": 12.97
+  },
+  {
+   "inizio": 80.93,
+   "durata": 22.21
+  },
+  {
+   "inizio": 103.14,
+   "durata": 12.67
+  },
+  {
+   "inizio": 115.81,
+   "durata": 17.91
+  },
+  {
+   "inizio": 133.72,
+   "durata": 13.18
+  },
+  {
+   "inizio": 146.9,
+   "durata": 11.81
+  },
+  {
+   "inizio": 158.71,
+   "durata": 13.44
+  },
+  {
+   "inizio": 172.15,
+   "durata": 12.57
+  },
+  {
+   "inizio": 184.72,
+   "durata": 12.31
+  },
+  {
+   "inizio": 197.03,
+   "durata": 12.06
+  },
+  {
+   "inizio": 209.09,
+   "durata": 15.46
+  }
+ ],
+ "totale": 224.55
+}

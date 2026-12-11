@@ -1,0 +1,2139 @@
+[
+ {
+  "n": 1,
+  "testo": "Nòtte, a Genzano. Un bicchière vibra, il lampadario oscilla per un àttimo. Poi, in tciàtt: l'avéte sentita?",
+  "schermo": "Notte, a Genzano. Un bicchiere vibra, il lampadario oscilla per un attimo. Poi, in chat: «l'avete sentita?».",
+  "file": "line_1.wav",
+  "ripresa": "line_1_take_1.wav",
+  "durata": 9.86,
+  "somiglianza": 0.98,
+  "sentito": "Notte, agenza no. Un bicchiere vibra, il lampadario o scilla per un attimo. Poi in chat, l'avete sentita.",
+  "parole": [
+   {
+    "w": "Nòtte,",
+    "t0": 0.0,
+    "t1": 0.622
+   },
+   {
+    "w": "a",
+    "t0": 0.622,
+    "t1": 0.8
+   },
+   {
+    "w": "Genzano.",
+    "t0": 0.8,
+    "t1": 1.6
+   },
+   {
+    "w": "Un",
+    "t0": 1.6,
+    "t1": 1.867
+   },
+   {
+    "w": "bicchière",
+    "t0": 1.867,
+    "t1": 2.756
+   },
+   {
+    "w": "vibra,",
+    "t0": 2.756,
+    "t1": 3.378
+   },
+   {
+    "w": "il",
+    "t0": 3.378,
+    "t1": 3.644
+   },
+   {
+    "w": "lampadario",
+    "t0": 3.644,
+    "t1": 4.622
+   },
+   {
+    "w": "oscilla",
+    "t0": 4.622,
+    "t1": 5.333
+   },
+   {
+    "w": "per",
+    "t0": 5.333,
+    "t1": 5.689
+   },
+   {
+    "w": "un",
+    "t0": 5.689,
+    "t1": 5.956
+   },
+   {
+    "w": "àttimo.",
+    "t0": 5.956,
+    "t1": 6.667
+   },
+   {
+    "w": "Poi,",
+    "t0": 6.667,
+    "t1": 7.111
+   },
+   {
+    "w": "in",
+    "t0": 7.111,
+    "t1": 7.378
+   },
+   {
+    "w": "tciàtt:",
+    "t0": 7.378,
+    "t1": 8.089
+   },
+   {
+    "w": "l'avéte",
+    "t0": 8.089,
+    "t1": 8.8
+   },
+   {
+    "w": "sentita?",
+    "t0": 8.8,
+    "t1": 9.6
+   }
+  ]
+ },
+ {
+  "n": 2,
+  "testo": "Qui la tèrra trema perché viviamo sopra un vulcàno: i Còlli Albani. I laghi di Albano e di Nèmi sono antichi cratèri, e Genzano sta sul bôrdo di qüéllo di Nèmi!",
+  "schermo": "Qui la terra trema perché viviamo sopra un vulcano: i Colli Albani. I laghi di Albano e di Nemi sono antichi crateri, e Genzano sta sul bordo di quello di Nemi.",
+  "file": "line_2.wav",
+  "ripresa": "line_2_take_2.wav",
+  "durata": 10.91,
+  "somiglianza": 0.99,
+  "sentito": "Qui la terra trema perché viviamo sopra un vulcano, i colli albani. I laghi di albano e di nemmi sono antichi crateri e Genzano sta sul bordo di quello di nemmi.",
+  "parole": [
+   {
+    "w": "Qui",
+    "t0": 0.0,
+    "t1": 0.16
+   },
+   {
+    "w": "la",
+    "t0": 0.16,
+    "t1": 0.32
+   },
+   {
+    "w": "tèrra",
+    "t0": 0.32,
+    "t1": 0.52
+   },
+   {
+    "w": "trema",
+    "t0": 0.52,
+    "t1": 0.96
+   },
+   {
+    "w": "perché",
+    "t0": 0.96,
+    "t1": 1.18
+   },
+   {
+    "w": "viviamo",
+    "t0": 1.18,
+    "t1": 1.56
+   },
+   {
+    "w": "sopra",
+    "t0": 1.56,
+    "t1": 1.86
+   },
+   {
+    "w": "un",
+    "t0": 1.86,
+    "t1": 1.98
+   },
+   {
+    "w": "vulcàno:",
+    "t0": 1.98,
+    "t1": 2.5
+   },
+   {
+    "w": "i",
+    "t0": 3.02,
+    "t1": 3.14
+   },
+   {
+    "w": "Còlli",
+    "t0": 3.14,
+    "t1": 3.44
+   },
+   {
+    "w": "Albani.",
+    "t0": 3.44,
+    "t1": 3.9
+   },
+   {
+    "w": "I",
+    "t0": 4.94,
+    "t1": 5.06
+   },
+   {
+    "w": "laghi",
+    "t0": 5.06,
+    "t1": 5.32
+   },
+   {
+    "w": "di",
+    "t0": 5.32,
+    "t1": 5.42
+   },
+   {
+    "w": "Albano",
+    "t0": 5.42,
+    "t1": 5.8
+   },
+   {
+    "w": "e",
+    "t0": 5.8,
+    "t1": 5.88
+   },
+   {
+    "w": "di",
+    "t0": 5.88,
+    "t1": 6.0
+   },
+   {
+    "w": "Nèmi",
+    "t0": 6.0,
+    "t1": 6.34
+   },
+   {
+    "w": "sono",
+    "t0": 6.34,
+    "t1": 6.54
+   },
+   {
+    "w": "antichi",
+    "t0": 6.54,
+    "t1": 6.92
+   },
+   {
+    "w": "cratèri,",
+    "t0": 6.92,
+    "t1": 7.66
+   },
+   {
+    "w": "e",
+    "t0": 7.66,
+    "t1": 8.0
+   },
+   {
+    "w": "Genzano",
+    "t0": 8.0,
+    "t1": 8.48
+   },
+   {
+    "w": "sta",
+    "t0": 8.48,
+    "t1": 8.66
+   },
+   {
+    "w": "sul",
+    "t0": 8.66,
+    "t1": 8.88
+   },
+   {
+    "w": "bôrdo",
+    "t0": 8.88,
+    "t1": 9.24
+   },
+   {
+    "w": "di",
+    "t0": 9.24,
+    "t1": 9.42
+   },
+   {
+    "w": "qüéllo",
+    "t0": 9.42,
+    "t1": 9.7
+   },
+   {
+    "w": "di",
+    "t0": 9.7,
+    "t1": 9.9
+   },
+   {
+    "w": "Nèmi!",
+    "t0": 9.9,
+    "t1": 10.4
+   }
+  ]
+ },
+ {
+  "n": 3,
+  "testo": "L'ùltima eruzione risale a circa trentaseimila anni fa; per l'i, ènne, gi, vu il vulcàno è quiescènte: non è spénto!",
+  "schermo": "L'ultima eruzione risale a circa 36.000 anni fa. Per l'INGV il vulcano è quiescente: non è spento.",
+  "file": "line_3.wav",
+  "ripresa": "line_3_take_2.wav",
+  "durata": 9.67,
+  "somiglianza": 0.96,
+  "sentito": "L'ultima eruzione risale a circa 36.000 anni fa, per lì, N, G. V, il vulcano è crescente, non è spento.",
+  "parole": [
+   {
+    "w": "L'ùltima",
+    "t0": 0.0,
+    "t1": 0.729
+   },
+   {
+    "w": "eruzione",
+    "t0": 0.729,
+    "t1": 1.458
+   },
+   {
+    "w": "risale",
+    "t0": 1.458,
+    "t1": 2.026
+   },
+   {
+    "w": "a",
+    "t0": 2.026,
+    "t1": 2.188
+   },
+   {
+    "w": "circa",
+    "t0": 2.188,
+    "t1": 2.674
+   },
+   {
+    "w": "trentaseimila",
+    "t0": 2.674,
+    "t1": 3.808
+   },
+   {
+    "w": "anni",
+    "t0": 3.808,
+    "t1": 4.213
+   },
+   {
+    "w": "fa;",
+    "t0": 4.213,
+    "t1": 4.537
+   },
+   {
+    "w": "per",
+    "t0": 4.537,
+    "t1": 4.862
+   },
+   {
+    "w": "l'i,",
+    "t0": 4.862,
+    "t1": 5.267
+   },
+   {
+    "w": "ènne,",
+    "t0": 5.267,
+    "t1": 5.753
+   },
+   {
+    "w": "gi,",
+    "t0": 5.753,
+    "t1": 6.077
+   },
+   {
+    "w": "vu",
+    "t0": 6.077,
+    "t1": 6.32
+   },
+   {
+    "w": "il",
+    "t0": 6.32,
+    "t1": 6.563
+   },
+   {
+    "w": "vulcàno",
+    "t0": 6.563,
+    "t1": 7.211
+   },
+   {
+    "w": "è",
+    "t0": 7.211,
+    "t1": 7.373
+   },
+   {
+    "w": "quiescènte:",
+    "t0": 7.373,
+    "t1": 8.346
+   },
+   {
+    "w": "non",
+    "t0": 8.346,
+    "t1": 8.67
+   },
+   {
+    "w": "è",
+    "t0": 8.67,
+    "t1": 8.832
+   },
+   {
+    "w": "spénto!",
+    "t0": 8.832,
+    "t1": 9.48
+   }
+  ]
+ },
+ {
+  "n": 4,
+  "testo": "Sôtto di noi cìrcolano ancora acque calde e gas, e in alcuni punti il suòlo si solleva piano; l'i, ènne, gi, vu lo misura con stazioni gi, pi, èsse e con i satèlliti.",
+  "schermo": "Sotto di noi circolano ancora acque calde e gas, e in alcuni punti il suolo si solleva piano. L'INGV lo misura con stazioni GPS e con i satelliti.",
+  "file": "line_4.wav",
+  "ripresa": "line_4_take_1.wav",
+  "durata": 12.41,
+  "somiglianza": 0.97,
+  "sentito": "Sotto di noi circolano ancora acqui calde e gas e in alcuni punti il suolo si solleva piano, lì NG. Bullo misura con stazioni G, P, S e con i satelliti.",
+  "parole": [
+   {
+    "w": "Sôtto",
+    "t0": 0.0,
+    "t1": 0.438
+   },
+   {
+    "w": "di",
+    "t0": 0.438,
+    "t1": 0.656
+   },
+   {
+    "w": "noi",
+    "t0": 0.656,
+    "t1": 0.948
+   },
+   {
+    "w": "cìrcolano",
+    "t0": 0.948,
+    "t1": 1.677
+   },
+   {
+    "w": "ancora",
+    "t0": 1.677,
+    "t1": 2.188
+   },
+   {
+    "w": "acque",
+    "t0": 2.188,
+    "t1": 2.626
+   },
+   {
+    "w": "calde",
+    "t0": 2.626,
+    "t1": 3.063
+   },
+   {
+    "w": "e",
+    "t0": 3.063,
+    "t1": 3.209
+   },
+   {
+    "w": "gas,",
+    "t0": 3.209,
+    "t1": 3.574
+   },
+   {
+    "w": "e",
+    "t0": 3.574,
+    "t1": 3.72
+   },
+   {
+    "w": "in",
+    "t0": 3.72,
+    "t1": 3.938
+   },
+   {
+    "w": "alcuni",
+    "t0": 3.938,
+    "t1": 4.449
+   },
+   {
+    "w": "punti",
+    "t0": 4.449,
+    "t1": 4.887
+   },
+   {
+    "w": "il",
+    "t0": 4.887,
+    "t1": 5.105
+   },
+   {
+    "w": "suòlo",
+    "t0": 5.105,
+    "t1": 5.543
+   },
+   {
+    "w": "si",
+    "t0": 5.543,
+    "t1": 5.762
+   },
+   {
+    "w": "solleva",
+    "t0": 5.762,
+    "t1": 6.345
+   },
+   {
+    "w": "piano;",
+    "t0": 6.345,
+    "t1": 6.856
+   },
+   {
+    "w": "l'i,",
+    "t0": 6.856,
+    "t1": 7.22
+   },
+   {
+    "w": "ènne,",
+    "t0": 7.22,
+    "t1": 7.658
+   },
+   {
+    "w": "gi,",
+    "t0": 7.658,
+    "t1": 7.95
+   },
+   {
+    "w": "vu",
+    "t0": 7.95,
+    "t1": 8.169
+   },
+   {
+    "w": "lo",
+    "t0": 8.169,
+    "t1": 8.387
+   },
+   {
+    "w": "misura",
+    "t0": 8.387,
+    "t1": 8.898
+   },
+   {
+    "w": "con",
+    "t0": 8.898,
+    "t1": 9.19
+   },
+   {
+    "w": "stazioni",
+    "t0": 9.19,
+    "t1": 9.846
+   },
+   {
+    "w": "gi,",
+    "t0": 9.846,
+    "t1": 10.138
+   },
+   {
+    "w": "pi,",
+    "t0": 10.138,
+    "t1": 10.43
+   },
+   {
+    "w": "èsse",
+    "t0": 10.43,
+    "t1": 10.794
+   },
+   {
+    "w": "e",
+    "t0": 10.794,
+    "t1": 10.94
+   },
+   {
+    "w": "con",
+    "t0": 10.94,
+    "t1": 11.232
+   },
+   {
+    "w": "i",
+    "t0": 11.232,
+    "t1": 11.378
+   },
+   {
+    "w": "satèlliti.",
+    "t0": 11.378,
+    "t1": 12.18
+   }
+  ]
+ },
+ {
+  "n": 5,
+  "testo": "Per qüésto qui la tèrra trema soprattutto a sciàmi: tante scòsse, di sòlito pìccole, vicine nel tèmpo!",
+  "schermo": "Per questo qui la terra trema soprattutto a sciami: tante scosse, di solito piccole, vicine nel tempo.",
+  "file": "line_5.wav",
+  "ripresa": "line_5_take_2.wav",
+  "durata": 6.71,
+  "somiglianza": 0.98,
+  "sentito": "Per questo qui la terra trema soprattutto a Xiaomi, tante scosse, di solito piccole, vicine nel tempo.",
+  "parole": [
+   {
+    "w": "Per",
+    "t0": 0.0,
+    "t1": 0.1
+   },
+   {
+    "w": "qüésto",
+    "t0": 0.1,
+    "t1": 0.38
+   },
+   {
+    "w": "qui",
+    "t0": 0.38,
+    "t1": 0.64
+   },
+   {
+    "w": "la",
+    "t0": 0.64,
+    "t1": 0.8
+   },
+   {
+    "w": "tèrra",
+    "t0": 0.8,
+    "t1": 1.0
+   },
+   {
+    "w": "trema",
+    "t0": 1.0,
+    "t1": 1.34
+   },
+   {
+    "w": "soprattutto",
+    "t0": 1.34,
+    "t1": 1.66
+   },
+   {
+    "w": "a",
+    "t0": 1.66,
+    "t1": 2.0
+   },
+   {
+    "w": "sciàmi:",
+    "t0": 2.0,
+    "t1": 2.36
+   },
+   {
+    "w": "tante",
+    "t0": 2.78,
+    "t1": 3.06
+   },
+   {
+    "w": "scòsse,",
+    "t0": 3.06,
+    "t1": 3.62
+   },
+   {
+    "w": "di",
+    "t0": 4.04,
+    "t1": 4.12
+   },
+   {
+    "w": "sòlito",
+    "t0": 4.12,
+    "t1": 4.48
+   },
+   {
+    "w": "pìccole,",
+    "t0": 4.48,
+    "t1": 5.02
+   },
+   {
+    "w": "vicine",
+    "t0": 5.08,
+    "t1": 5.38
+   },
+   {
+    "w": "nel",
+    "t0": 5.38,
+    "t1": 5.58
+   },
+   {
+    "w": "tèmpo!",
+    "t0": 5.58,
+    "t1": 6.0
+   }
+  ]
+ },
+ {
+  "n": 6,
+  "testo": "Il più studiato è qüéllo del millenovecentoottantanòve: più di tremila scòsse in circa un anno; le più fòrti èbbero magnitudo tre vìrgola nòve!",
+  "schermo": "Il più studiato è quello del 1989: più di 3.000 scosse in circa un anno. Le più forti ebbero magnitudo 3,9.",
+  "file": "line_6.wav",
+  "ripresa": "line_6_take_2.wav",
+  "durata": 8.97,
+  "somiglianza": 1.0,
+  "sentito": "Il più studiato è quello del 1989, più di 3.000 scosse in circa un anno, le più forti ebbero magnitudo 3,9.",
+  "parole": [
+   {
+    "w": "Il",
+    "t0": 0.0,
+    "t1": 0.16
+   },
+   {
+    "w": "più",
+    "t0": 0.16,
+    "t1": 0.28
+   },
+   {
+    "w": "studiato",
+    "t0": 0.28,
+    "t1": 0.78
+   },
+   {
+    "w": "è",
+    "t0": 0.78,
+    "t1": 0.9
+   },
+   {
+    "w": "qüéllo",
+    "t0": 0.9,
+    "t1": 1.22
+   },
+   {
+    "w": "del",
+    "t0": 1.22,
+    "t1": 1.44
+   },
+   {
+    "w": "millenovecentoottantanòve:",
+    "t0": 1.44,
+    "t1": 2.48
+   },
+   {
+    "w": "più",
+    "t0": 3.26,
+    "t1": 3.5
+   },
+   {
+    "w": "di",
+    "t0": 3.5,
+    "t1": 3.66
+   },
+   {
+    "w": "tremila",
+    "t0": 3.66,
+    "t1": 3.86
+   },
+   {
+    "w": "scòsse",
+    "t0": 3.86,
+    "t1": 4.02
+   },
+   {
+    "w": "in",
+    "t0": 4.02,
+    "t1": 4.38
+   },
+   {
+    "w": "circa",
+    "t0": 4.38,
+    "t1": 4.52
+   },
+   {
+    "w": "un",
+    "t0": 4.52,
+    "t1": 4.7
+   },
+   {
+    "w": "anno;",
+    "t0": 4.7,
+    "t1": 4.96
+   },
+   {
+    "w": "le",
+    "t0": 4.96,
+    "t1": 5.26
+   },
+   {
+    "w": "più",
+    "t0": 5.6,
+    "t1": 5.78
+   },
+   {
+    "w": "fòrti",
+    "t0": 5.78,
+    "t1": 5.92
+   },
+   {
+    "w": "èbbero",
+    "t0": 5.92,
+    "t1": 6.38
+   },
+   {
+    "w": "magnitudo",
+    "t0": 6.38,
+    "t1": 6.66
+   },
+   {
+    "w": "tre",
+    "t0": 6.66,
+    "t1": 7.14
+   },
+   {
+    "w": "vìrgola",
+    "t0": 7.14,
+    "t1": 7.4
+   },
+   {
+    "w": "nòve!",
+    "t0": 7.4,
+    "t1": 8.1
+   }
+  ]
+ },
+ {
+  "n": 7,
+  "testo": "Ma la stòria ricòrda anche scòsse più fòrti. Il ventisèi agosto milleottocentosèi un terremòto di magnitudo cinque vìrgola sèi colpì i Còlli Albani. A Genzano raggiunse l'ottavo grado della scala Mercalli: gravi danni, con mòrti e feriti.",
+  "schermo": "Ma la storia ricorda anche scosse più forti. Il 26 agosto 1806 un terremoto di magnitudo 5,6 colpì i Colli Albani. A Genzano raggiunse l'ottavo grado della scala Mercalli: gravi danni, con morti e feriti.",
+  "file": "line_7.wav",
+  "ripresa": "line_7_take_3.wav",
+  "durata": 18.41,
+  "somiglianza": 1.0,
+  "sentito": "ma la storia ricorda anche scosse più forti. Il 26 agosto 1806, un terremoto di magnitudo 5,6 colpi colli albani. A Genzano raggiunse l'ottavo grado della Scala Mercalli, gravi danni con morti e feriti.",
+  "parole": [
+   {
+    "w": "Ma",
+    "t0": 0.0,
+    "t1": 0.228
+   },
+   {
+    "w": "la",
+    "t0": 0.228,
+    "t1": 0.456
+   },
+   {
+    "w": "stòria",
+    "t0": 0.456,
+    "t1": 0.988
+   },
+   {
+    "w": "ricòrda",
+    "t0": 0.988,
+    "t1": 1.596
+   },
+   {
+    "w": "anche",
+    "t0": 1.596,
+    "t1": 2.052
+   },
+   {
+    "w": "scòsse",
+    "t0": 2.052,
+    "t1": 2.583
+   },
+   {
+    "w": "più",
+    "t0": 2.583,
+    "t1": 2.887
+   },
+   {
+    "w": "fòrti.",
+    "t0": 2.887,
+    "t1": 3.419
+   },
+   {
+    "w": "Il",
+    "t0": 3.419,
+    "t1": 3.647
+   },
+   {
+    "w": "ventisèi",
+    "t0": 3.647,
+    "t1": 4.331
+   },
+   {
+    "w": "agosto",
+    "t0": 4.331,
+    "t1": 4.863
+   },
+   {
+    "w": "milleottocentosèi",
+    "t0": 4.863,
+    "t1": 6.231
+   },
+   {
+    "w": "un",
+    "t0": 6.231,
+    "t1": 6.459
+   },
+   {
+    "w": "terremòto",
+    "t0": 6.459,
+    "t1": 7.218
+   },
+   {
+    "w": "di",
+    "t0": 7.218,
+    "t1": 7.446
+   },
+   {
+    "w": "magnitudo",
+    "t0": 7.446,
+    "t1": 8.206
+   },
+   {
+    "w": "cinque",
+    "t0": 8.206,
+    "t1": 8.738
+   },
+   {
+    "w": "vìrgola",
+    "t0": 8.738,
+    "t1": 9.346
+   },
+   {
+    "w": "sèi",
+    "t0": 9.346,
+    "t1": 9.65
+   },
+   {
+    "w": "colpì",
+    "t0": 9.65,
+    "t1": 10.106
+   },
+   {
+    "w": "i",
+    "t0": 10.106,
+    "t1": 10.258
+   },
+   {
+    "w": "Còlli",
+    "t0": 10.258,
+    "t1": 10.714
+   },
+   {
+    "w": "Albani.",
+    "t0": 10.714,
+    "t1": 11.322
+   },
+   {
+    "w": "A",
+    "t0": 11.322,
+    "t1": 11.473
+   },
+   {
+    "w": "Genzano",
+    "t0": 11.473,
+    "t1": 12.081
+   },
+   {
+    "w": "raggiunse",
+    "t0": 12.081,
+    "t1": 12.841
+   },
+   {
+    "w": "l'ottavo",
+    "t0": 12.841,
+    "t1": 13.525
+   },
+   {
+    "w": "grado",
+    "t0": 13.525,
+    "t1": 13.981
+   },
+   {
+    "w": "della",
+    "t0": 13.981,
+    "t1": 14.437
+   },
+   {
+    "w": "scala",
+    "t0": 14.437,
+    "t1": 14.893
+   },
+   {
+    "w": "Mercalli:",
+    "t0": 14.893,
+    "t1": 15.653
+   },
+   {
+    "w": "gravi",
+    "t0": 15.653,
+    "t1": 16.108
+   },
+   {
+    "w": "danni,",
+    "t0": 16.108,
+    "t1": 16.64
+   },
+   {
+    "w": "con",
+    "t0": 16.64,
+    "t1": 16.944
+   },
+   {
+    "w": "mòrti",
+    "t0": 16.944,
+    "t1": 17.4
+   },
+   {
+    "w": "e",
+    "t0": 17.4,
+    "t1": 17.552
+   },
+   {
+    "w": "feriti.",
+    "t0": 17.552,
+    "t1": 18.16
+   }
+  ]
+ },
+ {
+  "n": 8,
+  "testo": "Dôpo una scòssa leggiamo due nùmeri divèrsi. La magnitudo misura l'energìa liberata: è una sôla per ôgni terremòto.",
+  "schermo": "Dopo una scossa leggiamo due numeri diversi. La magnitudo misura l'energia liberata: è una sola per ogni terremoto.",
+  "file": "line_8.wav",
+  "ripresa": "line_8_take_1.wav",
+  "durata": 9.27,
+  "somiglianza": 1.0,
+  "sentito": "Dopo una scossa, leggiamo due numeri diversi. La magnitudo misura l'energia liberata, è una sola per ogni terremoto.",
+  "parole": [
+   {
+    "w": "Dôpo",
+    "t0": 0.0,
+    "t1": 0.388
+   },
+   {
+    "w": "una",
+    "t0": 0.388,
+    "t1": 0.698
+   },
+   {
+    "w": "scòssa",
+    "t0": 0.698,
+    "t1": 1.241
+   },
+   {
+    "w": "leggiamo",
+    "t0": 1.241,
+    "t1": 1.94
+   },
+   {
+    "w": "due",
+    "t0": 1.94,
+    "t1": 2.25
+   },
+   {
+    "w": "nùmeri",
+    "t0": 2.25,
+    "t1": 2.793
+   },
+   {
+    "w": "divèrsi.",
+    "t0": 2.793,
+    "t1": 3.491
+   },
+   {
+    "w": "La",
+    "t0": 3.491,
+    "t1": 3.724
+   },
+   {
+    "w": "magnitudo",
+    "t0": 3.724,
+    "t1": 4.5
+   },
+   {
+    "w": "misura",
+    "t0": 4.5,
+    "t1": 5.043
+   },
+   {
+    "w": "l'energìa",
+    "t0": 5.043,
+    "t1": 5.819
+   },
+   {
+    "w": "liberata:",
+    "t0": 5.819,
+    "t1": 6.595
+   },
+   {
+    "w": "è",
+    "t0": 6.595,
+    "t1": 6.75
+   },
+   {
+    "w": "una",
+    "t0": 6.75,
+    "t1": 7.06
+   },
+   {
+    "w": "sôla",
+    "t0": 7.06,
+    "t1": 7.448
+   },
+   {
+    "w": "per",
+    "t0": 7.448,
+    "t1": 7.759
+   },
+   {
+    "w": "ôgni",
+    "t0": 7.759,
+    "t1": 8.147
+   },
+   {
+    "w": "terremòto.",
+    "t0": 8.147,
+    "t1": 9.0
+   }
+  ]
+ },
+ {
+  "n": 9,
+  "testo": "L'intensità descrive gli effètti su persone e case, e cambia da un paése all'altro; dipende dalla distanza, dalla profondità e dal terréno: sui terréni sòffici e in cima ai rilièvi lo scuotiménto è maggiore.",
+  "schermo": "L'intensità descrive gli effetti su persone e case, e cambia da un paese all'altro. Dipende dalla distanza, dalla profondità e dal terreno: sui terreni soffici e in cima ai rilievi lo scuotimento è maggiore.",
+  "file": "line_9.wav",
+  "ripresa": "line_9_take_1.wav",
+  "durata": 14.31,
+  "somiglianza": 1.0,
+  "sentito": "L'intensità descrive gli effetti su persone e case e cambia da un paese all'altro. Dipende dalla distanza, dalla profondità e dal terreno. Sui terreni soffici e in cima ai rilievi lo scuotimento è maggiore.",
+  "parole": [
+   {
+    "w": "L'intensità",
+    "t0": 0.0,
+    "t1": 0.817
+   },
+   {
+    "w": "descrive",
+    "t0": 0.817,
+    "t1": 1.43
+   },
+   {
+    "w": "gli",
+    "t0": 1.43,
+    "t1": 1.702
+   },
+   {
+    "w": "effètti",
+    "t0": 1.702,
+    "t1": 2.247
+   },
+   {
+    "w": "su",
+    "t0": 2.247,
+    "t1": 2.451
+   },
+   {
+    "w": "persone",
+    "t0": 2.451,
+    "t1": 2.995
+   },
+   {
+    "w": "e",
+    "t0": 2.995,
+    "t1": 3.132
+   },
+   {
+    "w": "case,",
+    "t0": 3.132,
+    "t1": 3.54
+   },
+   {
+    "w": "e",
+    "t0": 3.54,
+    "t1": 3.676
+   },
+   {
+    "w": "cambia",
+    "t0": 3.676,
+    "t1": 4.153
+   },
+   {
+    "w": "da",
+    "t0": 4.153,
+    "t1": 4.357
+   },
+   {
+    "w": "un",
+    "t0": 4.357,
+    "t1": 4.561
+   },
+   {
+    "w": "paése",
+    "t0": 4.561,
+    "t1": 4.97
+   },
+   {
+    "w": "all'altro;",
+    "t0": 4.97,
+    "t1": 5.718
+   },
+   {
+    "w": "dipende",
+    "t0": 5.718,
+    "t1": 6.263
+   },
+   {
+    "w": "dalla",
+    "t0": 6.263,
+    "t1": 6.672
+   },
+   {
+    "w": "distanza,",
+    "t0": 6.672,
+    "t1": 7.352
+   },
+   {
+    "w": "dalla",
+    "t0": 7.352,
+    "t1": 7.761
+   },
+   {
+    "w": "profondità",
+    "t0": 7.761,
+    "t1": 8.51
+   },
+   {
+    "w": "e",
+    "t0": 8.51,
+    "t1": 8.646
+   },
+   {
+    "w": "dal",
+    "t0": 8.646,
+    "t1": 8.918
+   },
+   {
+    "w": "terréno:",
+    "t0": 8.918,
+    "t1": 9.531
+   },
+   {
+    "w": "sui",
+    "t0": 9.531,
+    "t1": 9.803
+   },
+   {
+    "w": "terréni",
+    "t0": 9.803,
+    "t1": 10.348
+   },
+   {
+    "w": "sòffici",
+    "t0": 10.348,
+    "t1": 10.892
+   },
+   {
+    "w": "e",
+    "t0": 10.892,
+    "t1": 11.028
+   },
+   {
+    "w": "in",
+    "t0": 11.028,
+    "t1": 11.233
+   },
+   {
+    "w": "cima",
+    "t0": 11.233,
+    "t1": 11.573
+   },
+   {
+    "w": "ai",
+    "t0": 11.573,
+    "t1": 11.777
+   },
+   {
+    "w": "rilièvi",
+    "t0": 11.777,
+    "t1": 12.322
+   },
+   {
+    "w": "lo",
+    "t0": 12.322,
+    "t1": 12.526
+   },
+   {
+    "w": "scuotiménto",
+    "t0": 12.526,
+    "t1": 13.343
+   },
+   {
+    "w": "è",
+    "t0": 13.343,
+    "t1": 13.479
+   },
+   {
+    "w": "maggiore.",
+    "t0": 13.479,
+    "t1": 14.16
+   }
+  ]
+ },
+ {
+  "n": 10,
+  "testo": "Nessuno può prevedére quando, dôve e con quale fòrza arriverà un terremòto. Chi annuncia una scòssa per un giorno preciso non ha basi scientìfiche.",
+  "schermo": "Nessuno può prevedere quando, dove e con quale forza arriverà un terremoto. Chi annuncia una scossa per un giorno preciso non ha basi scientifiche.",
+  "file": "line_10.wav",
+  "ripresa": "line_10_take_1.wav",
+  "durata": 10.18,
+  "somiglianza": 1.0,
+  "sentito": "Nessuno può prevedere quando, dove e con quale forza arriverà un terremoto. Chi annuncia una scossa per un giorno preciso non ha basi scientifiche.",
+  "parole": [
+   {
+    "w": "Nessuno",
+    "t0": 0.0,
+    "t1": 0.54
+   },
+   {
+    "w": "può",
+    "t0": 0.54,
+    "t1": 0.74
+   },
+   {
+    "w": "prevedére",
+    "t0": 0.74,
+    "t1": 1.22
+   },
+   {
+    "w": "quando,",
+    "t0": 1.22,
+    "t1": 1.48
+   },
+   {
+    "w": "dôve",
+    "t0": 1.78,
+    "t1": 2.3
+   },
+   {
+    "w": "e",
+    "t0": 2.3,
+    "t1": 2.62
+   },
+   {
+    "w": "con",
+    "t0": 2.62,
+    "t1": 2.82
+   },
+   {
+    "w": "quale",
+    "t0": 2.82,
+    "t1": 3.14
+   },
+   {
+    "w": "fòrza",
+    "t0": 3.14,
+    "t1": 3.6
+   },
+   {
+    "w": "arriverà",
+    "t0": 3.6,
+    "t1": 4.08
+   },
+   {
+    "w": "un",
+    "t0": 4.08,
+    "t1": 4.24
+   },
+   {
+    "w": "terremòto.",
+    "t0": 4.24,
+    "t1": 4.92
+   },
+   {
+    "w": "Chi",
+    "t0": 5.94,
+    "t1": 6.14
+   },
+   {
+    "w": "annuncia",
+    "t0": 6.14,
+    "t1": 6.66
+   },
+   {
+    "w": "una",
+    "t0": 6.66,
+    "t1": 6.82
+   },
+   {
+    "w": "scòssa",
+    "t0": 6.82,
+    "t1": 7.18
+   },
+   {
+    "w": "per",
+    "t0": 7.18,
+    "t1": 7.4
+   },
+   {
+    "w": "un",
+    "t0": 7.4,
+    "t1": 7.52
+   },
+   {
+    "w": "giorno",
+    "t0": 7.52,
+    "t1": 7.72
+   },
+   {
+    "w": "preciso",
+    "t0": 7.72,
+    "t1": 8.26
+   },
+   {
+    "w": "non",
+    "t0": 8.26,
+    "t1": 8.78
+   },
+   {
+    "w": "ha",
+    "t0": 8.78,
+    "t1": 8.94
+   },
+   {
+    "w": "basi",
+    "t0": 8.94,
+    "t1": 9.24
+   },
+   {
+    "w": "scientìfiche.",
+    "t0": 9.24,
+    "t1": 9.98
+   }
+  ]
+ },
+ {
+  "n": 11,
+  "testo": "Si può però stimare la pericolosità. Genzano è in zòna sìsmica due, sottozòna due bi: qui fòrti terremòti sono possìbili.",
+  "schermo": "Si può però stimare la pericolosità. Genzano è in zona sismica 2, sottozona 2B: qui forti terremoti sono possibili.",
+  "file": "line_11.wav",
+  "ripresa": "line_11_take_1.wav",
+  "durata": 8.61,
+  "somiglianza": 1.0,
+  "sentito": "Si può però stimare la pericolosità. Genzano è in zona sismica 2, sotto zona 2B. Qui forti terremoti sono possibili.",
+  "parole": [
+   {
+    "w": "Si",
+    "t0": 0.0,
+    "t1": 0.14
+   },
+   {
+    "w": "può",
+    "t0": 0.14,
+    "t1": 0.32
+   },
+   {
+    "w": "però",
+    "t0": 0.32,
+    "t1": 0.48
+   },
+   {
+    "w": "stimare",
+    "t0": 0.48,
+    "t1": 0.98
+   },
+   {
+    "w": "la",
+    "t0": 0.98,
+    "t1": 1.12
+   },
+   {
+    "w": "pericolosità.",
+    "t0": 1.12,
+    "t1": 1.9
+   },
+   {
+    "w": "Genzano",
+    "t0": 2.84,
+    "t1": 3.46
+   },
+   {
+    "w": "è",
+    "t0": 3.46,
+    "t1": 3.58
+   },
+   {
+    "w": "in",
+    "t0": 3.58,
+    "t1": 3.66
+   },
+   {
+    "w": "zòna",
+    "t0": 3.66,
+    "t1": 3.84
+   },
+   {
+    "w": "sìsmica",
+    "t0": 3.84,
+    "t1": 4.36
+   },
+   {
+    "w": "due,",
+    "t0": 4.36,
+    "t1": 4.62
+   },
+   {
+    "w": "sottozòna",
+    "t0": 5.02,
+    "t1": 5.28
+   },
+   {
+    "w": "due",
+    "t0": 5.28,
+    "t1": 5.64
+   },
+   {
+    "w": "bi:",
+    "t0": 5.64,
+    "t1": 6.06
+   },
+   {
+    "w": "qui",
+    "t0": 6.58,
+    "t1": 6.8
+   },
+   {
+    "w": "fòrti",
+    "t0": 6.8,
+    "t1": 7.18
+   },
+   {
+    "w": "terremòti",
+    "t0": 7.18,
+    "t1": 7.62
+   },
+   {
+    "w": "sono",
+    "t0": 7.62,
+    "t1": 7.84
+   },
+   {
+    "w": "possìbili.",
+    "t0": 7.84,
+    "t1": 8.44
+   }
+  ]
+ },
+ {
+  "n": 12,
+  "testo": "Dôpo una scòssa, i dati giusti li dà l'i, ènne, gi, vu, su terremòti punto i, ènne, gi, vu punto i, ti; non le vôci sui sôscial!",
+  "schermo": "Dopo una scossa, i dati giusti li dà l'INGV, su terremoti.ingv.it. Non le voci sui social.",
+  "file": "line_12.wav",
+  "ripresa": "line_12_take_2.wav",
+  "durata": 10.44,
+  "somiglianza": 0.91,
+  "sentito": "Dopo una scossa, i dati giustili dà lì, N, G, V, su terrenoti punto privo, N, G, V, punto I, T, non le voci sui social.",
+  "parole": [
+   {
+    "w": "Dôpo",
+    "t0": 0.0,
+    "t1": 0.384
+   },
+   {
+    "w": "una",
+    "t0": 0.384,
+    "t1": 0.691
+   },
+   {
+    "w": "scòssa,",
+    "t0": 0.691,
+    "t1": 1.305
+   },
+   {
+    "w": "i",
+    "t0": 1.305,
+    "t1": 1.458
+   },
+   {
+    "w": "dati",
+    "t0": 1.458,
+    "t1": 1.842
+   },
+   {
+    "w": "giusti",
+    "t0": 1.842,
+    "t1": 2.379
+   },
+   {
+    "w": "li",
+    "t0": 2.379,
+    "t1": 2.609
+   },
+   {
+    "w": "dà",
+    "t0": 2.609,
+    "t1": 2.84
+   },
+   {
+    "w": "l'i,",
+    "t0": 2.84,
+    "t1": 3.223
+   },
+   {
+    "w": "ènne,",
+    "t0": 3.223,
+    "t1": 3.684
+   },
+   {
+    "w": "gi,",
+    "t0": 3.684,
+    "t1": 3.991
+   },
+   {
+    "w": "vu,",
+    "t0": 3.991,
+    "t1": 4.298
+   },
+   {
+    "w": "su",
+    "t0": 4.298,
+    "t1": 4.528
+   },
+   {
+    "w": "terremòti",
+    "t0": 4.528,
+    "t1": 5.295
+   },
+   {
+    "w": "punto",
+    "t0": 5.295,
+    "t1": 5.756
+   },
+   {
+    "w": "i,",
+    "t0": 5.756,
+    "t1": 5.986
+   },
+   {
+    "w": "ènne,",
+    "t0": 5.986,
+    "t1": 6.447
+   },
+   {
+    "w": "gi,",
+    "t0": 6.447,
+    "t1": 6.753
+   },
+   {
+    "w": "vu",
+    "t0": 6.753,
+    "t1": 6.984
+   },
+   {
+    "w": "punto",
+    "t0": 6.984,
+    "t1": 7.444
+   },
+   {
+    "w": "i,",
+    "t0": 7.444,
+    "t1": 7.674
+   },
+   {
+    "w": "ti;",
+    "t0": 7.674,
+    "t1": 7.981
+   },
+   {
+    "w": "non",
+    "t0": 7.981,
+    "t1": 8.288
+   },
+   {
+    "w": "le",
+    "t0": 8.288,
+    "t1": 8.519
+   },
+   {
+    "w": "vôci",
+    "t0": 8.519,
+    "t1": 8.902
+   },
+   {
+    "w": "sui",
+    "t0": 8.902,
+    "t1": 9.209
+   },
+   {
+    "w": "sôscial!",
+    "t0": 9.209,
+    "t1": 9.9
+   }
+  ]
+ },
+ {
+  "n": 13,
+  "testo": "Prepararsi conviène prima; fissa al muro mòbili alti e scaffali, metti gli oggètti pesanti in basso, e impara dôve si chiùdono gas, acqua e luce!",
+  "schermo": "Prepararsi conviene prima. Fissa al muro mobili alti e scaffali, metti gli oggetti pesanti in basso, e impara dove si chiudono gas, acqua e luce.",
+  "file": "line_13.wav",
+  "ripresa": "line_13_take_2.wav",
+  "durata": 8.97,
+  "somiglianza": 0.98,
+  "sentito": "Prepararsi conviene prima. Fissa il muro mobili alti e scaffali. Metti gli oggetti pesanti in basso e in paradove si chiudono gas, acqua e luce.",
+  "parole": [
+   {
+    "w": "Prepararsi",
+    "t0": 0.0,
+    "t1": 0.52
+   },
+   {
+    "w": "conviène",
+    "t0": 0.52,
+    "t1": 0.92
+   },
+   {
+    "w": "prima;",
+    "t0": 0.92,
+    "t1": 1.24
+   },
+   {
+    "w": "fissa",
+    "t0": 1.68,
+    "t1": 1.98
+   },
+   {
+    "w": "al",
+    "t0": 1.98,
+    "t1": 2.12
+   },
+   {
+    "w": "muro",
+    "t0": 2.12,
+    "t1": 2.4
+   },
+   {
+    "w": "mòbili",
+    "t0": 2.4,
+    "t1": 2.8
+   },
+   {
+    "w": "alti",
+    "t0": 2.8,
+    "t1": 3.24
+   },
+   {
+    "w": "e",
+    "t0": 3.24,
+    "t1": 3.26
+   },
+   {
+    "w": "scaffali,",
+    "t0": 3.26,
+    "t1": 3.8
+   },
+   {
+    "w": "metti",
+    "t0": 4.12,
+    "t1": 4.32
+   },
+   {
+    "w": "gli",
+    "t0": 4.32,
+    "t1": 4.46
+   },
+   {
+    "w": "oggètti",
+    "t0": 4.46,
+    "t1": 4.84
+   },
+   {
+    "w": "pesanti",
+    "t0": 4.84,
+    "t1": 5.24
+   },
+   {
+    "w": "in",
+    "t0": 5.24,
+    "t1": 5.4
+   },
+   {
+    "w": "basso,",
+    "t0": 5.4,
+    "t1": 5.88
+   },
+   {
+    "w": "e",
+    "t0": 5.88,
+    "t1": 6.26
+   },
+   {
+    "w": "impara",
+    "t0": 6.26,
+    "t1": 6.38
+   },
+   {
+    "w": "dôve",
+    "t0": 6.38,
+    "t1": 6.88
+   },
+   {
+    "w": "si",
+    "t0": 6.88,
+    "t1": 7.04
+   },
+   {
+    "w": "chiùdono",
+    "t0": 7.04,
+    "t1": 7.4
+   },
+   {
+    "w": "gas,",
+    "t0": 7.4,
+    "t1": 7.7
+   },
+   {
+    "w": "acqua",
+    "t0": 7.88,
+    "t1": 8.3
+   },
+   {
+    "w": "e",
+    "t0": 8.3,
+    "t1": 8.38
+   },
+   {
+    "w": "luce!",
+    "t0": 8.38,
+    "t1": 8.74
+   }
+  ]
+ },
+ {
+  "n": 14,
+  "testo": "Durante la scòssa non correre fuòri: riparati vicino a un muro portante o sôtto un tàvolo robusto, e aspetta che finisca!",
+  "schermo": "Durante la scossa non correre fuori: riparati vicino a un muro portante o sotto un tavolo robusto, e aspetta che finisca.",
+  "file": "line_14.wav",
+  "ripresa": "line_14_take_1.wav",
+  "durata": 8.11,
+  "somiglianza": 1.0,
+  "sentito": "durante la scossa non correre fuori, riparati vicino a un muro portante o sotto un tavolo robusto e aspetta che finisca.",
+  "parole": [
+   {
+    "w": "Durante",
+    "t0": 0.0,
+    "t1": 0.28
+   },
+   {
+    "w": "la",
+    "t0": 0.28,
+    "t1": 0.48
+   },
+   {
+    "w": "scòssa",
+    "t0": 0.48,
+    "t1": 0.9
+   },
+   {
+    "w": "non",
+    "t0": 0.9,
+    "t1": 1.22
+   },
+   {
+    "w": "correre",
+    "t0": 1.22,
+    "t1": 1.84
+   },
+   {
+    "w": "fuòri:",
+    "t0": 1.84,
+    "t1": 2.38
+   },
+   {
+    "w": "riparati",
+    "t0": 2.7,
+    "t1": 3.18
+   },
+   {
+    "w": "vicino",
+    "t0": 3.18,
+    "t1": 3.58
+   },
+   {
+    "w": "a",
+    "t0": 3.58,
+    "t1": 3.72
+   },
+   {
+    "w": "un",
+    "t0": 3.72,
+    "t1": 3.82
+   },
+   {
+    "w": "muro",
+    "t0": 3.82,
+    "t1": 4.04
+   },
+   {
+    "w": "portante",
+    "t0": 4.04,
+    "t1": 4.6
+   },
+   {
+    "w": "o",
+    "t0": 4.6,
+    "t1": 4.76
+   },
+   {
+    "w": "sôtto",
+    "t0": 4.76,
+    "t1": 5.06
+   },
+   {
+    "w": "un",
+    "t0": 5.06,
+    "t1": 5.26
+   },
+   {
+    "w": "tàvolo",
+    "t0": 5.26,
+    "t1": 5.54
+   },
+   {
+    "w": "robusto,",
+    "t0": 5.54,
+    "t1": 6.16
+   },
+   {
+    "w": "e",
+    "t0": 6.16,
+    "t1": 6.26
+   },
+   {
+    "w": "aspetta",
+    "t0": 6.26,
+    "t1": 6.68
+   },
+   {
+    "w": "che",
+    "t0": 6.68,
+    "t1": 6.78
+   },
+   {
+    "w": "finisca!",
+    "t0": 6.78,
+    "t1": 7.34
+   }
+  ]
+ },
+ {
+  "n": 15,
+  "testo": "Dôpo, chiudi gas, acqua e luce, metti le scarpe ed èsci sènza ascensore, attènto alle scale; raggiungi l'àrea di attésa più vicina.",
+  "schermo": "Dopo, chiudi gas, acqua e luce, metti le scarpe ed esci senza ascensore, attento alle scale. Raggiungi l'area di attesa più vicina.",
+  "file": "line_15.wav",
+  "ripresa": "line_15_take_2.wav",
+  "durata": 7.86,
+  "somiglianza": 0.99,
+  "sentito": "Dopo chiudi gassa, acqua e luce, metti le scarpe ed esci senza ascensore, attento alle scale, raggiungi l'area di attesa più vicina.",
+  "parole": [
+   {
+    "w": "Dôpo,",
+    "t0": 0.0,
+    "t1": 0.348
+   },
+   {
+    "w": "chiudi",
+    "t0": 0.348,
+    "t1": 0.754
+   },
+   {
+    "w": "gas,",
+    "t0": 0.754,
+    "t1": 1.045
+   },
+   {
+    "w": "acqua",
+    "t0": 1.045,
+    "t1": 1.393
+   },
+   {
+    "w": "e",
+    "t0": 1.393,
+    "t1": 1.509
+   },
+   {
+    "w": "luce,",
+    "t0": 1.509,
+    "t1": 1.857
+   },
+   {
+    "w": "metti",
+    "t0": 1.857,
+    "t1": 2.205
+   },
+   {
+    "w": "le",
+    "t0": 2.205,
+    "t1": 2.379
+   },
+   {
+    "w": "scarpe",
+    "t0": 2.379,
+    "t1": 2.785
+   },
+   {
+    "w": "ed",
+    "t0": 2.785,
+    "t1": 2.96
+   },
+   {
+    "w": "èsci",
+    "t0": 2.96,
+    "t1": 3.25
+   },
+   {
+    "w": "sènza",
+    "t0": 3.25,
+    "t1": 3.598
+   },
+   {
+    "w": "ascensore,",
+    "t0": 3.598,
+    "t1": 4.236
+   },
+   {
+    "w": "attènto",
+    "t0": 4.236,
+    "t1": 4.7
+   },
+   {
+    "w": "alle",
+    "t0": 4.7,
+    "t1": 4.991
+   },
+   {
+    "w": "scale;",
+    "t0": 4.991,
+    "t1": 5.397
+   },
+   {
+    "w": "raggiungi",
+    "t0": 5.397,
+    "t1": 5.977
+   },
+   {
+    "w": "l'àrea",
+    "t0": 5.977,
+    "t1": 6.383
+   },
+   {
+    "w": "di",
+    "t0": 6.383,
+    "t1": 6.557
+   },
+   {
+    "w": "attésa",
+    "t0": 6.557,
+    "t1": 6.964
+   },
+   {
+    "w": "più",
+    "t0": 6.964,
+    "t1": 7.196
+   },
+   {
+    "w": "vicina.",
+    "t0": 7.196,
+    "t1": 7.66
+   }
+  ]
+ },
+ {
+  "n": 16,
+  "testo": "Usa il telèfono il méno possìbile e chiama il uno, uno, due sôlo per un'emergènza: le lìnee sèrvono ai soccorsi.",
+  "schermo": "Usa il telefono il meno possibile e chiama il 112 solo per un'emergenza: le linee servono ai soccorsi.",
+  "file": "line_16.wav",
+  "ripresa": "line_16_take_1.wav",
+  "durata": 8.76,
+  "somiglianza": 1.0,
+  "sentito": "Usa il telefono il meno possibile e chiama il 1, 1, 2 solo per un'emergenza, le linee servono ai soccorsi.",
+  "parole": [
+   {
+    "w": "Usa",
+    "t0": 0.0,
+    "t1": 0.304
+   },
+   {
+    "w": "il",
+    "t0": 0.304,
+    "t1": 0.532
+   },
+   {
+    "w": "telèfono",
+    "t0": 0.532,
+    "t1": 1.215
+   },
+   {
+    "w": "il",
+    "t0": 1.215,
+    "t1": 1.443
+   },
+   {
+    "w": "méno",
+    "t0": 1.443,
+    "t1": 1.822
+   },
+   {
+    "w": "possìbile",
+    "t0": 1.822,
+    "t1": 2.582
+   },
+   {
+    "w": "e",
+    "t0": 2.582,
+    "t1": 2.733
+   },
+   {
+    "w": "chiama",
+    "t0": 2.733,
+    "t1": 3.265
+   },
+   {
+    "w": "il",
+    "t0": 3.265,
+    "t1": 3.493
+   },
+   {
+    "w": "uno,",
+    "t0": 3.493,
+    "t1": 3.872
+   },
+   {
+    "w": "uno,",
+    "t0": 3.872,
+    "t1": 4.252
+   },
+   {
+    "w": "due",
+    "t0": 4.252,
+    "t1": 4.556
+   },
+   {
+    "w": "sôlo",
+    "t0": 4.556,
+    "t1": 4.935
+   },
+   {
+    "w": "per",
+    "t0": 4.935,
+    "t1": 5.239
+   },
+   {
+    "w": "un'emergènza:",
+    "t0": 5.239,
+    "t1": 6.302
+   },
+   {
+    "w": "le",
+    "t0": 6.302,
+    "t1": 6.53
+   },
+   {
+    "w": "lìnee",
+    "t0": 6.53,
+    "t1": 6.985
+   },
+   {
+    "w": "sèrvono",
+    "t0": 6.985,
+    "t1": 7.593
+   },
+   {
+    "w": "ai",
+    "t0": 7.593,
+    "t1": 7.821
+   },
+   {
+    "w": "soccorsi.",
+    "t0": 7.821,
+    "t1": 8.58
+   }
+  ]
+ }
+]
