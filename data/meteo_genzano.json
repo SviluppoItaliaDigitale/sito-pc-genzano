@@ -1,17 +1,17 @@
 {
-  "aggiornato": "2026-12-11T10:05",
+  "aggiornato": "2026-12-11T11:06",
   "data_lunga": "venerdì 11 dicembre 2026",
-  "aggiornato_label": "venerdì 11 dicembre 2026, ore 10:05",
+  "aggiornato_label": "venerdì 11 dicembre 2026, ore 11:06",
   "alba": "07:25",
   "tramonto": "16:38",
   "corrente": {
-    "temp": 9.2,
-    "percepita": 7.7,
-    "cielo": "Pioggerella",
-    "icona": "<g><g><ellipse cx=\"28.0\" cy=\"30.1\" rx=\"24.5\" ry=\"11.9\" fill=\"#cfd8e0\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><circle cx=\"17.4\" cy=\"24.8\" r=\"10.9\" fill=\"#cfd8e0\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><circle cx=\"36.4\" cy=\"22.5\" r=\"9.4\" fill=\"#cfd8e0\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><circle cx=\"28.0\" cy=\"18.0\" r=\"10.9\" fill=\"#cfd8e0\" stroke=\"#9aa7b4\" stroke-width=\"1\"/></g><line x1=\"19.0\" y1=\"46.2\" x2=\"16.7\" y2=\"55.2\" stroke=\"#3a78c2\" stroke-width=\"4.4\" stroke-linecap=\"round\"/><line x1=\"28.0\" y1=\"46.2\" x2=\"25.7\" y2=\"55.2\" stroke=\"#3a78c2\" stroke-width=\"4.4\" stroke-linecap=\"round\"/><line x1=\"37.0\" y1=\"46.2\" x2=\"34.7\" y2=\"55.2\" stroke=\"#3a78c2\" stroke-width=\"4.4\" stroke-linecap=\"round\"/></g>",
-    "umidita": 100,
-    "vento": 8,
-    "raffiche": 39
+    "temp": 9.9,
+    "percepita": 8.5,
+    "cielo": "Coperto",
+    "icona": "<g><g><ellipse cx=\"28.0\" cy=\"33.6\" rx=\"25.8\" ry=\"12.5\" fill=\"#cfd8e0\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><circle cx=\"16.8\" cy=\"28.0\" r=\"11.5\" fill=\"#cfd8e0\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><circle cx=\"36.8\" cy=\"25.6\" r=\"9.9\" fill=\"#cfd8e0\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><circle cx=\"28.0\" cy=\"20.8\" r=\"11.5\" fill=\"#cfd8e0\" stroke=\"#9aa7b4\" stroke-width=\"1\"/></g></g>",
+    "umidita": 98,
+    "vento": 9,
+    "raffiche": 33
   },
   "giorni": [
     {
@@ -21,8 +21,8 @@
       "tmax": 12,
       "tmin": 7,
       "pioggia": 100,
-      "pioggia_mm": 9.3,
-      "raffiche": 54,
+      "pioggia_mm": 8.9,
+      "raffiche": 51,
       "uv": 2,
       "uv_label": "basso"
     },
@@ -34,7 +34,7 @@
       "tmin": 5,
       "pioggia": 0,
       "pioggia_mm": 0,
-      "raffiche": 49,
+      "raffiche": 56,
       "uv": 2,
       "uv_label": "basso"
     },
@@ -43,21 +43,21 @@
       "icona": "<g><g><ellipse cx=\"16.0\" cy=\"19.1\" rx=\"14.5\" ry=\"7.0\" fill=\"#cfd8e0\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><circle cx=\"9.7\" cy=\"16.0\" r=\"6.5\" fill=\"#cfd8e0\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><circle cx=\"20.9\" cy=\"14.7\" r=\"5.6\" fill=\"#cfd8e0\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><circle cx=\"16.0\" cy=\"11.9\" r=\"6.5\" fill=\"#cfd8e0\" stroke=\"#9aa7b4\" stroke-width=\"1\"/></g></g>",
       "cielo": "Coperto",
       "tmax": 10,
-      "tmin": 6,
-      "pioggia": 36,
-      "pioggia_mm": 0.2,
-      "raffiche": 38,
+      "tmin": 5,
+      "pioggia": 21,
+      "pioggia_mm": 0,
+      "raffiche": 32,
       "uv": 2,
       "uv_label": "basso"
     },
     {
       "label": "Lun 14",
       "icona": "<g><g><ellipse cx=\"16.0\" cy=\"17.2\" rx=\"13.8\" ry=\"6.7\" fill=\"#cfd8e0\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><circle cx=\"10.0\" cy=\"14.2\" r=\"6.2\" fill=\"#cfd8e0\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><circle cx=\"20.7\" cy=\"12.9\" r=\"5.3\" fill=\"#cfd8e0\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><circle cx=\"16.0\" cy=\"10.4\" r=\"6.2\" fill=\"#cfd8e0\" stroke=\"#9aa7b4\" stroke-width=\"1\"/></g><line x1=\"11.0\" y1=\"26.3\" x2=\"9.7\" y2=\"31.3\" stroke=\"#3a78c2\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"16.0\" y1=\"26.3\" x2=\"14.7\" y2=\"31.3\" stroke=\"#3a78c2\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"21.0\" y1=\"26.3\" x2=\"19.7\" y2=\"31.3\" stroke=\"#3a78c2\" stroke-width=\"2.4\" stroke-linecap=\"round\"/></g>",
-      "cielo": "Pioggia debole",
-      "tmax": 12,
-      "tmin": 7,
-      "pioggia": 45,
-      "pioggia_mm": 1.1,
+      "cielo": "Rovesci",
+      "tmax": 11,
+      "tmin": 8,
+      "pioggia": 36,
+      "pioggia_mm": 0.5,
       "raffiche": 41,
       "uv": 2,
       "uv_label": "basso"
@@ -67,7 +67,7 @@
   "province": [
     {
       "nome": "Viterbo",
-      "tmax": 12,
+      "tmax": 13,
       "tmin": 7,
       "cielo": "Pioggia debole"
     },
@@ -75,23 +75,23 @@
       "nome": "Rieti",
       "tmax": 12,
       "tmin": 3,
-      "cielo": "Pioggia"
+      "cielo": "Pioggia debole"
     },
     {
       "nome": "Roma",
       "tmax": 15,
       "tmin": 6,
-      "cielo": "Rovesci"
+      "cielo": "Pioggia debole"
     },
     {
       "nome": "Latina",
-      "tmax": 14,
+      "tmax": 15,
       "tmin": 6,
       "cielo": "Rovesci"
     },
     {
       "nome": "Frosinone",
-      "tmax": 10,
+      "tmax": 11,
       "tmin": 4,
       "cielo": "Pioggia"
     }
