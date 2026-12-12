@@ -1,6 +1,6 @@
 ---
 title: "Natale sicuro: cosa fare prima delle feste"
-date: 2026-12-12
+date: 2026-12-12T00:01:00+01:00
 description: "Consigli semplici per gli acquisti, le decorazioni e i preparativi del Natale."
 badge: "Prevenzione"
 priorita: "normale"
