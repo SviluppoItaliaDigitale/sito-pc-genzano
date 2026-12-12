@@ -391,6 +391,9 @@ La regola completa è in `CLAUDE.md` § "Auto-gate AGID prima del commit di un n
 
 ### I 10 tic da evitare (adattamento italiano del catalogo Wikipedia)
 
+**Elenco completo e controllo automatico (dal 12/12/2026):** questi dieci tic sono la sintesi dei 26 schemi di `istruzioni/segni-scrittura-ai.md` (kit comune a tutti i siti, adattati da humanizer, MIT, e dallo stesso catalogo Wikipedia). `python3 scripts/segni-scrittura-ai.py FILE` li cerca con regole fisse e il workflow `segni-scrittura.yml` li riporta sulle PR in un commento che non blocca; il giudizio resta a chi rilegge e le eccezioni qui sotto valgono anche per lo script.
+
+
 1. **Copule semplici, non perifrasi.** «È», «sono», «ha» quando bastano. Vietato sostituirle sistematicamente con «rappresenta», «costituisce», «si configura come», «funge da», «si pone come», «vanta». (Wikipedia documenta un calo >10% di is/are nei testi LLM.)
 2. **Niente grappoli di lessico da IA.** Il segnale non è la singola parola ma la **densità**: «cruciale», «fondamentale», «significativo», «robusto», «dinamico», «panorama», «testimonianza», «vibrante», «ricco patrimonio», «un ruolo chiave». Una di queste ogni tanto è italiano normale; tre nello stesso articolo sono un tic. Lista **viva**: il lessico-spia cambia col tempo, aggiorna per densità non per blacklist.
 3. **Non attribuire importanza a tutto.** Vietate le formule «un momento fondamentale», «una svolta significativa», «a testimonianza di», «segna un passo importante» applicate a fatti ordinari. Racconta il fatto con nomi, date, luoghi e numeri: il peso lo valuta il lettore.

@@ -169,9 +169,10 @@ Se uno di questi pattern è **attribuito al Gruppo Comunale Volontari di PC** (c
 
 Regola `02-content-design-pa.md` § "Umanizzazione della scrittura" (19/08/2026), **subordinata ad AGID**: se un consiglio stilistico confligge con una regola AGID/WCAG/rischio, vince la regola. Fonte del catalogo: [Wikipedia:Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing).
 
-Pre-scan utile (poi giudica ogni hit caso per caso — mai fix ciechi):
+Pre-scan utile (poi giudica ogni hit caso per caso — mai fix ciechi). Dal 12/12/2026 prima lo script dei 26 schemi (`istruzioni/segni-scrittura-ai.md`), che sulle PR riporta anche il workflow `segni-scrittura.yml` in un commento; i segni «deboli» contano solo insieme ad altri:
 
 ```bash
+python3 scripts/segni-scrittura-ai.py "<file.md>"
 grep -niE "rappresenta (un|il|la)|costituisce|si configura|funge da|si pone come|testimonianza|cruciale|fondamentale|significativ[ao]|panorama|non solo|evidenziando|sottolineando|contribuendo a|riflettendo|in conclusione|in sintesi,|guardando al futuro|nonostante le sfide" "<file.md>"
 ```
 
