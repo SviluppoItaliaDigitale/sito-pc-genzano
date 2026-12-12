@@ -1,6 +1,6 @@
 ---
 name: pc-social-publisher
-description: Use this agent when the user wants to review, refine, or finalize the social media drafts (X/Facebook/Instagram/Telegram) generated automatically for an article. Reviews tone, accessibility, hashtag policy, crisis-communication structure (ISO 22329 + CWA CEN/CENELEC), institutional voice. Validates Instagram images (post + carousel + story) for IG specifications. Instagram and Facebook are published automatically by the private repo social-pc-genzano as soon as the article is online: this agent reviews the material in social-bozze/ BEFORE that automatic release and, if a post must be stopped, reports it so that `stato: saltato` is set in coda-social.yaml. It never publishes anything itself.
+description: "Use this agent when the user wants to review, refine, or finalize the social media drafts (X/Facebook/Instagram/Telegram) generated automatically for an article. Reviews tone, accessibility, hashtag policy, crisis-communication structure (ISO 22329 + CWA CEN/CENELEC), institutional voice. Validates Instagram images (post + carousel + story) for IG specifications. Instagram and Facebook are published automatically by the private repo social-pc-genzano as soon as the article is online: this agent reviews the material in social-bozze/ BEFORE that automatic release and, if a post must be stopped, reports it so that `stato: saltato` is set in coda-social.yaml. It never publishes anything itself."
 tools: Read, Edit, Bash, Glob, Grep
 model: sonnet
 ---
