@@ -1,17 +1,17 @@
 {
-  "aggiornato": "2026-12-12T06:04",
+  "aggiornato": "2026-12-12T07:05",
   "data_lunga": "sabato 12 dicembre 2026",
-  "aggiornato_label": "sabato 12 dicembre 2026, ore 06:04",
+  "aggiornato_label": "sabato 12 dicembre 2026, ore 07:05",
   "alba": "07:26",
   "tramonto": "16:38",
   "corrente": {
-    "temp": 8.9,
-    "percepita": 5.4,
-    "cielo": "Coperto",
-    "icona": "<g><g><ellipse cx=\"28.0\" cy=\"33.6\" rx=\"25.8\" ry=\"12.5\" fill=\"#cfd8e0\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><circle cx=\"16.8\" cy=\"28.0\" r=\"11.5\" fill=\"#cfd8e0\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><circle cx=\"36.8\" cy=\"25.6\" r=\"9.9\" fill=\"#cfd8e0\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><circle cx=\"28.0\" cy=\"20.8\" r=\"11.5\" fill=\"#cfd8e0\" stroke=\"#9aa7b4\" stroke-width=\"1\"/></g></g>",
-    "umidita": 67,
-    "vento": 13,
-    "raffiche": 52
+    "temp": 8.0,
+    "percepita": 4.6,
+    "cielo": "Sereno",
+    "icona": "<g><line x1=\"44.8\" y1=\"28.0\" x2=\"52.8\" y2=\"28.0\" stroke=\"#f6a800\" stroke-width=\"5.1\" stroke-linecap=\"round\"/><line x1=\"39.9\" y1=\"39.9\" x2=\"45.5\" y2=\"45.5\" stroke=\"#f6a800\" stroke-width=\"5.1\" stroke-linecap=\"round\"/><line x1=\"28.0\" y1=\"44.8\" x2=\"28.0\" y2=\"52.8\" stroke=\"#f6a800\" stroke-width=\"5.1\" stroke-linecap=\"round\"/><line x1=\"16.1\" y1=\"39.9\" x2=\"10.5\" y2=\"45.5\" stroke=\"#f6a800\" stroke-width=\"5.1\" stroke-linecap=\"round\"/><line x1=\"11.2\" y1=\"28.0\" x2=\"3.2\" y2=\"28.0\" stroke=\"#f6a800\" stroke-width=\"5.1\" stroke-linecap=\"round\"/><line x1=\"16.1\" y1=\"16.1\" x2=\"10.5\" y2=\"10.5\" stroke=\"#f6a800\" stroke-width=\"5.1\" stroke-linecap=\"round\"/><line x1=\"28.0\" y1=\"11.2\" x2=\"28.0\" y2=\"3.2\" stroke=\"#f6a800\" stroke-width=\"5.1\" stroke-linecap=\"round\"/><line x1=\"39.9\" y1=\"16.1\" x2=\"45.5\" y2=\"10.5\" stroke=\"#f6a800\" stroke-width=\"5.1\" stroke-linecap=\"round\"/><circle cx=\"28.0\" cy=\"28.0\" r=\"16.0\" fill=\"#f6a800\"/></g>",
+    "umidita": 70,
+    "vento": 12,
+    "raffiche": 48
   },
   "giorni": [
     {
@@ -22,7 +22,7 @@
       "tmin": 4,
       "pioggia": 0,
       "pioggia_mm": 0,
-      "raffiche": 71,
+      "raffiche": 68,
       "uv": 2,
       "uv_label": "basso"
     },
@@ -47,7 +47,7 @@
       "pioggia": 50,
       "pioggia_mm": 0.6,
       "raffiche": 39,
-      "uv": 1,
+      "uv": 2,
       "uv_label": "basso"
     },
     {
@@ -74,19 +74,19 @@
     {
       "nome": "Rieti",
       "tmax": 11,
-      "tmin": -1,
+      "tmin": 0,
       "cielo": "Coperto"
     },
     {
       "nome": "Roma",
-      "tmax": 14,
+      "tmax": 15,
       "tmin": 2,
       "cielo": "Nebbia"
     },
     {
       "nome": "Latina",
       "tmax": 15,
-      "tmin": 5,
+      "tmin": 4,
       "cielo": "Coperto"
     },
     {
