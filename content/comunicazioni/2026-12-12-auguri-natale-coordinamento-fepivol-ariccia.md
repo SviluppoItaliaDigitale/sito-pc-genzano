@@ -34,7 +34,7 @@ Ai presidenti e ai coordinatori delle associazioni è stato consegnato il panett
 
 {{< foto src="/images/2026-12-12-auguri-natale-coordinamento-fepivol-ariccia-panettone-volontario.webp"
          alt="Due volontari con la giacca verde fluorescente della protezione civile, a sinistra un uomo con barba e occhiali, a destra un uomo con occhiali, si stringono la mano tenendo insieme un panettone incartato con un nastro dorato. Sullo sfondo un tavolo, il gonfalone del Comune di Ariccia, la bandiera europea e altre persone."
-         caption="A sinistra il coordinatore del nostro Gruppo, a destra il presidente del coordinamento FEPIVOL, con il panettone «Il Volontario». Foto: Coordinamento FEPIVOL, dal profilo social ufficiale." >}}
+         caption="A sinistra il coordinatore del nostro Gruppo, Dario Iacoangeli; a destra il presidente del coordinamento FEPIVOL, con il panettone «Il Volontario». Foto: Coordinamento FEPIVOL, dal profilo social ufficiale." >}}
 
 ## Grazie
 
