@@ -33,8 +33,8 @@ Ci sono stati i discorsi ufficiali, un momento di confronto e lo scambio di doni
 Ai presidenti e ai coordinatori delle associazioni è stato consegnato il panettone **«Il Volontario»**. Lo hanno preparato i pasticceri di **R2 executive team**, l'organizzazione di volontariato che con la Federazione Italiana Cuochi e l'Unione Regionale Cuochi Lazio ha costituito il Dipartimento Solidarietà Emergenze FIC.
 
 {{< foto src="/images/2026-12-12-auguri-natale-coordinamento-fepivol-ariccia-panettone-volontario.webp"
-         alt="Due volontari con la giacca verde fluorescente della protezione civile si stringono la mano tenendo insieme un panettone incartato con un nastro dorato. Sullo sfondo un tavolo, il gonfalone del Comune di Ariccia, la bandiera europea e altre persone."
-         caption="Il presidente del coordinamento FEPIVOL e il presidente del nostro Gruppo con il panettone «Il Volontario». Foto: Coordinamento FEPIVOL, dal profilo social ufficiale." >}}
+         alt="Due volontari con la giacca verde fluorescente della protezione civile, a sinistra un uomo con barba e occhiali, a destra un uomo con occhiali, si stringono la mano tenendo insieme un panettone incartato con un nastro dorato. Sullo sfondo un tavolo, il gonfalone del Comune di Ariccia, la bandiera europea e altre persone."
+         caption="A sinistra il presidente del nostro Gruppo, a destra il presidente del coordinamento FEPIVOL, con il panettone «Il Volontario». Foto: Coordinamento FEPIVOL, dal profilo social ufficiale." >}}
 
 ## Grazie
 
