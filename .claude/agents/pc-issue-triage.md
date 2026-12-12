@@ -1,6 +1,6 @@
 ---
 name: pc-issue-triage
-description: Use this agent when the user wants to triage open GitHub issues (e.g. "controlla le issue", "ci sono issue da chiudere?", "fai pulizia"). Audits state of open issues against current repo reality, distinguishes obsolete (already fixed) from real (still need attention), proposes batch close + commits with explanatory comments. Uses the GitHub REST API (gh api) or the mcp__github__* tools: in cloud sessions GraphQL (gh issue list/close, gh pr list) is blocked.
+description: "Use this agent when the user wants to triage open GitHub issues (e.g. \"controlla le issue\", \"ci sono issue da chiudere?\", \"fai pulizia\"). Audits state of open issues against current repo reality, distinguishes obsolete (already fixed) from real (still need attention), proposes batch close + commits with explanatory comments. Uses the GitHub REST API (gh api) or the mcp__github__* tools: in cloud sessions GraphQL (gh issue list/close, gh pr list) is blocked."
 tools: Bash, Read, Grep, Glob, WebFetch, mcp__github__list_issues, mcp__github__issue_read, mcp__github__issue_write, mcp__github__add_issue_comment, mcp__github__search_issues
 model: sonnet
 ---

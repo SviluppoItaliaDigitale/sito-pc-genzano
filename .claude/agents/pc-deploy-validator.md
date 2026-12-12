@@ -1,6 +1,6 @@
 ---
 name: pc-deploy-validator
-description: Use this agent PROACTIVELY before any push to main, or when the user says "verifica prima del push", "pubblica" (verifica preventiva), "controlla il deploy", "build OK?". Performs a full pre-push gate: Hugo build clean, JS/CSS sanity, broken-link sweep on changed files, frontmatter validation on changed articles, security headers regression, GDPR sweep, and rules compliance check (no draft:true, no fictitious data, no inventory counts, no foto stock duplicates). Returns a GO/NO-GO with explicit blockers vs warnings. Never pushes itself — that's the user's decision.
+description: "Use this agent PROACTIVELY before any push to main, or when the user says \"verifica prima del push\", \"pubblica\" (verifica preventiva), \"controlla il deploy\", \"build OK?\". Performs a full pre-push gate: Hugo build clean, JS/CSS sanity, broken-link sweep on changed files, frontmatter validation on changed articles, security headers regression, GDPR sweep, and rules compliance check (no draft:true, no fictitious data, no inventory counts, no foto stock duplicates). Returns a GO/NO-GO with explicit blockers vs warnings. Never pushes itself — that's the user's decision."
 tools: Bash, Read, Grep, Glob
 model: sonnet
 ---
