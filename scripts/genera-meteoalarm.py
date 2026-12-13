@@ -26,13 +26,13 @@ import sys
 import time
 import urllib.error
 import urllib.request
-import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 
-FEED = "https://feeds.meteoalarm.org/feeds/meteoalarm-legacy-atom-italy"
+# Dal 13/12/2026 l'API JSON: il feed Atom «legacy» risponde 500 o chiude la connessione
+# (MeteoAlarm lo dichiara dismesso), l'API JSON risponde 200 con gli stessi CAP.
+FEED = "https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy"
 UA = "PCGenzano-cruscotto/1.0 (+https://www.protezionecivilegenzano.it)"
 USCITA = pathlib.Path(__file__).resolve().parent.parent / "static" / "open-data" / "meteoalarm-italia.json"
-NS = {"a": "http://www.w3.org/2005/Atom", "cap": "urn:oasis:names:tc:emergency:cap:1.2"}
 
 # Tipi di fenomeno usati da MeteoAlarm (vocabolario EUMETNET) resi in italiano.
 # Un tipo non previsto resta nella forma originale: meglio l'inglese che una
@@ -66,20 +66,12 @@ def ora() -> str:
     return datetime.now(timezone.utc).isoformat(timespec="seconds")
 
 
-def txt(el, tag: str) -> str:
-    for pre in ("cap:", "a:", ""):
-        n = el.find(pre + tag, NS) if pre else el.find(tag)
-        if n is not None and n.text:
-            return n.text.strip()
-    return ""
-
-
-def scarica(tentativi: int = 2) -> bytes:
+def scarica(tentativi: int = 3) -> bytes:
     ultimo = None
     for n in range(tentativi):
         try:
             req = urllib.request.Request(FEED, headers={"User-Agent": UA})
-            with urllib.request.urlopen(req, timeout=20) as r:
+            with urllib.request.urlopen(req, timeout=40) as r:
                 return r.read()
         except (urllib.error.URLError, TimeoutError, OSError) as e:
             ultimo = e
@@ -101,16 +93,26 @@ def traduci(evento: str) -> tuple[str, str]:
 def main() -> int:
     try:
         grezzo = scarica()
-        radice = ET.fromstring(grezzo)
-    except (RuntimeError, ET.ParseError) as e:
+        radice = json.loads(grezzo)
+        avvisi_cap = radice["warnings"]
+    except (RuntimeError, ValueError, KeyError) as e:
         print(f"[fail-safe] {e}: snapshot lasciato invariato.", file=sys.stderr)
         return 0
 
     avvisi = []
     adesso = datetime.now(timezone.utc)
     scaduti = 0
-    for e in radice.findall("a:entry", NS):
-        evento = txt(e, "event")
+    def t(d, k):
+        v = d.get(k)
+        return v.strip() if isinstance(v, str) else ""
+
+    for w in avvisi_cap:
+        cap = w.get("alert", {})
+        infos = cap.get("info") or []
+        if not infos or cap.get("status") != "Actual":
+            continue
+        e = next((i for i in infos if i.get("language", "").startswith("en")), infos[0])
+        evento = t(e, "event")
         if not evento:
             continue
         livello, fenomeno = traduci(evento)
@@ -119,7 +121,7 @@ def main() -> int:
         # 🔴 Un avviso scaduto non è un avviso: il feed continua a esporlo per un
         #    po' dopo la fine della validità, e mostrarlo lo farebbe leggere come
         #    corrente. Stessa regola della barra allerta in homepage.
-        fine = txt(e, "expires")
+        fine = t(e, "expires")
         if fine:
             try:
                 if datetime.fromisoformat(fine.replace("Z", "+00:00")) < adesso:
@@ -129,7 +131,7 @@ def main() -> int:
                 pass  # data illeggibile: si tiene, meglio un avviso in più che uno perso
         # 🔴 Un avviso che deve ancora cominciare NON e' in corso: va detto, o il
         #    lettore lo prende per attivo (rilievo colto in revisione il 22/09/2026).
-        inizio = txt(e, "onset") or txt(e, "effective")
+        inizio = t(e, "onset") or t(e, "effective")
         futuro = False
         if inizio:
             try:
@@ -138,16 +140,16 @@ def main() -> int:
                 pass
         avvisi.append({
             "in_corso": not futuro,
-            "regione": txt(e, "areaDesc") or "—",
+            "regione": ", ".join(a.get("areaDesc", "") for a in e.get("area", []) if a.get("areaDesc")) or "—",
             "fenomeno": fenomeno,
             "livello": livello or "non dichiarato",
             "evento_originale": evento,
-            "severita": txt(e, "severity"),
-            "certezza": txt(e, "certainty"),
+            "severita": t(e, "severity"),
+            "certezza": t(e, "certainty"),
             "inizio": inizio,
             "fine": fine,
-            "emesso": txt(e, "sent"),
-            "identificativo": txt(e, "identifier"),
+            "emesso": t(cap, "sent"),
+            "identificativo": t(cap, "identifier"),
         })
 
     ordine = {"rossa": 0, "arancione": 1, "gialla": 2}

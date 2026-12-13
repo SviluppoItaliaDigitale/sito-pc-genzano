@@ -524,13 +524,15 @@ def chk_adsb():
 
 def chk_meteoalarm():
     # _get ritorna (ok, dettaglio, last-modified, corpo): il corpo e' il QUARTO valore.
-    ok, det, _, corpo = _get("https://feeds.meteoalarm.org/feeds/meteoalarm-legacy-atom-italy")
+    # Dal 13/12/2026 API JSON (il feed Atom «legacy» e' dismesso: 500 o connessione chiusa).
+    ok, det, _, dati = _get("https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy", expect_json=True, timeout=40)
     if not ok:
         return False, det
-    b = corpo if isinstance(corpo, bytes) else (corpo or "").encode()
-    if b"<feed" not in b:
-        return False, "Risposta non riconosciuta come feed Atom"
-    return True, f"{det} · {b.count(b'<entry')} avvisi nel feed"
+    try:
+        n = len(dati["warnings"])
+    except (KeyError, TypeError):
+        return False, "Risposta non riconosciuta come API JSON MeteoAlarm"
+    return True, f"{det} · {n} messaggi CAP nel feed"
 
 
 def chk_celestrak():
@@ -694,8 +696,8 @@ def chk_feed_youtube():
 # pause fino a ~10 ore anche se il cron e' ogni 15 minuti.
 SNAPSHOT_ETA = (
     # file, ore massime, perche' quella soglia
-    ("notizie-agenzie.json", 12, "cambia a ogni giro; pause osservate fino a ~10 h per lo scheduler"),
-    ("volo-soccorso.json", 12, "cambia a ogni giro (posizioni); pause osservate fino a ~10 h"),
+    ("notizie-agenzie.json", 24, "cambia a ogni giro; pause osservate fino a ~16 h per lo scheduler (11-13/12/2026)"),
+    ("volo-soccorso.json", 24, "cambia a ogni giro (posizioni); pause osservate fino a ~16 h (11-13/12/2026)"),
     ("gdacs-eventi.json", 24, "cambia quasi a ogni giro; pausa massima osservata ~10 h"),
     ("incendi-firms.json", 36, "nuovi passaggi VIIRS piu' volte al giorno; pausa massima osservata ~24 h"),
     ("meteoalarm-italia.json", 120, "nei periodi calmi resta uguale per giorni; pausa massima osservata ~30 h"),
