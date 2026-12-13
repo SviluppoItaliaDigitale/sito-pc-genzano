@@ -1,0 +1,26 @@
+# si committano solo sorgente, testi e tempi; audio, provini e uscite si rigenerano
+audio/
+riprese/
+voce/*.wav
+dist/
+out/
+provini*/
+generazioni.txt
+fotogrammi/
+suoni/
+mix.wav
+*.log
+mix.rapporto.json
+rev1/
+rev2/
+rev3/
+rev4/
+rev5/
+rev6/
+provini-*/
+render*.log
+riprese2/
+rev7/
+riprese-vecchie/
+finale/
+suoni/*.wav
