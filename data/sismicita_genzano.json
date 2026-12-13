@@ -1,8 +1,12 @@
 {
-  "aggiornato": "2026-12-12",
+  "aggiornato": "2026-12-13",
   "giorni": 7,
   "raggio_km": 30,
-  "numero": 0,
-  "piu_forte": null,
+  "numero": 1,
+  "piu_forte": {
+    "magnitudo": 1.2,
+    "luogo": "6 km N Colonna (RM)",
+    "data": "2026-12-13"
+  },
   "fonte": "INGV, servizio FDSN webservices.ingv.it"
 }
