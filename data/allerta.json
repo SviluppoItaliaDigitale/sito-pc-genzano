@@ -3,11 +3,5 @@
   "titolo": "NESSUNA ALLERTA",
   "descrizione": "Non sono previsti fenomeni significativi sul nostro territorio.",
   "ultimo_aggiornamento": "2026-11-26T14:58:56+01:00",
-  "ultimo_controllo": "2026-12-13T19:52:32+01:00",
-  "domani": {
-    "livello": "verde",
-    "titolo": "Previsto verde",
-    "rischi": [],
-    "data": "2026-12-14"
-  }
+  "ultimo_controllo": "2026-12-14T00:42:12+01:00"
 }
