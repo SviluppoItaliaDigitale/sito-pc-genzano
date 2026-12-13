@@ -5,190 +5,190 @@
    "https://www.ansa.it/sito/notizie/cronaca/cronaca_rss.xml",
    "https://www.adnkronos.com/RSS_PrimaPagina.xml"
   ],
-  "generato": "2026-12-13T00:10:46+00:00",
+  "generato": "2026-12-13T13:30:25+00:00",
   "nota": "Titoli e link dai feed RSS pubblici delle agenzie, con attribuzione. Copia locale per lettura same-origin dalla Sala situazioni."
  },
  "count": 30,
  "notizie": [
   {
-   "data": "2026-12-12T23:16:22+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Ucraina, Trump in pressing su Zelensky: \"Devi fare un accordo con Putin\"",
-   "url": "https://www.adnkronos.com/internazionale/esteri/ucraina-trump-zelensky-accordo-putin_2EiDUMcAva14IU6xaCZeMQ"
+   "data": "2026-12-13T13:22:49+00:00",
+   "fonte": "ANSA",
+   "titolo": "Il 16enne Riccardo Argint ucciso a Milano, David Gatti deve restare in carcere",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/13/il-16enne-riccardo-argint-ucciso-a-milano-david-gatti-deve-restare-in-carcere_07dc5ea2-7a5d-44ed-bed8-582432ec7a8c.html"
   },
   {
-   "data": "2026-12-12T23:12:55+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Centrosinistra, scontro M5S-Pd e niente accordo sull'Ucraina: salta il tavolo sul programma",
-   "url": "https://www.adnkronos.com/politica/centrosinistra-programma-accordo-pd-m5s-intesa_3NKih3ea6ScAb6hv6n8FG4"
+   "data": "2026-12-13T13:17:08+00:00",
+   "fonte": "ANSA",
+   "titolo": "Serie A: in campo Lazio-Roma 2-1 DIRETTA",
+   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/12/serie-a-domenica-in-campo-alle-1230-lazio-roma-diretta_3f9d8680-b893-492f-8446-e3c88000071c.html"
   },
   {
-   "data": "2026-12-12T23:11:25+00:00",
+   "data": "2026-12-13T13:09:24+00:00",
+   "fonte": "ANSA",
+   "titolo": "Atletica: Europei di cross, Battocletti fa il tris a Belgrado",
+   "url": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/13/atletica-europei-di-cross-battocletti-fa-il-tris-a-belgrado_c668a9ef-c52e-4e68-a6a3-473dac5f6f8f.html"
+  },
+  {
+   "data": "2026-12-13T12:58:39+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Serie A, oggi Inter-Torino 0-0 - Diretta",
+   "url": "https://www.adnkronos.com/sport/serie-a-inter-torino-diretta_4m9UgLZhdNcec0V3RCJxC4"
+  },
+  {
+   "data": "2026-12-13T12:55:59+00:00",
+   "fonte": "ANSA",
+   "titolo": "Putin: 'La Russia pronta a respingere un eventuale attacco dell'Europa'. Zelensky: 'Lo zar impedisce la pace'",
+   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/13/putin-la-russia-pronta-a-respingere-un-eventuale-attacco-delleuropa.-zelensky-lo-zar-impedisce_c031af73-2160-4ceb-909e-f0ca65e295f7.html"
+  },
+  {
+   "data": "2026-12-13T12:47:11+00:00",
+   "fonte": "ANSA",
+   "titolo": "Count down per la rottamazione di multe e tasse comunali, alla cassa per l'Imu",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/13/count-down-per-la-rottamazione-di-multe-e-tasse-comunali-alla-cassa-per_a79deb14-68ae-4ec8-97f4-8199e9717d80.html"
+  },
+  {
+   "data": "2026-12-13T12:47:09+00:00",
+   "fonte": "ANSA",
+   "titolo": "Tre ragazzi aggrediti a Milano, uno accoltellato è in gravi condizioni. Prima una lite via social",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/13/tre-ragazzi-aggrediti-a-milano-uno-accoltellato-e-in-gravi-condizioni_f3d0399d-2bf8-46a3-84ac-6ae932ec80e5.html"
+  },
+  {
+   "data": "2026-12-13T12:46:31+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "A Torino 40mila Babbi Natale per i bambini dell'ospedale Regina Margherita",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/13/a-torino-40mila-babbi-natale-per-i-bambini-dellospedale-regina-margherita_600082cf-e572-4840-bd2b-525cfad469c1.html"
+  },
+  {
+   "data": "2026-12-13T12:39:00+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Serbia, esplosioni in fabbrica a Baric: morti salgono a 13",
+   "url": "https://www.adnkronos.com/internazionale/esteri/serbia-esplosioni-fabbrica-ultimi-aggiornamenti-oggi_2lmlomjXoBZjKEfUIqsgOU"
+  },
+  {
+   "data": "2026-12-13T12:35:06+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Lazio-Roma, annullato il gol di Soulè nel finale di primo tempo ed espulso Gasperini",
+   "url": "https://www.adnkronos.com/sport/derby-lazio-roma-gol-soule-gasperini-espulso_506d7IWntxXs6dh46TP1vS"
+  },
+  {
+   "data": "2026-12-13T12:34:29+00:00",
+   "fonte": "ANSA",
+   "titolo": "Sale a 13 il bilancio dei morti in Serbia, i pompieri ancora al lavoro a Baric",
+   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/13/sale-a-13-il-bilancio-dei-morti-in-serbia-i-pompieri-ancora-al-lavoro-a-baric_cab11a53-97fe-4424-bf04-2b291378daa7.html"
+  },
+  {
+   "data": "2026-12-13T12:15:00+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Omicidio Riccardo Argint a Milano, David Gatti resta in carcere",
+   "url": "https://www.adnkronos.com/cronaca/omicidio-riccardo-argint-milano-ultime-notizie-oggi_bazoQum1VVuRyliK0659b"
+  },
+  {
+   "data": "2026-12-13T12:06:07+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "L'omicidio di Riccardo Argint, fermato anche il complice di Gatti",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/12/lomicidio-del-16enne-riccardo-argint-fermato-anche-il-secondo-ragazzo_bf4e574f-8b2d-4389-95bb-9d95a0663fb6.html"
+  },
+  {
+   "data": "2026-12-13T12:05:06+00:00",
+   "fonte": "ANSA",
+   "titolo": "Eisenkot: 'Domani approveremo la commissione d'inchiesta sul 7 ottobre'. Destra in piazza a Tel Aviv, scontri",
+   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/13/eisenkot-domani-approveremo-la-commissione-dinchiesta-sul-7-ottobre.-destra-in-piazza-a-tel_f99343cb-e16b-4124-af40-5a59c83c877a.html"
+  },
+  {
+   "data": "2026-12-13T12:01:06+00:00",
+   "fonte": "ANSA",
+   "titolo": "Duplice omicidio nel Nuorese, uccisi padre e figlio",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/13/duplice-omicidio-nel-nuorese-uccisi-padre-e-figlio_918567d4-194b-47e0-8413-dddf76aa10b8.html"
+  },
+  {
+   "data": "2026-12-13T11:59:49+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "Corruzione e spaccio nel carcere di Rovigo, 7 arrestati, anche 2 agenti",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/13/corruzione-e-spaccio-nel-carcere-di-rovigo-7-arrestati-anche-2-agenti_ab9429f5-b0d1-4b5a-abbd-af7cda3497ea.html"
+  },
+  {
+   "data": "2026-12-13T11:55:00+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Papa annuncia Concistoro con 7 nuovi cardinali, tra loro monsignor Iannone e l'arcivescovo di New York",
+   "url": "https://www.adnkronos.com/cronaca/papa-annuncio-concistoro-cardinali_5mjHfOvlXyuOdaGV5b52BT"
+  },
+  {
+   "data": "2026-12-13T11:50:11+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "Il cardinale Parolin inaugura Terapia intensiva pediatrica a Cagliari",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/13/il-cardinale-parolin-inaugura-terapia-intensiva-pediatrica-a-cagliari_2a29e154-7d63-4c5b-af21-b1d8f600ba67.html"
+  },
+  {
+   "data": "2026-12-13T11:45:07+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Derby Lazio-Roma, clamoroso errore difensivo dei giallorossi e Noslin porta avanti i biancocelesti",
+   "url": "https://www.adnkronos.com/sport/derby-lazio-roma-gol-noslin_5je231ybr7zIeL0j2jDFpG"
+  },
+  {
+   "data": "2026-12-13T11:43:56+00:00",
+   "fonte": "ANSA",
+   "titolo": "Una troupe di RaiNews24 aggredita all'esterno dell'Olimpico prima del derby",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/13/una-troupe-di-rainews24-aggredita-allesterno-dellolimpico-prima-del-derby_3f53957e-deed-4b4d-92c7-2d189e1038a0.html"
+  },
+  {
+   "data": "2026-12-13T11:38:00+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Nuoro, duplice omicidio nelle campagne di Ilbono: padre e figlio uccisi a colpi d'arma da fuoco",
+   "url": "https://www.adnkronos.com/cronaca/nuoro-duplice-omicidio_6xEzev3wjvv2l7xGPQuBkE"
+  },
+  {
+   "data": "2026-12-13T11:29:00+00:00",
+   "fonte": "ANSA",
+   "titolo": "Il Papa: \"Nel concistoro del 22 febbraio nominerò 7 nuovi cardinali\"",
+   "url": "https://www.ansa.it/vaticano/notizie/2026/12/13/il-papa-nel-concistoro-del-22-febbraio-nominero-7-nuovi-cardinali_0c13c8ca-01d5-45c3-ad19-02b42146ef3a.html"
+  },
+  {
+   "data": "2026-12-13T11:27:11+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "Flotilla in corteo a Torino con il 'sudario' e i nomi dei bambini di Gaza",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/13/flotilla-in-corteo-a-torino-con-il-sudario-e-i-nomi-dei-bambini-di-gaza_314ff538-69bd-4d81-ac5f-708d45783421.html"
+  },
+  {
+   "data": "2026-12-13T11:25:39+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "Duplice omicidio nel Nuorese, una delle vittime ferita a coltellate nel 2025",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/13/duplice-omicidio-nel-nuorese-una-delle-vittime-ferita-a-coltellate-nel_2eb9907f-e78b-44c9-8ad8-c3d74ae53ff1.html"
+  },
+  {
+   "data": "2026-12-13T11:20:07+00:00",
+   "fonte": "ANSA",
+   "titolo": "Donna precipita dal balcone e muore, l'ipotesi del femminicidio",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/13/donna-precipita-dal-balcone-e-muore-lipotesi-del-femminicidio_51d86495-c41e-4ad9-94b1-9d2096cccf6d.html"
+  },
+  {
+   "data": "2026-12-13T11:15:14+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Derby Lazio-Roma, petardi e bombe carta fuori stadio Olimpico, aggredita troupe Rainews24",
+   "url": "https://www.adnkronos.com/cronaca/derby-lazio-roma-petardi-aggressione_5S8Ob9eymhqoJMgs0bvDpy"
+  },
+  {
+   "data": "2026-12-13T11:06:01+00:00",
+   "fonte": "ANSA",
+   "titolo": "Rubato l'albero di Natale con un secolo di storia della frazione in foto",
+   "url": "https://www.ansa.it/umbria/notizie/2026/12/13/rubato-lalbero-di-natale-con-un-secolo-di-storia-della-frazione-in-foto_a2db6fbb-f7b0-4b3d-8fb7-69adc0726d5e.html"
+  },
+  {
+   "data": "2026-12-13T11:01:00+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Serie A, oggi Inter-Torino: orario, probabili formazioni e dove vederla in tv",
+   "url": "https://www.adnkronos.com/sport/serie-a-oggi-inter-torino-orario-dove-vederla-tv-probabili-formazioni_4lrOtn8teAVqZDS38cY0UA"
+  },
+  {
+   "data": "2026-12-13T10:51:05+00:00",
    "fonte": "ANSA",
    "titolo": "Lo scoglio Kiev ferma il tavolo del centrosinistra, primarie in bilico",
    "url": "https://www.ansa.it/sito/notizie/politica/2026/12/12/si-ferma-il-tavolo-del-centrosinistra-sul-nodo-ucraina.-per-il-pd-impossibile-andare_1feb49e4-2c7f-4503-acd8-fe71858a26db.html"
   },
   {
-   "data": "2026-12-12T23:08:49+00:00",
+   "data": "2026-12-13T10:49:00+00:00",
    "fonte": "ADNKRONOS",
-   "titolo": "\"Sei stata scorretta\", Alberto Ravagnani contro Barbara d'Urso: scintille a Ballando",
-   "url": "https://www.adnkronos.com/spettacoli/ballando-ravagnani-contro-durso_4a8V9IEXVzZiYYeiWazZeQ"
-  },
-  {
-   "data": "2026-12-12T23:06:31+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Capodanno, Codacons: \"Prezzi choc, fino a 350mila euro per una settimana di vacanza in Italia\"",
-   "url": "https://www.adnkronos.com/economia/capodanno-prezzi-choc-codacons_450jNZzYYVMuEoQiHcWfGc"
-  },
-  {
-   "data": "2026-12-12T23:04:28+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "G20 Miami, sul tavolo economia, energia e IA. Trump pronto a bilaterale con Meloni",
-   "url": "https://www.adnkronos.com/internazionale/esteri/g20-miami-trump-meloni_4sshZkQtVeD4If32PqnG8Q"
-  },
-  {
-   "data": "2026-12-12T23:02:03+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Giallo al festival musicale di Sydney, due ragazzi morti e altri tre in condizioni gravi",
-   "url": "https://www.adnkronos.com/internazionale/esteri/sidney-festival-musicale-morti-ragazzi_4OsvwWsGqTrq3b4IDLJXrS"
-  },
-  {
-   "data": "2026-12-12T22:49:54+00:00",
-   "fonte": "ANSA",
-   "titolo": "L'elfo dispettoso, la mania social per Natale",
-   "url": "https://www.ansa.it/canale_lifestyle/notizie/teen/2026/12/10/lelfo-dispettoso-la-mania-social-per-natale_b80c04f5-9afd-431e-b0d7-bbb1d5993941.html"
-  },
-  {
-   "data": "2026-12-12T22:30:24+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "\"Noemi Bocchi una triglia\", Mariotto scatena il caos a Ballando con le stelle",
-   "url": "https://www.adnkronos.com/spettacoli/mariotto-noemi-bocchi-ballando-semifinale_1ixruYsUL4dCUVs8vGQjFG"
-  },
-  {
-   "data": "2026-12-12T22:27:23+00:00",
-   "fonte": "ANSA",
-   "titolo": "Ramon e Valle, il Como degli spagnoli fa 2-1 e ribalta il Bologna",
-   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/12/ramon-e-valle-il-como-degli-spagnoli-fa-2-1-e-ribalta-il-bologna_e2f0b957-ecf3-4955-926e-bbdfc7a33536.html"
-  },
-  {
-   "data": "2026-12-12T21:03:20+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Scontri a corteo Roma, arrestato un ragazzo di 21 anni",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/12/scontri-a-corteo-roma-arrestato-un-ragazzo-di-21-anni_bd856976-1826-4250-996f-4447ae2a3ebf.html"
-  },
-  {
-   "data": "2026-12-12T20:38:45+00:00",
-   "fonte": "ANSA",
-   "titolo": "Massima allerta negli Usa dopo gli spari nella moschea di Milwaukee",
-   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/12/massima-allerta-negli-usa-dopo-gli-spari-nella-moschea-di-milwaukee_c46d8c86-d841-4d66-8d49-b3b59099f707.html"
-  },
-  {
-   "data": "2026-12-12T20:37:29+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Ballando con le stelle, Carolyn Smith non c'è. Milly Carlucci: \"La aspettiamo per la finale\"",
-   "url": "https://www.adnkronos.com/spettacoli/ballando-con-le-stelle-carolyn-smith-assente_7k3tICNNZDiYaPaJxRnvdG"
-  },
-  {
-   "data": "2026-12-12T20:30:42+00:00",
-   "fonte": "ANSA",
-   "titolo": "Resta il parere negativo di Giuli, la maggioranza è in stand by sul condono",
-   "url": "https://www.ansa.it/sito/notizie/politica/2026/12/12/fumata-nera-sul-condono-e-stallo-nella-maggioranza_f646bcd3-f136-41fe-ba9b-d7fb6037d4de.html"
-  },
-  {
-   "data": "2026-12-12T20:23:39+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Una ragazza sequestrata e picchiata a Campobasso, due arresti",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/12/ragazza-23enne-sequestrata-e-picchiata-a-campobasso-arrestati-la-sorella-e-un-uomo_3750830b-08d7-4b80-8c6f-c41ace9a8240.html"
-  },
-  {
-   "data": "2026-12-12T20:22:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Centrosinistra, niente accordo sull'Ucraina: salta il tavolo sul programma",
-   "url": "https://www.adnkronos.com/politica/centrosinistra-campo-largo-tavolo-ucraina_1WRYj2FaXr2OIVEewkB4EI"
-  },
-  {
-   "data": "2026-12-12T20:15:57+00:00",
-   "fonte": "ANSA",
-   "titolo": "Al G20 bilaterale per ricucire, Trump vedrà Meloni",
-   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/12/al-g20-bilaterale-per-ricucire-trump-vedra-meloni_96e9a842-5eca-40c8-ba25-a1c0ed29165d.html"
-  },
-  {
-   "data": "2026-12-12T20:08:06+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Nell'Alessandrino in 20 nel Po gelido per portare a riva la Stella cometa",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/12/nellalessandrino-in-20-nel-po-gelido-per-portare-a-riva-la-stella-cometa_d8f482b1-224b-439e-9809-a7436d71f4e6.html"
-  },
-  {
-   "data": "2026-12-12T20:01:37+00:00",
-   "fonte": "ANSA",
-   "titolo": "Esplode fabbrica di ordigni in Serbia, 'almeno 11 morti e 1.800 feriti'",
-   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/12/esplode-una-fabbrica-di-ordigni-in-serbia-11-morti-e-oltre-1.600-feriti.-lazienda_8b231526-bc40-408b-a584-187187755992.html"
-  },
-  {
-   "data": "2026-12-12T19:55:17+00:00",
-   "fonte": "ANSA",
-   "titolo": "In piazza contro carovita e riarmo, scontri a Roma",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/12/corteo-a-roma-contro-il-carovita-e-il-riarmo.-tensione-con-la-polizia-usati-gli_91e8bab2-27cb-4056-a260-59aa847aa792.html"
-  },
-  {
-   "data": "2026-12-12T19:51:31+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Accoltella compagno e prof, il 15enne è stato arrestato",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/12/accoltella-compagno-di-classe-15enne-e-stato-arrestato_665940c6-8063-4cd7-bd96-a0c3da28bc43.html"
-  },
-  {
-   "data": "2026-12-12T19:43:13+00:00",
-   "fonte": "ANSA",
-   "titolo": "Morto un bimbo di sei mesi, la procura indaga per omicidio",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/12/in-ospedale-con-trauma-cranico-morto-bimbo-di-sei-mesi_53f1667f-b81d-4baf-ac2c-1022ea9709b0.html"
-  },
-  {
-   "data": "2026-12-12T19:26:32+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Due arresti e 40 denunce per il sito sessista",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/12/operazione-della-polizia-sulla-piattaforma-sessista-phica-42-perquisizioni-in-tutta-italia_460e1107-2588-46ef-aab5-315459270772.html"
-  },
-  {
-   "data": "2026-12-12T19:22:47+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Addio ad Al Leong, morto a 74 anni il cattivo di 'Trappola di cristallo', 'Arma letale' e 'Grosso guaio a Chinatown",
-   "url": "https://www.adnkronos.com/spettacoli/morto-al-leong-arma-letale-trappola-cristallo_1ubYeBSUMlFcHQktU7Kc3G"
-  },
-  {
-   "data": "2026-12-12T19:20:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Superenalotto, numeri vincenti oggi 12 dicembre. Combinazione e quote",
-   "url": "https://www.adnkronos.com/cronaca/superenalotto-combinazione-oggi-12-dicembre-numeri_3ywYyLYXVG678Ixi9bp5Qg"
-  },
-  {
-   "data": "2026-12-12T19:18:40+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Picchiata dalle compagne di scuola, 12enne bullizzata finisce in ospedale nel Modenese",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/12/picchiata-da-compagne-di-scuola-12enne-finisce-in-ospedale-nel-modenese_ed85b5b6-4ae3-4938-87d6-a587ebceff4d.html"
-  },
-  {
-   "data": "2026-12-12T19:17:50+00:00",
-   "fonte": "ANSA",
-   "titolo": "Ventenne ucciso a coltellate durante una rissa in strada",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/12/ventenne-muore-accoltellato-nel-cuneese-durante-una-rissa_0b8dac22-c030-4b7a-aee2-7ca5f4606017.html"
-  },
-  {
-   "data": "2026-12-12T19:14:35+00:00",
-   "fonte": "ANSA",
-   "titolo": "L'Iran rifiuta l'offerta di aiuti Usa in cambio di una tregua",
-   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/12/liran-rifiuta-lofferta-di-aiuti-usa-in-cambio-di-una-tregua_4cb46886-c2b4-44af-afc8-b4be74561409.html"
-  },
-  {
-   "data": "2026-12-12T19:12:39+00:00",
-   "fonte": "ANSA",
-   "titolo": "L'omicidio di Riccardo Argint, fermato anche il complice di Gatti",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/12/lomicidio-del-16enne-riccardo-argint-fermato-anche-il-secondo-ragazzo_bf4e574f-8b2d-4389-95bb-9d95a0663fb6.html"
-  },
-  {
-   "data": "2026-12-12T19:12:29+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Albero di Natale formato da 272 trattori, è nuovo record mondiale",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/12/albero-di-natale-formato-da-272-trattori-e-nuovo-record-mondiale_f31277ee-9924-45ce-8607-df3d9ec15764.html"
+   "titolo": "Elkann, i legali: \"Indagati a Roma? Nessuna comunicazione ufficiale, clamorosa violazione del segreto istruttorio\"",
+   "url": "https://www.adnkronos.com/cronaca/elkann-cosa-dicono-i-legali_3tNMy9mskjHPb1WsDXEnU8"
   }
  ]
 }
