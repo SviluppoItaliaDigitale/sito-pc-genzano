@@ -1,26 +1,26 @@
 {
-  "aggiornato": "2026-12-12T20:59:57+00:00",
+  "aggiornato": "2026-12-13T20:14:55+00:00",
   "nota": "File aggiornato automaticamente dal workflow aggiorna-stato-sistema.yml. Stato dei workflow critici di manutenzione del sito.",
   "workflow": [
     {
       "nome": "Pubblicazione del sito",
       "file": "deploy.yml",
       "stato": "success",
-      "ultimo_run": "2026-12-12T20:15:25Z",
+      "ultimo_run": "2026-12-13T19:15:04Z",
       "descrizione": "Costruisce e pubblica il sito a ogni modifica approvata."
     },
     {
       "nome": "Controllo allerta meteo",
       "file": "check-allerta.yml",
       "stato": "success",
-      "ultimo_run": "2026-12-12T20:55:21Z",
+      "ultimo_run": "2026-12-13T20:10:29Z",
       "descrizione": "Verifica i bollettini della Regione Lazio e aggiorna lo stato di allerta."
     },
     {
       "nome": "Audit del sito",
       "file": "audit-sito.yml",
       "stato": "success",
-      "ultimo_run": "2026-12-12T09:26:12Z",
+      "ultimo_run": "2026-12-13T04:17:57Z",
       "descrizione": "Controlla contenuti, link, accessibilità e coerenza ogni 6 ore."
     },
     {
@@ -41,7 +41,7 @@
       "nome": "Audit prestazioni e accessibilità",
       "file": "lighthouse-audit.yml",
       "stato": "success",
-      "ultimo_run": "2026-12-11T23:37:10Z",
+      "ultimo_run": "2026-12-12T22:17:27Z",
       "descrizione": "Misura velocità, accessibilità e SEO con Lighthouse due volte al giorno su tre pagine."
     }
   ]
