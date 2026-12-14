@@ -54,7 +54,7 @@ Senza pretesa di essere esaustivi, alcuni dati utili sul nostro territorio:
 
 - **Altitudine**: da 102 a 496 m s.l.m.; il centro del comune è a **458 m** (ISTAT, 2021).
 - **Superficie comunale**: circa **18 km²**.
-- **Popolazione residente**: circa **24.000 abitanti** (dati ISTAT).
+- **Popolazione residente**: circa **22.300 abitanti** (ISTAT, 1° gennaio 2026).
 - **Classificazione sismica**: zona **2B**, con un'accelerazione attesa fra 0,15 e 0,20 g.
 - **Rischio idrogeologico**: versanti con classi di pericolosità variabili nel PAI (Piano di Assetto Idrogeologico).
 - **Rischio incendi AIB**: elevato d'estate (campagna AIB 2026: **dal 15 giugno al 15 ottobre**).

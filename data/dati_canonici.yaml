@@ -1439,3 +1439,15 @@ dati:
         perche: "Il Codice della Strada (art. 153, c. 8 e 11) vuole la luce posteriore antinebbia solo con visibilità sotto i 50 metri, pioggia intensa o neve fitta: «sempre accesa» è un uso improprio e sanzionato (verificato il 10/12/2026)."
         contesto: 'nebbia|antinebbia|fendinebbia'
         finestra: 300
+
+  - id: popolazione-genzano
+    dato: "Popolazione residente a Genzano di Roma"
+    valore: "22.329 abitanti al 1° gennaio 2026 (ISTAT)"
+    fonti:
+      - nome: "Regione Lazio su dati ISTAT, «Popolazione residente al 1° gennaio 2026. Tutti i Comuni del Lazio», p. 2"
+        url: "https://www.regione.lazio.it/sites/default/files/documentazione/2026/G12982_25_09-2026-Popolazione%20residente%20al%202026%20Lazio.pdf#page=2"
+    vietati:
+      - regex: '\b22\.?865\b|\b24\.000\s+abitanti'
+        perche: "Al 1° gennaio 2026 Genzano ha 22.329 residenti (ISTAT, tabella della Regione Lazio; verificato il 14/12/2026). 22.865 era il dato al 1° gennaio 2023, «circa 24.000» non corrisponde a nessun anno recente. Il dato del censimento 2011 (23.534) resta nella pagina del rischio sismico, dove è dichiarato come base di SicuroPiù."
+        contesto: 'Genzano|popolazione|residenti|abitanti'
+        finestra: 300

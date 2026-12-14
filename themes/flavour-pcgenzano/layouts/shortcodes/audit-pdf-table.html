@@ -22,8 +22,8 @@
   <h3 id="audit-pdf-summary-title" class="h5 mb-2">Ultimo audit: {{ $audit.ultimo_audit }}</h3>
   <ul class="mb-0">
     <li><strong>{{ $audit.totale }}</strong> documenti analizzati</li>
-    <li>✅ <strong>{{ index $audit.riepilogo "ACCESSIBILE" }}</strong> accessibili (testo selezionabile e tag strutturali)</li>
-    <li>🟡 <strong>{{ index $audit.riepilogo "PARZIALE" }}</strong> parzialmente accessibili (testo selezionabile ma senza tag strutturali)</li>
+    <li>✅ <strong>{{ index $audit.riepilogo "ACCESSIBILE" }}</strong> superano tutti i controlli automatici (testo selezionabile, tag strutturali, titolo nei metadati e lingua giusta)</li>
+    <li>🟡 <strong>{{ index $audit.riepilogo "PARZIALE" }}</strong> parzialmente accessibili (testo selezionabile, ma senza tag strutturali, titolo nei metadati o lingua giusta)</li>
     <li>🔴 <strong>{{ index $audit.riepilogo "NON_ACCESSIBILE" }}</strong> non accessibili (scansione senza OCR, da sistemare)</li>
     <li>⚪ <strong>{{ index $audit.riepilogo "TERZO" }}</strong> di terzi enti (accessibilità a carico dell'ente emittente)</li>
   </ul>
