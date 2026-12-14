@@ -68,7 +68,7 @@ I quattro fogli della nuova Carta geologica d'Italia che coprono i Castelli Roma
 | [Ordinanza Sindacale AIB 2026](https://www.protezionecivilegenzano.it/area-download/normativa/Ordinanza_Sindacale_AIB_2026.pdf) | PDF · 183 KB |
 | [Regolamento del Gruppo di P.C. Genzano](https://www.protezionecivilegenzano.it/area-download/normativa/Regolamento_Gruppo_Comunale_PC_Genzano.pdf) | PDF · 1,0 MB |
 | [Delibera C.C. n. 31 del 31/07/2023 — Costituzione del Gruppo e Regolamento (Allegato A)](/manuali/delibera-cc-31-2023-costituzione-gruppo-comunale-pc-genzano.pdf) | PDF · 1,1 MB |
-| [Domanda di ammissione al Gruppo Comunale](/manuali/moduli/domanda-ammissione-volontari.pdf) | PDF · 298 KB |
+| [Domanda di ammissione al Gruppo Comunale](/manuali/moduli/domanda-ammissione-volontari.pdf) | PDF · 299 KB |
 
 ## Presentazione del sito
 

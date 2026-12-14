@@ -7,7 +7,7 @@
 # dati/contatti/fonti mostrati nelle slide. Output in static/manuali/.
 #
 # Uso:
-#   python3 -m venv ~/.deck-venv && ~/.deck-venv/bin/pip install python-pptx pillow fonttools brotli
+#   python3 -m venv ~/.deck-venv && ~/.deck-venv/bin/pip install python-pptx pillow fonttools brotli pymupdf
 #   ~/.deck-venv/bin/python scripts/genera-presentazione.py   # + LibreOffice per il PDF
 #
 # Ricava icone (Bootstrap Icons self-hostate), logo e contatti dal repo stesso.
@@ -61,6 +61,11 @@ FONT = "Titillium Web"
 LOGO = os.path.join(REPO, "static/images/logo-pc-genzano.png")
 
 prs = Presentation()
+# Titolo e lingua del documento: LibreOffice li porta nel PDF (e il PDF li
+# riceve comunque da imposta_metadati_pdf qui sotto, dal 14/12/2026).
+TITOLO_DECK = "Il sito istituzionale: struttura e contenuti — Protezione Civile di Genzano di Roma"
+prs.core_properties.title = TITOLO_DECK
+prs.core_properties.language = "it-IT"
 prs.slide_width = Inches(13.333)
 prs.slide_height = Inches(7.5)
 SW, SH = prs.slide_width, prs.slide_height
@@ -1108,6 +1113,25 @@ if _soffice:
                     os.path.dirname(out), out],
                    stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
     print("PDF:", _pdf if os.path.exists(_pdf) else "(conversione PDF non riuscita)")
+    # Titolo nei metadati e lingua italiana nel catalog: LibreOffice scriveva
+    # /Lang en-US e nessun titolo, e l'audit dei PDF dava il deck «Parziale»
+    # (controllo dei dati del 14/12/2026). Salvataggio incrementale: tag e
+    # collegamenti fra le slide restano come sono.
+    if os.path.exists(_pdf):
+        try:
+            import pymupdf as _mu
+            _d = _mu.open(_pdf)
+            _meta = dict(_d.metadata or {})
+            _meta["title"] = TITOLO_DECK
+            _d.set_metadata(_meta)
+            _cat = _d.pdf_catalog()
+            _d.xref_set_key(_cat, "Lang", "(it-IT)")
+            _d.xref_set_key(_cat, "ViewerPreferences", "<</DisplayDocTitle true>>")
+            _d.saveIncr()
+            _d.close()
+            print("PDF: titolo e lingua (it-IT) impostati")
+        except ImportError:
+            print("Avviso: manca pymupdf, titolo e lingua del PDF non impostati: l'audit lo darà «Parziale».")
     # Allinea automaticamente la dimensione mostrata nell'Area Download al peso
     # reale del PDF, così l'etichetta non si disallinea più a ogni rigenerazione.
     if os.path.exists(_pdf):

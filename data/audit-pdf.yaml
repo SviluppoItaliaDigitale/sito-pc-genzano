@@ -1,8 +1,8 @@
-ultimo_audit: '2026-12-09'
+ultimo_audit: '2026-12-14'
 totale: 156
 riepilogo:
-  ACCESSIBILE: 96
-  PARZIALE: 2
+  ACCESSIBILE: 98
+  PARZIALE: 0
   NON_ACCESSIBILE: 0
   TERZO: 58
   ERRORE: 0
@@ -841,18 +841,19 @@ documenti:
   verdict: ACCESSIBILE
 - path: /manuali/moduli/domanda-ammissione-volontari.pdf
   file: domanda-ammissione-volontari.pdf
-  size_kb: 298.0
-  sha256: 6f814f0c77f22f399d5ac4e794852c0a2e8014aa617e8fa66407534b481928e2
+  size_kb: 299.4
+  sha256: 54a03e1bb3c916e31d7d587c01e39c4c45b9226d4e776127c97f95cc5f42cefa
   searchable: true
   tagged: true
-  language: it
-  title: null
+  language: it-IT
+  title: Domanda di ammissione al Gruppo Comunale Volontari di Protezione Civile di
+    Genzano di Roma
   pages: 1
   errors: []
   text_chars_sample: 3223
   origine: GRUPPO
   origine_descrizione: Modulo del Gruppo (modulistica)
-  verdict: PARZIALE
+  verdict: ACCESSIBILE
 - path: /manuali/polizia-stato-presentazione-youpol-esserci.pdf
   file: polizia-stato-presentazione-youpol-esserci.pdf
   size_kb: 3011.3
@@ -869,18 +870,19 @@ documenti:
   verdict: TERZO
 - path: /manuali/presentazione-struttura-sito.pdf
   file: presentazione-struttura-sito.pdf
-  size_kb: 2566.5
-  sha256: aefc8f30dd6c091317a2ea0645d8ddb4a86efd14168f2ea5ef946657fea305a6
+  size_kb: 2567.5
+  sha256: 3626abf40abab1d9b8cd4d4f0c6589ea70e3ad95922e21fc34f2b4c10408e905
   searchable: true
   tagged: true
-  language: en-US
-  title: null
+  language: it-IT
+  title: 'Il sito istituzionale: struttura e contenuti — Protezione Civile di Genzano
+    di Roma'
   pages: 75
   errors: []
   text_chars_sample: 1002
   origine: GRUPPO
   origine_descrizione: Presentazione tematica generata da scripts/genera-presentazione.py
-  verdict: PARZIALE
+  verdict: ACCESSIBILE
 - path: /manuali/schede-caa/scheda-caa-alluvione.pdf
   file: scheda-caa-alluvione.pdf
   size_kb: 1843.4
