@@ -365,12 +365,14 @@ def chk_gibs_tematici():
     controlla che l'ultimo giorno del dominio non sia piu' vecchio di 7 giorni:
     un livello che risponde ma non si aggiorna e' una scheda ferma, non una scheda sana."""
     # (layer, tile matrix set, eta' massima in giorni): il composito NDVI a 8 giorni e'
-    # datato all'inizio del periodo, quindi «fresco» vuol dire fino a 12 giorni
+    # datato all'inizio del periodo, quindi «fresco» vuol dire fino a 16 giorni
+    # (8 giorni di periodo + circa 7 di latenza NASA; il 14/12/2026 l'ultimo era
+    # del 01/12, normale: il composito del 09/12 esce fra il 15 e il 17)
     livelli = (("VIIRS_Combined_Flood_3-Day", "GoogleMapsCompatible_Level9", 7),
                ("VIIRS_NOAA20_NDSI_Snow_Cover", "GoogleMapsCompatible_Level8", 7),
                ("SMAP_L4_Analyzed_Surface_Soil_Moisture", "GoogleMapsCompatible_Level6", 7),
                ("VIIRS_NOAA21_Land_Surface_Temp_Day", "GoogleMapsCompatible_Level7", 7),
-               ("MODIS_Terra_NDVI_8Day", "GoogleMapsCompatible_Level9", 12),
+               ("MODIS_Terra_NDVI_8Day", "GoogleMapsCompatible_Level9", 16),
                ("MODIS_Combined_Value_Added_AOD", "GoogleMapsCompatible_Level6", 7))
     guasti = []
     for layer, tms, max_giorni in livelli:
@@ -694,8 +696,8 @@ def chk_feed_youtube():
 # pause fino a ~10 ore anche se il cron e' ogni 15 minuti.
 SNAPSHOT_ETA = (
     # file, ore massime, perche' quella soglia
-    ("notizie-agenzie.json", 12, "cambia a ogni giro; pause osservate fino a ~10 h per lo scheduler"),
-    ("volo-soccorso.json", 12, "cambia a ogni giro (posizioni); pause osservate fino a ~10 h"),
+    ("notizie-agenzie.json", 18, "cambia a ogni giro; pause osservate fino a ~15 h per lo scheduler (13/12 13:31 → 14/12 04:36)"),
+    ("volo-soccorso.json", 18, "cambia a ogni giro (posizioni); pause osservate fino a ~15 h"),
     ("gdacs-eventi.json", 24, "cambia quasi a ogni giro; pausa massima osservata ~10 h"),
     ("incendi-firms.json", 36, "nuovi passaggi VIIRS piu' volte al giorno; pausa massima osservata ~24 h"),
     ("meteoalarm-italia.json", 120, "nei periodi calmi resta uguale per giorni; pausa massima osservata ~30 h"),
@@ -754,13 +756,13 @@ def chk_eta_allerta():
     return True, f"ultimo controllo {quando} ora italiana ({ore:.1f} h, soglia {ALLERTA_SOGLIA_ORE} h)"
 
 
-DPC_SOGLIA_ORE = 36
+DPC_SOGLIA_ORE = 42
 
 
 def chk_eta_dpc():
     """Timbro del bollettino DPC nello snapshot. Il Dipartimento pubblica ogni
     giorno, di norma fra le 13:30 e le 16:30: dal 25/09 al 17/10/2026 la pausa
-    piu' lunga fra due timbri e' stata ~25 h. Oltre 36 h manca almeno un
+    piu' lunga fra due timbri e' stata ~25 h; con le pause dello scheduler (fino a ~15 h, 14/12/2026) lo snapshot puo' seguire la fonte con 37 h di ritardo. Oltre 42 h manca almeno un
     bollettino: generatore fermo, mirror fermo o schema cambiato. Il timbro e'
     l'ora italiana di pubblicazione (20261016_1418)."""
     p = _radice() / "static" / "open-data" / "dpc-bollettino.json"
