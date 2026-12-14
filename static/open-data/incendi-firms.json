@@ -1,6 +1,6 @@
 {
  "_snapshot": {
-  "generato": "2026-12-14T04:34:54+00:00",
+  "generato": "2026-12-14T21:37:42+00:00",
   "fonte": "NASA FIRMS — VIIRS (Suomi-NPP, NOAA-20 e NOAA-21), dati near real-time",
   "fonte_url": "https://firms.modaps.eosdis.nasa.gov/",
   "sensori": [
@@ -9,7 +9,7 @@
    "VIIRS_NOAA21_NRT"
   ],
   "finestra_ore": 24,
-  "punti": 43,
+  "punti": 49,
   "avvertenza": "Un punto caldo non è un incendio confermato: è un'anomalia termica vista dal satellite, che può essere anche una fiaccola industriale, una bruciatura agricola o un falso positivo. La segnalazione al 112 vale su ciò che si vede a terra, non su questa mappa."
  },
  "punti": [
@@ -210,6 +210,72 @@
    "affidabilita": "n",
    "potenza_radiativa_mw": 1.11,
    "giorno_notte": "N"
+  },
+  {
+   "lat": 45.1444,
+   "lon": 9.9443,
+   "data": "2026-12-14",
+   "ora_utc": "1233",
+   "sensore": "VIIRS",
+   "satellite": "N20",
+   "affidabilita": "n",
+   "potenza_radiativa_mw": 7.12,
+   "giorno_notte": "D"
+  },
+  {
+   "lat": 39.7888,
+   "lon": 9.6589,
+   "data": "2026-12-14",
+   "ora_utc": "1231",
+   "sensore": "VIIRS",
+   "satellite": "N20",
+   "affidabilita": "n",
+   "potenza_radiativa_mw": 7.3,
+   "giorno_notte": "D"
+  },
+  {
+   "lat": 45.1429,
+   "lon": 9.9415,
+   "data": "2026-12-14",
+   "ora_utc": "1136",
+   "sensore": "VIIRS",
+   "satellite": "N21",
+   "affidabilita": "n",
+   "potenza_radiativa_mw": 5.36,
+   "giorno_notte": "D"
+  },
+  {
+   "lat": 45.1469,
+   "lon": 9.9397,
+   "data": "2026-12-14",
+   "ora_utc": "1136",
+   "sensore": "VIIRS",
+   "satellite": "N21",
+   "affidabilita": "n",
+   "potenza_radiativa_mw": 6.69,
+   "giorno_notte": "D"
+  },
+  {
+   "lat": 38.9156,
+   "lon": 16.7354,
+   "data": "2026-12-14",
+   "ora_utc": "1134",
+   "sensore": "VIIRS",
+   "satellite": "N21",
+   "affidabilita": "n",
+   "potenza_radiativa_mw": 4.19,
+   "giorno_notte": "D"
+  },
+  {
+   "lat": 38.919,
+   "lon": 16.7343,
+   "data": "2026-12-14",
+   "ora_utc": "1134",
+   "sensore": "VIIRS",
+   "satellite": "N21",
+   "affidabilita": "n",
+   "potenza_radiativa_mw": 4.19,
+   "giorno_notte": "D"
   },
   {
    "lat": 35.2316,
