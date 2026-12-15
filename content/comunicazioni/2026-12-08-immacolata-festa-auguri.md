@@ -9,6 +9,7 @@ autore: "Gruppo Comunale Volontari PC Genzano"
 image: "/images/2026-12-08-immacolata-festa-auguri.webp"
 image_alt: "Centro storico di Genzano illuminato con luminarie natalizie durante la festa dell'Immacolata con atmosfera serena e istituzionale"
 scadenza: "2026-12-09"
+archiviato: true
 area: "Genzano di Roma"
 allegati: []
 draft: false
