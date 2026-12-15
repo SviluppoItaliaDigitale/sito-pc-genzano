@@ -61,13 +61,15 @@ def _leggi(url: str) -> dict:
 
 
 def scarica() -> list[dict]:
+    # Dal 15/12/2026 prima SEARCH: EVENTS4APP risponde 400 o va in timeout ai
+    # runner di GitHub (4 minuti persi a ogni giro, snapshot fermo per 33 ore).
+    da = (datetime.now(timezone.utc) - timedelta(days=14)).strftime("%Y-%m-%d")
+    a = (datetime.now(timezone.utc) + timedelta(days=1)).strftime("%Y-%m-%d")
     try:
-        dati = _leggi(API)
-    except (urllib.error.URLError, TimeoutError, OSError, json.JSONDecodeError) as e:
-        print(f"[warn] GDACS {API.rsplit('/', 1)[-1]} non risponde ({e}): provo il ripiego SEARCH.")
-        da = (datetime.now(timezone.utc) - timedelta(days=14)).strftime("%Y-%m-%d")
-        a = (datetime.now(timezone.utc) + timedelta(days=1)).strftime("%Y-%m-%d")
         dati = _leggi(f"{API_RIPIEGO}&fromdate={da}&todate={a}")
+    except (urllib.error.URLError, TimeoutError, OSError, json.JSONDecodeError) as e:
+        print(f"[warn] GDACS SEARCH non risponde ({e}): provo EVENTS4APP.")
+        dati = _leggi(API)
     feats = dati.get("features")
     if not isinstance(feats, list):
         raise ValueError("risposta senza campo 'features'")

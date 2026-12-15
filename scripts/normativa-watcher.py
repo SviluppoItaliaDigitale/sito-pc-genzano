@@ -1742,13 +1742,26 @@ def main():
     if args.fonti in ('news', 'tutte'):
         fonti_lette.append(f'Google News ({len(QUERIES_GOOGLE_NEWS)} query)')
         errori_gn = []
+        da_riprovare = []
         for i, query in enumerate(QUERIES_GOOGLE_NEWS):
             # Google News risponde 429 se le query arrivano a raffica dallo
             # stesso indirizzo (17/11/2026: 18 su 48): una pausa fra l'una e l'altra.
             if i:
                 time.sleep(3)
             url = GOOGLE_NEWS_BASE.format(q=quote_plus(query))
-            aggiungi(parse_feed(url, f"Google News: {query}", args.days, errori_gn), query)
+            err_q = []
+            aggiungi(parse_feed(url, f"Google News: {query}", args.days, err_q), query)
+            if err_q:
+                da_riprovare.append((query, url))
+        # Seconda passata (15/12/2026): il 429 colpisce a turno una query diversa
+        # e ogni giro apriva la segnalazione per un guasto che passava da solo.
+        # Le query fallite si riprovano una volta dopo una pausa; solo quelle che
+        # falliscono ancora sono un guasto vero.
+        if da_riprovare:
+            time.sleep(45)
+            for query, url in da_riprovare:
+                aggiungi(parse_feed(url, f"Google News: {query}", args.days, errori_gn), query)
+                time.sleep(8)
         if errori_gn:
             # Una riga sola: 37 query che cadono insieme sono un guasto unico.
             errori_news.append(f'Google News: {len(errori_gn)} query su {len(QUERIES_GOOGLE_NEWS)} non lette — '
