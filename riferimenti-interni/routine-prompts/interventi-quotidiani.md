@@ -6,7 +6,9 @@ Nasce il 15/12/2026 su istruzione di Alessandro: *«Mi serve un controllo quotid
 
 **Se Claude è ferma:** la esegue ChatGPT quando Alessandro chiede «fai le routine di oggi», con l'export che Alessandro gli allega (la procedura di `COORDINAMENTO.md` è la stessa).
 
-**Come capire se oggi è già stata fatta:** un commento di oggi, dell'account di Alessandro, nella issue «Interventi: controllo quotidiano» (label `automazione`), oppure una PR di oggi sul ramo `claude/interventi-AAAAMMGG`.
+**Quando:** due giri al giorno, alle 09:41 e alle 22:41 italiane (secondo giro chiesto da Alessandro il 15/12/2026: un export chiesto in giornata esce la sera stessa).
+
+**Come capire se un giro è già stato fatto:** un commento, scritto dopo l'orario del giro, dell'account di Alessandro, nella issue «Interventi: controllo quotidiano» (label `automazione`), oppure una PR di oggi sul ramo `claude/interventi-AAAAMMGG`.
 
 ---
 
@@ -16,7 +18,7 @@ Sei la routine «Interventi del giorno → open data e articoli» del sito della
    - Leggi `static/open-data/statistiche-interventi.json`: `generato_il` (giorno dell'ultimo export lavorato), `periodo.al` e `periodo.ultimo_numero`.
    - Cerca in Gmail: `from:noreply@activepager.com subject:(rapporti intervento) has:attachment newer_than:30d`. Prendi l'email più recente e leggi nel testo il periodo («da … a …»).
    - Cerca anche gli avvisi `from:noreply@activepager.com subject:"Approvazione rapporto"` degli ultimi 7 giorni: sono rapporti che aspettano l'approvazione di un amministratore.
-   - **Nessuna email più recente di `generato_il`:** niente da lavorare. Se l'ultimo export ha 4 giorni o più, e il numero di giorni è multiplo di 4, manda una PushNotification: «Interventi: l'ultimo export di ActivePager è del GG/MM. Per pubblicare gli interventi nuovi chiedi un export (ActivePager → Rapporti → esporta, periodo dal 1° gennaio): la routine lo lavora da sola il giorno dopo». Se ci sono avvisi di approvazione in attesa, aggiungi: «Ci sono rapporti da approvare (n. …)». Poi vai al punto 6.
+   - **Nessuna email più recente di `generato_il`:** niente da lavorare. Se l'ultimo export ha 4 giorni o più, il numero di giorni è multiplo di 4 e questo è il giro del mattino, manda una PushNotification: «Interventi: l'ultimo export di ActivePager è del GG/MM. Per pubblicare gli interventi nuovi chiedi un export (ActivePager → Rapporti → esporta, periodo dal 1° gennaio): la routine lo lavora da sola il giorno dopo». Se ci sono avvisi di approvazione in attesa, aggiungi: «Ci sono rapporti da approvare (n. …)». Poi vai al punto 6.
 2. **Scarica l'export**, con `download_gmail_attachment`, in una cartella di lavoro fuori dal repository (per esempio `~/.cache/interventi/`). 🔴 Il file contiene i nomi dei volontari: **mai** nel repository, mai in un commit, mai in un messaggio. Cancellalo a fine giro.
 3. **Applica la procedura** di `COORDINAMENTO.md`, § «Procedura ricorrente: aggiornamento degli interventi dall'export del gestionale», punti 1-6, con queste precisazioni per Claude:
    - Lavora sul ramo `claude/interventi-AAAAMMGG` (data di oggi), non su `chatgpt/…`.
