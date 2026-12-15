@@ -1,7 +1,7 @@
 {
  "_snapshot": {
   "fonte": "https://rapidmapping.emergency.copernicus.eu/backend/dashboard-api/public-activations-info/",
-  "generato": "2026-12-14T21:36:14+00:00",
+  "generato": "2026-12-15T13:24:13+00:00",
   "licenza": "Copernicus Emergency Management Service — dati pubblici",
   "nota": "Copia locale: l'API non espone CORS, il browser non può leggerla direttamente."
  },
@@ -18,7 +18,7 @@
    ],
    "eventTime": "2026-12-10T00:00:00",
    "gdacsId": "TC1001355",
-   "lastUpdate": "2026-12-14T18:44:50.012160",
+   "lastUpdate": "2026-12-15T12:43:55.651001",
    "n_aois": 8,
    "n_products": 9,
    "name": "Flood in Maldives"
