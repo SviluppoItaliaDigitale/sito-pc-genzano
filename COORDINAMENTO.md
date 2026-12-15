@@ -125,7 +125,7 @@ Il merge su `main` pubblica il sito su Aruba e GitHub Pages in pochi minuti (`de
 
 ### Routine di questo repository
 
-I testi delle routine di Claude che lavorano qui sono in `riferimenti-interni/routine-prompts/` (indice con orari in `riferimenti-interni/routine-prompts/README.md`); l'elenco di tutte le routine di Alessandro è in `ROUTINE.md` del repository `assistente-personale`. Se Claude è ferma, ChatGPT le esegue da quei testi (§ «Quando Claude è ferma: ChatGPT prende il suo posto»).
+I testi delle routine di Claude che lavorano qui sono in `riferimenti-interni/routine-prompts/` (indice con orari in `riferimenti-interni/routine-prompts/README.md`); l'elenco di tutte le routine di Alessandro è in `ROUTINE.md` del repository `assistente-personale`. Se Claude è ferma, ChatGPT le esegue da quei testi (§ «Quando Claude è ferma: ChatGPT prende il suo posto»). Dal 15/12/2026 c'è anche il controllo quotidiano degli interventi (`interventi-quotidiani.md`): legge in Gmail l'export di ActivePager, applica la «Procedura ricorrente» qui sotto e pubblica open data e articoli; l'export lo chiede sempre Alessandro dal gestionale.
 
 ### Controlli prima di unire una PR
 
