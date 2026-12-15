@@ -1,12 +1,59 @@
 {
  "_snapshot": {
   "fonte": "https://www.gdacs.org/gdacsapi/api/events/geteventlist/EVENTS4APP",
-  "generato": "2026-12-15T13:24:12+00:00",
+  "generato": "2026-12-15T15:36:20+00:00",
   "licenza": "GDACS — Global Disaster Alert and Coordination System (dati pubblici UE/ONU)",
   "nota": "Copia locale per lettura same-origin dalla Sala situazioni."
  },
  "count": 100,
  "events": [
+  {
+   "alertlevel": "Green",
+   "country": "South Sandwich Islands Region",
+   "datemodified": "2026-12-15T14:52:06",
+   "description": "Earthquake in South Sandwich Islands Region",
+   "episodeid": 1752660,
+   "eventid": 1582749,
+   "eventtype": "EQ",
+   "fromdate": "2026-12-15T14:11:57",
+   "lat": -60.2537,
+   "lon": -27.2548,
+   "name": "Earthquake in South Sandwich Islands Region",
+   "severitytext": "Magnitude 5.2M, Depth:116.297km",
+   "todate": "2026-12-15T14:11:57"
+  },
+  {
+   "alertlevel": "Green",
+   "country": "Philippines",
+   "datemodified": "2026-12-15T13:52:07",
+   "description": "Earthquake in Philippines",
+   "episodeid": 1752644,
+   "eventid": 1582734,
+   "eventtype": "EQ",
+   "fromdate": "2026-12-15T13:11:51",
+   "iso3": "PHL",
+   "lat": 5.6486,
+   "lon": 125.4073,
+   "name": "Earthquake in Philippines",
+   "severitytext": "Magnitude 4.9M, Depth:53.597km",
+   "todate": "2026-12-15T13:11:51"
+  },
+  {
+   "alertlevel": "Green",
+   "country": "Philippines",
+   "datemodified": "2026-12-15T15:27:23",
+   "description": "Earthquake in Philippines",
+   "episodeid": 1752662,
+   "eventid": 1582751,
+   "eventtype": "EQ",
+   "fromdate": "2026-12-15T13:01:21",
+   "iso3": "PHL",
+   "lat": 5.446,
+   "lon": 125.4266,
+   "name": "Earthquake in Philippines",
+   "severitytext": "Magnitude 4.7M, Depth:10.769km",
+   "todate": "2026-12-15T13:01:21"
+  },
   {
    "alertlevel": "Green",
    "country": "Russia",
@@ -57,7 +104,7 @@
   },
   {
    "alertlevel": "Green",
-   "datemodified": "2026-12-15T13:07:37",
+   "datemodified": "2026-12-15T15:05:25",
    "description": "Tropical Cyclone BERTRAND-27",
    "episodeid": 52,
    "eventid": 1001353,
@@ -73,7 +120,7 @@
   {
    "alertlevel": "Green",
    "country": "Cook Islands",
-   "datemodified": "2026-12-15T11:20:28",
+   "datemodified": "2026-12-15T13:52:29",
    "description": "Tropical Cyclone YANI-26",
    "episodeid": 8,
    "eventid": 1001356,
@@ -1049,7 +1096,7 @@
   {
    "alertlevel": "Green",
    "country": "Australia",
-   "datemodified": "2026-12-15T09:52:58",
+   "datemodified": "2026-12-15T13:36:10",
    "description": "Forest fires in Australia",
    "episodeid": 10,
    "eventid": 1034229,
@@ -1065,7 +1112,7 @@
   {
    "alertlevel": "Green",
    "country": "South Sudan, Central African Republic",
-   "datemodified": "2026-12-15T10:01:37",
+   "datemodified": "2026-12-15T13:33:50",
    "description": "Forest fires in South Sudan, Central African Republic",
    "episodeid": 19,
    "eventid": 1034257,
@@ -1081,7 +1128,7 @@
   {
    "alertlevel": "Green",
    "country": "Central African Republic, South Sudan, Sudan",
-   "datemodified": "2026-12-15T09:53:58",
+   "datemodified": "2026-12-15T13:32:40",
    "description": "Forest fires in Central African Republic, South Sudan, Sudan",
    "episodeid": 20,
    "eventid": 1034274,
@@ -1097,7 +1144,7 @@
   {
    "alertlevel": "Green",
    "country": "South Sudan, Central African Republic",
-   "datemodified": "2026-12-15T09:51:25",
+   "datemodified": "2026-12-15T13:35:43",
    "description": "Forest fires in South Sudan, Central African Republic",
    "episodeid": 5,
    "eventid": 1034446,
@@ -1112,8 +1159,24 @@
   },
   {
    "alertlevel": "Green",
+   "country": "India",
+   "datemodified": "2026-12-15T13:29:54",
+   "description": "Forest fires in India",
+   "episodeid": 9,
+   "eventid": 1034399,
+   "eventtype": "WF",
+   "fromdate": "2026-12-02T00:00:00",
+   "iso3": "IND",
+   "lat": 25.0853,
+   "lon": 83.9174,
+   "name": "Forest fires in India",
+   "severitytext": "Green impact for forestfire in 12679 ha",
+   "todate": "2026-12-15T00:00:00"
+  },
+  {
+   "alertlevel": "Green",
    "country": "Benin, Burkina Faso",
-   "datemodified": "2026-12-15T09:47:57",
+   "datemodified": "2026-12-15T13:27:37",
    "description": "Forest fires in Benin, Burkina Faso",
    "episodeid": 2,
    "eventid": 1034478,
@@ -1238,7 +1301,7 @@
   {
    "alertlevel": "Green",
    "country": "Russia",
-   "datemodified": "2026-12-14T12:15:43",
+   "datemodified": "2026-12-15T14:03:29",
    "description": "Earthquake in Russia",
    "episodeid": 1752465,
    "eventid": 1582579,
@@ -1375,22 +1438,6 @@
    "name": "Earthquake in Tonga",
    "severitytext": "Magnitude 5.2M, Depth:10km",
    "todate": "2026-12-14T02:09:23"
-  },
-  {
-   "alertlevel": "Green",
-   "country": "India",
-   "datemodified": "2026-12-15T09:41:58",
-   "description": "Forest fires in India",
-   "episodeid": 8,
-   "eventid": 1034399,
-   "eventtype": "WF",
-   "fromdate": "2026-12-02T00:00:00",
-   "iso3": "IND",
-   "lat": 25.0847,
-   "lon": 83.917,
-   "name": "Forest fires in India",
-   "severitytext": "Green impact for forestfire in 12362 ha",
-   "todate": "2026-12-14T00:00:00"
   },
   {
    "alertlevel": "Green",
@@ -1550,54 +1597,6 @@
    "lon": 6.2333,
    "name": "Forest fires in Nigeria",
    "severitytext": "Green impact for forestfire in 6125 ha",
-   "todate": "2026-12-14T00:00:00"
-  },
-  {
-   "alertlevel": "Green",
-   "country": "Benin, Burkina Faso",
-   "datemodified": "2026-12-14T16:44:41",
-   "description": "Forest fires in Benin, Burkina Faso",
-   "episodeid": 5,
-   "eventid": 1034412,
-   "eventtype": "WF",
-   "fromdate": "2026-12-06T00:00:00",
-   "iso3": "BEN",
-   "lat": 11.1358,
-   "lon": 1.4109,
-   "name": "Forest fires in Benin, Burkina Faso",
-   "severitytext": "Green impact for forestfire in 11062 ha",
-   "todate": "2026-12-14T00:00:00"
-  },
-  {
-   "alertlevel": "Green",
-   "country": "Ghana",
-   "datemodified": "2026-12-15T12:54:16",
-   "description": "Forest fires in Ghana",
-   "episodeid": 2,
-   "eventid": 1034452,
-   "eventtype": "WF",
-   "fromdate": "2026-12-06T00:00:00",
-   "iso3": "GHA",
-   "lat": 7.0668,
-   "lon": -0.3738,
-   "name": "Forest fires in Ghana",
-   "severitytext": "Green impact for forestfire in 8207 ha",
-   "todate": "2026-12-14T00:00:00"
-  },
-  {
-   "alertlevel": "Green",
-   "country": "Chad, Central African Republic",
-   "datemodified": "2026-12-15T12:53:42",
-   "description": "Forest fires in Chad, Central African Republic",
-   "episodeid": 1,
-   "eventid": 1034474,
-   "eventtype": "WF",
-   "fromdate": "2026-12-06T00:00:00",
-   "iso3": "TCD",
-   "lat": 8.8319,
-   "lon": 19.1371,
-   "name": "Forest fires in Chad, Central African Republic",
-   "severitytext": "Green impact for forestfire in 6243 ha",
    "todate": "2026-12-14T00:00:00"
   }
  ]
