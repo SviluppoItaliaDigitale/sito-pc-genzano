@@ -5,7 +5,7 @@
 # Usato dal partial Hugo `video-correlati.html` per renderizzare la
 # sezione 'Approfondimenti video' in fondo agli articoli pertinenti.
 #
-# Pagine coperte: 408 / Video unici usati: 318 /
+# Pagine coperte: 408 / Video unici usati: 316 /
 # Link totali: 1468 (max 5 per pagina,
 # soglia score >= 2.0).
 
@@ -7568,19 +7568,6 @@ pagine:
       url: https://youtu.be/Ia_Uf9i6BTk
     - anchored:
       - esercitazione
-      canale: ingv-terremoti
-      id: qKfP_mrgJdc
-      is_lis: false
-      overlap:
-      - area
-      - esercitazione
-      - nell
-      - rischio
-      score: 7.4
-      titolo: NEAMWave 2023 - Esercitazione per rischio tsunami nell'area Euro-Mediterranea. INGV-Alessandro Amato
-      url: https://youtu.be/qKfP_mrgJdc
-    - anchored:
-      - esercitazione
       canale: abili-a-proteggere
       id: jy4kGt-eFWg
       is_lis: false
@@ -7615,6 +7602,18 @@ pagine:
       score: 7.2
       titolo: 'NEIFLEX 2018: esercitazione internazionale sul rischio idraulico'
       url: https://youtu.be/Qdr1TEgicd8
+    - anchored:
+      - esercitazione
+      canale: dpc-gov
+      id: UIpzlwhK2ik
+      is_lis: false
+      overlap:
+      - esercitazione
+      - rischio
+      - sismico
+      score: 7.2
+      titolo: 'CALABRIA 2011: esercitazione nazionale sul rischio sismico'
+      url: https://youtu.be/UIpzlwhK2ik
   comunicazioni/2026-09-19-giornata-aggiornamento-volontari:
     title: Giornata di aggiornamento per i volontari attivi
     url: /comunicazioni/2026-09-19-giornata-aggiornamento-volontari/
@@ -8528,18 +8527,6 @@ pagine:
     video:
     - anchored:
       - esercitazione
-      canale: ingv-terremoti
-      id: qKfP_mrgJdc
-      is_lis: false
-      overlap:
-      - esercitazione
-      - ingv
-      - nell
-      score: 7.6
-      titolo: NEAMWave 2023 - Esercitazione per rischio tsunami nell'area Euro-Mediterranea. INGV-Alessandro Amato
-      url: https://youtu.be/qKfP_mrgJdc
-    - anchored:
-      - esercitazione
       canale: abili-a-proteggere
       id: jy4kGt-eFWg
       is_lis: false
@@ -8550,6 +8537,18 @@ pagine:
       score: 7.2
       titolo: Esercitazione TWIST 2013 - Evacuazione di un disabile uditivo dagli uffici comunali
       url: https://youtu.be/jy4kGt-eFWg
+    - anchored:
+      - esercitazione
+      canale: ingv-terremoti
+      id: qKfP_mrgJdc
+      is_lis: false
+      overlap:
+      - esercitazione
+      - ingv
+      - nell
+      score: 7.2
+      titolo: NEAMWave 2023 - Esercitazione per rischio tsunami nell'area Euro-Mediterranea. INGV-Alessandro Amato
+      url: https://youtu.be/qKfP_mrgJdc
     - anchored:
       - esercitazione
       canale: abili-a-proteggere
@@ -11792,8 +11791,7 @@ pagine:
       overlap:
       - montagna
       - neve
-      - sicuri
-      score: 13.0
+      score: 12.0
       titolo: 'Covid-19: “Sì allo sport in montagna, ma quest’anno prima la prudenza”. Sicuri sulla Neve 2021'
       url: https://youtu.be/CyIq3dZGscc
     - anchored:
@@ -11805,8 +11803,7 @@ pagine:
       overlap:
       - montagna
       - neve
-      - sicuri
-      score: 13.0
+      score: 12.0
       titolo: 'Sicuri in Montagna - Racchette da neve: istruzioni per l''uso'
       url: https://youtu.be/_eRFm4JSkYs
     - anchored:
@@ -11819,8 +11816,7 @@ pagine:
       - fuori
       - montagna
       - regole
-      - sicuri
-      score: 9.4
+      score: 8.4
       titolo: Sicuri in Montagna - Fuori sentiero, ma dentro le regole
       url: https://youtu.be/7NKVJqnbt8c
     - anchored:
@@ -11832,23 +11828,20 @@ pagine:
       overlap:
       - montagna
       - regole
-      - sicuri
-      score: 8.8
+      score: 7.8
       titolo: 'Sicuri in Montagna - Freeride: free... Ma con delle regole'
       url: https://youtu.be/YMfRmwyiQv4
     - anchored:
       - montagna
       canale: cnsas
-      id: uG9xAid4xig
+      id: 9kMOL7z3yiw
       is_lis: false
       overlap:
-      - escursione
+      - andare
       - montagna
-      - prevenzione
-      - sicuri
-      score: 8.2
-      titolo: 'Sicuri in Montagna - Pianificazione è prevenzione: come preparare un''escursione'
-      url: https://youtu.be/uG9xAid4xig
+      score: 7.0
+      titolo: 'Sicuri in Montagna: cartografia, sai dove andare?'
+      url: https://youtu.be/9kMOL7z3yiw
   comunicazioni/2026-12-29-vacanze-in-montagna-valanghe-sicurezza-facile:
     title: Vai in montagna? Occhio alle valanghe
     url: /comunicazioni/2026-12-29-vacanze-in-montagna-valanghe-sicurezza-facile/
@@ -11923,19 +11916,6 @@ pagine:
     video:
     - anchored:
       - stromboli
-      canale: ingv-vulcani
-      id: CVv32w7aN1I
-      is_lis: false
-      overlap:
-      - bocca
-      - livello
-      - mare
-      - stromboli
-      score: 8.6
-      titolo: 'Stromboli: colata da bocca che si apre a 700 m sul livello del mare il 4 luglio 2024'
-      url: https://youtu.be/CVv32w7aN1I
-    - anchored:
-      - stromboli
       canale: geopop
       id: _6QHp5XkI0Q
       is_lis: false
@@ -11947,17 +11927,41 @@ pagine:
       titolo: 'La storia vulcanica di Stromboli: come e quando si è formato il vulcano delle Eolie?'
       url: https://youtu.be/_6QHp5XkI0Q
     - anchored:
-      - stromboli
-      canale: ingv-vulcani
-      id: FxOlaigJltY
+      - maremoto
+      canale: ingv-terremoti
+      id: UgAcbTC4rbA
       is_lis: false
       overlap:
-      - materiale
-      - porto
+      - calabria
+      - maremoto
+      - tsunami
+      score: 8.0
+      titolo: 1908 Messina and Reggio Calabria Tsunami propagation- Simulazione propagazione del maremoto del 1908
+      url: https://youtu.be/UgAcbTC4rbA
+    - anchored:
+      - maremoto
+      canale: ingv-terremoti
+      id: k7R6ei2sGqQ
+      is_lis: false
+      overlap:
+      - ingv
+      - maremoto
+      - tsunami
+      score: 8.0
+      titolo: Il rischio maremoto - Io Non Rischio 2023 | Tsunami risk (Italian Civil Protection and INGV)
+      url: https://youtu.be/k7R6ei2sGqQ
+    - anchored:
+      - stromboli
+      canale: ingv-vulcani
+      id: 6wCw4VWDyjs
+      is_lis: false
+      overlap:
+      - entra
+      - mare
       - stromboli
       score: 8.0
-      titolo: 'Stromboli: flusso di materiale incandescente del 3 luglio 2024 visto da Stromboli porto'
-      url: https://youtu.be/FxOlaigJltY
+      titolo: 'Stromboli: flusso piroclastico che entra in mare il 4 luglio 2024'
+      url: https://youtu.be/6wCw4VWDyjs
     - anchored:
       - stromboli
       canale: ingv-vulcani
@@ -11970,17 +11974,6 @@ pagine:
       score: 7.2
       titolo: Nuova telecamera termica dell'INGV sul Pizzo dello Stromboli, giugno 2020
       url: https://youtu.be/P-VBKUNlGO4
-    - anchored:
-      - maremoto
-      canale: ingv-terremoti
-      id: IFlOYHy5hmQ
-      is_lis: false
-      overlap:
-      - effetti
-      - maremoto
-      score: 7.0
-      titolo: Comportamenti pericolosi in caso di Tsunami. Gli effetti del maremoto del mar Egeo del 30.10.2020
-      url: https://youtu.be/IFlOYHy5hmQ
   comunicazioni/2027-01-07-piano-emergenza-scuola-genitori:
     title: Il piano di emergenza della scuola spiegato ai genitori
     url: /comunicazioni/2027-01-07-piano-emergenza-scuola-genitori/
@@ -13582,19 +13575,6 @@ pagine:
       titolo: Esercitazione “Verso una pianificazione di protezione civile inclusiva”
       url: https://youtu.be/OkEoPVutZr4
     - anchored:
-      - esercitazione
-      canale: ingv-terremoti
-      id: qKfP_mrgJdc
-      is_lis: false
-      overlap:
-      - area
-      - esercitazione
-      - nell
-      - rischio
-      score: 3.4
-      titolo: NEAMWave 2023 - Esercitazione per rischio tsunami nell'area Euro-Mediterranea. INGV-Alessandro Amato
-      url: https://youtu.be/qKfP_mrgJdc
-    - anchored:
       - vulnerabilità
       canale: cmcc
       id: PONxa3SC-kc
@@ -13606,6 +13586,19 @@ pagine:
       score: 3.2
       titolo: 'Cambiamenti climatici: di cosa si parla nel WG2 dell''IPCC. Impatti, adattamento, vulnerabilità'
       url: https://youtu.be/PONxa3SC-kc
+    - anchored:
+      - esercitazione
+      canale: ingv-terremoti
+      id: qKfP_mrgJdc
+      is_lis: false
+      overlap:
+      - area
+      - esercitazione
+      - nell
+      - rischio
+      score: 3.0
+      titolo: NEAMWave 2023 - Esercitazione per rischio tsunami nell'area Euro-Mediterranea. INGV-Alessandro Amato
+      url: https://youtu.be/qKfP_mrgJdc
     - anchored:
       - esercitazione
       canale: abili-a-proteggere
