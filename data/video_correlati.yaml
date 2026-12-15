@@ -5,8 +5,8 @@
 # Usato dal partial Hugo `video-correlati.html` per renderizzare la
 # sezione 'Approfondimenti video' in fondo agli articoli pertinenti.
 #
-# Pagine coperte: 408 / Video unici usati: 316 /
-# Link totali: 1468 (max 5 per pagina,
+# Pagine coperte: 408 / Video unici usati: 317 /
+# Link totali: 1482 (max 5 per pagina,
 # soglia score >= 2.0).
 
 canali:
@@ -29,7 +29,7 @@ canali:
     nome: CMCC — Centro Euro-Mediterraneo sui Cambiamenti Climatici
     tematico_pc: false
     url: https://www.youtube.com/@CMCCvideo/videos
-    video_count: 983
+    video_count: 986
   cnsas:
     nome: CNSAS — Corpo Nazionale Soccorso Alpino e Speleologico
     tematico_pc: true
@@ -39,17 +39,17 @@ canali:
     nome: Dario Bressanini — chimica e scienza dell'alimentazione
     tematico_pc: false
     url: https://www.youtube.com/@dariobressanini/videos
-    video_count: 145
+    video_count: 146
   dpc-gov:
     nome: Dipartimento della Protezione Civile (PCM)
     tematico_pc: true
     url: https://www.youtube.com/@DPCgov/videos
-    video_count: 394
+    video_count: 396
   geopop:
     nome: Geopop — divulgazione scientifica
     tematico_pc: false
     url: https://www.youtube.com/@geopop/videos
-    video_count: 1374
+    video_count: 1381
   ingv-terremoti:
     nome: INGV — Istituto Nazionale di Geofisica e Vulcanologia
     tematico_pc: true
@@ -79,7 +79,7 @@ canali:
     nome: National Geographic Italia
     tematico_pc: false
     url: https://www.youtube.com/@natgeoit/videos
-    video_count: 649
+    video_count: 650
   rai-cultura:
     nome: Rai Cultura (documentari)
     tematico_pc: false
@@ -89,12 +89,12 @@ canali:
     nome: Rai News
     tematico_pc: false
     url: https://www.youtube.com/@RaiNews/videos
-    video_count: 2156
+    video_count: 2171
   solarino-sismologo:
     nome: Stefano Solarino — sismologo INGV (divulgazione sismica)
     tematico_pc: true
     url: https://www.youtube.com/@solarinosismologo/videos
-    video_count: 129
+    video_count: 131
   wired-italia:
     nome: Wired Italia
     tematico_pc: false
@@ -781,6 +781,16 @@ pagine:
       titolo: 'Sicuri in Montagna - Racchette da neve: istruzioni per l''uso'
       url: https://youtu.be/_eRFm4JSkYs
     - anchored:
+      - neve
+      canale: rai-news
+      id: L-1ZETTf224
+      is_lis: false
+      overlap:
+      - neve
+      score: 6.0
+      titolo: 'Terremoto in Cina: corsa contro il tempo sotto la neve per salvare i dispersi'
+      url: https://youtu.be/L-1ZETTf224
+    - anchored:
       - montagna
       canale: cnsas
       id: 9UvB3YmhwtA
@@ -793,20 +803,21 @@ pagine:
       score: 4.2
       titolo: 'Sicuri in Montagna - Scalare l''acqua: affrontare le cascate di ghiaccio in sicurezza'
       url: https://youtu.be/9UvB3YmhwtA
-    - anchored:
-      - montagna
-      canale: cnsas
-      id: -mLtpjwaJVQ
-      is_lis: false
-      overlap:
-      - montagna
-      score: 2.0
-      titolo: Sicuri in Montagna - Come chiamare i soccorsi in ambiente impervio
-      url: https://youtu.be/-mLtpjwaJVQ
   comunicazioni/2026-01-31-neve-castelli-romani-organizzazione-facile:
     title: 'Neve ai Castelli Romani: cosa fare'
     url: /comunicazioni/2026-01-31-neve-castelli-romani-organizzazione-facile/
     video:
+    - anchored:
+      - neve
+      canale: rai-news
+      id: L-1ZETTf224
+      is_lis: false
+      overlap:
+      - neve
+      - sotto
+      score: 6.2
+      titolo: 'Terremoto in Cina: corsa contro il tempo sotto la neve per salvare i dispersi'
+      url: https://youtu.be/L-1ZETTf224
     - anchored:
       - neve
       canale: cnsas
@@ -8892,6 +8903,18 @@ pagine:
       url: https://youtu.be/CyIq3dZGscc
     - anchored:
       - neve
+      canale: rai-news
+      id: L-1ZETTf224
+      is_lis: false
+      overlap:
+      - neve
+      - sotto
+      - tempo
+      score: 6.4
+      titolo: 'Terremoto in Cina: corsa contro il tempo sotto la neve per salvare i dispersi'
+      url: https://youtu.be/L-1ZETTf224
+    - anchored:
+      - neve
       canale: cnsas
       id: _eRFm4JSkYs
       is_lis: false
@@ -8915,6 +8938,17 @@ pagine:
       score: 7.0
       titolo: 'Covid-19: “Sì allo sport in montagna, ma quest’anno prima la prudenza”. Sicuri sulla Neve 2021'
       url: https://youtu.be/CyIq3dZGscc
+    - anchored:
+      - neve
+      canale: rai-news
+      id: L-1ZETTf224
+      is_lis: false
+      overlap:
+      - neve
+      - tempo
+      score: 6.2
+      titolo: 'Terremoto in Cina: corsa contro il tempo sotto la neve per salvare i dispersi'
+      url: https://youtu.be/L-1ZETTf224
     - anchored:
       - neve
       canale: cnsas
@@ -9858,6 +9892,17 @@ pagine:
     video:
     - anchored:
       - neve
+      canale: rai-news
+      id: L-1ZETTf224
+      is_lis: false
+      overlap:
+      - neve
+      - tempo
+      score: 6.2
+      titolo: 'Terremoto in Cina: corsa contro il tempo sotto la neve per salvare i dispersi'
+      url: https://youtu.be/L-1ZETTf224
+    - anchored:
+      - neve
       canale: cnsas
       id: CyIq3dZGscc
       is_lis: false
@@ -9900,6 +9945,16 @@ pagine:
       score: 6.0
       titolo: 'Sicuri in Montagna - Racchette da neve: istruzioni per l''uso'
       url: https://youtu.be/_eRFm4JSkYs
+    - anchored:
+      - neve
+      canale: rai-news
+      id: L-1ZETTf224
+      is_lis: false
+      overlap:
+      - neve
+      score: 6.0
+      titolo: 'Terremoto in Cina: corsa contro il tempo sotto la neve per salvare i dispersi'
+      url: https://youtu.be/L-1ZETTf224
   comunicazioni/2026-11-05-giornata-mondiale-consapevolezza-maremoti:
     title: '5 novembre, Giornata mondiale per la consapevolezza sui maremoti: cosa deve sapere chi va al mare'
     url: /comunicazioni/2026-11-05-giornata-mondiale-consapevolezza-maremoti/
@@ -11274,6 +11329,17 @@ pagine:
     video:
     - anchored:
       - neve
+      canale: rai-news
+      id: L-1ZETTf224
+      is_lis: false
+      overlap:
+      - neve
+      - sotto
+      score: 6.2
+      titolo: 'Terremoto in Cina: corsa contro il tempo sotto la neve per salvare i dispersi'
+      url: https://youtu.be/L-1ZETTf224
+    - anchored:
+      - neve
       canale: cnsas
       id: CyIq3dZGscc
       is_lis: false
@@ -11316,6 +11382,16 @@ pagine:
       score: 6.0
       titolo: 'Sicuri in Montagna - Racchette da neve: istruzioni per l''uso'
       url: https://youtu.be/_eRFm4JSkYs
+    - anchored:
+      - neve
+      canale: rai-news
+      id: L-1ZETTf224
+      is_lis: false
+      overlap:
+      - neve
+      score: 6.0
+      titolo: 'Terremoto in Cina: corsa contro il tempo sotto la neve per salvare i dispersi'
+      url: https://youtu.be/L-1ZETTf224
   comunicazioni/2026-12-02-spazzaneve-spargisale-mezzo-polivalente-video-3d-facile:
     title: Lo spazzaneve e lo spargisale del Gruppo
     url: /comunicazioni/2026-12-02-spazzaneve-spargisale-mezzo-polivalente-video-3d-facile/
@@ -11340,6 +11416,16 @@ pagine:
       score: 2.0
       titolo: 'Sicuri in Montagna - Racchette da neve: istruzioni per l''uso'
       url: https://youtu.be/_eRFm4JSkYs
+    - anchored:
+      - neve
+      canale: rai-news
+      id: L-1ZETTf224
+      is_lis: false
+      overlap:
+      - neve
+      score: 2.0
+      titolo: 'Terremoto in Cina: corsa contro il tempo sotto la neve per salvare i dispersi'
+      url: https://youtu.be/L-1ZETTf224
   comunicazioni/2026-12-03-giornata-persone-disabilita:
     title: '3 dicembre: Giornata internazionale delle persone con disabilità'
     url: /comunicazioni/2026-12-03-giornata-persone-disabilita/
@@ -12586,6 +12672,17 @@ pagine:
     video:
     - anchored:
       - neve
+      canale: rai-news
+      id: L-1ZETTf224
+      is_lis: false
+      overlap:
+      - neve
+      - sotto
+      score: 6.2
+      titolo: 'Terremoto in Cina: corsa contro il tempo sotto la neve per salvare i dispersi'
+      url: https://youtu.be/L-1ZETTf224
+    - anchored:
+      - neve
       canale: cnsas
       id: CyIq3dZGscc
       is_lis: false
@@ -12628,10 +12725,31 @@ pagine:
       score: 6.0
       titolo: 'Sicuri in Montagna - Racchette da neve: istruzioni per l''uso'
       url: https://youtu.be/_eRFm4JSkYs
+    - anchored:
+      - neve
+      canale: rai-news
+      id: L-1ZETTf224
+      is_lis: false
+      overlap:
+      - neve
+      score: 6.0
+      titolo: 'Terremoto in Cina: corsa contro il tempo sotto la neve per salvare i dispersi'
+      url: https://youtu.be/L-1ZETTf224
   comunicazioni/2027-02-16-scuole-chiuse-maltempo-chi-decide:
     title: 'Scuole chiuse per neve o maltempo: chi lo decide e dove leggerlo'
     url: /comunicazioni/2027-02-16-scuole-chiuse-maltempo-chi-decide/
     video:
+    - anchored:
+      - neve
+      canale: rai-news
+      id: L-1ZETTf224
+      is_lis: false
+      overlap:
+      - neve
+      - tempo
+      score: 6.2
+      titolo: 'Terremoto in Cina: corsa contro il tempo sotto la neve per salvare i dispersi'
+      url: https://youtu.be/L-1ZETTf224
     - anchored:
       - neve
       canale: cnsas
@@ -13366,6 +13484,18 @@ pagine:
     title: Il rischio da neve e gelo
     url: /conoscere/catalogo-dei-rischi/rischio-neve-gelo/
     video:
+    - anchored:
+      - neve
+      canale: rai-news
+      id: L-1ZETTf224
+      is_lis: false
+      overlap:
+      - neve
+      - tempo
+      - terremoto
+      score: 6.4
+      titolo: 'Terremoto in Cina: corsa contro il tempo sotto la neve per salvare i dispersi'
+      url: https://youtu.be/L-1ZETTf224
     - anchored:
       - neve
       canale: cnsas
@@ -14316,6 +14446,17 @@ pagine:
       score: 7.0
       titolo: 'Sicuri in Montagna - Racchette da neve: istruzioni per l''uso'
       url: https://youtu.be/_eRFm4JSkYs
+    - anchored:
+      - neve
+      canale: rai-news
+      id: L-1ZETTf224
+      is_lis: false
+      overlap:
+      - neve
+      - sotto
+      score: 6.2
+      titolo: 'Terremoto in Cina: corsa contro il tempo sotto la neve per salvare i dispersi'
+      url: https://youtu.be/L-1ZETTf224
   dossier/nucleare-l-allarme-che-speriamo:
     title: L'allarme che speriamo di non sentire mai
     url: /dossier/nucleare-l-allarme-che-speriamo/
@@ -15290,6 +15431,18 @@ pagine:
       titolo: 'Covid-19: “Sì allo sport in montagna, ma quest’anno prima la prudenza”. Sicuri sulla Neve 2021'
       url: https://youtu.be/CyIq3dZGscc
     - anchored:
+      - neve
+      canale: rai-news
+      id: L-1ZETTf224
+      is_lis: false
+      overlap:
+      - neve
+      - sotto
+      - terremoto
+      score: 2.6
+      titolo: 'Terremoto in Cina: corsa contro il tempo sotto la neve per salvare i dispersi'
+      url: https://youtu.be/L-1ZETTf224
+    - anchored:
       - evacuazione
       canale: abili-a-proteggere
       id: jy4kGt-eFWg
@@ -15300,17 +15453,6 @@ pagine:
       score: 2.2
       titolo: Esercitazione TWIST 2013 - Evacuazione di un disabile uditivo dagli uffici comunali
       url: https://youtu.be/jy4kGt-eFWg
-    - anchored:
-      - evacuazione
-      canale: geopop
-      id: HjhnA7sC1OU
-      is_lis: false
-      overlap:
-      - evacuazione
-      - piano
-      score: 2.2
-      titolo: PIANO DI EVACUAZIONE DEI CAMPI FLEGREI E VESUVIO - Intervista a chi li progetta
-      url: https://youtu.be/HjhnA7sC1OU
   formazione/easy-to-read-scuola:
     title: Easy-to-Read per le scuole
     url: /formazione/easy-to-read-scuola/
@@ -16585,6 +16727,17 @@ pagine:
     video:
     - anchored:
       - neve
+      canale: rai-news
+      id: L-1ZETTf224
+      is_lis: false
+      overlap:
+      - neve
+      - tempo
+      score: 6.2
+      titolo: 'Terremoto in Cina: corsa contro il tempo sotto la neve per salvare i dispersi'
+      url: https://youtu.be/L-1ZETTf224
+    - anchored:
+      - neve
       canale: cnsas
       id: CyIq3dZGscc
       is_lis: false
@@ -16627,19 +16780,6 @@ pagine:
       score: 5.2
       titolo: 'L’erosione del suolo e il cambiamento climatico: il contributo del Servizio Copernicus C3S'
       url: https://youtu.be/6bN8KRvWJPM
-    - anchored:
-      - climatico
-      - meteo
-      canale: italiameteo
-      id: GX_FkaORWkw
-      is_lis: false
-      overlap:
-      - climatico
-      - italiameteo
-      - meteo
-      score: 4.8
-      titolo: ItaliaMeteo lancia un’indagine sulle esigenze degli utenti del settore meteo-climatico
-      url: https://youtu.be/GX_FkaORWkw
   manuale/715-rischio-incendio:
     title: Il rischio incendi boschivi e di interfaccia
     url: /manuale/715-rischio-incendio/
@@ -16956,6 +17096,18 @@ pagine:
     title: Mappe meteo professionali per l'Italia
     url: /mappe-meteo-professionali/
     video:
+    - anchored:
+      - corsa
+      - neve
+      canale: rai-news
+      id: L-1ZETTf224
+      is_lis: false
+      overlap:
+      - corsa
+      - neve
+      score: 4.0
+      titolo: 'Terremoto in Cina: corsa contro il tempo sotto la neve per salvare i dispersi'
+      url: https://youtu.be/L-1ZETTf224
     - anchored:
       - neve
       canale: cnsas
