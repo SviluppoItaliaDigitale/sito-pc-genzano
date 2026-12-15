@@ -29,7 +29,7 @@ Nella notte fra **venerdì 11 e sabato 12 dicembre 2026** una serie di esplosion
 
 Secondo i dati diffusi dalle autorità serbe, le esplosioni hanno causato **14 morti**, fra cui un vigile del fuoco, e circa **1.770 feriti**. Più di **6.600 abitanti** sono stati evacuati dal villaggio. Il governo ha proclamato tre giorni di lutto nazionale e ha dichiarato lo stato di calamità.
 
-Nell'aggiornamento del 15 dicembre il Ministero dell'Interno serbo riferisce che le squadre di soccorso continuano a ispezionare le case e i reparti distrutti della fabbrica. I vigili del fuoco tengono ancora sotto controllo una parte dell'area dell'incendio e completeranno lo spegnimento quando potranno farlo in sicurezza. Nell'area dello stabilimento resta un deposito con oltre 100 tonnellate di esplosivi. Gli sfollati possono tornare nelle case solo accompagnati dalla polizia, per prendere gli oggetti necessari.
+Nell'aggiornamento del 15 dicembre il Ministero dell'Interno serbo riferiva che le squadre di soccorso continuavano la ricerca nelle case e nei reparti distrutti della fabbrica. I vigili del fuoco monitoravano ancora l'incendio in una parte dello stabilimento e avrebbero completato lo spegnimento appena fosse stato sicuro farlo. Nell'area dello stabilimento resta un deposito con oltre 100 tonnellate di esplosivi. Gli sfollati possono tornare nelle case solo accompagnati dalla polizia, per prendere gli oggetti necessari.
 
 Le cronache riportano un dato che spiega la gravità del bilancio. Dopo la prima esplosione molti abitanti si sono affacciati alle finestre. La seconda, più potente, ha mandato in frantumi i vetri. Un chirurgo racconta che i suoi pazienti avevano ferite da schegge di vetro o da macerie, non ustioni né intossicazioni.
 
@@ -63,7 +63,7 @@ Le cause sono diverse: a Beirut un prodotto chimico tenuto in un deposito del po
 
 In Italia gli stabilimenti che detengono sostanze pericolose oltre certe soglie seguono la **normativa Seveso** (decreto legislativo 105 del 2015). I gestori devono prevenire gli incidenti, i Comuni devono informare la popolazione e la Prefettura prepara un piano di emergenza esterna. Il territorio di Genzano non ospita grandi poli chimici, ma **le merci pericolose viaggiano ogni giorno sulle strade** dei Castelli Romani.
 
-La prima regola è **seguire le indicazioni delle autorità**. Se c'è un rilascio di sostanze tossiche, possono chiedere di restare al riparo al chiuso oppure di lasciare la zona: il piano di emergenza esterna prevede l'una o l'altra cosa a seconda dell'incidente.
+La prima regola è **seguire le indicazioni delle autorità**. Se c'è un rilascio di sostanze tossiche, possono chiedere di restare al riparo al chiuso oppure di lasciare la zona: il piano di emergenza esterna può prevedere l'una o l'altra cosa, a seconda dell'incidente.
 
 Le altre regole da ricordare sono poche:
 
