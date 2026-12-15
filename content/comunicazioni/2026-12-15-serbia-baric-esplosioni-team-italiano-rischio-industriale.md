@@ -29,7 +29,7 @@ Nella notte fra **venerdì 11 e sabato 12 dicembre 2026** una serie di esplosion
 
 Secondo i dati diffusi dalle autorità serbe, le esplosioni hanno causato **14 morti**, fra cui un vigile del fuoco, e circa **1.770 feriti**. Più di **6.600 abitanti** sono stati evacuati dal villaggio. Il governo ha proclamato tre giorni di lutto nazionale e ha dichiarato lo stato di calamità.
 
-Gli incendi sono stati domati e, secondo le prime informazioni, non c'è più un pericolo imminente. Nell'area dello stabilimento resta però un deposito con oltre 100 tonnellate di esplosivi. Gli sfollati possono tornare nelle case solo accompagnati dalla polizia, per prendere gli oggetti necessari.
+Nell'aggiornamento del 15 dicembre il Ministero dell'Interno serbo riferiva che le squadre di soccorso continuavano la ricerca nelle case e nei reparti distrutti della fabbrica. I vigili del fuoco monitoravano ancora l'incendio in una parte dello stabilimento e avrebbero completato lo spegnimento appena fosse stato sicuro farlo. Nell'area dello stabilimento resta un deposito con oltre 100 tonnellate di esplosivi. Gli sfollati possono tornare nelle case solo accompagnati dalla polizia, per prendere gli oggetti necessari.
 
 Le cronache riportano un dato che spiega la gravità del bilancio. Dopo la prima esplosione molti abitanti si sono affacciati alle finestre. La seconda, più potente, ha mandato in frantumi i vetri. Un chirurgo racconta che i suoi pazienti avevano ferite da schegge di vetro o da macerie, non ustioni né intossicazioni.
 
@@ -63,11 +63,13 @@ Le cause sono diverse: a Beirut un prodotto chimico tenuto in un deposito del po
 
 In Italia gli stabilimenti che detengono sostanze pericolose oltre certe soglie seguono la **normativa Seveso** (decreto legislativo 105 del 2015). I gestori devono prevenire gli incidenti, i Comuni devono informare la popolazione e la Prefettura prepara un piano di emergenza esterna. Il territorio di Genzano non ospita grandi poli chimici, ma **le merci pericolose viaggiano ogni giorno sulle strade** dei Castelli Romani.
 
-Le regole da ricordare sono poche:
+La prima regola è **seguire le indicazioni delle autorità**. Se c'è un rilascio di sostanze tossiche, possono chiedere di restare al riparo al chiuso oppure di lasciare la zona: il piano di emergenza esterna può prevedere l'una o l'altra cosa, a seconda dell'incidente.
+
+Le altre regole da ricordare sono poche:
 
 - se senti un'esplosione, **resta al chiuso, lontano da finestre e vetrate**, e non affacciarti;
-- se vedi una nube o senti un odore chimico forte, **entra in un edificio, chiudi porte e finestre e spegni la ventilazione**;
-- se c'è un incidente in corso, **ascolta** radio, IT-alert e canali ufficiali, ed esci solo quando le autorità lo dicono.
+- se vedi una nube o senti un odore chimico forte e non hai ancora indicazioni, **entra in un edificio, chiudi porte e finestre e spegni la ventilazione**;
+- se c'è un incidente in corso, **ascolta** radio, IT-alert e canali ufficiali e fai ciò che dicono: restare al chiuso, oppure allontanarti per la strada che indicano.
 
 Per i dettagli leggi la pagina [Rischio chimico-industriale: cosa fare](/rischi-prevenzione/rischio-industriale/).
 
@@ -83,6 +85,8 @@ Per i dettagli leggi la pagina [Rischio chimico-industriale: cosa fare](/rischi-
 **Fonti istituzionali**
 
 - [Dipartimento della Protezione Civile — comunicato sulla squadra per la Serbia](https://www.protezionecivile.gov.it/it/comunicato-stampa/protezione-civile-partenza-dallitalia-un-team-la-serbia/).
+- [Governo della Repubblica di Serbia — prosegue la ricerca nelle case e nei reparti della fabbrica di Barič, aggiornamento del 15 dicembre 2026 (in serbo)](https://www.srbija.gov.rs/vest/1014240/nastavljena-pretraga-stambenih-objekata-i-pogona-fabrike-u-baricu.php).
+- [Io non rischio — rischio industriale, che cosa sapere](https://iononrischio.protezionecivile.gov.it/it/preparati/industriale/cosa-sapere/) — il piano di emergenza esterna può prevedere il rifugio al chiuso o l'evacuazione.
 - [Meccanismo unionale di protezione civile (Commissione europea)](https://civil-protection-humanitarian-aid.ec.europa.eu/what/civil-protection/eu-civil-protection-mechanism_en).
 - [Nazioni Unite — l'esplosione di Beirut del 4 agosto 2020](https://news.un.org/en/story/2022/08/1123922).
 - [Prefettura di Firenze — scheda di informazione alla popolazione del Piano di emergenza esterna di uno stabilimento a rischio (PDF)](https://prefettura.interno.gov.it/sites/default/files/42/2024-04/scheda_informazione_popolazione_pee_liquigas.pdf) — esempio delle indicazioni ai cittadini.
