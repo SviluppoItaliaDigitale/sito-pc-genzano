@@ -91,4 +91,8 @@ Per i dettagli leggi la pagina [Rischio chimico-industriale: cosa fare](/rischi-
 
 - [Geopop — La ricostruzione dell'esplosione di Beirut, com'è avvenuta e perché è stata così devastante](https://www.youtube.com/watch?v=pzHaGFT-ylc) (video).
 
-*Fonti di stampa sui fatti di Barič: ANSA, TGCom24, Serbian News Media (dicembre 2026).*
+**Le cronache**
+
+- [ANSA — A Baric situazione sotto controllo, ma anche Varsavia alza l'allerta (14 dicembre 2026)](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/14/a-baric-situazione-sotto-controllo-ma-anche-varsavia-alza-lallerta_7b3f8d03-4cde-493b-b8a7-c24b9ac0be5c.html).
+- [TGCom24 — Serbia, salgono a 14 i morti nelle esplosioni di Baric](https://www.tgcom24.mediaset.it/mondo/belgrado-serbia-esplosione-fabbrica-militare-bilancio-aggiornato_120078468-202602k.shtml).
+- [Serbian News Media — Serbia activates EU Civil Protection Mechanism (in inglese)](https://snm.rs/serbia-activates-eu-civil-protection-mechanism-how-does-the-european-assistance-system-work/).
