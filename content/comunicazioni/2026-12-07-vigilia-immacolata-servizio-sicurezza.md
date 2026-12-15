@@ -9,6 +9,7 @@ autore: "Gruppo Comunale Volontari PC Genzano"
 image: "/images/2026-12-07-vigilia-immacolata-servizio-sicurezza.webp"
 image_alt: "Piazza del centro storico di Genzano illuminata con luminarie natalizie durante la vigilia dell'Immacolata con persone raccolte"
 scadenza: "2026-12-09"
+archiviato: true
 area: "Genzano di Roma"
 allegati: []
 draft: false

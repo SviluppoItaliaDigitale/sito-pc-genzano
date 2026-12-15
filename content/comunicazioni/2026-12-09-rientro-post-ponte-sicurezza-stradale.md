@@ -9,6 +9,7 @@ autore: "Gruppo Comunale Volontari PC Genzano"
 image: "/images/2026-12-09-rientro-post-ponte-sicurezza-stradale.webp"
 image_alt: "Autostrada italiana con traffico di rientro del mercoledì post Immacolata e segnaletica per guida sicura in inverno"
 scadenza: "2026-12-10"
+archiviato: true
 area: "Lazio"
 allegati: []
 versione_facile: "2026-12-09-rientro-post-ponte-sicurezza-stradale-facile"
