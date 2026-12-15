@@ -1,6 +1,6 @@
 ---
 title: "Nebbia: vedere ed essere visti, le regole per chi guida"
-date: 2026-12-15
+date: 2026-12-15T00:01:00+01:00
 description: "Dicembre porta la nebbia anche nelle conche dei Castelli. Velocità, luci giuste, distanza e niente sorpassi: le regole del Dipartimento della PC."
 badge: "Prevenzione"
 canale: "approfondimenti"
