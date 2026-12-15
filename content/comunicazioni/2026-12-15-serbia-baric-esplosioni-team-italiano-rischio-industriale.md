@@ -49,7 +49,7 @@ Un incidente in uno stabilimento con sostanze pericolose può provocare tre effe
 - un'**esplosione**, con l'onda d'urto che arriva lontano dal punto di partenza;
 - il **rilascio di sostanze tossiche** nell'aria, nell'acqua o nel terreno.
 
-L'onda d'urto è il pericolo che si sottovaluta di più. Rompe vetri, porte e tetti a grande distanza, e i frammenti feriscono chi si trova vicino a una finestra. Per questo, quando si sente un primo scoppio, **non bisogna affacciarsi**: ci si allontana dalle finestre e ci si ripara in una stanza interna.
+L'onda d'urto è il pericolo che si sottovaluta di più. Rompe vetri, porte e tetti anche lontano dal punto dell'esplosione, e i frammenti feriscono chi si trova vicino a una finestra. I piani di emergenza esterna che le Prefetture preparano per gli stabilimenti a rischio lo dicono chiaramente: chi sta in un edificio, **lontano dalle superfici vetrate**, è protetto dagli effetti di un'esplosione. Per questo, quando si sente un primo scoppio, **non bisogna affacciarsi**.
 
 Dopo l'esplosione restano i rischi meno visibili: fumi, polveri, sostanze finite nel suolo e nelle acque. Sono questi che richiedono le misure e gli esperti CBRN che l'Italia sta inviando.
 
@@ -65,7 +65,7 @@ In Italia gli stabilimenti che detengono sostanze pericolose oltre certe soglie 
 
 Le regole da ricordare sono poche:
 
-- se senti un'esplosione, **stai lontano dalle finestre** e resta in una stanza interna;
+- se senti un'esplosione, **resta al chiuso, lontano da finestre e vetrate**, e non affacciarti;
 - se vedi una nube o senti un odore chimico forte, **entra in un edificio, chiudi porte e finestre e spegni la ventilazione**;
 - se c'è un incidente in corso, **ascolta** radio, IT-alert e canali ufficiali, ed esci solo quando le autorità lo dicono.
 
@@ -85,6 +85,7 @@ Per i dettagli leggi la pagina [Rischio chimico-industriale: cosa fare](/rischi-
 - [Dipartimento della Protezione Civile — comunicato sulla squadra per la Serbia](https://www.protezionecivile.gov.it/it/comunicato-stampa/protezione-civile-partenza-dallitalia-un-team-la-serbia/).
 - [Meccanismo unionale di protezione civile (Commissione europea)](https://civil-protection-humanitarian-aid.ec.europa.eu/what/civil-protection/eu-civil-protection-mechanism_en).
 - [Nazioni Unite — l'esplosione di Beirut del 4 agosto 2020](https://news.un.org/en/story/2022/08/1123922).
+- [Prefettura di Firenze — scheda di informazione alla popolazione del Piano di emergenza esterna di uno stabilimento a rischio (PDF)](https://prefettura.interno.gov.it/sites/default/files/42/2024-04/scheda_informazione_popolazione_pee_liquigas.pdf) — esempio delle indicazioni ai cittadini.
 
 **Divulgazione**
 

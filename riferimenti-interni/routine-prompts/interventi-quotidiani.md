@@ -8,7 +8,7 @@ Nasce il 15/12/2026 su istruzione di Alessandro: *«Mi serve un controllo quotid
 
 **Quando:** due giri al giorno, alle 09:41 e alle 22:41 italiane (secondo giro chiesto da Alessandro il 15/12/2026: un export chiesto in giornata esce la sera stessa).
 
-**Come capire se un giro è già stato fatto:** un commento, scritto dopo l'orario del giro, dell'account di Alessandro, nella issue «Interventi: controllo quotidiano» (label `automazione`), oppure una PR di oggi sul ramo `claude/interventi-AAAAMMGG`.
+**Come capire se un giro è già stato fatto:** un commento, scritto dopo l'orario del giro, dell'account di Alessandro, nella issue «Interventi: controllo quotidiano» (label `automazione`), oppure una PR sul ramo `claude/interventi-AAAAMMGG` aperta dopo l'orario del giro.
 
 ---
 
