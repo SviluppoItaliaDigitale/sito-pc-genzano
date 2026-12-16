@@ -1,10 +1,10 @@
 {
  "_snapshot": {
-  "generato": "2026-12-16T07:30:52+00:00",
+  "generato": "2026-12-16T18:17:46+00:00",
   "fonte": "MeteoAlarm — EUMETNET, feed ufficiale per l'Italia",
   "fonte_url": "https://meteoalarm.org/",
   "avvisi": 10,
-  "scaduti_scartati": 11,
+  "scaduti_scartati": 7,
   "in_corso": 0,
   "avvertenza": "Quadro nazionale, non sostituisce il bollettino di criticità del Dipartimento della Protezione Civile: per Genzano di Roma fa fede la Zona F del bollettino DPC."
  },
@@ -17,10 +17,10 @@
    "evento_originale": "Yellow Rain Warning",
    "severita": "Moderate",
    "certezza": "Likely",
-   "inizio": "2026-12-17T12:00:00+00:00",
-   "fine": "2026-12-17T22:59:00+00:00",
-   "emesso": "2026-12-15T09:48:13+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.261215104813.040"
+   "inizio": "2026-12-17T18:00:00+00:00",
+   "fine": "2026-12-18T05:59:00+00:00",
+   "emesso": "2026-12-16T09:53:45+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.261216105345.019"
   },
   {
    "in_corso": false,
@@ -30,10 +30,36 @@
    "evento_originale": "Yellow Fog Warning",
    "severita": "Moderate",
    "certezza": "Likely",
-   "inizio": "2026-12-16T18:00:00+00:00",
-   "fine": "2026-12-17T05:59:00+00:00",
-   "emesso": "2026-12-15T09:48:13+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.261215104813.028"
+   "inizio": "2026-12-17T18:00:00+00:00",
+   "fine": "2026-12-18T12:59:00+00:00",
+   "emesso": "2026-12-16T09:53:45+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.261216105345.018"
+  },
+  {
+   "in_corso": false,
+   "regione": "Lazio",
+   "fenomeno": "Vento",
+   "livello": "gialla",
+   "evento_originale": "Yellow Wind Warning",
+   "severita": "Moderate",
+   "certezza": "Likely",
+   "inizio": "2026-12-17T18:00:00+00:00",
+   "fine": "2026-12-17T23:59:00+00:00",
+   "emesso": "2026-12-16T09:53:45+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.261216105345.026"
+  },
+  {
+   "in_corso": false,
+   "regione": "Liguria",
+   "fenomeno": "Vento",
+   "livello": "gialla",
+   "evento_originale": "Yellow Wind Warning",
+   "severita": "Moderate",
+   "certezza": "Likely",
+   "inizio": "2026-12-17T18:00:00+00:00",
+   "fine": "2026-12-18T11:59:00+00:00",
+   "emesso": "2026-12-16T09:53:45+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.261216105345.021"
   },
   {
    "in_corso": false,
@@ -44,61 +70,22 @@
    "severita": "Moderate",
    "certezza": "Likely",
    "inizio": "2026-12-17T12:00:00+00:00",
-   "fine": "2026-12-17T22:59:00+00:00",
-   "emesso": "2026-12-15T09:48:13+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.261215104813.041"
+   "fine": "2026-12-18T22:59:00+00:00",
+   "emesso": "2026-12-16T09:53:45+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.261216105345.020"
   },
   {
    "in_corso": false,
    "regione": "Lombardia",
-   "fenomeno": "Pioggia",
-   "livello": "gialla",
-   "evento_originale": "Yellow Rain Warning",
-   "severita": "Moderate",
-   "certezza": "Likely",
-   "inizio": "2026-12-17T12:00:00+00:00",
-   "fine": "2026-12-17T22:59:00+00:00",
-   "emesso": "2026-12-15T09:48:13+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.261215104813.039"
-  },
-  {
-   "in_corso": false,
-   "regione": "Lombardia",
-   "fenomeno": "Nebbia",
-   "livello": "gialla",
-   "evento_originale": "Yellow Fog Warning",
-   "severita": "Moderate",
-   "certezza": "Likely",
-   "inizio": "2026-12-16T18:00:00+00:00",
-   "fine": "2026-12-17T05:59:00+00:00",
-   "emesso": "2026-12-15T09:48:13+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.261215104813.024"
-  },
-  {
-   "in_corso": false,
-   "regione": "Marche",
    "fenomeno": "Nebbia",
    "livello": "gialla",
    "evento_originale": "Yellow Fog Warning",
    "severita": "Moderate",
    "certezza": "Likely",
    "inizio": "2026-12-17T00:00:00+00:00",
-   "fine": "2026-12-17T05:59:00+00:00",
-   "emesso": "2026-12-15T09:48:13+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.261215104813.031"
-  },
-  {
-   "in_corso": false,
-   "regione": "Marche",
-   "fenomeno": "Nebbia",
-   "livello": "gialla",
-   "evento_originale": "Yellow Fog Warning",
-   "severita": "Moderate",
-   "certezza": "Likely",
-   "inizio": "2026-12-16T18:00:00+00:00",
-   "fine": "2026-12-16T23:59:00+00:00",
-   "emesso": "2026-12-15T09:48:13+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.261215104813.030"
+   "fine": "2026-12-17T11:59:00+00:00",
+   "emesso": "2026-12-16T09:53:45+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.261216105345.016"
   },
   {
    "in_corso": false,
@@ -109,9 +96,22 @@
    "severita": "Moderate",
    "certezza": "Likely",
    "inizio": "2026-12-17T12:00:00+00:00",
-   "fine": "2026-12-17T22:59:00+00:00",
-   "emesso": "2026-12-15T09:48:13+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.261215104813.038"
+   "fine": "2026-12-17T23:59:00+00:00",
+   "emesso": "2026-12-16T09:53:45+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.261216105345.015"
+  },
+  {
+   "in_corso": false,
+   "regione": "Toscana",
+   "fenomeno": "Vento",
+   "livello": "gialla",
+   "evento_originale": "Yellow Wind Warning",
+   "severita": "Moderate",
+   "certezza": "Likely",
+   "inizio": "2026-12-17T18:00:00+00:00",
+   "fine": "2026-12-17T23:59:00+00:00",
+   "emesso": "2026-12-16T09:53:45+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.261216105345.023"
   },
   {
    "in_corso": false,
@@ -122,9 +122,9 @@
    "severita": "Moderate",
    "certezza": "Likely",
    "inizio": "2026-12-17T12:00:00+00:00",
-   "fine": "2026-12-17T22:59:00+00:00",
-   "emesso": "2026-12-15T09:48:13+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.261215104813.042"
+   "fine": "2026-12-18T22:59:00+00:00",
+   "emesso": "2026-12-16T09:53:45+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.261216105345.022"
   },
   {
    "in_corso": false,
@@ -134,10 +134,10 @@
    "evento_originale": "Yellow Fog Warning",
    "severita": "Moderate",
    "certezza": "Likely",
-   "inizio": "2026-12-16T18:00:00+00:00",
-   "fine": "2026-12-17T05:59:00+00:00",
-   "emesso": "2026-12-15T09:48:13+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.261215104813.026"
+   "inizio": "2026-12-17T18:00:00+00:00",
+   "fine": "2026-12-18T12:59:00+00:00",
+   "emesso": "2026-12-16T09:53:45+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.261216105345.017"
   }
  ]
 }
