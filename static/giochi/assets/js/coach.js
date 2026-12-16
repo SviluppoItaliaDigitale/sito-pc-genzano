@@ -510,6 +510,52 @@
         { titolo: 'Piano emergenza', url: '/piano-emergenza/' }
       ]
     },
+    'sala-operativa': {
+      fascia: 'ragazzi',
+      titolo: 'Consigli per Sala operativa',
+      regola: 'Prima le persone in pericolo. Ogni segnalazione va a chi ne ha la competenza: squadre dei volontari o enti.',
+      come: [
+        'Persone intrappolate, crolli, incendi: Vigili del Fuoco.',
+        'Malori e ferite: soccorso sanitario, si chiama il 112.',
+        'Traffico e strade da chiudere: Polizia Locale. I volontari non regolano il traffico.',
+        'Ordinanze ed evacuazioni le decide il Sindaco.',
+        'Un messaggio senza fonte non si insegue: si controllano i canali ufficiali.'
+      ],
+      teoria: [
+        { titolo: 'Allerta meteo a Genzano', url: '/allerte-meteo/cosa-significa-a-genzano/' },
+        { titolo: 'Cosa succede quando scatta un\'allerta', url: '/cosa-succede-quando-scatta-allerta/' }
+      ]
+    },
+    'brigata-anti-incendio': {
+      fascia: 'ragazzi',
+      titolo: 'Consigli per Brigata anti-incendio',
+      regola: 'Chi vede un incendio chiama subito il 112, senza pensare che l\'abbia già fatto qualcun altro.',
+      come: [
+        'Vento e pendenza spingono il fuoco: tieni sempre una via di fuga alle spalle.',
+        'Prima le persone: avvisa e fai allontanare chi è in pericolo.',
+        'La prevenzione conta: viali tagliafuoco, fonti d\'acqua, pulizia.',
+        'L\'incendio non è uno spettacolo: non fermarti a guardare.'
+      ],
+      teoria: [
+        { titolo: 'Rischio incendio', url: '/rischi-prevenzione/rischio-incendio/' }
+      ]
+    },
+    'fuga-dal-terremoto': {
+      fascia: 'ragazzi',
+      titolo: 'Consigli per Fuga dal terremoto',
+      regola: 'Durante la scossa ti ripari e resti fermo; dopo esci con prudenza e vai all\'area di attesa.',
+      come: [
+        'Al chiuso: sotto un tavolo robusto o nel vano di una porta in un muro portante, lontano da finestre e mobili alti.',
+        'All\'aperto: lontano da edifici, alberi, lampioni e fili elettrici.',
+        'Dopo la scossa: niente ascensore, scale con calma, scarpe ai piedi.',
+        'Se senti odore di gas: chiudi il rubinetto e non accendere fiamme.',
+        'Raggiungi l\'area di attesa del tuo quartiere e segui le indicazioni ufficiali.'
+      ],
+      teoria: [
+        { titolo: 'Il rischio sismico', url: '/conoscere/catalogo-dei-rischi/rischio-sismico/' },
+        { titolo: 'Aree di attesa di Genzano', url: '/aree-attesa/' }
+      ]
+    },
     'triage-start': {
       fascia: 'ragazzi',
       titolo: 'Consigli per Triage START',

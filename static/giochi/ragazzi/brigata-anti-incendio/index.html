@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="it" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Brigata anti-incendio — Giochi Ragazzi</title>
+  <link rel="canonical" href="https://www.protezionecivilegenzano.it/giochi/ragazzi/brigata-anti-incendio/">
+  <meta name="description" content="Strategia a turni su boschi ispirati ai Castelli Romani: prepara il territorio, segnala al 112, informa i cittadini e supporta l'evacuazione. Ogni stagione ha una mappa e un meteo diversi.">
+  <meta name="robots" content="index, follow">
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico">
+  <link rel="stylesheet" href="/vendor/bootstrap-italia/css/bootstrap-italia.min.css">
+  <link rel="stylesheet" href="/vendor/bootstrap-icons/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="/css/custom.css">
+  <link rel="stylesheet" href="/app-shared/app-common.css">
+  <link rel="stylesheet" href="/giochi/assets/css/giochi.css">
+  <link rel="stylesheet" href="/giochi/ragazzi/assets/ragazzi.css">
+  <link rel="stylesheet" href="gioco.css">
+</head>
+<body class="rag-body" data-coach-game="brigata-anti-incendio">
+
+  <!-- Simboli della mappa (disegnati a mano, stile carta topografica). Ogni
+       terreno ha un segno proprio, così nulla dipende dal solo colore. -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+      <symbol id="t-bosco" viewBox="0 0 100 100">
+        <g fill="#2f5d2a">
+          <path d="M26 58 L14 80 H38 Z M26 42 L16 62 H36 Z"/>
+          <path d="M64 40 L50 66 H78 Z M64 22 L53 44 H75 Z"/>
+          <path d="M44 86 L34 98 H54 Z M44 74 L36 88 H52 Z" opacity=".85"/>
+        </g>
+        <g stroke="#3b2a1a" stroke-width="3"><path d="M26 80 V86 M64 66 V74"/></g>
+      </symbol>
+      <symbol id="t-prato" viewBox="0 0 100 100">
+        <g stroke="#7a6a1d" stroke-width="3.2" fill="none" stroke-linecap="round">
+          <path d="M18 40 l4 -12 l4 12 M30 36 l4 -10 l4 10"/>
+          <path d="M58 60 l4 -12 l4 12 M70 56 l4 -10 l4 10"/>
+          <path d="M26 82 l4 -12 l4 12 M38 78 l4 -10 l4 10"/>
+          <path d="M70 28 l3 -9 l3 9"/>
+        </g>
+      </symbol>
+      <symbol id="t-coltivo" viewBox="0 0 100 100">
+        <g fill="#5c6f2a">
+          <circle cx="22" cy="26" r="7"/><circle cx="50" cy="26" r="7"/><circle cx="78" cy="26" r="7"/>
+          <circle cx="22" cy="52" r="7"/><circle cx="50" cy="52" r="7"/><circle cx="78" cy="52" r="7"/>
+          <circle cx="22" cy="78" r="7"/><circle cx="50" cy="78" r="7"/><circle cx="78" cy="78" r="7"/>
+        </g>
+      </symbol>
+      <symbol id="t-casa" viewBox="0 0 100 100">
+        <path d="M22 54 L50 26 L78 54 V80 H22 Z" fill="#fff" stroke="#6b3d2a" stroke-width="5" stroke-linejoin="round"/>
+        <path d="M16 56 L50 22 L84 56" fill="none" stroke="#9c3d1b" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+        <rect x="43" y="60" width="14" height="20" fill="#6b3d2a"/>
+      </symbol>
+      <symbol id="t-borgo" viewBox="0 0 100 100">
+        <g stroke="#6b3d2a" stroke-width="4" stroke-linejoin="round">
+          <path d="M8 58 L24 42 L40 58 V84 H8 Z" fill="#fff"/>
+          <path d="M44 48 L62 30 L80 48 V84 H44 Z" fill="#fff"/>
+          <path d="M82 62 L92 52 L100 62 V84 H82 Z" fill="#fff"/>
+          <path d="M62 30 V14 H74 V34" fill="#fff"/>
+        </g>
+        <path d="M6 60 L24 40 L42 60 M42 50 L62 28 L82 50" fill="none" stroke="#9c3d1b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+        <rect x="55" y="62" width="10" height="22" fill="#6b3d2a"/>
+      </symbol>
+      <symbol id="t-lago" viewBox="0 0 100 100">
+        <g stroke="#1f5f8c" stroke-width="4" fill="none" stroke-linecap="round">
+          <path d="M10 34 q10 -10 20 0 t20 0 t20 0 t20 0"/>
+          <path d="M0 58 q10 -10 20 0 t20 0 t20 0 t20 0 t20 0"/>
+          <path d="M10 82 q10 -10 20 0 t20 0 t20 0 t20 0"/>
+        </g>
+      </symbol>
+      <symbol id="t-roccia" viewBox="0 0 100 100">
+        <g fill="#c9c4ba" stroke="#6b655b" stroke-width="3.5" stroke-linejoin="round">
+          <path d="M14 70 L32 42 L50 66 L40 82 Z"/>
+          <path d="M52 78 L68 38 L88 62 L82 84 Z"/>
+        </g>
+        <path d="M32 42 L36 62 M68 38 L72 62" stroke="#6b655b" stroke-width="3" fill="none"/>
+      </symbol>
+      <symbol id="f-fiamma" viewBox="0 0 100 100">
+        <path d="M50 8 C56 28 80 38 76 62 C74 80 62 92 50 92 C38 92 26 80 24 62 C22 48 34 42 38 26 C44 34 48 26 50 8 Z" fill="#d9480f" stroke="#7c2a07" stroke-width="5" stroke-linejoin="round"/>
+        <path d="M50 44 C54 56 64 60 62 72 C60 82 55 86 50 86 C44 86 39 82 38 72 C37 62 46 58 50 44 Z" fill="#ffd43b"/>
+      </symbol>
+      <symbol id="s-persona" viewBox="0 0 100 100">
+        <circle cx="50" cy="28" r="15" fill="currentColor"/>
+        <path d="M22 88 C22 58 78 58 78 88 Z" fill="currentColor"/>
+      </symbol>
+    </defs>
+  </svg>
+
+  <main id="main-content" tabindex="-1">
+    <div class="app-page-hero">
+      <div class="container">
+        <nav aria-label="Percorso">
+          <ol class="breadcrumb mb-2">
+            <li class="breadcrumb-item"><a href="/">Home</a></li>
+            <li class="breadcrumb-item"><a href="/formazione/">Formazione</a></li>
+            <li class="breadcrumb-item"><a href="/giochi/">Giochi della Sicurezza</a></li>
+            <li class="breadcrumb-item"><a href="../index.html">Ragazzi</a></li>
+            <li class="breadcrumb-item active" aria-current="page">Brigata anti-incendio</li>
+          </ol>
+        </nav>
+        <h1>Brigata anti-incendio</h1>
+        <p class="lead">Una stagione a rischio su boschi ispirati ai Castelli Romani: prepara il territorio, segnala, informa i cittadini, supporta l'evacuazione.</p>
+      </div>
+    </div>
+
+    <div class="container py-4">
+      <div class="row justify-content-center">
+        <div class="col-12">
+
+          <!-- Schermata iniziale -->
+          <div id="intro" class="rag-panel">
+            <h2>Riunione prima della stagione</h2>
+            <p>Sei un <strong>volontario antincendio boschivo e di protezione civile</strong> di un comune immaginario: lavori con il Comune e con la sala operativa regionale (SOUP). Intorno a te ci sono boschi di castagni, oliveti, un lago di origine vulcanica e case sparse. La stagione dura <strong>12 giorni</strong>.</p>
+            <ul class="bai-elenco">
+              <li><strong>Prima della stagione</strong> hai alcune azioni per pulire, aprire viali tagliafuoco, preparare punti d'acqua e posti di avvistamento, proteggere le case, informare la popolazione.</li>
+              <li><strong>Durante la stagione</strong> ogni giorno hai 4 punti azione da spendere tra: avvistare, segnalare al 112, informare i cittadini, supportare l'evacuazione, bonificare (controllare che le zone spente non riprendano fuoco).</li>
+              <li>Il fuoco si muove con <strong>vento, pendenza, vegetazione secca e caldo</strong>. Cambiano ogni stagione la mappa, il meteo, gli inneschi e gli imprevisti.</li>
+            </ul>
+            <div class="alert alert-info bai-nota" role="note">
+              <strong>Chi spegne?</strong> Non tu. Lo spegnimento spetta ai Vigili del Fuoco e alle squadre antincendio boschivo formate, coordinate dalla Regione. Un cittadino segnala e si allontana: a te tocca prevenire, avvistare, dare l'allarme e aiutare a mettere al sicuro le persone. L'evacuazione di norma la dispone il sindaco, autorità locale di protezione civile, sulla base del piano comunale; i volontari informano, accompagnano e aiutano.
+            </div>
+            <p class="small text-muted">La mappa e i numeri sono inventati per giocare. I fatti su ruoli, numeri di emergenza, divieti e vincoli vengono da fonti ufficiali (elenco in fondo alla pagina).</p>
+            <p class="small">Gioco semplificato: non sostituisce la formazione dei volontari né le indicazioni delle autorità. Se vedi fumo o fiamme nella realtà, chiama subito il 112 e allontanati.</p>
+            <button id="start" class="btn btn-primary btn-lg" type="button"><i class="bi bi-map me-1" aria-hidden="true"></i> Apri la mappa</button>
+          </div>
+
+          <!-- Partita -->
+          <div id="game" class="hide">
+            <p id="bai-annuncio" class="visually-hidden" role="status" aria-live="polite"></p>
+
+            <section class="rag-panel bai-hud" aria-label="Situazione della giornata">
+              <div class="bai-hud-riga">
+                <div class="bai-hud-voce">
+                  <span class="bai-hud-etichetta">Giornata</span>
+                  <strong id="h-giorno">Preparazione</strong>
+                </div>
+                <div class="bai-hud-voce">
+                  <span class="bai-hud-etichetta">Azioni</span>
+                  <strong id="h-azioni">0</strong>
+                </div>
+                <div class="bai-hud-voce bai-hud-vento">
+                  <svg id="h-freccia" viewBox="0 0 40 40" width="40" height="40" aria-hidden="true" focusable="false">
+                    <circle cx="20" cy="20" r="18" fill="#fff" stroke="#17324d" stroke-width="2"/>
+                    <path id="h-freccia-segno" d="M20 6 V30 M12 22 L20 32 L28 22" fill="none" stroke="#17324d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                  <div>
+                    <span class="bai-hud-etichetta">Vento</span>
+                    <strong id="h-vento">—</strong>
+                  </div>
+                </div>
+                <div class="bai-hud-voce">
+                  <span class="bai-hud-etichetta">Pericolosità</span>
+                  <strong id="h-peric">—</strong>
+                </div>
+                <div class="bai-hud-voce bai-hud-largo">
+                  <span class="bai-hud-etichetta" id="h-prev-et">Previsione</span>
+                  <strong id="h-prev">—</strong>
+                </div>
+              </div>
+              <p id="h-cond" class="small mb-0 mt-2"></p>
+            </section>
+
+            <div class="bai-schema">
+              <section class="rag-panel bai-mappa-box" aria-labelledby="t-mappa">
+                <div class="bai-mappa-testa">
+                  <h2 id="t-mappa" class="h5 mb-0">Mappa</h2>
+                  <div class="bai-zoom" role="group" aria-label="Zoom della mappa">
+                    <button type="button" id="z-meno" class="btn btn-outline-primary bai-bt" aria-label="Riduci la mappa">−</button>
+                    <button type="button" id="z-reset" class="btn btn-outline-primary bai-bt" aria-label="Zoom predefinito"><i class="bi bi-arrow-counterclockwise" aria-hidden="true"></i></button>
+                    <button type="button" id="z-piu" class="btn btn-outline-primary bai-bt" aria-label="Ingrandisci la mappa">+</button>
+                  </div>
+                </div>
+                <p class="small mb-2" id="m-aiuto">Tocca una casella, poi scegli l'azione nel pannello. Con la tastiera: frecce per spostarti, Invio per scegliere.</p>
+                <div id="mappa-contenitore" class="bai-mappa-scroll" tabindex="-1">
+                  <div id="mappa" role="grid" aria-labelledby="t-mappa" aria-describedby="m-aiuto"></div>
+                </div>
+                <details class="bai-legenda mt-2">
+                  <summary>Legenda dei simboli</summary>
+                  <ul id="legenda" class="bai-legenda-lista"></ul>
+                </details>
+              </section>
+
+              <aside class="rag-panel bai-pannello" aria-label="Pannello delle azioni">
+                <section id="carta" class="bai-carta hide" aria-labelledby="carta-titolo" tabindex="-1"></section>
+
+                <section aria-labelledby="sel-titolo">
+                  <h2 id="sel-titolo" class="h5">Casella scelta</h2>
+                  <p id="sel-descr" class="small">Nessuna casella scelta.</p>
+                  <div id="azioni" class="bai-azioni" role="group" aria-label="Azioni disponibili"></div>
+                </section>
+
+                <div class="bai-globali">
+                  <button id="b-campagna" type="button" class="btn btn-outline-primary bai-bt-largo hide"><i class="bi bi-megaphone me-1" aria-hidden="true"></i> Campagna informativa (2 azioni)</button>
+                  <button id="b-annulla" type="button" class="btn btn-outline-secondary bai-bt-largo hide"><i class="bi bi-arrow-counterclockwise me-1" aria-hidden="true"></i> Annulla l'ultima azione</button>
+                  <button id="b-avanti" type="button" class="btn btn-primary bai-bt-largo"><i class="bi bi-play-fill me-1" aria-hidden="true"></i> <span id="b-avanti-testo">Inizia la stagione</span></button>
+                </div>
+
+                <section aria-labelledby="t-stato" class="bai-stato">
+                  <h2 id="t-stato" class="h6">Stato</h2>
+                  <ul id="stato" class="bai-stato-lista"></ul>
+                </section>
+
+                <section aria-labelledby="t-cronaca">
+                  <h2 id="t-cronaca" class="h6">Cronaca</h2>
+                  <ol id="cronaca" class="bai-cronaca" role="log" aria-live="polite" aria-relevant="additions" tabindex="0" aria-label="Cronaca della stagione"></ol>
+                </section>
+              </aside>
+            </div>
+          </div>
+
+          <!-- Fine stagione -->
+          <div id="end" class="rag-panel hide">
+            <div class="text-center">
+              <h2 tabindex="-1" id="end-titolo">Stagione conclusa</h2>
+              <p class="lead">Punteggio: <strong id="final-punti">0</strong> / <strong id="final-max">100</strong></p>
+            </div>
+            <div id="end-parti" class="mt-3"></div>
+            <h3 class="h5 mt-4">Che cosa è successo</h3>
+            <ul id="end-fatti"></ul>
+            <h3 class="h5 mt-4">Che cosa ricordare</h3>
+            <ul id="end-lezioni"></ul>
+            <div id="end-art10" class="alert alert-warning hide" role="note"></div>
+            <p id="end-codice" class="small text-muted"></p>
+            <div class="attestato-inject my-3"></div>
+            <div class="d-flex flex-wrap justify-content-center gap-2">
+              <button id="restart" type="button" class="btn btn-primary"><i class="bi bi-arrow-repeat me-1" aria-hidden="true"></i> Nuova stagione</button>
+              <a href="../index.html" class="btn btn-outline-secondary"><i class="bi bi-arrow-left me-1" aria-hidden="true"></i> Torna ai giochi</a>
+            </div>
+          </div>
+
+          <section class="rag-panel" aria-labelledby="t-fonti">
+            <h2 id="t-fonti" class="h5">Fonti dei fatti mostrati nel gioco</h2>
+            <details>
+              <summary>Elenco delle fonti (lette il 16/12/2026)</summary>
+              <ul class="small mt-2">
+                <li>Legge 21 novembre 2000, n. 353, «Legge-quadro in materia di incendi boschivi», <a href="https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2000-11-21;353" rel="noopener">testo vigente su Normattiva</a>: articoli 1, 3, 4, 7 e 10.</li>
+                <li>Dipartimento della Protezione Civile, <a href="https://www.protezionecivile.gov.it/it/approfondimento/in-caso-di-incendio-boschivo/" rel="noopener">In caso di incendio boschivo</a>.</li>
+                <li>Dipartimento della Protezione Civile, <a href="https://iononrischio.protezionecivile.gov.it/it/preparati/incendi-boschivi/cosa-sapere/" rel="noopener">Io non rischio, «Incendi boschivi: cosa sapere»</a> e <a href="https://iononrischio.protezionecivile.gov.it/it/preparati/incendi-boschivi/cosa-fare/" rel="noopener">«cosa fare»</a>.</li>
+                <li>Decreto legislativo 2 gennaio 2018, n. 1 (Codice della protezione civile), <a href="https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2018-01-02;1" rel="noopener">testo vigente su Normattiva</a>: artt. 3 e 12.</li>
+                <li>Regione Lazio, <a href="https://comunicazione.regione.lazio.it/112/" rel="noopener">Numero unico di emergenza 112</a>.</li>
+                <li>Regione Lazio, notizia «Presentata la Campagna Antincendio Boschivo 2026» (28/07/2026).</li>
+              </ul>
+              <p class="small mb-0">Il dettaglio con articolo, pagina e data di lettura è nel file <a href="FONTI.md">FONTI.md</a>.</p>
+            </details>
+          </section>
+
+        </div>
+      </div>
+    </div>
+  </main>
+  <script src="/vendor/bootstrap-italia/js/bootstrap-italia.bundle.min.js"></script>
+  <script src="/giochi/assets/js/audio-sintetico.js"></script>
+  <script src="/app-shared/site-chrome.js"></script>
+  <script src="/giochi/assets/js/progressione.js"></script>
+  <script src="/giochi/assets/js/attestato.js"></script>
+  <script src="/giochi/assets/js/comune.js"></script>
+  <script src="dati.js"></script>
+  <script src="motore.js"></script>
+  <script src="gioco.js"></script>
+  <script src="/giochi/assets/js/coach.js" defer></script>
+</body>
+</html>

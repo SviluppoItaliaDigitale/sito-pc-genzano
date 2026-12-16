@@ -4649,6 +4649,24 @@
   },
   {
    "tipo": "gioco",
+   "titolo": "Brigata anti-incendio",
+   "url": "/giochi/ragazzi/brigata-anti-incendio/",
+   "fasce": [
+    "secondaria1",
+    "secondaria2"
+   ],
+   "minuti": null,
+   "temi": [
+    "incendi",
+    "meteo",
+    "112",
+    "casa"
+   ],
+   "desc": "Strategia a turni su boschi ispirati ai Castelli Romani: prepara il territorio, segnala al 112, informa i cittadini e supporta l'evacuazione. Ogni stagione ha una mappa e un meteo diversi.",
+   "facilitata": false
+  },
+  {
+   "tipo": "gioco",
    "titolo": "Cartelli di Pericolo CLP, ADR e UNI",
    "url": "/giochi/ragazzi/cartelli-pericolo/",
    "fasce": [
@@ -4687,6 +4705,21 @@
     "vulcani"
    ],
    "desc": "Avventura narrativa: terremoto nella notte ai Colli Albani. Ogni scelta ha conseguenze, finali multipli.",
+   "facilitata": false
+  },
+  {
+   "tipo": "gioco",
+   "titolo": "Fuga dal terremoto",
+   "url": "/giochi/ragazzi/fuga-dal-terremoto/",
+   "fasce": [
+    "secondaria1",
+    "secondaria2"
+   ],
+   "minuti": null,
+   "temi": [
+    "terremoto"
+   ],
+   "desc": "Gioco d'azione a stanze per ragazzi dagli 11 anni: arriva la scossa, ti ripari, esci con prudenza e raggiungi un'area di attesa vera di Genzano. Ogni partita è diversa.",
    "facilitata": false
   },
   {
@@ -4730,6 +4763,22 @@
     "informazione"
    ],
    "desc": "Alfabeto fonetico NATO, formato messaggio radio, dettato: impara a comunicare in emergenza.",
+   "facilitata": false
+  },
+  {
+   "tipo": "gioco",
+   "titolo": "Sala operativa",
+   "url": "/giochi/ragazzi/sala-operativa/",
+   "fasce": [
+    "secondaria1",
+    "secondaria2"
+   ],
+   "minuti": null,
+   "temi": [
+    "meteo",
+    "volontariato"
+   ],
+   "desc": "Gestisci le segnalazioni di un'allerta sulla mappa di Genzano di Roma: smista squadre e mezzi del Gruppo comunale e passa agli enti giusti ciò che non spetta ai volontari. Ogni partita è diversa.",
    "facilitata": false
   },
   {

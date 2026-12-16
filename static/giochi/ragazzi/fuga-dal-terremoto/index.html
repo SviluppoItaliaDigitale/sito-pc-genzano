@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="it" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fuga dal terremoto — Giochi Ragazzi</title>
+  <link rel="canonical" href="https://www.protezionecivilegenzano.it/giochi/ragazzi/fuga-dal-terremoto/">
+  <meta name="description" content="Gioco d'azione a stanze per ragazzi dagli 11 anni: arriva la scossa, ti ripari, esci con prudenza e raggiungi un'area di attesa vera di Genzano. Ogni partita è diversa.">
+  <meta name="robots" content="index, follow">
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico">
+  <link rel="stylesheet" href="/vendor/bootstrap-italia/css/bootstrap-italia.min.css">
+  <link rel="stylesheet" href="/vendor/bootstrap-icons/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="/css/custom.css">
+  <link rel="stylesheet" href="/app-shared/app-common.css">
+  <link rel="stylesheet" href="/giochi/assets/css/giochi.css">
+  <link rel="stylesheet" href="/giochi/ragazzi/assets/ragazzi.css">
+  <link rel="stylesheet" href="gioco.css">
+</head>
+<body class="rag-body fdt-body" data-coach-game="fuga-dal-terremoto">
+  <main id="main-content" tabindex="-1">
+    <div class="app-page-hero">
+      <div class="container">
+        <nav aria-label="Percorso">
+          <ol class="breadcrumb mb-2">
+            <li class="breadcrumb-item"><a href="/">Home</a></li>
+            <li class="breadcrumb-item"><a href="/formazione/">Formazione</a></li>
+            <li class="breadcrumb-item"><a href="/giochi/">Giochi</a></li>
+            <li class="breadcrumb-item"><a href="/giochi/ragazzi/">Ragazzi</a></li>
+            <li class="breadcrumb-item active" aria-current="page">Fuga dal terremoto</li>
+          </ol>
+        </nav>
+        <h1>Fuga dal terremoto</h1>
+        <p class="lead">Arriva la scossa mentre sei in un edificio. Ripàrati, esci con prudenza e raggiungi l'area di attesa. Ogni partita è diversa.</p>
+      </div>
+    </div>
+
+    <div class="container py-4 fdt-contenitore">
+
+      <!-- Schermata iniziale: regole e opzioni -->
+      <section id="intro" class="fdt-pannello" aria-labelledby="intro-titolo">
+        <h2 id="intro-titolo" class="h4 mb-3">Come si gioca</h2>
+        <p>Ti trovi in un edificio di Genzano: una casa, un condominio, una scuola, una biblioteca, una palestra o un negozio (l'edificio è inventato, la zona e le aree di attesa sono vere). Per qualche secondo tutto è tranquillo. Poi arriva una <strong>scossa di terremoto</strong>, senza preavviso. Ogni partita ha un edificio, un piano, stanze, mobili, pericoli e persone da aiutare <strong>sempre diversi</strong>.</p>
+        <p class="fdt-avviso"><strong>È solo un gioco</strong>: non sostituisce le esercitazioni né la formazione. In un'emergenza vera, se qualcuno è ferito, chiama il 112. Se un'immagine ti mette a disagio, attiva «<a href="#opt-fermo">Schermo fermo</a>» qui sotto o chiedi a un adulto di giocare con te.</p>
+        <ol class="fdt-fasi">
+          <li><strong>Durante la scossa</strong>: raggiungi un riparo valido e premi «Ripàrati».</li>
+          <li><strong>Dopo la scossa</strong>: controlla le persone, chiudi gas e luce, metti le scarpe, scendi con attenzione.</li>
+          <li><strong>Fuori</strong>: arriva all'<strong>area di attesa</strong> più vicina. Se arriva una replica (una scossa che arriva dopo la prima), mettiti di nuovo al sicuro. Arriva senza preavviso, come la prima.</li>
+        </ol>
+        <h3 class="h5 mt-3">Che cosa devi sapere (dalle indicazioni ufficiali)</h3>
+        <ul id="elenco-regole" class="fdt-regole"></ul>
+        <p class="small mb-3">Muri <strong>spessi e scuri</strong> = muri portanti. Muri sottili e chiari = tramezzi. Il terremoto non si può prevedere: ci si prepara prima.</p>
+
+        <fieldset class="fdt-opzioni">
+          <legend class="h5">Opzioni</legend>
+          <div class="form-check fdt-opt-evid">
+            <input class="form-check-input" type="checkbox" id="opt-fermo">
+            <label class="form-check-label" for="opt-fermo"><strong>Schermo fermo</strong> durante la scossa: niente tremolio e niente effetti forti. La scossa si capisce dai messaggi e dai pezzi che cadono. Utile se le immagini ti mettono a disagio.</label>
+          </div>
+          <div class="form-check">
+            <input class="form-check-input" type="checkbox" id="opt-senzafretta">
+            <label class="form-check-label" for="opt-senzafretta"><strong>Senza fretta</strong>: più tempo per trovare il riparo e per ogni evento, la scossa dura di più.</label>
+          </div>
+          <div class="form-check">
+            <input class="form-check-input" type="checkbox" id="opt-aiuti" checked>
+            <label class="form-check-label" for="opt-aiuti"><strong>Aiuti visivi</strong>: ripari validi evidenziati e zone di caduta segnate.</label>
+          </div>
+          <div class="form-check">
+            <input class="form-check-input" type="checkbox" id="opt-tocco">
+            <label class="form-check-label" for="opt-tocco"><strong>Tocco singolo</strong>: tocchi una freccia e il personaggio cammina da solo; tocca di nuovo per fermarlo. Non serve tenere premuto.</label>
+          </div>
+          <div class="fdt-vel">
+            <label for="opt-vel" class="form-label mb-1"><strong>Velocità del personaggio</strong></label>
+            <select id="opt-vel" class="form-select">
+              <option value="0.7">Lenta</option>
+              <option value="1" selected>Normale</option>
+              <option value="1.3">Veloce</option>
+            </select>
+          </div>
+        </fieldset>
+
+        <p class="small mt-3"><strong>Comandi:</strong> frecce o A/D per camminare, freccia su o spazio per saltare e salire le scale, freccia giù per scendere, Invio o E per l'azione, P per la pausa. Con il touch usa i pulsanti sotto lo schermo di gioco.</p>
+        <p id="intro-errore" class="alert alert-warning hide" role="alert"></p>
+        <div class="d-flex flex-wrap gap-2">
+          <button id="start-btn" type="button" class="btn btn-primary btn-lg"><i class="bi bi-play-fill me-1" aria-hidden="true"></i> Inizia</button>
+          <a href="../index.html" class="btn btn-outline-secondary btn-lg"><i class="bi bi-arrow-left me-1" aria-hidden="true"></i> Torna ai giochi</a>
+        </div>
+      </section>
+
+      <!-- Partita -->
+      <section id="game" class="hide" aria-label="Partita">
+        <div class="fdt-hud">
+          <div class="fdt-hud-voce">Salute: <span id="hud-cuori" aria-hidden="true">♥♥♥</span><span id="hud-salute" class="fdt-sr">3 su 3</span></div>
+          <div class="fdt-hud-voce">Punti: <span id="hud-punti">0</span></div>
+          <div class="fdt-hud-voce fdt-hud-fase"><span class="fdt-lbl-fase">Fase: </span><span id="hud-fase">Calma</span></div>
+          <button id="btn-pausa" type="button" class="btn btn-sm btn-primary fdt-btn-pausa" aria-label="Pausa"><i class="bi bi-pause-fill" aria-hidden="true"></i> <span class="fdt-pausa-txt">Pausa</span></button>
+        </div>
+
+        <div class="fdt-layout">
+          <div class="fdt-a-scena">
+        <div class="fdt-scena" id="scena">
+          <canvas id="tela" width="480" height="330" role="img" aria-label="Scena di gioco: sezione di un edificio con te e i mobili. Il testo qui sotto descrive dove sei."></canvas>
+          <div id="banner" class="fdt-banner hide" aria-hidden="true"></div>
+          <div id="overlay-pausa" class="fdt-overlay hide" role="dialog" aria-modal="true" aria-labelledby="pausa-titolo">
+            <div class="fdt-overlay-box">
+              <h2 id="pausa-titolo" class="h4">Gioco in pausa</h2>
+              <p>Il tempo è fermo. Riprendi quando vuoi.</p>
+              <div class="d-flex flex-wrap gap-2">
+                <button id="btn-riprendi" type="button" class="btn btn-primary btn-lg">Riprendi</button>
+                <button id="btn-esci-pausa" type="button" class="btn btn-outline-secondary btn-lg">Finisci la partita</button>
+              </div>
+            </div>
+          </div>
+          <div id="pannello-tel" class="fdt-overlay hide" role="dialog" aria-modal="true" aria-labelledby="tel-domanda">
+            <div class="fdt-overlay-box">
+              <h2 id="tel-domanda" class="h5"></h2>
+              <div id="tel-scelte" class="fdt-scelte"></div>
+            </div>
+          </div>
+        </div>
+
+        <p id="dove" class="fdt-dove"></p>
+          </div>
+          <div class="fdt-a-comandi">
+        <div class="fdt-comandi" id="comandi" role="group" aria-label="Comandi di gioco">
+          <div class="fdt-pad fdt-pad-mov">
+            <button id="c-sx" type="button" class="fdt-tasto" aria-label="Cammina a sinistra"><i class="bi bi-arrow-left" aria-hidden="true"></i></button>
+            <button id="c-dx" type="button" class="fdt-tasto" aria-label="Cammina a destra"><i class="bi bi-arrow-right" aria-hidden="true"></i></button>
+          </div>
+          <div class="fdt-pad fdt-pad-az">
+            <button id="c-su" type="button" class="fdt-tasto" aria-label="Salta o sali le scale"><i class="bi bi-arrow-up" aria-hidden="true"></i><span class="fdt-t-lungo">Salta / su</span><span class="fdt-t-corto">Su</span></button>
+            <button id="c-giu" type="button" class="fdt-tasto" aria-label="Scendi le scale"><i class="bi bi-arrow-down" aria-hidden="true"></i><span>Giù</span></button>
+            <button id="c-azione" type="button" class="fdt-tasto fdt-tasto-azione" aria-label="Azione: ripàrati, chiudi, controlla, usa"><i class="bi bi-hand-index-thumb-fill" aria-hidden="true"></i><span id="c-azione-txt">Azione</span></button>
+          </div>
+        </div>
+
+          </div>
+          <div class="fdt-a-msg">
+        <div id="msg" class="fdt-msg" role="status" aria-live="polite"></div>
+        <div id="allarme" class="fdt-sr" role="alert"></div>
+
+          </div>
+          <div class="fdt-a-compiti">
+        <div class="fdt-compiti">
+          <h2 class="h6">Da fare dopo la scossa</h2>
+          <ul id="lista-compiti" class="fdt-lista"></ul>
+        </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Fine partita -->
+      <section id="end" class="hide fdt-pannello" aria-labelledby="end-titolo">
+        <h2 id="end-titolo" class="h4 mb-3" tabindex="-1">Partita finita</h2>
+        <div class="stat-row fdt-stat">
+          <div class="stat-box"><div class="num" id="end-punti">0</div><div class="lbl">Punti su <span id="end-max">100</span></div></div>
+          <div class="stat-box"><div class="num" id="end-liv">—</div><div class="lbl">Valutazione</div></div>
+          <div class="stat-box"><div class="num" id="end-salute">—</div><div class="lbl">Salute rimasta</div></div>
+        </div>
+        <p id="end-scena" class="fdt-scena-testo"></p>
+        <h3 class="h5">Che cosa hai fatto, e perché</h3>
+        <ul id="end-righe" class="fdt-righe"></ul>
+        <div class="nota-finale fdt-nota">
+          <strong><i class="bi bi-info-circle me-1" aria-hidden="true"></i>Da ricordare.</strong>
+          <span id="end-fatti"></span>
+        </div>
+        <div class="d-flex flex-wrap gap-2 mt-3">
+          <button id="btn-rigioca" type="button" class="btn btn-primary btn-lg"><i class="bi bi-arrow-repeat me-1" aria-hidden="true"></i> Gioca un nuovo scenario</button>
+          <a href="../index.html" class="btn btn-outline-secondary btn-lg"><i class="bi bi-arrow-left me-1" aria-hidden="true"></i> Torna ai giochi</a>
+        </div>
+      </section>
+
+      <p class="small text-body-secondary mt-4 fdt-nota-fonti">Indicazioni da Io non rischio e dal Dipartimento della Protezione Civile; classificazione sismica dalla delibera della Regione Lazio 387/2009. L'edificio e lo scenario sono inventati, a scopo didattico. Nessun dato lascia il tuo dispositivo.</p>
+    </div>
+  </main>
+
+  <script src="/vendor/bootstrap-italia/js/bootstrap-italia.bundle.min.js"></script>
+  <script src="/app-shared/site-chrome.js"></script>
+  <script src="/giochi/assets/js/progressione.js"></script>
+  <script src="dati.js"></script>
+  <script src="gioco.js"></script>
+  <script src="/giochi/assets/js/attestato.js"></script>
+  <script src="/giochi/assets/js/attestato-inclusivo.js"></script>
+  <script src="/giochi/assets/js/coach.js" defer></script>
+</body>
+</html>
