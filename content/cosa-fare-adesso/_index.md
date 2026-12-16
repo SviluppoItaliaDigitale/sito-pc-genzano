@@ -120,6 +120,7 @@ Scegli la situazione più vicina a quella che stai vivendo. Troverai indicazioni
 
 ## <i class="bi bi-bookmark-star-fill text-primary me-2" aria-hidden="true"></i>Risorse utili {#risorse}
 - [Consulta lo stato dell'allerta meteo](/allerte-meteo/)
+- [Trova l'area di attesa più vicina](/aree-attesa/): dove andare se viene ordinata l'evacuazione o dopo un terremoto
 - [Trova le aree di emergenza del Piano Comunale](/piano-emergenza/)
 - [Apri la cartografia operativa](/cartografia/)
 - [Leggi come contattare il Gruppo](/contatti/)
