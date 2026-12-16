@@ -35,7 +35,7 @@ Il **Natale** è tempo di famiglia, regali, tavole imbandite. Ma per **molti** a
 
 ### Caritas parrocchiali
 Le **parrocchie** di Genzano e dintorni:
-- **centri di ascolto**: accoglienza settimanale persone in difficoltà;
+- **centri di ascolto**: accoglienza settimanale di persone in difficoltà;
 - **distribuzione** pacchi alimentari;
 - **mense** (se organizzate) o distribuzione pasti;
 - **bollette** e sostegni economici una tantum;
@@ -74,13 +74,13 @@ Le **parrocchie** di Genzano e dintorni:
 - **alimenti** per bambini (omogeneizzati, latte in polvere).
 
 ### Non deperibili
-- **preferiti** a deperibili per gestione;
+- **preferiti** ai deperibili per la gestione;
 - **scadenza** lontana;
 - **confezioni** integre;
 - **igienici** (carta igienica, pannolini, prodotti mestruali).
 
 ### Da evitare
-- **alimenti** scaduti o vicino alla scadenza;
+- **alimenti** scaduti o vicini alla scadenza;
 - **rotti** o danneggiati;
 - **con contenitori** danneggiati;
 - **fatti in casa**: problemi di responsabilità;
@@ -144,7 +144,7 @@ Il **freddo** è pericoloso per chi dorme all'aperto:
 - **in caso di pericolo** (freddo estremo, emergenza sanitaria): **112**.
 
 ### A Roma-Lazio
-- **Binario 95**: centro accoglienza di emergenza Stazione Termini;
+- **Binario 95**: centro di accoglienza di emergenza alla Stazione Termini;
 - **Sant'Egidio**: accoglienza e cena;
 - **Caritas**: ostelli e dormitori;
 - **mense** e dormitori delle parrocchie e delle associazioni: l'elenco aggiornato è sul sito di Roma Capitale e della Caritas diocesana.
@@ -226,7 +226,7 @@ Il **Natale** più bello è quello che si **condivide**. Non necessariamente con
 
 Un **pacco**, una **visita**, un'**offerta**, un'**ora di tempo**: tutto fa la differenza per qualcuno.
 
-E spesso, chi dona, riceve più di chi ha ricevuto.
+E spesso chi dona riceve più di chi ha ricevuto.
 
 ## Per approfondire
 

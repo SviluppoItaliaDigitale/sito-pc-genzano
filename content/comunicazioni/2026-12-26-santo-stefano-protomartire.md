@@ -36,14 +36,14 @@ Il **26 dicembre** è **Santo Stefano**, protomartire (primo martire cristiano).
 
 ### Con la famiglia
 - **avanzi** del pranzo di Natale;
-- **passeggiate** se tempo lo consente;
+- **passeggiate** se il tempo lo consente;
 - **visite** a parenti e amici;
 - **giochi** in casa;
 - **film** natalizi;
 - **riposo** dopo giorni intensi.
 
 ### Fuori
-- **cinema** (ottimo film di Natale nuovi e classici);
+- **cinema** (ottimi film di Natale, nuovi e classici);
 - **teatri** con spettacoli natalizi;
 - **musei** aperti in alcuni casi;
 - **ristoranti** affollati (pranzo di Santo Stefano è tradizione in alcune regioni);
@@ -86,7 +86,7 @@ Il **26 dicembre** è **Santo Stefano**, protomartire (primo martire cristiano).
 - **abbigliamento** caldo;
 - **scarpe** comode;
 - **sciarpa**, **guanti**, **cappello**;
-- **attenzione** a marciapiedi (ghiaccio mattutino);
+- **attenzione** ai marciapiedi (ghiaccio mattutino);
 - **orari** di luce: passeggiata prima del buio.
 
 ### Se si guida
@@ -173,7 +173,7 @@ Oggi, se hai un momento **tranquillo**, puoi chiedertelo:
 - **a chi devo** un grazie dimenticato?
 - **quale** abitudine vorrei cambiare?
 
-**Non serve risposte immediate**. Ma le domande, magari, restano e lavorano.
+**Non servono risposte immediate**. Ma le domande, magari, restano e lavorano.
 
 ## Un augurio
 

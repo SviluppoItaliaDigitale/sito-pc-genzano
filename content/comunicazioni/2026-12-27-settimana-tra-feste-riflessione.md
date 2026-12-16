@@ -83,7 +83,7 @@ Siamo nella **settimana tra le feste**. Dal **27 al 31 dicembre**. Giorni tradiz
 - **oli** alimentari: isole ecologiche.
 
 ### Ridurre gli sprechi
-- **avanzi** ri-usati con creatività;
+- **avanzi** riusati con creatività;
 - **pane** vecchio: pangrattato, zuppe;
 - **carne** rimasta: insalate, pasticci;
 - **dolci** avanzati: biscotti, freezer, regali;

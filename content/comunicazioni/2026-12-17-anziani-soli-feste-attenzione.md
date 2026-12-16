@@ -22,7 +22,7 @@ Il **Natale** è tempo di **famiglia**, **tavole imbandite**, **calore**. Ma per
 ### Dati
 - **oltre 4 milioni** di anziani vivono da soli in Italia;
 - **molti** senza rete familiare locale;
-- **solitudine cronica** associata a: depressione, declino cognitivo, malattie cardiovascolari, riduzione aspettativa di vita;
+- **solitudine cronica** associata a: depressione, declino cognitivo, malattie cardiovascolari, riduzione dell'aspettativa di vita;
 - **festività**: effetto amplificatore.
 
 ### A Genzano di Roma
@@ -89,7 +89,7 @@ Se hai un vicino, parente, amico anziano solo, attenzione a:
 - **visita** settimanale se possibile;
 - **FaceTime/video** se lontani;
 - **piani** d'azione conosciuti per emergenze;
-- **contatti** medico di base aggiornati.
+- **contatti** del medico di base aggiornati.
 
 ### Durante le feste
 - **invitare** a cena di Natale se possibile;
@@ -112,7 +112,7 @@ Se hai un vicino, parente, amico anziano solo, attenzione a:
 - **salutare** regolarmente;
 - **offerta** per commissioni (farmacia, spesa);
 - **bussare** ogni tanto se non si vede da giorni;
-- **numero** di emergenza con persona di fiducia.
+- **numero** di emergenza con una persona di fiducia.
 
 ### Negozianti
 - **riconoscere** clienti abituali;

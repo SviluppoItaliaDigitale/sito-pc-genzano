@@ -117,7 +117,7 @@ Il **23 dicembre** è la giornata tradizionalmente dedicata agli **ultimi prepar
 ### Se ospiti
 - **camera** predisposta (lenzuola pulite);
 - **asciugamani** freschi;
-- **acqua** su comodino;
+- **acqua** sul comodino;
 - **benvenuto** caldo (tisana, caffè);
 - **tempo** di ambientarsi.
 

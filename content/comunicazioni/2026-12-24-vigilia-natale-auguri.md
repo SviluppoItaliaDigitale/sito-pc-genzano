@@ -77,7 +77,7 @@ La **Protezione Civile** c'è anche per questo.
 
 A **bambini**: che la vostra **gioia** sia sincera e che il **sonno** venga facile stasera, in attesa di Babbo Natale.
 
-A **adolescenti**: in questa età i Natali possono sembrare un po' "scontati" ma sono importanti. Goditeli. Un domani ne avrete bisogno come ricordo.
+Ad **adolescenti**: in questa età i Natali possono sembrare un po' "scontati" ma sono importanti. Goditeli. Un domani ne avrete bisogno come ricordo.
 
 A **giovani** universitari o neolavoratori: vi aspettiamo in volontariato. La PC di Genzano ha bisogno di **giovani** motivati.
 

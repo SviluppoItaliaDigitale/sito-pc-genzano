@@ -54,7 +54,7 @@ Le due città furono ricostruite secondo i criteri della legge del 1909: **edifi
 Il governo Giolitti istituì un **Comitato Reale di Soccorso** per coordinare aiuti e ricostruzione. Era **provvisorio**, ma fu il primo modello di **agenzia pubblica di emergenza** in Italia. Da quel modello, attraverso decenni di evoluzione, sarebbe nato — molto più tardi — il **Dipartimento di Protezione Civile (1982)**.
 
 **4. La generazione "del terremoto".**
-Una **intera generazione** di italiani crebbe con la memoria di Messina come **icona della catastrofe**. Le **fotografie** del lungomare distrutto, che vedete nell'immagine di questo articolo, divennero parte della cultura collettiva. Gli **scrittori** (Pirandello, Pascoli, D'Annunzio), gli **artisti**, i **politici** elaborarono il significato dell'evento. La **risposta privata** italiana — collette nazionali, viaggi di volontari, accoglienza degli orfani — fu massiccia.
+Un'**intera generazione** di italiani crebbe con la memoria di Messina come **icona della catastrofe**. Le **fotografie** del lungomare distrutto, che vedete nell'immagine di questo articolo, divennero parte della cultura collettiva. Gli **scrittori** (Pirandello, Pascoli, D'Annunzio), gli **artisti**, i **politici** elaborarono il significato dell'evento. La **risposta privata** italiana — collette nazionali, viaggi di volontari, accoglienza degli orfani — fu massiccia.
 
 ## Cosa abbiamo costruito da allora
 
@@ -65,7 +65,7 @@ Centodiciotto anni dopo, il sistema italiano di **gestione del rischio sismico**
 - **Microzonazione sismica** dei Comuni a maggior rischio, che integra la classificazione zonale con le caratteristiche locali del terreno (effetti di sito).
 - Il **Centro Allerta Tsunami (CAT)** dell'INGV, che dopo il 2017 fornisce allerte in pochi minuti per i sismi del Mediterraneo.
 - Il **Servizio Nazionale di Protezione Civile** organizzato dal **D.Lgs. 1/2018**, con una catena di comando chiara dal Sindaco al Capo Dipartimento.
-- **Esercitazioni nazionali periodiche** (*Italia 2025* sull'area campana, *Sicilia 2017* sullo Stretto, ed altre) che testano la risposta a scenari simili a quello del 1908.
+- **Esercitazioni nazionali periodiche** (*Italia 2025* sull'area campana, *Sicilia 2017* sullo Stretto, e altre) che testano la risposta a scenari simili a quello del 1908.
 
 Lo **Stretto di Messina** rimane una delle aree più esposte d'Italia al rischio sismico e tsunami. Il **Piano di Emergenza dello Stretto** — coordinato fra Regioni Sicilia e Calabria, Prefetture, DPC, Forze armate — descrive la risposta operativa per scenari di evento maggiore.
 
@@ -76,7 +76,7 @@ Per chi vive in **zona sismica** (e in Italia, come abbiamo visto con [San Giuli
 1. **Conoscere la classificazione sismica** del proprio Comune (1, 2A, 2B, 3, 4) e capire cosa significa per la propria casa.
 2. **Sapere se l'edificio in cui si abita è stato costruito o ristrutturato secondo le norme antisismiche moderne** (post-1974, e in particolare post-2008 e 2018). Per gli edifici precedenti, verificare se esiste una **valutazione di vulnerabilità sismica** o un **classamento Sismabonus**.
 3. **Conoscere i comportamenti** durante una scossa: sotto il tavolo, lontano da finestre, mai in ascensore (vedi articolo [Friuli 1976](/comunicazioni/2026-05-06-friuli-1976-cinquant-anni-protezione-civile/) per i dettagli).
-4. **Per chi vive su coste a rischio tsunami**: sapere riconoscere i **segnali** di allerta (sisma forte, mare che si ritira), e salire **immediatamente** in alto. Vedi articolo [Tsunami dell'Oceano Indiano 2004](/comunicazioni/2026-12-26-tsunami-indiano-2004-allerta-globale/).
+4. **Per chi vive su coste a rischio tsunami**: saper riconoscere i **segnali** di allerta (sisma forte, mare che si ritira), e salire **immediatamente** in alto. Vedi articolo [Tsunami dell'Oceano Indiano 2004](/comunicazioni/2026-12-26-tsunami-indiano-2004-allerta-globale/).
 
 ## Genzano e il rischio sismico
 
