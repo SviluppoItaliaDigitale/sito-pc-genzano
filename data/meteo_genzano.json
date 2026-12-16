@@ -1,17 +1,17 @@
 {
-  "aggiornato": "2026-12-16T04:05",
+  "aggiornato": "2026-12-16T05:05",
   "data_lunga": "mercoledì 16 dicembre 2026",
-  "aggiornato_label": "mercoledì 16 dicembre 2026, ore 04:05",
+  "aggiornato_label": "mercoledì 16 dicembre 2026, ore 05:05",
   "alba": "07:29",
   "tramonto": "16:39",
   "corrente": {
-    "temp": 8.8,
-    "percepita": 6.2,
+    "temp": 6.9,
+    "percepita": 3.6,
     "cielo": "Sereno",
     "icona": "<g><line x1=\"44.8\" y1=\"28.0\" x2=\"52.8\" y2=\"28.0\" stroke=\"#f6a800\" stroke-width=\"5.1\" stroke-linecap=\"round\"/><line x1=\"39.9\" y1=\"39.9\" x2=\"45.5\" y2=\"45.5\" stroke=\"#f6a800\" stroke-width=\"5.1\" stroke-linecap=\"round\"/><line x1=\"28.0\" y1=\"44.8\" x2=\"28.0\" y2=\"52.8\" stroke=\"#f6a800\" stroke-width=\"5.1\" stroke-linecap=\"round\"/><line x1=\"16.1\" y1=\"39.9\" x2=\"10.5\" y2=\"45.5\" stroke=\"#f6a800\" stroke-width=\"5.1\" stroke-linecap=\"round\"/><line x1=\"11.2\" y1=\"28.0\" x2=\"3.2\" y2=\"28.0\" stroke=\"#f6a800\" stroke-width=\"5.1\" stroke-linecap=\"round\"/><line x1=\"16.1\" y1=\"16.1\" x2=\"10.5\" y2=\"10.5\" stroke=\"#f6a800\" stroke-width=\"5.1\" stroke-linecap=\"round\"/><line x1=\"28.0\" y1=\"11.2\" x2=\"28.0\" y2=\"3.2\" stroke=\"#f6a800\" stroke-width=\"5.1\" stroke-linecap=\"round\"/><line x1=\"39.9\" y1=\"16.1\" x2=\"45.5\" y2=\"10.5\" stroke=\"#f6a800\" stroke-width=\"5.1\" stroke-linecap=\"round\"/><circle cx=\"28.0\" cy=\"28.0\" r=\"16.0\" fill=\"#f6a800\"/></g>",
-    "umidita": 46,
-    "vento": 1,
-    "raffiche": 5
+    "umidita": 58,
+    "vento": 7,
+    "raffiche": 17
   },
   "giorni": [
     {
@@ -22,7 +22,7 @@
       "tmin": 6,
       "pioggia": 0,
       "pioggia_mm": 0,
-      "raffiche": 20,
+      "raffiche": 21,
       "uv": 2,
       "uv_label": "basso"
     },
@@ -30,11 +30,11 @@
       "label": "Gio 17",
       "icona": "<g><g><ellipse cx=\"16.0\" cy=\"17.2\" rx=\"13.8\" ry=\"6.7\" fill=\"#cfd8e0\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><circle cx=\"10.0\" cy=\"14.2\" r=\"6.2\" fill=\"#cfd8e0\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><circle cx=\"20.7\" cy=\"12.9\" r=\"5.3\" fill=\"#cfd8e0\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><circle cx=\"16.0\" cy=\"10.4\" r=\"6.2\" fill=\"#cfd8e0\" stroke=\"#9aa7b4\" stroke-width=\"1\"/></g><line x1=\"11.0\" y1=\"26.3\" x2=\"9.7\" y2=\"31.3\" stroke=\"#3a78c2\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"16.0\" y1=\"26.3\" x2=\"14.7\" y2=\"31.3\" stroke=\"#3a78c2\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"21.0\" y1=\"26.3\" x2=\"19.7\" y2=\"31.3\" stroke=\"#3a78c2\" stroke-width=\"2.4\" stroke-linecap=\"round\"/></g>",
       "cielo": "Pioggia debole",
-      "tmax": 12,
+      "tmax": 11,
       "tmin": 7,
-      "pioggia": 29,
-      "pioggia_mm": 0.3,
-      "raffiche": 57,
+      "pioggia": 23,
+      "pioggia_mm": 0.2,
+      "raffiche": 58,
       "uv": 2,
       "uv_label": "basso"
     },
@@ -44,21 +44,21 @@
       "cielo": "Rovesci",
       "tmax": 12,
       "tmin": 10,
-      "pioggia": 94,
-      "pioggia_mm": 16.1,
-      "raffiche": 88,
+      "pioggia": 93,
+      "pioggia_mm": 22.5,
+      "raffiche": 89,
       "uv": 1,
       "uv_label": "basso"
     },
     {
       "label": "Sab 19",
-      "icona": "<g><g><ellipse cx=\"16.0\" cy=\"17.2\" rx=\"13.8\" ry=\"6.7\" fill=\"#cfd8e0\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><circle cx=\"10.0\" cy=\"14.2\" r=\"6.2\" fill=\"#cfd8e0\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><circle cx=\"20.7\" cy=\"12.9\" r=\"5.3\" fill=\"#cfd8e0\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><circle cx=\"16.0\" cy=\"10.4\" r=\"6.2\" fill=\"#cfd8e0\" stroke=\"#9aa7b4\" stroke-width=\"1\"/></g><polygon points=\"15.1,24.1 20.5,24.1 16.4,33.1 18.7,25.9 14.2,25.9\" fill=\"#f6a800\"/></g>",
-      "cielo": "Temporale",
-      "tmax": 11,
+      "icona": "<g><g><ellipse cx=\"16.0\" cy=\"17.2\" rx=\"13.8\" ry=\"6.7\" fill=\"#cfd8e0\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><circle cx=\"10.0\" cy=\"14.2\" r=\"6.2\" fill=\"#cfd8e0\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><circle cx=\"20.7\" cy=\"12.9\" r=\"5.3\" fill=\"#cfd8e0\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><circle cx=\"16.0\" cy=\"10.4\" r=\"6.2\" fill=\"#cfd8e0\" stroke=\"#9aa7b4\" stroke-width=\"1\"/></g><line x1=\"11.0\" y1=\"26.3\" x2=\"9.7\" y2=\"31.3\" stroke=\"#3a78c2\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"16.0\" y1=\"26.3\" x2=\"14.7\" y2=\"31.3\" stroke=\"#3a78c2\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"21.0\" y1=\"26.3\" x2=\"19.7\" y2=\"31.3\" stroke=\"#3a78c2\" stroke-width=\"2.4\" stroke-linecap=\"round\"/></g>",
+      "cielo": "Rovesci",
+      "tmax": 12,
       "tmin": 10,
-      "pioggia": 94,
-      "pioggia_mm": 20.0,
-      "raffiche": 85,
+      "pioggia": 99,
+      "pioggia_mm": 39.1,
+      "raffiche": 84,
       "uv": 2,
       "uv_label": "basso"
     }
@@ -67,7 +67,7 @@
   "province": [
     {
       "nome": "Viterbo",
-      "tmax": 12,
+      "tmax": 13,
       "tmin": 5,
       "cielo": "Coperto"
     },
@@ -92,7 +92,7 @@
     {
       "nome": "Frosinone",
       "tmax": 13,
-      "tmin": 5,
+      "tmin": 4,
       "cielo": "Nebbia"
     }
   ]
