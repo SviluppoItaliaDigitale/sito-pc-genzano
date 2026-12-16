@@ -70,7 +70,7 @@ Genzano di Roma rientra nella **Zona di allerta AIB 9 — Castelli Romani**. Nel
 - tenere puliti i terreni;
 - segnalare subito ogni principio di incendio.
 
-In caso di incendio boschivo chiama il **112**, il numero unico per le emergenze: la centrale invia Vigili del Fuoco e squadre antincendio. Il volontariato di protezione civile non si sostituisce al 112.
+In caso di incendio boschivo chiama il **112**, il numero unico per le emergenze: la centrale inoltra la segnalazione al servizio di soccorso competente. Il volontariato di protezione civile non si sostituisce al 112.
 
 ## Per approfondire
 

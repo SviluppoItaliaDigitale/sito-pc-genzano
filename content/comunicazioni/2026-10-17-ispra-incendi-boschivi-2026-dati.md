@@ -66,7 +66,7 @@ La campagna antincendio si è chiusa il 15 ottobre. In autunno, però, sterpagli
 - **Pulisci** i terreni e i giardini da sterpaglie e rami secchi, soprattutto vicino alle case.
 - **Non bruciare** residui vegetali nelle giornate ventose e rispetta le regole del tuo Comune.
 - **Non gettare** mozziconi accesi, né a piedi né dall'auto.
-- **Chiama subito il 112** se vedi fumo o fiamme: la centrale invia Vigili del Fuoco e squadre antincendio. Il Gruppo Comunale non può essere attivato direttamente dai cittadini.
+- **Chiama subito il 112** se vedi fumo o fiamme: la centrale inoltra la segnalazione al servizio di soccorso competente. Il Gruppo Comunale non può essere attivato direttamente dai cittadini.
 
 ## Per approfondire
 

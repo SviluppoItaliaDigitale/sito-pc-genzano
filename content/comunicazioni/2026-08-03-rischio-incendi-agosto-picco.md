@@ -49,7 +49,7 @@ Solo una minoranza degli incendi è riconducibile a cause naturali (fulmini).
 
 ## Il 112 e la filiera operativa
 
-Nel Lazio il numero unico è il **112**. La Centrale Unica del NUE smista la chiamata:
+Nel Lazio il numero unico è il **112**. La Centrale Unica del NUE inoltra la chiamata ai Vigili del Fuoco. Sull'incendio possono poi lavorare insieme:
 
 - **Vigili del Fuoco** per la lotta attiva;
 - **Squadre AIB regionali** e **volontariato AIB** (Gruppi Comunali e associazioni convenzionate);

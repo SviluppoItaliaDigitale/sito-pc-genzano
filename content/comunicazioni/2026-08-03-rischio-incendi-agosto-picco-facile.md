@@ -52,7 +52,7 @@ Solo pochi incendi nascono da cause naturali, come i fulmini.
 
 ## Chi interviene
 
-Quando chiami il 112, la centrale smista la chiamata. Intervengono:
+Quando chiami il 112, la centrale passa la chiamata ai vigili del fuoco. Sul fuoco possono lavorare:
 
 - i **Vigili del Fuoco**, che spengono il fuoco;
 - le **squadre AIB** (AIB significa Anti Incendio Boschivo), i volontari specializzati per gli incendi;

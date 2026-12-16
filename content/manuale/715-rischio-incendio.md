@@ -25,7 +25,7 @@ Le **cause** sono quasi sempre antropiche: **dolose** (incendi appiccati) o **co
 Il pericolo maggiore per la popolazione si concentra nell'**interfaccia urbano-rurale** (in inglese *Wildland-Urban Interface*): la fascia dove le abitazioni si mescolano alla vegetazione. Qui un incendio boschivo diventa **incendio di interfaccia**, che minaccia direttamente case, strade di fuga e persone. La prevenzione passa per la gestione del combustibile attorno agli edifici (fasce di sicurezza, pulizia dei terreni) e per la pianificazione delle vie di evacuazione.
 
 {{< box tipo="attenzione" titolo="In caso di incendio si chiama il 112" >}}
-Per segnalare un incendio in corso si chiama il **112**, il Numero Unico Emergenze: la centrale smista l'intervento ai Vigili del Fuoco e alle squadre antincendio boschivo. **Non si chiama direttamente il gruppo di volontari.** Una segnalazione tempestiva e precisa — luogo, dimensione del fronte, presenza di case — può fare la differenza fra un principio d'incendio e un disastro.
+Per segnalare un incendio in corso si chiama il **112**, il Numero Unico Emergenze: la centrale inoltra la segnalazione al servizio di soccorso competente. **Non si chiama direttamente il gruppo di volontari.** Una segnalazione tempestiva e precisa — luogo, dimensione del fronte, presenza di case — può fare la differenza fra un principio d'incendio e un disastro.
 {{< /box >}}
 
 ## 7.5.3 Il sistema antincendio boschivo (AIB)

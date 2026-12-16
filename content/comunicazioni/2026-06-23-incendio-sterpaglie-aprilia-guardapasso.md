@@ -91,7 +91,7 @@ Gli incendi di sterpaglie nascono quasi sempre da comportamenti evitabili e, con
 
 Durante la campagna estiva il nostro Gruppo opera nella **Zona AIB 9 — Castelli Romani** della Regione Lazio, in coordinamento con la Sala Operativa regionale e i Vigili del Fuoco. Trovi le indicazioni complete di autoprotezione nella nostra pagina sul [rischio incendi boschivi](/rischi-prevenzione/rischio-incendio/).
 
-> ℹ️ In caso di incendio in corso il numero da chiamare è il **112** (NUE — Numero Unico Emergenze): la centrale smista l'intervento ai Vigili del Fuoco e alle squadre antincendio. Il Gruppo Comunale Volontari di Protezione Civile di Genzano di Roma **non è attivabile direttamente dai cittadini**: opera su richiesta delle autorità competenti.
+> ℹ️ In caso di incendio in corso il numero da chiamare è il **112** (NUE — Numero Unico Emergenze): la centrale inoltra la segnalazione al servizio di soccorso competente. Il Gruppo Comunale Volontari di Protezione Civile di Genzano di Roma **non è attivabile direttamente dai cittadini**: opera su richiesta delle autorità competenti.
 
 ### Per approfondire
 

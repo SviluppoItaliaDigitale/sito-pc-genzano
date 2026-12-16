@@ -45,7 +45,7 @@ Al rientro condividiamo sui canali del Gruppo le novità tecniche più rilevanti
 
 ## In caso di incendio: cosa fa il cittadino
 
-Nel Lazio, per **segnalare un incendio in corso** il cittadino chiama il **NUE 112** (Numero Unico Emergenze). La Centrale Unica smista la chiamata agli enti competenti: **Vigili del Fuoco**, squadre **AIB** regionali, forze dell'ordine. Il Gruppo Comunale di Genzano di Roma viene attivato dal Comune e non può essere chiamato direttamente dai cittadini per le emergenze.
+Nel Lazio, per **segnalare un incendio in corso** il cittadino chiama il **NUE 112** (Numero Unico Emergenze). La Centrale Unica inoltra la chiamata agli enti competenti, come i **Vigili del Fuoco** e le forze dell'ordine. Il Gruppo Comunale di Genzano di Roma viene attivato dal Comune e non può essere chiamato direttamente dai cittadini per le emergenze.
 
 ## Per approfondire
 

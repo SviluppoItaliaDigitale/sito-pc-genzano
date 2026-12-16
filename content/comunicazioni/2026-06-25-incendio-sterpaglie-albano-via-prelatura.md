@@ -51,6 +51,6 @@ In estate il Gruppo opera nella **Zona AIB 9 — Castelli Romani** della Regione
 
 ## Come segnalare un incendio
 
-Per segnalare un incendio di vegetazione chiama il **112**, il Numero Unico di Emergenza. La centrale smista la chiamata ai Vigili del Fuoco e alle squadre AIB. Con il caldo e la vegetazione secca il rischio cresce: pochi minuti bastano per trasformare un focolaio in un incendio esteso.
+Per segnalare un incendio di vegetazione chiama il **112**, il Numero Unico di Emergenza. La centrale inoltra la segnalazione al servizio di soccorso competente. Con il caldo e la vegetazione secca il rischio cresce: pochi minuti bastano per trasformare un focolaio in un incendio esteso.
 
 [Sul nostro sito: Rischio incendio — cosa fare prima, durante e dopo](/rischi-prevenzione/rischio-incendio/)

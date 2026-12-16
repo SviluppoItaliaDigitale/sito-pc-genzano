@@ -102,7 +102,7 @@ In Italia l'attività di **lotta agli incendi boschivi (AIB)** si concentra nell
 
 Ogni giorno, durante la campagna, il **Centro Funzionale Regionale del Lazio** pubblica il **Bollettino di pericolosità da incendi boschivi**, elaborato con il modello previsionale **RISICO** sviluppato dalla **Fondazione CIMA**. Il bollettino stima il pericolo per ciascuna zona di allerta con quattro livelli — **basso, medio, moderato, elevato** —, ai quali il nostro sito associa i colori verde, giallo, arancione e rosso. Il territorio di **Genzano di Roma rientra nella zona AIB 9** (Castelli Romani). Il nostro sito riporta automaticamente il livello aggiornato nella barra di allerta della homepage e nel [Cruscotto e dati in tempo reale](/cruscotto/).
 
-Attenzione a non confondere i ruoli: il pericolo previsto **non** è un incendio in corso. Quando un incendio scoppia, il numero da chiamare è sempre il **112**, che smista l'intervento ai Vigili del Fuoco e alle squadre AIB.
+Attenzione a non confondere i ruoli: il pericolo previsto **non** è un incendio in corso. Quando un incendio scoppia, il numero da chiamare è sempre il **112**: la centrale inoltra la segnalazione al servizio di soccorso competente.
 
 Fonte: Regione Lazio — Centro Funzionale Regionale; DPC; Fondazione CIMA.
 

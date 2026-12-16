@@ -57,7 +57,7 @@ La rendicontazione si carica sulla piattaforma MGO, dove le organizzazioni gesti
 
 Le premesse della determinazione ricordano che l'antincendio boschivo espone i volontari a rischi specifici. Per questo definiscono la disponibilità di dispositivi idonei un presupposto essenziale per tutelarne l'incolumità e per garantire la continuità degli interventi.
 
-Il contributo non cambia nulla per i cittadini che incontrano un incendio: il numero da chiamare resta il **112**, che smista la richiesta a Vigili del Fuoco e squadre AIB. Il Gruppo Comunale non può essere attivato direttamente dai cittadini.
+Il contributo non cambia nulla per i cittadini che incontrano un incendio: il numero da chiamare resta il **112**: la centrale inoltra la segnalazione al servizio di soccorso competente. Il Gruppo Comunale non può essere attivato direttamente dai cittadini.
 
 ## Per approfondire
 

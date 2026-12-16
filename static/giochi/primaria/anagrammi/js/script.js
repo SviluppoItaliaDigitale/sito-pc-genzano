@@ -73,7 +73,7 @@ document.addEventListener('DOMContentLoaded', () => {
       { w: 'TERREMOTO', cat: 'Rischio sismico', hint: 'La terra trema',
         explain: 'I Castelli Romani sono in zona sismica 2B. L\'INGV monitora 24/7 con sismografi.' },
       { w: 'INCENDIO', cat: 'Rischio AIB', hint: 'Fuoco fuori controllo nei boschi o in casa',
-        explain: 'Per gli incendi boschivi (AIB) chiama il 112: la centrale attiva i Vigili del Fuoco e le squadre AIB regionali.' },
+        explain: 'Per gli incendi boschivi (AIB) chiama il 112: la centrale inoltra la segnalazione al servizio di soccorso competente.' },
       { w: 'ALLUVIONE', cat: 'Rischio idrogeologico', hint: 'Acqua che invade strade ed edifici',
         explain: 'In alluvione: sali ai piani alti, mai negli scantinati. Mai attraversare sottopassi allagati in macchina.' },
       { w: 'SICUREZZA', cat: 'Obiettivo PC', hint: 'Stare lontani dai pericoli',

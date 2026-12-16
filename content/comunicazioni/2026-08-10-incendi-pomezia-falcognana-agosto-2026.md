@@ -127,7 +127,7 @@ Su fronti di queste dimensioni nessun gruppo lavora da solo. In via della Falcog
 
 Le due attivazioni di questa settimana sono arrivate entrambe dalla sala operativa regionale, la seconda dopo la segnalazione di una colonna di fumo. La segnalazione tempestiva resta lo strumento più efficace che abbiamo.
 
-- **Chiama subito il 112.** Nel Lazio è l'unico numero da comporre per qualsiasi emergenza: la centrale unica smista la chiamata ai Vigili del Fuoco e alle squadre antincendio.
+- **Chiama subito il 112.** Nel Lazio è l'unico numero da comporre per qualsiasi emergenza: la centrale unica inoltra la segnalazione al servizio di soccorso competente.
 - **Di' dove sei con precisione.** Comune, via, numero civico o riferimento visibile (un incrocio, un capannone, un cartello). Sul fuoco in campagna il tempo si perde quasi sempre a cercare l'accesso giusto.
 - **Descrivi cosa vedi.** Colore e direzione del fumo, altezza delle fiamme, presenza di case, animali o persone vicine.
 - **Non avvicinarti e non tentare di spegnere.** Il fronte cambia direzione con il vento in pochi secondi.

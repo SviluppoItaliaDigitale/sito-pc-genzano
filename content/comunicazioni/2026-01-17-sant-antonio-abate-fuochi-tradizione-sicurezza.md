@@ -66,7 +66,7 @@ Per chi organizza un fuoco di Sant'Antonio, anche in un cortile privato o in un 
 
 Se il fuoco sfugge al controllo:
 
-- **Chiama subito il 112** (Numero Unico Emergenze). La Centrale attiva i Vigili del Fuoco e, se necessario, le squadre AIB.
+- **Chiama subito il 112** (Numero Unico Emergenze). La Centrale inoltra la segnalazione al servizio di soccorso competente.
 - **Allontana le persone** dall'area e dalle eventuali strutture minacciate.
 - **Non rischiare** di spegnere un fuoco troppo esteso da solo: rientra in casa o allontanati.
 - **Fornisci indicazioni precise** al 112: indirizzo, accessi, presenza di bombole o materiali pericolosi nelle vicinanze.

@@ -114,7 +114,7 @@ Irritazione agli occhi, infezioni alle vie respiratorie e polmonari, problemi re
 
 <div class="alert alert-danger" role="alert">
   <h2 class="h6 alert-heading">Numero unico di emergenza</h2>
-  <p class="mb-0">Per segnalare un incendio o qualsiasi emergenza, nel Lazio <strong>chiama il 112</strong>: la Centrale Unica smista l'intervento ai Vigili del Fuoco, alle squadre antincendio boschivo (AIB) e al soccorso sanitario. Fornisci con chiarezza il <strong>luogo</strong> e la <strong>tua posizione</strong>, tenendo conto della direzione del vento e dell'incendio per identificare una <strong>via di fuga sicura</strong>. Monitora lo stato di salute del bambino e contatta il pediatra in caso di necessità.</p>
+  <p class="mb-0">Per segnalare un incendio o qualsiasi emergenza, nel Lazio <strong>chiama il 112</strong>: la Centrale Unica inoltra la segnalazione al servizio di soccorso competente, come i Vigili del Fuoco o il soccorso sanitario. Fornisci con chiarezza il <strong>luogo</strong> e la <strong>tua posizione</strong>, tenendo conto della direzione del vento e dell'incendio per identificare una <strong>via di fuga sicura</strong>. Monitora lo stato di salute del bambino e contatta il pediatra in caso di necessità.</p>
 </div>
 
 ## Sicurezza alimentare

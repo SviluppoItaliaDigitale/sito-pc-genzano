@@ -86,7 +86,7 @@ Il lavoro notturno serve a **contenere** e a **bonificare**. Si presidiano i pun
 
 ## Cosa può fare chi vede del fumo
 
-- **Chiama subito il 112.** Nel Lazio è l'unico numero da comporre per qualsiasi emergenza: la centrale unica smista la chiamata ai Vigili del Fuoco e alle squadre antincendio.
+- **Chiama subito il 112.** Nel Lazio è l'unico numero da comporre per qualsiasi emergenza: la centrale unica inoltra la segnalazione al servizio di soccorso competente.
 - **Di' dove sei con precisione.** Comune, strada, un riferimento visibile. Su un versante boscato trovare l'accesso giusto è metà del lavoro.
 - **Descrivi cosa vedi.** Direzione e colore del fumo, altezza delle fiamme, presenza di case o persone nelle vicinanze.
 - **Non avvicinarti e non tentare di spegnere.** Su un pendio il fronte risale molto più in fretta di quanto si possa correre.
