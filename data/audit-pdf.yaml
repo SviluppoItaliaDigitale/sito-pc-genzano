@@ -1,4 +1,4 @@
-ultimo_audit: '2026-12-14'
+ultimo_audit: '2026-12-16'
 totale: 156
 riepilogo:
   ACCESSIBILE: 98
@@ -827,7 +827,7 @@ documenti:
 - path: /manuali/manuale-protezione-civile.pdf
   file: manuale-protezione-civile.pdf
   size_kb: 906.2
-  sha256: 9f384b48d29dcf3372f59161fefab0efd5349636a1ee7e02cc5677b15ba9f7fa
+  sha256: 62bc79fd8b222a2cb941a88fd848b23aa9cfed03e023cb2f2693376cf276ae36
   searchable: true
   tagged: true
   language: it
