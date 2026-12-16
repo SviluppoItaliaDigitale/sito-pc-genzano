@@ -97,6 +97,6 @@ Per i dettagli leggi la pagina [Rischio chimico-industriale: cosa fare](/rischi-
 
 **Le cronache**
 
-- [ANSA — A Baric situazione sotto controllo, ma anche Varsavia alza l'allerta (14 dicembre 2026)](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/14/a-baric-situazione-sotto-controllo-ma-anche-varsavia-alza-lallerta_7b3f8d03-4cde-493b-b8a7-c24b9ac0be5c.html).
+- ANSA, 14 dicembre 2026, prima dell'aggiornamento ufficiale del 15 dicembre, che riportava ricerche in corso e l'incendio ancora monitorato in una parte dell'area: [A Baric situazione sotto controllo, ma anche Varsavia alza l'allerta](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/14/a-baric-situazione-sotto-controllo-ma-anche-varsavia-alza-lallerta_7b3f8d03-4cde-493b-b8a7-c24b9ac0be5c.html).
 - [TGCom24 — Serbia, salgono a 14 i morti nelle esplosioni di Baric](https://www.tgcom24.mediaset.it/mondo/belgrado-serbia-esplosione-fabbrica-militare-bilancio-aggiornato_120078468-202602k.shtml).
 - [Serbian News Media — La Serbia attiva il Meccanismo europeo di protezione civile (articolo in inglese)](https://snm.rs/serbia-activates-eu-civil-protection-mechanism-how-does-the-european-assistance-system-work/).
