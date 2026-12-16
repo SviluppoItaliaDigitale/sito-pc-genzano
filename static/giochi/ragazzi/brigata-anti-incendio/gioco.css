@@ -1,0 +1,106 @@
+/* Brigata anti-incendio — stili del gioco.
+   Direzione grafica: carta topografica di campagna (toni di terra e di bosco,
+   segni sottili, quote a tacche), sopra la veste comune dei giochi Ragazzi.
+   Nessuna animazione essenziale: tutto resta leggibile con prefers-reduced-motion. */
+
+.bai-elenco { padding-left: 1.2rem; }
+.bai-elenco li { margin-bottom: .35rem; }
+.bai-nota { border-left: 5px solid #0b4f8a; }
+
+/* ---- Barra della situazione ---- */
+.bai-hud { padding: .8rem 1rem; }
+.bai-hud-riga { display: flex; flex-wrap: wrap; gap: .5rem 1.4rem; align-items: center; }
+.bai-hud-voce { display: flex; flex-direction: column; min-width: 0; }
+.bai-hud-vento { flex-direction: row; align-items: center; gap: .5rem; }
+.bai-hud-vento > div { display: flex; flex-direction: column; }
+.bai-hud-etichetta { font-size: .78rem; color: #3f4f60; text-transform: none; }
+.bai-hud strong { font-size: 1.02rem; color: #17324d; }
+.bai-hud-largo { flex: 1 1 14rem; }
+.bai-p-bassa::before, .bai-p-media::before, .bai-p-alta::before {
+  display: inline-block; margin-right: .3rem; font-weight: 700;
+}
+.bai-p-bassa::before { content: "\25CB"; }          /* cerchio vuoto */
+.bai-p-media::before { content: "\25B2"; }          /* triangolo */
+.bai-p-alta::before { content: "\25A0\25A0"; }      /* due quadrati pieni */
+.bai-p-alta { color: #8a1c0c; }
+.bai-p-media { color: #7a4a00; }
+.bai-p-bassa { color: #1b5e20; }
+
+/* ---- Schema a due colonne ---- */
+.bai-schema { display: grid; grid-template-columns: minmax(0, 1fr) 19.5rem; gap: 1rem; align-items: start; }
+@media (max-width: 999px) { .bai-schema { grid-template-columns: minmax(0, 1fr); } }
+.bai-schema .rag-panel { margin-bottom: 0; }
+
+.bai-mappa-testa { display: flex; justify-content: space-between; align-items: center; gap: .5rem; margin-bottom: .4rem; }
+.bai-zoom { display: flex; gap: .3rem; }
+.bai-bt { min-width: 44px; min-height: 44px; padding: 0 .6rem; font-size: 1.2rem; line-height: 1; display: inline-flex; align-items: center; justify-content: center; }
+.bai-bt-largo { min-height: 44px; width: 100%; text-align: center; justify-content: center; }
+
+/* ---- Mappa ---- */
+#mappa { --cs: 44px; display: grid; grid-template-columns: repeat(13, var(--cs)); width: max-content; background: #5d6b4b; border: 2px solid #3a4a2e; }
+#mappa .bai-riga { display: contents; }
+.bai-mappa-scroll { max-width: 100%; overflow: auto; border-radius: 4px; background: #e8ebdc; }
+@media (max-width: 999px) { .bai-mappa-scroll { max-height: 56vh; } }
+
+.bai-cella {
+  position: relative; width: var(--cs); height: var(--cs); min-width: 44px; min-height: 44px;
+  padding: 0; margin: 0; border: 0; border-right: 1px solid rgba(60,50,30,.35); border-bottom: 1px solid rgba(60,50,30,.35);
+  background: transparent; cursor: pointer; display: block; overflow: hidden;
+}
+.bai-cella svg { display: block; width: 100%; height: 100%; pointer-events: none; }
+.bai-cella:focus-visible { outline: 4px solid #0b3d91; outline-offset: -4px; z-index: 3; box-shadow: inset 0 0 0 7px #fff; }
+.bai-cella[aria-selected="true"] { outline: 4px solid #0b3d91; outline-offset: -4px; z-index: 2; box-shadow: inset 0 0 0 7px #fff; }
+
+/* ---- Pannello ---- */
+.bai-pannello h2, .bai-pannello h3 { color: var(--rag-blu); }
+.bai-azioni { display: flex; flex-direction: column; gap: .4rem; margin: .5rem 0 .8rem; }
+.bai-azione { display: flex; justify-content: space-between; align-items: center; gap: .5rem; min-height: 44px; padding: .4rem .7rem; text-align: left; border: 2px solid #0b4f8a; background: #fff; color: #0b3d6e; border-radius: 6px; font-size: .92rem; cursor: pointer; }
+.bai-azione .c { flex: none; font-weight: 700; background: #0b4f8a; color: #fff; border-radius: 4px; padding: 0 .45rem; font-size: .8rem; }
+.bai-azione[aria-disabled="true"] { border-style: dashed; border-color: #6a7886; color: #46535f; background: #f1f3f5; cursor: not-allowed; }
+.bai-azione[aria-disabled="true"] .c { background: #6a7886; }
+.bai-azione:focus-visible { outline: 3px solid #0b3d91; outline-offset: 2px; }
+.bai-motivo { display: block; font-size: .78rem; color: #3f4f60; margin-top: .1rem; font-weight: 400; }
+.bai-globali { display: flex; flex-direction: column; gap: .5rem; margin-bottom: 1rem; }
+.bai-stato-lista { list-style: none; padding: 0; margin: 0 0 1rem; font-size: .88rem; }
+.bai-stato-lista li { display: flex; justify-content: space-between; border-bottom: 1px dashed #c4ccd6; padding: .15rem 0; }
+
+.bai-cronaca { list-style: none; padding: 0; margin: 0; max-height: 14rem; overflow-y: auto; font-size: .86rem; border: 1px solid #c4ccd6; border-radius: 6px; background: #fbfcfd; }
+.bai-cronaca li { padding: .35rem .55rem; border-bottom: 1px solid #e3e8ee; }
+.bai-cronaca li.imp { background: #fff7e6; border-left: 4px solid #a66300; }
+.bai-cronaca li .g { font-weight: 700; margin-right: .3rem; }
+.bai-cronaca:focus-visible { outline: 3px solid #0b3d91; outline-offset: 2px; }
+
+/* ---- Decisione ---- */
+.bai-carta { border: 3px solid #a66300; background: #fff7e6; border-radius: 8px; padding: .8rem; margin-bottom: 1rem; }
+.bai-carta h2 { margin-top: 0; font-size: 1.05rem; }
+.bai-carta:focus-visible { outline: 3px solid #0b3d91; outline-offset: 2px; }
+.bai-carta .bai-opz { display: block; width: 100%; min-height: 44px; margin-bottom: .4rem; text-align: left; white-space: normal; }
+.bai-carta .esito-ok { border-left: 5px solid #1b5e20; background: #eef7ee; padding: .5rem .7rem; }
+.bai-carta .esito-ko { border-left: 5px solid #8a1c0c; background: #fdeeee; padding: .5rem .7rem; }
+
+/* ---- Legenda ---- */
+.bai-legenda summary { min-height: 44px; display: flex; align-items: center; cursor: pointer; font-weight: 600; color: var(--rag-blu); }
+.bai-legenda-lista { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(13rem, 1fr)); gap: .3rem .8rem; font-size: .85rem; }
+.bai-legenda-lista li { display: flex; align-items: center; gap: .45rem; }
+.bai-legenda-lista svg { flex: none; width: 34px; height: 34px; border: 1px solid #8d8472; background: #f3eed8; }
+
+/* ---- Fine stagione ---- */
+.bai-parte { display: grid; grid-template-columns: 11rem 1fr 4rem; gap: .5rem; align-items: center; margin-bottom: .4rem; font-size: .92rem; }
+@media (max-width: 560px) { .bai-parte { grid-template-columns: 1fr 4rem; } .bai-parte .barra { grid-column: 1 / -1; } }
+.bai-parte .barra { height: 12px; background: #dde3ea; border-radius: 6px; overflow: hidden; }
+.bai-parte .barra span { display: block; height: 100%; background: #0b4f8a; }
+.bai-parte .n { text-align: right; font-weight: 700; }
+
+.visually-hidden { position: absolute !important; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+
+@media (prefers-reduced-motion: reduce) {
+  .bai-mappa-scroll { scroll-behavior: auto; }
+  * { transition: none !important; animation: none !important; }
+}
+
+.bai-nonposs { border: 1px dashed #6a7886; border-radius: 6px; padding: 0 .6rem .4rem; font-size: .84rem; color: #34414d; background: #f6f8fa; }
+.bai-nonposs summary { min-height: 44px; display: flex; align-items: center; cursor: pointer; font-weight: 600; }
+.bai-nonposs ul { margin: 0; padding-left: 1.1rem; }
+.bai-nonposs li { margin-bottom: .2rem; }
+
+#game { padding-bottom: 4.5rem; }

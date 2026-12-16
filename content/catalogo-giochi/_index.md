@@ -180,6 +180,18 @@ Il triage START classifica i feriti con quattro codici colore. **[Apri la scheda
 
 In emergenza la disinformazione amplifica il danno. **[Apri la scheda →](/catalogo-giochi/vero-o-bufala/)** · [Gioca subito →](/giochi/ragazzi/vero-o-bufala/)
 
+### [Sala operativa](/catalogo-giochi/sala-operativa/)
+
+Durante un'allerta smisti squadre e mezzi del Gruppo comunale e passi agli enti giusti ciò che non spetta ai volontari. **[Apri la scheda →](/catalogo-giochi/sala-operativa/)** · [Gioca subito →](/giochi/ragazzi/sala-operativa/)
+
+### [Brigata anti-incendio](/catalogo-giochi/brigata-anti-incendio/)
+
+Strategia a turni sui boschi dei Castelli Romani: prevenzione, avvistamento, segnalazione al 112 e aiuto alle persone. **[Apri la scheda →](/catalogo-giochi/brigata-anti-incendio/)** · [Gioca subito →](/giochi/ragazzi/brigata-anti-incendio/)
+
+### [Fuga dal terremoto](/catalogo-giochi/fuga-dal-terremoto/)
+
+Durante la scossa ti ripari, poi esci con prudenza e raggiungi un'area di attesa di Genzano. Ogni partita è diversa. **[Apri la scheda →](/catalogo-giochi/fuga-dal-terremoto/)** · [Gioca subito →](/giochi/ragazzi/fuga-dal-terremoto/)
+
 ## Per i docenti
 
 Tutti i giochi sono pubblicati con licenza **Creative Commons CC BY-NC-SA 4.0** e possono essere utilizzati nelle **33 ore annuali di Educazione Civica** previste dal D.M. 183/2024. Per attività più strutturate vedi:
