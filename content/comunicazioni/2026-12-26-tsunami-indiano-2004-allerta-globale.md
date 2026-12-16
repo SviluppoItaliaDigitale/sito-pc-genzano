@@ -36,7 +36,7 @@ Lo tsunami che ne derivò si propagò a velocità di **circa 800 km/h** in mare 
 
 Le **immagini emblematiche** del 2004 entrarono nelle case di tutto il mondo via televisione e — cosa nuova allora — via Internet, con i primi **video amatoriali** girati con telecamere digitali e fotocamere. Per la prima volta nella storia, un disastro mondiale fu **documentato in diretta dai sopravvissuti**, non solo dai giornalisti. Ne nacque una **rivoluzione della comunicazione di emergenza** che continua oggi con i social media.
 
-L'evento ebbe anche **impatti diplomatici e umanitari** straordinari: la più grande **operazione di soccorso internazionale** della storia, con migliaia di operatori da decine di Paesi schierati nei Paesi colpiti. Le **ONG** italiane (Caritas, Croce Rossa, Comunità di Sant'Egidio, ed altre) furono in prima linea. La **solidarietà privata** raccolse cifre senza precedenti.
+L'evento ebbe anche **impatti diplomatici e umanitari** straordinari: la più grande **operazione di soccorso internazionale** della storia, con migliaia di operatori da decine di Paesi schierati nei Paesi colpiti. Le **ONG** italiane (Caritas, Croce Rossa, Comunità di Sant'Egidio e altre) furono in prima linea. La **solidarietà privata** raccolse cifre senza precedenti.
 
 ## La lezione: il sistema globale di allerta tsunami
 
@@ -69,7 +69,7 @@ A livello internazionale, il NEAMTWS organizza ogni due anni l'esercitazione **N
 Per chi vive o visita le coste italiane (e di altri Paesi affacciati sul Mediterraneo o oltre):
 
 1. **Conoscere i segnali naturali di tsunami**: scossa sismica forte, mare che si ritira improvvisamente lasciando il fondale scoperto (spesso prima dell'arrivo dell'onda principale), boato anomalo dal mare, comportamento insolito di animali (uccelli che fuggono verso l'interno).
-2. **Se uno di questi segnali si verifica**: NON aspettare allerta ufficiale. **Sali subito in alto** (colline, edifici di almeno tre piani, terrazzi). **Allontanati dalla costa di almeno 1 chilometro**.
+2. **Se uno di questi segnali si verifica**: NON aspettare l'allerta ufficiale. **Sali subito in alto** (colline, edifici di almeno tre piani, terrazzi). **Allontanati dalla costa di almeno 1 chilometro**.
 3. **Non scendere mai a osservare**: lo tsunami arriva in pochi minuti, e le onde possono essere precedute o seguite da onde più grandi.
 4. **Resta in alto per almeno due ore** dopo l'arrivo delle prime onde: il treno d'onda continua, e le onde successive possono essere maggiori.
 5. **Ascolta i canali ufficiali** (radio, Comune, Prefettura) per sapere quando si può tornare verso la costa.

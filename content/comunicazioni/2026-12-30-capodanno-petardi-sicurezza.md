@@ -15,7 +15,7 @@ versione_facile: "2026-12-30-capodanno-petardi-sicurezza-facile"
 draft: false
 ---
 
-**30 dicembre 2026**. **Domani** è **Capodanno**. I **petardi** e i **fuochi d'artificio** fanno parte della tradizione italiana, ma ogni anno causano **infortuni**, **incendi**, **feriti** tra persone e **danni** agli animali. Le **regole** e il **buon senso** devono essere **guida**.
+**30 dicembre 2026**. **Domani** è **Capodanno**. I **petardi** e i **fuochi d'artificio** fanno parte della tradizione italiana, ma ogni anno causano **infortuni**, **incendi**, **feriti** tra persone e **danni** agli animali. Le **regole** e il **buon senso** devono essere la **guida**.
 
 ## I numeri del problema
 
@@ -98,11 +98,11 @@ Le età minime le fissa il D.Lgs. 123/2015 (art. 5):
 - **non** accendere i fuochi quando c'è vento.
 
 ### Come
-- **leggi istruzioni** sull'etichetta;
+- **leggi le istruzioni** sull'etichetta;
 - **non** modificare i petardi;
 - **appoggia** il fuoco su una superficie piana, accendi e allontanati subito;
 - **se non si accende** o non esplode, non toccarlo e non riaccenderlo, neanche dopo ore: segnalalo al 112;
-- **usa** accendino a distanza, torcia;
+- **usa** un accendino a distanza o una torcia;
 - **tieni** pronti secchio d'acqua o estintore;
 - **niente** alcol (rallenta riflessi, toglie giudizio).
 
@@ -161,7 +161,7 @@ I **botti** spaventano molto cani e gatti:
 ### Animali persi
 Se il tuo cane/gatto **scappa** per paura:
 - **contatta** canile municipale;
-- **microchip**: controlla sia registrato e aggiornato;
+- **microchip**: controlla che sia registrato e aggiornato;
 - **social locali**: gruppi "animali persi Genzano";
 - **veterinari** zona;
 - **cerca** nei pressi di casa (spesso non vanno lontano).
@@ -175,7 +175,7 @@ Se il tuo cane/gatto **scappa** per paura:
 - **boschi** castellani: fauna in ricovero invernale.
 
 ### Rispetto
-- **evita** sparo in zone naturali;
+- **evita** lo sparo in zone naturali;
 - **parchi**: divieto spesso ribadito;
 - **lago**: non sparare verso acqua;
 - **boschi**: rischio incendio + disturbo fauna.
@@ -188,7 +188,7 @@ Se il tuo cane/gatto **scappa** per paura:
 - **no** burro né ghiaccio;
 - **no** olio, dentifricio, altri rimedi casalinghi;
 - **coprire** con garza sterile o panno pulito;
-- **no** bucare eventuali bolle.
+- **non** bucare eventuali bolle.
 
 **Trauma da esplosione** (soprattutto mani):
 - **non** rimuovere oggetti conficcati;
@@ -217,8 +217,8 @@ Se il tuo cane/gatto **scappa** per paura:
 - **mozziconi** di petardi raccolti e buttati prima dello spegnimento completo.
 
 ### Prevenzione
-- **balconi** sgomberi da materiale infiammabile;
-- **vicini**: accorda di sorvegliarvi a vicenda;
+- **balconi** sgombri da materiale infiammabile;
+- **vicini**: accordatevi per sorvegliarvi a vicenda;
 - **dopo** il Capodanno: raccogli tutti i residui;
 - **lago** e **boschi**: nessun fuoco.
 
@@ -258,7 +258,7 @@ La notte di Capodanno il **112** smista le chiamate a Vigili del Fuoco, soccorso
 
 ## Un messaggio
 
-Il **Capodanno** è **festa di tutti**. Anche di chi **non vuole** o **non può** stare tra i botti: **anziani**, **malati**, **bambini piccoli**, **animali**, **persone con fragilità** e **persone con specifiche necessità**.
+Il **Capodanno** è la **festa di tutti**. Anche di chi **non vuole** o **non può** stare tra i botti: **anziani**, **malati**, **bambini piccoli**, **animali**, **persone con fragilità** e **persone con specifiche necessità**.
 
 **Festeggiare con prudenza** è possibile. In emergenza chiama il **112**.
 

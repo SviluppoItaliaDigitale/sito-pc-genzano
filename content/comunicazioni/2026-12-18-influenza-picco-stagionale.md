@@ -32,14 +32,14 @@ Tra **dicembre e gennaio** si registra in Italia il **picco** dell'**influenza s
 - **SARS-CoV-2** (in gestione endemica);
 - **Virus Respiratorio Sinciziale (RSV)**;
 - **Rhinovirus**, **coronavirus stagionali**;
-- **bocca-mano-piede** in bambini.
+- **bocca-mano-piede** nei bambini.
 
 ### Il monitoraggio
 - **sistema** di sorveglianza **InfluNet** dell'Istituto Superiore di Sanità;
 - **medici sentinella** in ogni regione;
 - **bollettini** settimanali;
 - **vaccinazioni** tracciate;
-- **prime** ondate europee anticipano spesso l'Italia.
+- le **prime** ondate europee anticipano spesso l'Italia.
 
 ## Prevenzione
 
@@ -182,7 +182,7 @@ Rimanere a casa **protegge gli altri** e accelera il tuo recupero.
 - **vaccino** prioritario;
 - **monitoraggio** più stretto;
 - **ricovero** più rapido se sintomi gravi;
-- **antivirali** come oseltamivir se indicato da medico;
+- **antivirali** come oseltamivir se indicato dal medico;
 - **isolamento** da bambini piccoli in fase acuta.
 
 ## Effetti sulla PC e sui servizi

@@ -37,9 +37,9 @@ Le previsioni di traffico ufficiali sono pubblicate da Autostrade per l'Italia, 
 ### Dal Lazio
 - **A1 Roma-Napoli** verso sud: picco venerdì 19 sera;
 - **A1 Roma-Firenze** verso nord: picco sabato 20 mattina;
-- **A12 Roma-Civitavecchia**: verso litorale;
-- **A24 Roma-L'Aquila**: verso Abruzzo e montagna;
-- **A25 Roma-Pescara**: verso Adriatico e monti d'Italia.
+- **A12 Roma-Civitavecchia**: verso il litorale;
+- **A24 Roma-L'Aquila**: verso l'Abruzzo e la montagna;
+- **A25 Roma-Pescara**: verso l'Adriatico e i monti d'Italia.
 
 ### Uscite critiche nei pressi di Genzano di Roma
 - **Valmontone** (A1): uscita per Sud Est Lazio;
@@ -48,7 +48,7 @@ Le previsioni di traffico ufficiali sono pubblicate da Autostrade per l'Italia, 
 - **Via Appia** e **Casilina**: alternative spesso altrettanto trafficate.
 
 ### Situazione a Genzano
-Genzano non è attraversata da grandi flussi autostradali ma:
+Genzano non è attraversata da grandi flussi autostradali, ma:
 - **Via Appia** (SS7): traffico locale;
 - **Via dei Laghi**: traffico turistico verso Nemi, Castel Gandolfo;
 - **cittadini** in uscita con l'auto di famiglia;
@@ -59,7 +59,7 @@ Genzano non è attraversata da grandi flussi autostradali ma:
 
 ### Pianificazione
 - **rotta** verificata con traffico in tempo reale;
-- **orari** non di punta (partenze all'alba o tardi sera meno congestionate);
+- **orari** non di punta (partenze all'alba o a tarda sera meno congestionate);
 - **alternative** preparate (strade secondarie);
 - **carburante** pieno prima dell'autostrada;
 - **bagno** per tutti prima della partenza.
@@ -78,7 +78,7 @@ Genzano non è attraversata da grandi flussi autostradali ma:
 - **distribuzione** del peso;
 - **oggetti pesanti** in basso;
 - **niente sui sedili** liberi (rischio in caso di frenata);
-- **copertura** del bagagliaio se aperto (non volino oggetti);
+- **copertura** del bagagliaio se aperto (perché non volino oggetti);
 - **bagagli** in cima: sempre agganciati saldamente.
 
 ### Passeggeri
@@ -137,7 +137,7 @@ Genzano non è attraversata da grandi flussi autostradali ma:
 
 ### Consigli
 - **pausa** prima di aree critiche;
-- **piena** prima dell'autostrada se possibile (benzinai extraurbani più economici);
+- **pieno** prima dell'autostrada se possibile (benzinai extraurbani più economici);
 - **scorte** da casa per pranzo al volo;
 - **thermos** di caffè/tè caldo;
 - **bambini**: pausa prevista ogni 90-120 minuti.

@@ -37,7 +37,7 @@ Nei **giorni precedenti al Natale** arriva il **picco delle consegne** di pacchi
 - **consegne** non riuscite e riprogrammate;
 - **pacchi** lasciati fuori porta;
 - **furti** dai portoni;
-- **incidenti** corrieri stressati.
+- **incidenti** causati da corrieri stressati.
 
 ## Ricezione pacchi
 
@@ -84,9 +84,9 @@ Molti corrieri chiedono:
 ## Truffe specifiche
 
 ### "Pacco in attesa" (finto)
-- **SMS** o email con richiesta di 1-2 euro per "liberare" pacco;
-- **link** a pagina falsa per dati carta;
-- **in realtà**: abbonamento premium o furto carta.
+- **SMS** o email con richiesta di 1-2 euro per "liberare" il pacco;
+- **link** a una pagina falsa per i dati della carta;
+- **in realtà**: abbonamento premium o furto della carta.
 
 ### Difesa
 - **verificare** sul sito ufficiale del corriere (non dal link);
@@ -106,7 +106,7 @@ Molti corrieri chiedono:
 ### Attenzioni alla guida
 - **furgoni** di corriere stressati: soste improvvise, doppie file, fretta;
 - **pedoni** al posto di passaggio;
-- **ciclisti** di food delivery anche pacchi (in città);
+- **ciclisti** del food delivery che consegnano anche pacchi (in città);
 - **tolleranza** e distanza;
 - **clacson** moderato (stress di tutti).
 
@@ -114,7 +114,7 @@ Molti corrieri chiedono:
 - **segnalare** al 112 solo se intralcia il traffico;
 - **Polizia Locale** interviene;
 - **non** fare giustizia personale;
-- **ricordare** che il corriere ha vincoli pressanti (ma non giustificazione).
+- **ricordare** che il corriere ha vincoli pressanti (ma non una giustificazione).
 
 ## I corrieri come lavoratori
 
