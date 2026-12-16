@@ -39,7 +39,7 @@ sitemap:
 
 1. **Tocca una segnalazione** nell'elenco o sulla mappa: alberi caduti, strade allagate, persone fragili da raggiungere, piccoli smottamenti, mancanza di corrente, richieste di sacchi di sabbia.
 2. Se è un lavoro per i volontari, **tocca la squadra** adatta. Ogni squadra ha la sua attrezzatura, un tempo di viaggio sulla mappa e una stanchezza che sale quando lavora: una squadra stanca deve riposare.
-3. Se non spetta ai volontari, **passala all'ente giusto**: Vigili del Fuoco, 118, Polizia Locale, Sindaco e COC, gestore della rete. Una segnalazione doppia o senza conferme si chiude.
+3. Se non spetta ai volontari, **passala all'ente giusto**: Vigili del Fuoco, soccorso sanitario, Polizia Locale, Sindaco e COC, gestore della rete. Una segnalazione doppia o senza conferme si chiude.
 4. Prima le persone in pericolo. Se il tempo scade, la segnalazione è persa.
 5. Il Bollettino può cambiare a partita in corso: l'allerta sale o scende e cambia il ritmo delle segnalazioni.
 
@@ -52,7 +52,7 @@ A ogni partita il gioco genera uno **scenario nuovo**: il tipo di allerta (risch
 | Chi | Di che cosa si occupa | Fonte |
 |---|---|---|
 | Vigili del Fuoco | Soccorso tecnico urgente: persone intrappolate, strutture pericolanti, incendi | D.Lgs. 139/2006, art. 24 |
-| 118 | Ogni urgenza sanitaria: malori, persone che dipendono da un apparecchio. Si chiama il 112, che passa la chiamata alla centrale sanitaria | DPR 27 marzo 1992, art. 3; ARES 118 |
+| Soccorso sanitario | Ogni urgenza sanitaria: malori, persone che dipendono da un apparecchio. Si chiama il 112, che passa la chiamata alla centrale sanitaria | DPR 27 marzo 1992, art. 3; ARES 118 |
 | Polizia Locale e Forze dell'ordine | Viabilità: presidiano e chiudono fisicamente le strade, deviano e regolano il traffico; i volontari non regolano il traffico e non usano la paletta | Circolare DPC 6 agosto 2018; artt. 11 e 12 del Codice della Strada |
 | Sindaco e COC | Il Comune dirige i primi soccorsi. Il Sindaco, autorità territoriale di protezione civile, adotta i provvedimenti urgenti per l'incolumità pubblica: ordinanze di chiusura, evacuazioni. Il COC è previsto dal Piano comunale | D.Lgs. 1/2018, art. 6 e art. 12, commi 1, 2 e 5 |
 | Gestori delle reti | Luce e acqua: riparano loro, i volontari segnalano | Regola di gioco |

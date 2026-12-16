@@ -32,3 +32,5 @@ Dati © OpenStreetMap contributors, licenza ODbL, dalla mappa già usata da «Ge
 ## Revisione della sala operativa (16/12/2026)
 
 Prima lettura: DA CORREGGERE (temporali rossi, caldo senza allerta regionale, fonte delle fasi, citazione degli artt. 6 e 12, ruoli di Polizia Locale e Sindaco, 112, controllo della persona anziana, sicurezza del presidio del fosso, segni di simulazione). Tutto applicato il 16/12/2026.
+
+- 16/12/2026, dopo la revisione automatica della PR #2291: l'ente si chiama «Soccorso sanitario» e non «118». Nel Lazio come numero di emergenza si indica solo il 112 (regola del sito, AGENTS.md); le citazioni del DPR 27/03/1992 qui sopra restano come fonte.

@@ -20,7 +20,7 @@ Tutte le fonti sono state lette il **16/12/2026**. Il gioco è una semplificazio
 
 - **Chi spegne** (F1, F5, F7): nel gioco le squadre antincendio e l'elicottero intervengono da sole dopo la segnalazione; il giocatore non spegne mai. Indica al DOS (che coordina squadre e mezzi aerei) dove ci sono case e persone (F7).
 - **Che cosa fa il giocatore** (compiti del Gruppo comunale, come descritti sul sito): presidio, bonifica, supporto logistico, rifornimento vasche, avvistamento, allarme alla popolazione.
-- **Numero da chiamare**: il gioco usa il **112**, come in Lazio (F4); nomina anche il 115 dei Vigili del Fuoco come alternativa (F3, F6). Esiste anche il 1515 (emergenze ambientali), verificato e **non usato**: nel gioco non serve.
+- **Numero da chiamare**: il gioco indica solo il **112**, come si fa nel Lazio (F4). Il 115 dei Vigili del Fuoco e il 1515 non si indicano come alternative (correzione del 16/12/2026, dopo la revisione automatica della PR #2291: per le emergenze nel Lazio si indica solo il 112).
 - **Carte di decisione** (sei, ognuna con una sola risposta giusta e la fonte): abitante che vuole spegnere da solo (F1, F5), fuoco per le stoppie (F2, F6), grigliata nel bosco (F3, F6), video del fumo sul gruppo del paese (F3, F4), auto sull'erba secca (F3), curiosi lungo la strada (F3).
 - **Nota finale sui vincoli** (F2): se nella partita è bruciato del bosco, la schermata finale ricorda i 15 anni senza cambio di destinazione e i 10 di divieto di edificazione, pascolo e caccia.
 - **Date**: l'unica data mostrata è il periodo della campagna 2026 (F7), nel testo di `dati.js` (`TESTI.campagna`). Il periodo di massima pericolosità lo dichiara ogni anno la Regione: la data va ricontrollata ogni anno.

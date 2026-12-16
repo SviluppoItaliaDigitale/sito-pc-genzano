@@ -147,7 +147,6 @@
     portaBloccata: 'La porta è incastrata. Cerca l\'altra uscita dell\'edificio.',
     scalaLesa: 'Attenzione: i gradini sono danneggiati e uno cede. Meglio l\'altra scala.',
     scalaLesaMarcata: 'Scala con gradini danneggiati: evitala se puoi.',
-    cavo: 'Un cavo elettrico a terra: stai lontano dai fili elettrici. Scavalcalo senza toccarlo.',
     macerie: 'Macerie sul percorso: scavalcale con prudenza.',
     replicaDentro: 'REPLICA! Ripàrati subito sotto un riparo valido.',
     replicaFuori: 'REPLICA! Allontanati da edifici, alberi, lampioni e fili elettrici: vai in uno spazio aperto.',

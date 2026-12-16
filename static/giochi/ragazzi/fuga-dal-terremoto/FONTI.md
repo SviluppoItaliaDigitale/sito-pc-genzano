@@ -21,7 +21,7 @@ Tutte le fonti sono state lette il **16/12/2026**. Ciò che nel gioco non è un 
 - «Area più vicina in linea d'aria»: regola del gioco. Il Piano comunale non assegna una via a un'area: la scelta si fa con la famiglia sull'area raggiungibile a piedi.
 - Distanze in gioco compresse: 1 tessera = circa 9-16 m a seconda dello scenario; la distanza mostrata è quella vera, il percorso è accorciato.
 - Persona che usa la carrozzina solo al piano terra e senza scale (il piano terra e le scale sono una scelta di gioco, non una regola); il cane è un compito in più, mai una penalità; animale che segue; persona ferita da non spostare con chiamata al 112: la parte «non spostare persone gravemente ferite» è del DPC, il resto è scelta di gioco.
-- Punteggi, cuori, tempi della scossa (11-15 s, 20-25 s «senza fretta»), probabilità di replica, perdite di gas, uscite bloccate, macerie e cavi: invenzioni di gioco per variare gli scenari.
+- Punteggi, cuori, tempi della scossa (11-15 s, 20-25 s «senza fretta»), probabilità di replica, perdite di gas, uscite bloccate, macerie: invenzioni di gioco per variare gli scenari.
 - Nelle repliche valgono le stesse regole della prima scossa: scelta di gioco, non una fonte.
 - Il telefono all'area di attesa (messaggio breve, linee libere): «limita l'uso del telefono» è di Io non rischio e DPC; i punteggi 0/5/2 sono del gioco.
 - Il tavolino di vetro come falso riparo e la porta in un tramezzo come falso vano porta sono scelte di gioco coerenti con la fonte (vetri pericolosi, muro portante).
@@ -49,3 +49,4 @@ Correzioni dopo le revisioni del geologo e del pedagogista.
 
 **Impaginazione**
 - Messaggio con 60 px di spazio per lato (40 px sui telefoni) per non finire sotto i pulsanti fissi del sito (Accessibilità, Torna su).
+- Cavi elettrici a terra: tolti dal percorso (revisione automatica della PR #2291). Su una strada a una sola corsia l'unico modo di passarli sarebbe scavalcarli, mentre le indicazioni ufficiali chiedono di allontanarsi dalle linee elettriche.

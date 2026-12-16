@@ -343,7 +343,8 @@
         if (xx > M.area.x0 - 3 * TS && xx < M.area.x1 + 3 * TS) buono = false;
         if (!buono) continue;
         usatiD.push(dd);
-        var cavo = rng.chance(0.4);
+        /* niente cavi elettrici a terra: su una strada a una sola corsia l'unico modo di passare sarebbe scavalcarli, e i fili a terra non si avvicinano (revisione del 16/12/2026) */
+        var cavo = false;
         M.ostacoli.push({ tipo: cavo ? 'cavo' : 'macerie', x0: xx, x1: xx + (cavo ? 1 : 2) * TS, y0: G - (cavo ? 12 : 26), y1: G, dentro: false });
       }
     });
@@ -856,11 +857,7 @@
     }
     /* cavi a terra */
     M.ostacoli.forEach(function (o) {
-      if (o.tipo === 'cavo') {
-        var dentro = p.x + PW / 2 > o.x0 && p.x - PW / 2 < o.x1 && p.y > o.y0 + 2;
-        if (dentro) colpisci(D.MSG.cavo, 'Fuori ci si allontana da edifici, alberi, lampioni e linee elettriche: i fili a terra non si toccano.');
-        if (!o.avvisato && Math.abs(p.x - (o.x0 + o.x1) / 2) < 120 && !dentroEdificio(p.x)) { o.avvisato = true; dire(D.MSG.cavo, 'info'); }
-      } else if (!o.avvisato && Math.abs(p.x - (o.x0 + o.x1) / 2) < 100 && !dentroEdificio(p.x)) { o.avvisato = true; dire(D.MSG.macerie, 'info'); }
+      if (!o.avvisato && Math.abs(p.x - (o.x0 + o.x1) / 2) < 100 && !dentroEdificio(p.x)) { o.avvisato = true; dire(D.MSG.macerie, 'info'); }
     });
     /* area di attesa */
     if (fuori && p.x > M.area.x0 + 20 && p.x < M.area.x1 - 20 && p.onGround && !G.areaPresa) arrivoArea();

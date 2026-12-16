@@ -150,7 +150,7 @@
   /* ---- Messaggi ---- */
   D.TESTI = {
     ruoloSpegnimento: 'Lo spegnimento è dei Vigili del Fuoco e delle squadre antincendio boschivo formate, coordinate dalla sala operativa regionale. Tu non spegni: avvisti, segnali, informi i cittadini, aiuti chi deve allontanarsi e prepari il territorio.',
-    numero: 'Nel Lazio le emergenze si chiamano al 112 (numero unico di emergenza): la centrale gira la richiesta a chi è competente. In alternativa, per un incendio, i Vigili del Fuoco rispondono al 115.',
+    numero: 'Nel Lazio le emergenze si chiamano al 112 (numero unico di emergenza): la centrale gira la richiesta a chi è competente.',
     campagna: 'La campagna antincendio boschivo 2026 della Regione Lazio va dal 15 giugno al 15 ottobre (Regione Lazio, 28/07/2026). Periodi di rischio e divieti li fissano Regione e Comune: controlla le ordinanze in vigore.',
     evacuazione: 'L\'evacuazione di norma la dispone il sindaco, autorità locale di protezione civile, sulla base del piano comunale; i volontari informano, accompagnano e aiutano.',
     semplificato: 'Gioco semplificato: non sostituisce la formazione dei volontari né le indicazioni delle autorità. Se vedi fumo o fiamme nella realtà, chiama subito il 112 e allontanati.'
