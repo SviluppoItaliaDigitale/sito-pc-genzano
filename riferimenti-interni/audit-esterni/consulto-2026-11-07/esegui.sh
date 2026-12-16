@@ -8,6 +8,11 @@
 # Dura fino a mezz'ora (i revisori lavorano insieme): in una sessione di Claude va lanciato in background.
 set -euo pipefail
 
+# Chiuso il 16/12/2026 senza essere eseguito: l'audit del 07/11/2026 è superato dall'audit strategico
+# del 07/12/2026 (esito in COORDINAMENTO.md, «Archiviati»). Il comando esce qui e non fa più nulla.
+echo "Audit del 07/11/2026 chiuso il 16/12/2026: questo comando non fa più nulla (COORDINAMENTO.md, «Archiviati»)."
+exit 0
+
 CARTELLA="riferimenti-interni/audit-esterni/consulto-2026-11-07"
 RAMO="claude/audit-consulto-revisori-20261107"
 declare -A SERVIZIO=([b]=gemini [e]=zai [h]=openrouter [i]=cloudflare [j]=cohere)

@@ -1,5 +1,8 @@
 # Audit del sito del 07/11/2026 — revisori del consulto
 
+> **Chiuso il 16/12/2026 senza essere eseguito.** L'audit del 07/11/2026 è superato dall'audit strategico del 07/12/2026
+> e `esegui.sh` non fa più nulla. Esito in `COORDINAMENTO.md`, «Archiviati».
+
 Materiale per i revisori dell'audit completo del 07/11/2026 che non possono aprire il sito da soli: lavorano su un fascicolo
 del sito pubblicato e rispondono con una sola richiesta ciascuno. Le loro chiavi gratuite stanno solo sul PC di
 Alessandro, quindi il giro parte da lì. Gli altri revisori dello stesso audit sono elencati in bacheca (`COORDINAMENTO.md`,
