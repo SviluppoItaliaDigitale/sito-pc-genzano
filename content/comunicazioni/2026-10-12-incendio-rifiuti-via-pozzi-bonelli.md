@@ -67,7 +67,7 @@ Secondo le cronache locali, nel pomeriggio successivo all'intervento sono proseg
 
 ## Cosa puoi fare tu
 
-- **Chiama il 112** appena vedi fumo o fiamme. È l'unico numero: la centrale smista l'intervento a Vigili del Fuoco e squadre antincendio.
+- **Chiama il 112** appena vedi fumo o fiamme. È l'unico numero: la centrale inoltra la segnalazione al servizio di soccorso competente.
 - **Dai riferimenti precisi**: la strada, un edificio o un punto riconoscibile, la direzione del fumo.
 - **Non lasciare accumuli di sfalci e sterpaglie** vicino a case, recinzioni e canneti: diventano combustibile.
 - **Non bruciare sterpaglie e residui vegetali** senza rispettare le regole del tuo Comune e i divieti del periodo: basta poco perché il fuoco sfugga di mano.

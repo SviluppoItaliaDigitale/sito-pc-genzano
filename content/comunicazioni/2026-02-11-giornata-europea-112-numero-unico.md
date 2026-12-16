@@ -31,10 +31,9 @@ Il **112** è il **Numero Unico Europeo di Emergenza** (NUE), istituito con una 
 
 Quando chiami il 112, arrivi alla **Centrale Unica di Risposta**, che valuta la chiamata e smista l'intervento all'ente competente:
 
-- **Vigili del Fuoco** per incendi, crolli, fughe di gas.
+- **Vigili del Fuoco** per incendi, anche nei boschi, crolli, fughe di gas.
 - **Emergenza sanitaria** per malori, incidenti con feriti.
 - **Forze dell'Ordine** (Carabinieri, Polizia) per sicurezza pubblica.
-- **Squadre AIB** (Antincendio Boschivo) per incendi nei boschi.
 
 ## Cosa è cambiato nel Lazio dal 2015
 

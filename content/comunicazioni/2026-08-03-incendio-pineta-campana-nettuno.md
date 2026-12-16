@@ -51,7 +51,7 @@ Su un incendio boschivo il lavoro non finisce quando le fiamme visibili si speng
 
 L'estate è il periodo di massima pericolosità per gli incendi di vegetazione. Se vedi un incendio o del fumo sospetto:
 
-- **Chiama subito il 112.** Nel Lazio è l'unico numero da comporre per qualsiasi emergenza: la centrale smista l'intervento ai Vigili del Fuoco e alle squadre antincendio.
+- **Chiama subito il 112.** Nel Lazio è l'unico numero da comporre per qualsiasi emergenza: la centrale inoltra la segnalazione al servizio di soccorso competente.
 - **Fornisci indicazioni precise:** località, punti di riferimento, direzione del fumo e del vento.
 - **Allontanati dalle fiamme e dal fumo**, mettiti in un luogo sicuro e non ostacolare l'arrivo dei mezzi di soccorso.
 - **Non tentare di spegnere da solo** un fronte di fuoco esteso: è pericoloso e può metterti in trappola.

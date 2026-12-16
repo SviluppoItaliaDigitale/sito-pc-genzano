@@ -68,7 +68,7 @@ Con queste quattro uscite salgono a **134 gli interventi registrati dal 4 aprile
 
 ## Cosa puoi fare tu
 
-- **Chiama il 112** appena vedi fumo o fiamme. È l'unico numero: la centrale smista a Vigili del Fuoco e squadre antincendio.
+- **Chiama il 112** appena vedi fumo o fiamme. È l'unico numero: la centrale inoltra la segnalazione al servizio di soccorso competente.
 - **Dai riferimenti utili**: strada, chilometro, un edificio riconoscibile, la direzione del fumo.
 - **Non accendere fuochi** per sterpaglie o residui di potatura: in campagna antincendio è vietato.
 - **Tieni le cataste di legna lontane** da erba secca, siepi e pareti della casa, e mai sotto tettoie chiuse.

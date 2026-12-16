@@ -56,7 +56,7 @@ L'intervista si chiude con la frase che dà il senso a tutto il video. La pronun
 
 ## Se vedi un incendio, chiama il 112
 
-Il Gruppo non può essere attivato direttamente dai cittadini. Se vedi fiamme o fumo sospetto, chiama subito il **112**, il Numero Unico di Emergenza: la centrale allerta i Vigili del Fuoco e le squadre antincendio competenti. Trovi i comportamenti di autoprotezione nella pagina [Rischio incendio](/rischi-prevenzione/rischio-incendio/).
+Il Gruppo non può essere attivato direttamente dai cittadini. Se vedi fiamme o fumo sospetto, chiama subito il **112**, il Numero Unico di Emergenza: la centrale inoltra la segnalazione al servizio di soccorso competente. Trovi i comportamenti di autoprotezione nella pagina [Rischio incendio](/rischi-prevenzione/rischio-incendio/).
 
 ## Vuoi fare la tua parte?
 

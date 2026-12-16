@@ -74,7 +74,7 @@ Il nostro territorio unisce boschi, coltivi e case: è il tipico contesto di **i
 - **Non gettare mozziconi** di sigaretta da auto o sentieri: bastano pochi secondi per innescare un incendio.
 - **Non parcheggiare l'auto** su erba secca: la marmitta calda può accendere la vegetazione.
 - Mantieni pulito il terreno intorno a casa: sfalcia l'erba secca e allontana materiali infiammabili.
-- **Se vedi fumo o fiamme, chiama subito il 112**: la Centrale Unica attiva vigili del fuoco e squadre AIB.
+- **Se vedi fumo o fiamme, chiama subito il 112**: la Centrale Unica inoltra la segnalazione al servizio di soccorso competente.
 
 **Per approfondire**
 

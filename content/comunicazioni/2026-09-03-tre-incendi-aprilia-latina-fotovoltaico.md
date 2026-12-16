@@ -73,7 +73,7 @@ Genzano ricade nella [Zona di allerta 9 — Castelli Romani](/rischi-prevenzione
 
 ## Cosa puoi fare tu
 
-- **Chiama il 112** appena vedi fumo o fiamme. È l'unico numero: la centrale smista a Vigili del Fuoco e squadre antincendio.
+- **Chiama il 112** appena vedi fumo o fiamme. È l'unico numero: la centrale inoltra la segnalazione al servizio di soccorso competente.
 - **Dai riferimenti utili**: strada, chilometro, un edificio riconoscibile, la direzione del fumo e del vento.
 - **Se il fuoco si avvicina a casa tua** e puoi allontanarti in sicurezza, fallo subito in direzione opposta al fumo. Se non puoi, entra, chiudi porte, finestre, persiane e prese d'aria e chiama il 112.
 - **Tieni sgombra la fascia intorno all'abitazione**: erba secca, cataste di legna e sterpi addossati ai muri sono la via con cui il fuoco arriva agli edifici.

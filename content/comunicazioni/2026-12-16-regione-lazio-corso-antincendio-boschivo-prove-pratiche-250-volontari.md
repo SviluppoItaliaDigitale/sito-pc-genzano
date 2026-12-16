@@ -59,7 +59,7 @@ La Regione collega il corso all'alta vulnerabilità del Lazio agli incendi bosch
 
 ## Che cosa cambia per i cittadini
 
-Niente cambia nei comportamenti da tenere. Se vedi fumo o fiamme in un bosco o in un'area verde, chiama il **112**: il numero unico smista la richiesta ai Vigili del Fuoco e alle squadre AIB. Il Gruppo Comunale non può essere attivato direttamente dai cittadini.
+Niente cambia nei comportamenti da tenere. Se vedi fumo o fiamme in un bosco o in un'area verde, chiama il **112**. La centrale inoltra la segnalazione al servizio di soccorso competente. Il Gruppo Comunale non può essere attivato direttamente dai cittadini.
 
 ## Per approfondire
 

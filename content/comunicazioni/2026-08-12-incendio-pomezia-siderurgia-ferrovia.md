@@ -82,7 +82,7 @@ Sommando le due uscite, la giornata dei volontari si è chiusa con **quasi sei o
 
 ## Cosa può fare chi vede un incendio
 
-- **Chiama il 112.** Nel Lazio è l'unico numero da comporre: la centrale unica smista la chiamata ai Vigili del Fuoco e alle squadre antincendio.
+- **Chiama il 112.** Nel Lazio è l'unico numero da comporre: la centrale unica inoltra la segnalazione al servizio di soccorso competente.
 - **Dai riferimenti utili**: strada, chilometro, cancello, capannone, direzione del fumo. Il tempo che il caposquadra risparmia a cercare l'accesso è tempo guadagnato sul fronte.
 - **Non tentare di spegnere da solo** e non fermarti a filmare a bordo strada: intralci i mezzi in arrivo.
 - **Non abbandonare mai mozziconi** e non accendere fuochi all'aperto. Nel periodo di massima pericolosità dichiarato dalla Regione Lazio l'abbruciamento dei residui vegetali è vietato.

@@ -1451,3 +1451,23 @@ dati:
         perche: "Al 1° gennaio 2026 Genzano ha 22.329 residenti (ISTAT, tabella della Regione Lazio; verificato il 14/12/2026). 22.865 era il dato al 1° gennaio 2023, «circa 24.000» non corrisponde a nessun anno recente. Il dato del censimento 2011 (23.534) resta nella pagina del rischio sismico, dove è dichiarato come base di SicuroPiù."
         contesto: 'Genzano|popolazione|residenti|abitanti'
         finestra: 300
+
+  # Aggiunta il 16/12/2026: in 33 file il 112 «smistava» o «mandava» la chiamata
+  # direttamente alle squadre antincendio boschivo. La centrale unica la inoltra
+  # alle centrali di secondo livello; le squadre AIB le attiva la Sala Operativa.
+  - id: nue112-inoltro
+    dato: "A chi passa la chiamata la centrale del 112"
+    valore: "la Centrale Unica di Risposta inoltra la chiamata, secondo il tipo di emergenza, alle centrali di secondo livello di Polizia di Stato, Carabinieri, Vigili del Fuoco, Guardia Costiera o soccorso sanitario; non la passa direttamente alle squadre sul campo"
+    fonti:
+      - nome: "Ministero dell'Interno, «Online il nuovo portale del Numero unico emergenza 112»"
+        url: "https://www.interno.gov.it/it/notizie/online-nuovo-portale-numero-unico-emergenza-112"
+    # La pagina del podcast è la trascrizione dell'audio e deve coincidere con esso.
+    escludi:
+      - "content/podcast/2026-11-20-numero-112.md"
+      # Testo del post Instagram già uscito a ottobre: l'API non permette di modificarlo.
+      - "social-bozze/2026/10/2026-10-08-segnalare-emergenze-112-come-fare/*"
+    vietati:
+      - regex: '(?i)\b(?:smist\w*|mand\w*|invi\w*|attiv\w*|allert\w*|inoltr\w*|accorp\w*|chiam\w*)\b[^.\n]{0,140}squadre\s+(?:\*\*)?(?:AIB|antincendio)'
+        perche: "La centrale del 112 inoltra la chiamata alle centrali di secondo livello (Polizia di Stato, Carabinieri, Vigili del Fuoco, Guardia Costiera, soccorso sanitario: Ministero dell'Interno, verificato il 16/12/2026), non alle squadre AIB. Formula di riferimento: «La centrale inoltra la segnalazione al servizio di soccorso competente»."
+        contesto: '112|NUE|[Cc]entrale'
+        stessa_frase: true

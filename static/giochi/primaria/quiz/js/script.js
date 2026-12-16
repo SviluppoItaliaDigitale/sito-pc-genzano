@@ -364,7 +364,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 { text: '113', correct: false },
                 { text: '117', correct: false }
             ],
-            explanation: 'Nel Lazio il 112 è il numero unico di emergenza, anche per gli incendi boschivi. La centrale manda subito i soccorsi giusti: Vigili del Fuoco e squadre antincendio boschivo.'
+            explanation: 'Nel Lazio il 112 è il numero unico di emergenza, anche per gli incendi boschivi. La centrale passa subito la chiamata ai soccorsi giusti.'
         },
         {
             category: 'numeri',

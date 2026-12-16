@@ -106,7 +106,7 @@ Le **2 pagine di supporto** (`kit-emergenza.md`, `persone-necessita-specifiche.m
 Genzano di Roma è nel territorio dei Castelli Romani, con versanti collinari soggetti a fenomeni di erosione e frane localizzate. In caso di allerta idrogeologica, indicare sempre l'area interessata e i comportamenti di autoprotezione raccomandati dal Piano di Protezione Civile comunale.
 
 ### Rischio incendi boschivi (AIB)
-Il periodo di massima pericolosità è l'estate: nel 2026 la campagna antincendio regionale va dal 15 giugno al 15 ottobre e l'ordinanza di Genzano vieta i fuochi dal 17 giugno al 15 ottobre (registro `aib-2026-grave-pericolosita` in `data/dati_canonici.yaml`). Nel Lazio il numero da chiamare è **il 112** (NUE): la Centrale Unica smista l'intervento a vigili del fuoco e squadre AIB. Non chiamare direttamente il gruppo di volontari per segnalare incendi attivi.
+Il periodo di massima pericolosità è l'estate: nel 2026 la campagna antincendio regionale va dal 15 giugno al 15 ottobre e l'ordinanza di Genzano vieta i fuochi dal 17 giugno al 15 ottobre (registro `aib-2026-grave-pericolosita` in `data/dati_canonici.yaml`). Nel Lazio il numero da chiamare è **il 112** (NUE): la Centrale Unica inoltra la segnalazione al servizio di soccorso competente (per un incendio, la centrale dei vigili del fuoco); le squadre AIB non le attiva il 112 (registro `nue112-inoltro` in `data/dati_canonici.yaml`). Non chiamare direttamente il gruppo di volontari per segnalare incendi attivi.
 
 **Zona AIB di Genzano di Roma = 9** (Castelli Romani), come da PDF ufficiale "Tabelle Comuni_Zone Allerta AIB" 2019 della Regione Lazio (`/zone_allerta_aib_comuni/`). La pagina «Bollettini di Pericolosità incendi boschivi» del Centro Funzionale Regionale (`www.regione.lazio.it/protezione-civile/centro-funzionale-regionale/bollettini-rischi-incendi`, dall'autunno 2026; prima su `protezionecivile.regione.lazio.it`) pubblica il "Bollettino di Pericolosità da Incendi Boschivi" quotidianamente durante la campagna AIB (modello previsionale RISICOLazio in collaborazione con Fondazione CIMA). Lo script `scripts/check-rischi-incendi.py` (gira ogni 5 min via `check-allerta.yml`, vedi rule `10-automazioni-github-actions.md`) parsa il PDF, estrae la Zona 9 e popola il blocco `rischio_incendi` in `data/allerta.json`. Mapping: BASSO→verde (nascosto in homepage perché baseline estiva), MEDIO→gialla, MODERATO→arancione, ELEVATO→rossa. Fuori stagione (di norma novembre-maggio) il blocco viene rimosso (cessazione automatica).
 
@@ -118,7 +118,7 @@ Per allerte meteo usa solo i dati ufficiali di ARPAM Lazio o del Centro Funziona
 
 ## Numeri di emergenza da citare sempre correttamente
 
-Nel Lazio, dal 2015, **l'unico numero di emergenza per il cittadino è il 112** (NUE — Numero Unico Europeo). Tutte le chiamate arrivano alla Centrale Unica del NUE, che smista l'intervento all'ente competente (vigili del fuoco, emergenza sanitaria, forze dell'ordine, squadre AIB). Le vecchie linee 115, 118 e 1515 non sono più il riferimento da comunicare al cittadino.
+Nel Lazio, dal 2015, **l'unico numero di emergenza per il cittadino è il 112** (NUE — Numero Unico Europeo). Tutte le chiamate arrivano alla Centrale Unica del NUE, che inoltra la chiamata alla centrale di secondo livello competente (vigili del fuoco, emergenza sanitaria, forze dell'ordine, Guardia Costiera). Le vecchie linee 115, 118 e 1515 non sono più il riferimento da comunicare al cittadino.
 
 | Numero | Servizio |
 |---|---|
