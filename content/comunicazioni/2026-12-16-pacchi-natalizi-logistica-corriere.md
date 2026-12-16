@@ -111,8 +111,8 @@ Molti corrieri chiedono:
 - **clacson** moderato (stress di tutti).
 
 ### Parcheggi in doppia fila
-- **segnalare** al 112 solo se intralcia il traffico;
-- **Polizia Locale** interviene;
+Per una sosta in doppia fila senza pericolo immediato, contatta la Polizia Locale tramite i [recapiti del Comune](https://www.comune.genzanodiroma.roma.it/luogo/sede-polizia-locale-0). Chiama il 112 solo in caso di emergenza o pericolo immediato.
+
 - **non** fare giustizia personale;
 - **ricordare** che il corriere ha vincoli pressanti (ma non una giustificazione).
 
@@ -228,5 +228,7 @@ Fonti istituzionali:
 - [Polizia Postale](https://www.commissariatodips.it/).
 - [Antitrust — AGCM](https://www.agcm.it/).
 - [Polizia di Stato](https://www.poliziadistato.it/).
+- [Comune di Genzano di Roma — sede e recapiti della Polizia Locale](https://www.comune.genzanodiroma.roma.it/luogo/sede-polizia-locale-0).
+- [Regione Lazio — il numero unico di emergenza 112](https://comunicazione.regione.lazio.it/112/).
 
 In emergenza: **112**.
