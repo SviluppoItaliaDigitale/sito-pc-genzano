@@ -1,6 +1,6 @@
 ---
 title: "Gioco: Brigata anti-incendio"
-description: "Scheda del gioco Brigata anti-incendio (11-19 anni e oltre): strategia a turni sui boschi dei Castelli Romani, tra prevenzione, segnalazione al 112, informazione ai cittadini e supporto all'evacuazione. Ogni stagione è diversa."
+description: "Scheda del gioco Brigata anti-incendio (11-19 anni e oltre): strategia a turni su boschi ispirati ai Castelli Romani, tra prevenzione, segnalazione al 112, informazione ai cittadini e supporto all'evacuazione. Ogni stagione è diversa."
 image: ""
 image_alt: ""
 date: 2026-12-16

@@ -186,7 +186,7 @@ Durante un'allerta smisti squadre e mezzi del Gruppo comunale e passi agli enti 
 
 ### [Brigata anti-incendio](/catalogo-giochi/brigata-anti-incendio/)
 
-Strategia a turni sui boschi dei Castelli Romani: prevenzione, avvistamento, segnalazione al 112 e aiuto alle persone. **[Apri la scheda →](/catalogo-giochi/brigata-anti-incendio/)** · [Gioca subito →](/giochi/ragazzi/brigata-anti-incendio/)
+Strategia a turni su boschi ispirati ai Castelli Romani: prevenzione, avvistamento, segnalazione al 112 e aiuto alle persone. **[Apri la scheda →](/catalogo-giochi/brigata-anti-incendio/)** · [Gioca subito →](/giochi/ragazzi/brigata-anti-incendio/)
 
 ### [Fuga dal terremoto](/catalogo-giochi/fuga-dal-terremoto/)
 
