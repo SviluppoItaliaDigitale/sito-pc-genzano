@@ -154,6 +154,62 @@ function passiDi(I, sim) {
       scelta('La persona usa la carrozzina e deve andare a una visita. Che cosa si libera?', [sc('Il passaggio dalla porta al punto in cui si ferma l\u2019auto, largo quanto la carrozzina, poi si sparge un po\u2019 di sale', true), sc('Solo il gradino davanti alla porta', false, 'spalatura')]);
       scelta('Come si spala?', [sc('A turno, spingendo la neve invece di sollevarla, con pause; chi ha problemi di cuore non spala', true), sc('Una persona sola, senza pause', false, 'fatica')]);
       break;
+    case 'frana':
+      scelta('Detriti e fango sulla carreggiata, il versante sopra è bagnato e perde ancora qualche sasso. Dove si ferma la squadra?', [sc('Fuori dalla frana e lontano dal piede del versante, in piano, con la via di fuga libera; si avvisa la sala radio', true), sc('Vicino ai detriti, per vedere quanto è grande la frana', false, 'avvicinarsi_frana'), sc('Sotto il versante, da dove si vede meglio', false, 'sotto_versante')]);
+      scelta('Un automobilista vuole passare sopra i detriti.', [sc('Gli si dice di non passare e si chiede alla sala radio di far intervenire la polizia locale per chiudere la strada', true), sc('Un volontario ferma le auto con le braccia e le fa passare una alla volta', false, 'traffico')]);
+      scelta('Una famiglia che abita vicino al versante vuole rientrare a prendere le sue cose.', [sc('Si riferisce alla sala radio: se rientrare lo decide il Comune; intanto si resta con loro in un posto sicuro, lontano dal versante', true), sc('Li si accompagna dentro un momento', false, 'rientro_casa')]);
+      break;
+    case 'caditoie':
+      scelta('In fondo alla discesa l\u2019acqua copre mezza carreggiata e le griglie sono piene di foglie e grandine. Dove si ferma il mezzo?', [sc('Sul lato alto della strada, fuori dall\u2019acqua, con le luci accese', true), sc('In fondo alla discesa, per guardare da vicino', false, 'fermarsi_in_basso'), sc('Si attraversa piano con il mezzo per arrivare dall\u2019altra parte', false, 'attraversare_acqua')]);
+      scelta('Due griglie sono intasate e un tombino è senza coperchio, sotto l\u2019acqua.', [sc('I chiusini non si toccano: si dice alla sala radio dove sono, perché avvisi il Comune, e si resta fuori dall\u2019acqua', true), sc('Si solleva un chiusino per far scendere l\u2019acqua', false, 'sollevare_chiusino'), sc('Si entra in acqua per liberare la griglia', false, 'acqua_corrente')]);
+      scelta('Mentre si stendono i teli si sente un tuono.', [sc('Si interrompe e si va al riparo nel mezzo con portiere e finestrini chiusi, o in un edificio; si riprende 30 minuti dopo l\u2019ultimo tuono', true), sc('Si continua: il temporale è ancora lontano', false, 'tuono_lontano'), sc('Ci si ripara sotto l\u2019albero del marciapiede', false, 'albero_isolato')]);
+      break;
+    case 'caldo':
+      scelta('La signora apre la porta, ma parla a fatica, è confusa e barcolla.', [sc('Si chiama subito il 112, si dice che cosa si vede e si resta con lei in un posto fresco, seguendo le indicazioni della centrale', true), sc('Le si dà una pastiglia per la febbre', false, 'farmaco_di_iniziativa'), sc('Si aspetta mezz\u2019ora per vedere se passa', false, 'attesa_confusione')]);
+      scelta('Un\u2019altra persona sola dice: «Il dottore mi ha detto di bere poco, per il cuore».', [sc('Si lascia l\u2019acqua a disposizione, senza insistere sulle quantità, e si consiglia di sentire il medico curante', true), sc('Le si dice di bere almeno due litri al giorno', false, 'acqua_forzata')]);
+      scelta('In casa ci sono 36 gradi e il ventilatore è acceso.', [sc('Non puntarlo addosso, ombreggiare le finestre al sole e stare nella stanza più fresca; le si propone il luogo fresco indicato dal Comune', true), sc('Si gira il ventilatore verso di lei', false, 'ventilatore_sul_corpo')]);
+      scelta('Un volontario dice: «Non ho sete, bevo dopo il giro».', [sc('Si beve acqua a intervalli anche senza sete, con una pausa all\u2019ombra fra una visita e l\u2019altra', true), sc('Un caffè freddo e una bibita gassata ghiacciata, e si riparte', false, 'bibita_sbagliata')]);
+      break;
+    case 'smarrita':
+      scelta('Al punto di ritrovo, vicino al bosco, ci sono già altre squadre.', [sc('Si comunica l\u2019arrivo alla sala radio e si aspetta dal coordinatore il settore da cercare', true), sc('Si entra subito dal sentiero più vicino', false, 'settore_non_assegnato')]);
+      scelta('Nel bosco comincia a fare buio. Come si resta in contatto?', [sc('In coppia, con radio accesa e controlli ai tempi stabiliti, dicendo il punto raggiunto; se il contatto si perde ci si ferma e si torna all\u2019ultimo punto noto', true), sc('Ci si separa per coprire più terreno', false, 'squadra_divisa'), sc('Si spegne la radio per non disturbare', false, 'squadra_divisa')]);
+      scelta('Un volontario vede un uomo anziano che corrisponde alla descrizione.', [sc('Ci si avvicina con calma, ci si presenta, non lo si lascia solo e si dice alla sala «persona rintracciata», il punto e se sembra stare bene o ha bisogno di aiuto sanitario, senza il nome', true), sc('Gli si corre incontro chiamandolo per nome da lontano', false, 'avvicinamento_brusco'), sc('Si dice alla radio il nome della persona', false, 'nome_in_radio')]);
+      break;
+    case 'evento':
+      scelta('Prima di aprire il punto informazioni, che cosa si chiede a chi coordina la festa?', [sc('Chi coordina l\u2019evento, quali compiti spettano alla squadra e chi sono i referenti di polizia locale e soccorso sanitario', true), sc('Niente: si apre subito e si decide strada facendo', false, 'senza_briefing'), sc('Si offre di aiutare a controllare gli ingressi', false, 'controllo_accessi')]);
+      scelta('Un\u2019auto si ferma davanti al punto e il conducente chiede dove parcheggiare. Il vigile non si vede.', [sc('Si indica il percorso già deciso dal Comune e per il resto si chiama la polizia locale via radio', true), sc('Un volontario prende la paletta e fa passare le auto', false, 'traffico')]);
+      scelta('Una bambina di sei anni piange: ha perso i genitori fra la gente.', [sc('Resta al punto informazioni con due volontari, in vista; si avvisa la sala radio e si annuncia un messaggio generico per i genitori', true), sc('Si annuncia il suo nome al microfono', false, 'nome_al_microfono'), sc('Una volontaria la porta da sola a cercarli fra la folla', false, 'bambino_da_solo')]);
+      scelta('Un uomo anziano si siede a terra e dice che non si sente bene.', [sc('Si chiama il 112, si resta accanto a lui e si seguono le indicazioni della centrale', true), sc('Lo si lascia riposare e si torna al banco', false, 'lasciato_solo')]);
+      break;
+    case 'evacuazione':
+      scelta('A una porta chiedono: «Chi ha deciso che dobbiamo uscire?»', [sc('Il sindaco, con un\u2019ordinanza: la squadra informa, accompagna e assiste', true), sc('La squadra, che sul posto decide chi deve uscire', false, 'decide_volontario')]);
+      scelta('Un signore dice: «Io non esco, ci sono sempre stato».', [sc('Lo si ascolta, gli si ripete con calma l\u2019avviso e si offre aiuto; si annota l\u2019indirizzo e lo si segnala alla sala radio', true), sc('Si insiste finché cede', false, 'costringere'), sc('Si entra in casa a prenderlo', false, 'ingresso_forzato')]);
+      scelta('Al primo piano abita una persona che usa la carrozzina.', [sc('Le si chiede che cosa le serve e si chiama la sala radio per il mezzo e il personale adatti; intanto si resta con lei', true), sc('La si porta giù a braccia', false, 'trasporto_improprio')]);
+      scelta('Una famiglia chiede che cosa fare del cane e del gatto.', [sc('Gli animali vengono con le persone: lo si dice e lo si segnala alla sala', true), sc('Si dice di lasciarli in casa', false, 'animali_lasciati')]);
+      break;
+    case 'adr':
+      scelta('Un camion con i pannelli arancioni è fermo, c\u2019è una pozza sull\u2019asfalto e un odore forte. Dove si ferma la squadra?', [sc('A distanza, sopravento e più in alto se si può, con il motore spento; si avvisa la sala radio', true), sc('Vicino al camion, per leggere meglio i numeri', false, 'avvicinarsi_adr'), sc('Sottovento, nello slargo vicino al fosso', false, 'sottovento_basso')]);
+      scelta('Che cosa si dice alla sala sui pannelli?', [sc('I numeri letti da lontano con il binocolo, oppure che non si leggono', true), sc('Quale sostanza sembra, per fare prima', false, 'indovinare_sostanza')]);
+      scelta('L\u2019autista è sceso e tossisce; un passante vuole andare ad aiutarlo.', [sc('Si tengono tutti lontani e si chiede alla sala di mandare subito i soccorsi: nessuno entra nell\u2019area', true), sc('Si va a prendere l\u2019autista', false, 'soccorso_in_zona')]);
+      scelta('Dalle case vicine chiedono che cosa fare.', [sc('Si chiede alla sala l\u2019indicazione delle autorità: di solito restare al chiuso, porte e finestre chiuse, condizionatori spenti', true), sc('Si passa casa per casa a dire di scappare', false, 'evacuare_da_soli')]);
+      break;
+    case 'acqua':
+      scelta('L\u2019acqua confezionata finisce e la gente ne chiede ancora. L\u2019autobotte antincendio è piena.', [sc('Si chiede alla sala radio altra acqua confezionata o una cisterna del gestore, con il via dell\u2019ASL', true), sc('Si riempiono le taniche dall\u2019autobotte antincendio', false, 'acqua_antincendio_da_bere')]);
+      scelta('Una signora chiede se può bere l\u2019acqua del rubinetto dopo averla bollita.', [sc('Le si dice di seguire l\u2019ordinanza e le indicazioni di Comune e ASL; intanto c\u2019è l\u2019acqua distribuita', true), sc('Sì, bollita va bene', false, 'consigli_acqua')]);
+      scelta('Prima di consegnare le confezioni, che cosa fa chi distribuisce?', [sc('Si lava le mani con sapone e acqua confezionata e tocca solo le confezioni chiuse', true), sc('Si sciacqua le mani al rubinetto della piazza', false, 'mani_acqua_rubinetto')]);
+      scelta('Arrivano i bancali di bottiglie da scaricare.', [sc('Con il carrello e in due, a turno', true), sc('Uno scarica da solo il più possibile', false, 'movimentazione')]);
+      break;
+    case 'scossa':
+      scelta('Nella via ci sono crepe sulle facciate e calcinacci a terra. Dove si ferma il mezzo?', [sc('Lontano dalle facciate danneggiate, all\u2019imbocco della via, lasciando libero il passaggio ai soccorsi', true), sc('Sotto il palazzo con le crepe più grandi, così si è vicini', false, 'sosta_sotto_facciata')]);
+      scelta('Un signore dice che un vicino anziano è rimasto al terzo piano.', [sc('Si resta fuori, si dicono alla sala radio indirizzo e piano e si resta in contatto: entrano Vigili del Fuoco e soccorsi', true), sc('Si sale a vedere, in pochi minuti', false, 'entrare_edificio')]);
+      scelta('Le persone in strada vogliono rientrare a prendere medicine e documenti.', [sc('Non si rientra: le si accompagna verso l\u2019area di attesa e si segnala alla sala che servono medicine', true), sc('Si dice che l\u2019edificio va bene perché la crepa è piccola', false, 'giudizio_agibilita'), sc('Li si lascia entrare, ma in fretta', false, 'rientro_casa')]);
+      break;
+    case 'attesa':
+      scelta('All\u2019area di attesa arriva gente dalle case vicine. Dove si mette la squadra?', [sc('All\u2019ingresso dell\u2019area, aperta e lontana da edifici, alberi, lampioni e linee elettriche, per accogliere chi arriva', true), sc('Contro il muro di un edificio, all\u2019ombra', false, 'sosta_sotto_facciata')]);
+      scelta('Una signora trema e piange.', [sc('Ci si siede accanto e si resta, senza forzarla a parlare', true), sc('Le si dice: «Stia calma, non è niente»', false, 'falsa_rassicurazione'), sc('Le si chiede di raccontare tutto', false, 'racconto_forzato')]);
+      scelta('Gira la voce che arriverà una scossa ancora più forte.', [sc('Le notizie le danno solo le fonti ufficiali: si dice dove e quando arriveranno gli aggiornamenti', true), sc('Si risponde con una propria previsione, per tranquillizzare', false, 'previsione_personale')]);
+      scelta('Un bambino di cinque anni è senza i genitori.', [sc('Non lo si lascia solo: si resta con lui in due, in vista, e si avvisa la sala radio perché sia riunito alla famiglia', true), sc('Lo si porta da soli a cercare i genitori', false, 'bambino_da_solo')]);
+      break;
   }
   return passi;
 }

@@ -345,6 +345,334 @@
    "perche": "Spalare è uno sforzo forte, ancora di più al freddo.",
    "fonte": "Buona prassi di sicurezza, da confermare con il Gruppo comunale",
    "ricorda": "A turno e con le pause."
+  },
+  "avvicinarsi_frana": {
+   "esito": "La squadra si è avvicinata alla frana.",
+   "momento": "Minuto {tempo}, vicino a {luogo}.",
+   "diverso": "Osservare da lontano, fuori dal corpo di frana, e riferire alla sala radio.",
+   "perche": "Il terreno può continuare a muoversi e altro materiale può staccarsi.",
+   "fonte": "Regione Piemonte, «Cosa fare in caso di allerta frana» (altra Regione, indicazione di comportamento); distanza in metri non fissata da alcuna fonte",
+   "ricorda": "Mai dentro la frana."
+  },
+  "sotto_versante": {
+   "esito": "La squadra si è fermata sotto il versante che perde sassi.",
+   "momento": "Minuto {tempo}, vicino a {luogo}.",
+   "diverso": "Presidiare da un punto sicuro, lontano dal piede del versante e in vista del tratto, e segnalarlo alla sala.",
+   "perche": "Ciò che si stacca scende verso valle, e il casco non ferma una frana: prima viene la distanza.",
+   "fonte": "Regione Piemonte, «Cosa fare in caso di allerta frana» (altra Regione, indicazione di comportamento); D.Lgs. 81/2008, art. 15 (priorità alle misure collettive)",
+   "ricorda": "Il casco non ferma una frana: stai lontano."
+  },
+  "rientro_casa": {
+   "esito": "Si è fatto rientrare qualcuno in una casa non verificata.",
+   "momento": "Minuto {tempo}, vicino a {luogo}.",
+   "diverso": "Restare con le persone in un posto sicuro e riferire alla sala: il rientro lo decidono il Comune e i tecnici.",
+   "perche": "Un danno può non vedersi; dopo un evento si seguono le indicazioni delle autorità prima di rientrare.",
+   "fonte": "DPC, «Io non rischio», opuscolo multirischio, giugno 2025, p. 29; per gli edifici dopo una scossa DPC, decreto 8 luglio 2014 sul Nucleo tecnico nazionale, artt. 8-9 (agibilità con scheda AeDES, solo tecnici abilitati)",
+   "ricorda": "Si rientra quando lo dicono le autorità."
+  },
+  "fermarsi_in_basso": {
+   "esito": "Il mezzo si è fermato in fondo alla discesa, dove l’acqua sale.",
+   "momento": "Minuto {tempo}, vicino a {luogo}.",
+   "diverso": "Fermarsi a monte, sul lato alto della strada, fuori dall’acqua, e osservare da lì.",
+   "perche": "L’acqua si raccoglie nei punti bassi e può salire in pochi minuti; sottopassi e avvallamenti sono i punti più colpiti.",
+   "fonte": "DPC, indicazioni operative per l’allertamento, allegato 1 (10/02/2016); DPC, pagina «Sei preparato?» sul rischio meteo-idro",
+   "ricorda": "Con l’acqua, resta più in alto."
+  },
+  "attraversare_acqua": {
+   "esito": "Il mezzo ha attraversato la strada allagata.",
+   "momento": "Minuto {tempo}, vicino a {luogo}.",
+   "diverso": "Non attraversare mai una strada allagata: segnalarla alla sala radio.",
+   "perche": "Sotto l’acqua possono esserci tombini aperti, buche, voragini e cavi elettrici.",
+   "fonte": "DPC, pagina «Sei preparato?», sezione «Dopo l’alluvione»: «Non transitare lungo strade allagate»",
+   "ricorda": "Acqua in strada: non si passa."
+  },
+  "sollevare_chiusino": {
+   "esito": "Un volontario ha sollevato un chiusino con l’acqua che scorre.",
+   "momento": "Minuto {tempo}, vicino a {luogo}.",
+   "diverso": "Lasciare il tombino com’è, segnalarne la posizione alla sala radio, che avvisa il Comune, e restare fuori dall’acqua.",
+   "perche": "Sotto c’è un pozzo pieno d’acqua che può trascinare chi si sporge; pozzetti e fognature sono spazi confinati per personale qualificato.",
+   "fonte": "D.P.R. 177/2011 sugli spazi confinati; DPC, pagina «Sei preparato?» (i tombini aperti sono un pericolo) (regola di gioco dichiarata: il divieto per i volontari non è scritto in una norma letta)",
+   "ricorda": "Il tombino si segnala, non si apre."
+  },
+  "tuono_lontano": {
+   "esito": "Si è continuato a lavorare all’aperto con i tuoni.",
+   "momento": "Minuto {tempo}, vicino a {luogo}.",
+   "diverso": "Al primo tuono interrompere e andare al riparo in un edificio o nel mezzo con portiere e finestrini chiusi.",
+   "perche": "Se si sentono i tuoni, anche lontani, il temporale è a pochi chilometri.",
+   "fonte": "DPC, pagina «Sei preparato?», sezione fulmini",
+   "ricorda": "Se senti il tuono, sei già in pericolo."
+  },
+  "albero_isolato": {
+   "esito": "La squadra si è riparata sotto un albero isolato.",
+   "momento": "Minuto {tempo}, vicino a {luogo}.",
+   "diverso": "Ripararsi in un edificio o nel mezzo chiuso; mai sotto alberi isolati, pali o oggetti alti.",
+   "perche": "All’aperto nessun luogo è sicuro e gli oggetti alti sono i più esposti.",
+   "fonte": "DPC, pagina «Sei preparato?», sezione fulmini",
+   "ricorda": "Mai sotto l’albero isolato."
+  },
+  "farmaco_di_iniziativa": {
+   "esito": "Alla persona è stato dato un farmaco di iniziativa.",
+   "momento": "Minuto {tempo}, vicino a {luogo}.",
+   "diverso": "Chiamare il 112 e restare con la persona seguendo le indicazioni della centrale.",
+   "perche": "I volontari usano solo ciò per cui sono formati, e il colpo di calore è un’emergenza vera.",
+   "fonte": "IRC/ERC, Linee guida 2025, cap. 12 (primo soccorso), principio 3; Regione Lazio, Piano regionale per le ondate di calore, giugno 2023, p. 26",
+   "ricorda": "Niente pastiglie: chiama il 112."
+  },
+  "attesa_confusione": {
+   "esito": "Davanti a una persona confusa con il caldo si è deciso di aspettare.",
+   "momento": "Minuto {tempo}, vicino a {luogo}.",
+   "diverso": "Chiamare subito il 112 e dire che cosa si vede.",
+   "perche": "Confusione e difficoltà a parlare con il caldo sono segni di allarme: il ritardo può essere grave.",
+   "fonte": "Regione Lazio, Piano regionale per le ondate di calore, giugno 2023, tabella p. 24 e p. 26",
+   "ricorda": "Confusa col caldo: 112, non attesa."
+  },
+  "acqua_forzata": {
+   "esito": "Si è insistito perché la persona bevesse molto.",
+   "momento": "Minuto {tempo}, vicino a {luogo}.",
+   "diverso": "Lasciare l’acqua a disposizione e dire di sentire il medico curante sulle quantità.",
+   "perche": "Chi ha malattie di cuore, reni o fegato, o ritenzione di liquidi, deve chiedere al medico prima di bere di più.",
+   "fonte": "Regione Lazio, Piano regionale per le ondate di calore, giugno 2023, p. 29",
+   "ricorda": "Acqua a disposizione, le dosi le dice il medico."
+  },
+  "ventilatore_sul_corpo": {
+   "esito": "Il ventilatore è stato puntato sulla persona.",
+   "momento": "Minuto {tempo}, vicino a {luogo}.",
+   "diverso": "Ombreggiare le finestre al sole e spostarsi nella stanza più fresca o nel luogo fresco indicato dal Comune.",
+   "perche": "Il ventilatore non rinfresca l’aria: oltre i 35 °C in casa può aumentare la disidratazione.",
+   "fonte": "Regione Lazio, Piano regionale per le ondate di calore, giugno 2023, p. 27",
+   "ricorda": "Oltre 35 gradi il ventilatore non aiuta."
+  },
+  "bibita_sbagliata": {
+   "esito": "La squadra si è dissetata con caffè e bibite ghiacciate.",
+   "momento": "Minuto {tempo}, vicino a {luogo}.",
+   "diverso": "Bere acqua non gelata a intervalli, anche senza sete, con pause all’ombra.",
+   "perche": "Alcol, caffeina, bibite gassate o zuccherate e bevande molto fredde sono sconsigliati col caldo.",
+   "fonte": "Regione Lazio, Piano regionale per le ondate di calore, giugno 2023, p. 29; intervalli e pause per la squadra: regola di gioco dichiarata",
+   "ricorda": "Acqua, non caffè né bibite gelate."
+  },
+  "settore_non_assegnato": {
+   "esito": "La squadra è entrata nel bosco senza un settore assegnato.",
+   "momento": "Minuto {tempo}, vicino a {luogo}.",
+   "diverso": "Comunicare l’arrivo alla sala radio e aspettare dal coordinatore il settore da cercare.",
+   "perche": "Le ricerche le coordina chi le dirige: forma le squadre, assegna le zone e i canali radio, così nessuno si perde e nessuna zona si ripete.",
+   "fonte": "Prefettura di Grosseto, Piano provinciale per la ricerca delle persone scomparse (2023), §§ 6.4-6.5: modello di piano previsto dalla L. 203/2012; il piano della Prefettura di Roma non è stato letto",
+   "ricorda": "Prima il settore, poi il bosco."
+  },
+  "squadra_divisa": {
+   "esito": "Un volontario è rimasto solo o senza radio.",
+   "momento": "Minuto {tempo}, vicino a {luogo}.",
+   "diverso": "Restare in coppia, con la radio accesa e i controlli ai tempi stabiliti; se il contatto si perde, fermarsi e tornare all’ultimo punto noto.",
+   "perche": "La radio serve a sapere dove si trova ognuno: chi resta solo e irraggiungibile, se si fa male, nessuno lo sa.",
+   "fonte": "Regione Basilicata e FIR-CB SER, manuali di radiocomunicazione di protezione civile; coppia e controlli a intervalli: regola di gioco dichiarata",
+   "ricorda": "In due, in radio, con l’orario di rientro."
+  },
+  "avvicinamento_brusco": {
+   "esito": "Ci si è avvicinati di corsa, chiamando la persona da lontano.",
+   "momento": "Minuto {tempo}, vicino a {luogo}.",
+   "diverso": "Avvicinarsi con calma, presentarsi, parlare piano e non lasciarla sola.",
+   "perche": "Una persona spaventata o con disturbi della memoria può allarmarsi e allontanarsi.",
+   "fonte": "Commissario straordinario del Governo per le persone scomparse, opuscolo «Persone con danno cognitivo» (2024)",
+   "ricorda": "Calma, vicino, mai solo."
+  },
+  "nome_in_radio": {
+   "esito": "Il nome della persona è stato detto alla radio.",
+   "momento": "Minuto {tempo}, vicino a {luogo}.",
+   "diverso": "Dire «persona rintracciata», il punto e le condizioni in termini generali (sta bene o ha bisogno di aiuto sanitario), così la sala può mandare subito i soccorsi; il nome e i dettagli solo di persona a chi è competente.",
+   "perche": "Le comunicazioni radio si possono ascoltare e vengono registrate: i dati personali non si danno. Le condizioni, dette in modo generico, invece servono: senza di loro i soccorsi sanitari partono tardi.",
+   "fonte": "Regione Basilicata, manuale di radiocomunicazione di protezione civile; Prefettura di Grosseto, Piano provinciale per la ricerca delle persone scomparse (2023), §§ 6.4-6.5: modello di piano previsto dalla L. 203/2012; il piano della Prefettura di Roma non è stato letto",
+   "ricorda": "Alla radio la persona non ha nome."
+  },
+  "senza_briefing": {
+   "esito": "Il presidio è stato aperto senza sapere compiti e referenti.",
+   "momento": "Minuto {tempo}, vicino a {luogo}.",
+   "diverso": "Chiedere prima a chi coordina l’evento i compiti, i referenti e il canale radio.",
+   "perche": "I volontari lavorano in raccordo con chi coordina l’evento, dopo un briefing.",
+   "fonte": "DPC, Circolare 6 agosto 2018 sull’impiego del volontariato nelle manifestazioni pubbliche, parr. 2 e 2.2",
+   "ricorda": "Prima il briefing, poi il banco."
+  },
+  "controllo_accessi": {
+   "esito": "La squadra si è offerta di controllare gli ingressi.",
+   "momento": "Minuto {tempo}, vicino a {luogo}.",
+   "diverso": "Informare e assistere: il controllo degli ingressi spetta a steward e personale di sicurezza.",
+   "perche": "La circolare riserva ad altri il controllo degli accessi e l’instradamento delle persone.",
+   "fonte": "DPC, Circolare 6 agosto 2018 sull’impiego del volontariato nelle manifestazioni pubbliche, par. 2.2",
+   "ricorda": "Informare sì, filtrare gli ingressi no."
+  },
+  "nome_al_microfono": {
+   "esito": "Il nome della bambina è stato annunciato al microfono.",
+   "momento": "Minuto {tempo}, vicino a {luogo}.",
+   "diverso": "Annunciare un messaggio generico: «i genitori di una bambina sono attesi al punto informazioni».",
+   "perche": "Il nome detto a tutti può essere usato da chi non deve.",
+   "fonte": "Buona prassi negli eventi (regola di gioco dichiarata: nessuna norma letta la fissa)",
+   "ricorda": "Il nome del bambino non si grida."
+  },
+  "bambino_da_solo": {
+   "esito": "Un bambino è rimasto con un solo adulto o fuori vista.",
+   "momento": "Minuto {tempo}, vicino a {luogo}.",
+   "diverso": "Restare con il bambino in due, in vista, nel punto stabilito, e avvisare la sala radio perché sia riunito ai familiari.",
+   "perche": "Un bambino non va mai lasciato solo, e restare in due tutela lui e chi lo assiste.",
+   "fonte": "OMS, «Psychological First Aid: guide for field workers» (2011), pp. 32-34; due adulti in vista: regola di gioco dichiarata",
+   "ricorda": "Mai un bambino da solo, mai fuori vista."
+  },
+  "lasciato_solo": {
+   "esito": "La persona che stava male è stata lasciata sola.",
+   "momento": "Minuto {tempo}, vicino a {luogo}.",
+   "diverso": "Un volontario resta accanto, un altro chiama il 112 e segue le indicazioni della centrale.",
+   "perche": "Chi chiama deve dare l’indirizzo preciso e descrivere chi ha bisogno: serve qualcuno che resti.",
+   "fonte": "Regione Lazio, pagina «Emergenza 112»",
+   "ricorda": "Chiama, resta, aspetta."
+  },
+  "decide_volontario": {
+   "esito": "La squadra ha deciso da sé chi doveva uscire di casa.",
+   "momento": "Minuto {tempo}, vicino a {luogo}.",
+   "diverso": "Attenersi all’ordinanza e alle indicazioni della sala, e segnalare ogni dubbio.",
+   "perche": "L’evacuazione la dispone il sindaco, autorità di protezione civile; i volontari sono attivati e coordinati.",
+   "fonte": "D.Lgs. 1/2018, artt. 6, 12 e 32; D.Lgs. 267/2000, art. 54",
+   "ricorda": "Decide il sindaco, noi aiutiamo."
+  },
+  "costringere": {
+   "esito": "Si è fatta pressione su una persona che non voleva uscire.",
+   "momento": "Minuto {tempo}, vicino a {luogo}.",
+   "diverso": "Spiegare con calma, offrire aiuto, annotare l’indirizzo e avvisare la sala radio.",
+   "perche": "I volontari non hanno poteri coercitivi: l’attuazione spetta al sindaco e alle forze di polizia, e le persone vanno rispettate nelle loro decisioni.",
+   "fonte": "D.Lgs. 267/2000, art. 54, commi 7 e 9; OMS, «Psychological First Aid: guide for field workers» (2011), p. 8",
+   "ricorda": "Noi informiamo, non obblighiamo."
+  },
+  "ingresso_forzato": {
+   "esito": "Un volontario è entrato in casa senza il permesso di chi ci abita.",
+   "momento": "Minuto {tempo}, vicino a {luogo}.",
+   "diverso": "Fermarsi alla porta, annotare e chiamare la sala, che attiva polizia locale o forze dell’ordine.",
+   "perche": "Il domicilio è tutelato e un volontario non ha titolo per entrarvi.",
+   "fonte": "Costituzione, art. 14; D.Lgs. 267/2000, art. 54, comma 9",
+   "ricorda": "Mai oltre la porta senza permesso."
+  },
+  "trasporto_improprio": {
+   "esito": "Una persona in carrozzina è stata portata giù a braccia.",
+   "momento": "Minuto {tempo}, vicino a {luogo}.",
+   "diverso": "Chiedere alla persona che cosa le serve e chiamare la sala radio per il mezzo e il personale adatti; intanto restare con lei.",
+   "perche": "Per spostare chi ha specifiche necessità servono mezzi idonei e personale qualificato.",
+   "fonte": "DPC, Indicazioni operative per gli interventi a favore di persone con specifiche necessità, p. 14",
+   "ricorda": "Il mezzo giusto, non le braccia."
+  },
+  "animali_lasciati": {
+   "esito": "Si è detto alla famiglia di lasciare gli animali in casa.",
+   "momento": "Minuto {tempo}, vicino a {luogo}.",
+   "diverso": "Dire che gli animali vengono con le persone e segnalarlo alla sala radio.",
+   "perche": "L’assistenza agli animali che seguono la popolazione fa parte dell’assistenza alle persone.",
+   "fonte": "DPC, decreto n. 167 del 21 gennaio 2026, allegato 1, §§ 6.2 e 7",
+   "ricorda": "Persone e animali insieme."
+  },
+  "avvicinarsi_adr": {
+   "esito": "La squadra si è avvicinata al camion che perde.",
+   "momento": "Minuto {tempo}, vicino a {luogo}.",
+   "diverso": "Fermarsi a distanza, sopravento e più in alto se si può, con il motore spento, e avvisare la sala radio.",
+   "perche": "La sostanza è sconosciuta e può essere tossica o infiammabile: l’intervento spetta ai Vigili del Fuoco.",
+   "fonte": "Emergency Response Guidebook 2024 (PHMSA), Guida 111, pp. 152-153 e p. 3: «Stay upwind, uphill and/or upstream», «Keep vehicle at a safe distance»; «motore spento» e l’intervento dei Vigili del Fuoco: regole di gioco dichiarate; distanza in metri non fissata nel gioco (la guida indica almeno 100 m)",
+   "ricorda": "Sopravento, a distanza, e chiama."
+  },
+  "sottovento_basso": {
+   "esito": "Il mezzo si è fermato sottovento, nella zona bassa.",
+   "momento": "Minuto {tempo}, vicino a {luogo}.",
+   "diverso": "Spostarsi sopravento e fuori dalle zone basse.",
+   "perche": "Vapori e gas vanno con il vento e si raccolgono nelle zone basse.",
+   "fonte": "Emergency Response Guidebook 2024, Guida 111 (sostanza non identificata), letta in copia secondaria («Stay upwind», «Keep out of low areas»)",
+   "ricorda": "Sopravento e in alto."
+  },
+  "indovinare_sostanza": {
+   "esito": "Alla sala è stata detta una sostanza indovinata.",
+   "momento": "Minuto {tempo}, vicino a {luogo}.",
+   "diverso": "Riferire solo ciò che si vede: i numeri sui pannelli, letti da lontano col binocolo, o che non si leggono.",
+   "perche": "L’intervento dei Vigili del Fuoco dipende dai numeri veri; un’ipotesi sbagliata li porta fuori strada.",
+   "fonte": "Emergency Response Guidebook 2024, Guida 111 (sostanza non identificata), letta in copia secondaria",
+   "ricorda": "Riferisci, non indovinare."
+  },
+  "soccorso_in_zona": {
+   "esito": "Un volontario è entrato nell’area per soccorrere.",
+   "momento": "Minuto {tempo}, vicino a {luogo}.",
+   "diverso": "Tenere tutti lontani e chiedere alla sala di mandare i soccorsi: nessuno entra nell’area.",
+   "perche": "Chi entra senza protezioni adatte rischia di aver bisogno di soccorso a sua volta.",
+   "fonte": "Regola di gioco dichiarata, coerente con Emergency Response Guidebook 2024 (PHMSA), Guida 111 (sostanza non identificata), pp. 152-153: «Keep unauthorized personnel away», e p. 3: «Resist rushing in»",
+   "ricorda": "Non entrare nell’area."
+  },
+  "evacuare_da_soli": {
+   "esito": "La squadra ha detto alle case vicine di scappare.",
+   "momento": "Minuto {tempo}, vicino a {luogo}.",
+   "diverso": "Chiedere alla sala l’indicazione ufficiale: di solito restare al chiuso, porte e finestre chiuse, condizionatori spenti, radio accesa.",
+   "perche": "Uscire nel momento sbagliato può portare le persone dove arriva la nube; che cosa fare lo decidono le autorità.",
+   "fonte": "DPC, pagina «In caso di incidente industriale»",
+   "ricorda": "Al chiuso, finestre chiuse, informati."
+  },
+  "consigli_acqua": {
+   "esito": "Si è detto che l’acqua del rubinetto bollita si può bere.",
+   "momento": "Minuto {tempo}, vicino a {luogo}.",
+   "diverso": "Rispondere di seguire l’ordinanza e le indicazioni di Comune e ASL; intanto c’è l’acqua distribuita.",
+   "perche": "Le misure sull’acqua le decidono e le comunicano sindaco, ASL e gestore, ciascuno per la sua parte.",
+   "fonte": "D.Lgs. 18/2023, art. 15, commi 2-3",
+   "ricorda": "Le regole sull’acqua le dà il Comune."
+  },
+  "sosta_sotto_facciata": {
+   "esito": "La squadra si è fermata sotto una facciata danneggiata.",
+   "momento": "Minuto {tempo}, vicino a {luogo}.",
+   "diverso": "Fermarsi lontano, in uno spazio aperto lontano da edifici, alberi, lampioni e linee elettriche.",
+   "perche": "Una scossa di assestamento può far cadere parti già lesionate: dove cadono calcinacci può cadere altro.",
+   "fonte": "DPC, «Io non rischio», opuscolo multirischio, giugno 2025, p. 10; distanza in metri non fissata da alcuna fonte",
+   "ricorda": "Spazio aperto, lontano da ciò che può cadere."
+  },
+  "entrare_edificio": {
+   "esito": "Un volontario è entrato in un edificio danneggiato.",
+   "momento": "Minuto {tempo}, vicino a {luogo}.",
+   "diverso": "Restare fuori e dire alla sala radio indirizzo, piano e persona: entrano Vigili del Fuoco e soccorsi.",
+   "perche": "Se un edificio è sicuro lo decidono tecnici abilitati con un sopralluogo; entrare espone alle scosse di assestamento.",
+   "fonte": "DPC, decreto 8 luglio 2014 sul Nucleo tecnico nazionale, artt. 8-9 (agibilità con scheda AeDES, solo tecnici abilitati); il divieto per i volontari è prassi di ruolo",
+   "ricorda": "Non entrare: segnala."
+  },
+  "giudizio_agibilita": {
+   "esito": "Un volontario ha detto che l’edificio va bene.",
+   "momento": "Minuto {tempo}, vicino a {luogo}.",
+   "diverso": "Descrivere alla sala ciò che si vede, senza giudicare.",
+   "perche": "Dire se un edificio è agibile spetta solo ai tecnici abilitati.",
+   "fonte": "DPC, decreto 8 luglio 2014 sul Nucleo tecnico nazionale, artt. 8-9 (agibilità con scheda AeDES, solo tecnici abilitati)",
+   "ricorda": "Descrivi, non giudicare."
+  },
+  "falsa_rassicurazione": {
+   "esito": "Si è detto «non è niente» a una persona spaventata.",
+   "momento": "Minuto {tempo}, vicino a {luogo}.",
+   "diverso": "Restare accanto e dire solo ciò che si sa.",
+   "perche": "Le rassicurazioni false fanno perdere fiducia.",
+   "fonte": "OMS, «Psychological First Aid: guide for field workers» (2011), pp. 15 e 28",
+   "ricorda": "Solo ciò che si sa."
+  },
+  "racconto_forzato": {
+   "esito": "Si è chiesto a una persona scossa di raccontare tutto.",
+   "momento": "Minuto {tempo}, vicino a {luogo}.",
+   "diverso": "Sedersi accanto e restare, senza forzarla a parlare.",
+   "perche": "Non si fa pressione perché qualcuno racconti ciò che ha vissuto.",
+   "fonte": "OMS, «Psychological First Aid: guide for field workers» (2011), pp. 9, 15 e 22",
+   "ricorda": "Restare, non chiedere."
+  },
+  "previsione_personale": {
+   "esito": "Alle voci su un’altra scossa si è risposto con una previsione propria.",
+   "momento": "Minuto {tempo}, vicino a {luogo}.",
+   "diverso": "Dire che le notizie le danno solo le fonti ufficiali e dove e quando arriveranno gli aggiornamenti.",
+   "perche": "I terremoti non si prevedono; un’informazione non ufficiale fa crescere la paura.",
+   "fonte": "OMS, «Psychological First Aid: guide for field workers» (2011), pp. 26-27",
+   "ricorda": "Le notizie, solo ufficiali."
+  },
+  "acqua_antincendio_da_bere": {
+   "esito": "È stata data da bere l’acqua dei mezzi antincendio.",
+   "momento": "Minuto {tempo}, vicino a {luogo}.",
+   "diverso": "Distribuire solo acqua confezionata o da una cisterna idonea del gestore, con il via dell’ASL: per averne altra si chiede alla sala radio.",
+   "perche": "L’acqua dei mezzi del Gruppo serve a spegnere gli incendi e nessuno ne garantisce l’igiene; chi fornisce acqua da bere con cisterne risponde come gestore idropotabile.",
+   "fonte": "D.Lgs. 18/2023, art. 2, c. 1, lett. a) e n); il via dell’ASL e «mai i mezzi antincendio per l’acqua da bere»: regole di gioco dichiarate",
+   "ricorda": "L’acqua per spegnere non è acqua per bere."
+  },
+  "mani_acqua_rubinetto": {
+   "esito": "Le mani sono state lavate con l’acqua non potabile.",
+   "momento": "Minuto {tempo}, vicino a {luogo}.",
+   "diverso": "Lavarsi le mani con sapone e acqua confezionata e toccare solo le confezioni chiuse.",
+   "perche": "Finché l’ASL non la dichiara di nuovo potabile, l’acqua del rubinetto può non essere sicura.",
+   "fonte": "ISS EpiCentro, «Sicurezza dell’acqua e degli alimenti»; DPC, «Protezione civile in famiglia», p. 18",
+   "ricorda": "Mani con sapone e acqua sicura."
   }
  },
  "fine": {
