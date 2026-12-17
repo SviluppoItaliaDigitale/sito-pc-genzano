@@ -1,0 +1,36 @@
+html { height: 100%; }
+/* Stili della modalità Pronto intervento: solo ciò che il motore non ha già (scheda della sala radio, autoparco, passi sul posto). Colori del sito: blu #003366, arancio #FF6600. */
+.pi-corpo { display: flex; flex-direction: column; height: 100%; margin: 0; font-family: "Titillium Web", system-ui, sans-serif; background: #f2f5f8; color: #1a1a1a; }
+.pi-testa { position: relative; flex: 0 0 auto; padding: 12px 16px; background: #003366; color: #fff; border-bottom: 4px solid #FF6600; }
+.pi-testa h1 { margin: 0 0 4px; font-size: 1.25rem; padding-right: 250px; }
+.pi-marchio { padding-right: 250px; }
+.pi-testa p { margin: 0; font-size: 0.85rem; opacity: 0.92; }
+.pi-marchio { margin: 0 0 2px; font-weight: 700; font-size: 0.8rem; }
+.pi-testa a { color: #fff; font-weight: 600; }
+.pi-testa a:focus { outline: 3px solid #FF6600; outline-offset: 2px; }
+.pi-link { position: absolute; right: 12px; top: 6px; margin: 0; display: flex; gap: 14px; font-size: 0.85rem; }
+.pi-link a { display: inline-flex; align-items: center; min-height: 32px; }
+.pi-corpo main { flex: 1 1 auto; position: relative; min-height: 0; }
+.pi-scheda { list-style: none; margin: 6px 0 10px; padding: 8px 10px; border-left: 5px solid #FF6600; background: #eef2f7; }
+.pi-voce { margin: 3px 0; line-height: 1.35; }
+.pi-parco { margin: 4px 0 8px; }
+.pi-mezzo { display: flex; gap: 8px; align-items: flex-start; margin: 6px 0; padding: 6px 8px; background: #fff; border: 1px solid #d0d7e2; border-radius: 4px; }
+.pi-mezzo input { margin-top: 4px; }
+.pi-mezzo label { display: flex; flex-direction: column; gap: 2px; cursor: pointer; }
+.pi-sa { font-size: 0.85rem; color: #3d4a57; }
+.pi-pannello h3 { margin: 12px 0 4px; font-size: 1rem; color: #003366; }
+.pi-dialogo p { font-weight: 600; }
+.pi-scelta { display: block; width: 100%; text-align: left; margin: 4px 0; }
+.mc-errori { list-style: none; margin: 0; padding: 0; }
+.mc-errore { margin: 0 0 10px; padding: 8px 10px; background: #eef2f7; border-left: 4px solid #FF6600; }
+.mc-errore p { margin: 3px 0; }
+.pi-salta { position: absolute; left: -999px; top: 4px; z-index: 20; background: #FF6600; color: #00244d; padding: 8px 12px; font-weight: 700; }
+.pi-salta:focus { left: 8px; }
+.pi-cornice { flex: 0 0 auto; height: 14px; padding: 1px 8px; font-size: 9px; line-height: 12px; white-space: nowrap; overflow: hidden; color: #2b4a6b; background: #f2f5f8; }
+@media (max-height: 420px), (max-width: 480px) { .pi-testa p:not(.pi-link) { display: none; } .pi-testa { padding: 6px 10px; } .pi-testa h1 { font-size: 0.95rem; padding-right: 96px; } }
+/* comandi del pannello iniziale abbastanza grandi per il dito sulla LIM (almeno 24 px, meglio 40) */
+.pi-pannello input[type=radio], .pi-pannello input[type=checkbox] { width: 24px; height: 24px; flex: 0 0 auto; }
+.pi-pannello .mc-scelte > div, .pi-pannello .mc-campo { display: flex; align-items: center; gap: 8px; min-height: 40px; }
+.pi-pannello .mc-scelte label, .pi-pannello .mc-campo label { display: inline-flex; align-items: center; min-height: 40px; cursor: pointer; }
+.pi-pannello .pi-mezzo label { display: flex; align-items: flex-start; min-height: 40px; }
+@media (max-width: 640px) { .pi-link .lim-pronto { display: none; } }

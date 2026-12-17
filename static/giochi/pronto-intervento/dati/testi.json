@@ -1,0 +1,432 @@
+{
+ "_nota": "Testi della modalità «Pronto intervento» del Gruppo comunale di Protezione Civile di Genzano di Roma. Fusi sopra i testi comuni del motore. Le fonti dei passi sono nelle relazioni degli esperti del progetto (17/12/2026); ciò che non ha una fonte letta è dichiarato regola di gioco o procedura da confermare con il Gruppo.",
+ "titolo_prova": "Pronto intervento: turno con i mezzi del Gruppo",
+ "avviso_iniziale": "È una simulazione: puoi sbagliare e vedere che cosa succede, senza scene forti. Se hai meno di 14 anni, gioca con un adulto e scegli «Con aiuto». Il gioco può dare un po’ di vertigini: puoi ridurre il movimento nelle impostazioni.",
+ "guida_reale": "Questa è una simulazione. Nella realtà i mezzi del Gruppo li guidano volontari maggiorenni con la patente giusta e una formazione specifica; spegnere gli incendi, usare la motosega e salire sul cestello sono lavori per volontari formati e con i dispositivi di protezione. Sulla strada vera si guida con prudenza: nessun cronometro vale più di una persona.",
+ "modalita": {
+  "intro": "Libera: puoi sbagliare, il tempo conta e scopri alla fine che cosa è successo. Con aiuto: nessuna sconfitta e senza tempo, ti spiego subito il perché."
+ },
+ "simulazione_radio": "Comunicazioni radio simulate: nessuna frequenza né nominativo veri. Le chiamate usano «cambio» e «chiudo», come nei documenti istituzionali.",
+ "nota_docenti": "In classe, per gruppi giovani o sensibili, si usa «Con aiuto»; nessuno è obbligato a partecipare. Ogni passo sbagliato ha nel riepilogo la spiegazione e la fonte.",
+ "chiusura": {
+  "comune": "Nella realtà ogni intervento è diverso e lo dirige chi ne ha la responsabilità: il gioco semplifica molte cose."
+ },
+ "prova": {
+  "avviso": "I turni sono inventati ogni volta. I mezzi sono quelli veri del Gruppo; livree ricopiate dalle foto, misure e prestazioni stimate.",
+  "titolo_mappa": "Mappa dei Castelli Romani (distanze ridotte, dati OpenStreetMap)"
+ },
+ "aiuto": {
+  "vai_a": "Segui la freccia fino a «{dest}».",
+  "ripristino": "Il mezzo è stato rimesso sulla strada. Si riparte con calma."
+ },
+ "azioni": {
+  "intervento": "Inizia l’intervento",
+  "rientro": "Fine del turno"
+ },
+ "radio": {
+  "squadra": "Squadra Genzano",
+  "sala": "Sala radio",
+  "risposte": {
+   "avanti": {
+    "pulsante": "Avanti, Sala radio",
+    "parlato": "Avanti Sala radio, Squadra Genzano, cambio."
+   },
+   "ricevuto": {
+    "pulsante": "Ricevuto, procediamo",
+    "parlato": "Ricevuto, procediamo, cambio."
+   },
+   "non_idoneo": {
+    "pulsante": "Mezzo non idoneo per questo intervento",
+    "parlato": "Mezzo non idoneo per questo intervento, cambio."
+   },
+   "concluso": {
+    "pulsante": "Ricevuto, rientriamo",
+    "parlato": "Ricevuto, rientriamo in sede, cambio."
+   }
+  }
+ },
+ "ui": {
+  "da_rivedere": "Da rivedere",
+  "inizia": "Parti"
+ },
+ "errori": {
+  "sirena_non_dovuta": {
+   "esito": "Sirena o lampeggiante accesi senza che la sala radio lo consentisse.",
+   "momento": "Minuto {tempo}, vicino a {luogo}.",
+   "diverso": "Tenerli spenti: la sala li consente solo durante l’intervento antincendio.",
+   "perche": "Il dispositivo acustico e il lampeggiante blu si usano solo per servizi urgenti. Usarli quando non serve fa lasciare il passo agli altri senza motivo. Nel gioco la sala li consente solo per l’intervento antincendio: è una regola di gioco.",
+   "fonte": "Codice della strada, art. 177 commi 1 e 4 (letto su Normattiva il 17/12/2026)",
+   "ricorda": "Sirena e lampeggiante solo quando la sala lo consente."
+  },
+  "urto_lieve": {
+   "esito": "Contatto lieve con un ostacolo.",
+   "momento": "Minuto {tempo}, vicino a {luogo}.",
+   "diverso": "Tenere distanza dagli ostacoli e guardare gli specchi prima di manovrare.",
+   "perche": "I mezzi del Gruppo sono larghi e pesanti: anche un contatto piccolo li danneggia.",
+   "fonte": "Regola di gioco dichiarata",
+   "ricorda": "Spazio e calma prima di muovere il mezzo."
+  },
+  "urto_forte": {
+   "esito": "Urto deciso contro un ostacolo.",
+   "momento": "Minuto {tempo}, vicino a {luogo}.",
+   "diverso": "Ridurre la velocità prima degli ostacoli e restare nella corsia.",
+   "perche": "Un urto a velocità alta ferma il mezzo e può ferire la squadra.",
+   "fonte": "Regola di gioco dichiarata",
+   "ricorda": "La velocità si decide prima dell’ostacolo."
+  },
+  "frenata_brusca": {
+   "esito": "Frenata brusca.",
+   "momento": "Minuto {tempo}, vicino a {luogo}.",
+   "diverso": "Guardare lontano e rallentare per tempo.",
+   "perche": "Con l’acqua nel serbatoio o la lama montata il mezzo pesa molto e in frenata spinge in avanti.",
+   "fonte": "Regola di gioco dichiarata",
+   "ricorda": "Frenare presto e piano."
+  },
+  "fuori_strada": {
+   "esito": "Il mezzo è uscito dalla carreggiata.",
+   "momento": "Minuto {tempo}, vicino a {luogo}.",
+   "diverso": "Restare sulla strada e rallentare nelle curve.",
+   "perche": "Fuori strada il mezzo può restare impantanato o ribaltarsi.",
+   "fonte": "Regola di gioco dichiarata",
+   "ricorda": "Sulla strada, sempre."
+  },
+  "semaforo_rosso": {
+   "esito": "Semaforo rosso non rispettato.",
+   "momento": "Minuto {tempo}, vicino a {luogo}.",
+   "diverso": "Fermarsi al rosso: la deroga vale solo con sirena e lampeggiante accesi insieme, quando la sala li consente, e sempre con prudenza.",
+   "perche": "Fuori dall’urgenza valgono tutte le regole di circolazione.",
+   "fonte": "Codice della strada, art. 177 comma 2 (letto su Normattiva il 17/12/2026)",
+   "ricorda": "Al rosso ci si ferma."
+  },
+  "mancata_precedenza_pedone": {
+   "esito": "Precedenza non data a una persona sulle strisce.",
+   "momento": "Minuto {tempo}, vicino a {luogo}.",
+   "diverso": "Rallentare vicino alle strisce e fermarsi quando una persona attraversa.",
+   "perche": "Sulle strisce si dà la precedenza a chi attraversa.",
+   "fonte": "Codice della strada, art. 191 commi 1 e 3 (letto su Normattiva il 17/12/2026)",
+   "ricorda": "Sulle strisce passa prima chi è a piedi."
+  },
+  "mancata_precedenza_soccorso": {
+   "esito": "Passo non lasciato a un mezzo di soccorso con la sirena.",
+   "momento": "Minuto {tempo}, vicino a {luogo}.",
+   "diverso": "Accostare e lasciare passare.",
+   "perche": "Chi sente il segnale acustico deve lasciare libero il passo e, se serve, fermarsi.",
+   "fonte": "Codice della strada, art. 177 comma 3 (letto su Normattiva il 17/12/2026)",
+   "ricorda": "Sirena dietro: si accosta."
+  },
+  "emergenza_senza_rallentare": {
+   "esito": "Incrocio passato in urgenza senza rallentare.",
+   "momento": "Minuto {tempo}, vicino a {luogo}.",
+   "diverso": "Anche con sirena e lampeggiante rallentare agli incroci e accertarsi che gli altri si siano fermati.",
+   "perche": "La deroga alle regole vale solo con la prudenza: gli altri potrebbero non aver sentito la sirena.",
+   "fonte": "Codice della strada, art. 177 comma 2 (letto su Normattiva il 17/12/2026)",
+   "ricorda": "In urgenza si arriva, non si corre."
+  },
+  "strada_non_idonea": {
+   "esito": "Il mezzo è entrato in una strada dove non passa.",
+   "momento": "Minuto {tempo}, vicino a {luogo}.",
+   "diverso": "Scegliere il mezzo anche secondo la strada: le autobotti grandi restano sull’asfalto, le strade bianche strette sono solo per i mezzi piccoli.",
+   "perche": "Un mezzo pesante su una strada bianca stretta si impantana o non riesce a girarsi.",
+   "fonte": "Regola di gioco dichiarata (valori di stima)",
+   "ricorda": "Prima di partire, guarda dove devi andare."
+  },
+  "mezzo_scelto_male": {
+   "esito": "Il mezzo scelto non può fare il primo intervento.",
+   "momento": "Alla partenza dalla sede.",
+   "diverso": "Leggere la richiesta della sala radio e scegliere il mezzo con l’attrezzatura giusta: nell’autoparco, sotto ogni mezzo, c’è scritto che cosa sa fare.",
+   "perche": "Ogni mezzo del Gruppo ha un compito. Un mezzo sbagliato arriva sul posto e non serve: la sala deve mandarne un altro e il tempo è perso.",
+   "fonte": "Procedura scelta per il gioco, da confermare con il Gruppo comunale",
+   "ricorda": "Prima la richiesta, poi il mezzo."
+  },
+  "idrovora_non_agganciabile": {
+   "esito": "L’idrovora non si può agganciare a questo mezzo.",
+   "momento": "Alla partenza dalla sede.",
+   "diverso": "L’idrovora carrellata si traina con un pick-up che ha il gancio di traino: Defender M02 o EVO M04.",
+   "perche": "Un rimorchio si aggancia solo a un mezzo con il gancio e abilitato a trainarlo.",
+   "fonte": "Regola di gioco dichiarata (dotazioni dei mezzi da confermare con il Gruppo)",
+   "ricorda": "Il rimorchio va con il mezzo giusto."
+  },
+  "carburante_ignorato": {
+   "esito": "Partenza con la spia della riserva accesa.",
+   "momento": "Alla partenza dalla sede.",
+   "diverso": "Fare rifornimento prima di partire: costa qualche minuto, ma il turno non si ferma.",
+   "perche": "Durante un turno a catena non si rientra in sede: con poco carburante il mezzo si ferma lontano.",
+   "fonte": "Procedura scelta per il gioco, da confermare con il Gruppo comunale",
+   "ricorda": "Prima il pieno, poi il turno."
+  },
+  "non_idoneo_sbagliato": {
+   "esito": "Risposto «mezzo non idoneo» a un intervento che il mezzo poteva fare.",
+   "momento": "Minuto {tempo}, vicino a {luogo}.",
+   "diverso": "Confermare l’intervento quando il mezzo ha l’attrezzatura giusta.",
+   "perche": "Un mezzo libero che rifiuta un intervento lascia la richiesta senza risposta.",
+   "fonte": "Procedura scelta per il gioco, da confermare con il Gruppo comunale",
+   "ricorda": "Rifiuta solo ciò che non puoi fare."
+  },
+  "mezzo_non_idoneo_accettato": {
+   "esito": "Intervento accettato con un mezzo che non poteva farlo.",
+   "momento": "Minuto {tempo}, vicino a {luogo}.",
+   "diverso": "Quando il mezzo non ha l’attrezzatura, rispondere alla sala «Mezzo non idoneo»: la sala manda il mezzo giusto.",
+   "perche": "Dire subito che il mezzo non è adatto fa risparmiare il viaggio e manda prima l’aiuto giusto.",
+   "fonte": "Procedura scelta per il gioco, da confermare con il Gruppo comunale",
+   "ricorda": "Meglio un «non idoneo» subito che un viaggio a vuoto."
+  },
+  "aib_sottovento": {
+   "esito": "Mezzo fermato sottovento, verso cui va il fumo.",
+   "momento": "Minuto {tempo}, vicino a {luogo}.",
+   "diverso": "Fermarsi sopravvento, fuori dal fumo, con la strada libera alle spalle.",
+   "perche": "Il vento porta fumo e fiamme: sottovento il mezzo e la squadra possono restare circondati. La posizione col muso verso la via di fuga è una buona prassi di gioco.",
+   "fonte": "DPC, «In caso di incendio boschivo»; Regione Toscana, manuale di base dell’operatore AIB, cap. 5 (altra Regione). La posizione del mezzo è una buona prassi di gioco",
+   "ricorda": "Il vento alle spalle, la via di fuga libera."
+  },
+  "via_fuga": {
+   "esito": "Mezzo fermato dove blocca il passaggio.",
+   "momento": "Minuto {tempo}, vicino a {luogo}.",
+   "diverso": "Lasciare sempre libera la strada per andare via e per far passare gli altri mezzi.",
+   "perche": "Il fuoco e il vento cambiano in fretta: la via di fuga deve restare aperta.",
+   "fonte": "Regione Toscana, manuale di base dell’operatore AIB, cap. 5 e §9.1 (attacco mantenendo l’accesso alle vie di fuga; altra Regione)",
+   "ricorda": "Prima di fermarti, guarda da dove andresti via."
+  },
+  "dpi": {
+   "esito": "Lavoro iniziato senza dispositivi di protezione completi o senza istruzioni.",
+   "momento": "Minuto {tempo}, vicino a {luogo}.",
+   "diverso": "Indossare tutti i dispositivi e avvisare la sala radio con luogo, vento ed eventuali case vicine; se c’è il direttore delle operazioni di spegnimento, seguire le sue istruzioni.",
+   "perche": "Spegnere è un lavoro per volontari AIB formati, con visita medica specifica e dispositivi a norma. Chi arriva insieme o dopo il direttore delle operazioni segue le sue istruzioni.",
+   "fonte": "Regione Lazio, Piano AIB 2023-2025 (DGR 228/2023), pp. 164 e 195; Decreto del Capo del Dipartimento della Protezione Civile REP 2206 del 24/07/2025, allegato 3",
+   "ricorda": "Mai sul fuoco senza dispositivi."
+  },
+  "testa_fuoco": {
+   "esito": "Attacco dalla testa del fuoco.",
+   "momento": "Minuto {tempo}, vicino a {luogo}.",
+   "diverso": "Attaccare dalla coda o dai fianchi, tenendo libera la via di fuga.",
+   "perche": "La testa è la parte più veloce e intensa e la più difficile da spegnere; un fianco può diventare testa in pochi minuti. Con vento forte, molto fumo o fuoco nelle chiome l’attacco diretto non si fa: lo decide il direttore delle operazioni di spegnimento.",
+   "fonte": "Regione Toscana, manuale di base dell’operatore AIB, §3.1 e §9.1 (altra Regione); Regione Lazio, Piano AIB 2023-2025 (DGR 228/2023), p. 180",
+   "ricorda": "Mai davanti alle fiamme che avanzano."
+  },
+  "acqua_finita": {
+   "esito": "Acqua finita senza aver chiesto il rifornimento.",
+   "momento": "Minuto {tempo}, vicino a {luogo}.",
+   "diverso": "Tenere d’occhio il livello e chiedere il rifornimento per tempo alla sala radio.",
+   "perche": "Restare senza acqua sul fronte lascia la squadra senza difesa. Il rifornimento lo organizza la sala: per questo esiste l’autobotte grande.",
+   "fonte": "Regione Lazio, Piano AIB 2023-2025 (DGR 228/2023), p. 187; Regione Toscana, manuale di base dell’operatore AIB, §9.1 (altra Regione)",
+   "ricorda": "L’acqua si chiede prima che finisca."
+  },
+  "bonifica": {
+   "esito": "Fuoco lasciato senza bonifica.",
+   "momento": "Minuto {tempo}, vicino a {luogo}.",
+   "diverso": "Bagnare e smuovere il terreno caldo lungo tutto il bordo finché non fuma più, poi dirlo alla sala.",
+   "perche": "Sotto la cenere il fuoco può riprendere: la bonifica fa parte dello spegnimento. Coprire di terra ciò che fuma non basta: il fuoco può ripartire anche dopo giorni.",
+   "fonte": "Regione Lazio, Piano AIB 2023-2025 (DGR 228/2023), pp. 192 e 199-200; Regione Toscana, manuale di base dell’operatore AIB, §9.3 (altra Regione)",
+   "ricorda": "Spento vuol dire freddo."
+  },
+  "travaso": {
+   "esito": "Travaso fatto in fretta, senza controllo.",
+   "momento": "Minuto {tempo}, vicino a {luogo}.",
+   "diverso": "Collegare la manichetta, aprire piano e guardare il livello del mezzo che riceve.",
+   "perche": "Aprire tutto di colpo fa sbattere le manichette e spreca acqua.",
+   "fonte": "Procedura scelta per il gioco, da confermare con il Gruppo comunale",
+   "ricorda": "Piano e guardando."
+  },
+  "comunicazione": {
+   "esito": "Fine del lavoro non comunicata alla sala radio.",
+   "momento": "Minuto {tempo}, vicino a {luogo}.",
+   "diverso": "Dire sempre alla sala radio quando si finisce e quanta acqua o materiale resta.",
+   "perche": "La sala decide dove mandare i mezzi in base a ciò che sa: senza notizie non può farlo.",
+   "fonte": "Regione Lazio, Piano AIB 2023-2025 (DGR 228/2023), pp. 188-189 (che cosa si comunica alla sala); dire a fine lavoro quanta acqua resta è una procedura scelta per il gioco, da confermare con il Gruppo",
+   "ricorda": "Finito? Dillo alla sala."
+  },
+  "traffico": {
+   "esito": "Un volontario ha fermato le auto con la paletta.",
+   "momento": "Minuto {tempo}, vicino a {luogo}.",
+   "diverso": "Delimitare con il nastro la zona di lavoro restando fuori dalla carreggiata e chiedere alla sala di far intervenire la polizia locale per chiudere o regolare la strada.",
+   "perche": "I volontari di protezione civile non svolgono servizi di polizia stradale e non usano palette dirigi-traffico: possono solo informare la popolazione e presidiare, a supporto di polizia locale e forze dell’ordine.",
+   "fonte": "DPC, Indicazioni operative su finalità e limiti dell’intervento delle organizzazioni di volontariato di protezione civile a supporto dei servizi di polizia stradale (24 giugno 2016)",
+   "ricorda": "Il traffico lo regola la polizia."
+  },
+  "cestello_vento": {
+   "esito": "Cestello alzato con vento forte.",
+   "momento": "Minuto {tempo}, vicino a {luogo}.",
+   "diverso": "Con vento forte il cestello resta giù: si tengono le persone lontane dalla zona di caduta e si aspetta che il vento cali.",
+   "perche": "Ogni piattaforma ha un limite di vento scritto dal costruttore nel suo manuale: oltre quel limite non si sale. Il numero del gioco è una stima.",
+   "fonte": "D.Lgs. 81/2008, art. 3-bis e art. 73 commi 4-5 (Normattiva, letto il 17/12/2026); limite del vento: manuale del costruttore",
+   "ricorda": "Vento forte, cestello giù."
+  },
+  "formazione": {
+   "esito": "Sul cestello è salito chi non era formato.",
+   "momento": "Minuto {tempo}, vicino a {luogo}.",
+   "diverso": "Salire solo se formati per la piattaforma e per la motosega, con casco con sottogola, visiera e cuffie, imbracatura agganciata e protezioni antitaglio; nessuno sotto.",
+   "perche": "Chi usa piattaforme aeree e motoseghe deve essere formato e addestrato per quell’attrezzatura; ogni volontario fa solo i compiti per cui è formato.",
+   "fonte": "D.Lgs. 81/2008, art. 3-bis e art. 73 commi 4-5 (Normattiva, letto il 17/12/2026)",
+   "ricorda": "Lo fa chi è formato."
+  },
+  "scendere_acqua": {
+   "esito": "Discesa in cantina con l’acqua dentro.",
+   "momento": "Minuto {tempo}, vicino a {luogo}.",
+   "diverso": "Restare fuori: si cala la pompa dall’alto, dopo il via della sala e con la corrente tolta.",
+   "perche": "Nei locali allagati si rischia la vita: non si scende in cantine e seminterrati con l’acqua.",
+   "fonte": "DPC, «Io non rischio», opuscolo multirischio, pp. 27-29",
+   "ricorda": "In cantina con l’acqua non si scende."
+  },
+  "corrente": {
+   "esito": "Pompa calata con la corrente ancora inserita.",
+   "momento": "Minuto {tempo}, vicino a {luogo}.",
+   "diverso": "Chiedere il via alla sala radio e far togliere la corrente all’edificio prima di calare la pompa.",
+   "perche": "Acqua e impianto elettrico insieme sono pericolosi: prima si disattiva l’impianto.",
+   "fonte": "DPC, «Io non rischio», opuscolo multirischio, pp. 27-29",
+   "ricorda": "Prima la corrente, poi la pompa."
+  },
+  "scarico": {
+   "esito": "Acqua scaricata davanti al portone.",
+   "momento": "Minuto {tempo}, vicino a {luogo}.",
+   "diverso": "Portare il tubo lontano dall’edificio e dalle bocche di lupo, dove indicano la sala o il tecnico del Comune.",
+   "perche": "Scaricare vicino all’edificio rimanda l’acqua da dove è venuta.",
+   "fonte": "Procedura scelta per il gioco, da confermare con il Gruppo comunale",
+   "ricorda": "L’acqua va lontano."
+  },
+  "acqua_corrente": {
+   "esito": "Attraversata a piedi un’acqua che scorre.",
+   "momento": "Minuto {tempo}, vicino a {luogo}.",
+   "diverso": "Segnalare il sottopasso o la strada allagata alla sala radio da lontano.",
+   "perche": "Per la velocità con cui scorre l’acqua, anche pochi centimetri possono far cadere; sottopassi e strade allagate si evitano.",
+   "fonte": "DPC, «Io non rischio», opuscolo multirischio, pp. 27-29",
+   "ricorda": "Acqua che scorre: si resta fuori."
+  },
+  "sacchi": {
+   "esito": "Sacchi messi uno per porta, in fila.",
+   "momento": "Minuto {tempo}, vicino a {luogo}.",
+   "diverso": "Metterli a file sfalsate come i mattoni, davanti a porte e bocche di lupo.",
+   "perche": "Sacchi accostati senza sfalsare lasciano passare l’acqua fra uno e l’altro.",
+   "fonte": "Procedura scelta per il gioco, da confermare con il Gruppo comunale (buona prassi)",
+   "ricorda": "Sfalsati come i mattoni."
+  },
+  "movimentazione": {
+   "esito": "Sacchi sollevati da soli tirando con la schiena.",
+   "momento": "Minuto {tempo}, vicino a {luogo}.",
+   "diverso": "Sollevare in due, piegando le gambe e tenendo la schiena dritta, con guanti, scarpe antinfortunistiche e alta visibilità.",
+   "perche": "La movimentazione manuale dei carichi va ridotta con organizzazione e aiuti, soprattutto per la schiena.",
+   "fonte": "Buona prassi, in linea con il D.Lgs. 81/2008, art. 168 (movimentazione manuale dei carichi)",
+   "ricorda": "In due e con le gambe."
+  },
+  "sale": {
+   "esito": "Sale sparso solo sul ghiaccio già fatto.",
+   "momento": "Minuto {tempo}, vicino a {luogo}.",
+   "diverso": "Spargere il sale appena comincia a nevicare e di nuovo dopo il passaggio della lama.",
+   "perche": "Il sale funziona meglio prima che il ghiaccio si formi; sul ghiaccio compattato serve tempo.",
+   "fonte": "AINEVA, «La gestione invernale della viabilità», Neve e Valanghe n. 61 (2006)",
+   "ricorda": "Il sale si sparge prima."
+  },
+  "sale_freddo": {
+   "esito": "Scelta sbagliata del materiale per la temperatura.",
+   "momento": "Minuto {tempo}, vicino a {luogo}.",
+   "diverso": "Fino a circa -3 °C il sale funziona; fra -3 e -7 °C funziona meno e va ripassato; sotto i -7 °C non basta: servono ghiaino o sabbia e catene.",
+   "perche": "Il sale comune perde efficacia con il freddo intenso.",
+   "fonte": "AINEVA, «La gestione invernale della viabilità», Neve e Valanghe n. 61 (2006), per il limite di -7 °C; la soglia di -3 °C è una regola di gioco",
+   "ricorda": "Col gran freddo: ghiaino e catene."
+  },
+  "salita": {
+   "esito": "Ferma a metà salita con la neve.",
+   "momento": "Minuto {tempo}, vicino a {luogo}.",
+   "diverso": "Salire piano e senza fermarsi, senza frenate brusche.",
+   "perche": "Fermarsi in salita sulla neve fa slittare le ruote e il mezzo non riparte.",
+   "fonte": "DPC, «Rischio meteo-idro. Sei preparato?» (in salita non fermarsi)",
+   "ricorda": "In salita, piano e senza fermarsi."
+  },
+  "spalatura": {
+   "esito": "Liberato solo il gradino davanti alla porta.",
+   "momento": "Minuto {tempo}, vicino a {luogo}.",
+   "diverso": "Liberare il passaggio dalla porta al punto in cui si ferma l’auto, largo quanto la carrozzina, poi un po’ di sale.",
+   "perche": "Per chi usa la carrozzina conta tutto il percorso, non solo l’uscio.",
+   "fonte": "Procedura scelta per il gioco, da confermare con il Gruppo comunale",
+   "ricorda": "Il passaggio intero, largo quanto serve."
+  },
+  "fatica": {
+   "esito": "Una persona sola a spalare senza pause.",
+   "momento": "Minuto {tempo}, vicino a {luogo}.",
+   "diverso": "Spalare a turno, spingendo la neve invece di sollevarla, con pause; chi ha problemi di cuore non spala e chi si sente male si ferma.",
+   "perche": "Spalare è uno sforzo forte, ancora di più al freddo.",
+   "fonte": "Buona prassi di sicurezza, da confermare con il Gruppo comunale",
+   "ricorda": "A turno e con le pause."
+  }
+ },
+ "fine": {
+  "vittoria": {
+   "esito": "Turno concluso. Gli interventi sono chiusi e il mezzo è rientrato alla sede.",
+   "momento": "Rientro alla sede al minuto {tempo}.",
+   "diverso": "Il turno è andato bene: si può migliorare con una guida ancora più regolare.",
+   "perche": "Nel turno a catena contano la scelta del mezzo, i passi sul posto e la radio, non solo la velocità.",
+   "fonte": "Regola di gioco dichiarata",
+   "ricorda": "Mezzo giusto, passi giusti, radio chiara."
+  },
+  "ribaltamento": {
+   "esito": "Turno interrotto. Il mezzo si è ribaltato in curva.",
+   "momento": "Minuto {tempo}, vicino a {luogo}.",
+   "diverso": "Rallentare prima della curva e sterzare con gradualità: con il serbatoio pieno il mezzo è più instabile.",
+   "perche": "Un mezzo alto e carico d’acqua si ribalta più facilmente di un’auto; i valori del gioco sono stime.",
+   "fonte": "Regola di gioco dichiarata (valori di stima)",
+   "ricorda": "In curva si rallenta prima."
+  },
+  "acqua": {
+   "esito": "Turno interrotto. Il mezzo è rimasto fermo nell’acqua.",
+   "momento": "Minuto {tempo}, vicino a {luogo}.",
+   "diverso": "Fermarsi prima, avvisare la sala radio e cercare un’altra strada.",
+   "perche": "Anche pochi centimetri d’acqua possono far perdere il controllo del veicolo o spegnerlo; le strade allagate possono nascondere voragini e tombini aperti.",
+   "fonte": "DPC, «Io non rischio», opuscolo multirischio, pp. 28-29",
+   "ricorda": "Strada allagata: si torna indietro."
+  },
+  "fumo": {
+   "esito": "Turno interrotto. Il mezzo è entrato nel fumo.",
+   "momento": "Minuto {tempo}, vicino a {luogo}.",
+   "diverso": "Restare fuori dal fumo e avvicinarsi sopravvento.",
+   "perche": "Nel fumo non si vede e non si respira: la squadra deve poter andare via in ogni momento.",
+   "fonte": "Regione Toscana, manuale di base dell’operatore AIB, cap. 5 (fumo: visibilità e gas tossici; altra Regione)",
+   "ricorda": "Mai nel fumo."
+  },
+  "tempo": {
+   "esito": "Il tempo del turno è finito prima della fine degli interventi.",
+   "momento": "Minuto {tempo}, vicino a {luogo}.",
+   "diverso": "Scegliere bene il mezzo e seguire il percorso con calma e continuità.",
+   "perche": "Il tempo del gioco lascia un margine ampio a chi guida con attenzione.",
+   "fonte": "Regola di gioco dichiarata",
+   "ricorda": "Il tempo è un margine, non una gara."
+  },
+  "comfort": {
+   "esito": "Turno interrotto per una guida troppo brusca.",
+   "momento": "Minuto {tempo}, vicino a {luogo}.",
+   "diverso": "Partire e frenare con gradualità.",
+   "perche": "La squadra a bordo e il carico sentono ogni frenata e curva brusca; le soglie del gioco sono inventate.",
+   "fonte": "Regola di gioco dichiarata",
+   "ricorda": "Gradualità sempre."
+  },
+  "pedone": {
+   "esito": "Turno interrotto: precedenza non data a una persona a piedi.",
+   "momento": "Minuto {tempo}, vicino a {luogo}.",
+   "diverso": "Rallentare vicino alle strisce e dove ci sono persone.",
+   "perche": "Dove ci sono persone a piedi si rallenta e ci si ferma.",
+   "fonte": "Codice della strada, art. 191 (letto su Normattiva il 17/12/2026)",
+   "ricorda": "Dove ci sono persone si va piano."
+  },
+  "urti": {
+   "esito": "Turno interrotto. Dopo tre urti forti il mezzo va controllato in officina.",
+   "momento": "Minuto {tempo}, vicino a {luogo}: terzo urto forte.",
+   "diverso": "Tenere la distanza e rallentare agli incroci e nelle strade strette.",
+   "perche": "Dopo un urto forte il mezzo non è più sicuro finché non lo controlla un meccanico.",
+   "fonte": "Regola di gioco dichiarata",
+   "ricorda": "Meglio un minuto dopo che un urto."
+  },
+  "carburante": {
+   "esito": "Turno interrotto: il mezzo è rimasto senza carburante.",
+   "momento": "Minuto {tempo}, vicino a {luogo}.",
+   "diverso": "Segnalare la spia accesa e fare rifornimento prima di partire.",
+   "perche": "Nel turno a catena non si passa dalla sede: il carburante deve bastare per tutto.",
+   "fonte": "Procedura scelta per il gioco, da confermare con il Gruppo comunale",
+   "ricorda": "Prima il pieno, poi il turno."
+  },
+  "annullata": {
+   "esito": "Turno interrotto da chi gioca.",
+   "momento": "Minuto {tempo}, vicino a {luogo}.",
+   "diverso": "Puoi riprovare lo stesso turno o chiederne uno nuovo.",
+   "perche": "Ogni turno è diverso: giornata, interventi e luoghi cambiano.",
+   "fonte": "Regola di gioco dichiarata",
+   "ricorda": "Ogni turno è nuovo."
+  }
+ }
+}
