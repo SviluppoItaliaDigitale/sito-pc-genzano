@@ -916,11 +916,34 @@
   function R(x, y, w, h, c) { ctx.fillStyle = c; ctx.fillRect(x, y, w, h); }
   function linea(x0, y0, x1, y1, c, w) { ctx.strokeStyle = c; ctx.lineWidth = w || 1; ctx.beginPath(); ctx.moveTo(x0, y0); ctx.lineTo(x1, y1); ctx.stroke(); }
   function testo(t, x, y, c, size, al) { ctx.font = '700 ' + (size || 10) + 'px system-ui, sans-serif'; ctx.fillStyle = c; ctx.textAlign = al || 'left'; ctx.fillText(t, x, y); }
-  function etichetta(t, x, y) {
+  function etichetta(t, x, y, occupate) {
     ctx.font = '700 10px system-ui, sans-serif';
-    var w = ctx.measureText(t).width + 8;
+    var w = ctx.measureText(t).width + 8, i;
+    /* etichette vicine: si impilano verso l'alto invece di coprirsi */
+    if (occupate) {
+      for (i = 0; i < occupate.length; i++) {
+        var q = occupate[i];
+        if (x - w / 2 < q.x1 && x + w / 2 > q.x0 && y - 12 < q.y1 && y + 3 > q.y0) { y = q.y0 - 5; i = -1; }
+      }
+      occupate.push({ x0: x - w / 2, x1: x + w / 2, y0: y - 12, y1: y + 3 });
+    }
     ctx.fillStyle = 'rgba(0,31,63,.88)'; ctx.fillRect(x - w / 2, y - 12, w, 15);
     ctx.fillStyle = '#fff'; ctx.textAlign = 'center'; ctx.fillText(t, x, y);
+  }
+  /* cartello sopra le porte: testo bianco su fondo pieno, leggibile anche sul muro scuro
+     (verde come i cartelli di uscita, rosso per la porta incastrata) */
+  function targa(t, x, y, fondo) {
+    ctx.font = '700 9px system-ui, sans-serif';
+    var w = ctx.measureText(t).width + 8;
+    ctx.fillStyle = fondo; ctx.fillRect(x - w / 2, y - 10, w, 13);
+    ctx.fillStyle = '#fff'; ctx.textAlign = 'center'; ctx.fillText(t, x, y);
+  }
+  /* metri dall'area di attesa a un punto della strada, con la stessa scala per cartelli e testo:
+     dalla porta del palazzo al centro dell'area ci sono distM metri (17/12/2026: prima il cartello
+     e la riga sotto il gioco usavano scale diverse e davano due numeri) */
+  function metriAllArea(x) {
+    var M = G.M, a = M.area, mx = (a.x0 + a.x1) / 2, porta = a.lato < 0 ? M.XB : M.XB + M.WB;
+    return Math.max(10, Math.round(Math.abs(x - mx) / Math.abs(porta - mx) * a.distM / 10) * 10);
   }
   function tratteggio(x, y, w, h, c) { ctx.save(); ctx.strokeStyle = c; ctx.lineWidth = 2; ctx.setLineDash([5, 4]); ctx.strokeRect(x, y, w, h); ctx.restore(); }
 
@@ -1002,7 +1025,7 @@
       R(px - 40, g - 108, 80, 28, '#0b5cab');
       var punta = M.area.lato === l ? (l < 0 ? '←' : '→') : (l < 0 ? '→' : '←');
       testo('AREA DI ATTESA', px, g - 96, '#fff', 8, 'center');
-      testo(M.area.lato === l ? punta + '  ' + M.area.distM + ' m' : punta + '  ' + M.area.distM + ' m', px, g - 85, '#fff', 10, 'center');
+      testo(punta + '  ' + metriAllArea(px) + ' m', px, g - 85, '#fff', 10, 'center');
     });
   }
 
@@ -1032,10 +1055,10 @@
       if (u.bloccata) {
         R(ux - 2, g - PORTA_H, MURO + 4, PORTA_H, '#7a5230');
         linea(ux, g - PORTA_H + 6, ux + MURO, g - 6, '#3a2410', 3); linea(ux + MURO, g - PORTA_H + 6, ux, g - 6, '#3a2410', 3);
-        testo('incastrata', ux + MURO / 2, g - PORTA_H - 4, '#8a1f28', 9, 'center');
+        targa('incastrata', ux + MURO / 2, g - PORTA_H - 6, '#8a1f28');
       } else {
         R(ux + (u.lato < 0 ? -10 : MURO), g - PORTA_H, 10, PORTA_H, '#9a6b3c');
-        testo('USCITA', ux + MURO / 2, g - PORTA_H - 4, notte ? '#d6dde5' : '#0b3a66', 9, 'center');
+        targa('USCITA', ux + MURO / 2, g - PORTA_H - 6, '#17723f');
       }
     });
     /* muri interni con vano porta */
@@ -1073,13 +1096,13 @@
 
   function disegnaOggetti() {
     var M = G.M, p = G.p;
+    var nomi = [], occupate = [];
     M.oggetti.forEach(function (o) {
       if (o.x + o.w < G.cam.x - 40 || o.x > G.cam.x + VW + 40) return;
-      disegnaOgg(o);
       var vicino = o.piano === p.piano && Math.abs(p.x - (o.x + o.w / 2)) < 70;
-      if (vicino && !o.caduto && o.id !== 'scarpe' || (o.id === 'scarpe' && vicino && !G.scarpeMesse)) {
-        etichetta(o.def.nome, o.x + o.w / 2, o.y0 - (o.def.mont === 'soffitto' ? CEIL - 40 : (o.def.y ? (o.def.y + o.def.h) * TS + 14 : o.h + 10)));
-      }
+      o.conNome = !!(vicino && !o.caduto && o.id !== 'scarpe' || (o.id === 'scarpe' && vicino && !G.scarpeMesse));
+      disegnaOgg(o);
+      if (o.conNome) nomi.push({ t: o.def.nome, x: o.x + o.w / 2, y: o.y0 - (o.def.mont === 'soffitto' ? CEIL - 40 : (o.def.y ? (o.def.y + o.def.h) * TS + 14 : o.h + 10)) });
       if (O.aiuti && !o.caduto && o.piano >= 0) {
         if (o.cat === 'riparo') { tratteggio(o.x - 4, o.y0 - o.h - 6, o.w + 8, o.h + 6, '#2f9d5f'); }
         else if ((o.cat === 'pericolo' || o.cat === 'trappola') && G.fase === 'calma') {
@@ -1089,6 +1112,9 @@
         }
       }
     });
+    /* i nomi dopo tutti gli oggetti, dal più basso, così nessun oggetto li copre */
+    nomi.sort(function (a, b) { return b.y - a.y; });
+    nomi.forEach(function (n) { etichetta(n.t, n.x, n.y, occupate); });
   }
 
   function disegnaOgg(o) {
@@ -1144,7 +1170,7 @@
         var gy = y - (o.def.y + o.def.h) * TS;
         R(x + w / 2 - 2, gy - 18, 4, 18, '#d9a400'); R(x, gy, w, h, '#d9a400'); ctx.strokeStyle = '#6b4e00'; ctx.strokeRect(x, gy, w, h);
         if (G.gasChiuso) { linea(x + 4, gy + h / 2, x + w - 4, gy + h / 2, '#14633b', 3); testo('chiuso', x + w / 2, gy - 22, '#14633b', 8, 'center'); }
-        else { linea(x + w / 2, gy + 3, x + w / 2, gy + h - 3, '#b4232f', 3); testo('GAS', x + w / 2, gy - 22, '#6b4e00', 8, 'center'); }
+        else { linea(x + w / 2, gy + 3, x + w / 2, gy + h - 3, '#b4232f', 3); if (!o.conNome) testo('GAS', x + w / 2, gy - 22, '#6b4e00', 8, 'center'); }
         if (G.gasAttivo && !G.gasChiuso) { ctx.fillStyle = 'rgba(200,170,40,.18)'; ctx.beginPath(); ctx.arc(x + w / 2, gy + 10, 100, 0, 6.3); ctx.fill(); }
         break;
       case 'luce':
@@ -1265,7 +1291,7 @@
       var tp = M.cols[ci].tipi[fl], st = D.STANZE[tp];
       t = 'Sei ' + pianoNome(fl) + (tp === 'scale' ? ', sulle scale.' : (st ? ', in ' + st.nome.toLowerCase() + '.' : '.'));
     } else {
-      var a = M.area, mx = (a.x0 + a.x1) / 2, dm = Math.max(10, Math.round(Math.abs(p.x - mx) / TS * (M.area.distM / M.dTiles) / 10) * 10);
+      var a = M.area, mx = (a.x0 + a.x1) / 2, dm = metriAllArea(p.x);
       t = G.areaPresa ? 'Sei all\'area di attesa ' + a.id + '.' : 'Sei fuori. L\'area di attesa ' + a.id + ' è a ' + (mx > p.x ? 'destra' : 'sinistra') + ', a circa ' + dm + ' m.';
     }
     var txt = t + ' ' + (G.fase === 'calma' ? 'Tutto tranquillo.' : '');
