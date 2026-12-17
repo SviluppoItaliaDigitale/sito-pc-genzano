@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="/giochi/assets/css/giochi.css">
   <link rel="stylesheet" href="/giochi/ragazzi/assets/ragazzi.css">
   <link rel="stylesheet" href="/giochi/assets/css/coach.css">
+  <link rel="stylesheet" href="/giochi/ragazzi/assets/esito-partita.css">
   <link rel="stylesheet" href="gioco.css">
 </head>
 <body class="rag-body so-body" data-coach-game="sala-operativa">
@@ -37,8 +38,14 @@
 
     <div class="container py-4">
 
-      <div id="intro" class="rag-panel">
-        <h2>Il turno comincia</h2>
+      <div id="intro" class="rag-panel so-intro">
+        <div class="so-copertina">
+          <img src="img/copertina.jpg" alt="" width="1280" height="714" class="so-copertina-img" decoding="async">
+          <div class="so-fascia">
+            <h2>Il turno comincia</h2>
+            <p class="so-didascalia mb-0">Immagine illustrativa, luogo immaginario</p>
+          </div>
+        </div>
         <p>Sei in sala operativa con il Gruppo comunale di protezione civile di Genzano di Roma. Immagina che il Centro Funzionale Regionale emetta un'allerta: è una simulazione, non un'allerta vera. Le allerte vere sono solo nella barra in cima alla <a href="/">homepage</a>. <strong>Ogni partita ha un tipo di allerta, un livello, segnalazioni, luoghi e imprevisti diversi</strong>, quindi non si ripete mai la stessa sequenza.</p>
         <p>È solo un gioco e non sostituisce la formazione dei volontari. In un'emergenza vera chiama il 112.</p>
         <h3 class="h5">Come si gioca</h3>
@@ -46,7 +53,7 @@
           <li><strong>Tocca una segnalazione</strong> nell'elenco o sulla mappa.</li>
           <li>Se è un lavoro per i volontari, <strong>tocca la squadra</strong> adatta: ogni squadra ha la sua attrezzatura, il suo tempo di viaggio e la sua stanchezza.</li>
           <li>Se non spetta ai volontari, <strong>passala all'ente giusto</strong> con uno dei pulsanti: Vigili del Fuoco, soccorso sanitario, Polizia Locale, Sindaco e COC, gestore della rete. Una segnalazione doppia o senza conferme si chiude.</li>
-          <li>Prima le persone in pericolo. Il tempo scorre: puoi usare <strong>Pausa</strong> e scegliere una velocità più lenta quando vuoi.</li>
+          <li>Prima le persone in pericolo. Il tempo scorre: puoi usare <strong>Pausa</strong> (anche con il tasto Esc), scegliere una velocità più lenta o il <strong>Tempo a passi</strong>, che si ferma a ogni novità.</li>
         </ol>
         <details class="mb-3">
           <summary class="fw-bold">Chi fa che cosa (si apre anche durante la partita)</summary>
@@ -54,10 +61,20 @@
         </details>
         <p class="small so-nota">Le segnalazioni sono inventate per il gioco; i luoghi sono punti della mappa vera. Tempi di viaggio, stanchezza e scorte sono semplificati. Le regole e le fonti sono nella pagina del gioco nel <a href="/catalogo-giochi/sala-operativa/">catalogo</a>.</p>
         <p id="errore-mappa" class="alert alert-warning hide" role="alert">Non riesco a caricare la mappa. <button type="button" id="riprova-mappa" class="btn btn-outline-primary btn-sm ms-2">Riprova</button></p>
-        <button id="start" class="btn btn-primary btn-lg"><i class="bi bi-play-fill me-1" aria-hidden="true"></i> Apri la sala operativa</button>
+        <fieldset class="so-modi">
+          <legend>Come vuoi giocare?</legend>
+          <p class="mb-2">Libera: puoi sbagliare e scopri alla fine che cosa è successo. Con aiuto: nessuna sconfitta, ti spiego subito il perché.</p>
+          <div class="so-modi-scelte">
+            <label class="so-modo"><input type="radio" name="so-modo" value="libera"> <span><strong>Libera</strong></span></label>
+            <label class="so-modo"><input type="radio" name="so-modo" value="aiuto" checked> <span><strong>Con aiuto</strong></span></label>
+          </div>
+          <p class="small mb-0 mt-2">Se giochi con un bambino sotto gli 11 anni, scegli «Con aiuto».</p>
+        </fieldset>
+        <p class="so-avviso">È una simulazione: puoi sbagliare e vedere che cosa succede, senza scene forti. Se hai vissuto un lutto o un evento difficile, puoi scegliere «Con aiuto».</p>
+        <button id="start" class="btn btn-primary btn-lg so-start"><i class="bi bi-play-fill me-1" aria-hidden="true"></i> Apri la sala operativa</button>
       </div>
 
-      <div id="game" class="hide">
+      <div id="game" class="hide so-game">
         <h2 id="game-h" class="visually-hidden">Partita in corso</h2>
         <div class="rag-panel so-barra">
           <div class="so-barra-riga">
@@ -66,9 +83,9 @@
               <p class="so-fase mb-0" id="fase"></p>
             </div>
             <div class="so-stato-num">
-              <span>Ore <strong id="ora">00:00</strong></span>
-              <span>Punti <strong id="punti">0</strong></span>
-              <span id="sacchi"></span>
+              <span class="so-display so-orologio"><span class="so-et">Ore</span> <strong id="ora">00:00</strong></span>
+              <span class="so-display so-attesa"><span class="so-et">Persone in attesa di soccorso</span> <strong id="attesa">0</strong></span>
+              <span id="sacchi" class="so-sacchi"></span>
             </div>
           </div>
           <div class="so-avanz" role="presentation"><div id="avanz"></div></div>
@@ -79,7 +96,23 @@
               <button type="button" class="btn btn-outline-primary so-vel" data-ms="1500" aria-pressed="true">Normale</button>
               <button type="button" class="btn btn-outline-primary so-vel" data-ms="3000" aria-pressed="false">Lenta</button>
               <button type="button" class="btn btn-outline-primary so-vel" data-ms="6000" aria-pressed="false">Molto lenta</button>
+              <button type="button" class="btn btn-outline-primary so-vel" data-ms="15000" aria-pressed="false">Lentissima</button>
             </div>
+            <label class="so-passi"><input type="checkbox" id="so-passi"> <span>Tempo a passi</span></label>
+            <div class="so-modo-gioco" role="group" aria-label="Modalità di gioco">
+              <span class="so-vel-et">Modalità:</span>
+              <button type="button" class="btn btn-outline-primary so-bt-modo" data-modo="libera" aria-pressed="true">Libera</button>
+              <button type="button" class="btn btn-outline-primary so-bt-modo" data-modo="aiuto" aria-pressed="false">Con aiuto</button>
+            </div>
+            <details class="so-ruoli">
+              <summary>Aiuto</summary>
+              <ul class="small mt-2">
+                <li>Tocca una segnalazione nell'elenco o sulla mappa, poi scegli una squadra o un ente.</li>
+                <li>Ogni squadra ha la sua attrezzatura, scritta sulla scheda della squadra.</li>
+                <li>Ciò che non spetta ai volontari si passa all'ente giusto; una segnalazione doppia o senza conferme si chiude.</li>
+                <li>«Tempo a passi» ferma il gioco a ogni novità; Esc mette in pausa e fa ripartire.</li>
+              </ul>
+            </details>
             <details class="so-ruoli">
               <summary>Chi fa che cosa</summary>
               <ul class="small mt-2" id="ruoli-gioco"></ul>
@@ -97,6 +130,11 @@
 
           <section class="rag-panel so-dettaglio-box" id="dettaglio-box" aria-labelledby="h-dett">
             <h3 id="h-dett" class="h6">Che cosa fai?</h3>
+            <div id="aiuto-box" class="so-aiuto hide" role="status">
+              <p class="mb-2"><i class="bi bi-lightbulb-fill" aria-hidden="true"></i> <strong>Con aiuto.</strong> <span id="aiuto-testo"></span></p>
+              <p class="small mb-2">Il tempo è fermo: si può scegliere di nuovo.</p>
+              <button type="button" id="aiuto-ok" class="btn btn-primary">Ho capito, riprendi</button>
+            </div>
             <p id="dettaglio-vuoto" class="so-nota mb-0">Tocca una segnalazione nell'elenco o sulla mappa, poi scegli la squadra o l'ente.</p>
             <div id="dettaglio" class="hide">
               <h4 id="d-tit" class="h6 mb-1"></h4>
@@ -112,9 +150,11 @@
 
           <section class="rag-panel so-mappa-box" aria-labelledby="h-mappa">
             <h3 id="h-mappa" class="h6">Mappa di Genzano di Roma</h3>
-            <div class="so-mappa">
-              <img src="/giochi/genzano-si-prepara/mappa-genzano.svg" alt="" width="1000" height="1116" class="so-mappa-img">
-              <svg id="so-svg" class="so-svg" viewBox="0 0 1000 1116" aria-hidden="true" focusable="false"></svg>
+            <div class="so-tavolo">
+              <div class="so-mappa">
+                <img src="/giochi/genzano-si-prepara/mappa-genzano.svg" alt="" width="1000" height="1116" class="so-mappa-img">
+                <svg id="so-svg" class="so-svg" viewBox="0 0 1000 1116" aria-hidden="true" focusable="false"></svg>
+              </div>
             </div>
             <p class="small so-nota mt-2">I numeri sono le segnalazioni (cerchio: gravità bassa, quadrato: media, rombo: alta); le lettere sono le squadre. Le stesse informazioni sono nell'elenco, accessibile anche da tastiera. Mappa: dati © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap<span class="visually-hidden"> (si apre in una nuova scheda)</span></a>, licenza ODbL.</p>
           </section>
@@ -126,28 +166,21 @@
 
           <section class="rag-panel so-registro-box" aria-labelledby="h-reg">
             <h3 id="h-reg" class="h6">Registro della sala</h3>
-            <ul id="registro" class="so-registro"></ul>
+            <ul id="registro" class="so-registro" tabindex="0" aria-label="Registro della sala: scorri per leggere i messaggi precedenti"></ul>
           </section>
         </div>
+        <p class="so-didascalia-fondale mb-0">Sfondo: immagine illustrativa, luogo immaginario</p>
         <div id="annuncio" class="visually-hidden" role="status" aria-live="polite" aria-atomic="true"></div>
       </div>
 
-      <div id="end" class="rag-panel hide">
-        <h2 id="fin-titolo">Turno concluso</h2>
-        <p class="lead">Risultato: <strong><span id="fin-punti">0</span>%</strong> dei punti possibili.</p>
-        <p id="fin-msg"></p>
-        <ul id="fin-dettagli"></ul>
-        <p id="fin-novita" class="so-nota"></p>
-        <div id="fin-ripassa-box" class="so-ripassa">
-          <h3 class="h6">Da ripassare</h3>
-          <ul id="fin-ripassa"></ul>
-        </div>
-        <div class="attestato-inject my-3"></div>
-        <div class="d-flex flex-wrap gap-2">
-          <button id="restart" class="btn btn-primary"><i class="bi bi-arrow-repeat me-1" aria-hidden="true"></i> Nuova partita, nuovo scenario</button>
-          <a href="../index.html" class="btn btn-outline-secondary"><i class="bi bi-arrow-left me-1" aria-hidden="true"></i> Torna ai giochi</a>
-        </div>
+      <div id="end" class="rag-panel hide so-fine">
+        <div id="end-esito"></div>
       </div>
+
+      <section class="rag-panel so-docenti" aria-labelledby="t-docenti">
+        <h2 id="t-docenti" class="h6">Nota per i docenti</h2>
+        <p class="small mb-0">In classe, per gruppi giovani o sensibili, si usa «Con aiuto»; nessuno è obbligato a partecipare.</p>
+      </section>
 
     </div>
   </main>
@@ -157,6 +190,7 @@
   <script src="/giochi/assets/js/progressione.js"></script>
   <script src="/giochi/assets/js/attestato.js"></script>
   <script src="/giochi/assets/js/comune.js"></script>
+  <script src="/giochi/ragazzi/assets/esito-partita.js"></script>
   <script src="dati.js"></script>
   <script>
   (function () {

@@ -1,4 +1,4 @@
-/* Brigata anti-incendio — interfaccia del gioco.
+/* Squadra antincendio — interfaccia del gioco.
  * Le regole stanno in motore.js, i testi e i dati in dati.js: qui solo schermate,
  * mappa, pannello, tastiera e scelta della stagione (sempre diversa).
  * JavaScript entro ECMAScript 2018 (regola LIM del sito). Nessun dato esce dal browser.
@@ -20,6 +20,13 @@
   var cartaEsito = null;   // esito dell'ultima decisione, mostrato finché non si chiude
   var ultimaAzione = '';
   var sceltaSeme = null;
+  var modo = 'aiuto';      // 'aiuto' (predefinita dal 17/12/2026) o 'libera'
+  var MODO_CHIAVE = 'bai-modo-v1';
+  var snapGiorno = null;   // copia della partita all'inizio della giornata (per «Rigioca la giornata»)
+  var snapPrima = null;    // copia della giornata appena chiusa
+  var percorso = {};       // caselle del percorso del fuoco, evidenziate dopo un'interruzione
+  var cartaScartate = {};  // modalità con aiuto: risposte già provate e spiegate
+  var cartaSpiega = null;  // modalità con aiuto: spiegazione della risposta appena provata
 
   function $(id) { return document.getElementById(id); }
   function esc(t) {
@@ -95,16 +102,14 @@
   }
 
   /* Restituisce una partita nuova. Con ?seme=N (solo per le prove) usa quel seme e non lo ricorda. */
-  function nuovaStagione() {
+  function nuovaStagione(opz) {
     var m = /[?&]seme=(\d+)/.exec(window.location.search);
-    if (m) {
-      var fisso = M.nuovaPartita(parseInt(m[1], 10) >>> 0);
-      return fisso;
-    }
+    if (opz && typeof opz.seme === 'number') return M.nuovaPartita(opz.seme, opz);
+    if (m) return M.nuovaPartita(parseInt(m[1], 10) >>> 0, opz);
     var storico = leggiStorico();
     var migliore = null, mp = 9, tent;
     for (tent = 0; tent < 40; tent++) {
-      var P = M.nuovaPartita(seme32());
+      var P = M.nuovaPartita(seme32(), opz);
       var ft = firmaTerreno(P), fm = firmaMeteo(P);
       var st = 0, sm = 0;
       storico.forEach(function (e) {
@@ -126,31 +131,43 @@
   /* ------------------------------------------------------------------ */
   /*  Disegno delle caselle (SVG in linea, simboli definiti in index.html) */
   /* ------------------------------------------------------------------ */
+  /* Colori di riserva sotto le sfumature definite in index.html (g-<terreno>) */
   var FILL = {
-    bosco: '#cfe0b8', prato: '#ecdf9f', coltivo: '#dfe3b9', casa: '#efe9d8',
-    borgo: '#efe3cd', lago: '#b7d6ea', strada: '#e6e1d4', roccia: '#d6d2c8'
+    bosco: '#5f8e3d', prato: '#dfc169', coltivo: '#c5c786', casa: '#bfcb92',
+    borgo: '#d9cdb0', lago: '#3a78ab', strada: '#b9c08a', roccia: '#b3ab9b'
   };
+  function BG(t) { return 'url(#g-' + t + ') ' + FILL[t]; }
   var VIC8 = [[0, -1], [1, -1], [1, 0], [1, 1], [0, 1], [-1, 1], [-1, 0], [-1, -1]];
 
   var G = {
     fiamme: function (n) {
-      if (n <= 1) return '<use href="#f-fiamma" x="19" y="19" width="62" height="62"/>';
-      if (n === 2) return '<use href="#f-fiamma" x="2" y="24" width="56" height="56"/><use href="#f-fiamma" x="42" y="20" width="56" height="56"/>';
-      return '<use href="#f-fiamma" x="0" y="34" width="52" height="52"/><use href="#f-fiamma" x="48" y="34" width="52" height="52"/><use href="#f-fiamma" x="24" y="6" width="54" height="54"/>';
+      if (n <= 1) return '<use class="bai-fiamma bai-f1" href="#f-fiamma" x="19" y="19" width="62" height="62"/>';
+      if (n === 2) return '<use class="bai-fiamma bai-f1" href="#f-fiamma" x="2" y="24" width="56" height="56"/><use class="bai-fiamma bai-f2" href="#f-fiamma" x="42" y="20" width="56" height="56"/>';
+      return '<use class="bai-fiamma bai-f1" href="#f-fiamma" x="0" y="34" width="52" height="52"/><use class="bai-fiamma bai-f2" href="#f-fiamma" x="48" y="34" width="52" height="52"/><use class="bai-fiamma bai-f3" href="#f-fiamma" x="24" y="6" width="54" height="54"/>';
     },
     bordoFuoco: '<rect x="3" y="3" width="94" height="94" fill="none" stroke="#9d2a06" stroke-width="6" stroke-dasharray="12 7"/>',
     tag112: '<rect x="48" y="3" width="49" height="27" rx="3" fill="#fff" stroke="#17324d" stroke-width="3"/><text x="72.5" y="24" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="21" fill="#17324d">112</text>',
-    spento: '<rect width="100" height="100" fill="#8c8780" opacity=".6"/><circle cx="34" cy="40" r="13" fill="#5f5a54" opacity=".8"/><circle cx="58" cy="30" r="16" fill="#5f5a54" opacity=".8"/><circle cx="70" cy="56" r="12" fill="#5f5a54" opacity=".8"/>',
-    braci: '<circle cx="30" cy="76" r="6" fill="#ff7a1a"/><circle cx="52" cy="84" r="6" fill="#ff7a1a"/><circle cx="74" cy="76" r="6" fill="#ff7a1a"/>',
-    bruciato: '<rect width="100" height="100" fill="#34312d"/>',
-    croce: '<path d="M8 8 L92 92 M92 8 L8 92" stroke="#cfc8bb" stroke-width="6" stroke-linecap="round"/><path d="M0 34 L34 0 M0 68 L68 0 M0 100 L100 0 M32 100 L100 32 M66 100 L100 66" stroke="#6b655b" stroke-width="3"/>',
+    spento: '<rect width="100" height="100" fill="#6f6a64" opacity=".72"/><circle cx="34" cy="40" r="13" fill="#4a4540" opacity=".8"/><circle cx="58" cy="30" r="16" fill="#4a4540" opacity=".8"/><circle cx="70" cy="56" r="12" fill="#4a4540" opacity=".8"/>',
+    braci: '<circle class="bai-brace" cx="30" cy="76" r="6" fill="#ff7a1a" stroke="#ffd166" stroke-width="2"/><circle class="bai-brace bai-b2" cx="52" cy="84" r="6" fill="#ff7a1a" stroke="#ffd166" stroke-width="2"/><circle class="bai-brace bai-b3" cx="74" cy="76" r="6" fill="#ff7a1a" stroke="#ffd166" stroke-width="2"/>',
+    bruciato: '<rect width="100" height="100" fill="url(#g-bruciato) #2c2925"/><g fill="#5a544c" opacity=".7"><circle cx="18" cy="70" r="3"/><circle cx="64" cy="18" r="2.5"/><circle cx="82" cy="78" r="3"/><circle cx="40" cy="90" r="2"/></g>',
+    croce: '<path d="M8 8 L92 92 M92 8 L8 92" stroke="#bdb5a7" stroke-width="5" stroke-linecap="round"/><path d="M0 34 L34 0 M0 68 L68 0 M0 100 L100 0 M32 100 L100 32 M66 100 L100 66" stroke="#4d4841" stroke-width="3"/>',
+    /* animazioni leggere: bagliore del fuoco, increspature del lago, fumo */
+    bagliore: '<rect class="bai-bagliore" width="100" height="100" fill="url(#g-bagliore) #ff9a62"/>',
+    onda: function (i) {
+      return '<g class="bai-onda bai-o' + (i % 3) + '" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round" opacity=".55">' +
+        '<path d="M-40 44 q10 -6 20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0"/><path d="M-30 86 q10 -6 20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0"/></g>' +
+        '<ellipse class="bai-riflesso bai-o' + (i % 3) + '" cx="64" cy="22" rx="16" ry="3" fill="#fff" opacity=".35"/>';
+    },
+    fumo: function (i) {
+      return '<g class="bai-fumo bai-o' + (i % 3) + '" fill="#d8d2c8"><circle cx="38" cy="58" r="10"/><circle cx="50" cy="48" r="13"/><circle cx="62" cy="58" r="9"/></g>';
+    },
     taglio: '<path d="M-6 82 L106 22" stroke="#6e5a2c" stroke-width="28"/><path d="M-6 82 L106 22" stroke="#f6f1dd" stroke-width="19"/><path d="M-6 82 L106 22" stroke="#9c8a55" stroke-width="3" stroke-dasharray="9 7"/>',
     vasca: '<circle cx="50" cy="50" r="25" fill="#1e6fb0" stroke="#fff" stroke-width="5"/><path d="M50 32 C59 45 63 50 63 57 A13 13 0 0 1 37 57 C37 50 41 45 50 32 Z" fill="#fff"/>',
     rifornita: '<circle cx="50" cy="50" r="35" fill="none" stroke="#1e6fb0" stroke-width="5" stroke-dasharray="7 5"/>',
     vedetta: '<path d="M32 92 L43 48 H57 L68 92 M37 74 H63" stroke="#3d2c16" stroke-width="6" fill="none" stroke-linejoin="round"/><rect x="35" y="22" width="30" height="26" fill="#fff" stroke="#3d2c16" stroke-width="5"/><path d="M42 35 H58" stroke="#3d2c16" stroke-width="5"/>',
     staz: '<path d="M10 44 L50 14 L90 44 Z" fill="#b3261e"/><rect x="16" y="44" width="68" height="42" fill="#fff" stroke="#b3261e" stroke-width="5"/><text x="50" y="78" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="34" fill="#b3261e">D</text>',
     blocco: '<rect x="0" y="38" width="100" height="26" fill="#b3261e"/><path d="M8 64 L30 38 M32 64 L54 38 M56 64 L78 38 M80 64 L102 38" stroke="#fff" stroke-width="7"/>',
-    fascia: '<rect x="6" y="6" width="88" height="88" fill="none" stroke="#1b7f3a" stroke-width="6" stroke-dasharray="14 8"/>',
+    fascia: '<rect x="6" y="6" width="88" height="88" fill="none" stroke="#fff" stroke-width="10" stroke-dasharray="14 8" stroke-dashoffset="2" opacity=".9"/><rect x="6" y="6" width="88" height="88" fill="none" stroke="#1b6b32" stroke-width="6" stroke-dasharray="14 8"/>',
     pattuglia: '<ellipse cx="50" cy="16" rx="17" ry="10" fill="#fff" stroke="#17324d" stroke-width="3.5"/><circle cx="50" cy="16" r="5" fill="#17324d"/>',
     prio: '<circle cx="50" cy="50" r="45" fill="none" stroke="#0b3d91" stroke-width="7"/><circle cx="50" cy="50" r="38" fill="none" stroke="#fff" stroke-width="3"/>',
     persona: function (stato) {
@@ -199,16 +216,17 @@
 
   function svgCella(i) {
     var c = S.celle[i], p = [];
-    p.push('<rect width="100" height="100" fill="' + FILL[c.t] + '"/>');
+    p.push('<rect width="100" height="100" fill="' + BG(c.t) + '"/>');
     if (c.h > 0) p.push('<rect width="100" height="100" fill="#3b2f18" opacity="' + (c.h * 0.05) + '"/>');
     var visto = c.stato === 'fuoco' && c.vis;
-    if (visto) p.push('<rect width="100" height="100" fill="#ff9a62" opacity=".55"/>');
+    if (visto) p.push(G.bagliore);
     var opaco = c.stato === 'bruciato' ? ' opacity=".28"' : '';
     if (c.stato === 'bruciato') p.push(G.bruciato);
     if (c.t === 'strada') p.push('<g' + opaco + '>' + strada(S, i) + '</g>');
     else p.push('<g' + opaco + '><use href="#t-' + c.t + '" width="100" height="100"/></g>');
-    if (c.stato === 'bruciato') p.push(G.croce);
-    if (c.stato === 'spento') { p.push(G.spento); if (c.braci > 0) p.push(G.braci); }
+    if (c.t === 'lago' && c.stato !== 'bruciato') p.push(G.onda(i));
+    if (c.stato === 'bruciato') { p.push(G.croce); p.push(G.fumo(i)); }
+    if (c.stato === 'spento') { p.push(G.spento); if (c.braci > 0) { p.push(G.fumo(i)); p.push(G.braci); } }
     var vegetale = (c.t === 'bosco' || c.t === 'prato' || c.t === 'coltivo');
     if (c.taglio) p.push(G.taglio);
     if (c.fascia) p.push(G.fascia);
@@ -222,11 +240,128 @@
     if (c.tur && c.stato !== 'bruciato') p.push(G.escursionisti(c.tur.stato));
     if (S.prio === i) p.push(G.prio);
     var k;
-    for (k = 0; k < c.h; k++) p.push('<path d="M5 ' + (9 + k * 7) + ' H22" stroke="#3b2f18" stroke-width="3.5" stroke-linecap="round"/>');
+    for (k = 0; k < c.h; k++) p.push('<path d="M5 ' + (9 + k * 7) + ' H22" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity=".85"/><path d="M5 ' + (9 + k * 7) + ' H22" stroke="#3b2f18" stroke-width="3.5" stroke-linecap="round"/>');
     if (vegetale && c.stato === 'ok' && c.fuel > 0 && !c.taglio && !c.vasca) {
       for (k = 0; k < c.fuel; k++) p.push('<rect x="' + (60 + k * 12) + '" y="86" width="9" height="9" fill="#7a5a12" stroke="#fff" stroke-width="1.5"/>');
     }
     return '<svg viewBox="0 0 100 100" focusable="false" aria-hidden="true">' + p.join('') + '</svg>';
+  }
+
+
+  /* ------------------------------------------------------------------ */
+  /*  Vista 3D (diorama): la casella resta lo stesso pulsante; il suolo è */
+  /*  disegnato sulla faccia superiore e gli oggetti stanno in piedi come */
+  /*  sagome che guardano chi gioca. Non cambia nulla del gioco.         */
+  /* ------------------------------------------------------------------ */
+  var VISTA_CHIAVE = 'bai-vista-v1';
+  var PUO_3D = !!(window.CSS && CSS.supports && CSS.supports('transform-style', 'preserve-3d') &&
+    CSS.supports('perspective', '100px'));
+  var vista3d = PUO_3D;
+  try { if (window.localStorage.getItem(VISTA_CHIAVE) === 'alto') vista3d = false; } catch (e) { /* ignorato */ }
+
+  function svgSuolo(i) {
+    var c = S.celle[i], p = [], k;
+    var bruc = c.stato === 'bruciato';
+    p.push('<rect width="100" height="100" fill="' + BG(c.t) + '"/>');
+    if (c.h > 0 && c.t !== 'lago') p.push('<rect width="100" height="100" fill="#fff6d8" opacity="' + (c.h * 0.05) + '"/>');
+    var visto = c.stato === 'fuoco' && c.vis;
+    if (visto) p.push(G.bagliore);
+    if (bruc) p.push(G.bruciato);
+    var op = bruc ? ' opacity=".28"' : '';
+    if (c.t === 'strada') p.push('<g' + op + '>' + strada(S, i) + '</g>');
+    else if (c.t === 'prato' || c.t === 'lago') p.push('<g' + op + '><use href="#t-' + c.t + '" width="100" height="100"/></g>');
+    else if (c.t === 'coltivo') p.push('<g stroke="#8f9350" stroke-width="2.5" opacity=".7"' + '><path d="M0 34 H100 M0 60 H100 M0 86 H100"/></g>');
+    else if (c.t === 'borgo') p.push('<g stroke="#a99a7a" stroke-width="1.5" opacity=".7"><path d="M0 25 H100 M0 50 H100 M0 75 H100 M25 0 V25 M70 25 V50 M40 50 V75 M80 75 V100"/></g>');
+    if (c.t === 'lago' && !bruc) p.push(G.onda(i));
+    if (bruc) p.push(G.croce);
+    if (c.stato === 'spento') { p.push(G.spento); if (c.braci > 0) p.push(G.braci); }
+    var vegetale = (c.t === 'bosco' || c.t === 'prato' || c.t === 'coltivo');
+    if (c.taglio) p.push(G.taglio);
+    if (c.fascia) p.push(G.fascia);
+    if (c.vasca) { p.push(G.vasca); if (c.rifornita === S.giorno) p.push(G.rifornita); }
+    if (c.blocco > 0) p.push(G.blocco);
+    if (visto) p.push(G.bordoFuoco);
+    if (c.pattuglia === S.giorno && S.giorno > 0) p.push(G.pattuglia);
+    if (S.prio === i) p.push(G.prio);
+    for (k = 0; k < c.h; k++) p.push('<path d="M5 ' + (9 + k * 7) + ' H22" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity=".85"/><path d="M5 ' + (9 + k * 7) + ' H22" stroke="#3b2f18" stroke-width="3.5" stroke-linecap="round"/>');
+    if (vegetale && c.stato === 'ok' && c.fuel > 0 && !c.taglio && !c.vasca) {
+      for (k = 0; k < c.fuel; k++) p.push('<rect x="' + (60 + k * 12) + '" y="86" width="9" height="9" fill="#7a5a12" stroke="#fff" stroke-width="1.5"/>');
+    }
+    return '<svg class="bai-suolo" viewBox="0 0 100 100" focusable="false" aria-hidden="true">' + p.join('') + '</svg>';
+  }
+
+  /* x, y: punto d'appoggio in % della casella; l, a: larghezza e altezza in frazioni della casella */
+  function su(x, y, l, a, inner, vb, cls) {
+    return '<span class="bai-su' + (cls ? ' ' + cls : '') + '" style="left:' + x + '%;top:' + y + '%;width:' + Math.round(l * 100) + '%;height:' + Math.round(a * 100) + '%">' +
+      '<svg viewBox="' + (vb || '0 0 100 100') + '" preserveAspectRatio="xMidYMax meet" focusable="false" aria-hidden="true">' + inner + '</svg></span>';
+  }
+  function og(nome) { return '<use href="#o-' + nome + '" width="100" height="100"/>'; }
+
+  function sagome(i) {
+    var c = S.celle[i], out = [];
+    var bruc = c.stato === 'bruciato', spento = c.stato === 'spento';
+    var visto = c.stato === 'fuoco' && c.vis;
+    var libero = !(c.taglio || c.vasca || c.vedetta || c.staz);
+    if (c.t === 'bosco' || c.t === 'coltivo') {
+      if (bruc || spento) {
+        out.push(su(32, 70, 0.42, 0.38, og('tronchi')));
+        if (libero) out.push(su(70, 90, 0.42, 0.38, og('tronchi')));
+      } else if (c.t === 'bosco') {
+        out.push(su(27, 58, 0.56, 0.52, og('castagno')));
+        out.push(su(74, 54, 0.56, 0.52, og('castagno')));
+        if (libero) out.push(su(50, 88, 0.62, 0.58, og('castagno')));
+      } else {
+        out.push(su(27, 46, 0.42, 0.32, og('ulivo')));
+        out.push(su(73, 46, 0.42, 0.32, og('ulivo')));
+        if (libero) { out.push(su(27, 80, 0.42, 0.32, og('ulivo'))); out.push(su(73, 80, 0.42, 0.32, og('ulivo'))); }
+      }
+    }
+    if (c.t === 'casa') out.push(su(50, 86, 0.84, 0.7, og('casa'), null, bruc ? 'bai-su-bruc' : ''));
+    if (c.t === 'borgo') out.push(su(50, 92, 1.04, 0.8, og('borgo'), null, bruc ? 'bai-su-bruc' : ''));
+    if (c.t === 'roccia') out.push(su(50, 84, 0.86, 0.56, og('roccia')));
+    if (c.staz) out.push(su(50, 90, 0.82, 0.72, og('distaccamento')));
+    if (c.vedetta) out.push(su(50, 80, 0.46, 0.72, og('vedetta')));
+    if (bruc || (spento && c.braci > 0)) out.push(su(50, 62, 0.6, 0.6, G.fumo(i), null, 'bai-su-fumo'));
+    if (visto) {
+      out.push(su(50, 96, 1.04, 0.98, G.fiamme(c.int), null, 'bai-su-fuoco'));
+      if (c.segn !== null) out.push(su(50, 99, 0.5, 0.27, G.tag112, '46 1 53 31'));
+    }
+    if (c.pers > 0 && c.stato === 'ok') out.push(su(22, 99, 0.36, 0.36, G.persona(c.pstato), '1 56 42 42'));
+    if (c.tur && !bruc) {
+      var col = c.tur.stato === 'ignara' ? '#8a4b00' : '#1b7f3a';
+      out.push(su(80, 99, 0.3, 0.42, '<g style="color:' + col + '">' + og('escursionista') + '</g>' +
+        (c.tur.stato === 'ignara' ? '<circle cx="86" cy="12" r="11" fill="#fff" stroke="#8a1c0c" stroke-width="3"/><text x="86" y="19" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="20" fill="#8a1c0c">!</text>' : '')));
+    }
+    return out.join('');
+  }
+
+  function applicaVista() {
+    var cont = $('mappa-contenitore'), bt = $('z-vista');
+    if (cont) cont.classList.toggle('bai-vista-3d', vista3d);
+    if (bt) {
+      if (PUO_3D) mostra(bt); else nascondi(bt);
+      bt.setAttribute('aria-pressed', vista3d ? 'true' : 'false');
+    }
+  }
+
+  /* Sui dispositivi lenti la mappa inclinata con i disegni animati scatta. Dopo ogni cambio della mappa
+     in 3D si misurano 40 fotogrammi: se sono lenti, le animazioni della mappa si fermano
+     (i disegni restano in piedi e colorati). */
+  var campionando = false;
+  function provaFluidita() {
+    var cont = $('mappa-contenitore');
+    if (campionando || !vista3d || !cont || cont.classList.contains('bai-quieto') || ridotto() || !window.requestAnimationFrame) return;
+    campionando = true;
+    var tempi = [], prima = 0;
+    function passo(ora) {
+      if (prima) tempi.push(ora - prima);
+      prima = ora;
+      if (tempi.length < 40) { window.requestAnimationFrame(passo); return; }
+      campionando = false;
+      tempi.sort(function (x, y) { return x - y; });
+      if (tempi[20] > 22 && vista3d) cont.classList.add('bai-quieto');
+    }
+    window.requestAnimationFrame(passo);
   }
 
   /* Parole per descrivere una casella (etichetta vocale e pannello) */
@@ -254,7 +389,7 @@
     if (c.stato === 'bruciato') out.push('zona bruciata');
     if (c.pers > 0 && c.stato === 'ok') out.push(c.pers + ' persone, ' + STATO_PERSONE[c.pstato] + (c.necessita ? ' (alcune con specifiche necessità)' : ''));
     if (c.tur) out.push('gruppo di ' + c.tur.n + ' escursionisti ' + (c.tur.stato === 'ignara' ? 'non avvisati' : 'avvisati'));
-    if (S.prio === i) out.push('indicata al direttore delle operazioni di spegnimento come priorità');
+    if (S.prio === i) out.push('segnalata alla sala operativa: vicino ci sono case e persone');
     if (lungo) out.push(c.rif ? 'riferimento per la telefonata: ' + c.rif : 'nessun riferimento vicino per la telefonata');
     return out;
   }
@@ -291,11 +426,20 @@
     var i;
     for (i = 0; i < cellEls.length; i++) {
       var b = cellEls[i];
-      b.innerHTML = svgCella(i);
-      b.setAttribute('aria-label', M.nomeCasella(i) + ': ' + parole(i, false).join(', '));
+      if (vista3d) {
+        var c = S.celle[i];
+        b.className = 'bai-cella bai-t-' + c.t + ' bai-h' + c.h + (c.stato === 'bruciato' ? ' bai-bruc' : '');
+        b.innerHTML = '<span class="bai-lato bai-lato-e"></span><span class="bai-lato bai-lato-o"></span>' + svgSuolo(i) + sagome(i);
+      } else {
+        b.className = 'bai-cella';
+        b.innerHTML = svgCella(i);
+      }
+      if (percorso[i]) b.className += ' bai-percorso';
+      b.setAttribute('aria-label', M.nomeCasella(i) + ': ' + parole(i, false).join(', ') + (percorso[i] ? ', percorso del fuoco' : ''));
       b.setAttribute('aria-selected', i === sel ? 'true' : 'false');
       b.setAttribute('tabindex', i === foc ? '0' : '-1');
     }
+    if (vista3d) provaFluidita();
   }
 
   function spostaFocus(i) {
@@ -346,7 +490,7 @@
   function zoomPredefinito() {
     var cont = $('mappa-contenitore');
     var larg = cont ? cont.clientWidth : 0, k, best = 0;
-    for (k = 0; k < ZOOM.length; k++) if (ZOOM[k] * W + 6 <= larg) best = k;
+    for (k = 0; k < ZOOM.length; k++) if (ZOOM[k] * W + 18 <= larg) best = k;
     return best;
   }
 
@@ -367,10 +511,12 @@
     var m = S.meteo.giorni[g === 0 ? 1 : g];
     $('h-giorno').textContent = g === 0 ? 'Preparazione' : 'Giorno ' + g + ' di ' + GIORNI;
     $('h-azioni').textContent = S.pa + ' su ' + S.paMax;
+    gettoni();
     $('h-vento').textContent = testoVento(m) + (g === 0 ? ' (previsto per il giorno 1)' : '');
     var fr = $('h-freccia-segno');
     fr.setAttribute('transform', 'rotate(' + (m.dir * 45) + ' 20 20)');
     fr.setAttribute('opacity', m.v === 0 ? '0.25' : '1');
+    $('h-freccia').setAttribute('class', 'bai-vento-' + m.v);
     var pe = $('h-peric');
     pe.textContent = nomePeric(m);
     pe.className = classePeric(m);
@@ -415,6 +561,37 @@
       righe.push(['Evacuazioni supportate', S.cont.evacuazioni]);
     }
     ul.innerHTML = righe.map(function (r) { return '<li><span>' + esc(r[0]) + '</span><strong>' + esc(r[1]) + '</strong></li>'; }).join('');
+    /* «+N» che sale e svanisce quando un conteggio cresce (solo decorazione) */
+    var lis = ul.children, nuovi = {}, k;
+    for (k = 0; k < righe.length; k++) {
+      var val = parseInt(String(righe[k][1]), 10), chiave = S.giorno === 0 ? 'p' : 'g';
+      chiave += righe[k][0];
+      nuovi[chiave] = val;
+      if (statoPrima !== null && typeof statoPrima[chiave] === 'number' && val > statoPrima[chiave] && !/fiamme|Squadre|Elicotteri/.test(righe[k][0])) {
+        sale(lis[k].lastChild, '+' + (val - statoPrima[chiave]), 'bai-sale-piu');
+      }
+    }
+    statoPrima = nuovi;
+  }
+
+  var statoPrima = null, gettoniPrima = -1;
+  function sale(el, testo, cls) {
+    if (!el || ridotto()) return;
+    var f = document.createElement('span');
+    f.className = 'bai-sale ' + cls;
+    f.setAttribute('aria-hidden', 'true');
+    f.textContent = testo;
+    el.appendChild(f);
+    setTimeout(function () { if (f.parentNode) f.parentNode.removeChild(f); }, 1300);
+  }
+  /* Gettoni delle azioni: pieni quelli ancora da spendere (solo decorazione,
+     il numero resta scritto accanto) */
+  function gettoni() {
+    var box = $('h-gettoni'), k, html = '';
+    for (k = 0; k < S.paMax; k++) html += '<span class="bai-gettone' + (k < S.pa ? ' pieno' : '') + '"></span>';
+    box.innerHTML = html;
+    if (gettoniPrima >= 0 && S.pa < gettoniPrima) sale($('h-azioni').parentNode, '\u2212' + (gettoniPrima - S.pa), 'bai-sale-meno');
+    gettoniPrima = S.pa;
   }
 
   function sincronizzaCronaca() {
@@ -442,7 +619,9 @@
   function pannello() {
     var descr = $('sel-descr'), box = $('azioni');
     box.innerHTML = '';
-    if (sel < 0) {
+    if (S.fine || bloccoAiuto) {
+      descr.textContent = S.fine ? 'La stagione è ferma.' : 'Leggi la spiegazione qui sopra, poi scegli come continuare.';
+    } else if (sel < 0) {
       descr.textContent = 'Nessuna casella scelta. Tocca la mappa.';
     } else {
       descr.textContent = M.nomeCasella(sel) + ': ' + parole(sel, true).join('; ') + '.';
@@ -488,7 +667,7 @@
     var av = $('b-avanti'), avt = $('b-avanti-testo');
     if (inPrep) avt.textContent = 'Inizia la stagione';
     else avt.textContent = S.giorno < GIORNI ? 'Fine giornata ' + S.giorno : 'Concludi la stagione';
-    av.setAttribute('aria-disabled', S.carta ? 'true' : 'false');
+    av.setAttribute('aria-disabled', (S.carta && S.modo === 'aiuto') || S.fine || bloccoAiuto ? 'true' : 'false');
     statoLista();
   }
 
@@ -498,26 +677,43 @@
     return cr;
   }
 
+  /* Decisioni con i cittadini.
+     Libera: nessun verdetto e nessun blocco; senza risposta, a fine giornata vale la risposta passiva.
+     Con aiuto: una risposta sbagliata viene spiegata subito e si sceglie di nuovo. */
   function disegnaCarta() {
     var box = $('carta');
     if (S.carta) {
-      var cr = cartaDef();
-      var html = '<h2 id="carta-titolo">Decisione: ' + esc(cr.titolo) + '</h2><p>' + esc(cr.testo) + '</p>' +
-        '<div role="group" aria-label="Come rispondi?">';
+      var cr = cartaDef(), aiuto = S.modo === 'aiuto';
+      var html = '<h2 id="carta-titolo">Decisione: ' + esc(cr.titolo) + '</h2><p>' + esc(cr.testo) + '</p>';
+      if (aiuto && cartaSpiega) {
+        html += '<div class="esito-ko" role="status"><p><strong>«' + esc(cartaSpiega.scelta) + '» non è la scelta giusta.</strong></p><p>' + esc(cr.perche) +
+          '</p><p class="small mb-0">Fonte: ' + esc(fontiTesto(cr.fonte)) + '. Scegli di nuovo.</p></div>';
+      }
+      html += '<div role="group" aria-label="Come rispondi?">';
       S.carta.ordine.forEach(function (idx, k) {
-        html += '<button type="button" class="btn btn-outline-primary bai-opz" data-k="' + k + '">' + esc(cr.opzioni[idx].t) + '</button>';
+        var via = aiuto && cartaScartate[k];
+        html += '<button type="button" class="btn btn-outline-primary bai-opz" data-k="' + k + '"' + (via ? ' aria-disabled="true"' : '') + '>' + esc(cr.opzioni[idx].t) + '</button>';
       });
-      html += '</div><p class="small mb-0">Prima di chiudere la giornata devi rispondere.</p>';
+      html += '</div><p class="small mb-0">' + (aiuto ? 'Con aiuto: rispondi prima di chiudere la giornata.' :
+        'Puoi rispondere ora o lasciarla aperta: se a fine giornata non c\'è risposta, succede ciò che succede senza nessun intervento.') + '</p>';
       box.innerHTML = html;
       mostra(box);
       Array.prototype.forEach.call(box.querySelectorAll('.bai-opz'), function (b) {
-        b.addEventListener('click', function () { rispondi(parseInt(b.getAttribute('data-k'), 10)); });
+        b.addEventListener('click', function () {
+          if (b.getAttribute('aria-disabled') === 'true') return;
+          rispondi(parseInt(b.getAttribute('data-k'), 10));
+        });
       });
     } else if (cartaEsito) {
-      box.innerHTML = '<h2 id="carta-titolo">Decisione: ' + esc(cartaEsito.titolo) + '</h2>' +
-        '<div class="' + (cartaEsito.ok ? 'esito-ok' : 'esito-ko') + '"><p><strong>' + (cartaEsito.ok ? 'Scelta giusta.' : 'Scelta sbagliata: domani avrai un\'azione in meno.') + '</strong></p>' +
-        '<p>' + esc(cartaEsito.perche) + '</p><p class="small mb-0">Fonte: ' + esc(fontiTesto(cartaEsito.fonte)) + '.</p></div>' +
-        '<button type="button" class="btn btn-primary bai-opz mt-2" id="carta-ok">Ho capito</button>';
+      if (cartaEsito.ok && S.modo === 'aiuto') {
+        box.innerHTML = '<h2 id="carta-titolo">Decisione: ' + esc(cartaEsito.titolo) + '</h2>' +
+          '<div class="esito-ok"><p><strong>Scelta giusta.</strong></p><p>' + esc(cartaEsito.perche) + '</p><p class="small mb-0">Fonte: ' + esc(fontiTesto(cartaEsito.fonte)) + '.</p></div>' +
+          '<button type="button" class="btn btn-primary bai-opz mt-2" id="carta-ok">Ho capito</button>';
+      } else {
+        box.innerHTML = '<h2 id="carta-titolo">Decisione: ' + esc(cartaEsito.titolo) + '</h2>' +
+          '<p class="mb-2">È stata scelta: «' + esc(cartaEsito.scelta) + '». Che cosa ha cambiato lo scopri alla fine della stagione.</p>' +
+          '<button type="button" class="btn btn-outline-primary bai-opz" id="carta-ok">Chiudi</button>';
+      }
       mostra(box);
       $('carta-ok').addEventListener('click', function () {
         cartaEsito = null; disegnaCarta(); pannello();
@@ -530,10 +726,25 @@
   }
 
   function rispondi(k) {
+    if (!S.carta) return;
+    var cr = cartaDef();
+    if (S.modo === 'aiuto') {
+      var op = cr.opzioni[S.carta.ordine[k]];
+      if (!op.ok) {
+        cartaScartate[k] = true;
+        cartaSpiega = { scelta: op.t };
+        annuncia('«' + op.t + '» non è la scelta giusta. ' + cr.perche + ' Scegli di nuovo.');
+        disegnaCarta();
+        var prima = $('carta').querySelector('.bai-opz[aria-disabled="false"], .bai-opz:not([aria-disabled])');
+        if (prima) prima.focus();
+        return;
+      }
+    }
     var es = M.rispondiCarta(S, k);
     if (!es) return;
+    cartaScartate = {}; cartaSpiega = null;
     cartaEsito = es;
-    annuncia((es.ok ? 'Scelta giusta. ' : 'Scelta sbagliata. ') + es.perche);
+    annuncia(S.modo === 'aiuto' ? 'Scelta giusta. ' + es.perche : 'È stata scelta: «' + es.scelta + '».');
     disegnaCarta();
     tutto();
     var okBtn = $('carta-ok');
@@ -550,7 +761,7 @@
   }
 
   function eseguiAzione(id) {
-    if (!S || sel < 0) return;
+    if (!S || sel < 0 || S.fine || bloccoAiuto) return;
     var r = M.esegui(S, id, sel);
     if (!r.ok) { annuncia(r.msg); return; }
     ultimaAzione = id;
@@ -561,43 +772,181 @@
     else if (document.activeElement === document.body && cellEls[sel]) cellEls[sel].focus();
   }
 
+  /* Copia della partita senza il generatore (che non si salva): serve a rigiocare una giornata */
+  function fotografa() { return JSON.stringify(S); }
+  function ripristina(snap) {
+    S = JSON.parse(snap);
+    S.rng = M.creaRng(((S.seme ^ (S.giorno * 2654435761)) >>> 0) || 1);
+    logIdx = 0; statoPrima = null; gettoniPrima = -1;
+    $('cronaca').innerHTML = '';
+    cartaEsito = null; cartaScartate = {}; cartaSpiega = null;
+  }
+
+  function nuovaGiornataAnnunciata() {
+    var m = S.meteo.giorni[S.giorno];
+    annuncia('Giorno ' + S.giorno + ' di ' + GIORNI + '. Vento ' + testoVento(m) + ', pericolosità ' + D.PERICOLO[M.pericolo(m)] + '. Hai ' + S.pa + ' azioni.');
+  }
+
   function avanti() {
-    if (!S || S.fine) return;
+    if (!S || S.fine || bloccoAiuto) return;
     if (S.giorno === 0) {
       M.iniziaGiorno(S, 1);
-      cartaEsito = null;
+      snapGiorno = fotografa();
+      cartaEsito = null; cartaScartate = {}; cartaSpiega = null;
       annuncia('Comincia la stagione. Giorno 1 di ' + GIORNI + '. Hai ' + S.pa + ' azioni.');
       disegnaCarta();
       tutto();
       if (S.carta) $('carta').focus();
       return;
     }
-    if (S.carta) { annuncia('Prima rispondi alla decisione.'); $('carta').focus(); return; }
-    cartaEsito = null;
-    var finita = M.fineGiorno(S);
-    if (finita) { fine(); return; }
-    var m = S.meteo.giorni[S.giorno];
-    annuncia('Giorno ' + S.giorno + ' di ' + GIORNI + '. Vento ' + testoVento(m) + ', pericolosità ' + D.PERICOLO[M.pericolo(m)] + '. Hai ' + S.pa + ' azioni.');
+    if (S.carta && S.modo === 'aiuto') { annuncia('Con aiuto: prima rispondi alla decisione.'); $('carta').focus(); return; }
+    cartaEsito = null; cartaScartate = {}; cartaSpiega = null;
+    snapPrima = snapGiorno;
+    var r = M.fineGiorno(S);
+    if (r === 'sconfitta') { ferma(); return; }
+    if (r === 'aiuto') { fermaAiuto(); return; }
+    if (r) { fine(); return; }
+    snapGiorno = fotografa();
+    nuovaGiornataAnnunciata();
     disegnaCarta();
     tutto();
     if (S.carta) $('carta').focus();
   }
 
+  function analisi() {
+    var es = S.esito;
+    if (S.sconfitta) S.esito = 'sconfitta';
+    var a = M.analisiErrore(S);
+    S.esito = es;
+    return a;
+  }
+  function segnaPercorso(a) {
+    percorso = {};
+    (a.percorso || []).forEach(function (i) { percorso[i] = true; });
+  }
+
+  /* Modalità libera: la scena si ferma, attenua i colori, compare un pannello neutro */
+  function ferma() {
+    var a = analisi();
+    segnaPercorso(a);
+    $('game').classList.add('bai-ferma');
+    sel = -1; cartaEsito = null;
+    disegnaCarta();
+    tutto();
+    nascondi($('b-avanti'));
+    var box = $('bai-stop');
+    box.innerHTML = '<p class="bai-stop-t"><strong>' + esc(a.titolo) + '</strong></p>' +
+      (a.dettaglio ? '<p>' + esc(a.dettaglio) + '</p>' : '') +
+      '<p class="small">Sulla mappa le caselle con il contorno bianco e nero segnano la strada fatta dal fuoco.</p>' +
+      '<button type="button" class="btn btn-primary" id="bai-stop-vai">Vedi che cosa è successo</button>';
+    mostra(box);
+    annuncia(a.titolo);
+    $('bai-stop-vai').addEventListener('click', fine);
+    box.focus();
+  }
+
+  /* Modalità con aiuto: nessuna sconfitta, si spiega subito e si può rigiocare la giornata */
+  var bloccoAiuto = false;
+  function fermaAiuto() {
+    var a = analisi(), gChiuso = S.sconfitta ? S.sconfitta.g : S.giorno;
+    segnaPercorso(a);
+    bloccoAiuto = true;
+    tutto();
+    var box = $('bai-aiuto-stop');
+    var g = snapPrima ? JSON.parse(snapPrima).giorno : gChiuso;
+    box.innerHTML = '<h2 id="aiuto-stop-titolo" class="h6">Fermiamoci un momento</h2>' +
+      '<p>' + esc(maiuscola(a.titolo.replace(/^Stagione interrotta: /, ''))) + '</p>' +
+      (a.dettaglio ? '<p>' + esc(a.dettaglio) + '</p>' : '') +
+      '<p><strong>Che cosa fare di diverso.</strong> ' + esc(a.fare) + '</p>' +
+      '<p><strong>Perché.</strong> ' + esc(a.perche) + (a.fonte ? ' <span class="small">(' + esc(fontiTesto(a.fonte)) + ')</span>' : '') + '</p>' +
+      '<p class="small">Sulla mappa le caselle con il contorno bianco e nero segnano la strada fatta dal fuoco.</p>' +
+      '<div class="bai-aiuto-bt">' +
+      (snapPrima ? '<button type="button" class="btn btn-primary" id="bai-rigioca">Rigioca la giornata ' + g + '</button>' : '') +
+      '<button type="button" class="btn btn-outline-primary" id="bai-continua">Continua la stagione</button></div>';
+    mostra(box);
+    annuncia('Con aiuto: ' + a.titolo);
+    if ($('bai-rigioca')) $('bai-rigioca').addEventListener('click', function () {
+      ripristina(snapPrima);
+      snapGiorno = snapPrima;
+      chiudiAiuto();
+      nuovaGiornataAnnunciata();
+      disegnaCarta();
+      tutto();
+      if (S.carta) $('carta').focus(); else if (cellEls[foc]) cellEls[foc].focus();
+    });
+    $('bai-continua').addEventListener('click', function () {
+      S.sconfitta = null;
+      chiudiAiuto();
+      if (S.fine) { fine(); return; }
+      snapGiorno = fotografa();
+      nuovaGiornataAnnunciata();
+      disegnaCarta();
+      tutto();
+      if (S.carta) $('carta').focus(); else if (cellEls[foc]) cellEls[foc].focus();
+    });
+    box.focus();
+  }
+  function maiuscola(t) { return t ? t.charAt(0).toUpperCase() + t.slice(1) : t; }
+  function chiudiAiuto() {
+    bloccoAiuto = false;
+    percorso = {};
+    var box = $('bai-aiuto-stop');
+    box.innerHTML = '';
+    nascondi(box);
+  }
+
+  function impostaModo(nuovo, salva) {
+    modo = nuovo === 'aiuto' ? 'aiuto' : 'libera';
+    if (S) S.modo = modo;
+    if (salva) { try { window.localStorage.setItem(MODO_CHIAVE, modo); } catch (e) { /* ignorato */ } }
+    Array.prototype.forEach.call(document.querySelectorAll('.bai-bt-modo'), function (b) {
+      b.setAttribute('aria-pressed', b.getAttribute('data-modo') === modo ? 'true' : 'false');
+    });
+    Array.prototype.forEach.call(document.querySelectorAll('input[name="bai-modo"]'), function (r) { r.checked = r.value === modo; });
+    if (S && !S.fine) { cartaScartate = {}; cartaSpiega = null; disegnaCarta(); pannello(); }
+  }
+
   /* ------------------------------------------------------------------ */
   /*  Fine della stagione                                                */
   /* ------------------------------------------------------------------ */
+  /* Mappa piccola con il percorso del fuoco (decorativa: c'è sempre l'elenco testuale) */
+  function miniMappa(perc) {
+    var L = 12, out = '<svg viewBox="0 0 ' + (W * L) + ' ' + (H * L) + '" width="' + (W * L * 2) + '" height="' + (H * L * 2) + '" role="presentation" focusable="false" class="bai-minimappa">';
+    S.celle.forEach(function (c, i) {
+      var x = (i % W) * L, y = Math.floor(i / W) * L;
+      var f = c.stato === 'bruciato' ? '#3a332b' : (c.stato === 'fuoco' ? '#c4561c' : FILL[c.t]);
+      out += '<rect x="' + x + '" y="' + y + '" width="' + L + '" height="' + L + '" fill="' + f + '" stroke="#ffffff" stroke-width=".4"/>';
+    });
+    if (perc.length > 1) {
+      var pts = perc.map(function (i) { return ((i % W) * L + L / 2) + ',' + (Math.floor(i / W) * L + L / 2); }).join(' ');
+      out += '<polyline points="' + pts + '" fill="none" stroke="#ffffff" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>';
+      out += '<polyline points="' + pts + '" fill="none" stroke="#1d1a16" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="3 2"/>';
+    }
+    perc.forEach(function (i, k) {
+      if (k !== 0 && k !== perc.length - 1) return;
+      var cx = (i % W) * L + L / 2, cy = Math.floor(i / W) * L + L / 2;
+      out += '<circle cx="' + cx + '" cy="' + cy + '" r="4.2" fill="#ffffff" stroke="#1d1a16" stroke-width="1.2"/>' +
+        '<text x="' + cx + '" y="' + (cy + 2.6) + '" font-size="7" font-family="sans-serif" font-weight="700" text-anchor="middle" fill="#1d1a16">' + (k === 0 ? '1' : '2') + '</text>';
+    });
+    return out + '</svg>';
+  }
+
   function fine() {
-    var p = S.punteggio;
-    $('final-punti').textContent = p.totale;
-    $('final-max').textContent = p.max;
-    $('end-parti').innerHTML = p.parti.map(function (x) {
+    var p = S.punteggio || M.punteggio(S);
+    var a = analisi();
+    var vinto = S.esito !== 'sconfitta';
+    nascondi($('bai-stop'));
+    $('game').classList.remove('bai-ferma');
+    percorso = {};
+
+    var parti = '<p class="small">Una misura per chi vuole rivedere la stagione, non una classifica.</p>' + p.parti.map(function (x) {
       var perc = Math.round(100 * x.val / x.max);
       return '<div class="bai-parte"><span>' + esc(x.nome) + '</span><span class="barra" aria-hidden="true"><span style="width:' + perc + '%"></span></span><span class="n">' + x.val + ' / ' + x.max + '</span></div>';
     }).join('');
 
     var fatti = [];
     var cont = S.cont, tot = S.totali;
-    fatti.push('Persone che avrebbero avuto ancora bisogno di un avviso: ' + cont.coinvolte + '.');
+    if (cont.coinvolte > 0) fatti.push('Alcune persone avrebbero avuto ancora bisogno di un avviso.');
     fatti.push('Case e borghi toccati dal fuoco: ' + cont.caseperse + ' su ' + tot.case + '.');
     fatti.push('Bosco, prati e coltivi bruciati: ' + S.bruciato + ' caselle su ' + tot.veg + '.');
     fatti.push('Segnalazioni al 112: ' + cont.segnalazioni + '; avvisi alla popolazione: ' + cont.avvisi + '; evacuazioni supportate: ' + cont.evacuazioni + '.');
@@ -607,33 +956,54 @@
     fatti.push(elencoCause.length ? 'Come sono nati gli incendi: ' + elencoCause.join('; ') + '.' : 'In questa stagione non è nato nessun incendio.');
     if (cont.evitati) fatti.push('Comportamenti a rischio evitati grazie alla campagna informativa: ' + cont.evitati + '.');
     var ok = S.risposteCarte.filter(function (x) { return x.ok; }).length;
-    if (S.risposteCarte.length) fatti.push('Decisioni giuste con i cittadini: ' + ok + ' su ' + S.risposteCarte.length + '.');
+    if (S.risposteCarte.length) fatti.push('Decisioni prese con i cittadini: ' + S.risposteCarte.length + ', di cui ' + ok + ' come prevede la buona regola.');
     fatti.push('Nella realtà il piano di emergenza si prepara insieme alla protezione civile del Comune.');
-    $('end-fatti').innerHTML = fatti.map(function (t) { return '<li>' + esc(t) + '</li>'; }).join('');
 
-    $('end-lezioni').innerHTML = D.LEZIONI.map(function (l) {
+    var lezioni = '<ul>' + D.LEZIONI.map(function (l) {
       return '<li>' + esc(l.t) + ' <span class="small text-muted">(' + esc(fontiTesto(l.f)) + ')</span></li>';
-    }).join('');
-
+    }).join('') + '</ul>';
     var bosco = 0;
     S.celle.forEach(function (c) { if (c.t === 'bosco' && c.stato === 'bruciato') bosco++; });
-    var art = $('end-art10');
     if (bosco > 0) {
       var vinc = null;
       D.LEZIONI.forEach(function (l) { if (l.id === 'vincoli') vinc = l; });
-      art.textContent = 'Nella realtà un bosco bruciato non torna com\'era subito. ' + vinc.t + ' (' + fontiTesto(vinc.f) + ')';
-      mostra(art);
-    } else { nascondi(art); }
-
-    $('end-codice').textContent = 'Codice di questa stagione: ' + S.seme + '. Ogni nuova stagione ha una mappa e un meteo diversi.';
-
-    nascondi($('game')); nascondi($('intro')); mostra($('end'));
-    if (window.GiochiUtil && typeof window.GiochiUtil.salvaEMostraAttestato === 'function') {
-      try { window.GiochiUtil.salvaEMostraAttestato('brigata-anti-incendio', p.totale, p.max, '#end'); } catch (e) { /* l'attestato è accessorio */ }
+      if (vinc) lezioni += '<p class="small mb-0">Nella realtà un bosco bruciato non torna com\'era subito. ' + esc(vinc.t) + ' (' + esc(fontiTesto(vinc.f)) + ')</p>';
     }
-    var t = $('end-titolo');
-    t.focus();
-    if (t.scrollIntoView) t.scrollIntoView({ block: 'start' });
+
+    var seme = S.seme, tentativo = S.tentativo || 0;
+    nascondi($('game')); nascondi($('intro')); mostra($('end'));
+    if (vinto && window.GiochiPC && typeof window.GiochiPC.salvaRisultato === 'function') {
+      try { window.GiochiPC.salvaRisultato('brigata-anti-incendio', p.totale, p.max); } catch (e) { /* accessorio */ }
+    }
+    window.EsitoPartita.mostra('#end-esito', {
+      esito: a.esito === 'sconfitta' ? 'sconfitta' : 'vittoria',
+      titolo: a.titolo,
+      dettaglio: a.dettaglio,
+      momento: a.momento,
+      fare: a.fare,
+      perche: a.perche,
+      fonte: a.fonte ? fontiTesto(a.fonte) : '',
+      ricordare: a.ricordare,
+      altri: a.altri,
+      bene: a.bene,
+      diario: S.log.map(function (e) { return (e.g === 0 ? 'Preparazione' : 'Giorno ' + e.g) + ': ' + e.t; }),
+      linea: (a.linea || []).map(function (x) { return { quando: x.g <= 0 ? 'Preparazione' : 'Giorno ' + x.g, testo: x.t }; }),
+      lineaSvg: (a.percorso && a.percorso.length > 1) ? miniMappa(a.percorso) : '',
+      sezioni: [
+        { titolo: 'Che cosa è successo nella stagione', html: '<ul>' + fatti.map(function (t) { return '<li>' + esc(t) + '</li>'; }).join('') + '</ul>' },
+        { titolo: 'Che cosa ricordare', html: lezioni },
+        { titolo: 'La stagione in sei parti', html: parti }
+      ],
+      protezioneCivile: true,
+      corsi: { testo: 'Formazione e corsi della Protezione Civile', href: '/formazione/' },
+      codice: 'Codice di questa stagione: ' + seme + '.',
+      riprova: function () { inizia({ seme: seme, tentativo: tentativo + 1 }); },
+      nuovo: function () { inizia(); },
+      conAiuto: function () { impostaModo('aiuto', true); inizia({ seme: seme, tentativo: tentativo + 1 }); },
+      etichette: { riprova: 'Riprova la stessa stagione', nuovo: 'Nuova stagione' },
+      attestato: { idGioco: 'brigata-anti-incendio' },
+      esci: { testo: 'Torna ai giochi', href: '../index.html' }
+    });
   }
 
   /* ------------------------------------------------------------------ */
@@ -643,32 +1013,32 @@
     function v(inner, bg) { return '<svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect width="100" height="100" fill="' + bg + '"/>' + inner + '</svg>'; }
     function t(nome) { return '<use href="#t-' + nome + '" width="100" height="100"/>'; }
     var voci = [
-      [v(t('bosco'), FILL.bosco), 'Bosco: vegetazione media'],
-      [v(t('prato'), FILL.prato), 'Prato e incolto secco: brucia in fretta'],
-      [v(t('coltivo'), FILL.coltivo), 'Oliveto o vigneto: brucia meno, ma l\'erba secca tra le file sì'],
-      [v(t('casa'), FILL.casa), 'Casa isolata'],
-      [v(t('borgo'), FILL.borgo), 'Borgo'],
-      [v(t('lago'), FILL.lago), 'Lago: non brucia'],
-      [v('<path d="M0 50 H100" stroke="#8d8472" stroke-width="22"/><path d="M0 50 H100" stroke="#faf7ee" stroke-width="13"/>', FILL.strada), 'Strada'],
-      [v(t('roccia'), FILL.roccia), 'Terreno roccioso: non brucia'],
-      [v('<path d="M5 9 H22 M5 16 H22 M5 23 H22" stroke="#3b2f18" stroke-width="3.5" stroke-linecap="round"/><rect width="100" height="100" fill="#3b2f18" opacity=".15"/>', FILL.bosco), 'Tacche in alto a sinistra: più tacche, più in alto (il fuoco sale in fretta)'],
-      [v('<rect x="60" y="43" width="9" height="9" fill="#7a5a12" stroke="#fff" stroke-width="1.5"/><rect x="72" y="43" width="9" height="9" fill="#7a5a12" stroke="#fff" stroke-width="1.5"/>', FILL.bosco), 'Quadratini in basso a destra: vegetazione secca (1 poca, 3 molta)'],
+      [v(t('bosco'), BG('bosco')), 'Bosco: vegetazione media'],
+      [v(t('prato'), BG('prato')), 'Prato e incolto secco: brucia in fretta'],
+      [v(t('coltivo'), BG('coltivo')), 'Oliveto o vigneto: brucia meno, ma l\'erba secca tra le file sì'],
+      [v(t('casa'), BG('casa')), 'Casa isolata'],
+      [v(t('borgo'), BG('borgo')), 'Borgo'],
+      [v(t('lago'), BG('lago')), 'Lago: non brucia'],
+      [v('<path d="M0 50 H100" stroke="#8d8472" stroke-width="22"/><path d="M0 50 H100" stroke="#faf7ee" stroke-width="13"/>', BG('strada')), 'Strada'],
+      [v(t('roccia'), BG('roccia')), 'Terreno roccioso: non brucia'],
+      [v('<rect width="100" height="100" fill="#3b2f18" opacity=".15"/><path d="M5 9 H22 M5 16 H22 M5 23 H22" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity=".85"/><path d="M5 9 H22 M5 16 H22 M5 23 H22" stroke="#3b2f18" stroke-width="3.5" stroke-linecap="round"/>', BG('bosco')), 'Tacche in alto a sinistra: più tacche, più in alto (il fuoco sale in fretta)'],
+      [v('<rect x="60" y="43" width="9" height="9" fill="#7a5a12" stroke="#fff" stroke-width="1.5"/><rect x="72" y="43" width="9" height="9" fill="#7a5a12" stroke="#fff" stroke-width="1.5"/>', BG('bosco')), 'Quadratini in basso a destra: vegetazione secca (1 poca, 3 molta)'],
       [v(G.fiamme(2) + G.bordoFuoco + G.tag112, '#f6b88f'), 'Incendio avvistato: fiamme (più sono, più è intenso), bordo tratteggiato; «112» = già segnalato'],
-      [v(G.spento + G.braci, FILL.bosco), 'Zona spenta con braci: può riprendere, va bonificata'],
-      [v(G.bruciato + G.croce, '#34312d'), 'Zona bruciata'],
-      [v(G.taglio, FILL.bosco), 'Viale tagliafuoco'],
-      [v(G.vasca, FILL.bosco), 'Punto d\'acqua (anello tratteggiato: rifornito oggi)'],
-      [v(G.vedetta, FILL.bosco), 'Posto di avvistamento'],
-      [v(G.staz, FILL.strada), 'Distaccamento dei Vigili del Fuoco'],
-      [v(G.blocco, FILL.strada), 'Strada interrotta'],
-      [v(G.fascia + t('casa'), FILL.casa), 'Fascia di sicurezza attorno alla casa'],
-      [v(G.persona('ignara'), FILL.casa), 'Persone non avvisate'],
-      [v(G.persona('allertata'), FILL.casa), 'Persone avvisate'],
-      [v(G.persona('evacuando'), FILL.casa), 'Evacuazione in corso'],
-      [v(G.persona('evacuata'), FILL.casa), 'Persone al sicuro'],
-      [v(G.escursionisti('ignara'), FILL.bosco), 'Escursionisti (non avvisati)'],
-      [v(G.pattuglia, FILL.bosco), 'Pattuglia di avvistamento di oggi'],
-      [v(G.prio, FILL.bosco), 'Zona indicata come priorità al direttore delle operazioni di spegnimento']
+      [v(G.spento + G.braci, BG('bosco')), 'Zona spenta con braci: può riprendere, va bonificata'],
+      [v(G.bruciato + G.croce, '#2c2925'), 'Zona bruciata'],
+      [v(G.taglio, BG('bosco')), 'Viale tagliafuoco'],
+      [v(G.vasca, BG('bosco')), 'Punto d\'acqua (anello tratteggiato: rifornito oggi)'],
+      [v(G.vedetta, BG('bosco')), 'Posto di avvistamento'],
+      [v(G.staz, BG('strada')), 'Distaccamento dei Vigili del Fuoco'],
+      [v(G.blocco, BG('strada')), 'Strada interrotta'],
+      [v(G.fascia + t('casa'), BG('casa')), 'Fascia di sicurezza attorno alla casa'],
+      [v(G.persona('ignara'), BG('casa')), 'Persone non avvisate'],
+      [v(G.persona('allertata'), BG('casa')), 'Persone avvisate'],
+      [v(G.persona('evacuando'), BG('casa')), 'Evacuazione in corso'],
+      [v(G.persona('evacuata'), BG('casa')), 'Persone al sicuro'],
+      [v(G.escursionisti('ignara'), BG('bosco')), 'Escursionisti (non avvisati)'],
+      [v(G.pattuglia, BG('bosco')), 'Pattuglia di avvistamento di oggi'],
+      [v(G.prio, BG('bosco')), 'Zona segnalata alla sala operativa: vicino ci sono case e persone']
     ];
     $('legenda').innerHTML = voci.map(function (x) { return '<li>' + x[0] + '<span>' + esc(x[1]) + '</span></li>'; }).join('');
   }
@@ -676,14 +1046,19 @@
   /* ------------------------------------------------------------------ */
   /*  Avvio                                                              */
   /* ------------------------------------------------------------------ */
-  function inizia() {
-    S = nuovaStagione();
+  function inizia(opz) {
+    opz = opz || {};
+    opz.modo = modo;
+    S = nuovaStagione(opz);
     sceltaSeme = S.seme;
     sel = -1;
     foc = Math.floor(H / 2) * W + Math.floor(W / 2);
     logIdx = 0;
-    cartaEsito = null;
+    cartaEsito = null; cartaScartate = {}; cartaSpiega = null;
+    snapGiorno = null; snapPrima = null; percorso = {}; bloccoAiuto = false;
+    nascondi($('bai-stop')); chiudiAiuto(); mostra($('b-avanti')); $('game').classList.remove('bai-ferma');
     $('cronaca').innerHTML = '';
+    statoPrima = null; gettoniPrima = -1;
     costruisciMappa();
     nascondi($('intro')); nascondi($('end')); mostra($('game'));
     impostaZoom(zoomPredefinito());
@@ -699,8 +1074,22 @@
   }
 
   function collega() {
-    $('start').addEventListener('click', inizia);
-    $('restart').addEventListener('click', inizia);
+    try { if (window.localStorage.getItem(MODO_CHIAVE) === 'libera') modo = 'libera'; } catch (e) { /* ignorato */ }
+    impostaModo(modo, false);
+    $('start').addEventListener('click', function () {
+      var r = document.querySelector('input[name="bai-modo"]:checked');
+      impostaModo(r ? r.value : 'aiuto', true);
+      inizia();
+    });
+    Array.prototype.forEach.call(document.querySelectorAll('input[name="bai-modo"]'), function (r) {
+      r.addEventListener('change', function () { if (r.checked) impostaModo(r.value, true); });
+    });
+    Array.prototype.forEach.call(document.querySelectorAll('.bai-bt-modo'), function (b) {
+      b.addEventListener('click', function () {
+        impostaModo(b.getAttribute('data-modo'), true);
+        annuncia(modo === 'aiuto' ? 'Modalità con aiuto: nessuna interruzione, le spiegazioni arrivano subito.' : 'Modalità libera: puoi sbagliare e scopri alla fine che cosa è successo.');
+      });
+    });
     $('b-avanti').addEventListener('click', avanti);
     $('b-campagna').addEventListener('click', function () {
       if (!S || this.getAttribute('aria-disabled') === 'true') return;
@@ -713,6 +1102,13 @@
     $('z-meno').addEventListener('click', function () { impostaZoom(zoomIdx - 1); });
     $('z-piu').addEventListener('click', function () { impostaZoom(zoomIdx + 1); });
     $('z-reset').addEventListener('click', function () { impostaZoom(zoomPredefinito()); });
+    $('z-vista').addEventListener('click', function () {
+      vista3d = !vista3d;
+      try { window.localStorage.setItem(VISTA_CHIAVE, vista3d ? '3d' : 'alto'); } catch (e) { /* ignorato */ }
+      applicaVista();
+      if (S) aggiornaCelle();
+    });
+    applicaVista();
     $('mappa').addEventListener('click', function (e) {
       var t = e.target;
       while (t && t !== this && !(t.classList && t.classList.contains('bai-cella'))) t = t.parentNode;
@@ -720,6 +1116,8 @@
       scegli(parseInt(t.getAttribute('data-i'), 10), true);
     });
     $('mappa').addEventListener('keydown', tastiera);
+    /* anche quando la mappa torna in vista scorrendo, perché fuori vista non costa */
+    window.addEventListener('scroll', function () { if (S) provaFluidita(); }, { passive: true });
     legenda();
   }
 

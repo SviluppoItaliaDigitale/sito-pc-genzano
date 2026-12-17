@@ -25,6 +25,25 @@ Verifica fatta il **16/12/2026** leggendo le fonti primarie in sessione. Ogni re
 - Squadre, attrezzature, sede, tempi di viaggio (1 unità di mappa ≈ 3 m, 25 km/h), stanchezza e riposo, scorte di sacchi di sabbia, gravità e tempi massimi sono **inventati per giocare**. Le segnalazioni sono inventate; i luoghi sono i punti della mappa (`/giochi/genzano-si-prepara/luoghi.json`, aree di attesa AA, di ammassamento AS e di ricovero AR del Piano comunale). La «sede» è collocata sul Municipio solo per comodità: non è la sede reale del Gruppo.
 - La suddivisione «volontari sì / ente no» di ogni tipo di segnalazione è una scelta didattica: nella realtà molti casi hanno più risposte.
 
+## Conseguenze e sconfitte: regole di gioco (17/12/2026)
+
+Tutti i numeri di questa sezione sono **regole di gioco inventate**, scelte per rendere la partita giusta e leggibile; nessuno descrive tempi o procedure reali.
+
+- **Due modalità.** «Libera»: il turno si può interrompere e il perché si legge alla fine. «Con aiuto»: il turno non si interrompe mai e il perché arriva subito, con il tempo fermo. Dal 17/12/2026 la modalità di partenza è «Con aiuto», come negli altri giochi, su parere dello psicologo dell'emergenza; chi vuole sceglie «Libera».
+- **Quando il turno si interrompe (solo in «Libera»).** Solo se scade il tempo di una segnalazione con persone in pericolo (auto in acqua, albero o frana su un'auto con persone, malore, persona con ossigeno senza corrente, persona al freddo; cornicione pericolante e principio d'incendio quando sono diventati di gravità alta), oppure di una segnalazione vera chiusa per errore come «non confermata» e poi richiamata. Nessun altro errore interrompe il turno.
+- **Tempo massimo di una segnalazione:** 50, 32 o 18 minuti di gioco per gravità bassa, media o alta (un decimo in meno con allerta rossa).
+- **Ente sbagliato:** l'ente risponde dopo 4–6 minuti di gioco che il caso non è suo e la segnalazione torna alla sala, con il tempo che continua a scorrere.
+- **Segnalazione vera chiusa per errore:** la stessa persona richiama dopo 5–8 minuti di gioco e la gravità sale di un livello.
+- **Segnalazione lasciata scadere (senza persone in pericolo):** si trasforma nel problema successivo della catena (acqua che sale → traffico da fermare → auto in acqua; frana o fosso → strada da chiudere; cornicione → pezzo caduto, gravità alta) oppure sale di gravità; alla gravità alta resta «senza risposta» e il turno continua.
+- **Persona con specifiche necessità:** diventa un malore solo se la prima segnalazione conteneva già indizi chiari (si sentiva debole, non risponde al telefono). Senza indizi non peggiora.
+- **Squadra mandata al posto sbagliato (in «Libera»):** parte comunque, arriva, racconta che cosa vede e che cosa non può fare (i volontari non entrano in acqua, non salgono su strutture pericolanti, non spengono incendi, non fanno diagnosi, non regolano il traffico, non intervengono sulle reti), poi rientra. Il tempo perso è la conseguenza.
+- **«Con aiuto»:** l'avviso arriva quando a una segnalazione con persone in pericolo restano 5 minuti di gioco; se scade, il suo tempo si allunga della metà.
+- **Partita giusta:** due segnalazioni di gravità alta arrivano ad almeno 6 minuti di gioco di distanza. Prova su 30 partite (semi 1–30) con un giocatore automatico che fa una scelta corretta ogni 2,5 minuti di gioco: 0 turni interrotti su 30. Lo stesso giocatore senza fare niente: 30 interrotti su 30.
+- **Indicatore «Persone in attesa di soccorso»:** conta le segnalazioni con persone in pericolo ancora da passare all'ente giusto.
+- **Tempo:** velocità «Lentissima» = 15 secondi reali per minuto di gioco (dieci volte più lenta di «Normale»); «Tempo a passi» ferma il gioco a ogni novità; Pausa anche con il tasto Esc.
+- **Niente punteggio e niente classifica.** Alla fine: il momento decisivo, che cosa fare di diverso, il perché con la fonte, una cosa da ricordare. L'attestato di partecipazione si ottiene con qualunque esito.
+- **Testi di chiusura,** uguali per ogni esito: «Nella realtà l'esito dipende da molte cose, non solo da chi aiuta.», «Nel gioco puoi riprovare tutte le volte che vuoi. Nella realtà ci si prepara prima, insieme: famiglia, scuola e Protezione Civile.», «In un'emergenza vera chiama il 112.»
+
 ## Mappa
 
 Dati © OpenStreetMap contributors, licenza ODbL, dalla mappa già usata da «Genzano si prepara» (`/giochi/genzano-si-prepara/mappa-genzano.svg`, non copiata ma collegata).
@@ -34,3 +53,7 @@ Dati © OpenStreetMap contributors, licenza ODbL, dalla mappa già usata da «Ge
 Prima lettura: DA CORREGGERE (temporali rossi, caldo senza allerta regionale, fonte delle fasi, citazione degli artt. 6 e 12, ruoli di Polizia Locale e Sindaco, 112, controllo della persona anziana, sicurezza del presidio del fosso, segni di simulazione). Tutto applicato il 16/12/2026.
 
 - 16/12/2026, dopo la revisione automatica della PR #2291: l'ente si chiama «Soccorso sanitario» e non «118». Nel Lazio come numero di emergenza si indica solo il 112 (regola del sito, AGENTS.md); le citazioni del DPR 27/03/1992 qui sopra restano come fonte.
+
+## Immagini
+
+Sfondi: illustrazioni generate, luoghi immaginari, 17/12/2026 (`img/copertina.jpg`, usata come copertina e, attenuata, come fondale della partita).

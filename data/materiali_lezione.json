@@ -4649,7 +4649,7 @@
   },
   {
    "tipo": "gioco",
-   "titolo": "Brigata anti-incendio",
+   "titolo": "Squadra antincendio",
    "url": "/giochi/ragazzi/brigata-anti-incendio/",
    "fasce": [
     "secondaria1",
@@ -4719,7 +4719,7 @@
    "temi": [
     "terremoto"
    ],
-   "desc": "Gioco d'azione a stanze per ragazzi dagli 11 anni: arriva la scossa, ti ripari, esci con prudenza e raggiungi un'area di attesa vera di Genzano. Ogni partita è diversa.",
+   "desc": "Gioco d'azione a stanze dagli 11 anni (sotto gli 11 con un adulto e la modalità «Con aiuto»): arriva la scossa, ti ripari, esci con prudenza e raggiungi un'area di attesa vera di Genzano. Ogni partita è diversa.",
    "facilitata": false
   },
   {

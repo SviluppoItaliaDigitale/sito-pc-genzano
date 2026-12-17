@@ -69,6 +69,7 @@
 .so-squadra.pronta { border-color: var(--so-blu); background: #eaf3ff; }
 .so-squadra[aria-disabled="true"] { background: #f1f3f6; cursor: not-allowed; }
 .so-sq-nome { display: block; font-weight: 700; }
+.so-sq-lett::before { content: attr(data-l); }
 .so-sq-lett { display: inline-flex; align-items: center; justify-content: center; width: 26px; height: 26px; border-radius: 4px; background: var(--so-blu); color: #fff; font-weight: 700; margin-right: .25rem; }
 .so-sq-cap, .so-sq-stato, .so-sq-eta, .so-fat-txt { display: block; font-size: .85rem; color: #2c3a4a; overflow-wrap: anywhere; }
 .so-sq-eta { font-weight: 600; }
@@ -106,5 +107,193 @@
 #game-h:focus { outline: none; }
 .so-body #stato-pausa { color: #0a2540; }
 
-/* movimento: nessuna animazione decorativa; rispetto comunque della preferenza */
+/* ==================================================================
+   Grafica da gioco (17/12/2026): copertina, fondale della sala, HUD.
+   Solo presentazione. Testi sempre su fondo pieno; contrasti misurati ≥ 4.5:1.
+   ================================================================== */
+
+/* entrata delle schermate */
+@keyframes so-entra { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+.so-body #intro:not(.hide), .so-body #game:not(.hide), .so-body #end:not(.hide) { animation: so-entra .22s ease-out; }
+
+/* copertina: immagine a tutta larghezza del pannello, titolo su fascia piena */
+.so-intro, .so-fine { overflow: hidden; }
+.so-copertina { position: relative; margin: -1.2rem -1.2rem 1.2rem; background: #1b2c44; }
+.so-copertina-img { display: block; width: 100%; height: auto; max-height: 440px; object-fit: cover; object-position: 50% 45%; }
+.so-copertina-fine .so-copertina-img { max-height: 240px; }
+.so-fascia { position: absolute; left: 0; bottom: 0; max-width: 70%; padding: .9rem 1.4rem 1rem; background: #003366; border-top-right-radius: 12px; border-top: 4px solid #ffd84d; }
+.so-body .so-fascia h2 { color: #fff; margin: 0; font-size: 2.2rem; font-weight: 700; line-height: 1.1; }
+.so-didascalia { color: #dbe6f2; font-size: .8rem; margin-top: .35rem; }
+@media (max-width: 700px) {
+  .so-fascia { position: static; max-width: none; border-radius: 0; padding: .7rem 1.2rem .8rem; }
+  .so-body .so-fascia h2 { font-size: 1.6rem; }
+}
+.so-start { font-size: 1.25rem; font-weight: 700; padding: .85rem 2rem; min-height: 56px; border-radius: 10px;
+  box-shadow: 0 6px 0 #00264d, 0 10px 22px rgba(0, 38, 77, .3); transition: transform .15s ease, box-shadow .15s ease; }
+.so-start:hover:not(:disabled), .so-start:focus:not(:disabled) { transform: translateY(-2px); box-shadow: 0 8px 0 #00264d, 0 14px 26px rgba(0, 38, 77, .34); }
+.so-start:active:not(:disabled) { transform: translateY(4px); box-shadow: 0 2px 0 #00264d, 0 4px 10px rgba(0, 38, 77, .3); }
+.so-risultato strong { font-size: 2.4rem; color: #003366; font-variant-numeric: tabular-nums; }
+
+/* fondale della partita: la sala illustrata, attenuata e sfocata, sotto un velo scuro */
+.so-game { position: relative; padding: 1rem; border-radius: 14px; background: #0a1a2e; overflow: hidden; }
+.so-game::before { content: ''; position: absolute; top: -24px; right: -24px; bottom: -24px; left: -24px; z-index: 0;
+  background: #0a1a2e url(img/copertina.jpg) 60% 40% / cover no-repeat; filter: blur(4px) brightness(.8); }
+.so-game::after { content: ''; position: absolute; top: 0; right: 0; bottom: 0; left: 0; z-index: 0; background: rgba(5, 16, 32, .38); }
+.so-game > .rag-panel, .so-game > .so-layout, .so-game > .so-didascalia-fondale { position: relative; z-index: 1; }
+.so-didascalia-fondale { display: table; margin: .2rem 0 0 auto; padding: .2rem .6rem; font-size: .78rem; color: #dbe6f2; background: #0b1f3a; border-radius: 6px; }
+@media (max-width: 575px) { .so-game { padding: .6rem; margin: 0 -.4rem; border-radius: 10px; } }
+
+/* HUD: pannello scuro da centrale operativa */
+.so-game .so-barra { background: #0b1f3a; border: 1px solid #2c4f7c; box-shadow: 0 8px 24px rgba(0, 0, 0, .35); color: #fff; }
+.so-game .so-fase { color: #c9d6e6; font-size: .9rem; }
+.so-badge { font-size: 1.05rem; padding: .5rem .95rem; border-radius: 999px; box-shadow: 0 3px 0 rgba(0, 0, 0, .35); border-width: 2px; }
+.so-badge.liv-gialla { border-color: #fff3b0; }
+.so-badge.liv-arancione { border-color: #ffd3a6; }
+.so-badge.liv-rossa { border-color: #ff9aa8; }
+.so-stato-num { align-items: stretch; grid-gap: .6rem; gap: .6rem; color: #fff; }
+.so-display { position: relative; display: inline-flex; flex-direction: column; justify-content: center; min-width: 7.2rem; padding: .3rem .8rem .35rem;
+  background: #04101f; border: 1px solid #36597f; border-radius: 10px; box-shadow: inset 0 2px 8px rgba(0, 0, 0, .6); line-height: 1.05; }
+.so-et { font-size: .78rem; font-weight: 600; color: #b8c7da; }
+.so-display strong { font-size: 2rem; font-weight: 700; font-variant-numeric: tabular-nums; letter-spacing: .02em; }
+.so-orologio strong { color: #8fe3ff; }
+.so-attesa strong { color: #ffd84d; }
+.so-attesa .so-et { max-width: 9rem; white-space: normal; line-height: 1.15; }
+.so-sacchi { display: inline-flex; align-items: center; align-self: center; padding: .35rem .8rem; border-radius: 999px; background: #1d3a5f; border: 1px solid #4a72a3; font-weight: 600; font-size: .9rem; }
+.so-sacchi:empty { display: none; }
+.so-game .so-avanz { height: 12px; background: #1d3557; border: 1px solid #36597f; }
+.so-game .so-avanz > div { background: #4fc3ff; transition: width .4s ease; }
+.so-game .so-vel-et { color: #fff; }
+.so-game .so-controlli .btn { color: #fff; background: transparent; border: 2px solid #8fb8e8; box-shadow: none; font-weight: 600; border-radius: 8px; transition: transform .15s ease, background-color .15s ease; }
+.so-game .so-controlli .btn:hover { background: #1d3a5f; }
+.so-game .so-controlli .btn:active { transform: translateY(1px); }
+.so-game .so-vel[aria-pressed="true"], .so-game #btn-pausa[aria-pressed="true"] { background: #fff; color: #003366; border-color: #fff; }
+.so-game .so-controlli .btn:focus, .so-game .so-ruoli summary:focus { outline: 3px solid #ffd84d; outline-offset: 2px; }
+.so-game .so-ruoli summary { color: #fff; }
+.so-game .so-ruoli ul { color: #fff; }
+.so-game .so-ruoli .so-fonte { color: #c9d6e6; }
+
+/* pannelli: fascia del titolo blu istituzionale */
+.so-game .so-layout > section { box-shadow: 0 8px 24px rgba(0, 0, 0, .3); border: 0; overflow: hidden; }
+.so-body .so-layout > section > h3 { margin: -1.2rem -1.2rem .9rem; padding: .6rem 1.2rem; background: #003366; color: #fff; font-size: 1.05rem; border-bottom: 3px solid #4fc3ff; }
+
+/* segnalazioni come «ticket» */
+.so-elenco { padding: 2px 4px 2px 2px; }
+.so-elenco li { margin-bottom: .55rem; }
+.so-seg { border-width: 1px; border-color: #b5c2d1; border-radius: 10px; box-shadow: 0 2px 0 #c7d1dd, 0 4px 10px rgba(0, 30, 60, .1); transition: transform .15s ease, box-shadow .15s ease; overflow: hidden; }
+.so-seg:hover, .so-seg:focus { transform: translateY(-2px); box-shadow: 0 4px 0 #c7d1dd, 0 8px 16px rgba(0, 30, 60, .16); }
+.so-seg:active { transform: translateY(1px); box-shadow: 0 1px 0 #c7d1dd; }
+.so-seg-num { min-width: 52px; font-size: 1.4rem; border-radius: 0; }
+.so-seg-corpo { flex: 1 1 auto; padding: .45rem .7rem .5rem; }
+.so-seg-tit { font-size: 1rem; }
+.so-seg.urgente { border-color: #b3001b; animation: so-urgente 1.2s ease-in-out infinite; }
+@keyframes so-urgente { 0%, 100% { box-shadow: 0 0 0 0 rgba(179, 0, 27, .45); } 50% { box-shadow: 0 0 0 4px rgba(179, 0, 27, .25); } }
+.so-seg.attiva { border-color: #003366; background: #e6f0fb; box-shadow: inset 0 0 0 2px #003366, 0 4px 12px rgba(0, 30, 60, .18); }
+.so-seg-timer { display: block; height: 6px; margin-top: .35rem; background: #dfe6ee; border-radius: 999px; overflow: hidden; }
+.so-seg-timer-riemp { display: block; height: 100%; width: 100%; background: #198754; border-radius: 999px; transition: width .4s linear, background-color .3s; }
+.so-seg-timer-riemp.meta { background: #c98a00; }
+.so-seg-timer-riemp.poco { background: #b3001b; }
+.so-seg-timer-riemp.in-carico { background: #5b8fd1; }
+.so-grav { border-radius: 999px; padding: .2rem .7rem; }
+
+/* enti: pulsanti con profondità */
+.so-ente { border-radius: 10px; box-shadow: 0 2px 0 #9db3cc; transition: transform .15s ease, box-shadow .15s ease; }
+.so-ente i { display: inline-flex; align-items: center; justify-content: center; flex: 0 0 auto; width: 30px; height: 30px; border-radius: 50%; background: #003366; color: #fff; font-size: .95rem; }
+.so-ente:not([aria-disabled="true"]):hover, .so-ente:not([aria-disabled="true"]):focus { transform: translateY(-2px); box-shadow: 0 4px 0 #9db3cc, 0 8px 14px rgba(0, 30, 60, .15); }
+.so-ente:not([aria-disabled="true"]):active { transform: translateY(1px); box-shadow: 0 1px 0 #9db3cc; }
+.so-ente[aria-disabled="true"] { box-shadow: none; }
+.so-ente[aria-disabled="true"] i { background: #5f6d7d; }
+
+/* squadre come carte */
+.so-squadra { position: relative; display: flex; flex-direction: column; justify-content: flex-start; align-items: stretch; border-width: 1px; border-color: #b5c2d1; border-radius: 12px; padding: .6rem .75rem .65rem; box-shadow: 0 2px 0 #c7d1dd, 0 4px 10px rgba(0, 30, 60, .08); transition: transform .15s ease, box-shadow .15s ease; }
+.so-squadra.pronta { border: 2px solid #003366; background: #eaf3ff; box-shadow: 0 3px 0 #003366, 0 6px 14px rgba(0, 51, 102, .2); }
+.so-squadra.pronta:hover, .so-squadra.pronta:focus { transform: translateY(-2px); }
+.so-squadra.pronta:active { transform: translateY(2px); box-shadow: 0 1px 0 #003366; }
+.so-sq-nome { font-size: 1.05rem; display: flex; align-items: center; }
+.so-sq-lett { width: 34px; height: 34px; border-radius: 8px; font-size: 1.15rem; margin-right: .45rem; }
+.so-sq-cap { margin: .3rem 0; font-weight: 600; color: #003366; }
+.so-sq-cap i { display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 50%; background: #dbe9fb; color: #003366; margin-right: .1rem; }
+.so-sq-stato { display: inline-block; align-self: flex-start; margin: .15rem 0 .2rem; padding: .15rem .55rem; border-radius: 6px; font-weight: 600; background: #e6e9ee; color: #333f4d; }
+.so-squadra[data-stato="libera"] .so-sq-stato { background: #d8f0e0; color: #0d4d2a; }
+.so-squadra[data-stato="viaggio"] .so-sq-stato { background: #fff1c2; color: #5c4100; }
+.so-squadra[data-stato="lavoro"] .so-sq-stato { background: #dbe9fb; color: #0a3d75; }
+.so-squadra[data-stato="avaria"] .so-sq-stato { background: #fbdde0; color: #7a0012; }
+.so-fat-barra { height: 10px; background: #d5dce5; }
+.so-fat-riemp { background: #198754; transition: width .4s ease, background-color .3s; }
+.so-fat-riemp.media { background: #c98a00; }
+.so-fat-riemp.alta { background: #b3001b; }
+.so-fat-txt { margin-top: .15rem; }
+
+/* mappa e registro dentro i pannelli */
+.so-mappa { border-radius: 10px; box-shadow: inset 0 0 0 1px #b5bfcb; }
+.so-registro li { padding: .45rem .2rem; }
+
+
+/* ==================================================================
+   Volume (17/12/2026): mappa come tavolo inclinato, paline in piedi,
+   gettoni delle squadre con spessore, icone e schede in rilievo.
+   Luce fissa da sinistra in alto. Senza CSS 3D la mappa resta vista dall'alto.
+   ================================================================== */
+.so-tavolo { max-width: 560px; margin: 0 auto; -webkit-perspective: 1300px; perspective: 1300px; }
+.so-mappa.so-3d { -webkit-transform: rotateX(28deg); transform: rotateX(28deg); -webkit-transform-origin: 50% 100%; transform-origin: 50% 100%;
+  margin: -18% auto 22px; overflow: visible; box-shadow: 0 12px 0 #4a3a28, 0 14px 0 #2e2418, 0 30px 40px rgba(0, 0, 0, .45); border: 3px solid #6b5338; }
+.so-mappa.so-3d .so-svg { overflow: visible; }
+.so-mappa.so-3d .so-mappa-img { border-radius: 4px; }
+.so-ombra { fill: url(#so-gr-ombra) rgba(0, 0, 0, .3); pointer-events: none; }
+.so-lucido { fill: url(#so-gr-lucido) rgba(255, 255, 255, .35); pointer-events: none; }
+.so-mk-piede { fill: #2c3a4a; }
+.so-mk-base { cursor: pointer; }
+.so-mk-asta { fill: url(#so-gr-asta) #5b6e82; }
+.so-mg1 .so-mk-f { fill: url(#so-gr-1) #0b5cad; }
+.so-mg2 .so-mk-f { fill: url(#so-gr-2) #7a4d00; }
+.so-mg3 .so-mk-f { fill: url(#so-gr-3) #b3001b; }
+.so-mq-fianco { fill: #7d8a99; stroke: #003366; stroke-width: .12px; }
+.so-mq.st-viaggio .so-mq-fianco { fill: #b8961c; }
+.so-mq.st-lavoro .so-mq-fianco { fill: #4e9a68; }
+
+/* icone degli enti e delle specialità con volume */
+.so-ente i { background: #003366 radial-gradient(circle at 35% 30%, #3a7cc4 0, #0b4a8a 45%, #002a54 100%);
+  box-shadow: inset 0 2px 2px rgba(255, 255, 255, .35), inset 0 -2px 3px rgba(0, 0, 0, .35), 0 2px 3px rgba(0, 30, 60, .35); }
+.so-ente[aria-disabled="true"] i { background: #5f6d7d radial-gradient(circle at 35% 30%, #8693a2 0, #5f6d7d 50%, #47525f 100%); }
+.so-sq-cap i { background: #dbe9fb radial-gradient(circle at 35% 30%, #fff 0, #dbe9fb 50%, #b3cdec 100%);
+  box-shadow: inset 0 -1px 2px rgba(0, 40, 90, .25), 0 1px 2px rgba(0, 30, 60, .25); }
+.so-sq-lett { background: #003366 linear-gradient(145deg, #2a6bb0 0, #003366 60%, #00213f 100%);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .35), 0 2px 3px rgba(0, 30, 60, .35); }
+
+/* schede in rilievo misurato */
+.so-seg-num { background-image: linear-gradient(145deg, rgba(255, 255, 255, .22) 0, rgba(255, 255, 255, 0) 45%, rgba(0, 0, 0, .22) 100%);
+  box-shadow: inset -2px 0 3px rgba(0, 0, 0, .2); }
+.so-seg { box-shadow: inset 0 1px 0 #fff, 0 2px 0 #c7d1dd, 0 4px 10px rgba(0, 30, 60, .1); }
+.so-squadra { background-image: linear-gradient(180deg, rgba(255, 255, 255, .7) 0, rgba(255, 255, 255, 0) 40%); }
+.so-badge { background-image: linear-gradient(180deg, rgba(255, 255, 255, .3) 0, rgba(255, 255, 255, 0) 55%); }
+.so-display { box-shadow: inset 0 2px 8px rgba(0, 0, 0, .6), 0 1px 0 rgba(255, 255, 255, .12); }
+
+/* registro scorrevole con la tastiera */
+.so-registro:focus { outline: 3px solid #003366; outline-offset: 2px; }
+
+/* movimento: con la preferenza «meno movimento» si spengono tutte le animazioni */
+/* ==================================================================
+   Gioco libero (17/12/2026): modalità, tempo a passi, aiuto e scena ferma.
+   ================================================================== */
+.so-modi { margin: 0 0 1rem; padding: .8rem 1rem; border: 1px solid #b5bfcb; border-radius: 10px; background: #f4f7fa; }
+.so-modi legend { float: none; width: auto; padding: 0 .3rem; font-size: 1.05rem; font-weight: 700; color: #17324d; }
+.so-modi-scelte { display: flex; flex-wrap: wrap; grid-gap: .6rem; gap: .6rem; }
+.so-modo { display: inline-flex; align-items: center; grid-gap: .5rem; gap: .5rem; min-height: 44px; padding: .3rem .9rem; border: 2px solid #8fa3b8; border-radius: 8px; background: #fff; cursor: pointer; }
+.so-modo input { width: 1.2rem; height: 1.2rem; margin: 0; }
+.so-modo:focus-within { outline: 3px solid #003366; outline-offset: 2px; }
+.so-avviso { padding: .6rem .9rem; border-left: 5px solid #5d7083; background: #eef2f6; border-radius: 6px; }
+.so-passi { display: inline-flex; align-items: center; grid-gap: .45rem; gap: .45rem; min-height: 44px; padding: 0 .7rem; border: 2px solid #8fb8e8; border-radius: 8px; color: #fff; font-weight: 600; cursor: pointer; }
+.so-passi input { width: 1.2rem; height: 1.2rem; margin: 0; }
+.so-passi:focus-within { outline: 3px solid #ffd84d; outline-offset: 2px; }
+.so-modo-gioco { display: flex; flex-wrap: wrap; align-items: center; grid-gap: .4rem; gap: .4rem; }
+.so-game .so-bt-modo[aria-pressed="true"] { background: #fff; color: #003366; border-color: #fff; }
+.so-aiuto { margin: 0 0 .8rem; padding: .7rem .9rem; border: 2px solid #e0b84a; border-radius: 10px; background: #fff8e1; color: #17324d; }
+.so-aiuto i { color: #7a4d00; }
+#aiuto-ok { min-height: 44px; }
+#aiuto-ok:focus { outline: 3px solid #003366; outline-offset: 2px; }
+.so-log-aiuto i { color: #7a4d00; }
+/* scena ferma: tutto diventa grigio, senza lampi né rosso (parere dello psicologo) */
+.so-game.so-fermo .so-layout, .so-game.so-fermo .so-barra { -webkit-filter: saturate(.55) brightness(.96); filter: saturate(.55) brightness(.96); transition: filter .9s ease; pointer-events: none; }
+.so-fine { background: #f3f6f9; }
+.so-docenti { margin-top: 1rem; }
+
 @media (prefers-reduced-motion: reduce) { .so-body * { transition: none !important; animation: none !important; scroll-behavior: auto !important; } }

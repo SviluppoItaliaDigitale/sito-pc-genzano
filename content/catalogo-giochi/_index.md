@@ -184,7 +184,7 @@ In emergenza la disinformazione amplifica il danno. **[Apri la scheda →](/cata
 
 Durante un'allerta smisti squadre e mezzi del Gruppo comunale e passi agli enti giusti ciò che non spetta ai volontari. **[Apri la scheda →](/catalogo-giochi/sala-operativa/)** · [Gioca subito →](/giochi/ragazzi/sala-operativa/)
 
-### [Brigata anti-incendio](/catalogo-giochi/brigata-anti-incendio/)
+### [Squadra antincendio](/catalogo-giochi/brigata-anti-incendio/)
 
 Strategia a turni su boschi ispirati ai Castelli Romani: prevenzione, avvistamento, segnalazione al 112 e aiuto alle persone. **[Apri la scheda →](/catalogo-giochi/brigata-anti-incendio/)** · [Gioca subito →](/giochi/ragazzi/brigata-anti-incendio/)
 

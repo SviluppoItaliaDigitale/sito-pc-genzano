@@ -1,4 +1,4 @@
-/* Brigata anti-incendio — motore del gioco (nessun accesso alla pagina).
+/* Squadra antincendio — motore del gioco (nessun accesso alla pagina).
  * Genera la mappa e la stagione in modo procedurale, applica le azioni del
  * giocatore e fa avanzare il fuoco giorno per giorno. Tutti i numeri di gioco
  * sono semplificazioni inventate; i fatti stanno in dati.js e FONTI.md.
@@ -24,6 +24,16 @@
       return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
     };
   }
+
+  /* Generatore di una giornata: dipende solo dal seme e dal giorno, così nel «Riprova»
+     una scelta diversa non cambia il meteo né gli imprevisti dei giorni seguenti. */
+  function mescolaSeme(seme, n) {
+    var h = (seme ^ Math.imul((n + 1) >>> 0, 0x9E3779B1)) >>> 0;
+    h = Math.imul(h ^ (h >>> 16), 0x85EBCA6B) >>> 0;
+    h = Math.imul(h ^ (h >>> 13), 0xC2B2AE35) >>> 0;
+    return (h ^ (h >>> 16)) >>> 0;
+  }
+  function rngGiorno(S, n) { return creaRng(mescolaSeme(S.seme, n)); }
 
   function ix(x, y) { return y * W + x; }
   function dentro(x, y) { return x >= 0 && y >= 0 && x < W && y < H; }
@@ -277,7 +287,10 @@
       if (!D.TERRENI[c.t].brucia || c.t === 'casa' || c.t === 'borgo') continue;
       if (causa === 'fulmine') { if (c.h >= 2 && (c.t === 'bosco' || c.t === 'prato')) return i; continue; }
       if (causa === 'abbruciamento') {
-        if ((c.t === 'prato' || c.t === 'coltivo') && S.celle.some(function (z, k) { return (z.t === 'casa' || z.t === 'borgo') && cheb(k, i) <= 3; })) return i;
+        /* regola di gioco: almeno 2 caselle da ogni abitato, al più 4 dal più vicino */
+        var dMin = 99;
+        S.celle.forEach(function (z, k) { if (z.t === 'casa' || z.t === 'borgo') dMin = Math.min(dMin, cheb(k, i)); });
+        if ((c.t === 'prato' || c.t === 'coltivo') && dMin >= 2 && dMin <= 4) return i;
         continue;
       }
       if (causa === 'mozzicone' || causa === 'marmitta') {
@@ -316,9 +329,11 @@
   }
 
   /* ---------- nuova partita ---------- */
-  function nuovaPartita(seme) {
+  /* opz: { modo: 'libera' | 'aiuto', tentativo: n } (il tentativo rimescola solo l'ordine delle risposte) */
+  function nuovaPartita(seme, opz) {
+    opz = opz || {};
     var r = creaRng(seme);
-    var S = { seme: seme };
+    var S = { seme: seme, modo: opz.modo === 'aiuto' ? 'aiuto' : 'libera', tentativo: opz.tentativo || 0 };
     S.rng = creaRng((seme ^ 0x9E3779B9) >>> 0);
     var m = generaMappa(r);
     S.celle = m.celle; S.staz = m.staz; S.lagoPos = m.lago; S.cimaPos = m.cima;
@@ -351,6 +366,14 @@
       if (c.t === 'bosco' || c.t === 'prato' || c.t === 'coltivo') S.totali.veg++;
     });
     S.turistiTot = 0;
+    S.prioStorico = [];
+    S.sconfitta = null;
+    S.esito = null;
+    S.paPrepAvanzo = 0;
+    S.socialFino = -1;
+    S.tardive = [];
+    S.nonSegnalati = [];
+    S.turCoinvolti = [];
     return S;
   }
 
@@ -404,8 +427,8 @@
     add('pattuglia', 'Manda una pattuglia di avvistamento', 1, c.t !== 'lago' && c.pattuglia !== S.giorno, c.t === 'lago' ? 'Sul lago non si pattuglia.' : 'Pattuglia già qui oggi.');
     add('rifornisci', 'Rifornisci la vasca mobile', 1, c.vasca && c.rifornita !== S.giorno, c.vasca ? 'Già rifornita oggi.' : 'Serve un punto d\'acqua.');
     var spenti = vicinati(S, i, 1).filter(function (k) { return S.celle[k].stato === 'spento'; });
-    add('bonifica', 'Presidia e bonifica attorno (su indicazione del DOS, con i DPI)', 1, spenti.length > 0, 'Qui attorno non ci sono zone spente da bonificare.');
-    add('priorita', 'Indica al DOS dove ci sono case e persone', 1, c.stato === 'fuoco' && S.prio !== i && c.vis, 'Serve un incendio avvistato.');
+    add('bonifica', 'Presidia e bonifica attorno (su indicazione del DOS, con i DPI e solo se formati AIB)', 1, spenti.length > 0, 'Qui attorno non ci sono zone spente da bonificare.');
+    add('priorita', 'Segnala alla sala operativa dove ci sono case e persone', 1, c.stato === 'fuoco' && S.prio !== i && c.vis, 'Serve un incendio avvistato.');
     return out;
   }
 
@@ -485,8 +508,15 @@
       }
       var det = 99;
       cellule.forEach(function (k) { if (S.celle[k].segn === null && S.celle[k].det !== null) det = Math.min(det, S.celle[k].det); });
-      cellule.forEach(function (k) { if (S.celle[k].segn === null) S.celle[k].segn = seg; });
-      if (det !== 99) S.cont.ritardi.push(S.giorno - det);
+      if (S.giorno <= S.socialFino) { d = Math.min(4, d + 1); seg = S.giorno + d - 1; }
+      cellule.forEach(function (k) {
+        if (S.celle[k].segn === null) S.celle[k].segn = seg;
+        if (S.celle[k].gSegn === undefined || S.celle[k].gSegn === null) S.celle[k].gSegn = S.giorno;
+      });
+      if (det !== 99) {
+        S.cont.ritardi.push(S.giorno - det);
+        if (S.giorno - det >= 1) S.tardive.push({ i: i, det: det, g: S.giorno });
+      }
       S.cont.segnalazioni++;
       msg = 'Chiamata al 112: incendio in ' + nome + ' (' + nomeRif(c) + '). ' +
         (c.rif ? 'Segnalazione precisa. ' : 'Nessun riferimento vicino: la localizzazione richiede più tempo. ') +
@@ -495,14 +525,14 @@
       var n = 0;
       vicinati(S, i, 2).forEach(function (k) {
         var z = S.celle[k];
-        if (z.pers > 0 && z.pstato === 'ignara') { z.pstato = 'allertata'; n += z.pers; }
-        if (z.tur && z.tur.stato === 'ignara') { z.tur.stato = 'avvisato'; n += z.tur.n; }
+        if (z.pers > 0 && z.pstato === 'ignara') { z.pstato = 'allertata'; z.gAllerta = S.giorno; n += z.pers; }
+        if (z.tur && z.tur.stato === 'ignara') { z.tur.stato = 'avvisato'; z.tur.gAvviso = S.giorno; n += z.tur.n; }
       });
       S.cont.avvisi++;
-      msg = 'Avviso alla popolazione intorno a ' + nome + ': ' + n + ' persone informate.';
+      msg = n ? 'Avviso alla popolazione intorno a ' + nome + ': le persone sono state informate.' : 'Avviso alla popolazione intorno a ' + nome + '.';
     } else if (id === 'evacua') {
       var d2 = 1 + (c.necessita ? 1 : 0) + (bloccate(S) > 0 ? 1 : 0);
-      c.pstato = 'evacuando'; c.evacFine = S.giorno + d2 - 1;
+      c.pstato = 'evacuando'; c.evacFine = S.giorno + d2 - 1; c.gEvac = S.giorno;
       S.cont.evacuazioni++;
       msg = 'Evacuazione di ' + nome + ' avviata' + (c.necessita ? ' (c\'è chi ha specifiche necessità: servono più tempo e aiuto)' : '') + ': ' +
         (c.evacFine <= S.giorno ? 'completata in giornata.' : 'completata il giorno ' + c.evacFine + '.');
@@ -518,7 +548,8 @@
       msg = 'Bonifica attorno a ' + nome + ': ' + nn + ' zone spente ora senza braci.';
     } else if (id === 'priorita') {
       S.prio = i;
-      msg = 'Hai indicato al DOS (il direttore delle operazioni di spegnimento, che coordina squadre e mezzi aerei) che vicino a ' + nome + ' ci sono case e persone: decide lui dove mandare le squadre.';
+      S.prioStorico.push({ g: S.giorno, i: i });
+      msg = 'Segnali alla sala operativa che vicino a ' + nome + ' ci sono case e persone: l\'informazione arriva a chi dirige lo spegnimento, il DOS, che decide dove mandare le squadre.';
     }
     registra(S, msg, true);
     aggiornaVisibilita(S);
@@ -573,31 +604,76 @@
     return nuovi;
   }
 
+  /* Abitati con persone non al sicuro e un fuoco visibile entro 3 caselle: da quale giorno
+     si poteva agire (regola di equità della sconfitta). */
+  /* Giorno da cui si poteva agire: il primo in cui un fuoco visibile era a 3 caselle o meno.
+     Vale per case e borghi (c.gMinaccia) e per escursionisti e abitanti all'aperto (c.tur.gMinaccia). */
+  function segnaMinacce(S, gAgire) {
+    var C = S.celle;
+    function vicino(k) {
+      var a;
+      for (a = 0; a < C.length; a++) if (C[a].stato === 'fuoco' && C[a].vis && cheb(a, k) <= 3) return true;
+      return false;
+    }
+    C.forEach(function (c, k) {
+      if (c.tur && c.tur.stato === 'ignara' && (c.tur.gMinaccia === undefined || c.tur.gMinaccia === null) && vicino(k)) c.tur.gMinaccia = gAgire;
+      if (!(c.pers > 0) || c.stato !== 'ok' || c.pstato === 'evacuata' || (c.gMinaccia !== undefined && c.gMinaccia !== null)) return;
+      if (vicino(k)) c.gMinaccia = gAgire;
+    });
+  }
+  /* Regola di equità: c'è stato almeno un giorno intero di gioco per agire.
+     Nei giorni dopo la stagione (epilogo) non si gioca più: conta solo il tempo avuto entro l'ultimo giorno. */
+  function cEraTempo(S, g) {
+    if (g === undefined || g === null) return false;
+    return g <= (S.epilogo ? GIORNI : S.giorno);
+  }
+
   /* ---------- inizio giornata ---------- */
-  function innesca(S, i, segn) {
+  /* da: casella da cui arriva il fuoco (-1 se nasce lì) */
+  function innesca(S, i, segn, da, spot) {
     var c = S.celle[i];
     if (!D.TERRENI[c.t].brucia || c.taglio || c.vasca || c.stato !== 'ok') return false;
     c.stato = 'fuoco'; c.int = 1; c.eta = 0; c.segn = segn === undefined ? null : segn; c.vis = false; c.det = null;
-    if (c.t === 'casa' || c.t === 'borgo') brucioCasa(S, c);
+    c.da = (da === undefined || da === null) ? -1 : da; c.gNato = S.giorno; c.spot = !!spot; c.gSegn = null;
+    if (c.t === 'casa' || c.t === 'borgo') brucioCasa(S, c, i);
     if (c.tur) {
-      if (c.tur.stato !== 'avvisato') { S.cont.coinvolte += c.tur.n; registra(S, 'Il fuoco raggiunge un gruppo di ' + c.tur.n + ' persone in ' + nomeCasella(c.y * W + c.x) + ' senza che fossero state avvisate.', true); }
+      if (c.tur.stato !== 'avvisato') {
+        S.cont.coinvolte += c.tur.n;
+        var tc = { i: i, g: S.giorno, n: c.tur.n, arrivo: c.tur.arrivo, agire: c.tur.agire, gMinaccia: c.tur.gMinaccia, cittadino: !!c.tur.cittadino };
+        S.turCoinvolti.push(tc);
+        registra(S, c.tur.cittadino ? 'Il fuoco arriva nella zona di un abitante in ' + nomeCasella(i) + ': non era stato avvisato.' : 'Il fuoco arriva nella zona di un gruppo di escursionisti in ' + nomeCasella(i) + ': non erano stati avvisati.', true);
+        /* regola di equità: almeno un giorno intero da quando si poteva avvisarli
+           e da quando il fuoco era visibile a 3 caselle o meno */
+        if (cEraTempo(S, c.tur.agire) && cEraTempo(S, c.tur.gMinaccia)) segnaSconfitta(S, { tipo: 'B2', i: i, g: S.giorno, tur: tc });
+      }
       c.tur = null;
     }
     return true;
   }
-  function brucioCasa(S, c) {
+  function segnaSconfitta(S, info) {
+    if (S.sconfitta) return;
+    S.sconfitta = info;
+  }
+  function brucioCasa(S, c, i) {
     S.cont.caseperse++;
-    if (c.pers > 0 && c.pstato !== 'evacuata' && !c.coinvolta) {
-      c.coinvolta = true; S.cont.coinvolte += c.pers;
-      registra(S, 'Il fuoco raggiunge ' + (c.t === 'borgo' ? 'il borgo' : 'una casa') + ' in ' + nomeCasella(c.y * W + c.x) + ' con ' + c.pers + ' persone che avrebbero avuto bisogno di più tempo per mettersi al sicuro.', true);
+    if (c.pers > 0 && c.pstato === 'evacuando' && !c.coinvolta) {
+      c.pstato = 'evacuata';
+      registra(S, 'Il fuoco arriva ' + (c.t === 'borgo' ? 'al borgo' : 'alla casa') + ' in ' + nomeCasella(i) + ': le persone hanno lasciato le case appena in tempo.', true);
+    } else if (c.pers > 0 && c.pstato !== 'evacuata' && !c.coinvolta) {
+      c.coinvolta = true; c.gCoinvolta = S.giorno; c.pstatoFinale = c.pstato; S.cont.coinvolte += c.pers;
+      registra(S, 'Il fuoco arriva ' + (c.t === 'borgo' ? 'al borgo' : 'a una casa') + ' in ' + nomeCasella(i) + ': serviva più tempo per mettersi al sicuro.', true);
+      /* regola di equità: fuoco visibile entro 3 caselle dall'inizio di una giornata intera */
+      if (cEraTempo(S, c.gMinaccia)) segnaSconfitta(S, { tipo: 'B1', i: i, g: S.giorno, pstato: c.pstato });
     } else {
       registra(S, (c.t === 'borgo' ? 'Il borgo' : 'La casa') + ' in ' + nomeCasella(c.y * W + c.x) + ' brucia, ma le persone erano già al sicuro.', true);
     }
   }
 
   function iniziaGiorno(S, g) {
+    S.rng = rngGiorno(S, g);
     var r = S.rng;
     function pick(a) { return a[Math.floor(r() * a.length)]; }
+    if (g === 1) S.paPrepAvanzo = S.pa;
     S.giorno = g;
     S.pa = D.PA_GIORNO + S.paProssimo; S.paProssimo = 0; S.paMax = S.pa;
     var m = S.meteo.giorni[g];
@@ -619,7 +695,7 @@
         registra(S, 'Un comportamento a rischio (' + D.CAUSE[e.causa] + ') è stato evitato grazie alla campagna informativa.');
         return;
       }
-      if (innesca(S, e.i, null)) { S.celle[e.i].causa = e.causa; e.esito = 'acceso'; } else e.esito = 'nullo';
+      if (innesca(S, e.i, null, -1)) { S.celle[e.i].causa = e.causa; e.esito = 'acceso'; } else e.esito = 'nullo';
     });
     /* imprevisti */
     if (r() < 0.18) {
@@ -635,9 +711,9 @@
       S.celle.forEach(function (c, k) { if ((c.t === 'bosco' || c.t === 'prato') && !c.tur && c.stato === 'ok' && c.h <= 3) liberi.push(k); });
       if (liberi.length) {
         var tk = pick(liberi), nT = 3 + Math.floor(r() * 6);
-        S.celle[tk].tur = { n: nT, stato: 'ignara', arrivo: g };
+        S.celle[tk].tur = { n: nT, stato: 'ignara', arrivo: g, agire: g };
         S.turistiTot += nT;
-        registra(S, 'Un gruppo di ' + nT + ' escursionisti è in cammino in ' + nomeCasella(tk) + ': non sanno nulla del rischio. Puoi avvisarli.', true);
+        registra(S, 'Un gruppo di escursionisti è in cammino in ' + nomeCasella(tk) + ': non sanno nulla del rischio. Puoi avvisarli.', true);
       }
     }
     if (g >= 3 && r() < 0.15 && S.sq > 1) {
@@ -653,31 +729,70 @@
       var cr2 = pick(restanti);
       S.cartePassate.push(cr2.id);
       var ordine = cr2.opzioni.map(function (o, k) { return k; });
-      for (var a = ordine.length - 1; a > 0; a--) { var b = Math.floor(r() * (a + 1)); var tmp = ordine[a]; ordine[a] = ordine[b]; ordine[b] = tmp; }
+      /* l'ordine delle risposte cambia a ogni tentativo, senza toccare il resto della giornata */
+      var ro = rngGiorno(S, 3000 + g + 131 * S.tentativo);
+      for (var a = ordine.length - 1; a > 0; a--) { var b = Math.floor(ro() * (a + 1)); var tmp = ordine[a]; ordine[a] = ordine[b]; ordine[b] = tmp; }
       S.carta = { id: cr2.id, ordine: ordine };
     }
     /* decrementi di durata sono applicati a fine giornata */
     aggiornaVisibilita(S);
+    segnaMinacce(S, g);
   }
 
-  function rispondiCarta(S, k) {
+  /* Risposta a una decisione. passiva = true quando la giornata si chiude senza risposta.
+     Nessun verdetto nella cronaca: si descrive che cosa succede. */
+  function rispondiCarta(S, k, passiva) {
     if (!S.carta) return null;
     var cr = null;
     D.CARTE.forEach(function (x) { if (x.id === S.carta.id) cr = x; });
-    var op = cr.opzioni[S.carta.ordine[k]];
-    var esito = { ok: op.ok, perche: cr.perche, fonte: cr.fonte, titolo: cr.titolo };
-    S.risposteCarte.push({ id: cr.id, ok: op.ok });
-    if (op.ok) registra(S, 'Decisione giusta: ' + cr.titolo + '.', true);
-    else {
+    var idx = S.carta.ordine[k];
+    var op = cr.opzioni[idx];
+    var esito = { ok: op.ok, perche: cr.perche, fonte: cr.fonte, titolo: cr.titolo, scelta: op.t, passiva: !!passiva };
+    S.risposteCarte.push({ id: cr.id, ok: op.ok, k: idx, passiva: !!passiva, g: S.giorno });
+    registra(S, passiva ? 'Decisione «' + cr.titolo + '»: nessuna risposta. ' + cr.passivaTesto : 'Decisione «' + cr.titolo + '»: è stata scelta la risposta «' + op.t + '»', true);
+    if (!op.ok) {
       S.paProssimo -= D.PENALITA_PA;
-      registra(S, 'Decisione sbagliata: ' + cr.titolo + '. ' + cr.perche, true);
-      if (cr.innesco) {
-        var cella = trovaCellaInnesco(S, cr.innesco, S.rng);
-        S.calendario.push({ g: Math.min(GIORNI, S.giorno + 1), causa: cr.innesco, i: cella, umana: false, fatto: false, extra: true });
-      }
+      conseguenza(S, cr, !!passiva);
     }
     S.carta = null;
     return esito;
+  }
+
+  /* Conseguenze delle risposte sbagliate o mancate: solo meccaniche che il gioco ha già */
+  function conseguenza(S, cr, passiva) {
+    var C = S.celle, g = S.giorno, r = rngGiorno(S, 2000 + g);
+    function vicinoFuoco(filtro) {
+      var best = -1, bd = 99;
+      C.forEach(function (c, k) {
+        if (!filtro(c, k)) return;
+        C.forEach(function (f, a) {
+          if (f.stato !== 'fuoco') return;
+          var d = cheb(a, k) + (f.vis ? 0 : 2);
+          if (d < bd || (d === bd && r() < 0.5)) { bd = d; best = k; }
+        });
+      });
+      return best;
+    }
+    if (cr.conseguenza === 'innesco' && cr.innesco) {
+      var cella = trovaCellaInnesco(S, cr.innesco, r);
+      S.calendario.push({ g: Math.min(GIORNI, g + 1), causa: cr.innesco, i: cella, umana: false, fatto: false, extra: true });
+    } else if (cr.conseguenza === 'blocco') {
+      var sb = vicinoFuoco(function (c) { return c.t === 'strada' && !c.staz; });
+      if (sb < 0) { var st = []; C.forEach(function (c, k) { if (c.t === 'strada' && !c.staz) st.push(k); }); sb = st.length ? st[Math.floor(r() * st.length)] : -1; }
+      if (sb >= 0) {
+        C[sb].blocco = Math.max(C[sb].blocco, 2);
+        registra(S, 'Le auto dei curiosi restano ferme sul ciglio in ' + nomeCasella(sb) + ': per due giorni arrivi ed evacuazioni richiedono più tempo.', true);
+      }
+    } else if (cr.conseguenza === 'ritardo') {
+      S.socialFino = g + 1;
+      registra(S, 'Nessuno ha chiamato subito: per oggi e domani le segnalazioni al 112 partono in ritardo e le squadre arrivano un giorno dopo.', true);
+    } else if (cr.conseguenza === 'persona') {
+      var pk = vicinoFuoco(function (c) { return (c.t === 'bosco' || c.t === 'prato' || c.t === 'coltivo') && c.stato === 'ok' && !c.tur && !c.taglio && !c.vasca; });
+      if (pk >= 0) {
+        C[pk].tur = { n: 1, stato: 'ignara', arrivo: g, agire: g + 1, cittadino: true };
+        registra(S, 'Un abitante si è avvicinato al fuoco in ' + nomeCasella(pk) + ' con il tubo da giardino: va avvisato e invitato ad allontanarsi.', true);
+      }
+    }
   }
 
   /* ---------- fine giornata: lotta e propagazione ---------- */
@@ -799,7 +914,7 @@
       if (cb.stato !== 'ok') return;
       var segn = null;
       if (!n.spot && ca.segn !== null) segn = Math.max(ca.segn, g + 1);
-      if (innesca(S, n.b, segn)) {
+      if (innesca(S, n.b, segn, n.da, n.spot)) {
         if (!n.spot) { C[n.b].vis = ca.vis; C[n.b].det = ca.vis ? g : null; if (ca.vis) S.cont.visTot++; }
         if (n.spot) registra(S, 'Una favilla portata dal vento accende un nuovo focolaio lontano dal fronte.', true);
       }
@@ -811,16 +926,17 @@
     C.forEach(function (c, k) {
       if (c.stato === 'fuoco') {
         if (m.cond === 'pioggia') c.int = Math.max(0, c.int - 1);
-        if (c.int <= 0) { if (c.vis && c.segn === null) S.cont.nonSegn++; c.stato = 'spento'; c.braci = 2; c.vis = false; return; }
+        if (c.int <= 0) { if (c.vis && c.segn === null) { S.cont.nonSegn++; S.nonSegnalati.push({ i: k, det: c.det }); } c.stato = 'spento'; c.braci = 2; c.vis = false; return; }
         c.eta++;
         var cap = Math.min(3, Math.max(1, c.fuel) + (m.v >= 3 ? 1 : 0));
         c.int = Math.min(cap, c.int + 1);
         var dur = Math.max(1, c.fuel) + ((c.t === 'casa' || c.t === 'borgo') ? 1 : 0);
-        if (c.eta >= dur) { if (c.vis && c.segn === null) S.cont.nonSegn++; c.stato = 'bruciato'; c.fuel = 0; c.int = 0; c.vis = false; c.braci = 0; }
+        if (c.eta >= dur) { if (c.vis && c.segn === null) { S.cont.nonSegn++; S.nonSegnalati.push({ i: k, det: c.det }); } c.stato = 'bruciato'; c.fuel = 0; c.int = 0; c.vis = false; c.braci = 0; }
       } else if (c.stato === 'spento') {
         var pr = 0.2 + 0.1 * m.v + (m.cond === 'caldo' ? 0.1 : 0) - (m.cond === 'pioggia' ? 0.3 : 0);
         if (r() < pr) {
           c.stato = 'fuoco'; c.int = 1; c.eta = 0; c.segn = null; c.vis = false; c.det = null;
+          c.da = -1; c.gNato = g; c.spot = false; c.gSegn = null; c.causa = 'ripresa';
           registra(S, 'Ripresa di fuoco in ' + nomeCasella(k) + ': la zona non era stata bonificata. Va segnalata di nuovo al 112.', true);
         } else {
           c.braci--;
@@ -832,6 +948,13 @@
 
   function fineGiorno(S) {
     var C = S.celle, g = S.giorno;
+    /* decisione senza risposta: vale la risposta passiva */
+    if (S.carta) {
+      var crp = null;
+      D.CARTE.forEach(function (x) { if (x.id === S.carta.id) crp = x; });
+      rispondiCarta(S, S.carta.ordine.indexOf(crp.passiva), true);
+    }
+    S.rng = rngGiorno(S, 1000 + g);
     /* evacuazioni e turisti */
     C.forEach(function (c) {
       if (c.pstato === 'evacuando' && c.evacFine <= g) { c.pstato = 'evacuata'; }
@@ -852,13 +975,20 @@
     C.forEach(function (c) { if (c.blocco > 0) c.blocco--; });
     if (S.prio >= 0 && C[S.prio].stato !== 'fuoco') S.prio = -1;
     aggiornaVisibilita(S);
+    segnaMinacce(S, g + 1);
     var burn = 0;
     C.forEach(function (c) { if (c.stato === 'fuoco') burn++; });
     registra(S, 'Fine giornata ' + g + ': ' + (burn ? burn + ' caselle ancora in fiamme.' : 'nessun incendio attivo.'));
-    if (S.cont.coinvolte > prima) registra(S, 'Attenzione: persone che non erano ancora state messe in salvo.', true);
-    if (g >= GIORNI) return concludi(S);
+    if (S.cont.coinvolte > prima) registra(S, 'Attenzione: ci sono ancora persone da avvisare o far allontanare.', true);
+    if (S.sconfitta && S.modo !== 'aiuto' && !S.sconfittaVista) {
+      S.fine = true; S.esito = 'sconfitta';
+      S.punteggio = punteggio(S);
+      return 'sconfitta';
+    }
+    var aiutoStop = !!(S.sconfitta && S.modo === 'aiuto' && !S.sconfittaVista);
+    if (g >= GIORNI) { concludi(S); return aiutoStop ? 'aiuto' : true; }
     iniziaGiorno(S, g + 1);
-    return false;
+    return aiutoStop ? 'aiuto' : false;
   }
 
   function concludi(S) {
@@ -873,6 +1003,7 @@
     }
     S.celle.forEach(function (c) { if (c.stato === 'spento') { c.stato = 'bruciato'; } });
     S.fine = true;
+    S.esito = (S.sconfitta && S.modo !== 'aiuto' && !S.sconfittaVista) ? 'sconfitta' : 'vittoria';
     S.punteggio = punteggio(S);
     return true;
   }
@@ -905,9 +1036,179 @@
     return { totale: Math.min(100, somma), max: 100, parti: parti, ritardoMedio: media, bruciato: bruc, util: util };
   }
 
+  /* ---------- analisi della stagione: che cosa è successo e perché ----------
+     Restituisce un oggetto pronto per la schermata di fine (esito-partita.js).
+     I testi hanno per soggetto l'azione, mai «tu». */
+  function analisiErrore(S) {
+    var C = S.celle, E = D.ESITI;
+    function nome(i) { return nomeCasella(i); }
+    function quando(g) { return g <= 0 ? 'Preparazione' : 'Giorno ' + g; }
+    function luogo(c) { return c.t === 'borgo' ? 'il borgo' : (c.t === 'casa' ? 'la casa' : 'la casella'); }
+    function cartaDi(id) { var cr = null; D.CARTE.forEach(function (x) { if (x.id === id) cr = x; }); return cr; }
+    function giusta(cr) { var t = ''; cr.opzioni.forEach(function (o) { if (o.ok) t = o.t; }); return t; }
+
+    /* percorso del fuoco, all'indietro con c.da */
+    function percorso(i) {
+      var out = [i], k = i, guard = 0;
+      while (C[k] && C[k].da !== undefined && C[k].da >= 0 && guard++ < 200) {
+        k = C[k].da;
+        if (out.indexOf(k) >= 0) break;
+        out.push(k);
+      }
+      return out.reverse();
+    }
+    function vento(da, a) {
+      var cont = {}, best = -1, bn = 0, g;
+      for (g = Math.max(1, da); g <= Math.min(GIORNI, a); g++) {
+        var m = S.meteo.giorni[g];
+        if (!m || m.v === 0) continue;
+        cont[m.dir] = (cont[m.dir] || 0) + 1;
+        if (cont[m.dir] > bn) { bn = cont[m.dir]; best = m.dir; }
+      }
+      return best;
+    }
+
+    var errori = [], bene = [], linea = [], perc = [], titolo, dettaglio = '', esito = S.esito || 'vittoria';
+    var sc = esito === 'sconfitta' ? S.sconfitta : null;
+
+    function errCarte() {
+      S.risposteCarte.forEach(function (rc) {
+        if (rc.ok) return;
+        var cr = cartaDi(rc.id);
+        errori.push({
+          peso: 20, g: rc.g, dove: '',
+          azione: rc.passiva ? 'alla decisione «' + cr.titolo + '» non è arrivata nessuna risposta' : 'alla decisione «' + cr.titolo + '» è stata scelta la risposta «' + cr.opzioni[rc.k].t + '»',
+          fare: 'Rispondere: «' + giusta(cr) + '»',
+          perche: cr.perche, fonte: cr.fonte, ricordare: cr.ricordare || E.ricordaPersone, carta: cr.id
+        });
+      });
+    }
+
+    if (sc) {
+      var c = C[sc.i];
+      perc = percorso(sc.i);
+      var o = C[perc[0]];
+      /* primo giorno in cui il fuoco di questo percorso era visibile e primo giorno della segnalazione */
+      var dSeen = 99, cSeen = -1, dSegn = 99;
+      perc.forEach(function (k) {
+        var z = C[k];
+        if (z.det !== null && z.det !== undefined && z.det < dSeen) { dSeen = z.det; cSeen = k; }
+        if (z.gSegn !== null && z.gSegn !== undefined && z.gSegn < dSegn) dSegn = z.gSegn;
+      });
+      var causa = o.causa === 'ripresa' ? 'ripresa di fuoco in una zona non bonificata' : (D.CAUSE[o.causa] || (o.spot ? 'favilla portata dal vento' : 'causa non nota'));
+      linea.push({ g: o.gNato, t: 'Il fuoco nasce in ' + nome(perc[0]) + ' (' + causa + ').' });
+      if (cSeen >= 0) linea.push({ g: dSeen, t: 'Il fuoco si vede in ' + nome(cSeen) + '.' });
+      if (dSegn !== 99) linea.push({ g: dSegn, t: 'Parte la segnalazione al 112.' });
+      var vd = vento(o.gNato, sc.g);
+      var frase = 'È nato il giorno ' + Math.max(1, o.gNato) + ' in ' + nome(perc[0]) + ' (' + causa + ').';
+      if (cSeen >= 0) frase += ' Si vedeva dal giorno ' + dSeen + (dSegn !== 99 ? ' ed è stato segnalato al 112 il giorno ' + dSegn + '.' : ' e non è stato segnalato al 112.');
+      if (vd >= 0) frase += ' Il vento da ' + D.DIR_NOMI[vd] + ' lo ha spinto verso ' + D.DIR_VERSO[vd].toLowerCase() + '.';
+      dettaglio = frase;
+
+      if (sc.tipo === 'B1') {
+        titolo = 'Stagione interrotta: a ' + nome(sc.i) + ' il fuoco è arrivato prima che le persone fossero al sicuro.';
+        var sotto = sc.pstato === 'allertata' ? 'L\'avviso è partito, ma l\'evacuazione non è stata avviata in tempo.' : 'L\'avviso alla popolazione non è partito in tempo.';
+        dettaglio = sotto + ' ' + dettaglio;
+        if (c.gMinaccia) linea.push({ g: c.gMinaccia, t: 'Il fuoco è visibile a meno di 3 caselle da ' + nome(sc.i) + '.' });
+        if (c.gAllerta !== undefined) linea.push({ g: c.gAllerta, t: 'Avviso ai cittadini di ' + nome(sc.i) + '.' });
+        if (sc.pstato === 'allertata') {
+          errori.push({ peso: 95, g: c.gAllerta !== undefined ? c.gAllerta : c.gMinaccia, dove: nome(sc.i),
+            azione: 'le persone di ' + nome(sc.i) + ' erano state informate, ma l\'evacuazione non è stata avviata',
+            fare: 'Dopo l\'avviso, supportare subito l\'evacuazione disposta dal sindaco, lo stesso giorno.',
+            perche: E.percheEvac, fonte: 'F8', ricordare: E.ricordaPersone });
+        } else {
+          errori.push({ peso: 100, g: c.gMinaccia, dove: nome(sc.i),
+            azione: 'le persone di ' + nome(sc.i) + ' non sono state informate, con il fuoco visibile a meno di 3 caselle',
+            fare: 'Informare i cittadini di ' + nome(sc.i) + ' il giorno ' + c.gMinaccia + ' e poi supportare l\'evacuazione.',
+            perche: E.perchePersone, fonte: 'F8', ricordare: E.ricordaPersone });
+        }
+        var prioVicina = S.prioStorico.some(function (p) { return cheb(p.i, sc.i) <= 3 && p.g >= (c.gMinaccia || 1); });
+        if (!prioVicina) errori.push({ peso: 30, g: c.gMinaccia, dove: nome(sc.i),
+          azione: 'alla sala operativa non è stato segnalato che vicino a ' + nome(sc.i) + ' c\'erano case e persone',
+          fare: 'Segnalare alla sala operativa le case di ' + nome(sc.i) + ', toccando il fuoco più vicino.',
+          perche: E.percheDos, fonte: 'F7', ricordare: E.ricordaPersone });
+        if (!c.fascia && S.paPrepAvanzo >= D.COSTI.fascia) errori.push({ peso: 10, g: 0, dove: nome(sc.i),
+          azione: 'attorno a ' + nome(sc.i) + ' non c\'era una fascia di sicurezza, e in preparazione erano rimaste ' + S.paPrepAvanzo + ' azioni',
+          fare: 'In preparazione, creare la fascia di sicurezza attorno a ' + nome(sc.i) + '.',
+          perche: E.percheFascia, fonte: 'F1', ricordare: E.ricordaPrevenzione });
+      } else {
+        var tc = sc.tur;
+        titolo = 'Stagione interrotta: a ' + nome(sc.i) + (tc.cittadino ? ' un abitante' : ' un gruppo di escursionisti') + ' non è stato avvisato prima dell\'arrivo del fuoco.';
+        linea.push({ g: tc.arrivo, t: tc.cittadino ? 'Un abitante si avvicina al fuoco in ' + nome(sc.i) + '.' : 'Gli escursionisti sono in cammino in ' + nome(sc.i) + ' (annunciati nella cronaca).' });
+        var gAvv = Math.max(tc.agire, tc.gMinaccia || 0);
+        if (tc.gMinaccia) linea.push({ g: tc.gMinaccia, t: 'Il fuoco è visibile a meno di 3 caselle da ' + nome(sc.i) + '.' });
+        errori.push({ peso: 100, g: gAvv, dove: nome(sc.i),
+          azione: tc.cittadino ? 'l\'abitante che si era avvicinato al fuoco in ' + nome(sc.i) + ' non è stato avvisato né invitato ad allontanarsi' : 'gli escursionisti annunciati in ' + nome(sc.i) + ' non sono stati avvisati',
+          fare: 'Usare «Informa i cittadini» vicino a ' + nome(sc.i) + ' entro il giorno ' + gAvv + '.',
+          perche: E.percheAvviso, fonte: 'F1,F8', ricordare: E.ricordaPersone });
+      }
+      linea.push({ g: sc.g, t: 'Il fuoco arriva a ' + nome(sc.i) + '. La stagione si ferma.' });
+      if (cSeen >= 0 && (dSegn === 99 || dSegn > dSeen)) errori.push({ peso: dSegn === 99 ? 70 : 60, g: dSeen, dove: nome(cSeen),
+        azione: dSegn === 99 ? 'il fuoco visibile in ' + nome(cSeen) + ' non è stato segnalato al 112' : 'il fuoco visibile in ' + nome(cSeen) + ' dal giorno ' + dSeen + ' è stato segnalato al 112 il giorno ' + dSegn,
+        fare: 'Segnalare al 112 il giorno ' + dSeen + ', appena visibile, dando un riferimento.',
+        perche: E.percheSegnala, fonte: 'F3,F4', ricordare: E.ricordaSegnala });
+      errCarte();
+    } else {
+      /* stagione arrivata alla fine */
+      var coinvolte = [];
+      C.forEach(function (z, k) { if (z.coinvolta) coinvolte.push(k); });
+      titolo = (coinvolte.length || S.turCoinvolti.length || (S.sconfitta && S.modo === 'aiuto')) ? 'Stagione conclusa: non tutte le persone sono state avvisate o messe al sicuro in tempo.' : 'Stagione conclusa: tutte le persone sono state messe al sicuro.';
+      coinvolte.forEach(function (k) {
+        var z = C[k];
+        errori.push({ peso: 80, g: z.gMinaccia || z.gCoinvolta, dove: nome(k),
+          azione: 'il fuoco è arrivato a ' + nome(k) + ' mentre c\'erano ancora persone' + (z.gMinaccia ? '' : ' (era nascosto: nessun giorno intero per avvisarle)'),
+          fare: z.gMinaccia ? 'Informare i cittadini di ' + nome(k) + ' il giorno ' + z.gMinaccia + ' e supportare l\'evacuazione.' : 'Tenere d\'occhio le case vicine ai boschi con pattuglie e posti di avvistamento, così il fuoco si vede prima.',
+          perche: E.perchePersone, fonte: 'F8', ricordare: E.ricordaPersone });
+      });
+      S.turCoinvolti.forEach(function (t) {
+        errori.push({ peso: 75, g: Math.max(t.agire, t.gMinaccia || 0), dove: nome(t.i),
+          azione: (t.cittadino ? 'l\'abitante in ' : 'gli escursionisti in ') + nome(t.i) + ' non sono stati avvisati prima dell\'arrivo del fuoco',
+          fare: 'Usare «Informa i cittadini» vicino a ' + nome(t.i) + '.', perche: E.percheAvviso, fonte: 'F1,F8', ricordare: E.ricordaPersone });
+      });
+      S.nonSegnalati.slice(0, 2).forEach(function (n) {
+        errori.push({ peso: 50, g: n.det, dove: nome(n.i), azione: 'il fuoco visibile in ' + nome(n.i) + ' non è stato segnalato al 112',
+          fare: 'Segnalare al 112 il giorno ' + n.det + ', appena visibile.', perche: E.percheSegnala, fonte: 'F3,F4', ricordare: E.ricordaSegnala });
+      });
+      S.tardive.slice(0, 2).forEach(function (t) {
+        errori.push({ peso: 40, g: t.det, dove: nome(t.i), azione: 'il fuoco in ' + nome(t.i) + ', visibile dal giorno ' + t.det + ', è stato segnalato al 112 il giorno ' + t.g,
+          fare: 'Segnalare al 112 il giorno ' + t.det + ', appena visibile.', perche: E.percheSegnala, fonte: 'F3,F4', ricordare: E.ricordaSegnala });
+      });
+      errCarte();
+    }
+
+    /* cose fatte bene (al massimo 3) */
+    var subito = S.cont.ritardi.filter(function (x) { return x === 0; }).length;
+    if (subito) bene.push(subito === 1 ? 'Un incendio è stato segnalato al 112 il giorno stesso in cui si è visto.' : subito + ' incendi sono stati segnalati al 112 il giorno stesso in cui si sono visti.');
+    if (S.cont.evacuazioni) bene.push('Evacuazioni supportate: ' + S.cont.evacuazioni + '.');
+    else if (S.cont.avvisi) bene.push('Avvisi alla popolazione: ' + S.cont.avvisi + '.');
+    if (S.cont.fasciaSalva) bene.push('Le fasce di sicurezza hanno protetto ' + S.cont.fasciaSalva + (S.cont.fasciaSalva === 1 ? ' abitato.' : ' abitati.'));
+    if (S.cont.evitati && bene.length < 3) bene.push('La campagna informativa ha evitato ' + S.cont.evitati + (S.cont.evitati === 1 ? ' comportamento a rischio.' : ' comportamenti a rischio.'));
+    var okc = S.risposteCarte.filter(function (x) { return x.ok; }).length;
+    if (okc && bene.length < 3) bene.push('Decisioni con i cittadini risolte nel modo indicato dalle fonti: ' + okc + '.');
+
+    errori.sort(function (a, b) { return b.peso - a.peso; });
+    var top = errori[0];
+    var momento, fare, perche, fonte, ricordare;
+    if (top) {
+      momento = { quando: quando(top.g), dove: top.dove, azione: top.azione.charAt(0).toUpperCase() + top.azione.slice(1) + '.' };
+      fare = top.fare; perche = top.perche; fonte = top.fonte; ricordare = top.ricordare;
+    } else {
+      momento = { quando: 'Tutta la stagione', dove: '', azione: 'Ogni fuoco visibile è stato segnalato e le persone vicine sono state informate.' };
+      fare = 'Niente di diverso: si può provare una stagione nuova, con un altro meteo.';
+      perche = E.percheSegnala; fonte = 'F3,F4'; ricordare = E.ricordaSegnala;
+    }
+    linea.sort(function (a, b) { return a.g - b.g; });
+    return {
+      esito: esito, titolo: titolo, dettaglio: dettaglio, momento: momento, fare: fare, perche: perche, fonte: fonte, ricordare: ricordare,
+      altri: errori.slice(1, 4).map(function (e) { return (e.g > 0 ? 'Giorno ' + e.g + ': ' : 'Preparazione: ') + e.azione + '. ' + e.fare; }),
+      bene: bene.slice(0, 3), percorso: perc, linea: linea.slice(0, 6), sconfitta: sc
+    };
+  }
+
   root.BAI_MOTORE = {
     nuovaPartita: nuovaPartita, azioni: azioni, esegui: esegui, campagna: campagna, annulla: annulla,
     iniziaGiorno: iniziaGiorno, fineGiorno: fineGiorno, rispondiCarta: rispondiCarta, aggiornaVisibilita: aggiornaVisibilita,
+    analisiErrore: analisiErrore,
     pericolo: pericolo, nomeCasella: nomeCasella, creaRng: creaRng, punteggio: punteggio,
     cheb: cheb, W: W, H: H, GIORNI: GIORNI, VET: VET
   };

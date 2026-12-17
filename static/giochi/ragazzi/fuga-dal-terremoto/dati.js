@@ -40,7 +40,7 @@
    * w, h in tessere da 40 px; mont = montato a parete (non occupa il pavimento); y = quota dal pavimento in tessere.
    */
   D.ARREDI = {
-    tavolo:      { nome: 'Tavolo robusto', cat: 'riparo', w: 2.6, h: 1.0, why: 'Un tavolo robusto regge ciò che cade: ti ripari sotto e resti lì fino alla fine della scossa.', f: 'INR' },
+    tavolo:      { nome: 'Tavolo robusto', cat: 'riparo', w: 2.6, h: 1.0, why: 'Un tavolo robusto può proteggerti da ciò che cade: ti ripari sotto e resti lì fino alla fine della scossa.', f: 'INR' },
     letto:       { nome: 'Letto', cat: 'riparo', w: 3.2, h: 0.75, why: 'Sotto un letto o un tavolo resistente sei al riparo da ciò che cade.', f: 'INR' },
     banco:       { nome: 'Banco robusto', cat: 'riparo', w: 1.8, h: 1.0, why: 'Il banco o il tavolo robusto è uno dei ripari indicati: sotto non ti cade addosso ciò che crolla.', f: 'INR' },
     scrivania:   { nome: 'Scrivania robusta', cat: 'riparo', w: 2.4, h: 1.0, why: 'Una scrivania robusta fa da tavolo resistente.', f: 'INR' },
@@ -114,7 +114,7 @@
     anziano:    { nome: 'una persona anziana', v: 0.6, piano0: false, why: 'Aiutare chi fa più fatica: controlla come sta e accompagnala con calma, senza correre.', f: 'INR' },
     bambino:    { nome: 'un bambino', v: 0.9, piano0: false, why: 'Controlla come stanno le persone vicino a te: un bambino spaventato va rassicurato e tenuto vicino.', f: 'INR' },
     disabilita: { nome: 'una persona che usa la carrozzina', v: 0.75, piano0: true, why: 'Controlla come stanno le persone vicino a te e chiedi come aiutarla: le scale non sono una strada per la carrozzina, per questo la trovi al piano terra. Il piano terra e le scale sono una scelta di gioco, non una regola.', f: 'INR' },
-    ferito:     { nome: 'una persona a terra, ferita', v: 0, piano0: false, nonSpostare: true, why: 'Non si spostano le persone gravemente ferite (DPC). Si chiama il 112 per i soccorsi: l\'uso del telefono per un\'emergenza è giusto (Vademecum DPC).', f: 'DPC' },
+    ferito:     { nome: 'una persona a terra, ferita', v: 0, piano0: false, nonSpostare: true, why: 'Le persone ferite gravemente non si spostano: potresti aggravare le loro condizioni (DPC). Si chiama il 112 per chiedere soccorso e poi si lascia libero il telefono per i soccorsi.', f: 'DPC' },
     cane:       { nome: 'il cane di casa', v: 1.0, piano0: false, animale: true, why: 'Il cane spaventato viene con te se è sicuro farlo: nel gioco conta come compito in più. Nella realtà, per un animale non si rischia mai la vita.', f: null }
   };
 
@@ -125,21 +125,27 @@
     scossa: 'SCOSSA! Trova un riparo e premi «Ripàrati».',
     scossaFineGas: 'La scossa è finita. Controlla le persone vicino a te, chiudi subito il gas, metti le scarpe ed esci con prudenza.',
     scossaFine: 'La scossa è finita. Controlla le persone vicino a te, chiudi gas e luce, metti le scarpe ed esci con prudenza.',
+    /* modalità Libera: messaggi che descrivono, senza dire che cosa fare né se la scelta era giusta */
+    scossaFineLibera: 'La scossa è finita.',
+    riparoLibera: function (dove) { return 'Ti accovacci ' + dove + ' e ti proteggi la testa.'; },
     riparato: 'Sei al riparo. Aspetta la fine della scossa.',
     nonRiparo: 'Qui non è un riparo valido. Cerca un tavolo robusto, un letto o un vano porta in un muro portante.',
-    tramezzo: 'Questa porta è in un tramezzo, non in un muro portante: non regge. Cerca un muro spesso e scuro.',
+    tramezzo: 'Questa porta è in un tramezzo, non in un muro portante: il vano porta è un riparo solo se il muro è portante.',
     centro: 'Intonaco dal soffitto: al centro della stanza ti cadono addosso oggetti e pezzi di soffitto.',
     cade: function (nome) { return 'Cade: ' + nome.toLowerCase() + '.'; },
     scaleDurante: 'Le scale durante la scossa sono pericolose: a volte sono la parte più debole dell\'edificio. Aspetta la fine.',
-    ascensoreDurante: 'L\'ascensore si è bloccato: non va mai usato in un terremoto. Perdi tempo e un cuore.',
+    ascensoreDurante: 'L\'ascensore si è bloccato: in un terremoto non si usa.',
     ascensoreDopo: 'Niente ascensore dopo una scossa: può bloccarsi. Usa le scale con attenzione.',
-    fuoriDurante: 'Non precipitarti fuori durante la scossa: cadono tegole e pezzi di facciata. Aspetta che finisca.',
-    scalzo: 'Senza scarpe ti sei tagliato su vetri e calcinacci. Prima di uscire metti le scarpe.',
+    fuoriDurante: 'Non precipitarti fuori durante la scossa: cadono tegole, vasi e altri oggetti. Aspetta che finisca.',
+    scalzo: 'Senza scarpe è facile farsi male su vetri e calcinacci: prima di uscire si mettono.',
     scarpe: 'Hai messo le scarpe: prima di uscire servono, fuori ci sono vetri e calcinacci.',
     gas: 'Gas chiuso. Prima di uscire si chiudono gas, acqua e luce.',
     luce: 'Luce staccata dall\'interruttore generale.',
-    gasOdore: 'Senti odore di gas: chiudi il rubinetto del gas, non accendere fiamme e non restare qui.',
-    persona: function (nome) { return 'Hai controllato ' + nome + ': sta bene ma è spaventata. Ora viene con te, tienila vicino.'; },
+    gasOdore: 'Senti odore di gas: chiudi il rubinetto, non accendere fiamme né interruttori, apri le finestre e allontanati.',
+    gasTroppo: 'Sei rimasto a lungo vicino alla perdita di gas.',
+    rientro: 'Sei tornato dentro. Le indicazioni ufficiali dicono di raggiungere uno spazio aperto, lontano da edifici e da strutture pericolanti, e poi l\'area di attesa. Dentro, una replica ti può sorprendere.',
+    feritoSpostato: 'Spostarla può peggiorare le cose: ti fermi e chiami il 112.',
+    persona: function (nome) { return 'Hai controllato ' + nome + ': sta bene, ma ha paura. Ora viene con te: restate vicini.'; },
     personaCarrozzina: 'Hai chiesto come puoi aiutarla: sta bene ed è spaventata. Resta con lei e restate insieme fino all\'uscita.',
     personaCane: 'Il cane è spaventato ma sta bene: viene con te.',
     ferito: 'Persona ferita a terra. Non la sposti. Chiami il 112.',
@@ -151,8 +157,70 @@
     replicaDentro: 'REPLICA! Ripàrati subito sotto un riparo valido.',
     replicaFuori: 'REPLICA! Allontanati da edifici, alberi, lampioni e fili elettrici: vai in uno spazio aperto.',
     replicaFine: 'La replica è finita. Prosegui verso l\'area di attesa.',
-    area: 'Sei arrivato all\'area di attesa. Qui aspetti le indicazioni della Protezione Civile e ti conti con chi era con te.',
-    ferite: 'Hai finito i cuori: la partita si ferma. Guarda che cosa cambiare e riprova.'
+    area: 'Sei arrivato all\'area di attesa. Qui aspetti le indicazioni della Protezione Civile restando con chi era con te.'
+  };
+
+  /* dove ci si ripara (per i messaggi descrittivi della modalità Libera e per la schermata di fine) */
+  D.DOVE_RIPARO = { tavolo: 'sotto il tavolo', letto: 'sotto il letto', banco: 'sotto il banco', scrivania: 'sotto la scrivania', tavolino: 'sotto il tavolino di vetro', porta: 'nel vano della porta', nulla: 'dove sei' };
+  D.NOME_RIPARO = { tavolo: 'il tavolo robusto', letto: 'il letto', banco: 'il banco robusto', scrivania: 'la scrivania robusta', porta: 'il vano della porta nel muro portante' };
+
+  /* persona ferita: due azioni possibili (l'ordine delle risposte cambia a ogni prova) */
+  D.FERITO = {
+    domanda: 'Una persona è a terra, ferita gravemente. Che cosa fai?',
+    scelte: [
+      { id: 'chiama', t: 'Chiamo il 112 e resto vicino' },
+      { id: 'sposta', t: 'Provo a spostarla' }
+    ],
+    perche: 'Le persone ferite gravemente non si spostano: potresti aggravare le loro condizioni (DPC). Si chiama il 112 per chiedere soccorso e poi si lascia libero il telefono per i soccorsi.', f: 'DPC' /* la fonte DPC vale solo per il «non spostare»; la chiamata al 112 è una scelta del gioco */
+  };
+
+  /* colpi presi: come si descrivono alla fine (soggetto: ciò che è successo), che cosa fare di diverso, perché */
+  D.COLPI = {
+    oggetto: { descr: function (n) { return 'È caduto un oggetto pesante (' + n + ') e sopra non c\'era un riparo.'; }, fare: 'Durante la scossa ci si ripara subito sotto un tavolo robusto, un letto o nel vano di una porta in un muro portante.' },
+    trappola: { descr: function () { return 'Il vetro del tavolino si è rotto.'; }, fare: 'Sotto un tavolino di vetro non ci si ripara: serve un tavolo robusto, un letto o un vano porta in un muro portante.' },
+    centro: { descr: function () { return 'Al centro della stanza sono caduti intonaco e oggetti, senza un riparo.'; }, fare: 'Durante la scossa ci si ripara subito sotto un tavolo robusto, un letto o nel vano di una porta in un muro portante.' },
+    generico: { descr: function () { return 'Sono caduti oggetti e pezzi di soffitto, senza un riparo.'; }, fare: 'Durante la scossa ci si ripara subito sotto un tavolo robusto, un letto o nel vano di una porta in un muro portante.' },
+    scale: { descr: function () { return 'Le scale sono state usate durante la scossa.'; }, fare: 'Durante la scossa si resta al riparo: si scende solo quando la scossa è finita.' },
+    scalaLesa: { descr: function () { return 'Un gradino della scala danneggiata ha ceduto.'; }, fare: 'Se una scala è danneggiata e ce n\'è un\'altra, si scende da quella, con attenzione.' },
+    scalzo: { descr: function () { return 'L\'uscita è avvenuta senza scarpe, tra vetri e calcinacci.'; }, fare: 'Prima di uscire si mettono le scarpe.' },
+    segmento: { descr: function () { return 'Durante la replica, all\'aperto, è caduto qualcosa vicino a edifici, alberi o lampioni.'; }, fare: 'Durante una replica, all\'aperto, ci si sposta in uno spazio aperto, lontano da edifici, alberi, lampioni e fili elettrici.' },
+    gas: { descr: function () { return 'Molto tempo è passato vicino alla perdita di gas.'; }, fare: 'Se si sente odore di gas si chiude il rubinetto, non si accendono fiamme né interruttori, si aprono le finestre e ci si allontana.', perche: 'Vicino a una perdita di gas non si resta. Gli 8 secondi sono una regola di gioco.' },
+    prova: { descr: function () { return 'Pericolo di prova.'; }, fare: 'Prova automatica.' }
+  };
+
+  /* esiti della partita. T1 e T2 sono regole di gioco (FONTI.md, «Conseguenze e sconfitte: regole di gioco») */
+  D.ESITI = {
+    fuori: {
+      titolo: 'La partita si ferma: l\'uscita all\'aperto è avvenuta durante la scossa.',
+      regola: 'Regola di gioco: uscire all\'aperto durante la scossa principale ferma la partita.',
+      azione: 'È stata usata l\'uscita dell\'edificio mentre la terra tremava. Fuori cadono tegole, vasi e altri oggetti.',
+      perche: 'Le indicazioni ufficiali dicono di non precipitarsi fuori e di attendere la fine della scossa. All\'aperto possono cadere vasi, tegole e altri materiali.',
+      f: 'INR',
+      ricordare: 'Durante la scossa si resta al riparo fino alla fine.'
+    },
+    ascensore: {
+      titolo: 'La partita si ferma qui: l\'ascensore si è bloccato.',
+      regola: 'Regola di gioco: usare l\'ascensore, durante o dopo la scossa, ferma la partita.',
+      azione: 'È stato chiamato l\'ascensore.',
+      fare: 'Si scende a piedi dalle scale, con attenzione, quando la scossa è finita.',
+      perche: 'Durante e dopo una scossa l\'ascensore non si usa: può bloccarsi.',
+      f: 'VAD',
+      ricordare: 'In un terremoto niente ascensore: si usano le scale, a scossa finita.'
+    },
+    cuori: {
+      titolo: 'La partita si ferma: tre situazioni di pericolo non gestite.',
+      regola: 'Regola di gioco: dopo tre pericoli non gestiti la partita si ferma.',
+      ricordare: 'Ci si ripara subito e ci si muove con calma: i pericoli si evitano prima.'
+    },
+    area: {
+      titolo: 'Area di attesa raggiunta.',
+      tutto: 'Riparo durante la scossa, uscita a scossa finita e area di attesa: sono i passi delle indicazioni ufficiali.',
+      ricordare: 'Ripàrati durante la scossa, esci con prudenza quando è finita, raggiungi l\'area di attesa.'
+    },
+    uscita: {
+      titolo: 'Partita interrotta prima dell\'area di attesa.',
+      ricordare: 'Ripàrati durante la scossa, esci con prudenza quando è finita, raggiungi l\'area di attesa.'
+    }
   };
 
   D.TELEFONO = {
