@@ -175,7 +175,10 @@ jobs:
 
       - name: "🚒 Motore dei simulatori allineato alle impronte (uguale nel sito della Misericordia)"
         # 17/12/2026: le due copie di static/giochi/motore-castelli devono restare identiche.
-        run: python3 scripts/controlla-motore-castelli.py
+        # --gemello: confronta anche con il sito della Misericordia (ramo con lo stesso nome, se c'è, altrimenti main).
+        env:
+          RAMO: ${{ github.head_ref || github.ref_name }}
+        run: python3 scripts/controlla-motore-castelli.py --gemello "$RAMO"
 
       - name: "🚒 Pronto intervento: turni sempre fattibili e testi degli errori completi"
         run: node static/giochi/pronto-intervento/prove/prova-semi.mjs 300 2
