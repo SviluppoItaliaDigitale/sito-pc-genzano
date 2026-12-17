@@ -102,5 +102,15 @@ for (let i = 0; i < GIOCATE; i++) {
 console.log('partite giuste vinte', vinte, 'su', GIOCATE);
 const rr = GIOCATE ? gioca(777, false) : null;
 if (rr) { console.log('sbagliato', JSON.stringify(rr)); if (rr.errlista.indexOf('mezzo_scelto_male') < 0) falli('mezzo sbagliato non registrato'); if (rr.medaglia !== 'nessuna') falli('medaglia data sotto le soglie: ' + rr.medaglia); }
+// carburante in riserva: il livello mostrato nella schermata iniziale deve arrivare alla missione giocata, che rigenera la scheda
+for (const [scelta, atteso] of [['va', true], ['segnala', false]]) {
+  const sc = { mezzo: MEZZI[0].id, idrovora: false, controlli: { carburante: scelta }, carburanteLivello: 'basso' };
+  const m = generaTurno(dati, 4242, sc); dati.missione = m;
+  const s = new Simulazione(dati, { seme: 4242, modalita: 'con-aiuto', cinture: true }); const lim0 = s.limite;
+  let visto = false; s.su('errore', (e) => { if (e.tipo === 'carburante_ignorato') visto = true; });
+  dopoCreazione(s, sc);
+  if (visto !== atteso) falli('carburante in riserva con «' + scelta + '»: errore ' + (visto ? 'registrato' : 'non registrato'));
+  if (scelta === 'segnala' && !(s.limite > lim0)) falli('carburante segnalato: tempo non aggiunto');
+}
 console.log(ko ? 'ESITO: ' + ko + ' problemi' : 'ESITO: tutto a posto');
 process.exit(ko ? 1 : 0);
