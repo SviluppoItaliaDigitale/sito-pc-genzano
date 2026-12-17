@@ -5,190 +5,190 @@
    "https://www.ansa.it/sito/notizie/cronaca/cronaca_rss.xml",
    "https://www.adnkronos.com/RSS_PrimaPagina.xml"
   ],
-  "generato": "2026-12-17T18:06:11+00:00",
+  "generato": "2026-12-17T22:07:52+00:00",
   "nota": "Titoli e link dai feed RSS pubblici delle agenzie, con attribuzione. Copia locale per lettura same-origin dalla Sala situazioni."
  },
  "count": 30,
  "notizie": [
   {
-   "data": "2026-12-17T18:02:26+00:00",
+   "data": "2026-12-17T21:56:36+00:00",
+   "fonte": "ANSA",
+   "titolo": "Conference League, l'Atalanta batte 4-0 il Mjallby e passa agli ottavi",
+   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/17/conference-league-latalanta-batte-4-0-il-mjallby-e-passa-agli-ottavi_7e527700-5e44-40a6-85db-b52972cc3b31.html"
+  },
+  {
+   "data": "2026-12-17T21:03:04+00:00",
+   "fonte": "ANSA",
+   "titolo": "Schiaffo a Trump sui file Epstein, il Congresso si ribella e annulla il veto",
+   "url": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/17/epstein-via-libera-anche-al-senato-il-congresso-supera-il-veto-di-trump_2878a64e-2c82-47b7-b238-f0e139e645ca.html"
+  },
+  {
+   "data": "2026-12-17T20:51:12+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Meloni sente Eisenkot: \"Impegno per nuovo corso relazioni Ue-Israele, ma va contrastata violenza coloni\"",
+   "url": "https://www.adnkronos.com/politica/meloni-eisenkot-telefonata-gaza-coloni_Q75qbOK561yPF1oA0pqfO"
+  },
+  {
+   "data": "2026-12-17T20:48:53+00:00",
+   "fonte": "ANSA",
+   "titolo": "Ex Ilva ad Arvedi entro luglio, si parte dal piano per Taranto",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/17/ex-ilva-per-urso-contratto-con-arvedi-da-definire-entro-il-29-gennaio_8240baee-edda-4ff9-bfcb-6ff39757302f.html"
+  },
+  {
+   "data": "2026-12-17T20:35:47+00:00",
+   "fonte": "ANSA",
+   "titolo": "La barricata di Lutnick su Nvidia: 'Alice sarà incriminata'",
+   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/17/nvidia-lutnick-a-breve-lincriminazione-di-alice-huang_16b46fd3-fd15-4c05-ac2a-90da1fcd2fed.html"
+  },
+  {
+   "data": "2026-12-17T20:35:20+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "Volo Wizz Air rientrato a mezz'ora dal decollo, per una torcia",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/17/volo-wizz-air-rientrato-a-mezzora-dal-decollo-per-una-torcia_27010426-29ab-4f24-b6bd-ad22261ee86d.html"
+  },
+  {
+   "data": "2026-12-17T20:33:10+00:00",
+   "fonte": "ANSA",
+   "titolo": "Allarme rientrato su volo Wizz Roma-Tel Aviv, trovata una torcia",
+   "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/17/oggetto-sospetto-in-cabina-di-pilotaggio-volo-per-tel-aviv-rientra-a-fiumicino_330dacd0-d9f6-49e2-9c4b-e577351668a1.html"
+  },
+  {
+   "data": "2026-12-17T20:25:20+00:00",
+   "fonte": "ANSA",
+   "titolo": "Eisenkot ferma le bombe in Libano e Siria, martedì da Trump",
+   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/17/idf-sospende-lanci-di-mortaio-in-siria-e-libano-dopo-attacco-a-base-onu_a47316b6-df4f-467b-8398-9fa66e69b50a.html"
+  },
+  {
+   "data": "2026-12-17T20:21:44+00:00",
+   "fonte": "ANSA",
+   "titolo": "Il governo riscrive la manovra. Le opposizioni attaccano: 'Parlamento svilito'",
+   "url": "https://www.ansa.it/sito/notizie/politica/2026/12/17/manovra-ancora-nessun-voto-oggi-in-commissione-nuovo-rinvio-della-seduta_60733e51-f020-4442-b130-5d490c5e70e4.html"
+  },
+  {
+   "data": "2026-12-17T20:13:33+00:00",
+   "fonte": "ANSA",
+   "titolo": "No di M5s alla proposta Bonelli-Fratoianni, 'anche loro sono per le armi'",
+   "url": "https://www.ansa.it/sito/notizie/politica/2026/12/17/no-di-m5s-alla-proposta-bonelli-fratoianni-anche-loro-sono-per-le-armi_ce7841ce-bf14-49a6-8311-34c10346b08e.html"
+  },
+  {
+   "data": "2026-12-17T20:11:16+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Leonardo Maria Del Vecchio e l'incidente in Ferrari, nel fascicolo un alert sulla notorietà. L'imprenditore: \"Legge non uguale per tutti\"",
+   "url": "https://www.adnkronos.com/cronaca/leonardo-maria-del-vecchio-incidente-ferrari_Gi70rQx2psTLpNPOaGmfG"
+  },
+  {
+   "data": "2026-12-17T19:42:35+00:00",
+   "fonte": "ANSA",
+   "titolo": "Zelensky vede i vertici Ue, altri 3 miliardi in attesa del prestito",
+   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/17/zelensky-che-cosa-desidero-per-il-2027-la-pace_26f76222-858f-4fcd-990c-40285157ec1d.html"
+  },
+  {
+   "data": "2026-12-17T19:40:39+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Calenda: \"Campo largo è sinistra estrema, non è coalizione di governo\"",
+   "url": "https://www.adnkronos.com/politica/calenda-conte-pd-m5s-campo-largo_3YHpDgmiGTq6NH1IBjsJpl"
+  },
+  {
+   "data": "2026-12-17T19:39:00+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Superenalotto, numeri vincenti oggi 17 dicembre. Combinazione e quote",
+   "url": "https://www.adnkronos.com/cronaca/superenalotto-numeri-estrazione-vincente-oggi_7o40AJb0ntXFhABWKtFFDF"
+  },
+  {
+   "data": "2026-12-17T19:27:56+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Forza Italia, famiglia Berlusconi conferma sostegno economico: per il 2026 versati 600mila euro",
+   "url": "https://www.adnkronos.com/politica/forza-italia-sostegno-berlusconi-famiglia-partito_6Y8DVxwN8bExKz0kSwF7Jd"
+  },
+  {
+   "data": "2026-12-17T19:16:40+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "Violenza sessuale su una 15enne, il trapper Medy Cartier condannato a 7 anni",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/17/violento-una-15enne-il-trapper-medy-cartier-condannato-a-7-anni_757d6575-ea39-470b-b12c-f4fa44327ebd.html"
+  },
+  {
+   "data": "2026-12-17T19:10:17+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "'Irricevibile la bozza di Colosimo', l'opposizione lavora alla relazione",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/17/irricevibile-la-bozza-di-colosimo-lopposizione-lavora-alla-relazione_88f4770a-8a64-4e8b-82e4-93186465dddb.html"
+  },
+  {
+   "data": "2026-12-17T18:37:23+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Carburanti, Assogasliquidi: \"Bene Parlamento su possibilità adeguare corrispettivi a costo anche per flotte a GNL e bioGNL\"",
+   "url": "https://www.adnkronos.com/economia/carburanti-assogasliquidi-bene-parlamento-su-possibilita-adeguare-corrispettivi-a-costo-anche-per-flotte-a-gnl-e-biognl_6hNXAyusbWGByT42nj6ZIU"
+  },
+  {
+   "data": "2026-12-17T18:35:38+00:00",
    "fonte": "ANSA",
    "titolo": "La Bce alza ancora i tassi e non si impegna sul futuro",
    "url": "https://www.ansa.it/sito/notizie/economia/2026/12/17/la-bce-alza-ancora-i-tassi-e-non-si-impegna-sul-futuro_524ab908-9b2e-42d2-abe3-474f757968fb.html"
   },
   {
-   "data": "2026-12-17T17:58:10+00:00",
+   "data": "2026-12-17T18:35:32+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "L'incidente dell'aliscafo, aperta un'inchiesta per disastro colposo",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/17/aliscafo-contro-gli-scogli-a-ponza.-rocca-in-arrivo-sommozzatori-e-un-elicottero_5ff413e7-ec0e-4331-a25d-befdbfd02568.html"
+  },
+  {
+   "data": "2026-12-17T18:35:27+00:00",
+   "fonte": "ANSA",
+   "titolo": "Meloni agli ambasciatori: 'L'Italia è tornata protagonista'",
+   "url": "https://www.ansa.it/sito/notizie/mondo/news_dalle_ambasciate/2026/12/17/tajani-ambasciatori-sostenitori-delleconomia-italiana-fuori-dai-confini_373e4c1b-d24e-45e7-a2c1-5caab1a35d3a.html"
+  },
+  {
+   "data": "2026-12-17T18:28:15+00:00",
    "fonte": "ADNKRONOS",
-   "titolo": "Ambasciatrice Setta: \"Con Malta export superiore a quello verso Grecia e Portogallo\"",
-   "url": "https://www.adnkronos.com/economia/ambasciatrice-setta-con-malta-export-superiore-a-quello-verso-grecia-e-portogallo_FIQhjfchOjW1z1ztej8oL"
+   "titolo": "Ambasciatrice Cavallari: \"A Cipro le condizioni ideali per export, ha una crescita intorno al 3%\"",
+   "url": "https://www.adnkronos.com/economia/ambasciatrice-cavallari-a-cipro-le-condizioni-ideali-per-export-ha-una-crescita-intorno-al-3_22abCIdEgoIWJSEIyOfPjV"
+  },
+  {
+   "data": "2026-12-17T18:26:00+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Via libera Ue a clesrovimab contro il virus respiratorio sinciziale per i bambini fino a 24 mesi",
+   "url": "https://www.adnkronos.com/cronaca/via-libera-ue-a-clesrovimab-contro-il-virus-respiratorio-sinciziale-per-i-bambini-fino-a-24-mesi_7KW4ZhONN81lIVFPcBUohV"
+  },
+  {
+   "data": "2026-12-17T18:23:46+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Brosio: \"Basta miliardi per le armi all'Ucraina, bisogna spendere per la sicurezza degli italiani\"",
+   "url": "https://www.adnkronos.com/spettacoli/brosio-ucraina-guerra-ue_4vj6PpgmZLqsiVpKsMOZPS"
+  },
+  {
+   "data": "2026-12-17T18:20:18+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Ucraina, Bonelli: \"Conte? Colpire missile su civili non è escalation\". Fratoianni: \"Primarie solo con programma chiuso\"",
+   "url": "https://www.adnkronos.com/politica/centrosinistra-ucraina-programma_7Box1pERdO8fKjUz3HMbYM"
+  },
+  {
+   "data": "2026-12-17T18:18:42+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Confindustria Nautica: regole porti ed Ets al centro per la competitività del settore",
+   "url": "https://www.adnkronos.com/economia/confindustria-nautica-regole-porti-ed-ets-al-centro-per-la-competitivita-del-settore_4K0bLCrvzE7NroL9HMlfqQ"
+  },
+  {
+   "data": "2026-12-17T18:14:00+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Emilia Romagna: Sni di Unioncamere, piattaforma per trasformare idea in impresa",
+   "url": "https://www.adnkronos.com/economia/emilia-romagna-sni-di-unioncamere-piattaforma-per-trasformare-idea-in-impresa_SB6GJSEbfC2A6RV80zOBe"
+  },
+  {
+   "data": "2026-12-17T18:05:12+00:00",
+   "fonte": "ANSA",
+   "titolo": "Altra rapina milionaria a Milano, svaligiata gioielleria del centro",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/17/rapina-in-gioielleria-in-centro-a-milano-bottino-un-milione-di-euro_0f1299d8-5387-4fb5-b1e4-d20f9dbd5e47.html"
+  },
+  {
+   "data": "2026-12-17T18:04:39+00:00",
+   "fonte": "ANSA",
+   "titolo": "Stellantis smentisce l'aumento di capitale, Urso convoca il tavolo automotive",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/17/stellantis-chiude-brillante-in-piazza-affari-198.-urso-convoca-il-tavolo-auto_ad0d6811-8e5e-4b36-85fa-0a6b62429606.html"
   },
   {
    "data": "2026-12-17T17:58:08+00:00",
    "fonte": "ANSA",
    "titolo": "Scontro tra un'auto e un furgone a Roma, morti due ragazzi",
    "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/17/scontro-tra-auto-nella-notte-a-roma-morti-due-ragazzi_db21e107-eba8-44cd-ab49-cb34ac370c9c.html"
-  },
-  {
-   "data": "2026-12-17T17:53:09+00:00",
-   "fonte": "ANSA",
-   "titolo": "Rivoluzione digitale, droni e IA contro le frodi in agricoltura all'ANSA Incontra",
-   "url": "https://www.ansa.it/sito/notizie/ansa_incontra/2026/12/17/rivoluzione-digitale-droni-e-ia-contro-le-frodi-in-agricoltura-allansa-incontra_c4a75c9a-5876-4ae4-9780-efd250b34b99.html"
-  },
-  {
-   "data": "2026-12-17T17:53:03+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Balducci (Legacoop): \"Mercosur, India e Nord Africa mercati in cui riposizionarsi\"",
-   "url": "https://www.adnkronos.com/economia/balducci-legacoop-mercosur-india-e-nord-africa-mercati-in-cui-riposizionarsi_1M1oCJMJJwtK6zZqUcIda7"
-  },
-  {
-   "data": "2026-12-17T17:49:15+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Porti: Comunità energetica a Civitavecchia e sviluppo scalo di Gaeta, ok a 15 provvedimenti",
-   "url": "https://www.adnkronos.com/economia/porti-comunita-energetica-a-civitavecchia-e-sviluppo-scalo-di-gaeta-ok-a-15-provvedimenti_38VqTdQBpmvXQHWjSZr9m4"
-  },
-  {
-   "data": "2026-12-17T17:47:18+00:00",
-   "fonte": "ANSA",
-   "titolo": "Manovra: depositato l'emendamento idroelettrico, contratti più brevi e più fondi alle Regioni",
-   "url": "https://www.ansa.it/sito/notizie/politica/2026/12/17/manovra-ancora-nessun-voto-oggi-in-commissione-nuovo-rinvio-della-seduta_60733e51-f020-4442-b130-5d490c5e70e4.html"
-  },
-  {
-   "data": "2026-12-17T17:46:00+00:00",
-   "fonte": "ANSA",
-   "titolo": "Meloni agli ambasciatori: 'L'Italia è tornata protagonista'",
-   "url": "https://www.ansa.it/sito/notizie/mondo/news_dalle_ambasciate/2026/12/17/tajani-ambasciatori-sostenitori-delleconomia-italiana-fuori-dai-confini_373e4c1b-d24e-45e7-a2c1-5caab1a35d3a.html"
-  },
-  {
-   "data": "2026-12-17T17:45:29+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Biffi (Assolombarda): \"Puntiamo a un’internazionalizzazione bidirezionale\"",
-   "url": "https://www.adnkronos.com/economia/biffi-assolombarda-puntiamo-a-uninternazionalizzazione-bidirezionale_2NL9ImerusEQNh5F04mMwT"
-  },
-  {
-   "data": "2026-12-17T17:44:39+00:00",
-   "fonte": "ANSA",
-   "titolo": "Scroll infinito e design compulsivo, maxi multa Ue a TikTok",
-   "url": "https://www.ansa.it/sito/notizie/economia/aziende/2026/12/17/maximulta-ue-da-19-miliardi-a-tik-tok-la-piattaforma-fa-ricorso-decisione-politica_889b1460-2ce4-47e4-89dd-22fe631a7726.html"
-  },
-  {
-   "data": "2026-12-17T17:43:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Tumori: J&J, 'mix farmaci migliora sopravvivenza mieloma multiplo'",
-   "url": "https://www.adnkronos.com/cronaca/tumori-j-e-j-mix-farmaci-migliora-sopravvivenza-mieloma-multiplo_2R4V7aljRJ1yy4twiDjvTx"
-  },
-  {
-   "data": "2026-12-17T17:42:44+00:00",
-   "fonte": "ANSA",
-   "titolo": "Stellantis chiude brillante in Piazza Affari, +1,98%. Urso convoca il tavolo auto il 22 gennaio",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/17/stellantis-chiude-brillante-in-piazza-affari-198.-urso-convoca-il-tavolo-auto_ad0d6811-8e5e-4b36-85fa-0a6b62429606.html"
-  },
-  {
-   "data": "2026-12-17T17:42:42+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "#AccadeOggi",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/17/accadeoggi_dd38a7d3-309c-4e12-a6b9-d7b1590e0cf6.html"
-  },
-  {
-   "data": "2026-12-17T17:40:27+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Molotov contro la casa dell'ex, in carcere l'imprenditore Stefanelli",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/17/molotov-contro-la-casa-della-ex-fermato-lex-editore-de-lunita-stefanelli_33c36cb4-870e-400c-844c-a4bd4a0ab018.html"
-  },
-  {
-   "data": "2026-12-17T17:39:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Porro: \"L'obiettivo è diversificare i mercati, promettenti Indonesia e India\"",
-   "url": "https://www.adnkronos.com/economia/porro-lobiettivo-e-diversificare-i-mercati-promettenti-indonesia-e-india_61BAK1AhvTP3sidJHcLl0b"
-  },
-  {
-   "data": "2026-12-17T17:38:53+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Molotov contro casa dall'ex compagna, gip: \"Stefanelli, ex editore dell'Unità, resta in carcere\"",
-   "url": "https://www.adnkronos.com/cronaca/molotov-casa-ex-compagna-gip_PapeQDDfjEp516memFHgg"
-  },
-  {
-   "data": "2026-12-17T17:36:59+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Fugge all'alt dei carabinieri e muore dopo un inseguimento",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/17/sfugge-allalt-dei-carabinieri-e-muore-dopo-un-inseguimento_3e77d16d-aa5d-4b7f-a853-a9fcd714e155.html"
-  },
-  {
-   "data": "2026-12-17T17:35:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "James Talarico e quel nodo (di cravatta) che lo lega all'Italia, il cugino Maurizio: \"Oggi a sorpresa in negozio\" - Foto",
-   "url": "https://www.adnkronos.com/cronaca/james-talarico-cravatte-negozio-roma_2fGGTnakSmwzgLsWJ6ng9h"
-  },
-  {
-   "data": "2026-12-17T17:32:20+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Corso di arabo in una scuola in Abruzzo, scoppia la polemica",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/17/corso-di-arabo-in-una-scuola-in-abruzzo-scoppia-la-polemica_d30c7336-e303-4291-8066-ea5c5a1cb288.html"
-  },
-  {
-   "data": "2026-12-17T17:27:23+00:00",
-   "fonte": "ANSA",
-   "titolo": "Regno Unito: Burnham lancia il piano decennale: 'Abolirò la Camera dei Lord'",
-   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/17/gran-bretagna-burnham-lancia-il-piano-decennale-societa-idriche-in-mani-pubbliche_baad5c9d-a629-45c5-8241-25608cb5cc85.html"
-  },
-  {
-   "data": "2026-12-17T17:27:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Stellantis, titolo recupera in Borsa ma pesano timori su vendite e liquidità",
-   "url": "https://www.adnkronos.com/economia/borsa-piazza-affari-stellantis_45GUsz31ctNcIr3e4yDSKg"
-  },
-  {
-   "data": "2026-12-17T17:26:13+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Roma, consiglio municipale ridisegna mercato Campo de' Fiori, 'torna luogo di qualità per i romani'",
-   "url": "https://www.adnkronos.com/cronaca/roma-consiglio-municipale-ridisegna-mercato-campo-de-fiori-torna-luogo-di-qualita-per-i-romani_3UyRoB87JMARiZzY0n6nCA"
-  },
-  {
-   "data": "2026-12-17T17:26:11+00:00",
-   "fonte": "ANSA",
-   "titolo": "Donne al volante più prudenti, consapevolezza sui pericoli",
-   "url": "https://www.ansa.it/canale_motori/notizie/sicurezza/2026/12/17/donne-piu-prudenti-alla-guida-il-198-delle-vittime-contro-l802_6d0c18f5-7a02-4700-b7ac-aa50cf88f26f.html"
-  },
-  {
-   "data": "2026-12-17T17:26:05+00:00",
-   "fonte": "ANSA",
-   "titolo": "Tegola su Vox, blitz nella sede per presunta frode sui fondi Ue",
-   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/17/tegola-su-vox-blitz-nella-sede-per-presunta-frode-sui-fondi_16c163da-0f8e-45de-837a-edf7516d6f89.html"
-  },
-  {
-   "data": "2026-12-17T17:22:01+00:00",
-   "fonte": "ANSA",
-   "titolo": "Rapina in gioielleria in centro a Milano, il bottino da un milione di euro",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/17/rapina-in-gioielleria-in-centro-a-milano-bottino-un-milione-di-euro_0f1299d8-5387-4fb5-b1e4-d20f9dbd5e47.html"
-  },
-  {
-   "data": "2026-12-17T17:21:29+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Influencer rapinata: 'Cattiveria dire che per la rapina era tutto finto'",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/17/influencer-rapinata-cattiveria-dire-che-per-la-rapina-era-tutto-finto_98423f00-712c-4742-af94-c7246b6c64ad.html"
-  },
-  {
-   "data": "2026-12-17T17:21:14+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Sedicenne accoltellato a Milano, l'autopsia fissata per il 23 dicembre",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/17/sedicenne-accoltellato-a-milano-lautopsia-fissata-per-il-23-dicembre_f3fe9dec-ad5c-4123-84a9-3588d96fa3f5.html"
-  },
-  {
-   "data": "2026-12-17T17:20:25+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Conference League, oggi Atalanta-Mjallby: orario, probabili formazioni e dove vederla in tv",
-   "url": "https://www.adnkronos.com/sport/conference-league-oggi-atalanta-mjallby-orario-dove-vederla-tv-probabili-formazioni_61yqwxBBK8aVdtIlV31FJR"
-  },
-  {
-   "data": "2026-12-17T17:18:51+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Prandini (Coldiretti): \"Mercosur modello da attuare nei mercati\"",
-   "url": "https://www.adnkronos.com/economia/prandini-coldiretti-mercosur-modello-da-attuare-nei-mercati_1zD6IOPKKdEqWsg50yrglF"
-  },
-  {
-   "data": "2026-12-17T17:18:24+00:00",
-   "fonte": "ANSA",
-   "titolo": "Il cardinale Pizzaballa a Gaza, domenica la messa di Natale",
-   "url": "https://www.ansa.it/sito/notizie/mondo/africa/2026/12/17/il-cardinale-pizzaballa-e-a-gaza_cc821d8b-f24b-4fbe-bef0-307cc73c7b1f.html"
   }
  ]
 }
