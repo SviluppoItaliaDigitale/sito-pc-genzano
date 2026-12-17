@@ -375,6 +375,10 @@ dati:
         perche: "Verificato il 17/12/2026 sul capitolo 12 delle Linee Guida RCP 2025: la PLS vale per chi respira normalmente e non ha un trauma; «se respira» da solo include il respiro agonico, che richiede la rianimazione. Trovato nell'articolo «Anziani soli a Natale» e nella sua versione facile."
         contesto: "coscien|respir|svenut"
         finestra: 200
+      - regex: "(?i)se respira\\s*:\\s*\\**\\s*(?:posizione laterale|giralo su un fianco|mettilo su un fianco)|incosciente che respira(?!\\s+(?:normalmente|bene))"
+        perche: "Stessa regola, nelle forme trovate il 17/12/2026 nell'articolo sul primo soccorso per le famiglie e nel glossario: la PLS vale per chi respira normalmente e senza trauma."
+        contesto: "coscien|respir|svenut|PLS"
+        finestra: 200
 
   - id: fepivol-genere
     dato: "Genere grammaticale della FEPIVOL"

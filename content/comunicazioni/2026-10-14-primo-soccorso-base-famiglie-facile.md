@@ -85,9 +85,11 @@ Per un bambino piccolo o un neonato:
 
 Qualcuno non risponde e cade?
 
-1. Verifica se respira.
-2. Se respira: giralo su un fianco. Chiama il 112.
-3. Se non respira: inizia il massaggio cardiaco (RCP). Chiama subito il 112.
+1. Chiama subito il 112. Fai quello che ti dice l'operatore.
+2. Guarda se respira.
+3. Se respira bene e non è caduto: giralo su un fianco.
+4. Se non respira, o fa respiri strani e rumorosi: inizia il massaggio cardiaco (RCP). L'operatore ti aiuta.
+5. Se è caduto o ha battuto: non girarlo. Lascialo sulla schiena.
 
 Per imparare il massaggio cardiaco leggi: [BLS-D e defibrillatore](/comunicazioni/2026-09-26-bls-d-defibrillatore-formazione/).
 
