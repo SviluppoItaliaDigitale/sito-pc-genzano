@@ -16,15 +16,42 @@ export const TIPI = {
   allagamento: { nome: 'Scantinato allagato dopo il temporale', breve: 'Scantinato allagato', luogo: 'abitato', idoneo: (m, sc) => !!m.ruoli.traino && !!sc.idrovora, serve: 'un pick-up con l\u2019idrovora carrellata agganciata (Defender M02 o EVO M04)', zona: 'acqua' },
   sacchi: { nome: 'Sacchi di sabbia davanti agli ingressi di una scuola', breve: 'Sacchi agli ingressi', luogo: 'abitato', idoneo: (m) => (m.ruoli.sacchi || 0) > 0, serve: 'il pick-up EVO M04, che porta i sacchi' },
   neve: { nome: 'Salita innevata davanti a una casa di riposo', breve: 'Salita innevata', luogo: 'salita', idoneo: (m) => !!m.ruoli.lama, serve: 'l\u2019Atego AB01 con lama e spargisale' },
-  spalatura: { nome: 'Accesso da liberare per una persona in carrozzina che deve andare a una visita', breve: 'Accesso da liberare', luogo: 'abitato', idoneo: (m) => (m.ruoli.posti || 0) >= 4 && !m.ruoli.lama, serve: 'un mezzo con la squadra e le pale: pick-up EVO M04, Defender M02 o Doblò M05' }
+  spalatura: { nome: 'Accesso da liberare per una persona in carrozzina che deve andare a una visita', breve: 'Accesso da liberare', luogo: 'abitato', idoneo: (m) => (m.ruoli.posti || 0) >= 4 && !m.ruoli.lama, serve: 'un mezzo con la squadra e le pale: pick-up EVO M04, Defender M02 o Doblò M05' },
+  frana: { nome: 'Frana sulla strada dopo le piogge forti', breve: 'Frana sulla strada', luogo: 'bosco-asfalto', idoneo: (m) => (m.ruoli.posti || 0) >= 4, serve: 'un mezzo che porta la squadra: Doblò M05, pick-up EVO M04 o Defender M02' },
+  caditoie: { nome: 'Strada in discesa che si allaga dopo un temporale con grandine', breve: 'Caditoie ostruite', luogo: 'salita', idoneo: (m) => (m.ruoli.posti || 0) >= 4, serve: 'un mezzo che porta la squadra: Doblò M05, pick-up EVO M04 o Defender M02' },
+  caldo: { nome: 'Ondata di calore: acqua e visita a persone anziane che vivono sole, segnalate dai servizi sociali', breve: 'Persone sole col caldo', luogo: 'abitato', idoneo: (m) => (m.ruoli.posti || 0) >= 5, serve: 'un mezzo con la squadra e le casse d\u2019acqua: Doblò M05 o pick-up EVO M04' },
+  smarrita: { nome: 'Ricerca di una persona anziana non rientrata a casa, vicino al bosco', breve: 'Persona smarrita', luogo: 'bosco-asfalto', idoneo: (m) => (m.ruoli.posti || 0) >= 4, serve: 'un mezzo che porta la squadra: Doblò M05, pick-up EVO M04 o Defender M02' },
+  evento: { nome: 'Festa in paese: presidio del punto informazioni e assistenza', breve: 'Punto informazioni alla festa', luogo: 'abitato', idoneo: (m) => (m.ruoli.posti || 0) >= 5, serve: 'un mezzo con la squadra e il materiale: Doblò M05 o pick-up EVO M04' },
+  evacuazione: { nome: 'Evacuazione preventiva porta a porta su ordinanza del sindaco', breve: 'Evacuazione preventiva', luogo: 'abitato', idoneo: (m) => (m.ruoli.posti || 0) >= 4, serve: 'un mezzo che porta la squadra: Doblò M05, pick-up EVO M04 o Defender M02' },
+  adr: { nome: 'Camion con pannelli arancioni fermo sul margine della strada, con perdita di liquido e odore forte', breve: 'Camion con perdita', luogo: 'bosco-asfalto', idoneo: (m) => (m.ruoli.posti || 0) >= 5, serve: 'un mezzo leggero con la squadra, che osserva da lontano: Doblò M05 o pick-up EVO M04' },
+  acqua: { nome: 'Acqua del rubinetto non potabile dopo un guasto: distribuzione di acqua confezionata', breve: 'Acqua da distribuire', luogo: 'abitato', idoneo: (m) => (m.ruoli.posti || 0) >= 5, serve: 'un mezzo con la squadra e il materiale: Doblò M05 o pick-up EVO M04' },
+  scossa: { nome: 'Dopo la scossa: via con crepe e calcinacci, persone in strada', breve: 'Via con crepe', luogo: 'abitato', idoneo: (m) => (m.ruoli.posti || 0) >= 5, serve: 'un mezzo con la squadra e il materiale: Doblò M05 o pick-up EVO M04' },
+  attesa: { nome: 'Area di attesa dopo una scossa avvertita: accoglienza della popolazione', breve: 'Area di attesa', luogo: 'abitato', idoneo: (m) => (m.ruoli.posti || 0) >= 4, serve: 'un mezzo che porta la squadra: Doblò M05, pick-up EVO M04 o Defender M02' }
 };
 
 /** Giornate: stesso tempo per tutto il turno; i tre interventi vengono dall'elenco, in ordine casuale. */
 export const GIORNATE = {
-  estate: { nome: 'Giornata estiva, caldo e secco', meteo: 'sereno', ore: ['giorno'], tipi: ['aib', 'rifornimento', 'ramo', 'aib'] },
+  estate: { nome: 'Giornata estiva, caldo e secco', meteo: 'sereno', ore: ['giorno'], tipi: ['aib', 'rifornimento', 'ramo', 'aib', 'caldo', 'smarrita'] },
   vento: { nome: 'Giornata di vento forte', meteo: 'vento', ore: ['giorno'], tipi: ['ramo', 'aib', 'rifornimento'] },
-  pioggia: { nome: 'Giornata di temporali', meteo: 'pioggia', ore: ['giorno', 'tramonto'], tipi: ['allagamento', 'sacchi', 'ramo', 'allagamento'] },
-  neve: { nome: 'Giornata di neve', meteo: 'neve', ore: ['giorno'], tipi: ['neve', 'spalatura', 'ramo', 'spalatura'] }
+  pioggia: { nome: 'Giornata di temporali', meteo: 'pioggia', ore: ['giorno', 'tramonto'], tipi: ['allagamento', 'sacchi', 'ramo', 'allagamento', 'frana', 'caditoie', 'evacuazione'] },
+  neve: { nome: 'Giornata di neve', meteo: 'neve', ore: ['giorno'], tipi: ['neve', 'spalatura', 'ramo', 'spalatura'] },
+  terremoto: { nome: 'Giornata dopo una scossa di terremoto avvertita', meteo: 'sereno', ore: ['giorno', 'tramonto'], tipi: ['scossa', 'attesa', 'acqua', 'attesa', 'scossa'] },
+  festa: { nome: 'Giornata di festa in paese', meteo: 'sereno', ore: ['giorno', 'tramonto'], tipi: ['evento', 'caldo', 'smarrita', 'evento'] },
+  ordinaria: { nome: 'Giornata di servizio ordinario', meteo: 'sereno', ore: ['giorno'], tipi: ['adr', 'acqua', 'ramo', 'smarrita'] }
+};
+
+/** Frase in più nel messaggio della sala radio, per i tipi nuovi (pareri degli esperti del 17/12/2026). */
+const EXTRA_RADIO = {
+  frana: ' Detriti sulla carreggiata, versante ancora bagnato.',
+  caditoie: ' Griglie intasate dalla grandine, acqua che sale.',
+  caldo: ' Portate acqua confezionata e restate in contatto con noi.',
+  smarrita: ' Raggiungete il punto di ritrovo e attendete il settore dal coordinatore.',
+  evento: ' Prendete contatto con il coordinamento dell\u2019evento.',
+  evacuazione: ' Supporto alla polizia locale per l\u2019informazione alla popolazione.',
+  adr: ' Avvicinatevi solo fino a distanza di sicurezza.',
+  acqua: ' Il gestore ha messo a disposizione acqua confezionata.',
+  scossa: ' Raggiungete e riferite, senza entrare negli edifici.',
+  attesa: ' Il centro operativo comunale chiede il presidio dell\u2019area.'
 };
 
 /** Il mezzo è adatto all'intervento? (scelte: { mezzo, idrovora }) */
@@ -129,7 +156,7 @@ export function generaTurno(dati, seme, scelte) {
     obiettivi.push({ id: 'i' + I.k, tipo: 'sosta', punto: I.id, raggio: 18, azione: 'intervento', durata_s: 4, testo_hud: 'Intervento ' + I.k + ': ' + I.breve + ', ' + I.comune, risposta_attesa: 'sul_posto', dialogo: 'i' + I.k, persona: { id: 20 + I.k, pose: 'in-piedi', giacca: '#e0701a', fluo: true, alt: 1.74 } });
     azioni.push('i' + I.k);
     const corpo = (I.k === 1 ? 'attivazione della sala: ' : 'nuovo intervento senza rientrare: ') + I.nome.charAt(0).toLowerCase() + I.nome.slice(1) + ', ' + I.luogo.replace(' (indirizzo di fantasia)', '') + '.' +
-      (I.tipo === 'aib' ? ' Vento da ovest, fumo verso est.' : I.tipo === 'rifornimento' ? ' Le squadre sul posto hanno quasi finito l\u2019acqua.' : I.tipo === 'allagamento' ? ' Il livello non sale più da mezz\u2019ora.' : I.tipo === 'neve' ? ' Temperatura ' + (I.temp < 0 ? 'meno ' + (-I.temp) : I.temp) + ' gradi.' : I.tipo === 'ramo' ? ' Raffiche fino a ' + I.vento_kmh + ' chilometri orari.' : '') +
+      (I.tipo === 'aib' ? ' Vento da ovest, fumo verso est.' : I.tipo === 'rifornimento' ? ' Le squadre sul posto hanno quasi finito l\u2019acqua.' : I.tipo === 'allagamento' ? ' Il livello non sale più da mezz\u2019ora.' : I.tipo === 'neve' ? ' Temperatura ' + (I.temp < 0 ? 'meno ' + (-I.temp) : I.temp) + ' gradi.' : I.tipo === 'ramo' ? ' Raffiche fino a ' + I.vento_kmh + ' chilometri orari.' : (EXTRA_RADIO[I.tipo] || '')) +
       ' Confermate il mezzo, cambio.';
     messaggi['m' + I.k] = { chiamato: sq, chiamante: 'Sala radio', corpo, attesa: ok ? 'ricevuto' : 'non_idoneo', chiusura: ok ? 'Ricevuto ' + sq + ', procedete, chiudo.' : 'Ricevuto ' + sq + ': mandiamo un altro mezzo, voi restate liberi. Chiudo.', intervento: I.k };
   }

@@ -28,6 +28,18 @@ const usati = new Set(Object.keys(regole.punteggio.pulizia));
 for (const k of usati) if (!T.errori[k]) falli('errore senza testo spiegato: ' + k);
 for (const k of ['vittoria', 'ribaltamento', 'acqua', 'fumo', 'tempo', 'pedone', 'urti', 'carburante', 'annullata']) if (!T.fine[k]) falli('fine senza testo: ' + k);
 for (const [k, e] of Object.entries(T.errori)) for (const c of ['esito', 'momento', 'diverso', 'perche', 'fonte', 'ricorda']) if (!e[c] || /\{giusto\}/.test(e[c])) falli('errore ' + k + ': campo ' + c + ' mancante o con segnaposto');
+// ogni errore che un passo sul posto può dare ha testo spiegato e penalità (per tutti i tipi, con un mezzo idoneo)
+for (const t of Object.keys(TIPI)) {
+  const mz = MEZZI.find((x) => idoneo(t, x, { idrovora: true })); if (!mz) { falli('nessun mezzo idoneo per il tipo ' + t); continue; }
+  const passi = passiDi({ k: 1, tipo: t, idoneo: true, temp: -8, vento_kmh: 85 }, { mezzo: mz, pi: { idrovora: true } });
+  if (passi.length < 2) falli('tipo ' + t + ': meno di due passi sul posto');
+  for (const P of passi) for (const sc of (P.scelte || [])) {
+    if (sc.ok) continue;
+    if (!T.errori[sc.err]) falli('tipo ' + t + ': errore senza testo ' + sc.err);
+    if (!(sc.err in regole.punteggio.pulizia)) falli('tipo ' + t + ': errore senza penalità ' + sc.err);
+  }
+  if (passi.some((P) => P.scelte && P.scelte.filter((x) => x.ok).length !== 1)) falli('tipo ' + t + ': un passo senza una sola risposta giusta');
+}
 for (let i = 0; i < N; i++) {
   const seme = (i * 2654435761 + 12345) >>> 0;
   const m = generaTurno(dati, seme, {});
