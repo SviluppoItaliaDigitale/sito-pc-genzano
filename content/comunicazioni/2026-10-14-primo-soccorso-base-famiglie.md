@@ -68,9 +68,11 @@ Prima di ogni azione:
 
 ## Perdita di coscienza
 
-1. **verificare respiro**;
-2. se respira: **posizione laterale di sicurezza** (PLS) + **112**;
-3. se **non respira**: iniziare **RCP** (vedi articolo [BLS-D](/comunicazioni/2026-09-26-bls-d-defibrillatore-formazione/)) + **112**.
+1. **chiamare il 112** e seguire le istruzioni dell'operatore;
+2. **verificare il respiro**;
+3. se **respira normalmente** e non c'è stato un trauma: **posizione laterale di sicurezza** (PLS), controllando il respiro;
+4. se **non respira o respira in modo anomalo** (respiri rari e rumorosi, il respiro agonico): iniziare la **RCP** seguendo l'operatore (vedi articolo [BLS-D](/comunicazioni/2026-09-26-bls-d-defibrillatore-formazione/));
+5. dopo una **caduta o un colpo**: niente PLS, la persona resta distesa sulla schiena.
 
 ## Trauma da caduta
 

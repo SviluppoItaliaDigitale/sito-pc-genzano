@@ -593,7 +593,7 @@ Piano di Gestione del Rischio di Alluvioni. Recepisce la Direttiva europea Alluv
 Documento che descrive rischi, aree di emergenza, procedure, ruoli e risorse del Comune. Per Genzano consulta il [Piano di emergenza](/piano-emergenza/) e la [Cartografia](/cartografia/).
 
 ### PLS {#pls}
-Posizione Laterale di Sicurezza. Posizione di primo soccorso in cui va messa una persona incosciente che respira, per tenere libere le vie aeree in attesa dei soccorsi.
+Posizione Laterale di Sicurezza. Posizione di primo soccorso in cui va messa una persona incosciente che respira normalmente e non ha subito un trauma, per tenere libere le vie aeree in attesa dei soccorsi.
 *Approfondisci: [Primo soccorso](/formazione/primo-soccorso/).*
 
 ### PMA
