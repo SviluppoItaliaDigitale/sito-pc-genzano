@@ -40,6 +40,10 @@ Una simulazione sulla mappa vera di Genzano, con quattro scenari (temporale, ter
 
 Simulatore di guida con i mezzi veri del Gruppo: la sala radio chiede un intervento, scegli il mezzo giusto nell'autoparco e affronti tre interventi a catena sulle strade dei Castelli Romani (dai 14 anni; più piccoli con un adulto). **[Apri la scheda →](/catalogo-giochi/pronto-intervento/)** · [Gioca subito →](/giochi/pronto-intervento/)
 
+### [Campo di accoglienza dopo il terremoto](/catalogo-giochi/campo-accoglienza/)
+
+Su richiesta del Comune scegli l'area adatta, la raggiungi con un mezzo del Gruppo, disponi tende e servizi e accogli le persone; ogni partita è nuova (dai 14 anni; più piccoli con un adulto). **[Apri la scheda →](/catalogo-giochi/campo-accoglienza/)** · [Gioca subito →](/giochi/campo-accoglienza/)
+
 ## Infanzia (3-6 anni) {#infanzia}
 
 **Durata media:** circa 5 minuti a gioco. **Lingua:** italiano semplice.

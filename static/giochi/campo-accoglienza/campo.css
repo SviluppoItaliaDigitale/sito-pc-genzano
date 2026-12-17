@@ -1,0 +1,25 @@
+/* Stili del «Campo di accoglienza»: griglia vista dall'alto, elenco delle parti, schede delle aree. Il resto viene da motore.css e pronto.css.
+   Colori del sito: blu #003366, arancio #FF6600; caselle di almeno 44 px anche a 360 px di larghezza. */
+.ca-voci { margin: 4px 0 0; padding-left: 0; list-style: none; font-size: 0.88rem; }
+.ca-pregio { color: #1d5a2e; }
+.ca-difetto { color: #8a2c0d; }
+.ca-costruttore p { margin: 4px 0 8px; }
+.ca-palette { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 10px; }
+.ca-parte { min-width: 64px; min-height: 44px; padding: 4px 8px; font-size: 0.9rem; }
+.ca-stato { font-weight: 700; color: #003366; }
+.ca-nomi { columns: 2; margin: 0 0 8px; padding-left: 0; list-style: none; font-size: 0.8rem; }
+.ca-zona { display: flex; flex-direction: column; gap: 10px; }
+@media (min-width: 900px) { .ca-pannello { max-width: 980px; width: 96vw; } .ca-zona { display: grid; grid-template-columns: auto 1fr; grid-template-areas: 'griglia comandi' 'griglia info'; align-items: start; } .ca-griglia { grid-area: griglia; } .ca-comandi { grid-area: comandi; } .ca-info { grid-area: info; } }
+.ca-parte.ca-scelta { outline: 3px solid #FF6600; outline-offset: 1px; background: #003366; color: #fff; }
+.ca-parte.ca-completa { opacity: 0.75; }
+.ca-griglia { display: grid; grid-template-columns: repeat(7, minmax(44px, 64px)); gap: 3px; justify-content: center; margin: 0 0 8px; padding: 6px; background: #e3ead9; border: 2px solid #5b7a3a; border-radius: 4px; }
+.ca-cella { min-width: 44px; min-height: 44px; aspect-ratio: 1; padding: 0; font-weight: 700; font-size: 0.85rem; border: 1px solid #93a87a; background: #f7faf2; color: #1a1a1a; border-radius: 3px; }
+.ca-cella.ca-basso { background: #cfe0ef; color: #1c3f63; }
+.ca-cella.ca-pendio { background: #e8dcc4; color: #5a4520; }
+.ca-cella.ca-ingresso { background: #4a4f55; color: #fff; }
+.ca-cella.ca-pieno { background: #003366; color: #fff; border-color: #001f3d; }
+.ca-cella.ca-e-sanitario { background: #b0261c; border-color: #6e130d; }
+.ca-cella.ca-e-tenda { background: #2f6b3a; border-color: #1b4523; }
+.ca-cella:focus-visible, .ca-parte:focus-visible { outline: 3px solid #FF6600; outline-offset: 2px; }
+.ca-legenda { margin: 0; padding-left: 18px; font-size: 0.85rem; }
+@media (max-width: 400px) { .ca-griglia { grid-template-columns: repeat(7, 44px); gap: 2px; padding: 3px; } .ca-parte { font-size: 0.82rem; } }

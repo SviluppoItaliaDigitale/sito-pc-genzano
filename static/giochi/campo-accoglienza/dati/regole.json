@@ -1,0 +1,87 @@
+{
+ "_nota": "Regole della modalità Campo di accoglienza: sovrascrivono quelle comuni. Pesi e penalità sono regole di gioco dichiarate.",
+ "modalita": {
+  "con-aiuto": {
+   "sconfitta": false,
+   "cronometro": false,
+   "sirena": false,
+   "suggerimento": true
+  },
+  "libera": {
+   "sconfitta": true,
+   "cronometro": true,
+   "sirena": false,
+   "suggerimento": false
+  }
+ },
+ "punteggio": {
+  "pesi": {
+   "tempo": 0.25,
+   "pulizia": 0.4,
+   "comfort": 0.15,
+   "azioni": 0.2
+  },
+  "pulizia": {
+   "area_su_pendio": 10,
+   "area_alluvionabile": 12,
+   "area_sotto_scarpata": 12,
+   "area_vicino_cimitero_industria": 8,
+   "area_lontana_dalla_strada": 10,
+   "area_troppo_piccola": 10,
+   "terreno_nudo_con_pioggia": 5,
+   "mezzo_scelto_male": 8,
+   "dpi_mancanti": 10,
+   "ingresso_senza_censimento": 6,
+   "servizi_vicino_cucina": 10,
+   "rifiuti_vicino_acqua_cucina": 8,
+   "generatore_vicino_tende": 12,
+   "area_bambini_assente": 8,
+   "area_bambini_vicino_macchine": 8,
+   "area_bambini_senza_servizi": 4,
+   "animale_senza_area": 6,
+   "animali_vicino_cucina": 6,
+   "punto_sanitario_nel_fondo_campo": 10,
+   "corridoio_ambulanza_bloccato": 10,
+   "tende_in_impluvio": 10,
+   "cucina_senza_lavamani": 8,
+   "servizi_senza_lavamani": 8,
+   "ammassamento_dentro_il_campo": 6,
+   "picchetti_a_meta": 8,
+   "terreno_con_sassi": 5,
+   "carico_da_solo": 5,
+   "rifornimento_a_motore_acceso": 10,
+   "cavo_nel_passaggio": 5,
+   "acqua_servizi_come_potabile": 10,
+   "mezzo_manovra_senza_guida": 8,
+   "famiglia_divisa": 8,
+   "anziano_tenda_lontana_servizi": 8,
+   "tenda_elettromedicali_senza_corrente": 10,
+   "dieta_senza_segnalazione": 8,
+   "animale_non_censito": 4,
+   "animali_nelle_tende": 4,
+   "cane_guida_separato": 8,
+   "persona_sola_ignorata": 5,
+   "dati_ad_alta_voce": 6,
+   "promessa_falsa": 6,
+   "bambino_solo_gestito_da_soli": 10,
+   "volontario_dosa_farmaci": 10,
+   "dopo_scossa_nessun_controllo": 10,
+   "neve_sul_tetto": 6,
+   "malore_senza_112": 12
+  },
+  "medaglie": {
+   "oro_pulizia_min": 90,
+   "minimo_pulizia": 40,
+   "minimo_comfort": 30
+  }
+ },
+ "fallimenti": {
+  "ribaltamento": true,
+  "acqua": true,
+  "fumo": true,
+  "tempo": true,
+  "comfort": false,
+  "pedone": true,
+  "urti_forti_max": 3
+ }
+}

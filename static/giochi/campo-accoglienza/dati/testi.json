@@ -1,0 +1,503 @@
+{
+ "_nota": "Testi della modalità «Campo di accoglienza» del Gruppo comunale di Protezione Civile di Genzano di Roma. Fusi sopra i testi comuni del motore. Fonti dei passi: pareri degli esperti del 17/12/2026; ciò che non ha una fonte letta è dichiarato regola di gioco.",
+ "titolo_prova": "Campo di accoglienza dopo il terremoto",
+ "avviso_iniziale": "È una simulazione: puoi sbagliare e vedere che cosa succede, senza scene forti. Dopo una scossa simulata nessuno è ferito: si prepara un posto sicuro dove le persone possono stare. Se hai meno di 14 anni, gioca con un adulto e scegli «Con aiuto». Se una scena ti mette a disagio, fermati e parlane con un adulto di cui ti fidi o con l’insegnante.",
+ "guida_reale": "Questa è una simulazione. Nella realtà l’apertura di un’area di accoglienza la decide il Sindaco con il Centro operativo comunale; il Gruppo lavora quando è attivato. Il punto sanitario è del servizio sanitario, gli animali li segue il Servizio veterinario, l’agibilità degli edifici la valutano i tecnici abilitati.",
+ "modalita": {
+  "intro": "Libera: puoi sbagliare, il tempo conta e scopri alla fine che cosa è successo. Con aiuto: nessuna sconfitta e senza tempo, ti spiego subito il perché."
+ },
+ "simulazione_radio": "Comunicazioni radio simulate: nessuna frequenza né nominativo veri. Le chiamate usano «cambio» e «chiudo», come nei documenti istituzionali.",
+ "nota_docenti": "In classe si usa «Con aiuto»: dura circa 15 minuti e ogni scelta sbagliata ha nel riepilogo la spiegazione e la fonte. Le aree sono ispirate al territorio e non coincidono con quelle del Piano comunale; pregi e difetti sono inventati dal gioco.",
+ "chiusura": {
+  "comune": "Nella realtà un campo lo progettano e lo dirigono il Comune e la colonna mobile: il gioco semplifica molte cose."
+ },
+ "prova": {
+  "avviso": "Ogni partita è nuova: aree, vento, persone ed eventi cambiano. I mezzi sono quelli veri del Gruppo.",
+  "titolo_mappa": "Mappa dei Castelli Romani (distanze ridotte, dati OpenStreetMap)"
+ },
+ "aiuto": {
+  "vai_a": "Segui la freccia fino a «{dest}».",
+  "ripristino": "Il mezzo è stato rimesso sulla strada. Si riparte con calma."
+ },
+ "azioni": {
+  "campo": "Allestisci il campo"
+ },
+ "radio": {
+  "squadra": "Squadra Genzano",
+  "sala": "Sala radio",
+  "risposte": {
+   "avanti": {
+    "pulsante": "Avanti, Sala radio",
+    "parlato": "Avanti Sala radio, Squadra Genzano, cambio."
+   },
+   "ricevuto": {
+    "pulsante": "Ricevuto, procediamo",
+    "parlato": "Ricevuto, procediamo, cambio."
+   },
+   "non_idoneo": {
+    "pulsante": "Mezzo non idoneo per questo intervento",
+    "parlato": "Mezzo non idoneo per questo intervento, cambio."
+   },
+   "concluso": {
+    "pulsante": "Ricevuto, rientriamo",
+    "parlato": "Ricevuto, rientriamo in sede, cambio."
+   }
+  }
+ },
+ "ui": {
+  "da_rivedere": "Da rivedere",
+  "inizia": "Parti"
+ },
+ "fine": {
+  "vittoria": {
+   "esito": "Campo aperto. Le persone sono accolte e registrate.",
+   "momento": "Apertura del campo al minuto {tempo}.",
+   "diverso": "Si può migliorare con una disposizione ancora più ordinata.",
+   "perche": "In un campo contano l’area scelta, dove si mette ogni parte e come si accolgono le persone.",
+   "fonte": "Regola di gioco dichiarata",
+   "ricorda": "Area sicura, parti al posto giusto, persone al centro."
+  },
+  "ribaltamento": {
+   "esito": "Turno interrotto. Il mezzo si è ribaltato in curva.",
+   "momento": "Minuto {tempo}, vicino a {luogo}.",
+   "diverso": "Rallentare prima della curva e sterzare con gradualità: con il serbatoio pieno il mezzo è più instabile.",
+   "perche": "Un mezzo alto e carico d’acqua si ribalta più facilmente di un’auto; i valori del gioco sono stime.",
+   "fonte": "Regola di gioco dichiarata (valori di stima)",
+   "ricorda": "In curva si rallenta prima."
+  },
+  "acqua": {
+   "esito": "Turno interrotto. Il mezzo è rimasto fermo nell’acqua.",
+   "momento": "Minuto {tempo}, vicino a {luogo}.",
+   "diverso": "Fermarsi prima, avvisare la sala radio e cercare un’altra strada.",
+   "perche": "Anche pochi centimetri d’acqua possono far perdere il controllo del veicolo o spegnerlo; le strade allagate possono nascondere voragini e tombini aperti.",
+   "fonte": "DPC, «Io non rischio», opuscolo multirischio, pp. 28-29",
+   "ricorda": "Strada allagata: si torna indietro."
+  },
+  "fumo": {
+   "esito": "Turno interrotto. Il mezzo è entrato nel fumo.",
+   "momento": "Minuto {tempo}, vicino a {luogo}.",
+   "diverso": "Restare fuori dal fumo e avvicinarsi sopravvento.",
+   "perche": "Nel fumo non si vede e non si respira: la squadra deve poter andare via in ogni momento.",
+   "fonte": "Regione Toscana, manuale di base dell’operatore AIB, cap. 5 (fumo: visibilità e gas tossici; altra Regione)",
+   "ricorda": "Mai nel fumo."
+  },
+  "tempo": {
+   "esito": "Il tempo del turno è finito prima della fine degli interventi.",
+   "momento": "Minuto {tempo}, vicino a {luogo}.",
+   "diverso": "Scegliere bene il mezzo e seguire il percorso con calma e continuità.",
+   "perche": "Il tempo del gioco lascia un margine ampio a chi guida con attenzione.",
+   "fonte": "Regola di gioco dichiarata",
+   "ricorda": "Il tempo è un margine, non una gara."
+  },
+  "comfort": {
+   "esito": "Turno interrotto per una guida troppo brusca.",
+   "momento": "Minuto {tempo}, vicino a {luogo}.",
+   "diverso": "Partire e frenare con gradualità.",
+   "perche": "La squadra a bordo e il carico sentono ogni frenata e curva brusca; le soglie del gioco sono inventate.",
+   "fonte": "Regola di gioco dichiarata",
+   "ricorda": "Gradualità sempre."
+  },
+  "pedone": {
+   "esito": "Turno interrotto: precedenza non data a una persona a piedi.",
+   "momento": "Minuto {tempo}, vicino a {luogo}.",
+   "diverso": "Rallentare vicino alle strisce e dove ci sono persone.",
+   "perche": "Dove ci sono persone a piedi si rallenta e ci si ferma.",
+   "fonte": "Codice della strada, art. 191 (letto su Normattiva il 17/12/2026)",
+   "ricorda": "Dove ci sono persone si va piano."
+  },
+  "urti": {
+   "esito": "Turno interrotto. Dopo tre urti forti il mezzo va controllato in officina.",
+   "momento": "Minuto {tempo}, vicino a {luogo}: terzo urto forte.",
+   "diverso": "Tenere la distanza e rallentare agli incroci e nelle strade strette.",
+   "perche": "Dopo un urto forte il mezzo non è più sicuro finché non lo controlla un meccanico.",
+   "fonte": "Regola di gioco dichiarata",
+   "ricorda": "Meglio un minuto dopo che un urto."
+  },
+  "carburante": {
+   "esito": "Turno interrotto: il mezzo è rimasto senza carburante.",
+   "momento": "Minuto {tempo}, vicino a {luogo}.",
+   "diverso": "Segnalare la spia accesa e fare rifornimento prima di partire.",
+   "perche": "Nel turno a catena non si passa dalla sede: il carburante deve bastare per tutto.",
+   "fonte": "Procedura scelta per il gioco, da confermare con il Gruppo comunale",
+   "ricorda": "Prima il pieno, poi il turno."
+  },
+  "annullata": {
+   "esito": "Turno interrotto da chi gioca.",
+   "momento": "Minuto {tempo}, vicino a {luogo}.",
+   "diverso": "Puoi riprovare lo stesso turno o chiederne uno nuovo.",
+   "perche": "Ogni turno è diverso: giornata, interventi e luoghi cambiano.",
+   "fonte": "Regola di gioco dichiarata",
+   "ricorda": "Ogni turno è nuovo."
+  }
+ },
+ "errori": {
+  "area_su_pendio": {
+   "esito": "Le tende sono su un terreno in pendenza.",
+   "momento": "Durante l’allestimento del campo.",
+   "diverso": "Scegliere un’area pianeggiante e mettere le tende solo sulle caselle in piano.",
+   "perche": "Su un pendio tende e servizi non stanno ferme e l’acqua piovana scende verso chi dorme: la scheda del Dipartimento dà a un’area in pendio il punteggio zero.",
+   "fonte": "DPC, scheda «Caratterizzazione dell’area per l’idoneità del sito», 11/12/2014, indicatore B (pagine 1-2)",
+   "ricorda": "Il campo si fa in piano."
+  },
+  "area_alluvionabile": {
+   "esito": "Il campo è in un’area che si allaga.",
+   "momento": "Durante l’allestimento del campo.",
+   "diverso": "Scegliere un’area dove l’acqua non arriva, lontana da fossi e torrenti.",
+   "perche": "Con la pioggia forte il fosso esce e il campo si allaga: un’area alluvionabile non è idonea.",
+   "fonte": "DPC, scheda «Caratterizzazione dell’area per l’idoneità del sito», 11/12/2014, indicatore C (pagine 1-2); DGR Lazio 415/2015, Allegato A e Allegato B (Indicazioni DPC del 31/03/2015, cap. 3)",
+   "ricorda": "Acqua che sale, campo che va."
+  },
+  "area_sotto_scarpata": {
+   "esito": "Il campo è sotto una scarpata con massi.",
+   "momento": "Durante l’allestimento del campo.",
+   "diverso": "Scegliere un’altra area, mai sotto versanti o pareti che possono franare.",
+   "perche": "Dopo un terremoto le repliche possono far cadere massi già smossi: un’area sotto un versante instabile non è idonea.",
+   "fonte": "DPC, scheda «Caratterizzazione dell’area per l’idoneità del sito», 11/12/2014, indicatori D ed E (pagina 2)",
+   "ricorda": "Mai sotto un versante."
+  },
+  "area_vicino_cimitero_industria": {
+   "esito": "Il campo confina con un deposito industriale.",
+   "momento": "Durante l’allestimento del campo.",
+   "diverso": "Cercare uno spazio aperto lontano da impianti industriali e da strutture che una scossa può danneggiare.",
+   "perche": "La scheda del Dipartimento chiede di evitare le vicinanze di impianti industriali: una scossa può danneggiarli e creare un nuovo pericolo.",
+   "fonte": "DPC, scheda «Caratterizzazione dell’area per l’idoneità del sito», 11/12/2014, nota N.B. (pagina 2); la distanza non è fissata: regola di gioco",
+   "ricorda": "Il campo sta in uno spazio aperto."
+  },
+  "area_lontana_dalla_strada": {
+   "esito": "Il campo è lontano dalla strada asfaltata.",
+   "momento": "Durante l’allestimento del campo.",
+   "diverso": "Scegliere un’area vicina a una strada dove passano i mezzi grandi e l’ambulanza.",
+   "perche": "Oltre un chilometro dalla strada l’area non è idonea: camion del materiale e soccorsi non arrivano.",
+   "fonte": "DPC, scheda «Caratterizzazione dell’area per l’idoneità del sito», 11/12/2014, indicatore F (pagina 2): oltre 1000 metri coefficiente zero",
+   "ricorda": "Se l’ambulanza non arriva, il campo non serve."
+  },
+  "area_troppo_piccola": {
+   "esito": "L’area è troppo piccola per le persone da accogliere.",
+   "momento": "Durante l’allestimento del campo.",
+   "diverso": "Scegliere un’area più grande: almeno 20 metri quadrati a persona, meglio circa 50.",
+   "perche": "Senza spazio non ci stanno corridoi, servizi e vie di esodo, e il campo non si può allargare: un campo per 250 persone richiede almeno 5.000 metri quadrati.",
+   "fonte": "DPC, scheda «Caratterizzazione dell’area per l’idoneità del sito», 11/12/2014, nota 1 (pagina 2); DGR Lazio 415/2015, Allegato A e Allegato B (Indicazioni DPC del 31/03/2015, cap. 3)",
+   "ricorda": "Spazio vuol dire sicurezza."
+  },
+  "terreno_nudo_con_pioggia": {
+   "esito": "Con la pioggia il fondo di terra battuta è diventato fango.",
+   "momento": "Durante l’allestimento del campo.",
+   "diverso": "Con la pioggia in arrivo preferire un’area pavimentata o con drenaggio, e scavare canalette attorno alle tende.",
+   "perche": "Il fango rende pericolosi i passaggi e rallenta anche i soccorsi. Per la tenda, con la pioggia si scava un fosso perimetrale.",
+   "fonte": "DPC, manuale tecnico della tenda pneumatica TPSE/07 (ed. 2008, em. 2010), § 6.4; il resto è regola di gioco",
+   "ricorda": "Il fango blocca anche i soccorsi."
+  },
+  "mezzo_scelto_male": {
+   "esito": "Il mezzo scelto non porta squadra e materiale del campo.",
+   "momento": "Durante l’allestimento del campo.",
+   "diverso": "Scegliere un mezzo con almeno quattro posti e spazio per tende, brande e attrezzi: Defender M02, pick-up EVO M04 o Doblò M05.",
+   "perche": "Il primo viaggio porta la squadra e il materiale per cominciare: con il mezzo sbagliato la sala deve mandarne un altro e il tempo è perso.",
+   "fonte": "Procedura scelta per il gioco, da confermare con il Gruppo comunale",
+   "ricorda": "Prima il compito, poi il mezzo."
+  },
+  "dpi_mancanti": {
+   "esito": "La squadra è partita senza controllare i dispositivi di protezione.",
+   "momento": "Durante l’allestimento del campo.",
+   "diverso": "Prima di partire controllare che ognuno abbia guanti, scarpe di sicurezza, protezione per l’udito e abbigliamento adatti al compito.",
+   "perche": "Anche nell’emergenza ogni volontario deve avere attrezzature e dispositivi di protezione adatti al compito e saperli usare.",
+   "fonte": "Decreto interministeriale 13/04/2011 (GU n. 159 dell’11/07/2011), artt. 2 e 4, comma 2",
+   "ricorda": "Prima i dispositivi di protezione, poi il lavoro."
+  },
+  "ingresso_senza_censimento": {
+   "esito": "La segreteria non è all’ingresso: le persone entrano senza essere registrate.",
+   "momento": "Durante l’allestimento del campo.",
+   "diverso": "Mettere la segreteria accanto all’ingresso e registrare tutti prima di assegnare la tenda.",
+   "perche": "Il censimento all’ingresso serve a sapere chi c’è nel campo e a ricongiungere le famiglie.",
+   "fonte": "DGR Lazio 415/2015, Allegato A e Allegato B (Indicazioni DPC del 31/03/2015, cap. 3) (funzione Censimento)",
+   "ricorda": "Prima il nome, poi la tenda."
+  },
+  "servizi_vicino_cucina": {
+   "esito": "I servizi igienici sono vicini alla cucina o all’acqua potabile.",
+   "momento": "Durante l’allestimento del campo.",
+   "diverso": "Tenere i servizi lontani da cucina, mensa e acqua potabile, ma non troppo lontani dalle tende.",
+   "perche": "Dai servizi igienici i liquami possono arrivare a cibo e acqua. Per questo nel gioco stanno lontani dalla mensa, dalla cucina e dall’acqua, ma non troppo lontani dalle tende.",
+   "fonte": "Regione Emilia-Romagna, DGR n. 1370 del 07/08/2023, Allegato 1 «Modello per la gestione delle aree e strutture di emergenza», § 1.3, pagina 9 (modello regionale: nel gioco è una regola di gioco, senza metri)",
+   "ricorda": "Servizi lontani dal cibo e dall’acqua, ma non dalle tende."
+  },
+  "rifiuti_vicino_acqua_cucina": {
+   "esito": "La piazzola dei rifiuti è vicina al cibo o all’acqua, oppure sopravento.",
+   "momento": "Durante l’allestimento del campo.",
+   "diverso": "Mettere la piazzola recintata sottovento, lontana da cucina, mensa e acqua, dove arriva il camion.",
+   "perche": "Odori, mosche e topi non devono arrivare al cibo: il vento porta gli odori verso chi sta sottovento.",
+   "fonte": "Regione Emilia-Romagna, DGR n. 1370 del 07/08/2023, Allegato 1 «Modello per la gestione delle aree e strutture di emergenza», § 3, pagina 40 (modello regionale: nel gioco è una regola di gioco, senza metri)",
+   "ricorda": "I rifiuti stanno lontani dal cibo e sottovento."
+  },
+  "generatore_vicino_tende": {
+   "esito": "Il generatore è accanto alle tende o ad aree dove stanno le persone.",
+   "momento": "Durante l’allestimento del campo.",
+   "diverso": "Mettere il generatore all’aperto, lontano da tende, mensa, punto sanitario e area bambini, mai in un locale chiuso.",
+   "perche": "Il gas di scarico contiene monossido di carbonio, che non si vede e non si sente: chi dorme può non accorgersene. Per questo il generatore sta all’aperto, lontano da dove si sta o si dorme.",
+   "fonte": "ISS EpiCentro, «Monossido di carbonio» (aggiornata il 26/02/2026, «Suggerimenti importanti») e focus alluvioni sul monossido; la distanza dalle tende non è fissata da nessuna fonte: regola di gioco",
+   "ricorda": "Il gas di scarico non si sente: il generatore sta lontano da chi dorme."
+  },
+  "area_bambini_assente": {
+   "esito": "Nel campo manca l’area bambini.",
+   "momento": "Durante l’allestimento del campo.",
+   "diverso": "Allestire un’area bambini protetta, con un adulto responsabile.",
+   "perche": "Senza uno spazio protetto i bambini restano dove capita, senza adulti attenti: la Regione Lazio la prevede nelle aree di accoglienza.",
+   "fonte": "DGR Lazio 795/2018, § 8; Save the Children, «Dalla parte dei bambini» (marzo 2024), Azione 5",
+   "ricorda": "Nel campo c’è sempre un posto per i bambini."
+  },
+  "area_bambini_vicino_macchine": {
+   "esito": "L’area bambini è vicina al generatore o al parcheggio dei mezzi.",
+   "momento": "Durante l’allestimento del campo.",
+   "diverso": "Spostarla in una zona tranquilla, delimitata e lontana dalle macchine.",
+   "perche": "Rumore, gas di scarico e mezzi in movimento sono pericoli per i bambini.",
+   "fonte": "Save the Children, «Dalla parte dei bambini» (marzo 2024), Azione 5 (pagina 14)",
+   "ricorda": "I bambini giocano lontano dalle macchine."
+  },
+  "area_bambini_senza_servizi": {
+   "esito": "L’area bambini è lontana dai servizi igienici.",
+   "momento": "Durante l’allestimento del campo.",
+   "diverso": "Mettere l’area bambini non lontano dai servizi, con bagno adatto e fasciatoio.",
+   "perche": "Bambini piccoli e famiglie non devono attraversare tutto il campo.",
+   "fonte": "DGR Lazio 795/2018, § 8",
+   "ricorda": "Bagno e fasciatoio vicino ai piccoli."
+  },
+  "animale_senza_area": {
+   "esito": "Nel campo manca l’area per gli animali.",
+   "momento": "Durante l’allestimento del campo.",
+   "diverso": "Prevedere un’area dedicata agli animali da compagnia.",
+   "perche": "Gli animali che arrivano con le famiglie hanno bisogno di un posto: le indicazioni nazionali chiedono un’area specifica.",
+   "fonte": "DPC, decreto del Capo Dipartimento n. 167 del 21/01/2026, Allegato 1, § 6.5.2",
+   "ricorda": "Un campo senza area animali non è completo."
+  },
+  "animali_vicino_cucina": {
+   "esito": "L’area animali è vicina alla cucina o all’acqua potabile.",
+   "momento": "Durante l’allestimento del campo.",
+   "diverso": "Metterla in una zona separata, lontana da cibo e acqua potabile.",
+   "perche": "Si evitano contatti fra animali e alimenti.",
+   "fonte": "Regola di gioco dichiarata (principio igienico); area dedicata: DPC, decreto del Capo Dipartimento n. 167 del 21/01/2026, Allegato 1, § 6.5.2",
+   "ricorda": "Gli animali stanno nella loro area, lontano da cibo e acqua."
+  },
+  "punto_sanitario_nel_fondo_campo": {
+   "esito": "Il punto sanitario è in fondo al campo.",
+   "momento": "Durante l’allestimento del campo.",
+   "diverso": "Mettere il punto sanitario vicino all’ingresso, dove l’ambulanza arriva senza attraversare il campo.",
+   "perche": "L’ambulanza deve raggiungerlo in fretta. Il punto sanitario è del servizio sanitario (ASL, 118, associazioni sanitarie), non dei volontari del Gruppo.",
+   "fonte": "Dipartimento della Protezione Civile, «Indicazioni operative per la pianificazione degli interventi di protezione civile a favore di persone con specifiche necessità» (PDF su protezionecivile.gov.it, letto il 17/12/2026), pagina 13 (presidi dei servizi sociosanitari delle ASL nelle aree di emergenza, accessibilità); la posizione è regola di gioco",
+   "ricorda": "Il punto sanitario sta dove l’ambulanza arriva."
+  },
+  "corridoio_ambulanza_bloccato": {
+   "esito": "Il passaggio dall’ingresso al punto sanitario è chiuso.",
+   "momento": "Durante l’allestimento del campo.",
+   "diverso": "Lasciare un corridoio libero dall’ingresso fino al punto sanitario.",
+   "perche": "Un soccorso bloccato perde tempo prezioso.",
+   "fonte": "Regola di gioco dichiarata; aree accessibili: Dipartimento della Protezione Civile, «Indicazioni operative per la pianificazione degli interventi di protezione civile a favore di persone con specifiche necessità» (PDF su protezionecivile.gov.it, letto il 17/12/2026), pagina 13",
+   "ricorda": "Il corridoio del soccorso non si occupa."
+  },
+  "tende_in_impluvio": {
+   "esito": "Ci sono tende nel punto più basso dell’area.",
+   "momento": "Durante l’allestimento del campo.",
+   "diverso": "Mettere le tende sul terreno in piano, lontano dal punto dove si raccoglie l’acqua.",
+   "perche": "Con la pioggia l’acqua corre verso il basso e allaga le tende.",
+   "fonte": "DPC, scheda «Caratterizzazione dell’area per l’idoneità del sito», 11/12/2014, indicatore C; DPC, manuale tecnico della tenda pneumatica TPSE/07 (ed. 2008, em. 2010), § 2.1 (terreno senza conche)",
+   "ricorda": "Dove scende l’acqua, non si dorme."
+  },
+  "cucina_senza_lavamani": {
+   "esito": "Accanto a cucina e mensa non c’è un lavamani.",
+   "momento": "Durante l’allestimento del campo.",
+   "diverso": "Mettere un lavamani con sapone vicino alla mensa.",
+   "perche": "Nei campi affollati le mani sporche diffondono le infezioni intestinali.",
+   "fonte": "Regione Emilia-Romagna, DGR n. 1370 del 07/08/2023, Allegato 1 «Modello per la gestione delle aree e strutture di emergenza», § 1.1.1, pagina 7, e § 2.3, pagine 15-16; Reg. CE 852/2004, Allegato II, cap. I, punto 4",
+   "ricorda": "Prima di mangiare, mani lavate."
+  },
+  "servizi_senza_lavamani": {
+   "esito": "Accanto ai servizi igienici non c’è un lavamani.",
+   "momento": "Durante l’allestimento del campo.",
+   "diverso": "Mettere un lavamani con sapone all’uscita dei servizi, con un cartello.",
+   "perche": "Dopo il bagno ci si lava le mani: così le malattie non passano da una persona all’altra.",
+   "fonte": "Regione Emilia-Romagna, DGR n. 1370 del 07/08/2023, Allegato 1 «Modello per la gestione delle aree e strutture di emergenza», § 1.1.1, pagina 7, e § 1.3, pagine 9-10",
+   "ricorda": "Dopo il bagno e prima di mangiare: mani lavate."
+  },
+  "ammassamento_dentro_il_campo": {
+   "esito": "Mezzi e materiali dei soccorritori sono dentro il campo.",
+   "momento": "Durante l’allestimento del campo.",
+   "diverso": "Tenere il parcheggio dei mezzi al margine, accanto all’ingresso, separato dalle tende.",
+   "perche": "Gli spazi della popolazione e quelli dei soccorritori non si mescolano, e i mezzi non manovrano fra le persone.",
+   "fonte": "DGR Lazio 415/2015, Allegato A e Allegato B (Indicazioni DPC del 31/03/2015, cap. 3), cap. 8",
+   "ricorda": "Chi soccorre e chi è soccorso, aree separate."
+  },
+  "picchetti_a_meta": {
+   "esito": "I picchetti non sono piantati fino in fondo e i tiranti sono lenti.",
+   "momento": "Durante l’allestimento del campo.",
+   "diverso": "Piantare i picchetti finché i ganci dei tiranti sono a filo del terreno e tendere i tiranti.",
+   "perche": "Con il vento una tenda ancorata male si muove e cede.",
+   "fonte": "DPC, manuale tecnico della tenda pneumatica TPSE/07 (ed. 2008, em. 2010), §§ 2.1, 2.8 e 6.2",
+   "ricorda": "Picchetto a filo, tirante teso."
+  },
+  "terreno_con_sassi": {
+   "esito": "La tenda è montata su un terreno pieno di sassi e rami.",
+   "momento": "Durante l’allestimento del campo.",
+   "diverso": "Prima livellare e pulire il terreno da sassi, rami e oggetti taglienti.",
+   "perche": "Il telo si taglia e l’acqua si raccoglie nelle conche.",
+   "fonte": "DPC, manuale tecnico della tenda pneumatica TPSE/07 (ed. 2008, em. 2010), § 2.1",
+   "ricorda": "Prima il terreno, poi la tenda."
+  },
+  "carico_da_solo": {
+   "esito": "Un volontario ha sollevato da solo un carico pesante.",
+   "momento": "Durante l’allestimento del campo.",
+   "diverso": "Usare il carrello o la sponda del mezzo, oppure portare il carico in due.",
+   "perche": "Sollevare da soli pesi grandi fa male alla schiena.",
+   "fonte": "D.Lgs. 81/2008, art. 168, letto in copia secondaria; nessun peso è indicato nel gioco",
+   "ricorda": "Il carico pesante si porta in due o con un mezzo."
+  },
+  "rifornimento_a_motore_acceso": {
+   "esito": "Il generatore è stato rifornito con il motore acceso.",
+   "momento": "Durante l’allestimento del campo.",
+   "diverso": "Spegnere, aspettare, poi rifornire senza fumare.",
+   "perche": "Il carburante sulle parti calde può prendere fuoco.",
+   "fonte": "manuale INAIL sui cantieri stradali, citato da PuntoSicuro (07/06/2011), letto in copia secondaria",
+   "ricorda": "Rifornisci solo a motore spento."
+  },
+  "cavo_nel_passaggio": {
+   "esito": "Il cavo elettrico attraversa un corridoio fra le tende.",
+   "momento": "Durante l’allestimento del campo.",
+   "diverso": "Farlo passare fuori dai percorsi o proteggerlo con un passacavo.",
+   "perche": "Chi passa può inciampare, e il cavo si può rovinare.",
+   "fonte": "Regola di gioco dichiarata",
+   "ricorda": "Il cavo non attraversa dove si cammina."
+  },
+  "acqua_servizi_come_potabile": {
+   "esito": "L’acqua per i servizi non è separata da quella da bere.",
+   "momento": "Durante l’allestimento del campo.",
+   "diverso": "Tenere l’acqua potabile solo per cucina e bere, e mettere il cartello «acqua non potabile» sugli altri rubinetti.",
+   "perche": "Senza cartelli qualcuno può bere acqua non sicura.",
+   "fonte": "Regione Emilia-Romagna, DGR n. 1370 del 07/08/2023, Allegato 1 «Modello per la gestione delle aree e strutture di emergenza», § 2.9, pagina 30",
+   "ricorda": "Un rubinetto, un cartello: potabile o no."
+  },
+  "mezzo_manovra_senza_guida": {
+   "esito": "Il mezzo ha fatto manovra fra le persone senza nessuno a terra.",
+   "momento": "Durante l’allestimento del campo.",
+   "diverso": "Far uscire le persone dalla zona di manovra e farsi guidare da un volontario a terra.",
+   "perche": "Un mezzo in retromarcia non vede bene chi c’è dietro.",
+   "fonte": "Regola di gioco dichiarata",
+   "ricorda": "Dove manovra il mezzo, le persone non passano."
+  },
+  "famiglia_divisa": {
+   "esito": "I componenti di una famiglia sono stati messi in tende lontane.",
+   "momento": "Durante l’allestimento del campo.",
+   "diverso": "Assegnare alla famiglia la stessa tenda o tende vicine.",
+   "perche": "Restare insieme aiuta, soprattutto i bambini e le persone anziane.",
+   "fonte": "OMS, «Psychological First Aid: guide for field workers» (2011), pagine 28 e 33",
+   "ricorda": "Si fa il possibile perché la famiglia resti unita."
+  },
+  "anziano_tenda_lontana_servizi": {
+   "esito": "Una persona che cammina con il deambulatore è stata messa in fondo al campo.",
+   "momento": "Durante l’allestimento del campo.",
+   "diverso": "Chiedere che cosa le serve e assegnare un posto vicino ai servizi accessibili, su un percorso senza gradini.",
+   "perche": "Barriere e distanza possono impedirle di raggiungere i servizi.",
+   "fonte": "Dipartimento della Protezione Civile, «Indicazioni operative per la pianificazione degli interventi di protezione civile a favore di persone con specifiche necessità» (PDF su protezionecivile.gov.it, letto il 17/12/2026), pagine 13-14",
+   "ricorda": "Chiedi che cosa serve, poi scegli il posto."
+  },
+  "tenda_elettromedicali_senza_corrente": {
+   "esito": "Una persona che usa un apparecchio elettromedicale è in una tenda senza corrente sicura.",
+   "momento": "Durante l’allestimento del campo.",
+   "diverso": "Chiedere alla persona che cosa le serve, avvisare il punto sanitario e assicurare corrente sicura all’apparecchio; se la persona ha difficoltà a respirare si chiama il 112.",
+   "perche": "L’apparecchio sostiene funzioni importanti per la salute e ha bisogno di corrente sicura.",
+   "fonte": "Dipartimento della Protezione Civile, «Indicazioni operative per la pianificazione degli interventi di protezione civile a favore di persone con specifiche necessità» (PDF su protezionecivile.gov.it, letto il 17/12/2026), pagine 13 e 14; il posto vicino al punto sanitario è regola di gioco",
+   "ricorda": "Un apparecchio medico ha bisogno di corrente sicura."
+  },
+  "dieta_senza_segnalazione": {
+   "esito": "La richiesta di una persona con celiachia non è arrivata alla cucina.",
+   "momento": "Durante l’allestimento del campo.",
+   "diverso": "Segnalare l’esigenza alimentare al punto sanitario e alla cucina: il pasto speciale è preparato a parte, in porzione singola sigillata, con il nome.",
+   "perche": "Per chi ha la celiachia o un’allergia un pasto sbagliato può far stare molto male.",
+   "fonte": "Regione Emilia-Romagna, DGR n. 1370 del 07/08/2023, Allegato 1 «Modello per la gestione delle aree e strutture di emergenza», «Diete speciali», pagine 34-35; Reg. UE 1169/2011, art. 44, par. 1, lett. a, e Allegato II, punto 1",
+   "ricorda": "Chi ha la celiachia o un’allergia lo dice, e il punto sanitario e la cucina lo sanno."
+  },
+  "animale_non_censito": {
+   "esito": "Una persona è entrata con il suo cane senza registrarlo.",
+   "momento": "Durante l’allestimento del campo.",
+   "diverso": "Registrare in segreteria la persona e l’animale e spiegare le regole del campo.",
+   "perche": "Il censimento degli animali serve ad assisterli e a ritrovare il proprietario.",
+   "fonte": "DPC, decreto del Capo Dipartimento n. 167 del 21/01/2026, Allegato 1, § 6.5.2",
+   "ricorda": "Ogni animale arriva sul registro insieme al suo proprietario."
+  },
+  "animali_nelle_tende": {
+   "esito": "Un cane è rimasto nella tenda con la persona che lo accompagna.",
+   "momento": "Durante l’allestimento del campo.",
+   "diverso": "Accompagnarlo nell’area animali (il cane guida resta con la persona).",
+   "perche": "La convivenza fra persone e animali nel campo va organizzata.",
+   "fonte": "DPC, decreto del Capo Dipartimento n. 167 del 21/01/2026, Allegato 1, § 6.5.2",
+   "ricorda": "Area animali per tutti; il cane guida resta con chi ne ha bisogno."
+  },
+  "cane_guida_separato": {
+   "esito": "Il cane guida è stato portato nell’area animali.",
+   "momento": "Durante l’allestimento del campo.",
+   "diverso": "Lasciare il cane guida con la persona.",
+   "perche": "La persona non vedente si muove con il suo cane guida.",
+   "fonte": "Regola di gioco dichiarata, vicina al diritto della persona non vedente di farsi accompagnare dal cane guida sui mezzi pubblici e negli esercizi aperti al pubblico: L. 37/1974, articolo unico, come modificata dalla L. 60/2006 (Normattiva, letta il 17/12/2026)",
+   "ricorda": "Il cane guida non si separa dalla persona."
+  },
+  "persona_sola_ignorata": {
+   "esito": "Una persona arrivata da sola è stata registrata e lasciata a sé stessa.",
+   "momento": "Durante l’allestimento del campo.",
+   "diverso": "Chiederle se vuole conoscere un volontario di riferimento e i vicini di tenda.",
+   "perche": "Chi ha qualcuno accanto affronta meglio i giorni difficili.",
+   "fonte": "OMS, «Psychological First Aid: guide for field workers» (2011), pagina 28",
+   "ricorda": "Chi è solo ha qualcuno accanto, se lo desidera."
+  },
+  "dati_ad_alta_voce": {
+   "esito": "In segreteria si è chiesto ad alta voce, davanti a tutti, di malattie e farmaci.",
+   "momento": "Durante l’allestimento del campo.",
+   "diverso": "Chiedere a voce bassa, in un angolo riservato, solo se serve assistenza sanitaria, e indirizzare la persona al punto sanitario senza annotare diagnosi o farmaci.",
+   "perche": "Le informazioni sulla salute sono riservate: le terapie le seguono il medico curante e il servizio sanitario.",
+   "fonte": "OMS, «Psychological First Aid: guide for field workers» (2011), pagine 9 e 15; Dipartimento della Protezione Civile, «Indicazioni operative per la pianificazione degli interventi di protezione civile a favore di persone con specifiche necessità» (PDF su protezionecivile.gov.it, letto il 17/12/2026), pagina 9",
+   "ricorda": "Le cose delicate si dicono piano."
+  },
+  "promessa_falsa": {
+   "esito": "È stato promesso «domani tornate a casa» senza saperlo.",
+   "momento": "Durante l’allestimento del campo.",
+   "diverso": "Dire che cosa si sa, chi lo ha detto e quando arriveranno notizie.",
+   "perche": "Le promesse non mantenute fanno perdere fiducia.",
+   "fonte": "OMS, «Psychological First Aid: guide for field workers» (2011), pagine 9, 15 e 28",
+   "ricorda": "Di’ solo ciò che sai."
+  },
+  "bambino_solo_gestito_da_soli": {
+   "esito": "Un volontario è andato da solo a cercare i genitori di un bambino.",
+   "momento": "Durante l’allestimento del campo.",
+   "diverso": "Restare con il bambino in due, in vista, e chiamare il responsabile del campo, che avvisa chi si occupa della tutela dei minori.",
+   "perche": "Un bambino che non è con i suoi genitori ha bisogno subito di un adulto accanto, e chi si occupa della sua tutela deve saperlo.",
+   "fonte": "OMS, «Psychological First Aid: guide for field workers» (2011), pagine 32-34; «in due, in vista» è regola di gioco",
+   "ricorda": "Un bambino senza i genitori ha sempre un adulto accanto."
+  },
+  "volontario_dosa_farmaci": {
+   "esito": "Il volontario ha dato un farmaco di sua iniziativa.",
+   "momento": "Durante l’allestimento del campo.",
+   "diverso": "Accompagnare la persona al punto sanitario, o chiamare il 112 se sta male.",
+   "perche": "Le terapie le decidono il medico e il servizio sanitario, non i volontari.",
+   "fonte": "Dipartimento della Protezione Civile, «Indicazioni operative per la pianificazione degli interventi di protezione civile a favore di persone con specifiche necessità» (PDF su protezionecivile.gov.it, letto il 17/12/2026), pagine 9 e 13",
+   "ricorda": "Il volontario ascolta e segnala, non cura."
+  },
+  "dopo_scossa_nessun_controllo": {
+   "esito": "Dopo la scossa di assestamento le attività sono riprese senza controlli.",
+   "momento": "Durante l’allestimento del campo.",
+   "diverso": "Fermarsi, far uscire le persone dalle tende, fare il giro del campo (picchetti, tiranti, pali delle luci, vie di esodo libere) e avvisare la sala radio.",
+   "perche": "Una replica può smuovere ciò che era già danneggiato. Gli edifici li valutano solo i tecnici abilitati, non i volontari.",
+   "fonte": "DPC, indicazioni sulla formazione dei tecnici per l’agibilità (D.Lgs. 1/2018, art. 7; DPCM 8/7/2014); il giro del campo è regola di gioco",
+   "ricorda": "Dopo la scossa si controlla il campo; l’edificio lo valuta il tecnico."
+  },
+  "neve_sul_tetto": {
+   "esito": "La neve si è accumulata sul telo delle tende.",
+   "momento": "Durante l’allestimento del campo.",
+   "diverso": "Togliere la neve periodicamente spingendo il telo dall’interno, senza salire sulle tende.",
+   "perche": "Il peso della neve può deformare la tenda.",
+   "fonte": "DPC, manuale tecnico della tenda pneumatica TPSE/07 (ed. 2008, em. 2010), § 6.3",
+   "ricorda": "Neve sul telo: si spinge via, non si aspetta."
+  },
+  "malore_senza_112": {
+   "esito": "Una persona si è sentita male e nessuno ha chiamato subito il 112.",
+   "momento": "Durante l’allestimento del campo.",
+   "diverso": "Uno resta con la persona, l’altro chiama il 112 e avvisa il punto sanitario; si tiene libero il passaggio.",
+   "perche": "Il volontario non fa diagnosi né cure: chiama subito chi può curare e resta accanto.",
+   "fonte": "Regione Lazio, notizia «Inaugurata nuova sala Numero Unico Emergenza 112» (17/09/2021); Dipartimento della Protezione Civile, «Indicazioni operative per la pianificazione degli interventi di protezione civile a favore di persone con specifiche necessità» (PDF su protezionecivile.gov.it, letto il 17/12/2026), pagina 13",
+   "ricorda": "Uno resta, l’altro chiama il 112."
+  }
+ }
+}
