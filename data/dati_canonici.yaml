@@ -364,6 +364,18 @@ dati:
         contesto: "emorrag|sanguin|ferita"
         finestra: 150
 
+  - id: posizione-laterale-sicurezza-condizioni
+    dato: "Quando si usa la posizione laterale di sicurezza"
+    valore: "solo se la persona ha un ridotto stato di coscienza, respira normalmente e non ha subito un trauma; con respiro assente o anomalo (agonico) si inizia la rianimazione seguendo l'operatore del 112; con trauma o respiro agonico la PLS non si usa"
+    fonti:
+      - nome: "Italian Resuscitation Council, Linee Guida RCP 2025, Capitolo 12 — Primo soccorso, § «Posizione laterale di sicurezza» (pp. 9-10 e 25)"
+        url: "https://www.ircouncil.it/wp-content/uploads/2026/04/CAPITOLO_12-PRIMO-SOCCORSO_15.04.2026.pdf"
+    vietati:
+      - regex: "(?i)(?:laterale di sicurezza|su un fianco)\\**\\s+se respira(?!\\s+(?:normalmente|bene))"
+        perche: "Verificato il 17/12/2026 sul capitolo 12 delle Linee Guida RCP 2025: la PLS vale per chi respira normalmente e non ha un trauma; «se respira» da solo include il respiro agonico, che richiede la rianimazione. Trovato nell'articolo «Anziani soli a Natale» e nella sua versione facile."
+        contesto: "coscien|respir|svenut"
+        finestra: 200
+
   - id: fepivol-genere
     dato: "Genere grammaticale della FEPIVOL"
     valore: "femminile («la FEPIVOL», è una federazione); al maschile solo con «Coordinamento» davanti («il Coordinamento FE.PI.VOL.»)"

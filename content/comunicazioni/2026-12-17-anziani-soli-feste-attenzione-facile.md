@@ -96,8 +96,10 @@ Se c'è una minaccia, chiama il 112, il numero unico di emergenza.
 
 ### Se l'anziano perde conoscenza
 
-- Chiama il 112 subito.
-- Mettilo su un fianco se respira.
+- Chiama il 112 subito. Fai quello che ti dice l'operatore.
+- Se non respira, o fa respiri strani e rumorosi, l'operatore ti spiega come fare il massaggio cardiaco.
+- Se respira bene e non è caduto, mettilo su un fianco. Guarda spesso se respira.
+- Se è caduto o ha battuto, non metterlo su un fianco. Lascialo sulla schiena.
 
 ### Se ha dolore al petto o non riesce a parlare
 

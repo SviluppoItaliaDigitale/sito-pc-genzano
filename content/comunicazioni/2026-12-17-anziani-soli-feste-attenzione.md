@@ -187,9 +187,10 @@ Se hai un vicino, parente, amico anziano solo, attenzione a:
 - **familiari** immediatamente avvisati.
 
 ### Perdita di coscienza
-- **112** immediato;
-- **posizione laterale di sicurezza** se respira;
-- **BLSD** se arresto cardiocircolatorio;
+- **112** subito, e segui le istruzioni dell'operatore;
+- **se non respira o respira in modo anomalo** (respiri rari, rumorosi, come un boccheggiamento: è il respiro agonico), inizia la [rianimazione cardiopolmonare](/formazione/primo-soccorso/riconoscere-arresto/) seguendo l'operatore; fai portare il defibrillatore (DAE), se c'è;
+- **se respira normalmente e non ha subito un trauma**, mettilo in [posizione laterale di sicurezza](/formazione/primo-soccorso/emorragie-ustioni-traumi/) e controlla il respiro; se peggiora, rimettilo sulla schiena e segui l'operatore;
+- **se è caduto o ha battuto la testa o il corpo**, non usare la posizione laterale di sicurezza: lascialo disteso sulla schiena;
 - **informazioni** chiare ai soccorritori.
 
 ### Sintomi di infarto o ictus
@@ -254,5 +255,6 @@ Fonti istituzionali:
 - [Auser](https://www.auser.it/) — associazione anziani.
 - [HelpAge International](https://www.helpage.org/).
 - [Ministero della Salute](https://www.salute.gov.it/).
+- [Italian Resuscitation Council, Linee guida 2025, capitolo 12 «Primo soccorso» (PDF)](https://www.ircouncil.it/wp-content/uploads/2026/04/CAPITOLO_12-PRIMO-SOCCORSO_15.04.2026.pdf) — posizione laterale di sicurezza. Verificato il 17 dicembre 2026.
 
 In emergenza: **112**. Segnalazioni non urgenti: Servizi Sociali del Comune.

@@ -126,7 +126,7 @@ Si usa quando una persona è **incosciente ma respira normalmente**. Permette al
 6. Controlla che la **testa sia leggermente inclinata all'indietro** e che **la bocca sia aperta** verso il basso
 7. Controlla il respiro **ogni pochi minuti** fino all'arrivo dei soccorsi
 
-Non usare la PLS se sospetti un **trauma della colonna vertebrale** (incidente grave, caduta dall'alto), a meno che non sia strettamente necessario per mantenere le vie aeree libere.
+Non usare la PLS se la persona **ha subito un trauma** (caduta, incidente, colpo alla testa) o se ha un **respiro agonico** (respiri rari, rumorosi e irregolari): lasciala distesa sulla schiena e segui le istruzioni dell'operatore del 112. Se mentre è in PLS il respiro peggiora, rimettila sulla schiena e, se serve, inizia la rianimazione (Linee guida IRC 2025, capitolo 12).
 
 ## Principi generali del primo soccorso
 
