@@ -1,15 +1,15 @@
 {
-  "aggiornato": "2026-12-17T18:04",
+  "aggiornato": "2026-12-17T19:04",
   "data_lunga": "giovedì 17 dicembre 2026",
-  "aggiornato_label": "giovedì 17 dicembre 2026, ore 18:04",
+  "aggiornato_label": "giovedì 17 dicembre 2026, ore 19:04",
   "alba": "07:30",
   "tramonto": "16:39",
   "corrente": {
-    "temp": 10.0,
-    "percepita": 7.6,
+    "temp": 9.8,
+    "percepita": 7.1,
     "cielo": "Coperto",
     "icona": "<g><g><ellipse cx=\"28.0\" cy=\"33.6\" rx=\"25.8\" ry=\"12.5\" fill=\"#cfd8e0\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><circle cx=\"16.8\" cy=\"28.0\" r=\"11.5\" fill=\"#cfd8e0\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><circle cx=\"36.8\" cy=\"25.6\" r=\"9.9\" fill=\"#cfd8e0\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><circle cx=\"28.0\" cy=\"20.8\" r=\"11.5\" fill=\"#cfd8e0\" stroke=\"#9aa7b4\" stroke-width=\"1\"/></g></g>",
-    "umidita": 79,
+    "umidita": 77,
     "vento": 11,
     "raffiche": 40
   },
@@ -22,7 +22,7 @@
       "tmin": 7,
       "pioggia": 8,
       "pioggia_mm": 0.3,
-      "raffiche": 62,
+      "raffiche": 54,
       "uv": 2,
       "uv_label": "basso"
     },
@@ -33,9 +33,9 @@
       "tmax": 12,
       "tmin": 10,
       "pioggia": 100,
-      "pioggia_mm": 14.0,
-      "raffiche": 84,
-      "uv": 1,
+      "pioggia_mm": 15.3,
+      "raffiche": 81,
+      "uv": 2,
       "uv_label": "basso"
     },
     {
@@ -47,7 +47,7 @@
       "pioggia": 100,
       "pioggia_mm": 41.8,
       "raffiche": 90,
-      "uv": 0,
+      "uv": 1,
       "uv_label": "basso"
     },
     {
@@ -69,13 +69,13 @@
       "nome": "Viterbo",
       "tmax": 13,
       "tmin": 7,
-      "cielo": "Pioggia debole"
+      "cielo": "Coperto"
     },
     {
       "nome": "Rieti",
       "tmax": 12,
       "tmin": 0,
-      "cielo": "Pioggia debole"
+      "cielo": "Coperto"
     },
     {
       "nome": "Roma",
