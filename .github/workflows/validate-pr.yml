@@ -799,3 +799,4 @@ jobs:
           (python3 -m http.server 8882 -d static >/dev/null 2>&1 &) && sleep 2
           PLAYWRIGHT=/tmp/pw/node_modules/playwright node static/giochi/pronto-intervento/prove/prova-mezzi.cjs
           PLAYWRIGHT=/tmp/pw/node_modules/playwright node static/giochi/campo-accoglienza/prove/prova-accessibilita.cjs
+          PLAYWRIGHT=/tmp/pw/node_modules/playwright node static/giochi/assets/prove/prova-veste.cjs

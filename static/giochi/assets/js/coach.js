@@ -896,6 +896,9 @@
     // Inserisci dopo il riferimento (lead/sottotitolo se esiste, altrimenti dopo H1)
     var afterAnchor = anchor.parentNode.querySelector('.lead, p.lead');
     var insertAfter = afterAnchor && afterAnchor.parentNode === anchor.parentNode ? afterAnchor : anchor;
+    // Titolo dentro la copertina dei giochi (veste.css): il pulsante va dopo la copertina, non nella fascia blu.
+    var copertina = anchor.closest ? anchor.closest('.vg-copertina') : null;
+    if (copertina) insertAfter = copertina;
     if (insertAfter.nextSibling) {
       insertAfter.parentNode.insertBefore(btn, insertAfter.nextSibling);
     } else {

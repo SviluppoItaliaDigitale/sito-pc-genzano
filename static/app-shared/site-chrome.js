@@ -784,6 +784,10 @@
       return;
     }
     var h1 = main.querySelector('h1');
+    // Se il titolo sta nella fascia blu della copertina dei giochi (veste.css), il riquadro va dopo
+    // la copertina, non dentro la fascia (contrasto e ordine di lettura).
+    var copertina = h1 && h1.closest ? h1.closest('.vg-copertina') : null;
+    if (copertina) { copertina.parentNode.insertBefore(box, copertina.nextSibling); box.style.marginTop = '0.75rem'; return; }
     if (h1) { h1.parentNode.insertBefore(box, h1.nextSibling); box.style.marginTop = '0.75rem'; return; }
     main.insertBefore(box, main.firstChild);
   }
