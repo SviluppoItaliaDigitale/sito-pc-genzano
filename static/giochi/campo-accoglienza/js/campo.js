@@ -208,12 +208,13 @@ function costruzione(sim, ui, fatto) {
 function dialogo(sim, id, ui, chiudi) {
   const P = sim.miss.campo, el = ui.el, passi = passiCampo(P), r = creaRng((sim.seme ^ 0x5eed) >>> 0);
   let i = 0;
+  const spiega = (k, poi, txt) => { const d = ((sim.dati.testi || {}).errori || {})[k]; if (sim.modalita !== 'con-aiuto' || !d) { ui.annuncia(txt, 4); poi(); return; } ui.pannello('Da rivedere', el('div', { classe: 'pi-dialogo' }, [ui.p(d.esito), ui.p('Che cosa fare: ' + d.diverso), ui.p('Perché: ' + d.perche), ui.p('Da ricordare: ' + d.ricorda)]), [ui.bottone('Ho capito, avanti', poi, 'btn mc-btn-primario')], 'pi-pannello'); };
   const mostra = () => {
     if (i >= passi.length) { chiudi(); return; }
     const X = passi[i], D = PASSI[X.k], bott = [];
     if (X.info && !X.mostrata) { X.mostrata = true; if (X.err) sim.errore(X.err); ui.pannello(X.fase, el('div', { classe: 'pi-dialogo' }, [ui.p(X.info)]), [ui.bottone('Avanti', mostra, 'btn mc-btn-primario')], 'pi-pannello'); return; }
     const sc2 = D[1].slice(); for (let j = sc2.length - 1; j > 0; j--) { const q = r.intero(0, j); const t = sc2[j]; sc2[j] = sc2[q]; sc2[q] = t; }
-    for (const s of sc2) bott.push(ui.bottone(s.t, () => { if (!s.ok) { sim.errore(s.err); ui.annuncia('Scelta da rivedere: il perché è nel riepilogo finale.', 4); } i++; mostra(); }, 'btn pi-scelta'));
+    for (const s of sc2) bott.push(ui.bottone(s.t, () => { const avanti = () => { i++; mostra(); }; if (!s.ok) { sim.errore(s.err); spiega(s.err, avanti, 'Scelta da rivedere: il perché è nel riepilogo finale.'); } else avanti(); }, 'btn pi-scelta'));
     ui.pannello(X.fase, el('div', { classe: 'pi-dialogo' }, [ui.p(D[0].replace('{nome}', X.nome || ''))]), bott, 'pi-pannello');
   };
   costruzione(sim, ui, () => mostra());
