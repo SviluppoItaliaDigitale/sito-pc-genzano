@@ -183,6 +183,9 @@ jobs:
       - name: "🚒 Pronto intervento: turni sempre fattibili e testi degli errori completi"
         run: node static/giochi/pronto-intervento/prove/prova-semi.mjs 300 2
 
+      - name: "⛺ Campo di accoglienza: area buona e disposizione giusta sempre possibili, testi degli errori completi"
+        run: node static/giochi/campo-accoglienza/prove/prova-semi.mjs 200
+
 
       - name: "🧑‍🏫 «Pronto per la LIM» su ogni scheda e storia"
         # 01/11/2026: le schede e le storie non caricano JavaScript, il segno sta
@@ -795,3 +798,4 @@ jobs:
           mkdir -p /tmp/pw && (cd /tmp/pw && npm init -y >/dev/null && npm install --silent playwright@1.56.0 && npx playwright install --with-deps chromium)
           (python3 -m http.server 8882 -d static >/dev/null 2>&1 &) && sleep 2
           PLAYWRIGHT=/tmp/pw/node_modules/playwright node static/giochi/pronto-intervento/prove/prova-mezzi.cjs
+          PLAYWRIGHT=/tmp/pw/node_modules/playwright node static/giochi/campo-accoglienza/prove/prova-accessibilita.cjs
