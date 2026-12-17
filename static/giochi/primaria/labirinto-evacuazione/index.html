@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="/app-shared/app-common.css">
   <link rel="stylesheet" href="/giochi/assets/css/giochi.css">
   <link rel="stylesheet" href="/giochi/assets/css/coach.css">
+  <link rel="stylesheet" href="/giochi/assets/css/veste.css">
   <style>
     .screen { display: block; }
     .hide { display: none !important; }
@@ -237,7 +238,7 @@
     /* Sizing su mobile gestito direttamente da clamp() su .cell e .comandi */
   </style>
 </head>
-<body data-coach-game="labirinto-evacuazione">
+<body class="vg" data-coach-game="labirinto-evacuazione">
   <main id="main-content" tabindex="-1">
     <div class="app-page-hero">
       <div class="container">
@@ -261,6 +262,17 @@
 
           <!-- INTRO -->
           <div id="intro" class="screen">
+            <div class="vg-copertina">
+              <img class="vg-cop-img" src="img/copertina.jpg" alt="" width="1600" height="900" decoding="async">
+              <p class="vg-didascalia vg-cop-did">Immagine illustrativa, luogo immaginario</p>
+              <div class="vg-cop-fascia">
+              <p class="vg-cop-titolo">Labirinto di Evacuazione</p>
+              <p class="vg-cop-sotto">Guida l'alunno dalla classe al punto di raccolta seguendo le regole dell'evacuazione scolastica.</p>
+              <button type="button" id="btn-start" class="btn vg-cop-btn">
+                <i class="bi bi-play-fill" aria-hidden="true"></i> Inizia l'evacuazione
+              </button>
+              </div>
+            </div>
             <div class="regole-box">
               <h2><i class="bi bi-shield-check" aria-hidden="true"></i> Le regole dell'evacuazione</h2>
               <ul>
@@ -292,9 +304,7 @@
             </p>
 
             <div class="text-center">
-              <button type="button" id="btn-start" class="btn btn-primary btn-lg">
-                <i class="bi bi-play-fill" aria-hidden="true"></i> Inizia l'evacuazione
-              </button>
+              
               <div class="mt-2">
                 <a href="../index.html" class="app-back-link"><i class="bi bi-arrow-left" aria-hidden="true"></i> Torna ai giochi</a>
               </div>

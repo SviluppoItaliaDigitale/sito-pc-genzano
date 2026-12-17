@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="/giochi/assets/css/giochi.css">
   <link rel="stylesheet" href="/giochi/ragazzi/assets/ragazzi.css">
   <link rel="stylesheet" href="/giochi/assets/css/coach.css">
+  <link rel="stylesheet" href="/giochi/assets/css/veste.css">
   <style>
     .map-container {
       position: relative; width: 100%; aspect-ratio: 4 / 3;
@@ -82,7 +83,7 @@
     .zona-btn[data-zona="nessuna"] { --giochi-bordo: #d9364f; }
   </style>
 </head>
-<body class="rag-body" data-coach-game="mappa-rischio">
+<body class="rag-body vg" data-coach-game="mappa-rischio">
   <main id="main-content" tabindex="-1">
     <div class="app-page-hero">
       <div class="container">
@@ -105,6 +106,15 @@
         <div class="col-lg-10">
 
           <div id="intro" class="rag-panel">
+            <div class="vg-copertina">
+              <img class="vg-cop-img" src="img/copertina.jpg" alt="" width="1600" height="900" decoding="async">
+              <p class="vg-didascalia vg-cop-did">Immagine illustrativa, luogo immaginario</p>
+              <div class="vg-cop-fascia">
+              <p class="vg-cop-titolo">La Mappa del Rischio</p>
+              <p class="vg-cop-sotto">Posiziona correttamente rischi e strutture strategiche sulla mappa stilizzata.</p>
+              <button id="start" class="btn vg-cop-btn"><i class="bi bi-play-fill me-1"></i> Inizia</button>
+              </div>
+            </div>
             <h2>Come si gioca</h2>
             <p>Sulla mappa vedi quattro zone schematiche di Genzano di Roma: <strong>centro storico</strong>, <strong>area del lago</strong> (Lago di Nemi nel cratere vulcanico), <strong>zona residenziale</strong>, <strong>parco/scuole</strong>.</p>
             <ol class="small">
@@ -115,7 +125,7 @@
             <p class="small"><i class="bi bi-exclamation-triangle-fill text-warning me-1" aria-hidden="true"></i><strong>Attenzione</strong>: tra gli 8 elementi possono comparire <strong>distrattori</strong> (concetti che non si applicano a Genzano, es. porto marittimo, centrale nucleare). Se li riconosci, mettili in «Non nel piano»: per loro è la risposta giusta.</p>
             <p class="small">Pool di 24 elementi: ogni partita ne pesca 8 random — la mappa è diversa ogni volta.</p>
             <p class="small text-muted"><em>Nota didattica: la mappa è una rappresentazione stilizzata. Per il piano reale consulta il Piano di Emergenza Comunale.</em></p>
-            <button id="start" class="btn btn-primary btn-lg"><i class="bi bi-play-fill me-1"></i> Inizia</button>
+            
           </div>
 
           <div id="game" class="hide">

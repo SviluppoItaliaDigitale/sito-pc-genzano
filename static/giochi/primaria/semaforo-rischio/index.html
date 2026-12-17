@@ -15,8 +15,9 @@
   <link rel="stylesheet" href="/app-shared/app-common.css">
   <link rel="stylesheet" href="css/style.css?v=20261123b">
   <link rel="stylesheet" href="/giochi/assets/css/coach.css">
+  <link rel="stylesheet" href="/giochi/assets/css/veste.css">
 </head>
-<body data-coach-game="semaforo-rischio">
+<body class="vg" data-coach-game="semaforo-rischio">
   <main id="main-content" tabindex="-1">
     <div class="app-page-hero">
       <div class="container">
@@ -37,9 +38,18 @@
         <div class="col-lg-8">
           <div class="game-container">
             <div id="intro-screen" class="text-center">
+            <div class="vg-copertina">
+              <img class="vg-cop-img" src="img/copertina.jpg" alt="" width="1600" height="900" decoding="async">
+              <p class="vg-didascalia vg-cop-did">Immagine illustrativa, luogo immaginario</p>
+              <div class="vg-cop-fascia">
+              <p class="vg-cop-titolo">Il Semaforo del Rischio</p>
+              <p class="vg-cop-sotto">Hai totalizzato <strong><span id="final-score">0</span></strong> punti su <strong><span id="final-total">0</span></strong>!</p>
+              <button id="start-btn" class="btn vg-cop-btn"><i class="bi bi-play-fill me-1" aria-hidden="true"></i> Inizia</button>
+              </div>
+            </div>
               <p class="lead mb-3">Leggi la situazione e scegli il colore giusto!</p>
               <p class="text-muted"><strong>Verde</strong> = tutto ok &middot; <strong>Giallo</strong> = attenzione &middot; <strong>Rosso</strong> = pericolo, agisci subito!</p>
-              <button id="start-btn" class="btn btn-primary btn-lg"><i class="bi bi-play-fill me-1" aria-hidden="true"></i> Inizia</button>
+              
             </div>
             <div id="game-screen" class="hide">
               <div class="d-flex justify-content-between align-items-center mb-3">

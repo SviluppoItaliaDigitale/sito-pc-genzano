@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="/giochi/assets/css/giochi.css">
   <link rel="stylesheet" href="/giochi/ragazzi/assets/ragazzi.css">
   <link rel="stylesheet" href="/giochi/assets/css/coach.css">
+  <link rel="stylesheet" href="/giochi/assets/css/veste.css">
   <style>
     .coa-grid { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 1rem; }
     @media (max-width: 800px) { .coa-grid { grid-template-columns: 1fr; } }
@@ -79,7 +80,7 @@
     .risorsa:hover, .risorsa.attiva { --giochi-bordo: var(--rag-blu); }
   </style>
 </head>
-<body class="rag-body" data-coach-game="codice-arancione">
+<body class="rag-body vg" data-coach-game="codice-arancione">
   <main id="main-content" tabindex="-1">
     <div class="app-page-hero">
       <div class="container">
@@ -102,10 +103,19 @@
         <div class="col-lg-10">
 
           <div id="intro" class="rag-panel">
+            <div class="vg-copertina">
+              <img class="vg-cop-img" src="img/copertina.jpg" alt="" width="1600" height="900" decoding="async">
+              <p class="vg-didascalia vg-cop-did">Immagine illustrativa, luogo immaginario</p>
+              <div class="vg-cop-fascia">
+              <p class="vg-cop-titolo">Codice Arancione</p>
+              <p class="vg-cop-sotto">Allestisci un'area di accoglienza per gli sfollati rispettando i vincoli.</p>
+              <button id="start" class="btn vg-cop-btn"><i class="bi bi-bounding-box me-1"></i> Apri il campo</button>
+              </div>
+            </div>
             <h2>Riunione informativa</h2>
             <p>Sei <strong>Funzionario di sala operativa</strong> al COC, che il Sindaco ha attivato dopo un'emergenza: devi allestire un'area di accoglienza per gli sfollati nel palazzetto comunale rispettando i vincoli logistici, sanitari e di sicurezza.</p>
             <p>Ogni partita propone uno scenario diverso (frana, alluvione, sisma, incendio boschivo) con popolazione, budget e priorità specifiche. <strong>Attento agli eventi sopravvenuti</strong>: durante l'allestimento la situazione può cambiare.</p>
-            <button id="start" class="btn btn-primary btn-lg"><i class="bi bi-bounding-box me-1"></i> Apri il campo</button>
+            
           </div>
 
           <div id="game" class="hide">

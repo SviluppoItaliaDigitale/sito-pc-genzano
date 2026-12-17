@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="/app-shared/app-common.css">
   <link rel="stylesheet" href="/giochi/assets/css/giochi.css">
   <link rel="stylesheet" href="/giochi/assets/css/coach.css">
+  <link rel="stylesheet" href="/giochi/assets/css/veste.css">
   <style>
     .screen { display: block; }
     .hide { display: none !important; }
@@ -158,7 +159,7 @@
     html.a11y-pause-anim .scenario-card, html.a11y-pause-anim .opt-btn { transition: none; }
   </style>
 </head>
-<body data-coach-game="chiamata-112">
+<body class="vg" data-coach-game="chiamata-112">
   <main id="main-content" tabindex="-1" class="giochi-section">
     <div class="app-page-hero">
       <div class="container">
@@ -182,6 +183,14 @@
 
           <!-- SCHERMATA SCELTA -->
           <div id="select-screen" class="screen">
+            <div class="vg-copertina">
+              <img class="vg-cop-img" src="img/copertina.jpg" alt="" width="1600" height="900" decoding="async">
+              <p class="vg-didascalia vg-cop-did">Immagine illustrativa, luogo immaginario</p>
+              <div class="vg-cop-fascia">
+              <p class="vg-cop-titolo">Chiamata al 112</p>
+              <p class="vg-cop-sotto">Hai composto il 112. L'operatore risponde. Impara che cosa dire e che cosa chiede davvero chi è al telefono.</p>
+              </div>
+            </div>
             <div class="regole-box">
               <h2><i class="bi bi-info-circle-fill me-1" aria-hidden="true"></i>Come funziona il gioco</h2>
               <ul>

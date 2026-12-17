@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="/giochi/assets/css/giochi.css">
   <link rel="stylesheet" href="/giochi/ragazzi/assets/ragazzi.css">
   <link rel="stylesheet" href="/giochi/assets/css/coach.css">
+  <link rel="stylesheet" href="/giochi/assets/css/veste.css">
   <style>
     .scenario-card {
       background: #fff; border: 2px solid #e9ecef; border-radius: 10px;
@@ -87,7 +88,7 @@
     }
   </style>
 </head>
-<body class="rag-body" data-coach-game="scelte-difficili">
+<body class="rag-body vg" data-coach-game="scelte-difficili">
   <main id="main-content" tabindex="-1">
     <div class="app-page-hero">
       <div class="container">
@@ -108,11 +109,20 @@
     <div class="container py-4" style="max-width: 820px;">
 
       <section id="intro" class="intro-card">
+            <div class="vg-copertina">
+              <img class="vg-cop-img" src="img/copertina.jpg" alt="" width="1600" height="900" decoding="async">
+              <p class="vg-didascalia vg-cop-did">Immagine illustrativa, luogo immaginario</p>
+              <div class="vg-cop-fascia">
+              <p class="vg-cop-titolo">Scelte Difficili</p>
+              <p class="vg-cop-sotto">5 scenari di emergenza, le tue decisioni decidono come finisce. Cosa faresti tu?</p>
+              <button id="start-btn" class="btn vg-cop-btn"><i class="bi bi-play-fill me-1"></i> Inizia</button>
+              </div>
+            </div>
         <h2 class="h4 mb-3">Come si gioca</h2>
         <p>Sei al centro di un'emergenza. Ti vengono presentati <strong>5 scenari</strong> (terremoto a scuola, alluvione di notte, sciame sismico ai Castelli, blackout esteso, incendio nel bosco). In ciascuno fai <strong>3 scelte</strong> con conseguenze diverse. Alcune scelte salvano vite, altre le mettono a rischio: i punti riflettono la qualità delle tue decisioni.</p>
         <p class="text-muted small">Non c'è una risposta sempre "giusta": le emergenze reali sono incerte. L'obiettivo è imparare il <strong>ragionamento</strong> giusto in situazioni di pressione.</p>
         <div class="d-flex flex-wrap gap-2">
-          <button id="start-btn" class="btn btn-primary btn-lg"><i class="bi bi-play-fill me-1"></i> Inizia</button>
+          
           <a href="../index.html" class="btn btn-outline-secondary btn-lg"><i class="bi bi-arrow-left me-1" aria-hidden="true"></i> Torna ai giochi</a>
         </div>
       </section>

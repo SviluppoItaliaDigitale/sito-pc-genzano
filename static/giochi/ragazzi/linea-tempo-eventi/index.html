@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="/giochi/assets/css/giochi.css">
   <link rel="stylesheet" href="/giochi/ragazzi/assets/ragazzi.css">
   <link rel="stylesheet" href="/giochi/assets/css/coach.css">
+  <link rel="stylesheet" href="/giochi/assets/css/veste.css">
   <style>
     .intro-card, .gioco-card-wrap { background: #fff; border-radius: 10px; padding: 1.3rem; box-shadow: 0 3px 14px rgba(0,0,0,.06); margin-bottom: 1rem; }
     .pool-label { font-weight: 700; color: var(--rag-blu); margin-bottom: .5rem; font-size: .95rem; display: flex; align-items: center; gap: .4rem; }
@@ -129,7 +130,7 @@
     .timeline-slot.filled { --giochi-bordo: var(--rag-blu); }
   </style>
 </head>
-<body class="rag-body" data-coach-game="linea-tempo-eventi">
+<body class="rag-body vg" data-coach-game="linea-tempo-eventi">
   <main id="main-content" tabindex="-1">
     <div class="app-page-hero">
       <div class="container">
@@ -150,12 +151,21 @@
     <div class="container py-4 lt-container">
 
       <section id="intro" class="intro-card">
+            <div class="vg-copertina">
+              <img class="vg-cop-img" src="img/copertina.jpg" alt="" width="1600" height="900" decoding="async">
+              <p class="vg-didascalia vg-cop-did">Immagine illustrativa, luogo immaginario</p>
+              <div class="vg-cop-fascia">
+              <p class="vg-cop-titolo">Linea del Tempo della Protezione Civile</p>
+              <p class="vg-cop-sotto">Otto eventi che hanno cambiato l'Italia. Mettili al posto giusto, dal più antico al più recente.</p>
+              <button id="start-btn" class="btn vg-cop-btn"><i class="bi bi-play-fill me-1"></i> Inizia</button>
+              </div>
+            </div>
         <h2 class="h4 mb-3">La memoria serve alla prevenzione</h2>
         <p>La storia italiana è segnata da disastri-evento che, pezzo dopo pezzo, hanno costruito il sistema nazionale di Protezione Civile: dal <strong>Vajont 1963</strong> al sistema <strong>IT-alert 2024</strong>. Molte catastrofi hanno lasciato una lezione diventata regola: dopo l'Irpinia nasce il Dipartimento della Protezione Civile, dopo Sarno arrivano i Piani di assetto idrogeologico.</p>
         <p class="small text-muted"><i class="bi bi-hand-index me-1" aria-hidden="true"></i>Colloca le <strong>8 tessere evento</strong> nella striscia temporale, dal più antico al più recente: trascinale col mouse, oppure tocca una tessera e poi la posizione (va bene anche sulla lavagna interattiva). Quando tutte sono collocate, premi "Verifica".</p>
         <p class="small"><i class="bi bi-shuffle me-1"></i> <strong>Pool di 16 eventi</strong>: ad ogni partita ne pesca 8 random, la sequenza è diversa ogni volta.</p>
         <div class="d-flex flex-wrap gap-2">
-          <button id="start-btn" class="btn btn-primary btn-lg"><i class="bi bi-play-fill me-1"></i> Inizia</button>
+          
           <a href="../index.html" class="btn btn-outline-secondary btn-lg"><i class="bi bi-arrow-left me-1" aria-hidden="true"></i> Torna ai giochi</a>
         </div>
       </section>

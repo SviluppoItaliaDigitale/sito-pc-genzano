@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="/app-shared/app-common.css">
   <link rel="stylesheet" href="/giochi/assets/css/giochi.css">
   <link rel="stylesheet" href="/giochi/assets/css/coach.css">
+  <link rel="stylesheet" href="/giochi/assets/css/veste.css">
   <style>
     .screen { display: block; }
     .hide { display: none !important; }
@@ -257,7 +258,7 @@
     html.a11y-pause-anim .sign, html.a11y-pause-anim .level-card { transition: none; }
   </style>
 </head>
-<body data-coach-game="posiziona-cartelli">
+<body class="vg" data-coach-game="posiziona-cartelli">
   <main id="main-content" tabindex="-1" class="giochi-section">
     <div class="app-page-hero">
       <div class="container">
@@ -281,6 +282,14 @@
 
           <!-- SCELTA LIVELLO -->
           <div id="select-screen" class="screen">
+            <div class="vg-copertina">
+              <img class="vg-cop-img" src="img/copertina.jpg" alt="" width="1600" height="900" decoding="async">
+              <p class="vg-didascalia vg-cop-did">Immagine illustrativa, luogo immaginario</p>
+              <div class="vg-cop-fascia">
+              <p class="vg-cop-titolo">Posiziona i Cartelli</p>
+              <p class="vg-cop-sotto">Sposta ogni cartello nel punto giusto della scena. Giochi con il dito sullo smartphone, con il mouse o con le frecce della tastiera.</p>
+              </div>
+            </div>
             <div class="regole-box">
               <h2><i class="bi bi-info-circle-fill me-1" aria-hidden="true"></i>Come funziona</h2>
               <ul>

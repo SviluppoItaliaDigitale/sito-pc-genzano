@@ -15,8 +15,9 @@
   <link rel="stylesheet" href="/app-shared/app-common.css">
   <link rel="stylesheet" href="css/style.css?v=20261123b">
   <link rel="stylesheet" href="/giochi/assets/css/coach.css">
+  <link rel="stylesheet" href="/giochi/assets/css/veste.css">
 </head>
-<body data-coach-game="quiz">
+<body class="vg" data-coach-game="quiz">
   <main id="main-content" tabindex="-1">
     <div class="app-page-hero">
       <div class="container">
@@ -37,6 +38,15 @@
         <div class="col-lg-8">
           <div class="quiz-container">
             <div id="start-screen" class="screen text-center">
+            <div class="vg-copertina">
+              <img class="vg-cop-img" src="img/copertina.jpg" alt="" width="1600" height="900" decoding="async">
+              <p class="vg-didascalia vg-cop-did">Immagine illustrativa, luogo immaginario</p>
+              <div class="vg-cop-fascia">
+              <p class="vg-cop-titolo">Quiz della Sicurezza</p>
+              <p class="vg-cop-sotto">Il tuo punteggio: <strong><span id="score">0</span></strong> su <strong><span id="total-questions">0</span></strong></p>
+              <button id="start-btn" class="btn vg-cop-btn"><i class="bi bi-play-fill me-1" aria-hidden="true"></i> Inizia il Quiz!</button>
+              </div>
+            </div>
               <div class="app-card-icon icon-blue mx-auto mb-3" style="width:80px;height:80px;font-size:2rem;">
                 <i class="bi bi-question-circle-fill" aria-hidden="true"></i>
               </div>
@@ -51,7 +61,7 @@
                 <button class="btn btn-outline-primary active" data-count="all" role="radio" aria-checked="true">Tutte</button>
               </div>
               <div class="d-flex flex-wrap justify-content-center gap-2 mt-2">
-                <button id="start-btn" class="btn btn-primary btn-lg"><i class="bi bi-play-fill me-1" aria-hidden="true"></i> Inizia il Quiz!</button>
+                
                 <a href="../index.html" class="btn btn-outline-secondary btn-lg"><i class="bi bi-arrow-left me-1" aria-hidden="true"></i> Torna ai giochi</a>
               </div>
             </div>
