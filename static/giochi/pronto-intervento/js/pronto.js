@@ -60,7 +60,7 @@ function inizio(ctx) {
   const att = el('div', { classe: 'mc-campo' }, [idr, el('label', { for: 'pi-idrovora', testo: 'Aggancia l\u2019idrovora carrellata della Regione (solo i pick-up possono trainarla)' })]);
   const cint = el('input', { type: 'checkbox', id: 'pi-cint' }), dpi = el('input', { type: 'checkbox', id: 'pi-dpi' });
   cint.addEventListener('change', aggiorna); dpi.addEventListener('change', aggiorna);
-  const carb = S.carburante = S.carburante || (creaRng((ctx.seme ^ 0x77) >>> 0)() < 0.28 ? 'basso' : 'ok');
+  const carb = S.carburante = scelte.carburanteLivello = S.carburante || (creaRng((ctx.seme ^ 0x77) >>> 0)() < 0.28 ? 'basso' : 'ok'); // nelle scelte, perché la partenza rigenera la scheda
   const gr = el('fieldset', { classe: 'mc-scelte' }, [el('legend', { testo: carb === 'basso' ? 'Carburante: spia della riserva accesa' : 'Carburante: tre quarti di serbatoio' })]);
   for (const [v, tx] of [['va', 'Va bene'], ['segnala', 'Non va bene: faccio rifornimento prima di partire']]) {
     const r = el('input', { type: 'radio', name: 'pi-carb', id: 'pi-carb-' + v, value: v }); r.addEventListener('change', () => { scelte.controlli.carburante = v; aggiorna(); });
@@ -82,7 +82,7 @@ function dopoCreazione(sim, scelte) {
   sim.flag.mezzo_giusto = S.interventi[0].idoneo !== false; sim.pi = { acqua: (mezzo.ruoli && mezzo.ruoli.acqua_l) || 0, sacchi: (mezzo.ruoli && mezzo.ruoli.sacchi) || 0, idrovora: !!scelte.idrovora };
   if (scelte.idrovora && !(mezzo.ruoli && mezzo.ruoli.traino)) { sim.errore('idrovora_non_agganciabile'); sim.pi.idrovora = false; }
   if (S.interventi[0].idoneo === false) sim.errore('mezzo_scelto_male', { giusto: TIPI[S.interventi[0].tipo].serve });
-  if (S.carburante === 'basso') { if ((scelte.controlli || {}).carburante === 'segnala') sim.limite += 40; else { sim.errore('carburante_ignorato'); const f0 = sim._regole.bind(sim); sim._regole = function (h) { f0(h); if (!this.finita && this.tempoUtile > this.limite * 0.5) this._fallimento('carburante'); }; } }
+  if ((S.carburante || scelte.carburanteLivello) === 'basso') { if ((scelte.controlli || {}).carburante === 'segnala') sim.limite += 40; else { sim.errore('carburante_ignorato'); const f0 = sim._regole.bind(sim); sim._regole = function (h) { f0(h); if (!this.finita && this.tempoUtile > this.limite * 0.5) this._fallimento('carburante'); }; } }
   // intervento antincendio: per regola di gioco dichiarata la sala consente sirena e lampeggiante finché l'intervento non è concluso
   // risposta «Mezzo non idoneo»: la sala manda un altro mezzo e la squadra passa all'intervento dopo
   sim.su('radio_risposta', (e) => {
