@@ -1,11 +1,11 @@
 {
  "_snapshot": {
-  "generato": "2026-12-17T12:37:08+00:00",
+  "generato": "2026-12-17T18:06:19+00:00",
   "fonte": "MeteoAlarm — EUMETNET, feed ufficiale per l'Italia",
   "fonte_url": "https://meteoalarm.org/",
   "avvisi": 31,
   "scaduti_scartati": 2,
-  "in_corso": 3,
+  "in_corso": 8,
   "avvertenza": "Quadro nazionale, non sostituisce il bollettino di criticità del Dipartimento della Protezione Civile: per Genzano di Roma fa fede la Zona F del bollettino DPC."
  },
  "avvisi": [
@@ -49,7 +49,7 @@
    "identificativo": "2.49.0.0.380.3.IT.261217114632.052"
   },
   {
-   "in_corso": false,
+   "in_corso": true,
    "regione": "Emilia e Romagna",
    "fenomeno": "Pioggia",
    "livello": "gialla",
@@ -114,7 +114,7 @@
    "identificativo": "2.49.0.0.380.3.IT.261217114632.071"
   },
   {
-   "in_corso": false,
+   "in_corso": true,
    "regione": "Lazio",
    "fenomeno": "Vento",
    "livello": "gialla",
@@ -140,7 +140,7 @@
    "identificativo": "2.49.0.0.380.3.IT.261217114632.055"
   },
   {
-   "in_corso": false,
+   "in_corso": true,
    "regione": "Liguria",
    "fenomeno": "Vento",
    "livello": "gialla",
@@ -257,7 +257,7 @@
    "identificativo": "2.49.0.0.380.3.IT.261217114632.036"
   },
   {
-   "in_corso": false,
+   "in_corso": true,
    "regione": "Sicilia",
    "fenomeno": "Vento",
    "livello": "gialla",
@@ -296,7 +296,7 @@
    "identificativo": "2.49.0.0.380.3.IT.261217114632.060"
   },
   {
-   "in_corso": false,
+   "in_corso": true,
    "regione": "Toscana",
    "fenomeno": "Vento",
    "livello": "gialla",
