@@ -22,7 +22,7 @@
     .zaino-wrap svg { max-width: 200px; height:auto; }
     .oggetti-grid {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
+      grid-template-columns: repeat(3, minmax(0, 1fr));
       gap: .75rem;
       max-width: 520px;
       margin: 0 auto;
@@ -44,7 +44,10 @@
       border-color: var(--inf-blu);
       outline: none;
     }
-    .oggetto-btn svg { width: 72px; height: 72px; }
+    .oggetto-btn { min-width: 0; }
+    .oggetto-btn svg { width: 72px; height: 72px; max-width: 100%; }
+    /* Schermi strettissimi (320 px): niente scorrimento laterale (WCAG 1.4.10). */
+    @media (max-width: 360px) { .oggetti-grid { gap: .4rem; } .oggetto-btn { padding: .5rem .2rem; } .oggetto-btn svg { width: 56px; height: 56px; } }
     .oggetto-nome {
       font-size: 1rem;
       font-weight: 800;
