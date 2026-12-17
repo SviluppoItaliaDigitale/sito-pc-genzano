@@ -29,6 +29,10 @@ const ECCEZIONI = [
   /\/js\/stampa3d-nome\.js$/, /\/vendor\/stampa3d\//,
   // Sala situazioni: strumento per la sala operativa, non per le scuole.
   /\/monitor\/index\.html$/,
+  // Simulatori di guida in 3D (motore comune dei Castelli Romani e modalità Pronto intervento): moduli ES,
+  // import() dinamico del disegno 3D e import.meta in three.js r160; senza WebGL il gioco passa alla vista 2D,
+  // ma serve comunque un browser che legga i moduli ES (Chrome 64 e successivi).
+  /\/giochi\/motore-castelli\//, /\/giochi\/pronto-intervento\//,
   // Indice di ricerca generato da Pagefind: artefatto di build, non usato dalle pagine di scuola.
   /\/pagefind\//,
 ];

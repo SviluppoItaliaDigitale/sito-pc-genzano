@@ -1,0 +1,68 @@
+{
+ "_nota": "Regole della modalità Pronto intervento: sovrascrivono quelle comuni. Pesi e penalità sono regole di gioco dichiarate.",
+ "modalita": {
+  "con-aiuto": {
+   "sconfitta": false,
+   "cronometro": false,
+   "sirena": false,
+   "suggerimento": true
+  },
+  "libera": {
+   "sconfitta": true,
+   "cronometro": true,
+   "sirena": false,
+   "suggerimento": false
+  }
+ },
+ "punteggio": {
+  "pesi": {
+   "tempo": 0.25,
+   "pulizia": 0.4,
+   "comfort": 0.15,
+   "azioni": 0.2
+  },
+  "pulizia": {
+   "mezzo_scelto_male": 12,
+   "idrovora_non_agganciabile": 4,
+   "carburante_ignorato": 6,
+   "non_idoneo_sbagliato": 6,
+   "mezzo_non_idoneo_accettato": 8,
+   "aib_sottovento": 10,
+   "via_fuga": 6,
+   "dpi": 12,
+   "testa_fuoco": 12,
+   "acqua_finita": 6,
+   "bonifica": 8,
+   "travaso": 3,
+   "comunicazione": 3,
+   "traffico": 10,
+   "cestello_vento": 12,
+   "formazione": 12,
+   "scendere_acqua": 12,
+   "corrente": 12,
+   "scarico": 3,
+   "acqua_corrente": 12,
+   "sacchi": 4,
+   "movimentazione": 5,
+   "sale": 4,
+   "sale_freddo": 5,
+   "salita": 6,
+   "spalatura": 5,
+   "fatica": 5
+  },
+  "medaglie": {
+   "oro_pulizia_min": 90,
+   "minimo_pulizia": 40,
+   "minimo_comfort": 30
+  }
+ },
+ "fallimenti": {
+  "ribaltamento": true,
+  "acqua": true,
+  "fumo": true,
+  "tempo": true,
+  "comfort": false,
+  "pedone": true,
+  "urti_forti_max": 3
+ }
+}

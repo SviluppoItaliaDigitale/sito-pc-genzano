@@ -1,0 +1,782 @@
+{
+ "_nota": "Mezzi veri del Gruppo comunale di Protezione Civile di Genzano di Roma (elenco: pagina Chi siamo e dati aperti del sito, letti il 17/12/2026). Livree ricopiate dalle foto pubblicate sul sito e da Castelli Notizie; VM90 senza foto: livrea provvisoria dichiarata. Capacità d'acqua dal sito; misure, masse, accessi e trazione di Atego e Actros sono STIME DI GIOCO (trazione integrale: indicazione di Alessandro del 17/12/2026, da confermare sulla carta di circolazione). Nessuna targa, nessuno stemma o logo disegnato: solo le scritte dei mezzi veri.",
+ "provvisorio": false,
+ "mezzi": [
+  {
+   "id": "defender-m02",
+   "famiglia": "defender",
+   "sigla": "M02",
+   "nome": "Land Rover Defender 130 (M02) con modulo antincendio da 600 litri",
+   "sagoma": "pickup",
+   "trazione": "integrale",
+   "luci_blu": true,
+   "lunghezza": 5.1,
+   "larghezza": 1.8,
+   "altezza": 2.1,
+   "passo": 3.0,
+   "massa_kg": 3000,
+   "massa_carico_kg": 800,
+   "potenza_kw": 120,
+   "vel_max_ms": 26,
+   "sterzo_max_rad": 0.64,
+   "cg_altezza_m": 0.95,
+   "cg_altezza_carico_m": 1.1,
+   "carreggiata_m": 1.55,
+   "guado_max_m": 0.55,
+   "aderenza": 1.1,
+   "accesso": {
+    "asfalto": true,
+    "bianca": true,
+    "stretta": true,
+    "vicolo": true
+   },
+   "ruoli": {
+    "acqua_l": 600,
+    "aib": true,
+    "traino": true,
+    "posti": 4
+   },
+   "livrea": {
+    "base": "#2C3A2E",
+    "tetto": "#f2f2ef",
+    "paraurti": "#1d201e",
+    "porte": [
+     0.52,
+     0.63
+    ],
+    "carico": [
+     {
+      "u0": 0.05,
+      "u1": 0.27,
+      "v0": 0.56,
+      "v1": 0.8,
+      "colore": "#f2f2f0",
+      "larg": 0.62,
+      "x": -0.1
+     },
+     {
+      "u0": 0.28,
+      "u1": 0.36,
+      "v0": 0.56,
+      "v1": 0.7,
+      "colore": "#D9542B",
+      "larg": 0.34,
+      "x": -0.2
+     },
+     {
+      "tipo": "rullo",
+      "u0": 0.12,
+      "u1": 0.24,
+      "v0": 0.58,
+      "v1": 0.76,
+      "colore": "#1c1e20",
+      "larg": 0.22,
+      "x": 0.33
+     },
+     {
+      "tipo": "telaio",
+      "u0": 0.03,
+      "u1": 0.39,
+      "v0": 0.56,
+      "v1": 1.03,
+      "colore": "#3a3f44",
+      "larg": 0.94
+     }
+    ],
+    "retro": {
+     "testo": "PROTEZIONE CIVILE",
+     "colore": "#ffffff",
+     "v": 0.42
+    }
+   }
+  },
+  {
+   "id": "evo-m04",
+   "famiglia": "evo",
+   "sigla": "M04",
+   "nome": "Pick-up EVO Cross 4 (M04) della Regione Lazio: squadra, sacchi e materiali",
+   "sagoma": "pickup",
+   "trazione": "integrale",
+   "luci_blu": true,
+   "lunghezza": 5.3,
+   "larghezza": 1.8,
+   "altezza": 1.9,
+   "passo": 3.0,
+   "massa_kg": 3000,
+   "massa_carico_kg": 800,
+   "potenza_kw": 120,
+   "vel_max_ms": 26,
+   "sterzo_max_rad": 0.64,
+   "cg_altezza_m": 0.95,
+   "cg_altezza_carico_m": 1.1,
+   "carreggiata_m": 1.55,
+   "guado_max_m": 0.55,
+   "aderenza": 1.1,
+   "accesso": {
+    "asfalto": true,
+    "bianca": true,
+    "stretta": true,
+    "vicolo": true
+   },
+   "ruoli": {
+    "acqua_l": 0,
+    "traino": true,
+    "sacchi": 40,
+    "posti": 5
+   },
+   "livrea": {
+    "base": "#f4f5f6",
+    "tetto": "#f4f5f6",
+    "paraurti": "#2a2d30",
+    "porte": [
+     0.52,
+     0.63
+    ],
+    "fasce": [
+     {
+      "y0": 0.4,
+      "y1": 0.47,
+      "colore": "#F0A800"
+     },
+     {
+      "y0": 0.37,
+      "y1": 0.4,
+      "colore": "#1E3A8A"
+     }
+    ],
+    "carico": [
+     {
+      "tipo": "telaio",
+      "u0": 0.3,
+      "u1": 0.39,
+      "v0": 0.56,
+      "v1": 1.0,
+      "colore": "#9aa0a6",
+      "larg": 0.94
+     }
+    ],
+    "calandra": {
+     "colore": "#1a1c1e",
+     "v0": 0.32,
+     "v1": 0.48,
+     "larg": 0.6
+    }
+   }
+  },
+  {
+   "id": "vm90-m03",
+   "famiglia": "vm90",
+   "sigla": "M03",
+   "nome": "Iveco VM90 (M03) con modulo antincendio da 800 litri (livrea provvisoria)",
+   "sagoma": "camion",
+   "trazione": "integrale",
+   "luci_blu": true,
+   "lunghezza": 5.2,
+   "larghezza": 2.0,
+   "altezza": 2.5,
+   "passo": 3.2,
+   "massa_kg": 4500,
+   "massa_carico_kg": 1200,
+   "potenza_kw": 110,
+   "vel_max_ms": 23,
+   "sterzo_max_rad": 0.58,
+   "cg_altezza_m": 1.2,
+   "cg_altezza_carico_m": 1.45,
+   "carreggiata_m": 1.7,
+   "guado_max_m": 0.6,
+   "accesso": {
+    "asfalto": true,
+    "bianca": true,
+    "stretta": true,
+    "vicolo": true
+   },
+   "ruoli": {
+    "acqua_l": 800,
+    "aib": true,
+    "posti": 3
+   },
+   "livrea": {
+    "base": "#f4f5f6",
+    "tetto": "#f4f5f6",
+    "paraurti": "#2a2d30",
+    "porte": [
+     0.75,
+     0.96
+    ],
+    "scritte": [
+     {
+      "testo": "PROTEZIONE CIVILE",
+      "u": 0.37,
+      "v": 0.62,
+      "dim": 0.08,
+      "colore": "#2154AC"
+     }
+    ],
+    "calandra": {
+     "colore": "#1a1c1e",
+     "v0": 0.25,
+     "v1": 0.42,
+     "larg": 0.6
+    }
+   }
+  },
+  {
+   "id": "atego-ab01-aib",
+   "famiglia": "atego",
+   "sigla": "AB01",
+   "nome": "Mercedes Atego (AB01), polivalente con modulo antincendio da 6.000 litri",
+   "allestimento": "aib",
+   "sagoma": "camion",
+   "trazione": "integrale",
+   "luci_blu": true,
+   "lunghezza": 7.4,
+   "larghezza": 2.45,
+   "altezza": 3.2,
+   "passo": 4.2,
+   "massa_kg": 12000,
+   "massa_carico_kg": 6000,
+   "potenza_kw": 170,
+   "vel_max_ms": 21,
+   "frenata_ms2": 6.2,
+   "resist_aria": 0.0006,
+   "sterzo_max_rad": 0.5,
+   "sterzo_vel_rif": 5.0,
+   "sterzo_rate": 2.4,
+   "cg_altezza_m": 1.55,
+   "cg_altezza_carico_m": 1.85,
+   "carreggiata_m": 2.0,
+   "guado_max_m": 0.5,
+   "scossone_fattore": 1.3,
+   "ribaltamento": {
+    "soglia": 0.62,
+    "guadagno": 2.6,
+    "recupero": 1.2
+   },
+   "accesso": {
+    "asfalto": true,
+    "bianca": true,
+    "stretta": false,
+    "vicolo": false
+   },
+   "ruoli": {
+    "acqua_l": 6000,
+    "aib": true,
+    "posti": 3
+   },
+   "livrea": {
+    "base": "#B8202E",
+    "tetto": "#B8202E",
+    "paraurti": "#f2f2f2",
+    "fasce": [
+     {
+      "y0": 0.13,
+      "y1": 0.2,
+      "colore": "#f4f4f4"
+     }
+    ],
+    "scritte": [
+     {
+      "testo": "PROTEZIONE CIVILE",
+      "u": 0.22,
+      "v": 0.86,
+      "dim": 0.055,
+      "colore": "#ffffff"
+     },
+     {
+      "testo": "GENZANO",
+      "u": 0.86,
+      "v": 0.4,
+      "dim": 0.07,
+      "colore": "#ffffff"
+     },
+     {
+      "testo": "CITTÀ di",
+      "u": 0.86,
+      "v": 0.49,
+      "dim": 0.03,
+      "colore": "#ffffff"
+     }
+    ],
+    "porte": [
+     0.75,
+     0.96
+    ],
+    "frontale": {
+     "testo": "PROTEZIONE CIVILE",
+     "colore": "#ffffff",
+     "v": 0.54,
+     "specchio": false
+    },
+    "paraurti_colore": "#f2f2f2",
+    "serrande": [
+     {
+      "u0": 0.1,
+      "u1": 0.33,
+      "v0": 0.3,
+      "v1": 0.8
+     },
+     {
+      "u0": 0.38,
+      "u1": 0.62,
+      "v0": 0.3,
+      "v1": 0.8
+     }
+    ],
+    "calandra": [
+     {
+      "colore": "#16181a",
+      "v0": 0.3,
+      "v1": 0.46,
+      "larg": 0.72
+     },
+     {
+      "colore": "#f2f2f2",
+      "v0": 0.13,
+      "v1": 0.3,
+      "larg": 0.98
+     }
+    ],
+    "carico": [
+     {
+      "tipo": "telaio",
+      "u0": 0.06,
+      "u1": 0.66,
+      "v0": 0.9,
+      "v1": 1.0,
+      "colore": "#c9ced3",
+      "larg": 0.9
+     },
+     {
+      "tipo": "rullo",
+      "u0": 0.005,
+      "u1": 0.06,
+      "v0": 0.5,
+      "v1": 0.68,
+      "colore": "#c0392b",
+      "larg": 0.55
+     }
+    ]
+   },
+   "profilo": {
+    "parabrezza": [
+     [
+      0.99,
+      0.88
+     ],
+     [
+      0.99,
+      0.62
+     ]
+    ]
+   }
+  },
+  {
+   "id": "atego-ab01-neve",
+   "famiglia": "atego",
+   "sigla": "AB01",
+   "nome": "Mercedes Atego (AB01), polivalente con lama spazzaneve e spargisale",
+   "allestimento": "neve",
+   "sagoma": "camion",
+   "trazione": "integrale",
+   "luci_blu": true,
+   "lunghezza": 7.4,
+   "larghezza": 2.45,
+   "altezza": 3.2,
+   "passo": 4.2,
+   "massa_kg": 12000,
+   "massa_carico_kg": 6000,
+   "potenza_kw": 170,
+   "vel_max_ms": 21,
+   "frenata_ms2": 6.2,
+   "resist_aria": 0.0006,
+   "sterzo_max_rad": 0.5,
+   "sterzo_vel_rif": 5.0,
+   "sterzo_rate": 2.4,
+   "cg_altezza_m": 1.55,
+   "cg_altezza_carico_m": 1.85,
+   "carreggiata_m": 2.0,
+   "guado_max_m": 0.5,
+   "scossone_fattore": 1.3,
+   "ribaltamento": {
+    "soglia": 0.62,
+    "guadagno": 2.6,
+    "recupero": 1.2
+   },
+   "accesso": {
+    "asfalto": true,
+    "bianca": true,
+    "stretta": false,
+    "vicolo": false
+   },
+   "ruoli": {
+    "lama": true,
+    "sale": true,
+    "posti": 3
+   },
+   "livrea": {
+    "base": "#B8202E",
+    "tetto": "#B8202E",
+    "paraurti": "#f2f2f2",
+    "fasce": [
+     {
+      "y0": 0.13,
+      "y1": 0.2,
+      "colore": "#f4f4f4"
+     }
+    ],
+    "scritte": [
+     {
+      "testo": "PROTEZIONE CIVILE",
+      "u": 0.22,
+      "v": 0.86,
+      "dim": 0.055,
+      "colore": "#ffffff"
+     },
+     {
+      "testo": "GENZANO",
+      "u": 0.86,
+      "v": 0.4,
+      "dim": 0.07,
+      "colore": "#ffffff"
+     },
+     {
+      "testo": "CITTÀ di",
+      "u": 0.86,
+      "v": 0.49,
+      "dim": 0.03,
+      "colore": "#ffffff"
+     }
+    ],
+    "porte": [
+     0.75,
+     0.96
+    ],
+    "frontale": {
+     "testo": "PROTEZIONE CIVILE",
+     "colore": "#ffffff",
+     "v": 0.54,
+     "specchio": false
+    },
+    "carico": [
+     {
+      "u0": 0.995,
+      "u1": 1.04,
+      "v0": 0.05,
+      "v1": 0.27,
+      "colore": "#E8622A",
+      "larg": 1.16
+     },
+     {
+      "u0": 0.0,
+      "u1": 0.12,
+      "v0": 0.9,
+      "v1": 1.0,
+      "colore": "#E8622A",
+      "larg": 0.7
+     },
+     {
+      "tipo": "telaio",
+      "u0": 0.06,
+      "u1": 0.66,
+      "v0": 0.9,
+      "v1": 1.0,
+      "colore": "#c9ced3",
+      "larg": 0.9
+     },
+     {
+      "tipo": "rullo",
+      "u0": 0.005,
+      "u1": 0.06,
+      "v0": 0.5,
+      "v1": 0.68,
+      "colore": "#c0392b",
+      "larg": 0.55
+     }
+    ],
+    "paraurti_colore": "#f2f2f2",
+    "serrande": [
+     {
+      "u0": 0.1,
+      "u1": 0.33,
+      "v0": 0.3,
+      "v1": 0.8
+     },
+     {
+      "u0": 0.38,
+      "u1": 0.62,
+      "v0": 0.3,
+      "v1": 0.8
+     }
+    ],
+    "calandra": [
+     {
+      "colore": "#16181a",
+      "v0": 0.3,
+      "v1": 0.46,
+      "larg": 0.72
+     },
+     {
+      "colore": "#f2f2f2",
+      "v0": 0.13,
+      "v1": 0.3,
+      "larg": 0.98
+     }
+    ]
+   },
+   "profilo": {
+    "parabrezza": [
+     [
+      0.99,
+      0.88
+     ],
+     [
+      0.99,
+      0.62
+     ]
+    ]
+   }
+  },
+  {
+   "id": "actros-ab02",
+   "famiglia": "actros",
+   "sigla": "AB02",
+   "nome": "Mercedes Actros (AB02), autobotte da 14.000 litri della Regione Lazio (chilolitrica)",
+   "sagoma": "autobotte",
+   "trazione": "integrale",
+   "luci_blu": true,
+   "lunghezza": 9.6,
+   "larghezza": 2.55,
+   "altezza": 3.4,
+   "passo": 5.6,
+   "massa_kg": 16000,
+   "massa_carico_kg": 14000,
+   "potenza_kw": 200,
+   "vel_max_ms": 19.5,
+   "frenata_ms2": 5.6,
+   "resist_aria": 0.0007,
+   "sterzo_max_rad": 0.46,
+   "sterzo_vel_rif": 4.5,
+   "sterzo_rate": 2.0,
+   "cg_altezza_m": 1.7,
+   "cg_altezza_carico_m": 2.1,
+   "carreggiata_m": 2.05,
+   "guado_max_m": 0.5,
+   "scossone_fattore": 1.4,
+   "ribaltamento": {
+    "soglia": 0.58,
+    "guadagno": 2.8,
+    "recupero": 1.1
+   },
+   "accesso": {
+    "asfalto": true,
+    "bianca": false,
+    "stretta": false,
+    "vicolo": false
+   },
+   "ruoli": {
+    "acqua_l": 14000,
+    "rifornimento": true,
+    "posti": 2
+   },
+   "livrea": {
+    "base": "#f4f5f6",
+    "tetto": "#f4f5f6",
+    "paraurti": "#8d9399",
+    "porte": [
+     0.8,
+     0.96
+    ],
+    "fasce": [
+     {
+      "y0": 0.3,
+      "y1": 0.33,
+      "colore": "#1A5C9A"
+     }
+    ],
+    "visiera": {
+     "colore": "#3f8a5a",
+     "quota": 0.18
+    },
+    "frontale": {
+     "righe": [
+      "REGIONE LAZIO",
+      "PROTEZIONE CIVILE"
+     ],
+     "colore": "#1F4FA0",
+     "v": 0.5,
+     "specchio": false
+    },
+    "cisterna": {
+     "colore": "#f4f5f6",
+     "u0": 0.03,
+     "u1": 0.77,
+     "v": 0.6,
+     "r": 0.29,
+     "scritta": {
+      "colore": "#1F4FA0",
+      "righe": [
+       "REGIONE LAZIO",
+       "PROTEZIONE CIVILE",
+       "COLONNA MOBILE REGIONALE"
+      ]
+     }
+    },
+    "calandra": [
+     {
+      "colore": "#5f666d",
+      "v0": 0.24,
+      "v1": 0.44,
+      "larg": 0.72
+     },
+     {
+      "colore": "#8d9399",
+      "v0": 0.12,
+      "v1": 0.24,
+      "larg": 0.98
+     }
+    ],
+    "paraurti_colore": "#8d9399"
+   },
+   "profilo": {
+    "parabrezza": [
+     [
+      0.99,
+      0.9
+     ],
+     [
+      0.99,
+      0.62
+     ]
+    ]
+   }
+  },
+  {
+   "id": "doblo-m05",
+   "famiglia": "doblo",
+   "sigla": "M05",
+   "nome": "Fiat Doblò (M05): squadra, drone e attrezzature",
+   "sagoma": "monovolume",
+   "trazione": "anteriore",
+   "luci_blu": true,
+   "lunghezza": 4.4,
+   "larghezza": 1.83,
+   "altezza": 1.85,
+   "massa_kg": 1900,
+   "cg_altezza_m": 0.75,
+   "cg_altezza_carico_m": 0.8,
+   "guado_max_m": 0.2,
+   "accesso": {
+    "asfalto": true,
+    "bianca": false,
+    "stretta": false,
+    "vicolo": true
+   },
+   "ruoli": {
+    "drone": true,
+    "posti": 5
+   },
+   "livrea": {
+    "base": "#f4f5f6",
+    "tetto": "#ffffff",
+    "paraurti": "#2a2d30",
+    "porte": [
+     0.4,
+     0.62
+    ],
+    "fasce": [
+     {
+      "y0": 0.42,
+      "y1": 0.5,
+      "colore": "#F0A800"
+     },
+     {
+      "y0": 0.39,
+      "y1": 0.42,
+      "colore": "#1E3A8A"
+     }
+    ]
+   }
+  },
+  {
+   "id": "cabstar-pa01",
+   "famiglia": "cabstar",
+   "sigla": "PA01",
+   "nome": "Nissan Cabstar (PA01) con piattaforma aerea (cestello)",
+   "sagoma": "autobotte",
+   "trazione": "posteriore",
+   "luci_blu": true,
+   "lunghezza": 5.9,
+   "larghezza": 2.0,
+   "altezza": 2.9,
+   "passo": 3.2,
+   "massa_kg": 4500,
+   "massa_carico_kg": 1200,
+   "potenza_kw": 110,
+   "vel_max_ms": 23,
+   "sterzo_max_rad": 0.58,
+   "cg_altezza_m": 1.2,
+   "cg_altezza_carico_m": 1.45,
+   "carreggiata_m": 1.7,
+   "guado_max_m": 0.6,
+   "accesso": {
+    "asfalto": true,
+    "bianca": false,
+    "stretta": false,
+    "vicolo": true
+   },
+   "profilo": {
+    "ruote": [
+     0.22,
+     0.8
+    ],
+    "raggio": 0.4
+   },
+   "ruoli": {
+    "cestello": true,
+    "posti": 3
+   },
+   "livrea": {
+    "base": "#f4f5f6",
+    "tetto": "#f4f5f6",
+    "paraurti": "#2a2d30",
+    "porte": [
+     0.82,
+     0.96
+    ],
+    "carico": [
+     {
+      "u0": 0.1,
+      "u1": 0.3,
+      "v0": 0.3,
+      "v1": 0.5,
+      "colore": "#d8dcdf",
+      "larg": 0.6
+     },
+     {
+      "u0": 0.12,
+      "u1": 0.82,
+      "v0": 0.52,
+      "v1": 0.6,
+      "colore": "#f4f5f6",
+      "larg": 0.22,
+      "inclina": 0.0
+     },
+     {
+      "u0": 0.78,
+      "u1": 0.86,
+      "v0": 0.6,
+      "v1": 0.92,
+      "colore": "#e8ecef",
+      "larg": 0.5
+     }
+    ],
+    "calandra": {
+     "colore": "#1a1c1e",
+     "v0": 0.25,
+     "v1": 0.42,
+     "larg": 0.6
+    }
+   }
+  }
+ ]
+}
