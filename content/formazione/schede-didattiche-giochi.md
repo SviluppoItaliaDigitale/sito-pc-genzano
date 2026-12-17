@@ -96,7 +96,7 @@ Giochi di livello più alto: ragionamento, gestione del tempo, decision making c
 | [Triage S.T.A.R.T.](/giochi/ragazzi/triage-start/) | Smistamento sanitario in maxi-emergenza | 15-20 min | Principi di triage sanitario | Triage corretto su scenario completo |
 | [Vero o bufala](/giochi/ragazzi/vero-o-bufala/) | Notizie false, deep fake, disinformazione in crisi | 10-15 min | Pensiero critico, fact checking | Tutte le notizie classificate correttamente |
 | [Fuga dal terremoto](/giochi/ragazzi/fuga-dal-terremoto/) | Comportamenti durante e dopo un terremoto | circa 5 min | Riparo, uscita in sicurezza, aree di attesa | Partite concluse all'area di attesa senza errori |
-| [Brigata anti-incendio](/giochi/ragazzi/brigata-anti-incendio/) | Incendi boschivi: prevenzione e risposta | circa 20 min | Prevenzione, segnalazione, sicurezza, ruoli | Stagione chiusa con persone al sicuro e boschi protetti |
+| [Squadra antincendio](/giochi/ragazzi/brigata-anti-incendio/) | Incendi boschivi: prevenzione e risposta | circa 20 min | Prevenzione, segnalazione, sicurezza, ruoli | Stagione chiusa con persone al sicuro e boschi protetti |
 | [Sala operativa](/giochi/ragazzi/sala-operativa/) | Gestione delle segnalazioni durante un'allerta | circa 10 min | Ruoli in emergenza, priorità, limiti del volontariato | Segnalazioni gestite con l'ente o la squadra giusta |
 
 **Accessibilità ragazzi:** tutti i giochi hanno tastiera completa, screen reader, focus visibile. I giochi più lunghi (Simulatore COC, Soccorritore in emergenza) hanno salvataggio progressi locale. Per ipovedenti: i giochi rispettano le impostazioni "zoom testo" del browser.

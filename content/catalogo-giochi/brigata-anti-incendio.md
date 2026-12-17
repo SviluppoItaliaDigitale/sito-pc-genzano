@@ -1,6 +1,6 @@
 ---
-title: "Gioco: Brigata anti-incendio"
-description: "Scheda del gioco Brigata anti-incendio (11-19 anni e oltre): strategia a turni su boschi ispirati ai Castelli Romani, tra prevenzione, segnalazione al 112, informazione ai cittadini e supporto all'evacuazione. Ogni stagione è diversa."
+title: "Gioco: Squadra antincendio"
+description: "Scheda del gioco Squadra antincendio (11-19 anni e oltre): strategia a turni su boschi ispirati ai Castelli Romani, tra prevenzione, segnalazione al 112, informazione ai cittadini e supporto all'evacuazione. Ogni stagione è diversa."
 image: ""
 image_alt: ""
 date: 2026-12-16
@@ -22,7 +22,7 @@ sitemap:
   changefreq: monthly
 ---
 
-**Brigata anti-incendio** è un gioco educativo gratuito del **Gruppo Comunale Volontari di Protezione Civile di Genzano di Roma**, pensato per la **scuola secondaria di primo e secondo grado**. Si gioca direttamente dal browser, senza account e senza scaricare nulla.
+**Squadra antincendio** è un gioco educativo gratuito del **Gruppo Comunale Volontari di Protezione Civile di Genzano di Roma**, pensato per la **scuola secondaria di primo e secondo grado**. Si gioca direttamente dal browser, senza account e senza scaricare nulla.
 
 ## A chi è rivolto
 
@@ -54,7 +54,7 @@ Ogni partita genera da capo la mappa (lago, cima, strade, borghi, case isolate),
 
 Puoi giocare adesso, gratis e senza registrazione. Si apre in una nuova pagina dello stesso sito.
 
-{{< bottone-gioco url="/giochi/ragazzi/brigata-anti-incendio/" testo="Apri «Brigata anti-incendio»" >}}
+{{< bottone-gioco url="/giochi/ragazzi/brigata-anti-incendio/" testo="Apri «Squadra antincendio»" >}}
 
 ## Approfondisci sul sito
 

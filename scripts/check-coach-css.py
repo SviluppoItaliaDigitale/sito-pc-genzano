@@ -2,7 +2,7 @@
 """
 Controlla che ogni pagina statica che carica coach.js (i «Consigli per giocare») carichi anche
 coach.css: senza il foglio di stile il pannello compare in fondo alla pagina come testo nudo.
-Nato il 17/12/2026, dopo Fuga dal terremoto e Brigata anti-incendio pubblicati senza coach.css.
+Nato il 17/12/2026, dopo Fuga dal terremoto e Squadra antincendio pubblicati senza coach.css.
 Uso: python3 scripts/check-coach-css.py   (esce 1 se una pagina non lo carica)
 """
 import sys

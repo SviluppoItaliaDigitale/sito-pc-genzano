@@ -528,7 +528,7 @@
     },
     'brigata-anti-incendio': {
       fascia: 'ragazzi',
-      titolo: 'Consigli per Brigata anti-incendio',
+      titolo: 'Consigli per Squadra antincendio',
       regola: 'Chi vede un incendio chiama subito il 112, senza pensare che l\'abbia già fatto qualcun altro.',
       come: [
         'Vento e pendenza spingono il fuoco: tieni sempre una via di fuga alle spalle.',
@@ -548,7 +548,7 @@
         'Al chiuso: sotto un tavolo robusto o nel vano di una porta in un muro portante, lontano da finestre e mobili alti.',
         'All\'aperto: lontano da edifici, alberi, lampioni e fili elettrici.',
         'Dopo la scossa: niente ascensore, scale con calma, scarpe ai piedi.',
-        'Se senti odore di gas: chiudi il rubinetto e non accendere fiamme.',
+        'Se senti odore di gas: chiudi il rubinetto, non accendere fiamme né interruttori, apri le finestre e allontanati.',
         'Raggiungi l\'area di attesa del tuo quartiere e segui le indicazioni ufficiali.'
       ],
       teoria: [

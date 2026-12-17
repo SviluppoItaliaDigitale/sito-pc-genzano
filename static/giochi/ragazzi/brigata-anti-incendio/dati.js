@@ -1,4 +1,4 @@
-/* Brigata anti-incendio — regole, testi e dati (separati dal codice del gioco).
+/* Squadra antincendio — regole, testi e dati (separati dal codice del gioco).
  *
  * Il gioco è una semplificazione didattica: i numeri di gioco (probabilità,
  * velocità del fuoco, punti azione) sono inventati per rendere giocabile la
@@ -12,7 +12,7 @@
 
   var D = {};
 
-  D.TITOLO = 'Brigata anti-incendio';
+  D.TITOLO = 'Squadra antincendio';
 
   /* ---- Dimensioni e durata (valori di gioco) ---- */
   D.LARGHEZZA = 13;
@@ -76,8 +76,12 @@
         { t: 'Gli chiedi di fermarsi: chiami il 112 e vi allontanate dalla zona.', ok: true },
         { t: 'Lo aiuti con secchi e vicini di casa.', ok: false }
       ],
-      perche: 'Un cittadino non spegne un incendio boschivo: segnala subito e si allontana. Lo spegnimento spetta ai Vigili del Fuoco e alle squadre antincendio boschivo formate, coordinate dalla Regione.',
-      fonte: 'F1,F5'
+      perche: 'Non è compito dei cittadini: lo spegnimento spetta a squadre formate e coordinate. Si chiama il 112 e ci si allontana dalla zona, scegliendo una via di fuga dove non soffia il vento.',
+      fonte: 'F1,F3,F5',
+      passiva: 0,
+      passivaTesto: 'L\'abitante parte da solo verso il bosco.',
+      conseguenza: 'persona',
+      ricordare: 'Meglio avvisare e allontanarsi: i mezzi e le persone formate arrivano.'
     },
     {
       id: 'stoppie',
@@ -86,11 +90,15 @@
       opzioni: [
         { t: 'Lo lasci fare, purché tenga un secchio d\'acqua accanto.', ok: false },
         { t: 'Gli dici di farlo la sera, quando c\'è meno vento.', ok: false },
-        { t: 'Gli ricordi che nei periodi a rischio i fuochi sono vietati e che, per i residui agricoli, si seguono le indicazioni del Comune.', ok: true }
+        { t: 'Gli ricordi che nei periodi a rischio bruciare stoppie e potature è vietato (lo stabiliscono Regione e Comune) e che, con il vento, il fuoco non si accende mai.', ok: true }
       ],
-      perche: 'Nelle aree e nei periodi a rischio sono vietate le azioni che possono innescare un incendio (legge 353/2000, art. 10, comma 5); la sanzione va da 5.000 a 50.000 euro (comma 6). Per bruciare residui agricoli si segue sempre ciò che indica il Comune. Con il vento il fuoco non si accende in nessun caso.',
+      perche: 'Nei periodi a rischio sono vietate le azioni che possono far partire un incendio, e quali sono lo decidono Regione e Comune (legge 353/2000, art. 10). La sanzione va da 5.000 a 50.000 euro. Prima di bruciare residui agricoli si chiede al Comune. Con il vento, mai.',
       fonte: 'F2,F6',
-      innesco: 'abbruciamento'
+      innesco: 'abbruciamento',
+      passiva: 0,
+      passivaTesto: 'L\'agricoltore accende il falò.',
+      conseguenza: 'innesco',
+      ricordare: 'Nei periodi a rischio niente fuochi per stoppie e potature: Regione e Comune dicono quando e dove.'
     },
     {
       id: 'barbecue',
@@ -101,9 +109,13 @@
         { t: 'Va bene se poi spengono con un po\' di terra.', ok: false },
         { t: 'Va bene se oggi c\'è poco vento.', ok: false }
       ],
-      perche: 'Non si accendono fuochi nel bosco: si usano solo le aree attrezzate, e anche lì il fuoco non si lascia mai incustodito.',
+      perche: 'Nel bosco non si accendono fuochi fuori dalle aree attrezzate, e solo dove il Comune li consente. Anche lì il fuoco non si lascia mai incustodito e, prima di andare via, si controlla che sia spento.',
       fonte: 'F3,F6',
-      innesco: 'barbecue'
+      innesco: 'barbecue',
+      passiva: 2,
+      passivaTesto: 'Il gruppo accende il barbecue nella radura.',
+      conseguenza: 'innesco',
+      ricordare: 'Nel bosco fuochi solo nelle aree attrezzate, e mai lasciati incustoditi.'
     },
     {
       id: 'social',
@@ -115,7 +127,11 @@
         { t: 'Scrivi un commento e ricontrolli fra un\'ora.', ok: false }
       ],
       perche: 'Se vedi fiamme, o anche solo fumo, chiami subito: non devi pensare che l\'abbia già fatto qualcun altro. Dai le indicazioni necessarie per localizzare l\'incendio.',
-      fonte: 'F3,F4'
+      fonte: 'F3,F4',
+      passiva: 0,
+      passivaTesto: 'Nessuno chiama: tutti pensano che l\'abbia già fatto qualcun altro.',
+      conseguenza: 'ritardo',
+      ricordare: 'Chi vede fumo chiama subito il 112.'
     },
     {
       id: 'marmitta',
@@ -126,9 +142,13 @@
         { t: 'Chiedi di spostarla dove la marmitta non tocca l\'erba secca.', ok: true },
         { t: 'Non è compito tuo: meglio non intervenire.', ok: false }
       ],
-      perche: 'Parcheggiando, bisogna assicurarsi che la marmitta non sia a contatto con l\'erba secca: la marmitta calda può incendiarla facilmente.',
+      perche: 'Parcheggiando, bisogna assicurarsi che la marmitta non sia a contatto con l\'erba secca: se è calda, può incendiarla.',
       fonte: 'F3',
-      innesco: 'marmitta'
+      innesco: 'marmitta',
+      passiva: 2,
+      passivaTesto: 'L\'auto resta sull\'erba secca.',
+      conseguenza: 'innesco',
+      ricordare: 'La marmitta calda non deve toccare l\'erba secca.'
     },
     {
       id: 'spettatori',
@@ -140,9 +160,27 @@
         { t: 'Chiedi loro di aiutare a controllare il fuoco.', ok: false }
       ],
       perche: 'L\'incendio non è uno spettacolo: non si sosta lungo le strade, perché si intralciano i soccorsi e le comunicazioni necessarie a gestire l\'emergenza.',
-      fonte: 'F3'
+      fonte: 'F3',
+      passiva: 0,
+      passivaTesto: 'I curiosi restano fermi sul ciglio della strada.',
+      conseguenza: 'blocco',
+      ricordare: 'L\'incendio non è uno spettacolo: non si sosta lungo le strade.'
     }
   ];
+
+  /* ---- Schermata di fine: perché e regole da ricordare (fonti in FONTI.md) ----
+     «Il vento decide quali case sono più esposte» è una regola di gioco: non viene da F3 o F6. */
+  D.ESITI = {
+    perchePersone: 'Il sindaco informa la popolazione e, se serve, può ordinare l\'evacuazione con un provvedimento urgente (D.Lgs. 1/2018, art. 12); i volontari informano, accompagnano e aiutano.',
+    percheEvac: 'Dopo l\'avviso serve tempo per lasciare le case, di più se c\'è chi ha specifiche necessità: l\'evacuazione la può ordinare il sindaco con un provvedimento urgente (D.Lgs. 1/2018, art. 12).',
+    percheDos: 'La sala operativa passa l\'informazione al DOS, che coordina squadre e mezzi aerei: sapere dove sono le case lo aiuta a decidere (Regione Lazio, campagna AIB 2026).',
+    percheFascia: 'Ridurre la vegetazione secca attorno alle case fa parte della prevenzione nelle zone di interfaccia, dove case e bosco si toccano (piano antincendio regionale, legge 353/2000).',
+    percheSegnala: 'Chi vede fiamme o fumo chiama subito, senza pensare che l\'abbia già fatto qualcun altro, e dà un riferimento (Protezione Civile).',
+    percheAvviso: 'Informare le persone fa parte della prevenzione e della protezione civile (legge 353/2000; D.Lgs. 1/2018).',
+    ricordaPersone: 'Prima le persone: chi è vicino al fuoco va avvisato appena il fuoco si vede.',
+    ricordaSegnala: 'Fumo o fiamme: si chiama subito il 112.',
+    ricordaPrevenzione: 'La prevenzione si fa prima della stagione, insieme.'
+  };
 
   /* Esiti delle risposte sbagliate */
   D.PENALITA_PA = 1;        // un'azione in meno il giorno dopo
@@ -152,7 +190,7 @@
     ruoloSpegnimento: 'Lo spegnimento è dei Vigili del Fuoco e delle squadre antincendio boschivo formate, coordinate dalla sala operativa regionale. Tu non spegni: avvisti, segnali, informi i cittadini, aiuti chi deve allontanarsi e prepari il territorio.',
     numero: 'Nel Lazio le emergenze si chiamano al 112 (numero unico di emergenza): la centrale gira la richiesta a chi è competente.',
     campagna: 'La campagna antincendio boschivo 2026 della Regione Lazio va dal 15 giugno al 15 ottobre (Regione Lazio, 28/07/2026). Periodi di rischio e divieti li fissano Regione e Comune: controlla le ordinanze in vigore.',
-    evacuazione: 'L\'evacuazione di norma la dispone il sindaco, autorità locale di protezione civile, sulla base del piano comunale; i volontari informano, accompagnano e aiutano.',
+    evacuazione: 'L\'evacuazione la può ordinare il sindaco, autorità locale di protezione civile, con un provvedimento urgente e sulla base del piano comunale; i volontari informano, accompagnano e aiutano.',
     semplificato: 'Gioco semplificato: non sostituisce la formazione dei volontari né le indicazioni delle autorità. Se vedi fumo o fiamme nella realtà, chiama subito il 112 e allontanati.'
   };
 
@@ -161,11 +199,11 @@
     { id: 'segnalare', t: 'Chi vede fiamme o anche solo fumo chiama subito, senza pensare che l\'abbia già fatto qualcun altro, e dice Comune, località e un riferimento visibile.', f: 'F3,F4' },
     { id: 'ruoli', t: 'Spengono i Vigili del Fuoco e le squadre antincendio boschivo formate; la Regione le coordina con la sala operativa unificata permanente (SOUP) e, se serve, chiede i mezzi aerei dello Stato.', f: 'F1,F5' },
     { id: 'prevenzione', t: 'La prevenzione riduce cause e possibilità di innesco: pulizia, vie d\'accesso, tracciati spartifuoco e fonti d\'acqua fanno parte del piano regionale; informare la popolazione è parte della legge.', f: 'F1' },
-    { id: 'vincoli', t: 'In breve: chi accende fuochi nei periodi a rischio rischia una multa molto alta, e il bosco bruciato si ripara in molti anni. Le zone boscate e i pascoli percorsi dal fuoco non possono cambiare destinazione per almeno quindici anni. Per dieci anni sul bosco bruciato sono vietati nuovi edifici e strutture (salvo quelli già previsti dai piani urbanistici prima dell\'incendio), il pascolo e la caccia.', f: 'F2' },
+    { id: 'vincoli', t: 'In breve: chi accende fuochi nei periodi a rischio rischia una sanzione molto alta, da 5.000 a 50.000 euro, e il bosco bruciato si ripara in molti anni. Le zone boscate e i pascoli percorsi dal fuoco non possono cambiare destinazione per almeno quindici anni. Per dieci anni sul bosco bruciato non si può costruire (con poche eccezioni), né pascolare né cacciare.', f: 'F2' },
     { id: 'divieti', t: 'Nelle aree e nei periodi a rischio sono vietate le azioni che possono innescare un incendio; la sanzione amministrativa va da 5.000 a 50.000 euro.', f: 'F2' },
     { id: 'origine', t: 'La maggior parte degli incendi boschivi nasce da comportamenti umani: imprudenti e inconsapevoli, ma anche criminali. I fulmini sono rari.', f: 'F6' },
     { id: 'fuga', t: 'Se sei coinvolto: cerca una via di fuga sicura (una strada o un corso d\'acqua), evita le zone sottovento, non fermarti lungo la strada, se serve sdraiati dove non c\'è vegetazione infiammabile.', f: 'F3,F6' },
-    { id: 'autorita', t: 'I Carabinieri forestali controllano il territorio per prevenire e reprimere gli incendi; il sindaco è l\'autorità locale di protezione civile.', f: 'F7,F8' },
+    { id: 'autorita', t: 'I Carabinieri forestali fanno prevenzione e controlli sul territorio; il sindaco è l\'autorità locale di protezione civile.', f: 'F7,F8' },
     { id: 'bollettino', t: 'Il bollettino di pericolosità ha tre livelli (bassa, media, alta): quando è alta serve più sorveglianza.', f: 'F6' }
   ];
 
