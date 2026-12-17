@@ -7,7 +7,7 @@ weight: 4
 sitemap:
   priority: 0.7
   changefreq: monthly
-dataUltimaRevisione: "2026-06-15"
+dataUltimaRevisione: "2026-12-17"
 ---
 
 Chi organizza una sagra, una festa patronale, un concerto o una manifestazione pubblica si assume la responsabilità della **sicurezza delle persone che partecipano**. La preparazione non è un adempimento formale: in caso di calca, maltempo improvviso o malore, un'organizzazione pianificata in anticipo salva vite.
@@ -46,7 +46,7 @@ Se il Comune attiva il Gruppo Comunale Volontari di Protezione Civile a supporto
 - comunicazione al pubblico, supporto logistico, primo soccorso in collegamento con il 118;
 - monitoraggio meteo, collegamento radio, assistenza alle persone fragili.
 
-> Il volontariato di Protezione Civile **non può svolgere regolazione del traffico, servizi di polizia stradale né utilizzare palette dirigitraffico**: sono compiti di competenza esclusiva delle Forze dell'Ordine e della Polizia Locale, come stabilito dagli articoli 11 e 12 del Codice della Strada (D.Lgs. 285/1992) e ribadito dalla [Circolare del Dipartimento della Protezione Civile del 6 agosto 2018](https://www.protezionecivile.gov.it/it/normativa/circolare-del-6-agosto-2018-manifestazioni-pubbliche-precisazioni-sullattivazione-e-limpiego-del-volontariato-di-protezione-civile/).
+> Il volontariato di Protezione Civile **non può svolgere regolazione del traffico, servizi di polizia stradale né utilizzare palette dirigitraffico**: sono compiti di competenza esclusiva delle Forze dell'Ordine e della Polizia Locale, come stabilito dagli articoli 11 e 12 del Codice della Strada (D.Lgs. 285/1992) e ribadito dalle [Indicazioni operative del Dipartimento della Protezione Civile del 24 giugno 2016](https://www.protezionecivile.gov.it/it/normativa/indicazioni-operative-su-finalit--e-limiti-di-intervento-delle-organizzazioni-di-volontariato-a-supporto-dei-servizi-di-polizia-stradale/) sul supporto ai servizi di polizia stradale (i volontari possono solo dare informazioni e presidiare il territorio) e dalla [Circolare del Dipartimento della Protezione Civile del 6 agosto 2018](https://www.protezionecivile.gov.it/it/normativa/circolare-del-6-agosto-2018-manifestazioni-pubbliche-precisazioni-sullattivazione-e-limpiego-del-volontariato-di-protezione-civile/) sulle manifestazioni pubbliche.
 
 L'attivazione del Gruppo avviene **su mandato del Comune**, non su richiesta diretta dell'organizzatore.
 
@@ -69,6 +69,7 @@ L'attivazione del Gruppo avviene **su mandato del Comune**, non su richiesta dir
 
 **Fonti istituzionali:**
 
+- [Indicazioni operative DPC del 24 giugno 2016 — Volontariato a supporto dei servizi di polizia stradale](https://www.protezionecivile.gov.it/it/normativa/indicazioni-operative-su-finalit--e-limiti-di-intervento-delle-organizzazioni-di-volontariato-a-supporto-dei-servizi-di-polizia-stradale/).
 - [Circolare DPC del 6 agosto 2018 — Manifestazioni pubbliche](https://www.protezionecivile.gov.it/it/normativa/circolare-del-6-agosto-2018-manifestazioni-pubbliche-precisazioni-sullattivazione-e-limpiego-del-volontariato-di-protezione-civile/).
 - [Ministero dell'Interno](https://www.interno.gov.it/) — indicazioni su safety e security delle manifestazioni pubbliche.
 
