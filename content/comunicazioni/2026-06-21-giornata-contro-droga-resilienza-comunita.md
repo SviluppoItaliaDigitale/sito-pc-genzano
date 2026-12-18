@@ -50,11 +50,12 @@ La PC si coordina con questa rete attraverso il **Piano Comunale** e i protocoll
 
 Se incontri una persona in crisi da sostanze (alcol o droghe):
 
-1. **Chiama il 112** descrivendo i sintomi (incoscienza, respirazione difficile, convulsioni).
-2. **Posiziona la persona su un fianco** (posizione laterale di sicurezza) se incosciente ma respira.
-3. **Non dare da bere** né tentare di farla vomitare.
-4. **Non lasciare sola** la persona.
-5. **Fornisci** al personale sanitario ogni informazione sulla sostanza assunta.
+1. **Chiama subito il 112** descrivendo i sintomi (incoscienza, respirazione difficile, convulsioni) e **segui le istruzioni dell'operatore**.
+2. **Se non respira o respira in modo anomalo** (respiri lenti, irregolari o rumorosi), inizia la [rianimazione cardiopolmonare](/formazione/primo-soccorso/riconoscere-arresto/) seguendo l'operatore. Se si sospetta un'overdose da oppioidi e c'è il **naloxone spray nasale**, usalo seguendo le istruzioni della confezione.
+3. **Se respira normalmente e non ha subito un trauma**, mettila in [posizione laterale di sicurezza](/formazione/primo-soccorso/emorragie-ustioni-traumi/) e controlla spesso il respiro; se peggiora, rimettila sulla schiena e segui l'operatore.
+4. **Non dare da bere** né tentare di farla vomitare.
+5. **Non lasciare sola** la persona.
+6. **Fornisci** al personale sanitario ogni informazione sulla sostanza assunta.
 
 Il **narcan** (naloxone), antidoto delle overdose da oppioidi, è distribuito dal SerD e può salvare la vita in pochi minuti.
 
@@ -107,6 +108,7 @@ Nessuno deve vergognarsi di chiedere aiuto. Un sistema sanitario pubblico che fu
 - Articolo: [Tutela dei minori in emergenza](/comunicazioni/2026-06-04-tutela-minori-emergenze-bambini-vittime/)
 - [ONU — Giornata contro la droga](https://www.un.org/)
 - [ISS — Dipendenze](https://www.iss.it/)
+- [Italian Resuscitation Council, Linee guida 2025, capitolo 12 «Primo soccorso» (PDF)](https://www.ircouncil.it/wp-content/uploads/2026/04/CAPITOLO_12-PRIMO-SOCCORSO_15.04.2026.pdf): overdose da oppioidi e posizione laterale di sicurezza. Verificato il 18 dicembre 2026.
 - [Ministero della Salute — Dipendenze](https://www.salute.gov.it/)
 
 Una comunità resiliente è una comunità che non lascia indietro nessuno. Anche il 26 giugno serve a ricordarcelo.

@@ -25,12 +25,16 @@ A dicembre e gennaio arriva l'influenza. In Italia si ammalano 5-10 milioni di p
 
 **Fai il vaccino antinfluenzale.**
 
-Il vaccino è gratuito per alcune persone:
+Nel Lazio il vaccino è gratuito per:
 
-- persone over 60 (cioè con più di 60 anni)
-- persone con malattie gravi
-- medici e infermieri
-- donne in gravidanza
+- persone che hanno 60 anni o più
+- bambini da 6 mesi a 6 anni, anche se stanno bene
+- adulti con malattie che durano nel tempo, come il diabete
+- donne in gravidanza o che hanno appena partorito
+
+È consigliato anche a medici e infermieri.
+
+Per i bambini chiedi al pediatra. Il pediatra fa il vaccino o ti manda al servizio vaccinazioni della ASL. Gli adulti possono andare dal medico di famiglia, alla ASL o in farmacia.
 
 Il vaccino funziona dopo 2 settimane. Ti protegge per tutta la stagione.
 
@@ -113,7 +117,8 @@ Sul nostro sito:
 Fonti istituzionali:
 
 - [Ministero della Salute — Influenza](https://www.salute.gov.it/new/it/tema/influenza)
-- [ISS — Istituto Superiore di Sanità](https://www.iss.it/)
+- [Regione Lazio — Vaccino contro l'influenza 2026-2027](https://salutelazio.it/it/servizi/campagna-di-vaccinazione-antinfluenzale)
+- [ISS — Rapporto RespiVirNet](https://www.epicentro.iss.it/sorveglianza-infezioni-respiratorie-acute/rapporto/rapporto.html)
 - [ASL Roma 6](https://www.aslroma6.it/)
 
 In caso di emergenza chiama il **112**.

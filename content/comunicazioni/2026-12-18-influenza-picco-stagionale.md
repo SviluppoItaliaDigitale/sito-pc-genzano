@@ -21,7 +21,7 @@ Tra **dicembre e gennaio** si registra in Italia il **picco** dell'**influenza s
 
 ### I numeri attesi 2026-2027
 - **influenza**: tra 5 e 10 milioni di casi stimati in stagione;
-- **altre** infezioni respiratorie (COVID, RSV, metapneumovirus, paramixovirus): milioni ulteriori;
+- **altre** infezioni respiratorie (da SARS-CoV-2, virus respiratorio sinciziale, metapneumovirus, virus parainfluenzali, rhinovirus): milioni ulteriori;
 - **ospedalizzazioni**: decine di migliaia;
 - **decessi**: migliaia (soprattutto anziani e fragili);
 - **impatto**: lavorativo, scolastico, sanitario.
@@ -31,11 +31,10 @@ Tra **dicembre e gennaio** si registra in Italia il **picco** dell'**influenza s
 - **influenza B**;
 - **SARS-CoV-2** (in gestione endemica);
 - **Virus Respiratorio Sinciziale (RSV)**;
-- **Rhinovirus**, **coronavirus stagionali**;
-- **bocca-mano-piede** nei bambini.
+- **Rhinovirus**, **coronavirus stagionali**.
 
 ### Il monitoraggio
-- **sistema** di sorveglianza **InfluNet** dell'Istituto Superiore di Sanità;
+- **RespiVirNet**, il sistema di sorveglianza dell'Istituto Superiore di Sanità che ha preso il posto di InfluNet: conta **tutte le infezioni respiratorie acute** e, con le analisi di laboratorio, dice quanta parte è dovuta ai **virus influenzali**;
 - **medici sentinella** in ogni regione;
 - **bollettini** settimanali;
 - **vaccinazioni** tracciate;
@@ -44,8 +43,13 @@ Tra **dicembre e gennaio** si registra in Italia il **picco** dell'**influenza s
 ## Prevenzione
 
 ### Vaccinazione
-- **gratuita** per over 60, fragili, operatori sanitari, donne in gravidanza;
-- **consigliata** per bambini e adulti sani a pagamento (10-30 euro);
+- **gratuita nel Lazio**, nella campagna 2026-2027, per le persone **dai 60 anni** in su;
+- **gratuita** anche per **tutti i bambini da 6 mesi a 6 anni compiuti**, anche se sani;
+- **gratuita** per gli adulti con malattie croniche e per le donne in gravidanza o nel periodo dopo il parto;
+- **fortemente raccomandata** anche a medici e personale sanitario;
+- **dove**, per gli adulti: medico di famiglia, servizi vaccinali dell'Azienda sanitaria locale (ASL) o farmacia;
+- **dove**, per i **bambini**: si chiede al **pediatra**, che vaccina nel suo ambulatorio o indica il **servizio vaccinale della ASL** (dai 12 ai 17 anni anche in farmacia);
+- **chi non rientra in queste fasce** può chiedere al medico di famiglia o in farmacia come vaccinarsi;
 - **tempo** per efficacia: 2 settimane;
 - **durata** protezione: tutta la stagione;
 - **adatta** ogni anno ai ceppi circolanti.
@@ -236,7 +240,8 @@ Sul nostro sito:
 Fonti istituzionali:
 
 - [Ministero della Salute — Influenza](https://www.salute.gov.it/new/it/tema/influenza).
-- [Istituto Superiore di Sanità — InfluNet](https://www.iss.it/).
+- [Regione Lazio — Campagna di vaccinazione antinfluenzale 2026-2027](https://salutelazio.it/it/servizi/campagna-di-vaccinazione-antinfluenzale): chi ha diritto alla vaccinazione gratuita e dove farla. Verificato il 18 dicembre 2026.
+- [Istituto Superiore di Sanità — Rapporto RespiVirNet](https://www.epicentro.iss.it/sorveglianza-infezioni-respiratorie-acute/rapporto/rapporto.html): sorveglianza delle infezioni respiratorie acute e dei virus influenzali. Verificato il 18 dicembre 2026.
 - [WHO — Influenza](https://www.who.int/health-topics/influenza-seasonal).
 - [ASL Roma 6](https://www.aslroma6.it/).
 
