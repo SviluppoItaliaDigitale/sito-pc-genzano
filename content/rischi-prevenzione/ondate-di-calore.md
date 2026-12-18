@@ -9,7 +9,7 @@ toc: true
 # Schema.org HowTo — 3 step PRIMA/DURANTE/DOPO per rich result Google.
 howto_prima: "Informati sulle previsioni e sui bollettini del Ministero della Salute. Assicurati di avere scorte d'acqua in casa. Verifica che ventilatori o condizionatori funzionino. Contatta i vicini anziani o le persone sole per verificare il loro stato. Prepara una lista dei farmaci da conservare al fresco e dei contatti di emergenza."
 howto_durante: "Bevi molta acqua anche se non senti sete, evita alcolici e bevande zuccherate. Non uscire nelle ore più calde (dalle 11 alle 18). Indossa abiti leggeri, chiari e in tessuti naturali; usa cappello e occhiali da sole. Rinfresca gli ambienti e abbassa le tapparelle nelle ore di sole diretto. Fai pasti leggeri privilegiando frutta e verdura. Non lasciare mai persone o animali in auto parcheggiate al sole."
-howto_dopo: "Se qualcuno mostra sintomi di colpo di calore, chiama il 112 immediatamente e segui le istruzioni dell'operatore. In attesa dei soccorsi porta la persona all'ombra o in un luogo fresco, togli i vestiti in eccesso e raffreddala subito e in fretta: bagnala con acqua fresca su tutto il corpo, con una doccia o con panni bagnati da cambiare spesso, e falle aria. Non smettere fino all'arrivo dei soccorsi. Poi continua a idratarti anche quando la temperatura scende. Non sottovalutare i primi sintomi (sete intensa, stanchezza, mal di testa)."
+howto_dopo: "Se qualcuno mostra sintomi di colpo di calore, chiama il 112 immediatamente e segui le istruzioni dell'operatore. In attesa dei soccorsi porta la persona all'ombra o in un luogo fresco, togli i vestiti in eccesso e raffreddala subito e in fretta: bagnala con acqua fresca su tutto il corpo, con una doccia o con panni bagnati da cambiare spesso, e falle aria. Continua per circa 15 minuti, o finché torna lucida, se prima non arrivano i soccorsi. Poi continua a idratarti anche quando la temperatura scende. Non sottovalutare i primi sintomi (sete intensa, stanchezza, mal di testa)."
 versione_facile: "ondate-di-calore-facile"
 ---
 Il caldo estremo prolungato mette a rischio la vita, soprattutto degli anziani, dei bambini piccoli e di chi ha patologie croniche. Ogni estate il Ministero della Salute attiva la sorveglianza sulle ondate di calore: seguire i bollettini ufficiali e adottare pochi comportamenti corretti può prevenire conseguenze gravi.
@@ -82,7 +82,7 @@ Acqua, ombra e fresco. In emergenza chiama il 112.
 
 ## <i class="bi bi-arrow-counterclockwise text-primary me-2" aria-hidden="true"></i>Cosa fare DOPO {#cosa-fare-dopo}
 - Se qualcuno mostra sintomi di colpo di calore (è confuso, agitato, ha convulsioni o perde i sensi), chiama subito il **112** e segui le istruzioni dell'operatore.
-- In attesa dei soccorsi: porta la persona all'ombra o in un luogo fresco, togli i vestiti in eccesso e **raffreddala subito e in fretta**: bagnala con acqua fresca su tutto il corpo, con una doccia o con panni bagnati da cambiare spesso, e falle aria. Continua fino all'arrivo dei soccorsi.
+- In attesa dei soccorsi: porta la persona all'ombra o in un luogo fresco, togli i vestiti in eccesso e **raffreddala subito e in fretta**: bagnala con acqua fresca su tutto il corpo, con una doccia o con panni bagnati da cambiare spesso, e falle aria. Continua per circa 15 minuti, o finché torna lucida, se prima non arrivano i soccorsi.
 - Continua a idratarti anche quando la temperatura scende.
 
 {{< cosa-non-fare titolo="Cosa NON fare durante un'ondata di calore" >}}

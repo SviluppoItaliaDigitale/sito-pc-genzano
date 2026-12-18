@@ -68,7 +68,7 @@ Se compare **anche uno solo** dei sintomi avanzati: **emergenza**.
 1. **Chiama il 112** (emergenza) e segui le istruzioni dell'operatore.
 2. **Porta** la persona in zona fresca e ombreggiata.
 3. **Rimuovi** i vestiti in eccesso.
-4. **Raffredda** subito e in fretta, fino all'arrivo dei soccorsi:
+4. **Raffredda** subito e in fretta, per circa 15 minuti o finché torna lucida, se prima non arrivano i soccorsi:
    - acqua fresca su tutto il corpo, con una doccia se c'è;
    - oppure panni bagnati su tutto il corpo, da cambiare spesso;
    - aria, con un ventaglio o un cartone.

@@ -408,9 +408,9 @@ dati:
 
   - id: colpo-di-calore-raffreddamento
     dato: "Che cosa fare in attesa dei soccorsi con un sospetto colpo di calore"
-    valore: "chiamare subito il 112 e seguire l'operatore; portare la persona all'ombra o al fresco, togliere i vestiti in eccesso e raffreddarla subito e in fretta con acqua fresca su tutto il corpo (doccia o panni bagnati da cambiare spesso) e aria, fino all'arrivo dei soccorsi"
+    valore: "chiamare subito il 112 e seguire l'operatore; portare la persona all'ombra o al fresco, togliere i vestiti in eccesso e raffreddarla subito e in fretta con acqua fresca su tutto il corpo (doccia o panni bagnati da cambiare spesso) e aria per circa 15 minuti o finché torna lucida, se prima non arrivano i soccorsi"
     fonti:
-      - nome: "Italian Resuscitation Council, Linee Guida RCP 2025, Capitolo 12 — Primo soccorso, § «Colpo di calore» (p. 20)"
+      - nome: "Italian Resuscitation Council, Linee Guida RCP 2025, Capitolo 12 — Primo soccorso, § «Colpo di calore» (pp. 19-20)"
         url: "https://www.ircouncil.it/wp-content/uploads/2026/04/CAPITOLO_12-PRIMO-SOCCORSO_15.04.2026.pdf#page=20"
     vietati:
       - regex: "(?i)(?:bagn\\w*|acqua)[^.\\n]{0,30}tiepid[^.\\n]{0,80}(?:polsi|collo|fronte|inguine|corpo)|gambe (?:sollevate|rialzate|alzate|in alto)[^.\\n]{0,80}panni (?:umidi|bagnati)|panni (?:umidi|bagnati) (?:sulla|su) fronte e (?:sul )?collo|raffredda(?:re)? gradualmente|bagnala con acqua tiepida"
