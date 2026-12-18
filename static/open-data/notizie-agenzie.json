@@ -5,16 +5,34 @@
    "https://www.ansa.it/sito/notizie/cronaca/cronaca_rss.xml",
    "https://www.adnkronos.com/RSS_PrimaPagina.xml"
   ],
-  "generato": "2026-12-17T22:07:52+00:00",
+  "generato": "2026-12-18T01:30:58+00:00",
   "nota": "Titoli e link dai feed RSS pubblici delle agenzie, con attribuzione. Copia locale per lettura same-origin dalla Sala situazioni."
  },
  "count": 30,
  "notizie": [
   {
-   "data": "2026-12-17T21:56:36+00:00",
+   "data": "2026-12-17T23:13:51+00:00",
    "fonte": "ANSA",
-   "titolo": "Conference League, l'Atalanta batte 4-0 il Mjallby e passa agli ottavi",
-   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/17/conference-league-latalanta-batte-4-0-il-mjallby-e-passa-agli-ottavi_7e527700-5e44-40a6-85db-b52972cc3b31.html"
+   "titolo": "Eisenkot ferma le bombe in Libano e Siria, martedì da Trump",
+   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/17/idf-sospende-lanci-di-mortaio-in-siria-e-libano-dopo-attacco-a-base-onu_a47316b6-df4f-467b-8398-9fa66e69b50a.html"
+  },
+  {
+   "data": "2026-12-17T23:04:22+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Centrosinistra, accordo sfuma di nuovo: no M5S a proposta Avs su Kiev, margini sempre più ridotti per sintesi",
+   "url": "https://www.adnkronos.com/politica/centrosinistra-campo-largo-accordo-programma-ucraina_5eTn5Cg5c7xJgrYu97k731"
+  },
+  {
+   "data": "2026-12-17T23:02:43+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Spielberg compie 80 anni, il ragazzo di Hollywood che non ha mai smesso di meravigliarsi",
+   "url": "https://www.adnkronos.com/spettacoli/spielberg-anni-eta-film_OrM5wzJ2O1URPg7jONkMv"
+  },
+  {
+   "data": "2026-12-17T22:18:33+00:00",
+   "fonte": "ANSA",
+   "titolo": "Conference League, un'Atalanta da poker si qualifica agli ottavi di finale",
+   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/17/conference-league-unatalanta-da-poker-si-qualifica-agli-ottavi-di-finale_7e527700-5e44-40a6-85db-b52972cc3b31.html"
   },
   {
    "data": "2026-12-17T21:03:04+00:00",
@@ -51,12 +69,6 @@
    "fonte": "ANSA",
    "titolo": "Allarme rientrato su volo Wizz Roma-Tel Aviv, trovata una torcia",
    "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/17/oggetto-sospetto-in-cabina-di-pilotaggio-volo-per-tel-aviv-rientra-a-fiumicino_330dacd0-d9f6-49e2-9c4b-e577351668a1.html"
-  },
-  {
-   "data": "2026-12-17T20:25:20+00:00",
-   "fonte": "ANSA",
-   "titolo": "Eisenkot ferma le bombe in Libano e Siria, martedì da Trump",
-   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/17/idf-sospende-lanci-di-mortaio-in-siria-e-libano-dopo-attacco-a-base-onu_a47316b6-df4f-467b-8398-9fa66e69b50a.html"
   },
   {
    "data": "2026-12-17T20:21:44+00:00",
@@ -159,18 +171,6 @@
    "fonte": "ADNKRONOS",
    "titolo": "Ucraina, Bonelli: \"Conte? Colpire missile su civili non è escalation\". Fratoianni: \"Primarie solo con programma chiuso\"",
    "url": "https://www.adnkronos.com/politica/centrosinistra-ucraina-programma_7Box1pERdO8fKjUz3HMbYM"
-  },
-  {
-   "data": "2026-12-17T18:18:42+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Confindustria Nautica: regole porti ed Ets al centro per la competitività del settore",
-   "url": "https://www.adnkronos.com/economia/confindustria-nautica-regole-porti-ed-ets-al-centro-per-la-competitivita-del-settore_4K0bLCrvzE7NroL9HMlfqQ"
-  },
-  {
-   "data": "2026-12-17T18:14:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Emilia Romagna: Sni di Unioncamere, piattaforma per trasformare idea in impresa",
-   "url": "https://www.adnkronos.com/economia/emilia-romagna-sni-di-unioncamere-piattaforma-per-trasformare-idea-in-impresa_SB6GJSEbfC2A6RV80zOBe"
   },
   {
    "data": "2026-12-17T18:05:12+00:00",
