@@ -58,7 +58,9 @@ Se la persona non risponde:
 2. Metti una mano sulla fronte. Metti 2 dita sotto il mento. Spingi la testa indietro delicatamente. Questo apre le vie aeree.
 3. Avvicina l'orecchio alla sua bocca per 10 secondi. Guarda il petto. Ascolta il respiro. Senti l'aria sulla guancia.
 
-La persona respira? Girala di lato. Tieni la testa leggermente bassa.
+La persona respira bene e non è caduta? Girala di lato. Tieni la testa leggermente bassa. Guarda spesso se respira.
+
+La persona è caduta o ha battuto? Non girarla. Lasciala sulla schiena.
 
 La persona non respira o respira male? Rimani al telefono con il 112. L'operatore ti dice cosa fare passo dopo passo.
 

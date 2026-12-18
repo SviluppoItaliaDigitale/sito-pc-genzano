@@ -56,7 +56,9 @@ Se la persona è incosciente:
 2. **Iperestendi la testa** con una mano sulla fronte e due dita sotto il mento: questa manovra apre le vie aeree.
 3. **Avvicina l'orecchio alla bocca della persona**: per 10 secondi guarda il torace, ascolta il respiro, senti l'aria sulla guancia.
 
-Se respira normalmente, mettila in **posizione laterale di sicurezza**: di lato, con la testa leggermente inclinata in basso per far uscire eventuale vomito.
+Se respira normalmente e **non ha subito un trauma**, mettila in **posizione laterale di sicurezza**: di lato, con la testa leggermente inclinata in basso per far uscire eventuale vomito. Controlla il respiro: se peggiora, rimettila sulla schiena e segui l'operatore del 112.
+
+Se è **caduta o ha battuto la testa o il corpo**, non usare la posizione laterale di sicurezza: lasciala distesa sulla schiena e segui le istruzioni dell'operatore.
 
 Se **non respira o respira in modo anomalo** (ansimi, gemiti), inizia il massaggio cardiaco se sai farlo. Altrimenti, resta al telefono con il 112: l'operatore ti guiderà passo dopo passo.
 

@@ -48,7 +48,7 @@ Cosa fare:
 4. **Raffredda**: impacchi freddi su collo, ascelle, inguine. Acqua fresca (non ghiacciata) sul corpo.
 5. **Ventila** con un ventaglio o indumento.
 6. **Se cosciente**: dissetala lentamente con acqua.
-7. **Se incosciente**: posizione laterale di sicurezza.
+7. **Se incosciente**: segui le istruzioni dell'operatore del 112. Se respira normalmente e non ha subito un trauma, posizione laterale di sicurezza; se non respira o respira in modo anomalo, rianimazione cardiopolmonare.
 
 Il colpo di calore è **un'emergenza medica**. Non sottovalutarlo.
 
@@ -147,10 +147,10 @@ Reazione allergica grave (apis, alimenti, farmaci). Sintomi:
 
 Cosa fare:
 1. **Chiama il 112** immediatamente.
-2. **Fai sdraiare** la persona con gambe sollevate.
+2. **Se ha difficoltà a respirare**, falla stare **seduta con le gambe distese**; altrimenti **sdraiata con le gambe sollevate**.
 3. **Se ha adrenalina autoiniettore** (EpiPen) — aiutala a usarla.
-4. **Posizione laterale** se vomita.
-5. **Rianimazione** se smette di respirare.
+4. **Se perde i sensi**, segui le istruzioni dell'operatore del 112: posizione laterale di sicurezza solo se respira normalmente e non ha subito un trauma.
+5. **Rianimazione** se non risponde e non respira, o respira in modo anomalo.
 
 ## Annegamento
 
@@ -161,8 +161,8 @@ Soccorso in acqua:
 4. **Una volta fuori dall'acqua**, se incosciente e non respira: RCP (rianimazione cardiopolmonare).
 
 A terra:
-- **Posizione** laterale se respira.
-- **RCP** se non respira (30 compressioni / 2 insufflazioni).
+- **Posizione laterale di sicurezza** se non risponde ma respira normalmente.
+- **RCP** se non risponde e non respira, o respira in modo anomalo (30 compressioni / 2 insufflazioni).
 - **Defibrillatore (DAE)** se disponibile.
 
 ## Rianimazione cardiopolmonare (BLSD)
