@@ -1,17 +1,17 @@
 {
-  "aggiornato": "2026-12-18T14:04",
+  "aggiornato": "2026-12-18T15:05",
   "data_lunga": "venerdì 18 dicembre 2026",
-  "aggiornato_label": "venerdì 18 dicembre 2026, ore 14:04",
+  "aggiornato_label": "venerdì 18 dicembre 2026, ore 15:05",
   "alba": "07:30",
   "tramonto": "16:40",
   "corrente": {
-    "temp": 11.7,
-    "percepita": 9.2,
+    "temp": 11.5,
+    "percepita": 9.3,
     "cielo": "Rovesci",
     "icona": "<g><g><ellipse cx=\"28.0\" cy=\"30.1\" rx=\"24.5\" ry=\"11.9\" fill=\"#cfd8e0\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><circle cx=\"17.4\" cy=\"24.8\" r=\"10.9\" fill=\"#cfd8e0\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><circle cx=\"36.4\" cy=\"22.5\" r=\"9.4\" fill=\"#cfd8e0\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><circle cx=\"28.0\" cy=\"18.0\" r=\"10.9\" fill=\"#cfd8e0\" stroke=\"#9aa7b4\" stroke-width=\"1\"/></g><line x1=\"19.0\" y1=\"46.2\" x2=\"16.7\" y2=\"55.2\" stroke=\"#3a78c2\" stroke-width=\"4.4\" stroke-linecap=\"round\"/><line x1=\"28.0\" y1=\"46.2\" x2=\"25.7\" y2=\"55.2\" stroke=\"#3a78c2\" stroke-width=\"4.4\" stroke-linecap=\"round\"/><line x1=\"37.0\" y1=\"46.2\" x2=\"34.7\" y2=\"55.2\" stroke=\"#3a78c2\" stroke-width=\"4.4\" stroke-linecap=\"round\"/></g>",
-    "umidita": 93,
-    "vento": 18,
-    "raffiche": 67
+    "umidita": 94,
+    "vento": 16,
+    "raffiche": 68
   },
   "giorni": [
     {
