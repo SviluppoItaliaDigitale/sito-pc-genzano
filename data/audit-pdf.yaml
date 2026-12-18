@@ -1,4 +1,4 @@
-ultimo_audit: '2026-12-16'
+ultimo_audit: '2026-12-18'
 totale: 156
 riepilogo:
   ACCESSIBILE: 98
@@ -1211,7 +1211,7 @@ documenti:
 - path: /presentazioni/2026-05-14-ondate-di-calore-presentazione-pdf-16x10.pdf
   file: 2026-05-14-ondate-di-calore-presentazione-pdf-16x10.pdf
   size_kb: 1026.6
-  sha256: e9169523ae9213287970d6a58ac04fe771408d36a608159a71e98f3486529f9f
+  sha256: 3c94dec211ca9bc476740393bb460023b3fe3a084d94d9a33803a4077d91a09c
   searchable: true
   tagged: true
   language: it-IT
@@ -1225,7 +1225,7 @@ documenti:
 - path: /presentazioni/2026-05-14-ondate-di-calore-presentazione-pdf-4x3.pdf
   file: 2026-05-14-ondate-di-calore-presentazione-pdf-4x3.pdf
   size_kb: 1001.6
-  sha256: 0019873c94db4976914e0b74bdb1f8c0504fe3b01a3cd4eb1f608db1deb9be86
+  sha256: abd26da7d3d631f985522abc72ae20137b28e8eef6f966087181ea646179943d
   searchable: true
   tagged: true
   language: it-IT
@@ -1239,7 +1239,7 @@ documenti:
 - path: /presentazioni/2026-05-14-ondate-di-calore-presentazione-pdf.pdf
   file: 2026-05-14-ondate-di-calore-presentazione-pdf.pdf
   size_kb: 1091.7
-  sha256: 57ef2ce877acbb25c63bdfbcd65ee57c7b201de9a3057d47777bf55831e4b959
+  sha256: 6848346f15a4b976bddee894d79557e124f621bb90c42b0bf6d182c1e86daee4
   searchable: true
   tagged: true
   language: it-IT
