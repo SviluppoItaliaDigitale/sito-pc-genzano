@@ -5,190 +5,190 @@
    "https://www.ansa.it/sito/notizie/cronaca/cronaca_rss.xml",
    "https://www.adnkronos.com/RSS_PrimaPagina.xml"
   ],
-  "generato": "2026-12-18T07:02:52+00:00",
+  "generato": "2026-12-18T13:46:35+00:00",
   "nota": "Titoli e link dai feed RSS pubblici delle agenzie, con attribuzione. Copia locale per lettura same-origin dalla Sala situazioni."
  },
  "count": 30,
  "notizie": [
   {
-   "data": "2026-12-18T06:52:44+00:00",
+   "data": "2026-12-18T13:38:00+00:00",
    "fonte": "ADNKRONOS",
-   "titolo": "Ucraina, nuovo attacco con droni e missili al ponte Kerch in Crimea",
-   "url": "https://www.adnkronos.com/internazionale/esteri/ucraina-russia-ultime-news-oggi-18-dicembre_IrdRv8wL8edIb5ePsQIFm"
+   "titolo": "Farmaceutica, Msd e i 70 anni in Italia: 1 mld di contributo al Pil e oltre 9.000 posti di lavoro",
+   "url": "https://www.adnkronos.com/cronaca/farmaceutica-msd-e-i-70-anni-in-italia-1-mld-di-contributo-al-pil-e-oltre-9000-posti-di-lavoro_2rNK7LeMDJTupG8ryXTv8z"
   },
   {
-   "data": "2026-12-18T06:41:59+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Scelta dei regali di Natale sempre più influenzata dagli algoritmi, ma si rischia di trovare tutti le stesse cose: cosa fare?",
-   "url": "https://www.adnkronos.com/cronaca/natale-regali-algoritmo_7tn2uPGlWa5QerCUQPdRlS"
-  },
-  {
-   "data": "2026-12-18T06:34:52+00:00",
-   "fonte": "ANSA",
-   "titolo": "La Bce alza ancora i tassi e non si impegna sul futuro",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/17/la-bce-alza-ancora-i-tassi-e-non-si-impegna-sul-futuro_524ab908-9b2e-42d2-abe3-474f757968fb.html"
-  },
-  {
-   "data": "2026-12-18T06:28:03+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Ebola, un'epidemia difficile da fermare: superati i 6.700 morti, la violenza frena la lotta",
-   "url": "https://www.adnkronos.com/internazionale/esteri/ebola-morti-congo-ruolo-violenza_7jicXGO58kIYPcurCt3Hvx"
-  },
-  {
-   "data": "2026-12-18T06:19:49+00:00",
-   "fonte": "ANSA",
-   "titolo": "Schiaffo a Trump sui file Epstein, il Congresso si ribella e annulla il veto",
-   "url": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/17/epstein-via-libera-anche-al-senato-il-congresso-supera-il-veto-di-trump_2878a64e-2c82-47b7-b238-f0e139e645ca.html"
-  },
-  {
-   "data": "2026-12-18T06:15:41+00:00",
-   "fonte": "ANSA",
-   "titolo": "Altra rapina milionaria a Milano, svaligiata gioielleria del centro",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/17/rapina-in-gioielleria-in-centro-a-milano-bottino-un-milione-di-euro_0f1299d8-5387-4fb5-b1e4-d20f9dbd5e47.html"
-  },
-  {
-   "data": "2026-12-18T06:11:09+00:00",
-   "fonte": "ANSA",
-   "titolo": "Perù, frana di fango e rocce a Huancavelica: 13 morti e 15 dispersi",
-   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/18/peru-frana-di-fango-e-rocce-a-huancavelica-13-morti-e-15-dispersi_63f6c62d-648c-448e-92de-879a7d49e91a.html"
-  },
-  {
-   "data": "2026-12-18T06:10:58+00:00",
-   "fonte": "ANSA",
-   "titolo": "ANSA Newsroom | PHOTOANSA 2026: un anno in immagini",
-   "url": "https://www.ansa.it/sito/notizie/speciali/ansa-newsroom/2026/12/17/ansa-newsroom-photoansa-2026-un-anno-in-immagini_8e7e45bc-c420-49a5-acf3-09cdeada48b3.html"
-  },
-  {
-   "data": "2026-12-18T06:07:19+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Justin Timberlake, \"da bambino ho subito abusi\": la rivelazione nella docuserie",
-   "url": "https://www.adnkronos.com/spettacoli/justin-timberlake-abusi-bambino_2ALm0CzVhXAyA6mqZAw5sb"
-  },
-  {
-   "data": "2026-12-18T05:56:20+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Manovra, dalla Difesa all'idroelettrico: ddl all'ultimo miglio, verso il voto prima di Natale",
-   "url": "https://www.adnkronos.com/economia/manovra-ddl-novita-modifiche_4SEDXIntCq4Etp5S3A0PKT"
-  },
-  {
-   "data": "2026-12-18T03:43:35+00:00",
-   "fonte": "ANSA",
-   "titolo": "I 27 Ue rinviano l'intesa su auto e 'Made in Europe', si torna al tavolo",
-   "url": "https://www.ansa.it/canale_motori/notizie/istituzioni/2026/12/18/i-27-ue-rinviano-lintesa-su-auto-e-made-in-europe-si-torna-al-tavolo_c6f0e87e-1c63-404d-a71c-dfd903b6cc7d.html"
-  },
-  {
-   "data": "2026-12-18T03:39:24+00:00",
-   "fonte": "ANSA",
-   "titolo": "Eisenkot ferma le bombe in Libano e Siria, martedì da Trump",
-   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/17/idf-sospende-lanci-di-mortaio-in-siria-e-libano-dopo-attacco-a-base-onu_a47316b6-df4f-467b-8398-9fa66e69b50a.html"
-  },
-  {
-   "data": "2026-12-18T03:36:33+00:00",
-   "fonte": "ANSA",
-   "titolo": "In Florida uno scimpanzè riceve un pacemaker, è la prima volta",
-   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/18/in-florida-uno-scimpanze-riceve-un-pacemaker-e-la-prima-volta_1fe0c110-bdae-45fe-9478-bccec5a5aa59.html"
-  },
-  {
-   "data": "2026-12-17T23:04:22+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Centrosinistra, accordo sfuma di nuovo: no M5S a proposta Avs su Kiev, margini sempre più ridotti per sintesi",
-   "url": "https://www.adnkronos.com/politica/centrosinistra-campo-largo-accordo-programma-ucraina_5eTn5Cg5c7xJgrYu97k731"
-  },
-  {
-   "data": "2026-12-17T23:02:43+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Spielberg compie 80 anni, il ragazzo di Hollywood che non ha mai smesso di meravigliarsi",
-   "url": "https://www.adnkronos.com/spettacoli/spielberg-anni-eta-film_OrM5wzJ2O1URPg7jONkMv"
-  },
-  {
-   "data": "2026-12-17T20:51:12+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Meloni sente Eisenkot: \"Impegno per nuovo corso relazioni Ue-Israele, ma va contrastata violenza coloni\"",
-   "url": "https://www.adnkronos.com/politica/meloni-eisenkot-telefonata-gaza-coloni_Q75qbOK561yPF1oA0pqfO"
-  },
-  {
-   "data": "2026-12-17T20:35:47+00:00",
-   "fonte": "ANSA",
-   "titolo": "La barricata di Lutnick su Nvidia: 'Alice sarà incriminata'",
-   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/17/nvidia-lutnick-a-breve-lincriminazione-di-alice-huang_16b46fd3-fd15-4c05-ac2a-90da1fcd2fed.html"
-  },
-  {
-   "data": "2026-12-17T20:35:20+00:00",
+   "data": "2026-12-18T13:35:47+00:00",
    "fonte": "ANSA CRONACA",
-   "titolo": "Volo Wizz Air rientrato a mezz'ora dal decollo, per una torcia",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/17/volo-wizz-air-rientrato-a-mezzora-dal-decollo-per-una-torcia_27010426-29ab-4f24-b6bd-ad22261ee86d.html"
+   "titolo": "Aggredita dal pitbull di famiglia, 52enne muore a Latina",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/18/aggredita-dal-pitbull-di-famiglia-52enne-muore-a-latina_6ea3c469-e117-4384-ac35-ab66b3e236b4.html"
   },
   {
-   "data": "2026-12-17T20:33:10+00:00",
-   "fonte": "ANSA",
-   "titolo": "Allarme rientrato su volo Wizz Roma-Tel Aviv, trovata una torcia",
-   "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/17/oggetto-sospetto-in-cabina-di-pilotaggio-volo-per-tel-aviv-rientra-a-fiumicino_330dacd0-d9f6-49e2-9c4b-e577351668a1.html"
-  },
-  {
-   "data": "2026-12-17T20:21:44+00:00",
-   "fonte": "ANSA",
-   "titolo": "Il governo riscrive la manovra. Le opposizioni attaccano: 'Parlamento svilito'",
-   "url": "https://www.ansa.it/sito/notizie/politica/2026/12/17/manovra-ancora-nessun-voto-oggi-in-commissione-nuovo-rinvio-della-seduta_60733e51-f020-4442-b130-5d490c5e70e4.html"
-  },
-  {
-   "data": "2026-12-17T20:13:33+00:00",
-   "fonte": "ANSA",
-   "titolo": "No di M5s alla proposta Bonelli-Fratoianni, 'anche loro sono per le armi'",
-   "url": "https://www.ansa.it/sito/notizie/politica/2026/12/17/no-di-m5s-alla-proposta-bonelli-fratoianni-anche-loro-sono-per-le-armi_ce7841ce-bf14-49a6-8311-34c10346b08e.html"
-  },
-  {
-   "data": "2026-12-17T20:11:16+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Leonardo Maria Del Vecchio e l'incidente in Ferrari, nel fascicolo un alert sulla notorietà. L'imprenditore: \"Legge non uguale per tutti\"",
-   "url": "https://www.adnkronos.com/cronaca/leonardo-maria-del-vecchio-incidente-ferrari_Gi70rQx2psTLpNPOaGmfG"
-  },
-  {
-   "data": "2026-12-17T19:42:35+00:00",
-   "fonte": "ANSA",
-   "titolo": "Zelensky vede i vertici Ue, altri 3 miliardi in attesa del prestito",
-   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/17/zelensky-che-cosa-desidero-per-il-2027-la-pace_26f76222-858f-4fcd-990c-40285157ec1d.html"
-  },
-  {
-   "data": "2026-12-17T19:40:39+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Calenda: \"Campo largo è sinistra estrema, non è coalizione di governo\"",
-   "url": "https://www.adnkronos.com/politica/calenda-conte-pd-m5s-campo-largo_3YHpDgmiGTq6NH1IBjsJpl"
-  },
-  {
-   "data": "2026-12-17T19:39:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Superenalotto, numeri vincenti oggi 17 dicembre. Combinazione e quote",
-   "url": "https://www.adnkronos.com/cronaca/superenalotto-numeri-estrazione-vincente-oggi_7o40AJb0ntXFhABWKtFFDF"
-  },
-  {
-   "data": "2026-12-17T19:27:56+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Forza Italia, famiglia Berlusconi conferma sostegno economico: per il 2026 versati 600mila euro",
-   "url": "https://www.adnkronos.com/politica/forza-italia-sostegno-berlusconi-famiglia-partito_6Y8DVxwN8bExKz0kSwF7Jd"
-  },
-  {
-   "data": "2026-12-17T19:16:40+00:00",
+   "data": "2026-12-18T13:34:50+00:00",
    "fonte": "ANSA CRONACA",
-   "titolo": "Violenza sessuale su una 15enne, il trapper Medy Cartier condannato a 7 anni",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/17/violento-una-15enne-il-trapper-medy-cartier-condannato-a-7-anni_757d6575-ea39-470b-b12c-f4fa44327ebd.html"
+   "titolo": "Dimezzati gli sbarchi, ma picco mortalità con 1.200 vittime",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/18/dimezzati-gli-sbarchi-ma-picco-mortalita-con-1.200-vittime_d04614fe-d043-4249-8e2a-3475f2fb9689.html"
   },
   {
-   "data": "2026-12-17T19:10:17+00:00",
+   "data": "2026-12-18T13:33:00+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Ucraina, Bonelli e Fratoianni: \"Senza programma niente primarie di centrosinistra\"",
+   "url": "https://www.adnkronos.com/politica/ucraina-bonelli-fratoianni-primarie-conte_2U2oAViIDh7T0CvnjJmbSQ"
+  },
+  {
+   "data": "2026-12-18T13:30:47+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Gasperini torna su derby e squalifica: \"Non farò ricorso ma le decisioni prese non sono normali\"",
+   "url": "https://www.adnkronos.com/sport/gasperini-derby-lazio-squalifica_2keDmj18hILyKqZ6yXspp5"
+  },
+  {
+   "data": "2026-12-18T13:30:10+00:00",
    "fonte": "ANSA CRONACA",
-   "titolo": "'Irricevibile la bozza di Colosimo', l'opposizione lavora alla relazione",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/17/irricevibile-la-bozza-di-colosimo-lopposizione-lavora-alla-relazione_88f4770a-8a64-4e8b-82e4-93186465dddb.html"
+   "titolo": "Prefetto Torino, misure prevenzione per manifestazione Askatasuna",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/18/prefetto-torino-misure-prevenzione-per-manifestazione-askatasuna_f072fb71-e1d0-462f-8fe3-26214f4d1e4c.html"
   },
   {
-   "data": "2026-12-17T18:35:32+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "L'incidente dell'aliscafo, aperta un'inchiesta per disastro colposo",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/17/aliscafo-contro-gli-scogli-a-ponza.-rocca-in-arrivo-sommozzatori-e-un-elicottero_5ff413e7-ec0e-4331-a25d-befdbfd02568.html"
-  },
-  {
-   "data": "2026-12-17T18:35:27+00:00",
+   "data": "2026-12-18T13:29:19+00:00",
    "fonte": "ANSA",
-   "titolo": "Meloni agli ambasciatori: 'L'Italia è tornata protagonista'",
-   "url": "https://www.ansa.it/sito/notizie/mondo/news_dalle_ambasciate/2026/12/17/tajani-ambasciatori-sostenitori-delleconomia-italiana-fuori-dai-confini_373e4c1b-d24e-45e7-a2c1-5caab1a35d3a.html"
+   "titolo": "Aggredisce una ragazza nell'università a Milano e dice: \"Volevo ucciderla\"",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/18/aggredisce-ragazza-in-universita-a-milano-volevo-ucciderla_7560a28f-9fd5-456c-8814-5f4842e1550c.html"
+  },
+  {
+   "data": "2026-12-18T13:28:42+00:00",
+   "fonte": "ANSA",
+   "titolo": "Gommone con migranti a bordo contro la scogliera a Lampedusa, almeno 15 morti",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/18/gommone-con-migranti-a-bordo-contro-la-scogliera-a-lampedusa-almeno-15-morti_96342136-aa0e-4895-a866-eb2905301958.html"
+  },
+  {
+   "data": "2026-12-18T13:27:28+00:00",
+   "fonte": "ANSA",
+   "titolo": "Bozza decreto Milleproroghe, 17 articoli dal Pnrr alla carta d'identità cartacea",
+   "url": "https://www.ansa.it/sito/notizie/politica/2026/12/18/bozza-decreto-milleproroghe-17-articoli-dal-pnrr-alla-carta-didentita-cartacea_ec910e5e-9088-4294-b6ef-8e41bf6fe642.html"
+  },
+  {
+   "data": "2026-12-18T13:26:00+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Cancro al seno, Curigliano (Esmo): \"Ribociclib con terapia ormonale riduce recidive\"",
+   "url": "https://www.adnkronos.com/cronaca/cancro-al-seno-curigliano-esmo-ribociclib-con-terapia-ormonale-riduce-recidive_1qHzf8vn0esOzlO1GngzDp"
+  },
+  {
+   "data": "2026-12-18T13:25:55+00:00",
+   "fonte": "ANSA",
+   "titolo": "Una neonata muore di freddo a Gaza, è la terza vittima quest'inverno",
+   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/18/una-neonata-muore-di-freddo-a-gaza-e-la-terza-vittima-questinverno_8ba60b36-6897-4df2-a30e-0f0a5de125c2.html"
+  },
+  {
+   "data": "2026-12-18T13:25:45+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "Dimezzati gli sbarchi, ma picco di mortalità con 1.200 vittime",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/18/dimezzati-gli-sbarchi-ma-picco-di-mortalita-con-1.200-vittime_82926f29-318a-4f99-8768-8fcf6c083b0e.html"
+  },
+  {
+   "data": "2026-12-18T13:22:13+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "Referente torinese di Vannacci condannato per istigazione all'odio razziale",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/18/referente-torinese-di-vannacci-condannato-per-istigazione-a-odio-razziale_b911774c-a49f-4cda-9791-86cf94bcfe5a.html"
+  },
+  {
+   "data": "2026-12-18T13:20:00+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Violento terremoto tra Russia e Giappone, scossa di magnitudo 7.2 scuote l'isola di Shikotan: diramata allerta tsunami",
+   "url": "https://www.adnkronos.com/internazionale/esteri/terremoto-russia-giappone-magnitudo-7-isola-shikotan_6TylRarWY1Gypl0ZK5uOi3"
+  },
+  {
+   "data": "2026-12-18T13:07:12+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "Caso Bellavia-Varisco, messa alla prova per l'ex collaboratrice",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/18/caso-bellavia-varisco-messa-alla-prova-per-lex-collaboratrice_b672348a-d9ca-493e-ab2f-44e296868b2e.html"
+  },
+  {
+   "data": "2026-12-18T13:06:54+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "Cade il telo per le proiezioni alle prove per la recita, bimba ferita",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/18/cade-il-telo-per-le-proiezioni-alle-prove-per-la-recita-bimba-ferita_0f662dd6-4260-4593-b478-dff02951c5dc.html"
+  },
+  {
+   "data": "2026-12-18T13:01:28+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "'The Dope Show' di Marilyn Manson non è satanica, cosa racconta davvero la canzone scelta da Barbieri per il video della rapina",
+   "url": "https://www.adnkronos.com/spettacoli/maria-sole-barbieri-marilyn-manson-the-dope-show_5yV1ZUJ3fp7C22njz1YLUo"
+  },
+  {
+   "data": "2026-12-18T13:00:34+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Roma, svelati gli artisti del concerto di Capodanno al Circo Massimo: Mannoia, Noemi, Mannarino e D'Agostino",
+   "url": "https://www.adnkronos.com/cronaca/artisti-capodanno-circo-massimo-roma-mannoia-noemi-mannarino_1RiT9Rm9I8RhXiVRRlhkgB"
+  },
+  {
+   "data": "2026-12-18T12:58:00+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Tumori, per una paziente su due con cancro al seno il rischio di recidiva resta poco chiaro",
+   "url": "https://www.adnkronos.com/cronaca/tumori-per-una-paziente-su-due-con-cancro-al-seno-il-rischio-di-recidiva-resta-poco-chiaro_MfGqYcROOEycEfKJGKIrZ"
+  },
+  {
+   "data": "2026-12-18T12:52:00+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Borsellino, l'avvocato Li Gotti scrive al procuratore Melillo sulla procura di Caltanissetta: \"Impedire eventuale insabbiamento\"",
+   "url": "https://www.adnkronos.com/cronaca/borsellino-lettera-li-gotti-melillo-procura-caltanissetta-depistaggio_6EXqG9vVVFloqkeBo8S0B1"
+  },
+  {
+   "data": "2026-12-18T12:50:00+00:00",
+   "fonte": "ANSA",
+   "titolo": "Aggredita dal pitbull di famiglia, 52enne muore a Latina",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/18/aggredita-dal-pitbull-di-famiglia-52enne-muore-a-latina_06d5701d-4888-42a7-9158-d552d5966733.html"
+  },
+  {
+   "data": "2026-12-18T12:46:00+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Gb, Rutter su riforma Camera dei Lord: \"Promessa spesso ma raramente portata a termine\"",
+   "url": "https://www.adnkronos.com/internazionale/esteri/gb-riforma-camera-lord_ipPGsd3goKPCNuxS2zsBp"
+  },
+  {
+   "data": "2026-12-18T12:43:57+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "Falsi attestati da operatore socio sanitario, 152 indagati e 48 perquisizioni",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/18/falsi-attestati-da-operatore-socio-sanitario-152-indagati-e-48-perquisizioni_e1cfb394-16e7-4b33-8563-d101e9e80c78.html"
+  },
+  {
+   "data": "2026-12-18T12:38:33+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "Sei misure cautelari per l'assalto a Foot Locker durante corteo a Torino",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/18/sei-misure-cautelari-per-lassalto-a-foot-locker-durante-corteo-a-torino_fe06bed0-5125-45f9-afbd-f83cd5dd3127.html"
+  },
+  {
+   "data": "2026-12-18T12:32:27+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Caso Garlasco, l'ex legale di Sempio gettò via il cellulare prima della perquisizione. L'intercettazione: \"Prima l'ho spaccato\"",
+   "url": "https://www.adnkronos.com/cronaca/casa-garlasco-ex-legale-sempio-intercettazione-cellulare_2F1uzLzrhGn4kCDsDL6Kyw"
+  },
+  {
+   "data": "2026-12-18T12:30:41+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Poste Italiane, 265 milioni di pacchi consegnati in nove mesi",
+   "url": "https://www.adnkronos.com/economia/poste-italiane-265-milioni-di-pacchi-consegnati-in-nove-mesi_1kPImjih7W9PyD30QhC12k"
+  },
+  {
+   "data": "2026-12-18T12:24:54+00:00",
+   "fonte": "ANSA",
+   "titolo": "L'avvocato di Sempio ha gettato il cellulare prima di essere perquisito",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/18/lavvocato-di-sempio-ha-gettato-il-cellulare-prima-di-essere-perquisito_775569b3-4100-4fa4-956f-9628f0489e3d.html"
+  },
+  {
+   "data": "2026-12-18T12:23:38+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "Blitz antidroga tra le province di Venezia e Treviso, tre arresti",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/18/blitz-antidroga-tra-le-province-di-venezia-e-treviso-tre-arresti_fea07892-0360-4a96-9a34-e1ea17b63d92.html"
+  },
+  {
+   "data": "2026-12-18T12:19:10+00:00",
+   "fonte": "ANSA",
+   "titolo": "Senato tedesco crea commissione per valutare messa al bando Afd",
+   "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/18/senato-tedesco-crea-commissione-per-valutare-messa-al-bando-afd_dd166437-dd14-405e-89f5-9206d5ddbeee.html"
+  },
+  {
+   "data": "2026-12-18T11:53:15+00:00",
+   "fonte": "ANSA",
+   "titolo": "Ripartono le vendite in Borsa su Stellantis (-5%), timori sui flussi di cassa",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/18/ripartono-le-vendite-in-borsa-su-stellantis-5-timori-sui-flussi-di-cassa_b4c7fb13-eca7-4928-8bf9-b155eae34056.html"
   }
  ]
 }
