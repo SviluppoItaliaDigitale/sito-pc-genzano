@@ -51,8 +51,8 @@ La PC si coordina con questa rete attraverso il **Piano Comunale** e i protocoll
 Se incontri una persona in crisi da sostanze (alcol o droghe):
 
 1. **Chiama subito il 112** descrivendo i sintomi (incoscienza, respirazione difficile, convulsioni) e **segui le istruzioni dell'operatore**.
-2. **Se non respira o respira in modo anomalo** (respiri lenti, irregolari o rumorosi), inizia la [rianimazione cardiopolmonare](/formazione/primo-soccorso/riconoscere-arresto/) seguendo l'operatore. Se si sospetta un'overdose da oppioidi e c'è il **naloxone spray nasale**, usalo seguendo le istruzioni della confezione.
-3. **Se respira normalmente e non ha subito un trauma**, mettila in [posizione laterale di sicurezza](/formazione/primo-soccorso/emorragie-ustioni-traumi/) e controlla spesso il respiro; se peggiora, rimettila sulla schiena e segui l'operatore.
+2. **Se non risponde e non respira, o respira in modo anomalo** (respiri lenti, irregolari o rumorosi), inizia la [rianimazione cardiopolmonare](/formazione/primo-soccorso/riconoscere-arresto/) seguendo l'operatore. Se si sospetta un'overdose da oppioidi e c'è il **naloxone spray nasale**, usalo seguendo le istruzioni della confezione.
+3. **Se non risponde ma respira normalmente e non ha subito un trauma**, mettila in [posizione laterale di sicurezza](/formazione/primo-soccorso/emorragie-ustioni-traumi/) e controlla spesso il respiro; se peggiora, rimettila sulla schiena e segui l'operatore.
 4. **Non dare da bere** né tentare di farla vomitare.
 5. **Non lasciare sola** la persona.
 6. **Fornisci** al personale sanitario ogni informazione sulla sostanza assunta.

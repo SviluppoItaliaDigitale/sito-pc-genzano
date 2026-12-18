@@ -150,7 +150,7 @@ Cosa fare:
 2. **Se ha difficoltà a respirare**, falla stare **seduta con le gambe distese**; altrimenti **sdraiata con le gambe sollevate**.
 3. **Se ha adrenalina autoiniettore** (EpiPen) — aiutala a usarla.
 4. **Se perde i sensi**, segui le istruzioni dell'operatore del 112: posizione laterale di sicurezza solo se respira normalmente e non ha subito un trauma.
-5. **Rianimazione** se non respira o respira in modo anomalo.
+5. **Rianimazione** se non risponde e non respira, o respira in modo anomalo.
 
 ## Annegamento
 
@@ -161,8 +161,8 @@ Soccorso in acqua:
 4. **Una volta fuori dall'acqua**, se incosciente e non respira: RCP (rianimazione cardiopolmonare).
 
 A terra:
-- **Posizione laterale di sicurezza** se respira normalmente.
-- **RCP** se non respira o respira in modo anomalo (30 compressioni / 2 insufflazioni).
+- **Posizione laterale di sicurezza** se non risponde ma respira normalmente.
+- **RCP** se non risponde e non respira, o respira in modo anomalo (30 compressioni / 2 insufflazioni).
 - **Defibrillatore (DAE)** se disponibile.
 
 ## Rianimazione cardiopolmonare (BLSD)

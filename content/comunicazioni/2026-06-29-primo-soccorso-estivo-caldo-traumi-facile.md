@@ -192,8 +192,8 @@ Se qualcuno sta annegando in acqua:
 
 Quando la persona è fuori dall'acqua:
 
-- Se respira bene, girala su un fianco.
-- Se non respira, o fa respiri strani e rumorosi, inizia la rianimazione. Vedi la sezione qui sotto.
+- Se non risponde e respira bene, girala su un fianco.
+- Se non risponde e non respira, o fa respiri strani e rumorosi, inizia la rianimazione. Vedi la sezione qui sotto.
 
 ## Rianimazione cardiopolmonare
 
