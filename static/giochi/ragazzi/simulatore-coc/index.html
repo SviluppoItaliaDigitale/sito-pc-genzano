@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="/giochi/assets/css/giochi.css">
   <link rel="stylesheet" href="/giochi/ragazzi/assets/ragazzi.css">
   <link rel="stylesheet" href="/giochi/assets/css/coach.css">
+  <link rel="stylesheet" href="/giochi/assets/css/veste.css">
   <style>
     .coc-layout { display: grid; grid-template-columns: 1fr 2fr; gap: 1rem; }
     @media (max-width: 900px) { .coc-layout { grid-template-columns: 1fr; } }
@@ -66,7 +67,7 @@
     .funzione.selected { --giochi-bordo: var(--rag-blu); }
   </style>
 </head>
-<body class="rag-body" data-coach-game="simulatore-coc">
+<body class="rag-body vg" data-coach-game="simulatore-coc">
   <main id="main-content" tabindex="-1">
     <div class="app-page-hero">
       <div class="container">
@@ -87,6 +88,15 @@
     <div class="container py-4">
 
       <div id="intro" class="rag-panel">
+            <div class="vg-copertina">
+              <img class="vg-cop-img" src="img/copertina.jpg" alt="" width="1600" height="900" decoding="async">
+              <p class="vg-didascalia vg-cop-did">Immagine illustrativa, luogo immaginario</p>
+              <div class="vg-cop-fascia">
+              <p class="vg-cop-titolo">Simulatore COC</p>
+              <p class="vg-cop-sotto">Centro Operativo Comunale — Allerta arancione sui Castelli Romani</p>
+              <button id="start" class="btn vg-cop-btn"><i class="bi bi-play-fill me-1"></i> Apri la sala operativa</button>
+              </div>
+            </div>
         <h2>Riunione operativa</h2>
         <p>Sei funzionario di sala al <strong>Centro Operativo Comunale (COC)</strong> di Genzano di Roma. La Regione Lazio ha diramato un'<strong>allerta arancione</strong> per rischio idrogeologico e temporali forti.</p>
         <p>Il tuo compito: per ogni evento che arriva, assegnare la <strong>funzione di supporto</strong> giusta tra le nove del gioco, uno schema semplificato derivato dal Metodo Augustus (1997). La Direttiva PCM 30 aprile 2021 ne elenca sedici e ogni Comune sceglie nel Piano quali attivare. Hai 8 eventi da gestire, estratti a sorte a ogni partita.</p>
@@ -104,7 +114,7 @@
             <li><strong>F9 — Assistenza alla popolazione</strong>: aree accoglienza, pasti</li>
           </ol>
         </details>
-        <button id="start" class="btn btn-primary btn-lg"><i class="bi bi-play-fill me-1"></i> Apri la sala operativa</button>
+        
       </div>
 
       <div id="game" class="hide">

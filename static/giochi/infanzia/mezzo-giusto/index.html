@@ -16,6 +16,7 @@
   <link rel="stylesheet" href="/giochi/infanzia/assets/infanzia.css">
   <link rel="stylesheet" href="/giochi/assets/css/coach.css">
   <link rel="stylesheet" href="/giochi/assets/css/tts-bambini.css">
+  <link rel="stylesheet" href="/giochi/assets/css/veste.css">
   <style>
     .tina-fumetto {
       background: #fff; border: 3px solid var(--inf-blu, #003366);
@@ -94,7 +95,7 @@
     .round-up .titolo { color: var(--inf-blu); font-weight: 800; font-size: 1.6rem; margin-bottom: .3rem; }
   </style>
 </head>
-<body class="inf-body" data-coach-game="mezzo-giusto">
+<body class="inf-body vg" data-coach-game="mezzo-giusto">
   <main id="main-content" tabindex="-1" class="inf-main">
     <nav aria-label="Percorso">
       <a href="../index.html" class="inf-back"><i class="bi bi-arrow-left" aria-hidden="true"></i> Torna ai giochi</a>
@@ -107,11 +108,20 @@
 
     <div class="inf-card" id="game-card">
       <div id="start-screen" class="text-center">
+            <div class="vg-copertina">
+              <img class="vg-cop-img" src="img/copertina.jpg" alt="" width="1600" height="900" decoding="async">
+              <p class="vg-didascalia vg-cop-did">Immagine illustrativa, luogo immaginario</p>
+              <div class="vg-cop-fascia">
+              <p class="vg-cop-titolo">Il Mezzo Giusto</p>
+              <p class="vg-cop-sotto">Per ogni emergenza, scegli <strong>il mezzo che serve</strong>!</p>
+              <button id="start-btn" class="btn vg-cop-btn"><i class="bi bi-play-fill" aria-hidden="true"></i> Inizia</button>
+              </div>
+            </div>
         <div style="font-size: 5rem;" aria-hidden="true">🚒🚑🚐</div>
         <p class="h5 mt-2">3 mezzi: <strong>pompiere</strong>, <strong>ambulanza</strong>, <strong>volontari</strong>.</p>
         <p class="text-muted">6 emergenze, scegli il mezzo giusto!</p>
         <div class="d-flex flex-wrap justify-content-center gap-2 mt-3">
-          <button id="start-btn" class="inf-big-btn"><i class="bi bi-play-fill" aria-hidden="true"></i> Inizia</button>
+          
           <a href="../index.html" class="inf-back inf-back-grande"><i class="bi bi-arrow-left" aria-hidden="true"></i> Torna ai giochi</a>
         </div>
       </div>

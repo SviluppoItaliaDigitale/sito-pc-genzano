@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="/giochi/assets/css/giochi.css">
   <link rel="stylesheet" href="/giochi/ragazzi/assets/ragazzi.css">
   <link rel="stylesheet" href="/giochi/assets/css/coach.css">
+  <link rel="stylesheet" href="/giochi/assets/css/veste.css">
   <style>
     body.rag-body { background: linear-gradient(180deg, #0a1a2f 0%, #1a2e4a 100%); color: #dce5f0; min-height: 100vh; }
     .scene-box {
@@ -58,7 +59,7 @@
     .app-page-hero h1, .app-page-hero .lead { color: #fff; }
   </style>
 </head>
-<body class="rag-body" data-coach-game="emergency-responder">
+<body class="rag-body vg" data-coach-game="emergency-responder">
   <main id="main-content" tabindex="-1">
     <div class="app-page-hero">
       <div class="container">
@@ -81,10 +82,19 @@
         <div class="col-lg-8">
 
           <div id="intro" class="rag-panel p-4">
+            <div class="vg-copertina">
+              <img class="vg-cop-img" src="img/copertina.jpg" alt="" width="1600" height="900" decoding="async">
+              <p class="vg-didascalia vg-cop-did">Immagine illustrativa, luogo immaginario</p>
+              <div class="vg-cop-fascia">
+              <p class="vg-cop-titolo">Soccorritore in emergenza</p>
+              <p class="vg-cop-sotto">Terremoto nella notte ai Colli Albani. Ogni scelta conta.</p>
+              <button id="start" class="btn vg-cop-btn"><i class="bi bi-play-fill me-1"></i> Rispondo alla chiamata</button>
+              </div>
+            </div>
             <h2>03:42 del mattino</h2>
             <p>Una scossa di magnitudo 4.8 ha svegliato Genzano di Roma. Sei un giovane volontario di Protezione Civile. Il tuo telefono suona: la sala operativa ti sta chiamando.</p>
             <p class="small">Ogni scelta influenzerà persone, sicurezza e tempo. Gioca con attenzione: non ci sono risposte scontate.</p>
-            <button id="start" class="btn btn-warning btn-lg"><i class="bi bi-play-fill me-1"></i> Rispondo alla chiamata</button>
+            
           </div>
 
           <div id="game" class="hide">

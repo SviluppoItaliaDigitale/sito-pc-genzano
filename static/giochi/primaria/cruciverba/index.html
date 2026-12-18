@@ -15,8 +15,9 @@
   <link rel="stylesheet" href="/app-shared/app-common.css">
   <link rel="stylesheet" href="css/style.css?v=20261123b">
   <link rel="stylesheet" href="/giochi/assets/css/coach.css">
+  <link rel="stylesheet" href="/giochi/assets/css/veste.css">
 </head>
-<body data-coach-game="cruciverba">
+<body class="vg" data-coach-game="cruciverba">
   <main id="main-content" tabindex="-1">
     <div class="app-page-hero">
       <div class="container">
@@ -39,6 +40,15 @@
         <div class="col-lg-10">
 
           <div id="start-screen" class="screen text-center">
+            <div class="vg-copertina">
+              <img class="vg-cop-img" src="img/copertina.jpg" alt="" width="1600" height="900" decoding="async">
+              <p class="vg-didascalia vg-cop-did">Immagine illustrativa, luogo immaginario</p>
+              <div class="vg-cop-fascia">
+              <p class="vg-cop-titolo">Cruciverba della Sicurezza</p>
+              <p class="vg-cop-sotto">Completa la griglia con le parole della protezione civile!</p>
+              <button id="start-btn" class="btn vg-cop-btn"><i class="bi bi-play-fill me-1" aria-hidden="true"></i> Inizia!</button>
+              </div>
+            </div>
             <div class="app-card-icon icon-blue mx-auto mb-3" style="width:80px;height:80px;font-size:2rem;">
               <i class="bi bi-grid-3x3" aria-hidden="true"></i>
             </div>
@@ -51,7 +61,7 @@
               <button class="btn btn-outline-primary" data-level="difficile" role="radio" aria-checked="false">Difficile</button>
             </div>
             <div class="d-flex flex-wrap justify-content-center gap-2 mt-3">
-              <button id="start-btn" class="btn btn-primary btn-lg"><i class="bi bi-play-fill me-1" aria-hidden="true"></i> Inizia!</button>
+              
               <a href="../index.html" class="btn btn-outline-secondary btn-lg"><i class="bi bi-arrow-left me-1" aria-hidden="true"></i> Torna ai giochi</a>
             </div>
           </div>

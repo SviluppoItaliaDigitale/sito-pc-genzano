@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="/giochi/assets/css/giochi.css">
   <link rel="stylesheet" href="/giochi/ragazzi/assets/ragazzi.css">
   <link rel="stylesheet" href="/giochi/assets/css/coach.css">
+  <link rel="stylesheet" href="/giochi/assets/css/veste.css">
   <style>
     .mode-tabs { display: flex; gap: .5rem; margin-bottom: 1rem; flex-wrap: wrap; }
     .mode-tabs button {
@@ -60,7 +61,7 @@
     .opt-btn.wrong { --giochi-bordo: #dc3545; }
   </style>
 </head>
-<body class="rag-body" data-coach-game="radio-emergency">
+<body class="rag-body vg" data-coach-game="radio-emergency">
   <main id="main-content" tabindex="-1">
     <div class="app-page-hero">
       <div class="container">
@@ -83,13 +84,22 @@
         <div class="col-lg-8">
 
           <div id="intro" class="rag-panel">
+            <div class="vg-copertina">
+              <img class="vg-cop-img" src="img/copertina.jpg" alt="" width="1600" height="900" decoding="async">
+              <p class="vg-didascalia vg-cop-did">Immagine illustrativa, luogo immaginario</p>
+              <div class="vg-cop-fascia">
+              <p class="vg-cop-titolo">Radio Emergency</p>
+              <p class="vg-cop-sotto">Alfabeto fonetico NATO, formato messaggio, dettato: impara a comunicare in emergenza.</p>
+              <button id="start" class="btn vg-cop-btn"><i class="bi bi-broadcast me-1"></i> Vai in radio</button>
+              </div>
+            </div>
             <h2>Come si gioca</h2>
             <p>Tre prove: <strong>Alfabeto NATO</strong>, <strong>Formato messaggio</strong>, <strong>Dettato radio</strong>. Il totale determina il punteggio finale.</p>
             <details class="mb-2">
               <summary class="fw-bold">Tabella alfabeto NATO (per ripasso)</summary>
               <div class="alfabeto-table mt-2" id="alfabeto-ripasso"></div>
             </details>
-            <button id="start" class="btn btn-primary btn-lg"><i class="bi bi-broadcast me-1"></i> Vai in radio</button>
+            
           </div>
 
           <div id="game" class="hide">
