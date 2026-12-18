@@ -36,10 +36,14 @@ let falliti = 0; const ok = (c, m) => { if (!c) { console.log('NO  ' + m); falli
           btnDentro: !bt || dentro(bt),
           over: [...document.querySelectorAll('main .vg-copertina, main .vg-copertina *')].some((e) => e.getBoundingClientRect().right > innerWidth + 1),
           btn: bt ? bt.id : null,
+          idFascia: [...f.querySelectorAll('[id]')].filter((e) => e !== bt).map((e) => e.id),
+          idDoppi: [...new Set([...document.querySelectorAll('[id]')].map((e) => e.id).filter((id, i, a) => a.indexOf(id) !== i))],
         };
       });
       const n = g + ' a ' + w + ' px: ';
       ok(r.figliCop && r.figliFascia, n + 'elementi estranei dentro la copertina');
+      ok(!r.idFascia.length, n + 'elementi con id nella fascia (testi del gioco copiati?): ' + r.idFascia.join(', '));
+      ok(!r.idDoppi.length, n + 'id duplicati nella pagina: ' + r.idDoppi.join(', '));
       ok(r.h1 === 1, n + 'h1 presenti: ' + r.h1);
       ok(r.img, n + 'illustrazione non caricata');
       ok(r.titoloDentro && r.btnDentro && !r.over, n + 'titolo o pulsante fuori dalla copertina o troppo stretti');
