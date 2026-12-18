@@ -406,6 +406,18 @@ dati:
         contesto: "ISS|Istituto Superiore|sorveglianza"
         finestra: 200
 
+  - id: colpo-di-calore-raffreddamento
+    dato: "Che cosa fare in attesa dei soccorsi con un sospetto colpo di calore"
+    valore: "chiamare subito il 112 e seguire l'operatore; portare la persona all'ombra o al fresco, togliere i vestiti in eccesso e raffreddarla subito e in fretta con acqua fresca su tutto il corpo (doccia o panni bagnati da cambiare spesso) e aria per circa 15 minuti o finché torna lucida, se prima non arrivano i soccorsi"
+    fonti:
+      - nome: "Italian Resuscitation Council, Linee Guida RCP 2025, Capitolo 12 — Primo soccorso, § «Colpo di calore» (pp. 19-20)"
+        url: "https://www.ircouncil.it/wp-content/uploads/2026/04/CAPITOLO_12-PRIMO-SOCCORSO_15.04.2026.pdf#page=20"
+    vietati:
+      - regex: "(?i)(?:bagn\\w*|acqua)[^.\\n]{0,30}tiepid[^.\\n]{0,80}(?:polsi|collo|fronte|inguine|corpo)|gambe (?:sollevate|rialzate|alzate|in alto)[^.\\n]{0,80}panni (?:umidi|bagnati)|panni (?:umidi|bagnati) (?:sulla|su) fronte e (?:sul )?collo|raffredda(?:re)? gradualmente|bagnala con acqua tiepida"
+        perche: "Verificato il 18/12/2026 sul capitolo 12 delle Linee Guida RCP 2025: nel colpo di calore si raffredda subito e in fretta tutto il corpo (acqua fredda, doccia, panni bagnati, aria); acqua tiepida su pochi punti, panni su fronte e collo e gambe sollevate non sono le indicazioni. Trovato nel podcast «Il caldo estremo», nella pagina «Ondate di calore» e in una ventina di copie."
+        contesto: "calore|caldo"
+        finestra: 300
+
   - id: fepivol-genere
     dato: "Genere grammaticale della FEPIVOL"
     valore: "femminile («la FEPIVOL», è una federazione); al maschile solo con «Coordinamento» davanti («il Coordinamento FE.PI.VOL.»)"

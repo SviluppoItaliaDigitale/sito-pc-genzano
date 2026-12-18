@@ -51,7 +51,7 @@ Si presenta **d'estate**, con temperature elevate, soprattutto in persone anzian
 1. **Chiama subito il 112**: il colpo di calore può essere un'emergenza.
 2. **Sposta la persona in un luogo fresco**, all'ombra o al chiuso.
 3. **Togli vestiti in eccesso**, se possibile.
-4. **Raffredda gradualmente**: panni freschi su collo, ascelle e inguine; acqua nebulizzata sulla pelle; ventilazione se disponibile.
+4. **Raffreddala subito e in fretta**: bagnala con acqua fresca su tutto il corpo, con una doccia o con panni bagnati da cambiare spesso, e falle aria. Continua per circa 15 minuti, o finché torna lucida, se prima non arrivano i soccorsi.
 5. **Fai bere acqua a piccoli sorsi solo se la persona è cosciente, vigile e non vomita**.
 6. **Non mettere ghiaccio direttamente sulla pelle** e non forzare la persona a bere.
 

@@ -237,7 +237,7 @@ corsi:
           - "Abiti leggeri e chiari, tapparelle abbassate nelle ore di sole, pasti leggeri. Mai persone o animali in un'auto parcheggiata al sole."
           - "Bevi acqua fresca, non ghiacciata, a piccoli sorsi e spesso."
           - "Sono più a rischio anziani oltre i 75 anni, bambini sotto i 4, persone con malattie croniche, chi lavora all'aperto e chi vive in strada: chiama o vai a trovare chi è solo."
-          - "Colpo di calore: chiama subito il 112; intanto porta la persona al fresco, falla sdraiare con le gambe sollevate e metti panni umidi su fronte e collo."
+          - "Colpo di calore: chiama subito il 112 e segui l'operatore; intanto porta la persona al fresco, togli i vestiti in eccesso e raffreddala in fretta con acqua fresca su tutto il corpo e aria."
         fonte: { pagina: "/rischi-prevenzione/ondate-di-calore/", ancora: "cosa-fare-durante", etichetta: "Ondate di calore" }
     domande:
       - testo: "Si può sapere in anticipo quando arriverà un terremoto?"
@@ -340,7 +340,7 @@ corsi:
         opzioni:
           - "Le dai da bere un bicchiere di acqua ghiacciata e aspetti."
           - "La fai camminare al sole per riprendersi."
-          - "Chiami il 112 e intanto la porti al fresco, sdraiata con le gambe sollevate e panni umidi su fronte e collo."
+          - "Chiami il 112 e intanto la porti al fresco e la raffreddi in fretta, con acqua fresca su tutto il corpo e aria."
         giusta: 2
         spiegazione: "Il colpo di calore è un'emergenza: si chiama subito il 112 e nell'attesa si aiuta la persona a raffreddarsi."
         fonte: { pagina: "/rischi-prevenzione/ondate-di-calore/", ancora: "cosa-fare-dopo", etichetta: "Cosa fare dopo" }

@@ -47,7 +47,7 @@ Cosa fare:
 1. Chiama il 112 subito.
 2. Porta la persona all'ombra o in un posto fresco.
 3. Togli i vestiti stretti.
-4. Metti panni bagnati di acqua fresca su collo, ascelle e inguine.
+4. Bagna tutto il corpo con acqua fresca. Puoi usare una doccia o panni bagnati. Cambia i panni spesso. Fai aria.
 5. Falla bere lentamente se è sveglia.
 6. Se non è sveglia, fai quello che ti dice l'operatore del 112. Se respira bene e non è caduta, girala su un fianco. Se non respira, o fa respiri strani e rumorosi, l'operatore ti spiega come fare il massaggio cardiaco.
 

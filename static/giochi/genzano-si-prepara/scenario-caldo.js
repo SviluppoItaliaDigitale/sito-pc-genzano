@@ -163,7 +163,7 @@
         },
         scelte: function (p) {
           return [
-            { testo: 'Chiamo subito il 112. Intanto lo porto in un posto fresco, lo faccio sdraiare con le gambe sollevate e gli metto panni umidi su fronte e collo.', punti: p.vicino ? 3 : 2,
+            { testo: 'Chiamo subito il 112 e seguo l\'operatore. Intanto lo porto in un posto fresco e lo rinfresco in fretta, con acqua fresca su tutto il corpo e aria.', punti: p.vicino ? 3 : 2,
               perche: p.vicino
                 ? 'Giusto. Sono segnali di un colpo di calore: si chiama subito il 112 e, in attesa dei soccorsi, si fa quello che dice la pagina sulle ondate di calore.'
                 : 'Giusto: con i segnali del colpo di calore si chiama subito il 112. Sentendolo ogni giorno, te ne saresti accorto prima.' },

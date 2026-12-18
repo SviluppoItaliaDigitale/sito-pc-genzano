@@ -57,10 +57,10 @@ Se osservi questi segnali, agisci subito.
 
 ## Cosa fare se sospetti un colpo di calore
 
-1. **Chiama il 112** subito.
+1. **Chiama il 112** subito e segui le istruzioni dell'operatore.
 2. **Sposta la persona** in un luogo fresco, all'ombra o con aria condizionata.
 3. **Spoglia** la persona dai vestiti in eccesso.
-4. **Bagna con acqua tiepida** (non fredda ghiacciata) corpo, polsi, collo, fronte, inguine.
+4. **Raffreddala subito e in fretta.** Bagnala con acqua fresca su tutto il corpo, con una doccia o con panni bagnati da cambiare spesso, e falle aria.
 5. **Fai bere acqua a piccoli sorsi** se è cosciente e lucida.
 6. **Non lasciare la persona da sola** fino all'arrivo dei soccorsi.
 7. **Raccogli farmaci** che prende regolarmente, per consegnarli al personale sanitario.

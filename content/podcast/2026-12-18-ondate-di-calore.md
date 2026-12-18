@@ -9,7 +9,7 @@ tts: false
 draft: false
 ---
 
-> **Aggiornamento del 18 dicembre 2026.** Abbiamo tolto dalla puntata un passaggio che consigliava di bagnare con acqua tiepida solo polsi, collo, fronte e inguine: non segue le linee guida. Con un sospetto colpo di calore **chiama subito il 112 e segui le istruzioni dell'operatore**. Intanto porta la persona all'ombra o in un luogo fresco, togli i vestiti in eccesso e **raffreddala subito e in fretta**: bagnala con acqua fresca su tutto il corpo, con una doccia o con panni bagnati da cambiare spesso, e falle aria. Continua fino all'arrivo dei soccorsi, seguendo le istruzioni dell'operatore. Fonte: [linee guida IRC 2025, capitolo 12 «Primo soccorso», p. 20](https://www.ircouncil.it/wp-content/uploads/2026/04/CAPITOLO_12-PRIMO-SOCCORSO_15.04.2026.pdf#page=20).
+> **Aggiornamento del 18 dicembre 2026.** Abbiamo tolto dalla puntata un passaggio sul raffreddamento che non seguiva le linee guida. Con un sospetto colpo di calore **chiama subito il 112 e segui le istruzioni dell'operatore**. Intanto porta la persona all'ombra o in un luogo fresco, togli i vestiti in eccesso e **raffreddala subito e in fretta**: bagnala con acqua fresca su tutto il corpo, con una doccia o con panni bagnati da cambiare spesso, e falle aria. Continua per circa 15 minuti, o finché torna lucida, se prima non arrivano i soccorsi. Fonte: [linee guida IRC 2025, capitolo 12 «Primo soccorso», p. 20](https://www.ircouncil.it/wp-content/uploads/2026/04/CAPITOLO_12-PRIMO-SOCCORSO_15.04.2026.pdf#page=20).
 
 ## Trascrizione della puntata
 
