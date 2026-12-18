@@ -15,15 +15,14 @@ versione_facile: "2026-12-18-influenza-picco-stagionale-facile"
 draft: false
 ---
 
-Tra **dicembre e gennaio** si registra in Italia il **picco** dell'**influenza stagionale**. Ogni anno interessa **5-10 milioni** di italiani, con **picchi** fino al 15% della popolazione in alcune stagioni. Prevenzione e gestione corretta.
+Tra **dicembre e gennaio** si registra in Italia il **picco** dell'**influenza stagionale**. Secondo l'Istituto Superiore di Sanità colpisce ogni anno in media **circa il 9%** della popolazione, con stagioni dal 4 al 15%. Fra i bambini fino a 14 anni la media sale a **circa il 26%**. Ecco come prevenirla e gestirla.
 
 ## Il contesto
 
-### I numeri attesi 2026-2027
-- **influenza**: tra 5 e 10 milioni di casi stimati in stagione;
-- **altre** infezioni respiratorie (da SARS-CoV-2, virus respiratorio sinciziale, metapneumovirus, virus parainfluenzali, rhinovirus): milioni ulteriori;
-- **ospedalizzazioni**: decine di migliaia;
-- **decessi**: migliaia (soprattutto anziani e fragili);
+### Quante persone colpisce
+- **influenza**: in media circa il 9% della popolazione ogni anno, dal 4 al 15% a seconda della stagione (Istituto Superiore di Sanità);
+- **bambini fino a 14 anni**: la fascia più colpita, in media circa il 26%;
+- **altre** infezioni respiratorie (da SARS-CoV-2, virus respiratorio sinciziale, metapneumovirus, virus parainfluenzali, rhinovirus) circolano nello stesso periodo: il rapporto settimanale RespiVirNet dice quanto pesa ciascun virus;
 - **impatto**: lavorativo, scolastico, sanitario.
 
 ### I virus in circolazione
@@ -130,9 +129,7 @@ Tra **dicembre e gennaio** si registra in Italia il **picco** dell'**influenza s
 - **riprendere** alimentazione normale in fase di recupero.
 
 ### Farmaci
-- **paracetamolo** per febbre/dolori (max 3 grammi/die adulti);
-- **ibuprofene** antinfiammatorio (con attenzione stomaco);
-- **sedativi tosse** solo se grave e non produttiva;
+- **per febbre e dolori** chiedi al medico o al farmacista quale farmaco prendere e in che dose, e leggi sempre il foglietto illustrativo;
 - **antibiotici**: **NO** per virus influenzali, solo se complicanza batterica;
 - **consultare** sempre il medico prima di farmaci ad anziani, bambini, gravide.
 
@@ -140,13 +137,12 @@ Tra **dicembre e gennaio** si registra in Italia il **picco** dell'**influenza s
 - **naso chiuso**: lavaggi con soluzione salina, vapore;
 - **gola**: bevande calde, miele (non sotto 1 anno), spray specifici;
 - **tosse**: in aria umida; in caso persistente: consulto medico;
-- **febbre**: paracetamolo, spugnature tiepide, idratazione.
+- **febbre**: riposo e molti liquidi; per i farmaci chiedi al medico o al farmacista.
 
 ## Quando chiamare il medico
 
 - **dubbi** su sintomi in bambini piccoli o anziani;
 - **gravi** difficoltà respiratorie;
-- **febbre** oltre 39 °C con rigidità nucale;
 - **dolore** intenso localizzato;
 - **disidratazione**;
 - **peggioramento** rapido;
@@ -158,6 +154,7 @@ Tra **dicembre e gennaio** si registra in Italia il **picco** dell'**influenza s
 - **confusione**;
 - **perdita** di coscienza;
 - **convulsioni**;
+- **febbre con collo rigido**, che non si piega in avanti;
 - **bambini**: letargia estrema, disidratazione grave.
 
 ## Niente "eroismi"
@@ -240,6 +237,7 @@ Sul nostro sito:
 Fonti istituzionali:
 
 - [Ministero della Salute — Influenza](https://www.salute.gov.it/new/it/tema/influenza).
+- [Istituto Superiore di Sanità — Influenza (EpiCentro)](https://www.epicentro.iss.it/influenza/influenza): quante persone colpisce ogni anno. Verificato il 18 dicembre 2026.
 - [Regione Lazio — Campagna di vaccinazione antinfluenzale 2026-2027](https://salutelazio.it/it/servizi/campagna-di-vaccinazione-antinfluenzale): chi ha diritto alla vaccinazione gratuita e dove farla. Verificato il 18 dicembre 2026.
 - [Istituto Superiore di Sanità — Rapporto RespiVirNet](https://www.epicentro.iss.it/sorveglianza-infezioni-respiratorie-acute/rapporto/rapporto.html): sorveglianza delle infezioni respiratorie acute e dei virus influenzali. Verificato il 18 dicembre 2026.
 - [WHO — Influenza](https://www.who.int/health-topics/influenza-seasonal).

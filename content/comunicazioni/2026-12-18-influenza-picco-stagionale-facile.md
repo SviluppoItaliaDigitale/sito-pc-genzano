@@ -19,7 +19,7 @@ build:
   publishResources: true
 ---
 
-A dicembre e gennaio arriva l'influenza. In Italia si ammalano 5-10 milioni di persone ogni anno. Puoi fare molto per proteggerti.
+A dicembre e gennaio arriva l'influenza. Ogni anno in Italia si ammalano circa 9 persone su 100. I bambini si ammalano di più. Puoi fare molto per proteggerti.
 
 ## Come evitare l'influenza
 
@@ -71,7 +71,7 @@ Questi sintomi durano di solito 5-7 giorni.
 
 **Mangia leggero.** Va bene pasta al brodo, riso, frutta.
 
-**Puoi prendere il paracetamolo** per la febbre e i dolori. Leggi sempre le istruzioni.
+**Per la febbre e i dolori chiedi al medico o al farmacista** quale medicina prendere. Leggi sempre il foglietto della medicina.
 
 **Non prendere antibiotici.** L'influenza è causata da un virus. Gli antibiotici non aiutano contro i virus.
 
@@ -94,6 +94,7 @@ Il 112 è il numero unico europeo di emergenza. Chiamalo subito se:
 - sei molto confuso
 - perdi conoscenza
 - hai convulsioni
+- hai la febbre e il collo rigido, che non si piega in avanti
 - un bambino è molto debole o ha difficoltà a respirare
 
 ## Persone più a rischio
