@@ -45,13 +45,17 @@ def _get(url, expect_json=False, expect_image=False, accept=(200,), timeout=None
     distanza prima di dichiarare la fonte guasta: il 17/10/2026 due server
     EUMETSAT, raggiungibili da qui, sono andati in timeout dal runner di
     GitHub e al giro successivo rispondevano. Una risposta HTTP (404, 500…)
-    invece è definitiva e non si ritenta."""
+    invece è definitiva e non si ritenta, salvo il 429 (troppe richieste):
+    dal 18/12/2026 si ritenta con 30 secondi di attesa, perché Open-Meteo lo
+    dà ai runner di GitHub, che condividono l'indirizzo, e al giro dopo
+    risponde (guasti del 15, 16 e 17/12/2026, issue 2306)."""
     for tentativo in range(3):
         esito = _get_una_volta(url, expect_json, expect_image, accept, timeout, ua)
-        if esito[0] or not esito[1].startswith(("TimeoutError", "URLError", "ConnectionResetError", "RemoteDisconnected", "timeout")):
+        limite = esito[1].startswith("HTTP 429")
+        if esito[0] or not (limite or esito[1].startswith(("TimeoutError", "URLError", "ConnectionResetError", "RemoteDisconnected", "timeout"))):
             return esito
         if tentativo < 2:
-            time.sleep(10)
+            time.sleep(30 if limite else 10)
     return esito[0], f"{esito[1]} (3 tentativi)", esito[2], esito[3]
 
 
@@ -365,14 +369,16 @@ def chk_gibs_tematici():
     controlla che l'ultimo giorno del dominio non sia piu' vecchio di 7 giorni:
     un livello che risponde ma non si aggiorna e' una scheda ferma, non una scheda sana."""
     # (layer, tile matrix set, eta' massima in giorni): il composito NDVI a 8 giorni e'
-    # datato all'inizio del periodo, quindi «fresco» vuol dire fino a 16 giorni
-    # (8 giorni di periodo + circa 7 di latenza NASA; il 14/12/2026 l'ultimo era
-    # del 01/12, normale: il composito del 09/12 esce fra il 15 e il 17)
+    # datato all'inizio del periodo, quindi «fresco» vuol dire fino a 24 giorni
+    # (8 giorni di periodo + fino a 16 di latenza NASA). Il limite era 16, ma il
+    # 18/12/2026 il dominio di DescribeDomains finiva ancora al 01/12 (17 giorni:
+    # il composito del 09/12 non era uscito) con la fonte regolare e leggibile:
+    # falso guasto, limite portato a 24)
     livelli = (("VIIRS_Combined_Flood_3-Day", "GoogleMapsCompatible_Level9", 7),
                ("VIIRS_NOAA20_NDSI_Snow_Cover", "GoogleMapsCompatible_Level8", 7),
                ("SMAP_L4_Analyzed_Surface_Soil_Moisture", "GoogleMapsCompatible_Level6", 7),
                ("VIIRS_NOAA21_Land_Surface_Temp_Day", "GoogleMapsCompatible_Level7", 7),
-               ("MODIS_Terra_NDVI_8Day", "GoogleMapsCompatible_Level9", 16),
+               ("MODIS_Terra_NDVI_8Day", "GoogleMapsCompatible_Level9", 24),
                ("MODIS_Combined_Value_Added_AOD", "GoogleMapsCompatible_Level6", 7))
     guasti = []
     for layer, tms, max_giorni in livelli:
