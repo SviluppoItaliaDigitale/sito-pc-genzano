@@ -1,17 +1,17 @@
 {
-  "aggiornato": "2026-12-18T18:04",
+  "aggiornato": "2026-12-18T19:05",
   "data_lunga": "venerdì 18 dicembre 2026",
-  "aggiornato_label": "venerdì 18 dicembre 2026, ore 18:04",
+  "aggiornato_label": "venerdì 18 dicembre 2026, ore 19:05",
   "alba": "07:30",
   "tramonto": "16:40",
   "corrente": {
-    "temp": 10.6,
-    "percepita": 8.9,
+    "temp": 10.8,
+    "percepita": 9.0,
     "cielo": "Coperto",
     "icona": "<g><g><ellipse cx=\"28.0\" cy=\"33.6\" rx=\"25.8\" ry=\"12.5\" fill=\"#cfd8e0\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><circle cx=\"16.8\" cy=\"28.0\" r=\"11.5\" fill=\"#cfd8e0\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><circle cx=\"36.8\" cy=\"25.6\" r=\"9.9\" fill=\"#cfd8e0\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><circle cx=\"28.0\" cy=\"20.8\" r=\"11.5\" fill=\"#cfd8e0\" stroke=\"#9aa7b4\" stroke-width=\"1\"/></g></g>",
     "umidita": 95,
-    "vento": 12,
-    "raffiche": 53
+    "vento": 13,
+    "raffiche": 59
   },
   "giorni": [
     {
@@ -21,8 +21,8 @@
       "tmax": 12,
       "tmin": 10,
       "pioggia": 100,
-      "pioggia_mm": 16.2,
-      "raffiche": 83,
+      "pioggia_mm": 16.9,
+      "raffiche": 86,
       "uv": 2,
       "uv_label": "basso"
     },
@@ -33,9 +33,9 @@
       "tmax": 13,
       "tmin": 11,
       "pioggia": 100,
-      "pioggia_mm": 51.4,
-      "raffiche": 100,
-      "uv": 1,
+      "pioggia_mm": 52.2,
+      "raffiche": 102,
+      "uv": 2,
       "uv_label": "basso"
     },
     {
@@ -87,7 +87,7 @@
       "nome": "Latina",
       "tmax": 16,
       "tmin": 12,
-      "cielo": "Rovesci"
+      "cielo": "Temporale"
     },
     {
       "nome": "Frosinone",
