@@ -45,7 +45,7 @@ Cosa fare:
 1. **Chiama il 112**.
 2. **Sposta** la persona all'ombra o in luogo fresco.
 3. **Togli** abiti stretti.
-4. **Raffredda**: impacchi freddi su collo, ascelle, inguine. Acqua fresca (non ghiacciata) sul corpo.
+4. **Raffredda subito e in fretta**: acqua fresca su tutto il corpo, con una doccia o con panni bagnati da cambiare spesso, fino all'arrivo dei soccorsi.
 5. **Ventila** con un ventaglio o indumento.
 6. **Se cosciente**: dissetala lentamente con acqua.
 7. **Se incosciente**: segui le istruzioni dell'operatore del 112. Se respira normalmente e non ha subito un trauma, posizione laterale di sicurezza; se non respira o respira in modo anomalo, rianimazione cardiopolmonare.
