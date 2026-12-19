@@ -31,6 +31,10 @@ L'Organizzazione Mondiale della Sanità, nel suo Manuale di biosicurezza, non si
 
 Il nuovo laboratorio è di tipo **«suit lab»**, cioè «laboratorio con tuta». Chi ci lavora indossa una **tuta integrale a pressione positiva**, a tenuta di gas e alimentata con aria respirabile. La pressione all'interno della tuta tiene lontani i contaminanti. Secondo l'Istituto è il **primo laboratorio di questo tipo in Italia**.
 
+{{< foto src="/images/2026-12-19-cdc-laboratorio-bsl4-tuta-pressione-positiva.webp"
+         alt="Un microbiologo con una tuta arancione a pressione positiva e un cappuccio trasparente segna con un pennarello rosso delle piastre con colture di cellule appoggiate su un pannello luminoso"
+         caption="Un laboratorio di livello 4 «con tuta» negli Stati Uniti, non quello dello Spallanzani: un microbiologo dei Centers for Disease Control and Prevention (CDC) conta le placche lasciate dai virus su colture di cellule (2007). Foto: CDC, Public Health Image Library, n. 10728, pubblico dominio." >}}
+
 La struttura occupa circa **200 metri quadrati**. Sistemi di controllo continuo verificano che le condizioni di sicurezza siano sempre rispettate, per proteggere chi lavora e l'ambiente esterno.
 
 ## A che cosa servirà
@@ -78,6 +82,7 @@ In questi giorni circola l'influenza stagionale: le indicazioni sono nella nostr
 **Fonti istituzionali**
 
 - [INMI Lazzaro Spallanzani — sito ufficiale](https://www.inmi.it/).
+- [CDC, Public Health Image Library — foto n. 10728, laboratorio di livello 4](https://phil.cdc.gov/Details.aspx?pid=10728) (in inglese, pubblico dominio).
 - [Organizzazione Mondiale della Sanità — Manuale di biosicurezza nei laboratori, quarta edizione](https://www.who.int/publications/i/item/9789240011311) (in inglese).
 
 **Le cronache**
