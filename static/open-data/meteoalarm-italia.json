@@ -1,11 +1,11 @@
 {
  "_snapshot": {
-  "generato": "2026-12-19T01:34:22+00:00",
+  "generato": "2026-12-19T06:54:17+00:00",
   "fonte": "MeteoAlarm — EUMETNET, feed ufficiale per l'Italia",
   "fonte_url": "https://meteoalarm.org/",
-  "avvisi": 59,
-  "scaduti_scartati": 13,
-  "in_corso": 28,
+  "avvisi": 56,
+  "scaduti_scartati": 16,
+  "in_corso": 26,
   "avvertenza": "Quadro nazionale, non sostituisce il bollettino di criticità del Dipartimento della Protezione Civile: per Genzano di Roma fa fede la Zona F del bollettino DPC."
  },
  "avvisi": [
@@ -517,7 +517,7 @@
    "identificativo": "2.49.0.0.380.3.IT.261218115920.071"
   },
   {
-   "in_corso": false,
+   "in_corso": true,
    "regione": "Puglia",
    "fenomeno": "Vento",
    "livello": "gialla",
@@ -580,45 +580,6 @@
    "fine": "2026-12-19T23:59:00+00:00",
    "emesso": "2026-12-18T10:59:21+00:00",
    "identificativo": "2.49.0.0.380.3.IT.261218115920.133"
-  },
-  {
-   "in_corso": true,
-   "regione": "Toscana",
-   "fenomeno": "Temporali",
-   "livello": "gialla",
-   "evento_originale": "Yellow Thunderstorm Warning",
-   "severita": "Moderate",
-   "certezza": "Likely",
-   "inizio": "2026-12-19T00:00:00+00:00",
-   "fine": "2026-12-19T05:59:00+00:00",
-   "emesso": "2026-12-18T10:59:20+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.261218115920.102"
-  },
-  {
-   "in_corso": true,
-   "regione": "Toscana",
-   "fenomeno": "Vento",
-   "livello": "gialla",
-   "evento_originale": "Yellow Wind Warning",
-   "severita": "Moderate",
-   "certezza": "Likely",
-   "inizio": "2026-12-19T00:00:00+00:00",
-   "fine": "2026-12-19T05:59:00+00:00",
-   "emesso": "2026-12-18T10:59:20+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.261218115920.103"
-  },
-  {
-   "in_corso": true,
-   "regione": "Toscana",
-   "fenomeno": "Vento",
-   "livello": "gialla",
-   "evento_originale": "Yellow Wind Warning",
-   "severita": "Moderate",
-   "certezza": "Likely",
-   "inizio": "2026-12-18T10:00:00+00:00",
-   "fine": "2026-12-19T05:59:00+00:00",
-   "emesso": "2026-12-18T10:59:20+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.261218115920.100"
   },
   {
    "in_corso": true,

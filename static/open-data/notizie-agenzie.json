@@ -5,16 +5,64 @@
    "https://www.ansa.it/sito/notizie/cronaca/cronaca_rss.xml",
    "https://www.adnkronos.com/RSS_PrimaPagina.xml"
   ],
-  "generato": "2026-12-19T01:33:19+00:00",
+  "generato": "2026-12-19T06:54:07+00:00",
   "nota": "Titoli e link dai feed RSS pubblici delle agenzie, con attribuzione. Copia locale per lettura same-origin dalla Sala situazioni."
  },
  "count": 30,
  "notizie": [
   {
-   "data": "2026-12-19T00:54:22+00:00",
+   "data": "2026-12-19T06:48:56+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "Oltre 25 tonnellate di fuochi d'artificio illegali sequestrate a Gioia Tauro",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/oltre-25-tonnellate-di-fuochi-dartificio-illegali-sequestrate-a-gioia-tauro_7f70c6fe-f0a0-4513-b5ab-e7c7f0cd7fc5.html"
+  },
+  {
+   "data": "2026-12-19T06:27:35+00:00",
    "fonte": "ANSA",
-   "titolo": "Manovra: via libera al silenzio-assenso, ma fallisce l'ultimo blitz sul condono",
-   "url": "https://www.ansa.it/sito/notizie/politica/2026/12/18/manovra-ok-della-commissione-allemendamento-sul-condono-ce-il-silenzio-assenso_0dd98c5d-e9e9-4b8c-ba69-a8831ec6bb98.html"
+   "titolo": "Ok della commissione Bilancio alla manovra, domani in Aula. Sì a Quota 64 e al silenzio-assenso sul condono",
+   "url": "https://www.ansa.it/sito/notizie/politica/2026/12/19/ok-della-commissione-bilancio-alla-manovra-domani-in-aula.-si-a-quota-64-e-al-silenzio-assenso_0dd98c5d-e9e9-4b8c-ba69-a8831ec6bb98.html"
+  },
+  {
+   "data": "2026-12-19T06:22:37+00:00",
+   "fonte": "ANSA",
+   "titolo": "Piergiorgio Welby, storia di una battaglia vinta a metà",
+   "url": "https://www.ansa.it/sito/notizie/magazine/numeri/2026/12/18/piergiorgio-welby-storia-di-una-battaglia-vinta-a-meta_4bbaf4e8-b95d-48b7-8fa6-08bcc1d93832.html"
+  },
+  {
+   "data": "2026-12-19T06:21:35+00:00",
+   "fonte": "ANSA",
+   "titolo": "++ Ok della commissione Bilancio alla manovra, domani in Aula ++",
+   "url": "https://www.ansa.it/sito/notizie/flash/2026/12/19/-ok-della-commissione-bilancio-alla-manovra-domani-in-aula-_32c52376-24a7-4d5f-b692-2bc6eb76ab64.html"
+  },
+  {
+   "data": "2026-12-19T06:13:43+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "'Storie al bivio weekend', sabato 19 dicembre: gli ospiti di oggi di Monica Setta",
+   "url": "https://www.adnkronos.com/spettacoli/storie-al-bivio-monica-setta-rai1-ospiti-oggi-ballando-con-le-stelle_72OX6pI3qzHje5LJrr6dAX"
+  },
+  {
+   "data": "2026-12-19T06:05:01+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Giappone, tra droni e sottomarini nucleari si prepara a possibile guerra: la nuova strategia della premier Takaichi",
+   "url": "https://www.adnkronos.com/internazionale/esteri/giappone-difesa-strategia-premier-takaichi_1M7wuq8nLjux3Jn12Ni97N"
+  },
+  {
+   "data": "2026-12-19T05:57:51+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Ballando con le stelle, stasera la finalissima: coppie in gara, ospiti speciale e tutte le anticipazioni",
+   "url": "https://www.adnkronos.com/spettacoli/ballando-con-le-stelle-finale-stasera-anticipazioni_5ykaWVs1AfwfxPgZgPhdVt"
+  },
+  {
+   "data": "2026-12-19T05:41:00+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Manovra, seduta notturna alla Camera: via libera a Quota 64 da maggio e condono con silenzio-assenso",
+   "url": "https://www.adnkronos.com/economia/manovra-camera-quota-64-misure-oggi_iN3LZZtMxtp1w0U0Xi25m"
+  },
+  {
+   "data": "2026-12-19T05:31:05+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Influenza, Pregliasco: \"Virus accelerano, arriveremo al milione di casi settimanali. Il picco dopo Natale\"",
+   "url": "https://www.adnkronos.com/cronaca/influenza-picco-pregliasco-casi-natale-capodanno_75YeDvXEFoJ10Qryqwxngj"
   },
   {
    "data": "2026-12-18T23:49:00+00:00",
@@ -113,18 +161,6 @@
    "url": "https://www.adnkronos.com/internazionale/esteri/vaiolo-scimmie-oms-focolaio-eterosessuale-germania_3bHk5rhlj1S4LQEb74sFU0"
   },
   {
-   "data": "2026-12-18T19:20:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "SuperEnalotto estrazione 18 dicembre 2026: numeri, combinazione vincente e quote",
-   "url": "https://www.adnkronos.com/cronaca/superenalotto-estrazione-18-dicembre-numeri-combinazioni-quote_2stKzuKobV8uhOydPT10bl"
-  },
-  {
-   "data": "2026-12-18T19:16:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Aliscafo affondato a Ponza, indagato un membro dell'equipaggio",
-   "url": "https://www.adnkronos.com/cronaca/aliscafo-affondato-ponza-indagato-membro-equipaggio_6CDKhuyPajtVvKyEudQ3ZO"
-  },
-  {
    "data": "2026-12-18T19:10:14+00:00",
    "fonte": "ANSA",
    "titolo": "Germania, il Senato tedesco vara la commissione per la messa al bando di Afd",
@@ -143,12 +179,6 @@
    "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/18/zuppi-a-lampedusa-una-strage-che-si-ripete-non-possiamo-abituarci_be78576a-5993-4a00-b5b7-c6d6860e33fe.html"
   },
   {
-   "data": "2026-12-18T18:48:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Serie A, Lecce-Inter 1-5: Barella show e Chivu torna a vincere",
-   "url": "https://www.adnkronos.com/sport/diretta-lecce-inter-oggi-serie-a-risultato-live_4MVF6ShrIRZYrdm8NlTQft"
-  },
-  {
    "data": "2026-12-18T18:47:15+00:00",
    "fonte": "ANSA CRONACA",
    "titolo": "Quei corpicini sulla spiaggia nel giorno dedicato ai migranti",
@@ -159,36 +189,6 @@
    "fonte": "ANSA",
    "titolo": "Ragazza aggredita in università a Milano, 'volevo ucciderla'",
    "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/18/ragazza-aggredita-in-universita-a-milano-volevo-ucciderla_7560a28f-9fd5-456c-8814-5f4842e1550c.html"
-  },
-  {
-   "data": "2026-12-18T18:34:59+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Mostre, Leonardo, Arcimboldo e Caravaggio conquistano pubblico di Palazzo Te a Mantova",
-   "url": "https://www.adnkronos.com/spettacoli/mostre-leonardo-arcimboldo-e-caravaggio-conquistano-pubblico-di-palazzo-te-a-mantova_2XhraYAUQU6PyYJQnAaXv9"
-  },
-  {
-   "data": "2026-12-18T18:33:11+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Askatasuna, partito il corteo a un anno dallo sgombero",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/18/askatasuna-partito-il-corteo-a-un-anno-dallo-sgombero_ddb8239d-1a3e-4d60-8c7d-061ab0beba4e.html"
-  },
-  {
-   "data": "2026-12-18T18:31:50+00:00",
-   "fonte": "ANSA",
-   "titolo": "Arresti illegali, 20 vigili urbani di Milano rischiano il processo",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/18/arresti-illegali-20-vigili-urbani-di-milano-rischiano-il-processo_af549e6c-c43a-4c70-bf75-abb8637651b1.html"
-  },
-  {
-   "data": "2026-12-18T18:29:48+00:00",
-   "fonte": "ANSA",
-   "titolo": "Kiev torna a colpire il ponte di Crimea, Mosca martella il Dnipro",
-   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/18/il-ponte-di-crimea-nuovamente-attaccato-bloccato-il-traffico_3735fd68-487e-46b5-be80-1263e8b8b695.html"
-  },
-  {
-   "data": "2026-12-18T18:27:59+00:00",
-   "fonte": "ANSA",
-   "titolo": "Gli assistenti sociali: 'I bimbi della famiglia nel bosco regrediscono dopo le visite ai genitori'",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/18/gli-assistenti-sociali-i-bimbi-della-famiglia-nel-bosco-regrediscono-dopo_dffa2c28-7a66-4532-9b6b-4d0e16d477fb.html"
   }
  ]
 }

@@ -1,12 +1,76 @@
 {
  "_snapshot": {
   "fonte": "https://www.gdacs.org/gdacsapi/api/events/geteventlist/EVENTS4APP",
-  "generato": "2026-12-19T01:34:13+00:00",
+  "generato": "2026-12-19T06:54:09+00:00",
   "licenza": "GDACS — Global Disaster Alert and Coordination System (dati pubblici UE/ONU)",
   "nota": "Copia locale per lettura same-origin dalla Sala situazioni."
  },
  "count": 100,
  "events": [
+  {
+   "alertlevel": "Green",
+   "country": "Indonesia",
+   "datemodified": "2026-12-19T06:24:42",
+   "description": "Earthquake in Indonesia",
+   "episodeid": 1753309,
+   "eventid": 1583318,
+   "eventtype": "EQ",
+   "fromdate": "2026-12-19T06:03:01",
+   "iso3": "IDN",
+   "lat": -5.059,
+   "lon": 130.4188,
+   "name": "Earthquake in Indonesia",
+   "severitytext": "Magnitude 5.7M, Depth:10km",
+   "todate": "2026-12-19T06:03:01"
+  },
+  {
+   "alertlevel": "Green",
+   "country": "Guatemala",
+   "datemodified": "2026-12-19T05:20:28",
+   "description": "Earthquake in Guatemala",
+   "episodeid": 1753303,
+   "eventid": 1583313,
+   "eventtype": "EQ",
+   "fromdate": "2026-12-19T04:56:46",
+   "iso3": "GTM",
+   "lat": 13.7809,
+   "lon": -91.9133,
+   "name": "Earthquake in Guatemala",
+   "severitytext": "Magnitude 5.5M, Depth:35km",
+   "todate": "2026-12-19T04:56:46"
+  },
+  {
+   "alertlevel": "Green",
+   "country": "Guatemala",
+   "datemodified": "2026-12-19T04:52:42",
+   "description": "Earthquake in Guatemala",
+   "episodeid": 1753299,
+   "eventid": 1583310,
+   "eventtype": "EQ",
+   "fromdate": "2026-12-19T04:12:31",
+   "iso3": "GTM",
+   "lat": 13.8943,
+   "lon": -91.8242,
+   "name": "Earthquake in Guatemala",
+   "severitytext": "Magnitude 5.3M, Depth:35km",
+   "todate": "2026-12-19T04:12:31"
+  },
+  {
+   "alertlevel": "Green",
+   "country": "Myanmar",
+   "datemodified": "2026-12-19T04:40:44",
+   "description": "Earthquake in Myanmar",
+   "episodeid": 1753296,
+   "eventid": 1583309,
+   "eventtype": "EQ",
+   "fromdate": "2026-12-19T04:00:35",
+   "iso3": "MMR",
+   "lat": 16.9002,
+   "lon": 95.6609,
+   "name": "Earthquake in Myanmar",
+   "severitytext": "Magnitude 4.6M, Depth:10km",
+   "todate": "2026-12-19T04:00:35"
+  },
   {
    "alertlevel": "Green",
    "country": "Indonesia",
@@ -549,7 +613,7 @@
   {
    "alertlevel": "Green",
    "country": "Australia",
-   "datemodified": "2026-12-18T21:59:24",
+   "datemodified": "2026-12-19T05:07:48",
    "description": "Forest fires in Australia",
    "episodeid": 34,
    "eventid": 1034261,
@@ -565,7 +629,7 @@
   {
    "alertlevel": "Green",
    "country": "South Sudan",
-   "datemodified": "2026-12-18T21:54:45",
+   "datemodified": "2026-12-19T05:08:19",
    "description": "Forest fires in South Sudan",
    "episodeid": 19,
    "eventid": 1034318,
@@ -581,7 +645,7 @@
   {
    "alertlevel": "Green",
    "country": "South Sudan",
-   "datemodified": "2026-12-18T21:55:11",
+   "datemodified": "2026-12-19T05:12:41",
    "description": "Forest fires in South Sudan",
    "episodeid": 14,
    "eventid": 1034378,
@@ -597,7 +661,7 @@
   {
    "alertlevel": "Green",
    "country": "Australia",
-   "datemodified": "2026-12-18T21:58:28",
+   "datemodified": "2026-12-19T05:08:27",
    "description": "Forest fires in Australia",
    "episodeid": 15,
    "eventid": 1034380,
@@ -613,7 +677,7 @@
   {
    "alertlevel": "Green",
    "country": "Central African Republic",
-   "datemodified": "2026-12-18T21:54:35",
+   "datemodified": "2026-12-19T05:08:14",
    "description": "Forest fires in Central African Republic",
    "episodeid": 11,
    "eventid": 1034426,
@@ -629,7 +693,7 @@
   {
    "alertlevel": "Green",
    "country": "Central African Republic",
-   "datemodified": "2026-12-18T22:00:18",
+   "datemodified": "2026-12-19T05:08:03",
    "description": "Forest fires in Central African Republic",
    "episodeid": 7,
    "eventid": 1034465,
@@ -645,7 +709,7 @@
   {
    "alertlevel": "Green",
    "country": "India",
-   "datemodified": "2026-12-18T21:56:55",
+   "datemodified": "2026-12-19T05:12:55",
    "description": "Forest fires in India",
    "episodeid": 7,
    "eventid": 1034486,
@@ -661,7 +725,7 @@
   {
    "alertlevel": "Green",
    "country": "South Sudan",
-   "datemodified": "2026-12-18T21:55:38",
+   "datemodified": "2026-12-19T05:12:49",
    "description": "Forest fires in South Sudan",
    "episodeid": 7,
    "eventid": 1034519,
@@ -677,7 +741,7 @@
   {
    "alertlevel": "Green",
    "country": "Nigeria",
-   "datemodified": "2026-12-18T21:54:15",
+   "datemodified": "2026-12-19T05:13:00",
    "description": "Forest fires in Nigeria",
    "episodeid": 4,
    "eventid": 1034520,
@@ -693,7 +757,7 @@
   {
    "alertlevel": "Green",
    "country": "Nigeria",
-   "datemodified": "2026-12-18T21:54:25",
+   "datemodified": "2026-12-19T05:12:25",
    "description": "Forest fires in Nigeria",
    "episodeid": 2,
    "eventid": 1034555,
@@ -709,7 +773,7 @@
   {
    "alertlevel": "Green",
    "country": "Benin, Burkina Faso",
-   "datemodified": "2026-12-18T21:45:40",
+   "datemodified": "2026-12-19T05:04:13",
    "description": "Forest fires in Benin, Burkina Faso",
    "episodeid": 20,
    "eventid": 1034324,
@@ -725,7 +789,7 @@
   {
    "alertlevel": "Green",
    "country": "South Sudan, Central African Republic",
-   "datemodified": "2026-12-18T21:40:27",
+   "datemodified": "2026-12-19T05:04:56",
    "description": "Forest fires in South Sudan, Central African Republic",
    "episodeid": 23,
    "eventid": 1034371,
@@ -741,7 +805,7 @@
   {
    "alertlevel": "Green",
    "country": "Ethiopia, South Sudan",
-   "datemodified": "2026-12-18T21:42:22",
+   "datemodified": "2026-12-19T05:07:39",
    "description": "Forest fires in Ethiopia, South Sudan",
    "episodeid": 14,
    "eventid": 1034398,
@@ -757,7 +821,7 @@
   {
    "alertlevel": "Green",
    "country": "South Sudan",
-   "datemodified": "2026-12-18T21:49:37",
+   "datemodified": "2026-12-19T05:07:33",
    "description": "Forest fires in South Sudan",
    "episodeid": 11,
    "eventid": 1034424,
@@ -773,23 +837,23 @@
   {
    "alertlevel": "Green",
    "country": "Australia",
-   "datemodified": "2026-12-18T21:51:31",
+   "datemodified": "2026-12-19T05:05:46",
    "description": "Forest fires in Australia",
-   "episodeid": 14,
+   "episodeid": 15,
    "eventid": 1034475,
    "eventtype": "WF",
    "fromdate": "2026-12-05T00:00:00",
    "iso3": "AUS",
-   "lat": -12.2873,
-   "lon": 142.8122,
+   "lat": -12.2874,
+   "lon": 142.8123,
    "name": "Forest fires in Australia",
-   "severitytext": "Green impact for forestfire in 9849 ha",
+   "severitytext": "Green impact for forestfire in 9879 ha",
    "todate": "2026-12-18T00:00:00"
   },
   {
    "alertlevel": "Green",
    "country": "Nigeria",
-   "datemodified": "2026-12-18T21:47:58",
+   "datemodified": "2026-12-19T05:04:45",
    "description": "Forest fires in Nigeria",
    "episodeid": 9,
    "eventid": 1034476,
@@ -805,7 +869,7 @@
   {
    "alertlevel": "Green",
    "country": "Central African Republic, South Sudan",
-   "datemodified": "2026-12-18T21:51:52",
+   "datemodified": "2026-12-19T05:06:25",
    "description": "Forest fires in Central African Republic, South Sudan",
    "episodeid": 5,
    "eventid": 1034518,
@@ -821,7 +885,7 @@
   {
    "alertlevel": "Green",
    "country": "Ghana",
-   "datemodified": "2026-12-18T21:37:59",
+   "datemodified": "2026-12-19T05:05:50",
    "description": "Forest fires in Ghana",
    "episodeid": 5,
    "eventid": 1034554,
@@ -837,7 +901,7 @@
   {
    "alertlevel": "Green",
    "country": "South Sudan",
-   "datemodified": "2026-12-18T21:38:30",
+   "datemodified": "2026-12-19T05:03:08",
    "description": "Forest fires in South Sudan",
    "episodeid": 3,
    "eventid": 1034584,
@@ -853,7 +917,7 @@
   {
    "alertlevel": "Green",
    "country": "Ethiopia, South Sudan",
-   "datemodified": "2026-12-18T21:50:13",
+   "datemodified": "2026-12-19T05:05:30",
    "description": "Forest fires in Ethiopia, South Sudan",
    "episodeid": 1,
    "eventid": 1034606,
@@ -869,7 +933,7 @@
   {
    "alertlevel": "Green",
    "country": "Australia",
-   "datemodified": "2026-12-18T21:34:31",
+   "datemodified": "2026-12-19T05:00:37",
    "description": "Forest fires in Australia",
    "episodeid": 9,
    "eventid": 1034339,
@@ -885,7 +949,7 @@
   {
    "alertlevel": "Green",
    "country": "South Sudan",
-   "datemodified": "2026-12-18T21:34:06",
+   "datemodified": "2026-12-19T04:58:36",
    "description": "Forest fires in South Sudan",
    "episodeid": 11,
    "eventid": 1034517,
@@ -901,7 +965,7 @@
   {
    "alertlevel": "Green",
    "country": "South Sudan",
-   "datemodified": "2026-12-18T21:10:35",
+   "datemodified": "2026-12-19T04:55:15",
    "description": "Forest fires in South Sudan",
    "episodeid": 18,
    "eventid": 1034309,
@@ -917,7 +981,7 @@
   {
    "alertlevel": "Green",
    "country": "South Sudan",
-   "datemodified": "2026-12-19T01:29:43",
+   "datemodified": "2026-12-19T04:50:33",
    "description": "Forest fires in South Sudan",
    "episodeid": 20,
    "eventid": 1034356,
@@ -933,7 +997,7 @@
   {
    "alertlevel": "Green",
    "country": "Ghana",
-   "datemodified": "2026-12-19T01:32:34",
+   "datemodified": "2026-12-19T04:51:54",
    "description": "Forest fires in Ghana",
    "episodeid": 9,
    "eventid": 1034363,
@@ -949,7 +1013,7 @@
   {
    "alertlevel": "Green",
    "country": "South Sudan",
-   "datemodified": "2026-12-18T21:29:56",
+   "datemodified": "2026-12-19T04:53:16",
    "description": "Forest fires in South Sudan",
    "episodeid": 14,
    "eventid": 1034366,
@@ -965,7 +1029,7 @@
   {
    "alertlevel": "Green",
    "country": "South Sudan",
-   "datemodified": "2026-12-19T01:30:16",
+   "datemodified": "2026-12-19T04:50:57",
    "description": "Forest fires in South Sudan",
    "episodeid": 9,
    "eventid": 1034421,
@@ -981,7 +1045,7 @@
   {
    "alertlevel": "Green",
    "country": "South Sudan",
-   "datemodified": "2026-12-19T01:31:06",
+   "datemodified": "2026-12-19T04:51:18",
    "description": "Forest fires in South Sudan",
    "episodeid": 7,
    "eventid": 1034445,
@@ -997,7 +1061,7 @@
   {
    "alertlevel": "Green",
    "country": "Central African Republic",
-   "datemodified": "2026-12-18T21:12:12",
+   "datemodified": "2026-12-19T04:54:53",
    "description": "Forest fires in Central African Republic",
    "episodeid": 12,
    "eventid": 1034451,
@@ -1013,7 +1077,7 @@
   {
    "alertlevel": "Green",
    "country": "Central African Republic, Sudan",
-   "datemodified": "2026-12-18T21:23:54",
+   "datemodified": "2026-12-19T04:56:05",
    "description": "Forest fires in Central African Republic, Sudan",
    "episodeid": 12,
    "eventid": 1034471,
@@ -1029,7 +1093,7 @@
   {
    "alertlevel": "Green",
    "country": "Nigeria",
-   "datemodified": "2026-12-18T21:18:14",
+   "datemodified": "2026-12-19T04:54:18",
    "description": "Forest fires in Nigeria",
    "episodeid": 5,
    "eventid": 1034514,
@@ -1045,7 +1109,7 @@
   {
    "alertlevel": "Green",
    "country": "Ghana, Togo",
-   "datemodified": "2026-12-19T01:32:04",
+   "datemodified": "2026-12-19T04:51:41",
    "description": "Forest fires in Ghana, Togo",
    "episodeid": 4,
    "eventid": 1034515,
@@ -1061,7 +1125,7 @@
   {
    "alertlevel": "Green",
    "country": "Nigeria",
-   "datemodified": "2026-12-19T01:33:02",
+   "datemodified": "2026-12-19T04:52:10",
    "description": "Forest fires in Nigeria",
    "episodeid": 3,
    "eventid": 1034596,
@@ -1077,7 +1141,7 @@
   {
    "alertlevel": "Green",
    "country": "Ghana",
-   "datemodified": "2026-12-18T21:21:24",
+   "datemodified": "2026-12-19T04:53:51",
    "description": "Forest fires in Ghana",
    "episodeid": 2,
    "eventid": 1034597,
@@ -1093,7 +1157,7 @@
   {
    "alertlevel": "Green",
    "country": "Nigeria",
-   "datemodified": "2026-12-19T01:24:22",
+   "datemodified": "2026-12-19T04:49:16",
    "description": "Forest fires in Nigeria",
    "episodeid": 14,
    "eventid": 1034348,
@@ -1109,7 +1173,7 @@
   {
    "alertlevel": "Green",
    "country": "Australia",
-   "datemodified": "2026-12-19T01:07:11",
+   "datemodified": "2026-12-19T04:44:22",
    "description": "Forest fires in Australia",
    "episodeid": 12,
    "eventid": 1034484,
@@ -1125,7 +1189,7 @@
   {
    "alertlevel": "Green",
    "country": "Ghana",
-   "datemodified": "2026-12-19T01:25:00",
+   "datemodified": "2026-12-19T04:49:20",
    "description": "Forest fires in Ghana",
    "episodeid": 5,
    "eventid": 1034513,
@@ -1141,7 +1205,7 @@
   {
    "alertlevel": "Green",
    "country": "Nigeria",
-   "datemodified": "2026-12-19T01:08:17",
+   "datemodified": "2026-12-19T04:45:09",
    "description": "Forest fires in Nigeria",
    "episodeid": 5,
    "eventid": 1034550,
@@ -1157,7 +1221,7 @@
   {
    "alertlevel": "Green",
    "country": "South Sudan",
-   "datemodified": "2026-12-19T01:08:58",
+   "datemodified": "2026-12-19T04:44:48",
    "description": "Forest fires in South Sudan",
    "episodeid": 6,
    "eventid": 1034551,
@@ -1173,7 +1237,7 @@
   {
    "alertlevel": "Green",
    "country": "Australia",
-   "datemodified": "2026-12-19T01:23:39",
+   "datemodified": "2026-12-19T04:49:11",
    "description": "Forest fires in Australia",
    "episodeid": 7,
    "eventid": 1034553,
@@ -1189,7 +1253,7 @@
   {
    "alertlevel": "Green",
    "country": "Australia",
-   "datemodified": "2026-12-19T01:04:46",
+   "datemodified": "2026-12-19T04:43:00",
    "description": "Forest fires in Australia",
    "episodeid": 5,
    "eventid": 1034572,
@@ -1205,7 +1269,7 @@
   {
    "alertlevel": "Green",
    "country": "Ghana",
-   "datemodified": "2026-12-19T01:05:37",
+   "datemodified": "2026-12-19T04:43:29",
    "description": "Forest fires in Ghana",
    "episodeid": 2,
    "eventid": 1034595,
@@ -1221,7 +1285,7 @@
   {
    "alertlevel": "Green",
    "country": "Ghana",
-   "datemodified": "2026-12-19T01:18:53",
+   "datemodified": "2026-12-19T04:48:05",
    "description": "Forest fires in Ghana",
    "episodeid": 1,
    "eventid": 1034634,
@@ -1237,7 +1301,7 @@
   {
    "alertlevel": "Green",
    "country": "South Sudan",
-   "datemodified": "2026-12-19T00:57:40",
+   "datemodified": "2026-12-19T04:31:04",
    "description": "Forest fires in South Sudan",
    "episodeid": 14,
    "eventid": 1034441,
@@ -1253,7 +1317,7 @@
   {
    "alertlevel": "Green",
    "country": "South Sudan",
-   "datemodified": "2026-12-19T00:58:45",
+   "datemodified": "2026-12-19T04:31:19",
    "description": "Forest fires in South Sudan",
    "episodeid": 14,
    "eventid": 1034442,
@@ -1269,7 +1333,7 @@
   {
    "alertlevel": "Green",
    "country": "South Sudan, Central African Republic",
-   "datemodified": "2026-12-19T00:59:40",
+   "datemodified": "2026-12-19T04:31:39",
    "description": "Forest fires in South Sudan, Central African Republic",
    "episodeid": 12,
    "eventid": 1034469,
@@ -1285,7 +1349,7 @@
   {
    "alertlevel": "Green",
    "country": "South Sudan",
-   "datemodified": "2026-12-19T01:00:25",
+   "datemodified": "2026-12-19T04:32:10",
    "description": "Forest fires in South Sudan",
    "episodeid": 7,
    "eventid": 1034483,
@@ -1301,7 +1365,7 @@
   {
    "alertlevel": "Green",
    "country": "South Sudan, Central African Republic",
-   "datemodified": "2026-12-19T00:58:13",
+   "datemodified": "2026-12-19T04:31:13",
    "description": "Forest fires in South Sudan, Central African Republic",
    "episodeid": 10,
    "eventid": 1034495,
@@ -1317,7 +1381,7 @@
   {
    "alertlevel": "Green",
    "country": "South Sudan, Central African Republic",
-   "datemodified": "2026-12-19T01:01:50",
+   "datemodified": "2026-12-19T04:40:30",
    "description": "Forest fires in South Sudan, Central African Republic",
    "episodeid": 2,
    "eventid": 1034512,
@@ -1333,7 +1397,7 @@
   {
    "alertlevel": "Green",
    "country": "Nigeria",
-   "datemodified": "2026-12-19T01:02:08",
+   "datemodified": "2026-12-19T04:41:08",
    "description": "Forest fires in Nigeria",
    "episodeid": 1,
    "eventid": 1034633,
@@ -1349,7 +1413,7 @@
   {
    "alertlevel": "Green",
    "country": "Central African Republic, South Sudan",
-   "datemodified": "2026-12-19T00:55:30",
+   "datemodified": "2026-12-19T04:30:35",
    "description": "Forest fires in Central African Republic, South Sudan",
    "episodeid": 10,
    "eventid": 1034490,
@@ -1365,7 +1429,7 @@
   {
    "alertlevel": "Green",
    "country": "South Sudan",
-   "datemodified": "2026-12-19T00:42:37",
+   "datemodified": "2026-12-19T04:24:42",
    "description": "Forest fires in South Sudan",
    "episodeid": 8,
    "eventid": 1034491,
@@ -1381,7 +1445,7 @@
   {
    "alertlevel": "Green",
    "country": "Sudan, South Sudan",
-   "datemodified": "2026-12-19T00:44:35",
+   "datemodified": "2026-12-19T04:24:51",
    "description": "Forest fires in Sudan, South Sudan",
    "episodeid": 6,
    "eventid": 1034492,
@@ -1397,7 +1461,7 @@
   {
    "alertlevel": "Green",
    "country": "South Sudan",
-   "datemodified": "2026-12-19T00:41:03",
+   "datemodified": "2026-12-19T04:24:25",
    "description": "Forest fires in South Sudan",
    "episodeid": 8,
    "eventid": 1034493,
@@ -1413,7 +1477,7 @@
   {
    "alertlevel": "Green",
    "country": "South Sudan, Central African Republic",
-   "datemodified": "2026-12-19T00:52:29",
+   "datemodified": "2026-12-19T04:28:05",
    "description": "Forest fires in South Sudan, Central African Republic",
    "episodeid": 9,
    "eventid": 1034511,
@@ -1429,7 +1493,7 @@
   {
    "alertlevel": "Green",
    "country": "South Africa",
-   "datemodified": "2026-12-19T00:50:05",
+   "datemodified": "2026-12-19T04:26:52",
    "description": "Forest fires in South Africa",
    "episodeid": 6,
    "eventid": 1034549,
@@ -1445,7 +1509,7 @@
   {
    "alertlevel": "Green",
    "country": "Nigeria",
-   "datemodified": "2026-12-19T00:54:18",
+   "datemodified": "2026-12-19T04:29:42",
    "description": "Forest fires in Nigeria",
    "episodeid": 5,
    "eventid": 1034568,
@@ -1461,7 +1525,7 @@
   {
    "alertlevel": "Green",
    "country": "South Sudan",
-   "datemodified": "2026-12-19T00:53:09",
+   "datemodified": "2026-12-19T04:28:42",
    "description": "Forest fires in South Sudan",
    "episodeid": 4,
    "eventid": 1034581,
@@ -1477,7 +1541,7 @@
   {
    "alertlevel": "Green",
    "country": "Australia",
-   "datemodified": "2026-12-19T00:45:48",
+   "datemodified": "2026-12-19T04:24:59",
    "description": "Forest fires in Australia",
    "episodeid": 2,
    "eventid": 1034605,
@@ -1493,7 +1557,7 @@
   {
    "alertlevel": "Green",
    "country": "South Sudan",
-   "datemodified": "2026-12-19T00:49:18",
+   "datemodified": "2026-12-19T04:25:39",
    "description": "Forest fires in South Sudan",
    "episodeid": 1,
    "eventid": 1034625,
@@ -1509,7 +1573,7 @@
   {
    "alertlevel": "Green",
    "country": "Nigeria",
-   "datemodified": "2026-12-19T00:47:14",
+   "datemodified": "2026-12-19T04:26:18",
    "description": "Forest fires in Nigeria",
    "episodeid": 1,
    "eventid": 1034632,
@@ -1525,7 +1589,7 @@
   {
    "alertlevel": "Green",
    "country": "Australia",
-   "datemodified": "2026-12-19T00:35:59",
+   "datemodified": "2026-12-19T04:21:51",
    "description": "Forest fires in Australia",
    "episodeid": 23,
    "eventid": 1034436,
@@ -1536,70 +1600,6 @@
    "lon": 143.5187,
    "name": "Forest fires in Australia",
    "severitytext": "Green impact for forestfire in 23706 ha",
-   "todate": "2026-12-18T00:00:00"
-  },
-  {
-   "alertlevel": "Green",
-   "country": "Côte d'Ivoire",
-   "datemodified": "2026-12-19T00:34:06",
-   "description": "Forest fires in Côte d'Ivoire",
-   "episodeid": 11,
-   "eventid": 1034447,
-   "eventtype": "WF",
-   "fromdate": "2026-12-11T00:00:00",
-   "iso3": "CIV",
-   "lat": 8.8315,
-   "lon": -3.4862,
-   "name": "Forest fires in Côte d'Ivoire",
-   "severitytext": "Green impact for forestfire in 11254 ha",
-   "todate": "2026-12-18T00:00:00"
-  },
-  {
-   "alertlevel": "Green",
-   "country": "South Sudan, Central African Republic",
-   "datemodified": "2026-12-19T00:36:52",
-   "description": "Forest fires in South Sudan, Central African Republic",
-   "episodeid": 13,
-   "eventid": 1034461,
-   "eventtype": "WF",
-   "fromdate": "2026-12-11T00:00:00",
-   "iso3": "SSD",
-   "lat": 6.5972,
-   "lon": 26.6582,
-   "name": "Forest fires in South Sudan, Central African Republic",
-   "severitytext": "Green impact for forestfire in 10065 ha",
-   "todate": "2026-12-18T00:00:00"
-  },
-  {
-   "alertlevel": "Green",
-   "country": "Australia",
-   "datemodified": "2026-12-19T00:36:34",
-   "description": "Forest fires in Australia",
-   "episodeid": 14,
-   "eventid": 1034468,
-   "eventtype": "WF",
-   "fromdate": "2026-12-11T00:00:00",
-   "iso3": "AUS",
-   "lat": -18.3161,
-   "lon": 143.8421,
-   "name": "Forest fires in Australia",
-   "severitytext": "Green impact for forestfire in 10562 ha",
-   "todate": "2026-12-18T00:00:00"
-  },
-  {
-   "alertlevel": "Green",
-   "country": "Central African Republic",
-   "datemodified": "2026-12-19T00:35:35",
-   "description": "Forest fires in Central African Republic",
-   "episodeid": 5,
-   "eventid": 1034506,
-   "eventtype": "WF",
-   "fromdate": "2026-12-11T00:00:00",
-   "iso3": "CAF",
-   "lat": 8.6,
-   "lon": 19.7179,
-   "name": "Forest fires in Central African Republic",
-   "severitytext": "Green impact for forestfire in 7139 ha",
    "todate": "2026-12-18T00:00:00"
   }
  ]
