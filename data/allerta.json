@@ -1,18 +1,9 @@
 {
   "livello": "gialla",
-  "titolo": "ALLERTA GIALLA — rischio idrogeologico",
-  "descrizione": "Ordinaria per rischio idrogeologico, Zona F — Bacini Costieri Sud (Genzano). Bollettino DPC/Regione Lazio del 19 dicembre 2026, validità 19 dicembre 15:18–23:59.",
+  "titolo": "ALLERTA GIALLA — rischio idrogeologico, rischio idraulico",
+  "descrizione": "Ordinaria per rischio idraulico, Zona F — Bacini Costieri Sud (Genzano). Bollettino DPC/Regione Lazio del 19 dicembre 2026, validità 20 dicembre 00:00–23:59.",
   "ultimo_aggiornamento": "2026-12-18T00:04:09+01:00",
-  "ultimo_controllo": "2026-12-19T21:57:40+01:00",
-  "domani": {
-    "livello": "gialla",
-    "titolo": "Previsto giallo",
-    "rischi": [
-      "rischio idrogeologico",
-      "rischio idraulico"
-    ],
-    "data": "2026-12-20"
-  },
+  "ultimo_controllo": "2026-12-20T00:03:03+01:00",
   "avviso_meteo": {
     "tipo": "vento",
     "livello": "gialla",
