@@ -74,6 +74,12 @@ def main() -> int:
             if "manual" in pat and re.search(r"scatol[ae] $", testo[max(0, m.start() - 12):m.start()]) \
                     and "apriscatole manuale" in fonte:
                 continue
+            # «Come dicono le istruzioni del produttore» (rilevatore di monossido) è un
+            # consiglio delle pagine, non le istruzioni lette ad alta voce: ammesso solo
+            # se la frase sta anche nelle pagine (19/12/2026).
+            if "istruzioni" in pat and testo[m.end():m.end() + 15].startswith(" del produttore") \
+                    and "istruzioni del produttore" in fonte:
+                continue
             problemi.append(f"parola vietata «{m.group(0)}»: …{contesto(m)}…")
     for pat in ASSOLUTE:
         n_t, n_f = len(re.findall(pat, testo)), len(re.findall(pat, fonte))
