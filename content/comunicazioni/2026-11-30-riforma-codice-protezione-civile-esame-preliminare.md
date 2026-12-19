@@ -21,7 +21,7 @@ draft: false
 
 Il 25 novembre 2026 il Consiglio dei ministri (riunione n. 200) ha approvato **in esame preliminare** un decreto legislativo che riforma il Codice della protezione civile, cioè il [decreto legislativo 2 gennaio 2018, n. 1](/normativa/). Il decreto attua l'articolo 18 della legge 10 novembre 2025, n. 167. L'hanno proposto la Presidente del Consiglio Giorgia Meloni e i ministri Nello Musumeci (protezione civile e politiche del mare), Maria Elisabetta Alberti Casellati (riforme istituzionali e semplificazione normativa) e Paolo Zangrillo (pubblica amministrazione).
 
-**Il testo non è ancora in vigore.** L'esame preliminare è il primo passaggio. Seguono gli altri passaggi previsti per i decreti legislativi, poi il testo definitivo e la pubblicazione in Gazzetta Ufficiale. Il testo del decreto non è ancora pubblicato: quanto segue viene dal comunicato del Consiglio dei ministri e può cambiare.
+**Il testo non è ancora in vigore.** L'esame preliminare è il primo passaggio. Seguono gli altri passaggi previsti per i decreti legislativi, poi il testo definitivo e la pubblicazione in Gazzetta Ufficiale. Quanto segue viene dal comunicato del Consiglio dei ministri del 25 novembre e può cambiare.
 
 ## Che cosa prevede, secondo il comunicato
 
@@ -33,6 +33,10 @@ Il 25 novembre 2026 il Consiglio dei ministri (riunione n. 200) ha approvato **i
 - **Emergenze nazionali.** Già con la prima delibera del Consiglio dei ministri che dichiara lo stato di emergenza si possono stanziare risorse per le prime misure economiche di sostegno.
 - **Coordinamento con altre norme.** Il Codice viene allineato alla disciplina su ricostruzione post-calamità, contratti pubblici e meccanismo europeo di protezione civile, con semplificazione delle procedure.
 
+## Aggiornamento del 19 dicembre: le audizioni alla Camera
+
+Lo schema di decreto è all'esame del Parlamento come atto del Governo n. 477. **Lunedì 21 dicembre 2026, alle 13:40**, la Commissione Ambiente della Camera dei deputati svolge le audizioni sulla riforma del Codice. Sono convocati l'Unione delle Province d'Italia, CGIL, CISL e UIL, il Corpo nazionale dei vigili del fuoco, l'Istituto nazionale di geofisica e vulcanologia, l'Associazione nazionale dei comuni italiani, il WWF e la Rete delle professioni tecniche. La seduta si segue in diretta sulla web tv della Camera. Le audizioni servono a raccogliere osservazioni sul testo: non cambiano il Codice in vigore.
+
 ## Che cosa significa per Genzano di Roma
 
 Per ora non cambia nulla: il Codice in vigore resta quello del 2018. Se il testo sarà confermato, il punto che riguarda più da vicino i Comuni è il legame fra piano di protezione civile e pianificazione urbanistica. Il comunicato non parla dei volontari né dei gruppi comunali: eventuali effetti sul volontariato si potranno valutare solo sul testo definitivo.
@@ -42,4 +46,5 @@ Per sapere che cosa fare in caso di allerta o di emergenza restano valide le ind
 ## Fonti
 
 - Presidenza del Consiglio dei ministri: [Comunicato stampa del Consiglio dei Ministri n. 200](https://www.governo.it/it/articolo/comunicato-stampa-del-consiglio-dei-ministri-n-200/33190), 25 novembre 2026 (consultato il 30 novembre 2026).
+- Camera dei deputati: [Audizioni su codice protezione civile](https://comunicazione.camera.it/archivio-prima-pagina), notizia del 18 dicembre 2026 (consultata il 19 dicembre 2026); [diretta del 21 dicembre](https://webtv.camera.it/evento/33259).
 - Normattiva: [legge 10 novembre 2025, n. 167](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2025-11-10;167), pubblicata nella Gazzetta Ufficiale n. 265 del 14 novembre 2025.
