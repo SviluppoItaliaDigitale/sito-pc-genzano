@@ -1,16 +1,16 @@
 {
  "_snapshot": {
-  "generato": "2026-12-19T13:00:51+00:00",
+  "generato": "2026-12-19T20:28:11+00:00",
   "fonte": "MeteoAlarm — EUMETNET, feed ufficiale per l'Italia",
   "fonte_url": "https://meteoalarm.org/",
   "avvisi": 53,
   "scaduti_scartati": 4,
-  "in_corso": 23,
+  "in_corso": 32,
   "avvertenza": "Quadro nazionale, non sostituisce il bollettino di criticità del Dipartimento della Protezione Civile: per Genzano di Roma fa fede la Zona F del bollettino DPC."
  },
  "avvisi": [
   {
-   "in_corso": false,
+   "in_corso": true,
    "regione": "Campania",
    "fenomeno": "Temporali",
    "livello": "arancione",
@@ -23,7 +23,7 @@
    "identificativo": "2.49.0.0.380.3.IT.261219112403.197"
   },
   {
-   "in_corso": false,
+   "in_corso": true,
    "regione": "Campania",
    "fenomeno": "Pioggia",
    "livello": "arancione",
@@ -270,7 +270,7 @@
    "identificativo": "2.49.0.0.380.3.IT.261219112403.194"
   },
   {
-   "in_corso": false,
+   "in_corso": true,
    "regione": "Emilia e Romagna",
    "fenomeno": "Vento",
    "livello": "gialla",
@@ -348,7 +348,7 @@
    "identificativo": "2.49.0.0.380.3.IT.261219112403.183"
   },
   {
-   "in_corso": false,
+   "in_corso": true,
    "regione": "Lazio",
    "fenomeno": "Vento",
    "livello": "gialla",
@@ -374,7 +374,7 @@
    "identificativo": "2.49.0.0.380.3.IT.261219112403.168"
   },
   {
-   "in_corso": false,
+   "in_corso": true,
    "regione": "Liguria",
    "fenomeno": "Temporali",
    "livello": "gialla",
@@ -426,7 +426,7 @@
    "identificativo": "2.49.0.0.380.3.IT.261219112403.152"
   },
   {
-   "in_corso": false,
+   "in_corso": true,
    "regione": "Marche",
    "fenomeno": "Vento",
    "livello": "gialla",
@@ -543,7 +543,7 @@
    "identificativo": "2.49.0.0.380.3.IT.261219112403.208"
   },
   {
-   "in_corso": false,
+   "in_corso": true,
    "regione": "Toscana",
    "fenomeno": "Vento",
    "livello": "gialla",
@@ -556,7 +556,7 @@
    "identificativo": "2.49.0.0.380.3.IT.261219112403.175"
   },
   {
-   "in_corso": false,
+   "in_corso": true,
    "regione": "Toscana",
    "fenomeno": "Pioggia",
    "livello": "gialla",
@@ -569,7 +569,7 @@
    "identificativo": "2.49.0.0.380.3.IT.261219112403.173"
   },
   {
-   "in_corso": false,
+   "in_corso": true,
    "regione": "Toscana",
    "fenomeno": "Temporali",
    "livello": "gialla",
