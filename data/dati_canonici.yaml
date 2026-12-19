@@ -371,7 +371,7 @@ dati:
       - nome: "Italian Resuscitation Council, Linee Guida RCP 2025, Capitolo 12 — Primo soccorso, § «Posizione laterale di sicurezza» (pp. 9-10 e 25)"
         url: "https://www.ircouncil.it/wp-content/uploads/2026/04/CAPITOLO_12-PRIMO-SOCCORSO_15.04.2026.pdf"
     vietati:
-      - regex: "(?i)(?:laterale di sicurezza|su un fianco)\\**\\s+se respira(?!\\s+(?:normalmente|bene))"
+      - regex: "(?i)(?:laterale(?: di sicurezza)?|su un fianco)\\**\\s+se respira(?!\\s+(?:normalmente|bene))"
         perche: "Verificato il 17/12/2026 sul capitolo 12 delle Linee Guida RCP 2025: la PLS vale per chi respira normalmente e non ha un trauma; «se respira» da solo include il respiro agonico, che richiede la rianimazione. Trovato nell'articolo «Anziani soli a Natale» e nella sua versione facile."
         contesto: "coscien|respir|svenut"
         finestra: 200
@@ -379,6 +379,44 @@ dati:
         perche: "Stessa regola, nelle forme trovate il 17/12/2026 nell'articolo sul primo soccorso per le famiglie e nel glossario: la PLS vale per chi respira normalmente e senza trauma."
         contesto: "coscien|respir|svenut|PLS"
         finestra: 200
+      - regex: "(?i)(?:fianco|laterale)[^.;\\n]{0,60}incosciente ma respira(?!\\s+(?:normalmente|bene))|incosciente ma respira(?!\\s+(?:normalmente|bene))[^.;\\n]{0,40}(?:fianco|laterale)|se incosciente\\**\\s*:\\s*\\**\\s*posizione laterale|non è sveglia,\\s*gir\\w+ su un fianco|respira\\?\\s*gir\\w+ di lato|salvo che sia strettamente necessario per mantenere libere le vie aeree|posizione laterale\\**\\s+se vomita|se vomita,\\s*gir\\w+ su un fianco"
+        perche: "Stessa regola, nelle forme trovate il 18/12/2026 negli articoli del 29/04 (cinque regole base), del 21/06 (giornata contro la droga, contesto di overdose: IRC 2025 cap. 12 p. 14) e del 29/06 (primo soccorso estivo), nelle loro versioni facili e nel quiz 8: niente PLS alla sola incoscienza, niente deroga per il trauma."
+        contesto: "coscien|respir|svenut|sveglia|PLS|laterale"
+        finestra: 200
+
+  - id: vaccino-antinfluenzale-gratuito-lazio
+    dato: "Chi ha diritto al vaccino antinfluenzale gratuito nel Lazio (campagna 2026-2027) e chi sorveglia l'influenza"
+    valore: "gratuito dai 60 anni inclusi, per tutti i bambini da 6 mesi a 6 anni compiuti anche sani, per gli adulti con malattie croniche e per le donne in gravidanza e nel post partum; bambini dal pediatra o dal servizio vaccinale della ASL; la sorveglianza dell'ISS è RespiVirNet (ex InfluNet), che conta tutte le infezioni respiratorie acute"
+    fonti:
+      - nome: "Regione Lazio, Salute Lazio — Campagna di vaccinazione antinfluenzale 2026-2027 (pubblicata il 03/11/2026)"
+        url: "https://salutelazio.it/it/servizi/campagna-di-vaccinazione-antinfluenzale"
+      - nome: "Istituto Superiore di Sanità — Rapporto RespiVirNet"
+        url: "https://www.epicentro.iss.it/sorveglianza-infezioni-respiratorie-acute/rapporto/rapporto.html"
+    vietati:
+      - regex: "(?i)(?:bambini|adulti) (?:e adulti )?sani a pagamento|a pagamento \\(\\d+-\\d+ euro\\)"
+        perche: "Verificato il 18/12/2026 su Salute Lazio: i bambini da 6 mesi a 6 anni compiuti, anche sani, hanno il vaccino gratuito; un prezzo generico per «bambini e adulti sani» fa credere che le famiglie debbano pagare. Trovato nell'articolo sull'influenza del 18/12/2026."
+        contesto: "vaccin|influenz"
+        finestra: 200
+      - regex: "(?i)over 60 \\(cioè con più di 60 anni\\)|gratuit\\w* per (?:le persone )?con più di 60 anni"
+        perche: "Nel Lazio il vaccino è gratuito dai 60 anni inclusi: «più di 60 anni» esclude chi li ha appena compiuti."
+        contesto: "vaccin|influenz"
+        finestra: 200
+      - regex: "(?i)sorveglianza \\**InfluNet"
+        perche: "Dalla stagione 2023-2024 la sorveglianza dell'ISS è RespiVirNet, che conta tutte le infezioni respiratorie acute e distingue i virus influenzali; InfluNet si cita solo come nome precedente."
+        contesto: "ISS|Istituto Superiore|sorveglianza"
+        finestra: 200
+
+  - id: colpo-di-calore-raffreddamento
+    dato: "Che cosa fare in attesa dei soccorsi con un sospetto colpo di calore"
+    valore: "chiamare subito il 112 e seguire l'operatore; portare la persona all'ombra o al fresco, togliere i vestiti in eccesso e raffreddarla subito e in fretta con acqua fresca su tutto il corpo (doccia o panni bagnati da cambiare spesso) e aria per circa 15 minuti o finché torna lucida, se prima non arrivano i soccorsi"
+    fonti:
+      - nome: "Italian Resuscitation Council, Linee Guida RCP 2025, Capitolo 12 — Primo soccorso, § «Colpo di calore» (pp. 19-20)"
+        url: "https://www.ircouncil.it/wp-content/uploads/2026/04/CAPITOLO_12-PRIMO-SOCCORSO_15.04.2026.pdf#page=20"
+    vietati:
+      - regex: "(?i)(?:bagn\\w*|acqua)[^.\\n]{0,30}tiepid[^.\\n]{0,80}(?:polsi|collo|fronte|inguine|corpo)|gambe (?:sollevate|rialzate|alzate|in alto)[^.\\n]{0,80}panni (?:umidi|bagnati)|panni (?:umidi|bagnati) (?:sulla|su) fronte e (?:sul )?collo|raffredda(?:re)? gradualmente|bagnala con acqua tiepida"
+        perche: "Verificato il 18/12/2026 sul capitolo 12 delle Linee Guida RCP 2025: nel colpo di calore si raffredda subito e in fretta tutto il corpo (acqua fredda, doccia, panni bagnati, aria); acqua tiepida su pochi punti, panni su fronte e collo e gambe sollevate non sono le indicazioni. Trovato nel podcast «Il caldo estremo», nella pagina «Ondate di calore» e in una ventina di copie."
+        contesto: "calore|caldo"
+        finestra: 300
 
   - id: fepivol-genere
     dato: "Genere grammaticale della FEPIVOL"

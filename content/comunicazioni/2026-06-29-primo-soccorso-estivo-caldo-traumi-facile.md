@@ -47,9 +47,9 @@ Cosa fare:
 1. Chiama il 112 subito.
 2. Porta la persona all'ombra o in un posto fresco.
 3. Togli i vestiti stretti.
-4. Metti panni bagnati di acqua fresca su collo, ascelle e inguine.
+4. Bagna tutto il corpo con acqua fresca. Puoi usare una doccia o panni bagnati. Cambia i panni spesso. Fai aria.
 5. Falla bere lentamente se è sveglia.
-6. Se non è sveglia, girarla su un fianco.
+6. Se non è sveglia, fai quello che ti dice l'operatore del 112. Se respira bene e non è caduta, girala su un fianco. Se non respira, o fa respiri strani e rumorosi, l'operatore ti spiega come fare il massaggio cardiaco.
 
 Il colpo di calore è un'emergenza medica. Chiama sempre il 112.
 
@@ -178,9 +178,9 @@ Lo shock anafilattico, la reazione allergica grave, è pericoloso. Può causarlo
 Cosa fare:
 
 1. Chiama il 112 subito.
-2. Fai sdraiare la persona con le gambe in alto.
+2. Se respira male, falla sedere con le gambe distese. Se respira bene, falla sdraiare con le gambe in alto.
 3. Se la persona ha una siringa di adrenalina, aiutala a usarla.
-4. Se vomita, girala su un fianco.
+4. Se perde i sensi, fai quello che ti dice l'operatore del 112.
 
 ## Annegamento
 
@@ -192,8 +192,8 @@ Se qualcuno sta annegando in acqua:
 
 Quando la persona è fuori dall'acqua:
 
-- Se respira, girala su un fianco.
-- Se non respira, inizia la rianimazione. Vedi la sezione qui sotto.
+- Se non risponde e respira bene, girala su un fianco.
+- Se non risponde e non respira, o fa respiri strani e rumorosi, inizia la rianimazione. Vedi la sezione qui sotto.
 
 ## Rianimazione cardiopolmonare
 

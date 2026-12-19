@@ -57,7 +57,7 @@ Il colpo di calore succede d'estate con molto caldo.
 1. **Chiama il 112** subito.
 2. **Porta la persona in un posto fresco**, all'ombra o dentro casa.
 3. **Togli i vestiti pesanti**.
-4. **Raffredda la persona**: metti panni bagnati e freschi sul collo e sotto le ascelle.
+4. **Raffredda la persona**: bagna tutto il corpo con acqua fresca, con una doccia o con panni bagnati da cambiare spesso. Fai aria.
 5. **Fai bere acqua a piccoli sorsi** solo se la persona è sveglia e non vomita.
 6. **Non mettere ghiaccio direttamente sulla pelle**.
 

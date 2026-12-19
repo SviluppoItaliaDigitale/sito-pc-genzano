@@ -19,18 +19,22 @@ build:
   publishResources: true
 ---
 
-A dicembre e gennaio arriva l'influenza. In Italia si ammalano 5-10 milioni di persone ogni anno. Puoi fare molto per proteggerti.
+A dicembre e gennaio arriva l'influenza. Ogni anno in Italia si ammalano circa 9 persone su 100. I bambini si ammalano di più. Puoi fare molto per proteggerti.
 
 ## Come evitare l'influenza
 
 **Fai il vaccino antinfluenzale.**
 
-Il vaccino è gratuito per alcune persone:
+Nel Lazio il vaccino è gratuito per:
 
-- persone over 60 (cioè con più di 60 anni)
-- persone con malattie gravi
-- medici e infermieri
-- donne in gravidanza
+- persone che hanno 60 anni o più
+- bambini da 6 mesi a 6 anni, anche se stanno bene
+- adulti con malattie che durano nel tempo, come il diabete
+- donne in gravidanza o che hanno appena partorito
+
+È consigliato anche a medici e infermieri.
+
+Per i bambini chiedi al pediatra. Il pediatra fa il vaccino o ti manda al servizio vaccinazioni della ASL. Gli adulti possono andare dal medico di famiglia, alla ASL o in farmacia.
 
 Il vaccino funziona dopo 2 settimane. Ti protegge per tutta la stagione.
 
@@ -67,7 +71,7 @@ Questi sintomi durano di solito 5-7 giorni.
 
 **Mangia leggero.** Va bene pasta al brodo, riso, frutta.
 
-**Puoi prendere il paracetamolo** per la febbre e i dolori. Leggi sempre le istruzioni.
+**Per la febbre e i dolori chiedi al medico o al farmacista** quale medicina prendere. Leggi sempre il foglietto della medicina.
 
 **Non prendere antibiotici.** L'influenza è causata da un virus. Gli antibiotici non aiutano contro i virus.
 
@@ -90,6 +94,7 @@ Il 112 è il numero unico europeo di emergenza. Chiamalo subito se:
 - sei molto confuso
 - perdi conoscenza
 - hai convulsioni
+- hai la febbre e il collo rigido, che non si piega in avanti
 - un bambino è molto debole o ha difficoltà a respirare
 
 ## Persone più a rischio
@@ -113,7 +118,8 @@ Sul nostro sito:
 Fonti istituzionali:
 
 - [Ministero della Salute — Influenza](https://www.salute.gov.it/new/it/tema/influenza)
-- [ISS — Istituto Superiore di Sanità](https://www.iss.it/)
+- [Regione Lazio — Vaccino contro l'influenza 2026-2027](https://salutelazio.it/it/servizi/campagna-di-vaccinazione-antinfluenzale)
+- [ISS — Rapporto RespiVirNet](https://www.epicentro.iss.it/sorveglianza-infezioni-respiratorie-acute/rapporto/rapporto.html)
 - [ASL Roma 6](https://www.aslroma6.it/)
 
 In caso di emergenza chiama il **112**.

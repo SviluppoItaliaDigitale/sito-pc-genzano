@@ -2220,3 +2220,5 @@ delineatori
 addestrativo
 # Simulatore «Pronto intervento» 17/12/2026: comando di gioco (Treccani, neologismi)
 gamepad
+parainfluenzali
+rhinovirus

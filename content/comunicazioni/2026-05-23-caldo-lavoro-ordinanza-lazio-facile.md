@@ -81,8 +81,8 @@ Se vedi questi segnali, fai così:
 
 1. Chiama subito il 112. Il 112 è il numero unico per le emergenze.
 2. Porta la persona all'ombra o al fresco.
-3. Falla sdraiare.
-4. Bagnala con acqua tiepida.
+3. Togli i vestiti in più.
+4. Bagna tutto il corpo con acqua fresca. Puoi usare una doccia o panni bagnati. Cambia i panni spesso. Fai aria.
 5. Falla bere a piccoli sorsi, se è sveglia.
 
 ## Il caldo è un pericolo per tutti

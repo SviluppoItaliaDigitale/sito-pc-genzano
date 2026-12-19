@@ -4,10 +4,12 @@ date: 2026-12-18
 description: "Caldo estremo: che cosa bere e che cosa evitare, la casa fresca, anziani e bambini, i segnali del colpo di calore e cosa fare in attesa del 112."
 episodio: 9
 audio: "/podcast/episodi/2026-12-18-ondate-di-calore-podcast.m4a"
-durata: "2 min 57 s"
+durata: "2 min 47 s"
 tts: false
 draft: false
 ---
+
+> **Aggiornamento del 18 dicembre 2026.** Abbiamo tolto dalla puntata un passaggio sul raffreddamento che non seguiva le linee guida. Con un sospetto colpo di calore **chiama subito il 112 e segui le istruzioni dell'operatore**. Intanto porta la persona all'ombra o in un luogo fresco, togli i vestiti in eccesso e **raffreddala subito e in fretta**: bagnala con acqua fresca su tutto il corpo, con una doccia o con panni bagnati da cambiare spesso, e falle aria. Continua per circa 15 minuti, o finché torna lucida, se prima non arrivano i soccorsi. Fonte: [linee guida IRC 2025, capitolo 12 «Primo soccorso», p. 20](https://www.ircouncil.it/wp-content/uploads/2026/04/CAPITOLO_12-PRIMO-SOCCORSO_15.04.2026.pdf#page=20).
 
 ## Trascrizione della puntata
 
@@ -67,11 +69,7 @@ E in questo caso come si interviene?
 
 Chiamare subito il 112. Spostare la persona in un luogo fresco o all'ombra.
 
-All'ombra.
-
-Spogliarla dai vestiti in eccesso e bagnare con acqua tiepida polsi, collo, fronte e inguine.
-
-Acqua tiepida su polsi, collo, fronte e inguine. E l'acqua da bere?
+All'ombra. E l'acqua da bere?
 
 Fai bere acqua a piccoli sorsi, se la persona è cosciente e lucida.
 

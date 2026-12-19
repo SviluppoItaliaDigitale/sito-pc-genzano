@@ -65,17 +65,15 @@ Se compare **anche uno solo** dei sintomi avanzati: **emergenza**.
 
 ### Cosa fare IMMEDIATAMENTE
 
-1. **Chiama il 112** (emergenza).
+1. **Chiama il 112** (emergenza) e segui le istruzioni dell'operatore.
 2. **Porta** la persona in zona fresca e ombreggiata.
-3. **Sdraia** in posizione supina con gambe rialzate.
-4. **Rimuovi** abiti pesanti.
-5. **Raffredda** rapidamente:
-   - Spruzzi d'acqua fresca (non ghiacciata).
-   - Impacchi umidi su polsi, ascelle, inguine, collo.
-   - Ventilazione (ventaglio, cartone).
-   - Bagno in acqua tiepida se possibile.
-6. **Dagli acqua** solo se è **cosciente e collaborante**.
-7. **Monitora** stato di coscienza e respirazione.
+3. **Rimuovi** i vestiti in eccesso.
+4. **Raffredda** subito e in fretta, per circa 15 minuti o finché torna lucida, se prima non arrivano i soccorsi:
+   - acqua fresca su tutto il corpo, con una doccia se c'è;
+   - oppure panni bagnati su tutto il corpo, da cambiare spesso;
+   - aria, con un ventaglio o un cartone.
+5. **Dagli acqua** solo se è **cosciente e collaborante**.
+6. **Monitora** stato di coscienza e respirazione.
 
 ### Cosa NON fare
 
