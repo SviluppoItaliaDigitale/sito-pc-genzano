@@ -418,6 +418,46 @@ dati:
         contesto: "calore|caldo"
         finestra: 300
 
+  - id: triangolo-distanze
+    dato: "Distanza del segnale mobile di pericolo (triangolo) dal veicolo fermo"
+    valore: "fuori dai centri abitati, quando il veicolo fermo non si vede bene (di giorno non nettamente visibile a 100 m, di notte con luci posteriori assenti o insufficienti), almeno 50 m dietro, visibile da 100 m; in autostrada e sulle strade extraurbane principali, se non ci si può spostare sulla corsia d'emergenza o in piazzola, almeno 100 m"
+    fonti:
+      - nome: "Codice della Strada, art. 176, comma 8 (ACI)"
+        url: "https://www.aci.it/fileadmin/cds/art-176.php"
+      - nome: "Codice della Strada, art. 162 (ACI)"
+        url: "https://www.aci.it/fileadmin/cds/art-162.php"
+      - nome: "Regolamento del Codice della Strada (DPR 495/1992), art. 357"
+        url: "https://rivistagiuridica.aci.it/fileadmin/Documenti/regolamento_codice_della_strada.pdf#page=200"
+    vietati:
+      - regex: "(?i)\\b50 ?m(?:etri)?(?: indietro| dietro)?\\s*\\(?\\s*(?:in |sull'|nelle? )?autostrad(?!a almeno 100)|100 ?m(?:etri)?[^.\\n]{0,10}\\(?extraurban"
+        perche: "Verificato il 19/12/2026: in autostrada il triangolo va ad almeno 100 m (art. 176, c. 8); i 50 m (visibile da 100 m) valgono fuori dai centri abitati nei casi dell'art. 162 e dell'art. 357 del regolamento. L'articolo sull'esodo natalizio del 19/12/2026 le aveva invertite."
+        contesto: "triangolo|segnale mobile"
+        finestra: 200
+
+  - id: pneumatici-invernali-obbligo
+    dato: "Obbligo di pneumatici invernali o catene a bordo"
+    valore: "vale solo sulle strade dove l'ente proprietario o gestore lo impone con un'ordinanza (indicata dai cartelli), di norma dal 15 novembre al 15 aprile: pneumatici invernali montati oppure mezzi antisdrucciolevoli a bordo"
+    fonti:
+      - nome: "Direttiva del Ministero delle Infrastrutture e dei Trasporti prot. 1580 del 16 gennaio 2013 (p. 7)"
+        url: "https://www.mit.gov.it/nfsmitgov/files/media/normativa/2017-09/direttiva_ministeriale_prototocollo_1580_del_16-01-2013.pdf#page=7"
+    vietati:
+      - regex: "(?i)invernali[^.\\n]{0,5}\\(?obbligatori\\w* dal 15 novembre(?![^.\\n]{0,40}(?:strade dove|dove l|ordinanz))|\\b[Ss]ono obbligatori dal 15 novembre\\b"
+        perche: "Verificato il 19/12/2026 sulla direttiva MIT 1580/2013: non c'è un obbligo generale dal 15 novembre; vale dove un'ordinanza lo impone, con gomme invernali oppure catene a bordo. Corretto in quattro articoli il 19/12/2026."
+        contesto: "pneumatic|gomme|catene"
+        finestra: 200
+
+  - id: limite-110-precipitazioni
+    dato: "Limite di 110 km/h in autostrada"
+    valore: "si applica in caso di precipitazioni atmosferiche di qualsiasi natura (pioggia, neve, grandine), non per il solo vento"
+    fonti:
+      - nome: "Codice della Strada, art. 142, comma 1 (Normattiva)"
+        url: "https://www.normattiva.it/atto/caricaDettaglioAtto?atto.articolo.numero=142&atto.codiceRedazionale=092G0306&atto.dataPubblicazioneGazzetta=1992-05-18"
+    vietati:
+      - regex: "(?i)\\b110\\b[^.;\\n]{0,25}vento"
+        perche: "Verificato il 19/12/2026: l'art. 142, c. 1, fissa i 110 km/h in autostrada con precipitazioni atmosferiche; con il vento si adegua la velocità alle condizioni e alla segnaletica."
+        contesto: "km/h|autostrad"
+        finestra: 200
+
   - id: fepivol-genere
     dato: "Genere grammaticale della FEPIVOL"
     valore: "femminile («la FEPIVOL», è una federazione); al maschile solo con «Coordinamento» davanti («il Coordinamento FE.PI.VOL.»)"

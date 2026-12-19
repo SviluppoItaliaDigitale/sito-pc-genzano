@@ -134,7 +134,7 @@ Prima di entrare in auto calda:
 2. **Accosta** nella corsia di emergenza o fuori dalla carreggiata.
 3. **Scendi dal lato destro** (lontano dal traffico).
 4. **Indossa il giubbotto alta visibilità** prima di uscire.
-5. **Triangolo** a 50 metri dietro il veicolo (150 in autostrada).
+5. **Triangolo** ad almeno 50 metri dietro il veicolo, visibile da 100 metri (in autostrada almeno 100 metri), se l'auto resta ferma sulla carreggiata o non si vede bene.
 6. **Allontanati** dalla carreggiata con tutti gli occupanti.
 7. **Chiama** il soccorso stradale (numero della propria compagnia assicurativa).
 8. **Per emergenze**: chiama il **112**.

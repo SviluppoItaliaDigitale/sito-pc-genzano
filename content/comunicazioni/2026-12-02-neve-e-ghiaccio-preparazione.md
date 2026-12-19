@@ -48,8 +48,8 @@ A **Genzano di Roma**, **458 metri** s.l.m., la **neve** in inverno è **rara** 
 - **abbigliamento** termico disponibile.
 
 ### In auto
-- **pneumatici invernali** obbligatori dal 15 novembre;
-- **catene** a bordo (montaggio provato in condizioni non emergenziali);
+- **pneumatici invernali o catene a bordo** dove un'ordinanza lo impone, di norma dal 15 novembre al 15 aprile (lo indicano i cartelli);
+- **catene**: prova a montarle prima, con calma, non sotto la neve;
 - **liquido antigelo** al massimo;
 - **raschietto** e spazzola per parabrezza;
 - **paletta** pieghevole;

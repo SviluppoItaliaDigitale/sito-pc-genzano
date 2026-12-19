@@ -1,28 +1,31 @@
 ---
 title: "Esodo natalizio: traffico e sicurezza sulle autostrade"
 date: 2026-12-19
-description: "Il weekend 19-21 dicembre è il picco dell'esodo natalizio. Arterie più trafficate dal Lazio e consigli di sicurezza per il viaggio."
+description: "Esodo di Natale: traffico in aumento dal pomeriggio del 23 dicembre. Le strade più cariche dal Lazio e i consigli per viaggiare sicuri."
 badge: "Informazione"
 canale: "approfondimenti"
 priorita: "normale"
 autore: "Gruppo Comunale Volontari PC Genzano"
 image: "/images/2026-12-19-esodo-natalizio-traffico-autostrade.webp"
-image_alt: "Autostrada italiana A1 con traffico intenso durante l'esodo natalizio 2026, con mezzi pesanti e auto verso sud Italia"
+image_alt: "Cover dell'articolo: Esodo natalizio: traffico e sicurezza sulle autostrade"
 scadenza: "2026-12-23"
 area: "Lazio"
 allegati: []
 draft: false
 ---
 
-Il **weekend 19-21 dicembre 2026** è il **picco dell'esodo natalizio**. Milioni di italiani si spostano verso le **famiglie d'origine** (spesso al sud) o verso **località di vacanza** (montagna per sciare, mare in paesi caldi). Attenzione alla guida.
+Per le feste di Natale e di fine anno molte persone si mettono in viaggio verso le **famiglie d'origine** o verso le **località di vacanza**. Secondo le previsioni di **Viabilità Italia**, il traffico aumenterà su tutta la rete stradale e autostradale **dal pomeriggio di mercoledì 23 dicembre**. Qui trovi le date da tenere d'occhio e i consigli per viaggiare sicuri.
 
 ## Il contesto
 
 ### Il fenomeno
-- **esodo natalizio**: movimento annuale di popolazione verso luoghi di origine o vacanza;
-- **punta**: venerdì 19 sera, sabato 20 mattina, domenica 21;
-- **picco secondario**: martedì 22 e mercoledì 23 per chi non poteva partire prima;
-- **ritorni**: 26-27 dicembre (primo rientro), 1-2 gennaio (secondo), 6 gennaio (Epifania).
+Viabilità Italia, la struttura nazionale che coordina la gestione della viabilità, ha pubblicato il 18 dicembre 2026 queste previsioni:
+
+- **mercoledì 23 dicembre**: traffico in aumento su tutta la rete dal pomeriggio, in vista di Natale e Santo Stefano;
+- **domenica 27 e mattina di lunedì 28 dicembre**: flussi in aumento per le feste di fine anno;
+- **mattina di giovedì 31 dicembre**: traffico intenso con possibili criticità, in calo nel pomeriggio.
+
+I mezzi per il trasporto merci oltre 7,5 tonnellate non possono circolare sulle strade extraurbane, salvo le deroghe previste, **domenica 20, venerdì 25, sabato 26 e domenica 27 dicembre, dalle 9 alle 22** (calendario del Ministero delle Infrastrutture e dei Trasporti per il 2026).
 
 ### Cosa aspettarsi
 - **autostrade** più cariche dei fine settimana ordinari;
@@ -30,16 +33,16 @@ Il **weekend 19-21 dicembre 2026** è il **picco dell'esodo natalizio**. Milioni
 - **aeroporti** con voli pieni;
 - **benzinai** e autogrill affollati.
 
-Le previsioni di traffico ufficiali sono pubblicate da Autostrade per l'Italia, ANAS e dalla Polizia Stradale.
+Le previsioni aggiornate, ora per ora, sono pubblicate da Viabilità Italia sul sito del CCISS, da Autostrade per l'Italia e da ANAS. Controllale il giorno della partenza.
 
 ## Arterie principali
 
 ### Dal Lazio
-- **A1 Roma-Napoli** verso sud: picco venerdì 19 sera;
-- **A1 Roma-Firenze** verso nord: picco sabato 20 mattina;
+- **A1 Roma-Napoli** verso sud;
+- **A1 Roma-Firenze** verso nord;
 - **A12 Roma-Civitavecchia**: verso il litorale;
-- **A24 Roma-L'Aquila**: verso l'Abruzzo e la montagna;
-- **A25 Roma-Pescara**: verso l'Adriatico e i monti d'Italia.
+- **A24 Roma-L'Aquila-Teramo**: verso l'Abruzzo e la montagna;
+- **A24 e poi A25**: verso Pescara e l'Adriatico.
 
 ### Uscite critiche nei pressi di Genzano di Roma
 - **Valmontone** (A1): uscita per Sud Est Lazio;
@@ -65,8 +68,8 @@ Genzano non è attraversata da grandi flussi autostradali, ma:
 - **bagno** per tutti prima della partenza.
 
 ### Veicolo
-- **pneumatici** invernali (obbligatori dal 15 novembre);
-- **catene** a bordo per montagna;
+- **pneumatici invernali o catene a bordo** dove un'ordinanza lo impone, di norma dal 15 novembre al 15 aprile (lo indicano i cartelli all'ingresso della strada);
+- **catene**: prova a montarle prima di partire, con calma;
 - **liquido antigelo** al massimo;
 - **batteria** controllata;
 - **cristalli** puliti interni/esterni;
@@ -85,7 +88,7 @@ Genzano non è attraversata da grandi flussi autostradali, ma:
 - **cinture** sempre allacciate;
 - **seggiolini** adeguati per bambini;
 - **animali**: trasportini omologati, o cintura con pettorina;
-- **persone** anziane/fragili: sedili comodi e pausa frequente.
+- **persone anziane o con fragilità**: sedile comodo e pause frequenti.
 
 ### Documenti e scorte
 - **patente**, **libretto**, **assicurazione**;
@@ -99,8 +102,8 @@ Genzano non è attraversata da grandi flussi autostradali, ma:
 ## Durante il viaggio
 
 ### Velocità e distanze
-- **rispettare** limiti (130 km/h autostrada, 110 in caso di pioggia/vento);
-- **distanza** di 4-6 secondi dal veicolo davanti;
+- **rispetta i limiti**: 130 km/h in autostrada, 110 con pioggia, neve o grandine; con il vento forte rallenta comunque e segui la segnaletica e i pannelli;
+- **distanza** di sicurezza ampia dal veicolo davanti, da aumentare con pioggia, nebbia e buio;
 - **non** sorpassi impulsivi;
 - **corsia destra** se non si sorpassa;
 - **freni** morbidi.
@@ -123,21 +126,20 @@ Genzano non è attraversata da grandi flussi autostradali, ma:
 - **pioggia**: velocità ridotta, distanze doppie;
 - **nebbia**: fari anabbaglianti, velocità molto ridotta;
 - **vento** forte: attenzione a sbandamenti mezzi pesanti;
-- **neve** in quota: catene o pneumatici invernali obbligatori;
+- **neve**: catene o pneumatici invernali dove l'ordinanza o i cartelli lo prescrivono;
 - **ghiaccio**: frenare gradualmente, no manovre brusche.
 
 ## Aree di servizio
 
-### Ottobre-dicembre
+### Nei giorni di festa
 - **affollatissime** in questo periodo;
 - **parcheggi** spesso completi;
-- **self-service** consigliato a pagamento;
 - **toilette** con code;
-- **cibo** caro ma spesso disponibile.
+- **cibo** e bevande: meglio averne una scorta in auto.
 
 ### Consigli
 - **pausa** prima di aree critiche;
-- **pieno** prima dell'autostrada se possibile (benzinai extraurbani più economici);
+- **pieno** prima dell'autostrada, se possibile;
 - **scorte** da casa per pranzo al volo;
 - **thermos** di caffè/tè caldo;
 - **bambini**: pausa prevista ogni 90-120 minuti.
@@ -146,12 +148,13 @@ Genzano non è attraversata da grandi flussi autostradali, ma:
 
 ### In caso di incidente
 - **fermarsi** subito;
-- **triangolo** 50m indietro (autostrada) o 100m (extraurbana);
-- **gilet** ad alta visibilità obbligatorio;
+- **triangolo**: se l'auto resta ferma sulla carreggiata e chi arriva da dietro non la vede bene, mettilo ad almeno **50 m**, in modo che si veda da 100 m;
+- **triangolo in autostrada**: se non puoi spostarti sulla corsia d'emergenza o in piazzola, mettilo ad almeno **100 m**;
+- **gilet ad alta visibilità**: indossalo prima di scendere, anche sulla corsia d'emergenza;
 - **non** scendere in autostrada se non emergenza;
 - **sicurezza** sulla corsia di emergenza (no sulla carreggiata);
 - **112** per emergenze o 803 116 (ACI soccorso);
-- **bambini**: fuori dal veicolo se sicuro, non in auto in corsia di emergenza.
+- **passeggeri**, bambini compresi: falli scendere solo quando puoi farlo senza rischi e portali in un luogo sicuro, lontano dalla carreggiata.
 
 ### Guasto
 - **stessa** procedura (gilet, triangolo);
@@ -169,7 +172,7 @@ Genzano non è attraversata da grandi flussi autostradali, ma:
 
 ## Meteo: dove informarsi
 
-Le condizioni meteo del fine settimana vanno verificate **il giorno della partenza**, non prima:
+Le condizioni meteo vanno verificate **il giorno della partenza**, non prima:
 
 - **Centro Funzionale Regionale Lazio** per bollettini e allerte (vedi [Allerte meteo](/allerte-meteo/));
 - **Servizio Meteorologico dell'Aeronautica** e **ItaliaMeteo** per le previsioni nazionali;
@@ -177,27 +180,9 @@ Le condizioni meteo del fine settimana vanno verificate **il giorno della parten
 
 ## Rientri
 
-### Santo Stefano
-- **ritorni** di alcuni (in serata del 25 o mattina del 26);
-- **traffico** moderato in genere;
-- **chi rientra al nord** da sud: autostrade meno affollate del 19;
-- **chi va** a sciare: partenze tipiche il 26.
+Dopo Natale, le previsioni di Viabilità Italia indicano più traffico **domenica 27 e la mattina di lunedì 28 dicembre**, e poi la **mattina di giovedì 31**. Per i giorni dopo Capodanno e per l'Epifania le previsioni escono più avanti: controllale sul sito del CCISS prima di partire.
 
-### 27-28 dicembre
-- **rientri** intermedi;
-- **traffico** distribuito;
-- **meteo** da verificare.
-
-### 1-2 gennaio
-- **rientri** di massa dopo Capodanno;
-- **rischi** simili all'esodo ma meno intensi;
-- **stanchezza** e alcol residuo;
-- **visibilità** invernale.
-
-### 6 gennaio
-- **ultimo** rientro (fine vacanze);
-- **scuole** riaprono secondo il calendario scolastico regionale;
-- **picco** finale.
+Valgono gli stessi consigli dell'andata: partenza riposati, pause ogni due ore, niente alcol prima di guidare, meteo verificato il giorno stesso.
 
 ## In caso di emergenza in viaggio
 
@@ -217,15 +202,15 @@ Per incidenti, malori o pericoli sulla strada il numero è il **112**, valido in
 - **trombosi**: evitare immobilità prolungata (flessioni di caviglie);
 - **farmaci**: programmati con sveglia.
 
-### Malati cronici
-- **diabetici**: snack a portata, glucosio di emergenza;
-- **cardiopatici**: farmaci sempre;
-- **epilettici**: aderenza alla terapia;
+### Persone con malattie croniche
+- **persone con diabete**: snack a portata, glucosio di emergenza;
+- **persone con malattie del cuore**: farmaci sempre a portata;
+- **persone con epilessia**: terapia agli orari di sempre;
 - **ossigeno**: cilindro portatile se necessario.
 
 ## Auguri di buon viaggio
 
-A chi si mette in strada in questo weekend, **buon viaggio** e **arrivo sicuro**. La **famiglia** e gli **affetti** aspettano. Arrivare **sereni** e **incolumi** vale più di arrivare prima.
+A chi si mette in strada in questi giorni, **buon viaggio** e **arrivo sicuro**. La **famiglia** e gli **affetti** aspettano. Arrivare **sereni** e **incolumi** vale più di arrivare prima.
 
 ## Per approfondire
 
@@ -245,5 +230,8 @@ Fonti istituzionali:
 - [Ministero delle Infrastrutture e dei Trasporti](https://www.mit.gov.it/).
 - [Servizio Meteorologico dell'Aeronautica](https://www.meteoam.it/).
 - [ItaliaMeteo — Agenzia nazionale](https://www.agenziaitaliameteo.it/).
+- [Viabilità Italia: festività natalizie e di fine anno 2026-2027 (CCISS, 18 dicembre 2026)](https://www.cciss.it/web/cciss/-/comunicato-stampa-viabilita-italia-festivita-natalizie-e-di-fine-anno-2026-2027).
+- [Calendario dei divieti di circolazione dei mezzi pesanti 2026 (Ministero delle Infrastrutture e dei Trasporti)](https://www.mit.gov.it/nfsmitgov/files/media/notizia/2025-12/DM_325.12-12-2025%20calendario%20mezzi%20pesanti%202026.pdf).
+- [Codice della Strada, articoli 162 e 176 (ACI)](https://www.aci.it/fileadmin/cds/art-176.php).
 
 In emergenza: **112**. ACI soccorso stradale: **803 116**.
