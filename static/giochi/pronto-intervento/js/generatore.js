@@ -26,6 +26,7 @@ export const TIPI = {
   adr: { nome: 'Camion con pannelli arancioni fermo sul margine della strada, con perdita di liquido e odore forte', breve: 'Camion con perdita', luogo: 'bosco-asfalto', idoneo: (m) => (m.ruoli.posti || 0) >= 5, serve: 'un mezzo leggero con la squadra, che osserva da lontano: Doblò M05 o pick-up EVO M04' },
   acqua: { nome: 'Acqua del rubinetto non potabile dopo un guasto: distribuzione di acqua confezionata', breve: 'Acqua da distribuire', luogo: 'abitato', idoneo: (m) => (m.ruoli.posti || 0) >= 5, serve: 'un mezzo con la squadra e il materiale: Doblò M05 o pick-up EVO M04' },
   scossa: { nome: 'Dopo la scossa: via con crepe e calcinacci, persone in strada', breve: 'Via con crepe', luogo: 'abitato', idoneo: (m) => (m.ruoli.posti || 0) >= 5, serve: 'un mezzo con la squadra e il materiale: Doblò M05 o pick-up EVO M04' },
+  blackout: { nome: 'Blackout prolungato di notte: illuminare il punto di assistenza davanti alla casa di riposo', breve: 'Blackout: luce al punto di assistenza', luogo: 'abitato', idoneo: (m) => !!m.ruoli.faro, serve: 'l\u2019Atego AB01 con la torre faro e il generatore' },
   attesa: { nome: 'Area di attesa dopo una scossa avvertita: accoglienza della popolazione', breve: 'Area di attesa', luogo: 'abitato', idoneo: (m) => (m.ruoli.posti || 0) >= 4, serve: 'un mezzo che porta la squadra: Doblò M05, pick-up EVO M04 o Defender M02' }
 };
 
@@ -37,6 +38,7 @@ export const GIORNATE = {
   neve: { nome: 'Giornata di neve', meteo: 'neve', ore: ['giorno'], tipi: ['neve', 'spalatura', 'ramo', 'spalatura'] },
   terremoto: { nome: 'Giornata dopo una scossa di terremoto avvertita', meteo: 'sereno', ore: ['giorno', 'tramonto'], tipi: ['scossa', 'attesa', 'acqua', 'attesa', 'scossa'] },
   festa: { nome: 'Giornata di festa in paese', meteo: 'sereno', ore: ['giorno', 'tramonto'], tipi: ['evento', 'caldo', 'smarrita', 'evento'] },
+  blackout: { nome: 'Notte senza corrente dopo un guasto alla rete elettrica', meteo: 'sereno', ore: ['notte'], tipi: ['blackout', 'acqua', 'blackout', 'smarrita'] },
   ordinaria: { nome: 'Giornata di servizio ordinario', meteo: 'sereno', ore: ['giorno'], tipi: ['adr', 'acqua', 'ramo', 'smarrita'] }
 };
 
@@ -51,7 +53,8 @@ const EXTRA_RADIO = {
   adr: ' Avvicinatevi solo fino a distanza di sicurezza.',
   acqua: ' Il gestore ha messo a disposizione acqua confezionata.',
   scossa: ' Raggiungete e riferite, senza entrare negli edifici.',
-  attesa: ' Il centro operativo comunale chiede il presidio dell\u2019area.'
+  attesa: ' Il centro operativo comunale chiede il presidio dell\u2019area.',
+  blackout: ' Il gestore della rete lavora al guasto; il Comune chiede luce al punto di assistenza.'
 };
 
 /** Il mezzo è adatto all'intervento? (scelte: { mezzo, idrovora }) */
@@ -157,10 +160,10 @@ export function generaTurno(dati, seme, scelte) {
     azioni.push('i' + I.k);
     const corpo = (I.k === 1 ? 'attivazione della sala: ' : 'nuovo intervento senza rientrare: ') + I.nome.charAt(0).toLowerCase() + I.nome.slice(1) + ', ' + I.luogo.replace(' (indirizzo di fantasia)', '') + '.' +
       (I.tipo === 'aib' ? ' Vento da ovest, fumo verso est.' : I.tipo === 'rifornimento' ? ' Le squadre sul posto hanno quasi finito l\u2019acqua.' : I.tipo === 'allagamento' ? ' Il livello non sale più da mezz\u2019ora.' : I.tipo === 'neve' ? ' Temperatura ' + (I.temp < 0 ? 'meno ' + (-I.temp) : I.temp) + ' gradi.' : I.tipo === 'ramo' ? ' Raffiche fino a ' + I.vento_kmh + ' chilometri orari.' : (EXTRA_RADIO[I.tipo] || '')) +
-      ' Confermate il mezzo, cambio.';
+      ' Confermate il mezzo, passo.';
     messaggi['m' + I.k] = { chiamato: sq, chiamante: 'Sala radio', corpo, attesa: ok ? 'ricevuto' : 'non_idoneo', chiusura: ok ? 'Ricevuto ' + sq + ', procedete, chiudo.' : 'Ricevuto ' + sq + ': mandiamo un altro mezzo, voi restate liberi. Chiudo.', intervento: I.k };
   }
-  messaggi.m4 = { chiamato: sq, chiamante: 'Sala radio', corpo: 'turno concluso, rientrate alla sede di Genzano. Cambio.', attesa: 'concluso', chiusura: 'Ricevuto, buon rientro, chiudo.' };
+  messaggi.m4 = { chiamato: sq, chiamante: 'Sala radio', corpo: 'turno concluso, rientrate alla sede di Genzano. Passo.', attesa: 'concluso', chiusura: 'Ricevuto, buon rientro, chiudo.' };
   eventi.push({ id: 'e1', quando: { tipo: 'inizio' }, azioni: [{ tipo: 'radio', msg: 'm1' }] });
   eventi.push({ id: 'e2', quando: { tipo: 'obiettivo_completato', id: 'i1' }, azioni: [{ tipo: 'radio', msg: 'm2' }] });
   eventi.push({ id: 'e3', quando: { tipo: 'obiettivo_completato', id: 'i2' }, azioni: [{ tipo: 'radio', msg: 'm3' }] });

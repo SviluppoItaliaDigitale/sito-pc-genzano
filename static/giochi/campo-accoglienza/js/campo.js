@@ -43,7 +43,7 @@ export function generaMissione(dati, seme, scelte) {
     id: 'campo-' + seme, nome: 'Campo di accoglienza', mezzo: mezzo ? mezzo.id : 'doblo-m05', partenza: { punto: 'sede-gruppo-pc' },
     meteo: { meteo: p.giornata.meteo, ora: p.ora }, carico_a_bordo: 0, tempo,
     obiettivi: [{ id: 'campo', tipo: 'sosta', punto: id, raggio: 22, azione: 'campo', durata_s: 3, testo_hud: 'Area di accoglienza: ' + p.area.nome, risposta_attesa: 'sul_posto', dialogo: 'campo', persona: { id: 30, pose: 'in-piedi', giacca: '#e0701a', fluo: true, alt: 1.74 } }],
-    messaggi: { m1: { chiamato: sq, chiamante: 'Sala radio', corpo: 'su richiesta del Comune, allestire l\u2019area di accoglienza per circa ' + p.persone + ' persone, ' + p.area.nome + '. Materiale e generatore in arrivo con la colonna mobile. Confermate, cambio.', attesa: 'ricevuto', chiusura: 'Ricevuto ' + sq + ', procedete, chiudo.' } },
+    messaggi: { m1: { chiamato: sq, chiamante: 'Sala radio', corpo: 'su richiesta del Comune, allestire l\u2019area di accoglienza per circa ' + p.persone + ' persone, ' + p.area.nome + '. Materiale e generatore in arrivo con la colonna mobile. Confermate, passo.', attesa: 'ricevuto', chiusura: 'Ricevuto ' + sq + ', procedete, chiudo.' } },
     eventi: [{ id: 'e1', quando: { tipo: 'inizio' }, azioni: [{ tipo: 'radio', msg: 'm1' }] }],
     zone: [], strade_chiuse: 0, cantieri: 1, doppia_fila: 1, traffico: p.giornata.meteo === 'neve' ? 0.4 : 0.6,
     azioni_punteggio: ['campo'], esito: {}, urgenteConsentito: false, raggiungibile: !!pc, lunghezza_m: pc ? Math.round(pc.lunghezza) : 0, tempo_previsto_s: Math.round(limite),

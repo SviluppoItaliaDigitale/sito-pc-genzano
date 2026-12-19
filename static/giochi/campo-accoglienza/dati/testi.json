@@ -6,7 +6,7 @@
  "modalita": {
   "intro": "Libera: puoi sbagliare, il tempo conta e scopri alla fine che cosa è successo. Con aiuto: nessuna sconfitta e senza tempo, ti spiego subito il perché."
  },
- "simulazione_radio": "Comunicazioni radio simulate: nessuna frequenza né nominativo veri. Le chiamate usano «cambio» e «chiudo», come nei documenti istituzionali.",
+ "simulazione_radio": "Comunicazioni radio simulate: nessuna frequenza né nominativo veri. Le chiamate si chiudono con «passo» e, a fine comunicazione, «chiudo», come si usa nel Gruppo.",
  "nota_docenti": "In classe si usa «Con aiuto»: dura circa 15 minuti e ogni scelta sbagliata ha nel riepilogo la spiegazione e la fonte. Le aree sono ispirate al territorio e non coincidono con quelle del Piano comunale; pregi e difetti sono inventati dal gioco.",
  "chiusura": {
   "comune": "Nella realtà un campo lo progettano e lo dirigono il Comune e la colonna mobile: il gioco semplifica molte cose."
@@ -28,19 +28,19 @@
   "risposte": {
    "avanti": {
     "pulsante": "Avanti, Sala radio",
-    "parlato": "Avanti Sala radio, Squadra Genzano, cambio."
+    "parlato": "Avanti Sala radio, Squadra Genzano, passo."
    },
    "ricevuto": {
     "pulsante": "Ricevuto, procediamo",
-    "parlato": "Ricevuto, procediamo, cambio."
+    "parlato": "Ricevuto, procediamo, passo."
    },
    "non_idoneo": {
     "pulsante": "Mezzo non idoneo per questo intervento",
-    "parlato": "Mezzo non idoneo per questo intervento, cambio."
+    "parlato": "Mezzo non idoneo per questo intervento, passo."
    },
    "concluso": {
     "pulsante": "Ricevuto, rientriamo",
-    "parlato": "Ricevuto, rientriamo in sede, cambio."
+    "parlato": "Ricevuto, rientriamo in sede, passo."
    }
   }
  },
