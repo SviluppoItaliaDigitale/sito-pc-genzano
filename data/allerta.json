@@ -12,5 +12,16 @@
       "rischio idraulico"
     ],
     "data": "2026-12-20"
+  },
+  "avviso_meteo": {
+    "tipo": "vento",
+    "livello": "gialla",
+    "validita_inizio": "2026-12-20T00:00:00+01:00",
+    "validita_fine": "2026-12-21T06:00:00+01:00",
+    "url": "https://www.regione.lazio.it/sites/default/files/allertamentiregionali-allegati/2026/allertamento_19_12_2026-signed.pdf",
+    "fonte_data": "2026-12-19",
+    "validita_dal": "dalle prime ore",
+    "validita_durata": "18-24 ore",
+    "descrizione": "venti da forti a burrasca dai quadranti meridionali"
   }
 }
