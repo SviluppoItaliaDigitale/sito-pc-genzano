@@ -15,6 +15,7 @@ social: false
 social_citazione: ""
 social_punti: []
 draft: false
+versione_facile: "2026-02-12-it-alert-proroga-sperimentazione-facile"
 ---
 
 Giovedì 12 febbraio 2026 il Ministro per la Protezione civile e le Politiche del mare firma una direttiva su IT-alert. La sperimentazione per il maremoto generato da un terremoto e per lo Stromboli è prorogata al 31 dicembre 2026. Per le precipitazioni intense, invece, la direttiva sceglie un'applicazione dedicata al posto dei messaggi IT-alert.
