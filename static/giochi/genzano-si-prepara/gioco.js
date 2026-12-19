@@ -235,6 +235,8 @@
   function smettiDiLeggere() { if (parla) parla.cancel(); }
 
   /* ------------------------------------------------------------- schermate */
+  // alla prima schermata la pagina resta in cima, sulla copertina
+  var primaSchermata = true;
   function mostra(html, chiaveLuogo, zoom) {
     smettiDiLeggere();
     prontoDa = Date.now() + 450;
@@ -248,7 +250,8 @@
       h.focus({ preventScroll: true });
       // su telefono la mappa sta sopra: si porta in vista l'inizio del testo
       var r = h.getBoundingClientRect();
-      if (r.top < 0 || r.top > window.innerHeight * 0.6) {
+      if (primaSchermata) primaSchermata = false;
+      else if (r.top < 0 || r.top > window.innerHeight * 0.6) {
         h.scrollIntoView({ behavior: movimentoRidotto() ? 'auto' : 'smooth', block: 'start' });
       }
     }
