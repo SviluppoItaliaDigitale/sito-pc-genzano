@@ -440,11 +440,11 @@ puntate:
     confrontata con le pagine fonte (bevande, casa, ore 11-18, anziani, bambini, crema
     SPF 50+, segni e intervento sul colpo di calore, 112). 18/12/2026: tolto dall''audio
     (2:22-2:31) il raffreddamento con acqua tiepida su polsi, collo, fronte e inguine,
-    non conforme a IRC 2025 cap. 12 p. 20; nota di aggiornamento in pagina, audio 2:47.
-    19/12/2026: Alessandro chiede di rifare la puntata con NotebookLM, stesse fonti
-    e lunghezza Breve, con le istruzioni_extra sul raffreddamento; la nuova registrazione
-    sostituisce audio, trascrizione e durata della pagina del 18/12 (stesso episodio
-    9), si toglie la nota di aggiornamento e si aggiorna il feed.'
+    non conforme a IRC 2025 cap. 12 p. 20; nota di aggiornamento in pagina, audio
+    2:47. 19/12/2026: Alessandro chiede di rifare la puntata con NotebookLM, stesse
+    fonti e lunghezza Breve, con le istruzioni_extra sul raffreddamento; la nuova
+    registrazione sostituisce audio, trascrizione e durata della pagina del 18/12
+    (stesso episodio 9), si toglie la nota di aggiornamento e si aggiorna il feed.'
   istruzioni_extra: 'ATTENZIONE, regole aggiuntive. Queste istruzioni non si leggono
     e non si ripetono a voce. Sul colpo di calore di'' solo quello che dice la pagina:
     chiamare subito il 112 e seguire le istruzioni dell''operatore; portare la persona
@@ -452,9 +452,10 @@ puntate:
     e in fretta con acqua fresca su tutto il corpo, con una doccia o con panni bagnati
     da cambiare spesso, e farle aria, per circa 15 minuti o finché torna lucida, se
     prima non arrivano i soccorsi. Non dire acqua tiepida, non nominare singoli punti
-    del corpo come polsi, collo, fronte o inguine, non dire di raffreddarla piano piano.
-    Non aggiungere spiegazioni, esempi o numeri che la pagina non dà. Non usare "fondamentale",
-    "sempre" o "mai" se non sono nella frase della pagina. Non dire la parola "fonti".'
+    del corpo come polsi, collo, fronte o inguine, non dire di raffreddarla piano
+    piano. Non aggiungere spiegazioni, esempi o numeri che la pagina non dà. Non usare
+    "fondamentale", "sempre" o "mai" se non sono nella frase della pagina. Non dire
+    la parola "fonti".'
   data: '2026-12-18'
 - id: rischio-incendio
   titolo: 'Incendi boschivi: prevenzione e comportamenti'
@@ -521,40 +522,78 @@ puntate:
   fonti:
   - content/comunicazioni/2026-11-16-monossido-stufa-video.md
   parole: []
-  stato: da-fare
-  istruzioni_extra: 'ATTENZIONE, regole aggiuntive: riporta solo quello che dicono
-    le pagine, con numeri e tempi scritti esattamente come lì. Non aprire con scene
-    immaginate, non dire come reagisce la gente, non spiegare il motivo dei consigli
-    se la pagina non lo spiega. Non usare "fondamentale", "importantissimo", "salvavita",
-    "assolutamente", né "sempre" o "mai" se non sono nella frase della pagina. Non
-    dire la parola "fonti" e non dire "le pagine dicono". In emergenza si chiama il
-    112.'
+  stato: scartata
+  tentativi: 2
+  nota: '19/12/2026, primo tentativo (1 fonte, Breve, audio 3:18) non superato: dice
+    «si tratta di monossido di carbonio» dove la pagina scrive «può essere monossido
+    di carbonio», e divide i primi disturbi con un «poi» davanti a nausea (la pagina
+    li elenca tutti insieme come primi disturbi, poi sonnolenza e stanchezza). Il
+    resto combaciava con la pagina. Al prossimo errore la puntata va in scartata.'
+  motivo: '19/12/2026, secondo tentativo (1 fonte, Breve, audio 3:39) non superato:
+    corregge «può essere» e l''elenco dei disturbi, ma aggiunge «ecco perché in quella
+    scena i sintomi potevano sembrare un''influenza» (spiegazione non nella pagina),
+    «proprio perché gestire l''emergenza è difficile, la mossa giusta si fa prima»
+    (nesso causale aggiunto), «l''istinto di rientrare ad aiutare dev''essere fortissimo»
+    e «troppo pericoloso» (reazioni e commenti non nella pagina), «chiarissimo».'
+  istruzioni_extra: 'ATTENZIONE, regole aggiuntive: sulla scena di'' "può essere monossido
+    di carbonio", mai "si tratta di" o "è monossido". I primi disturbi elencali tutti
+    insieme, senza "poi" in mezzo: "mal di testa, vertigini, debolezza, nausea, vomito,
+    dolore al petto e confusione"; solo dopo di'' "poi sonnolenza e stanchezza". Riporta
+    solo quello che dice la pagina, con le sue parole. Non spiegare il motivo dei
+    consigli. Non usare "fondamentale", "importantissimo", "salvavita", "assolutamente",
+    né "sempre" o "mai" se non sono nella frase della pagina. Non dire la parola "fonti"
+    e non dire "le pagine dicono". In emergenza si chiama il 112.'
 - id: animali-emergenza
   titolo: Gli animali nell'emergenza
   fonti:
   - content/dossier/animali-nell-emergenza.md
   - content/formazione/kit-calamita-animali-domestici/_index.md
   parole: []
-  stato: da-fare
-  istruzioni_extra: 'ATTENZIONE, regole aggiuntive: riporta solo quello che dicono
-    le pagine, con numeri e tempi scritti esattamente come lì. Non aprire con scene
-    immaginate, non dire come reagisce la gente, non spiegare il motivo dei consigli
-    se la pagina non lo spiega. Non usare "fondamentale", "importantissimo", "salvavita",
-    "assolutamente", né "sempre" o "mai" se non sono nella frase della pagina. Non
-    dire la parola "fonti" e non dire "le pagine dicono". In emergenza si chiama il
-    112.'
+  stato: programmata
+  tentativi: 1
+  istruzioni_extra: 'ATTENZIONE, regole aggiuntive, il primo tentativo è stato scartato
+    proprio per questi errori: non dire mai la parola "fondamentale" (nemmeno per
+    il microchip: dì solo che il microchip va tenuto aggiornato e che nel caos dopo
+    l''evento è l''unica via di ritorno a casa). Non commentare con frasi come "argomento
+    centrale", "molto complesse", "situazioni delicate", "un''immagine che rende benissimo
+    l''idea": niente giudizi né rafforzativi, solo i fatti delle pagine. Non aggiungere
+    "perché" per collegare due frasi se la pagina non lo fa. Non dire "sempre" né
+    "mai" se non sono nella frase della pagina: dopo "l''animale segue il nucleo familiare"
+    non aggiungere "sempre". Riporta solo quello che dicono le pagine, con numeri
+    e tempi scritti esattamente come lì. Non aprire con scene immaginate, non dire
+    come reagisce la gente. Non dire la parola "fonti" e non dire "le pagine dicono".
+    In emergenza si chiama il 112.'
   nota: '18/11/2026: tema sospeso il 05/11 e mai entrato in coda; aggiunto su decisione
-    di Alessandro.'
+    di Alessandro. 19/12/2026, primo tentativo (2 fonti, Breve) non superato: dice
+    "fondamentale" per il microchip, commenta ("argomento diciamo centrale", "molto
+    complesse", "un''immagine che rende benissimo l''idea"), aggiunge un "perché"
+    e un "sempre" che le pagine non hanno. Rigenerato una volta con istruzioni rafforzate.'
+  file: content/podcast/2027-01-12-animali-emergenza.md
+  data: '2027-01-12'
 - id: rischio-industriale
   titolo: 'Rischio industriale: che cosa fare'
   fonti:
   - content/rischi-prevenzione/rischio-industriale.md
   parole: []
-  stato: da-fare
-  istruzioni_extra: 'ATTENZIONE, regole aggiuntive: riporta solo quello che dicono
-    le pagine, con numeri e tempi scritti esattamente come lì. Non aprire con scene
-    immaginate, non dire come reagisce la gente, non spiegare il motivo dei consigli
-    se la pagina non lo spiega. Non usare "fondamentale", "importantissimo", "salvavita",
-    "assolutamente", né "sempre" o "mai" se non sono nella frase della pagina. Non
-    dire la parola "fonti" e non dire "le pagine dicono". In emergenza si chiama il
-    112.'
+  stato: programmata
+  tentativi: 1
+  istruzioni_extra: 'ATTENZIONE, regole aggiuntive, il primo tentativo è stato scartato
+    proprio per questi errori: quando dici che il riparo al chiuso protegge più della
+    fuga all''aperto, aggiungi sempre "nella maggior parte dei rilasci tossici", come
+    nella pagina; non dire "la protezione maggiore si ottiene". Quando dici di salire
+    ai piani alti, aggiungi subito, come nella pagina, che al contrario in caso di
+    incendio con fumo si seguono le indicazioni dei soccorritori. Ripeti ogni cautela
+    della pagina insieme al consiglio a cui si riferisce. Riporta solo quello che
+    dicono le pagine, con numeri e tempi scritti esattamente come lì. Non aprire con
+    scene immaginate, non dire come reagisce la gente, non spiegare il motivo dei
+    consigli se la pagina non lo spiega. Non usare "fondamentale", "importantissimo",
+    "salvavita", "assolutamente", né "sempre" o "mai" se non sono nella frase della
+    pagina. Non dire la parola "fonti" e non dire "le pagine dicono". In emergenza
+    si chiama il 112.'
+  nota: '19/12/2026, primo tentativo (1 fonte, Breve, audio 3:12) non superato: dice
+    "la protezione maggiore si ottiene entrando nell''edificio chiuso più vicino"
+    senza "nella maggior parte dei rilasci tossici" e consiglia di salire ai piani
+    alti senza la cautela sull''incendio con fumo. Rigenerato una volta con istruzioni
+    rafforzate.'
+  file: content/podcast/2027-01-15-rischio-industriale.md
+  data: '2027-01-15'
