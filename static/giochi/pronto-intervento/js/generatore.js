@@ -160,10 +160,10 @@ export function generaTurno(dati, seme, scelte) {
     azioni.push('i' + I.k);
     const corpo = (I.k === 1 ? 'attivazione della sala: ' : 'nuovo intervento senza rientrare: ') + I.nome.charAt(0).toLowerCase() + I.nome.slice(1) + ', ' + I.luogo.replace(' (indirizzo di fantasia)', '') + '.' +
       (I.tipo === 'aib' ? ' Vento da ovest, fumo verso est.' : I.tipo === 'rifornimento' ? ' Le squadre sul posto hanno quasi finito l\u2019acqua.' : I.tipo === 'allagamento' ? ' Il livello non sale più da mezz\u2019ora.' : I.tipo === 'neve' ? ' Temperatura ' + (I.temp < 0 ? 'meno ' + (-I.temp) : I.temp) + ' gradi.' : I.tipo === 'ramo' ? ' Raffiche fino a ' + I.vento_kmh + ' chilometri orari.' : (EXTRA_RADIO[I.tipo] || '')) +
-      ' Confermate il mezzo, cambio.';
+      ' Confermate il mezzo, passo.';
     messaggi['m' + I.k] = { chiamato: sq, chiamante: 'Sala radio', corpo, attesa: ok ? 'ricevuto' : 'non_idoneo', chiusura: ok ? 'Ricevuto ' + sq + ', procedete, chiudo.' : 'Ricevuto ' + sq + ': mandiamo un altro mezzo, voi restate liberi. Chiudo.', intervento: I.k };
   }
-  messaggi.m4 = { chiamato: sq, chiamante: 'Sala radio', corpo: 'turno concluso, rientrate alla sede di Genzano. Cambio.', attesa: 'concluso', chiusura: 'Ricevuto, buon rientro, chiudo.' };
+  messaggi.m4 = { chiamato: sq, chiamante: 'Sala radio', corpo: 'turno concluso, rientrate alla sede di Genzano. Passo.', attesa: 'concluso', chiusura: 'Ricevuto, buon rientro, chiudo.' };
   eventi.push({ id: 'e1', quando: { tipo: 'inizio' }, azioni: [{ tipo: 'radio', msg: 'm1' }] });
   eventi.push({ id: 'e2', quando: { tipo: 'obiettivo_completato', id: 'i1' }, azioni: [{ tipo: 'radio', msg: 'm2' }] });
   eventi.push({ id: 'e3', quando: { tipo: 'obiettivo_completato', id: 'i2' }, azioni: [{ tipo: 'radio', msg: 'm3' }] });

@@ -6,7 +6,7 @@
  "modalita": {
   "intro": "Libera: puoi sbagliare, il tempo conta e scopri alla fine che cosa è successo. Con aiuto: nessuna sconfitta e senza tempo, ti spiego subito il perché."
  },
- "simulazione_radio": "Comunicazioni radio simulate: nessuna frequenza né nominativo veri. Le chiamate usano «cambio» e «chiudo», come nei documenti istituzionali.",
+ "simulazione_radio": "Comunicazioni radio simulate: nessuna frequenza né nominativo veri. Le chiamate si chiudono con «passo» e, a fine comunicazione, «chiudo», come si usa nel Gruppo.",
  "nota_docenti": "In classe, per gruppi giovani o sensibili, si usa «Con aiuto»; nessuno è obbligato a partecipare. Ogni passo sbagliato ha nel riepilogo la spiegazione e la fonte.",
  "chiusura": {
   "comune": "Nella realtà ogni intervento è diverso e lo dirige chi ne ha la responsabilità: il gioco semplifica molte cose."
@@ -29,19 +29,19 @@
   "risposte": {
    "avanti": {
     "pulsante": "Avanti, Sala radio",
-    "parlato": "Avanti Sala radio, Squadra Genzano, cambio."
+    "parlato": "Avanti Sala radio, Squadra Genzano, passo."
    },
    "ricevuto": {
     "pulsante": "Ricevuto, procediamo",
-    "parlato": "Ricevuto, procediamo, cambio."
+    "parlato": "Ricevuto, procediamo, passo."
    },
    "non_idoneo": {
     "pulsante": "Mezzo non idoneo per questo intervento",
-    "parlato": "Mezzo non idoneo per questo intervento, cambio."
+    "parlato": "Mezzo non idoneo per questo intervento, passo."
    },
    "concluso": {
     "pulsante": "Ricevuto, rientriamo",
-    "parlato": "Ricevuto, rientriamo in sede, cambio."
+    "parlato": "Ricevuto, rientriamo in sede, passo."
    }
   }
  },
@@ -711,7 +711,7 @@
    "momento": "Minuto {tempo}, vicino a {luogo}.",
    "diverso": "Avvisare subito la sala radio perché il caso arrivi a Comune, servizi sociali e ASL; chiamare subito il 112 se la persona respira male, è confusa, sviene o l’apparecchio si ferma.",
    "perche": "Un apparecchio salvavita non si alimenta con soluzioni improvvisate: se si spegne o va male, la persona resta senza aiuto. Non è garantito che la corrente torni in fretta: i criteri con cui i gestori riallacciano chi usa questi apparecchi non sono uguali per tutti, quindi non si aspetta e non ci si affida a quello.",
-   "fonte": "ARERA, documento per la consultazione 455/2026/R/com, § 7.10 (procedure di rialimentazione eterogenee; documento in consultazione, letto il 19/12/2026); avvisare la sala radio e chiamare il 112: buona prassi dichiarata, parere del medico del gioco",
+   "fonte": "ARERA, documento per la consultazione 455/2026/R/com, § 7.10 (procedure di rialimentazione eterogenee; documento in consultazione, letto il 19/12/2026); avvisare la sala radio (il Gruppo non ha un accordo con l’ASL) e chiamare il 112: buona prassi dichiarata, parere del medico del gioco",
    "ricorda": "Salvavita: sala radio e 112."
   },
   "salvavita_attesa": {
@@ -719,7 +719,7 @@
    "momento": "Minuto {tempo}, vicino a {luogo}.",
    "diverso": "Avvisare subito la sala radio perché il caso arrivi a Comune, servizi sociali e ASL; chiamare subito il 112 se la persona respira male, è confusa, sviene o l’apparecchio si ferma.",
    "perche": "Quando la batteria finisce l’apparecchio si ferma: non si sa quando tornerà la corrente, quindi non si aspetta.",
-   "fonte": "ARERA, documento per la consultazione 455/2026/R/com, § 7.10 (procedure di rialimentazione eterogenee; documento in consultazione, letto il 19/12/2026); avvisare la sala radio e chiamare il 112: buona prassi dichiarata, parere del medico del gioco",
+   "fonte": "ARERA, documento per la consultazione 455/2026/R/com, § 7.10 (procedure di rialimentazione eterogenee; documento in consultazione, letto il 19/12/2026); avvisare la sala radio (il Gruppo non ha un accordo con l’ASL) e chiamare il 112: buona prassi dichiarata, parere del medico del gioco",
    "ricorda": "Salvavita: non si aspetta."
   },
   "co_in_casa": {

@@ -1,6 +1,6 @@
 // prova-semi.mjs: prova da Node del simulatore «Pronto intervento». Uso: node prove/prova-semi.mjs [numero_semi=1000] [partite_complete=10]
 // 1) per ogni seme genera un turno e controlla che sia fattibile: tre interventi raggiungibili, per ognuno almeno un mezzo del Gruppo idoneo
-//    che ci arriva con il suo accesso, tempo abbastanza largo, radio con «cambio», nessun turno uguale ai 6 precedenti;
+//    che ci arriva con il suo accesso, tempo abbastanza largo, radio con «passo», nessun turno uguale ai 6 precedenti;
 // 2) controlla che i passi sul posto esistano per ogni tipo e che ogni errore abbia il suo testo spiegato;
 // 3) gioca turni interi con un pilota automatico: mezzo giusto, risposte radio giuste e passi giusti (deve vincere), poi mezzo e passi sbagliati.
 import fs from 'fs';
@@ -54,8 +54,8 @@ for (let i = 0; i < N; i++) {
   }
   if (m.tempo_previsto_s < m.lunghezza_m / 9 * 1.3) falli('seme ' + seme + ': tempo ' + m.tempo_previsto_s + ' s per ' + m.lunghezza_m + ' m');
   const testo = JSON.stringify(m.messaggi);
-  if (/118|codice (rosso|giallo|verde)|passo\b/i.test(testo)) falli('seme ' + seme + ': parole non ammesse nei messaggi radio');
-  for (const k of Object.keys(m.messaggi)) if (!/cambio\.$/i.test(m.messaggi[k].corpo)) falli('seme ' + seme + ': messaggio ' + k + ' non finisce con «cambio»');
+  if (/118|codice (rosso|giallo|verde)|cambio\b/i.test(testo)) falli('seme ' + seme + ': parole non ammesse nei messaggi radio');
+  for (const k of Object.keys(m.messaggi)) if (!/passo\.$/i.test(m.messaggi[k].corpo)) falli('seme ' + seme + ': messaggio ' + k + ' non finisce con «passo»');
   giornate[m.scheda.giornata] = (giornate[m.scheda.giornata] || 0) + 1;
   const f = firma(m);
   if (firme.slice(-6).indexOf(f) >= 0) falli('seme ' + seme + ': turno uguale a uno dei 6 precedenti');
