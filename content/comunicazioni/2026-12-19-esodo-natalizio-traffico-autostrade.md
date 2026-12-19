@@ -149,7 +149,7 @@ Genzano non è attraversata da grandi flussi autostradali, ma:
 ### In caso di incidente
 - **fermarsi** subito;
 - **triangolo**: se l'auto resta ferma sulla carreggiata e chi arriva da dietro non la vede bene, mettilo ad almeno **50 m**, in modo che si veda da 100 m;
-- **triangolo in autostrada**: se non puoi spostarti sulla corsia d'emergenza o in piazzola, mettilo ad almeno **100 m**;
+- **triangolo in autostrada**: se non puoi spostarti sulla corsia d'emergenza o in piazzola, mettilo ad almeno **100 m**. Serve anche sulla corsia d'emergenza, di notte o con poca visibilità, se le luci di posizione non funzionano;
 - **gilet ad alta visibilità**: indossalo prima di scendere, anche sulla corsia d'emergenza;
 - **non** scendere in autostrada se non emergenza;
 - **sicurezza** sulla corsia di emergenza (no sulla carreggiata);

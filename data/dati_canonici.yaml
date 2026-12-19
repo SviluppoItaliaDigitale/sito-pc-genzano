@@ -420,7 +420,7 @@ dati:
 
   - id: triangolo-distanze
     dato: "Distanza del segnale mobile di pericolo (triangolo) dal veicolo fermo"
-    valore: "fuori dai centri abitati, quando il veicolo fermo non si vede bene (di giorno non nettamente visibile a 100 m, di notte con luci posteriori assenti o insufficienti), almeno 50 m dietro, visibile da 100 m; in autostrada e sulle strade extraurbane principali, se non ci si può spostare sulla corsia d'emergenza o in piazzola, almeno 100 m"
+    valore: "fuori dai centri abitati, quando il veicolo fermo non si vede bene (di giorno non nettamente visibile a 100 m, di notte con luci posteriori assenti o insufficienti), almeno 50 m dietro, visibile da 100 m; in autostrada e sulle strade extraurbane principali, se non ci si può spostare sulla corsia d'emergenza o in piazzola, almeno 100 m; lo stesso sulla banchina d'emergenza, di notte o con visibilità limitata, se le luci di posizione non funzionano"
     fonti:
       - nome: "Codice della Strada, art. 176, comma 8 (ACI)"
         url: "https://www.aci.it/fileadmin/cds/art-176.php"
