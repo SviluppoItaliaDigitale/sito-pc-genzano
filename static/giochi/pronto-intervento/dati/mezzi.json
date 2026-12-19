@@ -1,12 +1,12 @@
 {
- "_nota": "Mezzi veri del Gruppo comunale di Protezione Civile di Genzano di Roma (elenco: pagina Chi siamo e dati aperti del sito, letti il 17/12/2026). Livree ricopiate dalle foto pubblicate sul sito e da Castelli Notizie; VM90 senza foto: livrea provvisoria dichiarata. Capacità d'acqua dal sito; misure, masse, accessi e trazione di Atego e Actros sono STIME DI GIOCO (trazione integrale: indicazione di Alessandro del 17/12/2026, da confermare sulla carta di circolazione). Nessuna targa, nessuno stemma o logo disegnato: solo le scritte dei mezzi veri.",
+ "_nota": "Mezzi veri del Gruppo comunale di Protezione Civile di Genzano di Roma (elenco: pagina Chi siamo e dati aperti del sito, letti il 17/12/2026). Livree ricopiate dalle foto pubblicate sul sito e da Castelli Notizie; VM90 senza foto: livrea provvisoria dichiarata. Capacità d'acqua dal sito; misure, masse, accessi e trazione di Atego e Actros sono STIME DI GIOCO (trazione integrale: indicazione di Alessandro del 17/12/2026, da confermare sulla carta di circolazione). Defender M02: anno 1996 (indicazione di Alessandro del 19/12/2026); potenza 83 kW del 2.5 turbodiesel dell'epoca, dato indicativo da schede tecniche di vendita (carexpert.com.au, lette il 19/12/2026), carta di circolazione non letta. Nessuna targa, nessuno stemma o logo disegnato: solo le scritte dei mezzi veri. Atego AB01 con torre faro e generatore: allestimento indicato da Alessandro il 19/12/2026; modello, potenza e dimensioni della torre non noti, nessuna cifra sul generatore; misure e masse stime di gioco.",
  "provvisorio": false,
  "mezzi": [
   {
    "id": "defender-m02",
    "famiglia": "defender",
    "sigla": "M02",
-   "nome": "Land Rover Defender 130 (M02) con modulo antincendio da 600 litri",
+   "nome": "Land Rover Defender 130 del 1996 (M02) con modulo antincendio da 600 litri",
    "sagoma": "pickup",
    "trazione": "integrale",
    "luci_blu": true,
@@ -16,7 +16,7 @@
    "passo": 3.0,
    "massa_kg": 3000,
    "massa_carico_kg": 800,
-   "potenza_kw": 120,
+   "potenza_kw": 83,
    "vel_max_ms": 26,
    "sterzo_max_rad": 0.64,
    "cg_altezza_m": 0.95,
@@ -520,6 +520,162 @@
       "v0": 0.13,
       "v1": 0.3,
       "larg": 0.98
+     }
+    ]
+   },
+   "profilo": {
+    "parabrezza": [
+     [
+      0.99,
+      0.88
+     ],
+     [
+      0.99,
+      0.62
+     ]
+    ]
+   }
+  },
+  {
+   "id": "atego-ab01-faro",
+   "famiglia": "atego",
+   "sigla": "AB01",
+   "nome": "Mercedes Atego (AB01), polivalente con torre faro e generatore",
+   "allestimento": "faro",
+   "sagoma": "camion",
+   "trazione": "integrale",
+   "luci_blu": true,
+   "lunghezza": 7.4,
+   "larghezza": 2.45,
+   "altezza": 3.2,
+   "passo": 4.2,
+   "massa_kg": 12000,
+   "massa_carico_kg": 1500,
+   "potenza_kw": 170,
+   "vel_max_ms": 21,
+   "frenata_ms2": 6.2,
+   "resist_aria": 0.0006,
+   "sterzo_max_rad": 0.5,
+   "sterzo_vel_rif": 5.0,
+   "sterzo_rate": 2.4,
+   "cg_altezza_m": 1.55,
+   "cg_altezza_carico_m": 1.7,
+   "carreggiata_m": 2.0,
+   "guado_max_m": 0.5,
+   "scossone_fattore": 1.3,
+   "ribaltamento": {
+    "soglia": 0.62,
+    "guadagno": 2.6,
+    "recupero": 1.2
+   },
+   "accesso": {
+    "asfalto": true,
+    "bianca": true,
+    "stretta": false,
+    "vicolo": false
+   },
+   "ruoli": {
+    "faro": true,
+    "posti": 3
+   },
+   "livrea": {
+    "base": "#B8202E",
+    "tetto": "#B8202E",
+    "paraurti": "#f2f2f2",
+    "fasce": [
+     {
+      "y0": 0.13,
+      "y1": 0.2,
+      "colore": "#f4f4f4"
+     }
+    ],
+    "scritte": [
+     {
+      "testo": "PROTEZIONE CIVILE",
+      "u": 0.22,
+      "v": 0.86,
+      "dim": 0.055,
+      "colore": "#ffffff"
+     },
+     {
+      "testo": "GENZANO",
+      "u": 0.86,
+      "v": 0.4,
+      "dim": 0.07,
+      "colore": "#ffffff"
+     },
+     {
+      "testo": "CITTÀ di",
+      "u": 0.86,
+      "v": 0.49,
+      "dim": 0.03,
+      "colore": "#ffffff"
+     }
+    ],
+    "porte": [
+     0.75,
+     0.96
+    ],
+    "frontale": {
+     "testo": "PROTEZIONE CIVILE",
+     "colore": "#ffffff",
+     "v": 0.54,
+     "specchio": false
+    },
+    "paraurti_colore": "#f2f2f2",
+    "serrande": [
+     {
+      "u0": 0.1,
+      "u1": 0.33,
+      "v0": 0.3,
+      "v1": 0.8
+     },
+     {
+      "u0": 0.38,
+      "u1": 0.62,
+      "v0": 0.3,
+      "v1": 0.8
+     }
+    ],
+    "calandra": [
+     {
+      "colore": "#16181a",
+      "v0": 0.3,
+      "v1": 0.46,
+      "larg": 0.72
+     },
+     {
+      "colore": "#f2f2f2",
+      "v0": 0.13,
+      "v1": 0.3,
+      "larg": 0.98
+     }
+    ],
+    "carico": [
+     {
+      "tipo": "telaio",
+      "u0": 0.06,
+      "u1": 0.66,
+      "v0": 0.9,
+      "v1": 1.0,
+      "colore": "#c9ced3",
+      "larg": 0.9
+     },
+     {
+      "u0": 0.14,
+      "u1": 0.62,
+      "v0": 0.95,
+      "v1": 1.0,
+      "colore": "#d8b11e",
+      "larg": 0.12
+     },
+     {
+      "u0": 0.07,
+      "u1": 0.14,
+      "v0": 0.9,
+      "v1": 1.0,
+      "colore": "#f4f1e2",
+      "larg": 0.6
      }
     ]
    },

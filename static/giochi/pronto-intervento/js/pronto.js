@@ -29,6 +29,7 @@ function sa(m) {
   if (R.sacchi) v.push('porta ' + R.sacchi + ' sacchi di sabbia');
   if (R.traino) v.push('può trainare l\u2019idrovora carrellata');
   if (R.drone) v.push('squadra e drone');
+  if (R.faro) v.push('torre faro e generatore');
   v.push(R.posti + ' posti');
   v.push(a.bianca ? (a.stretta ? 'entra anche nelle strade bianche strette' : 'entra nelle strade bianche larghe') : 'solo strade asfaltate');
   return v.join('; ');
@@ -203,6 +204,14 @@ function passiDi(I, sim) {
       scelta('Nella via ci sono crepe sulle facciate e calcinacci a terra. Dove si ferma il mezzo?', [sc('Lontano dalle facciate danneggiate, all\u2019imbocco della via, lasciando libero il passaggio ai soccorsi', true), sc('Sotto il palazzo con le crepe più grandi, così si è vicini', false, 'sosta_sotto_facciata')]);
       scelta('Un signore dice che un vicino anziano è rimasto al terzo piano.', [sc('Si resta fuori, si dicono alla sala radio indirizzo e piano e si resta in contatto: entrano Vigili del Fuoco e soccorsi', true), sc('Si sale a vedere, in pochi minuti', false, 'entrare_edificio')]);
       scelta('Le persone in strada vogliono rientrare a prendere medicine e documenti.', [sc('Non si rientra: le si accompagna verso l\u2019area di attesa e si segnala alla sala che servono medicine', true), sc('Si dice che l\u2019edificio va bene perché la crepa è piccola', false, 'giudizio_agibilita'), sc('Li si lascia entrare, ma in fretta', false, 'rientro_casa')]);
+      break;
+    case 'blackout':
+      scelta('Il generatore della torre faro va acceso per illuminare il punto di assistenza. Dove si mette?', [sc('All\u2019aperto, accanto al mezzo, lontano da porte, finestre e prese d\u2019aria della casa di riposo, su un fondo stabile', true), sc('Nell\u2019atrio della casa di riposo, con il portone aperto: così è al riparo', false, 'generatore_chiuso'), sc('Sotto la finestra della sala comune, così il cavo è più corto', false, 'generatore_chiuso')]);
+      scelta('Si alza la torre faro. Che cosa si controlla prima?', [sc('La alza chi è formato sul manuale della torre: prima si guarda in alto che non ci siano cavi elettrici, nessuno resta sotto mentre sale e le luci si orientano lontano dalla strada', true), sc('Si alza subito sotto i cavi della strada: la torre è ferma sul mezzo', false, 'linee_aeree'), sc('Un volontario si mette sotto la torre per controllarla mentre sale', false, 'sotto_torre')]);
+      scelta('La direttrice chiede di attaccare il generatore all\u2019impianto della casa di riposo.', [sc('Non lo fanno i volontari: un collegamento all\u2019impianto di un edificio lo fa solo un elettricista abilitato. Il generatore alimenta la torre faro; la richiesta si passa alla sala radio', true), sc('Si infila la spina del generatore in una presa della casa', false, 'quadro_fai_da_te'), sc('Si stacca il contatore e si collega il generatore al quadro', false, 'quadro_fai_da_te')]);
+      scelta('Un vicino dice che sua madre, al secondo piano, usa un apparecchio per respirare che va a corrente, e la batteria si sta scaricando.', [sc('Si avvisa subito la sala radio, perché il caso arrivi a Comune, servizi sociali e ASL; se la signora respira male, è confusa, sviene o l\u2019apparecchio si ferma, si chiama subito il 112', true), sc('Si porta su una prolunga dal generatore della torre faro', false, 'salvavita_fai_da_te'), sc('Si aspetta il mattino: la corrente tornerà', false, 'salvavita_attesa')]);
+      scelta('Una famiglia si scalda in casa con un braciere. Il padre esce: ha mal di testa e nausea.', [sc('Si fanno uscire tutti all\u2019aria aperta, si chiama il 112 da fuori e nessuno rientra', true), sc('Si apre la finestra e restano in casa', false, 'co_in_casa')]);
+      scelta('Una signora anziana chiede: «Quando torna la luce?»', [sc('Ci si presenta, con la torcia rivolta verso terra: «Non so dirle quando torna. Le dico quello che so e torno a darle le novità appena ne ho»', true), sc('«Stia tranquilla, torna tra un\u2019ora»', false, 'orario_inventato'), sc('«Non è niente, è solo un po\u2019 di buio»', false, 'falsa_rassicurazione')]);
       break;
     case 'attesa':
       scelta('All\u2019area di attesa arriva gente dalle case vicine. Dove si mette la squadra?', [sc('All\u2019ingresso dell\u2019area, aperta e lontana da edifici, alberi, lampioni e linee elettriche, per accogliere chi arriva', true), sc('Contro il muro di un edificio, all\u2019ombra', false, 'sosta_sotto_facciata')]);

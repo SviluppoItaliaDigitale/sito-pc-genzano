@@ -89,7 +89,15 @@
    "racconto_forzato": 6,
    "previsione_personale": 8,
    "acqua_antincendio_da_bere": 12,
-   "mani_acqua_rubinetto": 6
+   "mani_acqua_rubinetto": 6,
+   "generatore_chiuso": 12,
+   "linee_aeree": 12,
+   "sotto_torre": 10,
+   "quadro_fai_da_te": 12,
+   "salvavita_fai_da_te": 12,
+   "salvavita_attesa": 12,
+   "co_in_casa": 12,
+   "orario_inventato": 6
   },
   "medaglie": {
    "oro_pulizia_min": 90,

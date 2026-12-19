@@ -673,6 +673,70 @@
    "perche": "Finché l’ASL non la dichiara di nuovo potabile, l’acqua del rubinetto può non essere sicura.",
    "fonte": "ISS EpiCentro, «Sicurezza dell’acqua e degli alimenti»; DPC, «Protezione civile in famiglia», p. 18",
    "ricorda": "Mani con sapone e acqua sicura."
+  },
+  "generatore_chiuso": {
+   "esito": "Il generatore è stato acceso al chiuso o sotto una finestra.",
+   "momento": "Minuto {tempo}, vicino a {luogo}.",
+   "diverso": "Tenerlo all’aperto, lontano da porte, finestre e prese d’aria, su un fondo stabile.",
+   "perche": "Il motore produce monossido di carbonio, un gas senza colore né odore che può uccidere: un generatore non si usa mai in un luogo chiuso o semichiuso, nemmeno con porte e finestre aperte.",
+   "fonte": "ISS EpiCentro, «Monossido di carbonio» (letto il 19/12/2026); E-Distribuzione, opuscolo «Gruppi elettrogeni familiari» (letto il 19/12/2026); fondo stabile: regola di gioco",
+   "ricorda": "Generatore sempre fuori."
+  },
+  "linee_aeree": {
+   "esito": "La torre faro è stata alzata sotto i cavi elettrici.",
+   "momento": "Minuto {tempo}, vicino a {luogo}.",
+   "diverso": "Prima di alzarla guardare in alto e mettere il mezzo lontano dai cavi aerei.",
+   "perche": "Vicino ai cavi aerei non si lavora: se il palo li tocca o si avvicina troppo, la corrente può passare al mezzo e a chi lo tocca.",
+   "fonte": "D.Lgs. 81/2008, art. 83 (Normattiva, letto il 19/12/2026); luci orientate lontano dalla strada: regola di gioco",
+   "ricorda": "Prima guarda in alto."
+  },
+  "sotto_torre": {
+   "esito": "Un volontario è rimasto sotto la torre faro mentre saliva.",
+   "momento": "Minuto {tempo}, vicino a {luogo}.",
+   "diverso": "Alzarla e abbassarla con tutti lontani, seguendo il manuale della torre; la usa chi è formato.",
+   "perche": "Il palo e le lampade sono un carico sospeso: se qualcosa cede, cade su chi sta sotto.",
+   "fonte": "D.Lgs. 81/2008, art. 3-bis (attrezzature secondo le indicazioni del fabbricante; Normattiva, letto il 19/12/2026); nessuno sotto: regola di gioco dichiarata",
+   "ricorda": "Nessuno sotto la torre."
+  },
+  "quadro_fai_da_te": {
+   "esito": "Il generatore è stato collegato all’impianto dell’edificio.",
+   "momento": "Minuto {tempo}, vicino a {luogo}.",
+   "diverso": "Il generatore alimenta solo la torre faro e gli attrezzi della squadra; il collegamento a un edificio lo fa un elettricista abilitato.",
+   "perche": "Collegato male, il generatore manda corrente anche verso la rete: può colpire chi ripara i cavi e può guastarsi quando la luce torna. Il contatore va sezionato e servono le protezioni giuste.",
+   "fonte": "E-Distribuzione, opuscolo «Gruppi elettrogeni familiari» (letto il 19/12/2026); chi può collegarlo: regola di gioco dichiarata; ritorno della corrente in rete: principio tecnico, non scritto nell’opuscolo",
+   "ricorda": "Al quadro ci pensa l’elettricista."
+  },
+  "salvavita_fai_da_te": {
+   "esito": "Si è portata una prolunga dal generatore a un apparecchio per respirare.",
+   "momento": "Minuto {tempo}, vicino a {luogo}.",
+   "diverso": "Avvisare subito la sala radio perché il caso arrivi a Comune, servizi sociali e ASL; chiamare subito il 112 se la persona respira male, è confusa, sviene o l’apparecchio si ferma.",
+   "perche": "Un apparecchio salvavita non si alimenta con soluzioni improvvisate: se si spegne o va male, la persona resta senza aiuto. Non è garantito che la corrente torni in fretta: i criteri con cui i gestori riallacciano chi usa questi apparecchi non sono uguali per tutti, quindi non si aspetta e non ci si affida a quello.",
+   "fonte": "ARERA, documento per la consultazione 455/2026/R/com, § 7.10 (procedure di rialimentazione eterogenee; documento in consultazione, letto il 19/12/2026); avvisare la sala radio e chiamare il 112: buona prassi dichiarata, parere del medico del gioco",
+   "ricorda": "Salvavita: sala radio e 112."
+  },
+  "salvavita_attesa": {
+   "esito": "Si è aspettato il mattino con una persona che dipende da un apparecchio a corrente.",
+   "momento": "Minuto {tempo}, vicino a {luogo}.",
+   "diverso": "Avvisare subito la sala radio perché il caso arrivi a Comune, servizi sociali e ASL; chiamare subito il 112 se la persona respira male, è confusa, sviene o l’apparecchio si ferma.",
+   "perche": "Quando la batteria finisce l’apparecchio si ferma: non si sa quando tornerà la corrente, quindi non si aspetta.",
+   "fonte": "ARERA, documento per la consultazione 455/2026/R/com, § 7.10 (procedure di rialimentazione eterogenee; documento in consultazione, letto il 19/12/2026); avvisare la sala radio e chiamare il 112: buona prassi dichiarata, parere del medico del gioco",
+   "ricorda": "Salvavita: non si aspetta."
+  },
+  "co_in_casa": {
+   "esito": "Una famiglia con mal di testa e nausea è rimasta in casa con il braciere.",
+   "momento": "Minuto {tempo}, vicino a {luogo}.",
+   "diverso": "Farli uscire tutti all’aria aperta, chiamare il 112 da fuori e non rientrare.",
+   "perche": "Mal di testa, vertigini, debolezza e nausea con un braciere, un fornello a gas usato per scaldare o un generatore acceso possono essere segni di monossido di carbonio. Aprire la finestra non basta: bisogna uscire all’aria aperta.",
+   "fonte": "ISS EpiCentro, «Monossido di carbonio» (letto il 19/12/2026): sintomi; mai griglie a carbone, barbecue o fornelli da campeggio in casa (il braciere è lo stesso tipo di rischio); uscire all’aria aperta e chiamare il 112 da fuori: buona prassi dichiarata (l’ISS indica di rivolgersi subito a un pronto soccorso)",
+   "ricorda": "Mal di testa e fuoco in casa? Fuori tutti."
+  },
+  "orario_inventato": {
+   "esito": "Si è detto un orario di ritorno della luce che non si conosceva.",
+   "momento": "Minuto {tempo}, vicino a {luogo}.",
+   "diverso": "Dire con onestà che cosa si sa e che cosa no, e quando si torneranno a dare notizie.",
+   "perche": "Un orario inventato che non si avvera fa perdere fiducia; le notizie sul guasto le dà il gestore della rete.",
+   "fonte": "OMS, «Psychological First Aid: guide for field workers» (2011), pp. 15 e 28",
+   "ricorda": "Solo ciò che si sa."
   }
  },
  "fine": {
