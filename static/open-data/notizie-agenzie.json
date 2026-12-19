@@ -5,11 +5,77 @@
    "https://www.ansa.it/sito/notizie/cronaca/cronaca_rss.xml",
    "https://www.adnkronos.com/RSS_PrimaPagina.xml"
   ],
-  "generato": "2026-12-19T20:28:02+00:00",
+  "generato": "2026-12-19T23:19:25+00:00",
   "nota": "Titoli e link dai feed RSS pubblici delle agenzie, con attribuzione. Copia locale per lettura same-origin dalla Sala situazioni."
  },
  "count": 30,
  "notizie": [
+  {
+   "data": "2026-12-19T22:43:41+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Ballando, Ravagnani 'rimprovera' d'Urso e la giurata ricorda Lucarelli: \"Come lo scorso anno\"",
+   "url": "https://www.adnkronos.com/spettacoli/ravagnani-durso-ballando-con-le-stelle-cosa-e-successo_5FW5dbWLRCzXVeFBdo7aTB"
+  },
+  {
+   "data": "2026-12-19T22:40:59+00:00",
+   "fonte": "ANSA",
+   "titolo": "La Juve batte 3-0 la Roma all'Olimpico CRONACA e FOTO Milan-Como termina 1-1 Al Sassuolo il derby salvezza con il Parma",
+   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/19/la-juve-batte-3-0-la-roma-allolimpico-cronaca-e-foto-milan-como-termina-1-1-al-sassuolo_3c30e99d-b3d1-42db-bc30-31fca60a0402.html"
+  },
+  {
+   "data": "2026-12-19T22:39:08+00:00",
+   "fonte": "ANSA",
+   "titolo": "Piantedosi a Lampedusa: 'Nessuna sottovalutazione'. Il bilancio sale a 19 morti",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/naufragio-a-lampedusa-i-morti-salgono-a-19.-piantedosi-nessuna-sottovalutazione_2cc5aef9-708c-4b5d-84ef-2ec78846f88c.html"
+  },
+  {
+   "data": "2026-12-19T22:12:00+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Infortunio a Ballando per Noemi Bocchi, salta l'esibizione finale? Pernice rassegnato: \"Speriamo\"",
+   "url": "https://www.adnkronos.com/spettacoli/noemi-bocchi-ballando-con-le-stelle_2QFRBpobVnAo1d6oCzShoP"
+  },
+  {
+   "data": "2026-12-19T22:11:41+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Roma-Juve 0-3, contestazione per i giallorossi all'Olimpico: tutti i giocatori sotto la Curva",
+   "url": "https://www.adnkronos.com/sport/roma-juve-contestazione-olimpico-giallorossi-cosa-e-successo_7cLrC6vTyZgetxjfUGqtLx"
+  },
+  {
+   "data": "2026-12-19T21:56:38+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Ballando con le stelle, d'Urso parla e Mariotto... finge di dormire: il dettaglio che non sfugge",
+   "url": "https://www.adnkronos.com/spettacoli/mariotto-durso-ballando-finale_6JJP419nZNwNL0eaQBBXwP"
+  },
+  {
+   "data": "2026-12-19T21:21:42+00:00",
+   "fonte": "ANSA",
+   "titolo": "Donna uccisa a Benevento con colpi alla testa, ascoltato il marito",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/donna-morta-a-benevento-gli-investigatori-stanno-ascoltando-il-marito_25d00123-651b-426c-9b3b-29a3970ff1a6.html"
+  },
+  {
+   "data": "2026-12-19T20:48:21+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Francia, 73mila manifestanti in piazza contro il carovita: 662 fermi",
+   "url": "https://www.adnkronos.com/internazionale/esteri/manifestazioni-contro-carovita-francia_4tXXbaPgkCUsVvrxgibkj2"
+  },
+  {
+   "data": "2026-12-19T20:44:03+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "'È violento', trasferito in carcere il 16enne dei blitz in minicar",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/e-violento-trasferito-in-carcere-il-16enne-dei-blitz-in-minicar_39d8b4d2-aa89-42e8-96bd-6546d22256e0.html"
+  },
+  {
+   "data": "2026-12-19T20:32:07+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Ballando con le stelle, come votare in finale? RaiPlay e social, regole e cosa sapere",
+   "url": "https://www.adnkronos.com/spettacoli/ballando-come-si-vota-raiplay-social_4AEcn5fU2cAbDWOBEFrnE3"
+  },
+  {
+   "data": "2026-12-19T20:30:16+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "Imbratta e rompe statue a Villa Albani Torlonia, danni per 11 milioni euro",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/imbratta-e-rompe-statue-a-villa-albani-torlonia-danni-per-11-milioni-euro_135e3560-cc90-47e4-8d33-1a606ca906ac.html"
+  },
   {
    "data": "2026-12-19T20:20:19+00:00",
    "fonte": "ANSA",
@@ -29,12 +95,6 @@
    "url": "https://www.ansa.it/sito/notizie/politica/2026/12/19/e-morta-ersilia-salvato-e-stata-vicepresidente-del-senato-_557ffcb8-d2d2-41ad-b705-7e0b7b7970cf.html"
   },
   {
-   "data": "2026-12-19T20:16:41+00:00",
-   "fonte": "ANSA",
-   "titolo": "Donna uccisa a Benevento con colpi alla testa, ascoltato il marito",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/donna-morta-a-benevento-gli-investigatori-stanno-ascoltando-il-marito_25d00123-651b-426c-9b3b-29a3970ff1a6.html"
-  },
-  {
    "data": "2026-12-19T20:15:47+00:00",
    "fonte": "ANSA",
    "titolo": "Nuova strage a Gaza, uccisa una famiglia in un campo rifugiati",
@@ -47,16 +107,16 @@
    "url": "https://www.adnkronos.com/sport/maignan-milan-como-critica-arbitro-infortunio-gila_7JfIL90LBWHKrkQ8OoxoTt"
   },
   {
-   "data": "2026-12-19T20:11:00+00:00",
-   "fonte": "ANSA",
-   "titolo": "Serie A: Roma-Juventus 0-1 DIRETTA e FOTO",
-   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/19/serie-a-roma-juventus-0-0-diretta-e-foto_3c30e99d-b3d1-42db-bc30-31fca60a0402.html"
-  },
-  {
    "data": "2026-12-19T19:50:47+00:00",
    "fonte": "ANSA",
    "titolo": "Meloni rinnova il Comitato di bioetica, entra Susanna Tamaro",
    "url": "https://www.ansa.it/sito/notizie/politica/2026/12/19/meloni-rinnova-il-comitato-di-bioetica-vescovi-confermato-presidente-entra-susanna-tamaro_d0764ad0-a1a8-40cf-9cbc-472ced255276.html"
+  },
+  {
+   "data": "2026-12-19T19:49:28+00:00",
+   "fonte": "ANSA",
+   "titolo": "Meloni difende il condono, sul Ponte l'ultimo scontro della manovra",
+   "url": "https://www.ansa.it/sito/notizie/politica/2026/12/19/meloni-nessun-condono-per-nuovi-abusi-solo-ordine-dove-altri_aaa32bfc-b2ce-4a94-ae23-409efe45b707.html"
   },
   {
    "data": "2026-12-19T19:49:04+00:00",
@@ -67,7 +127,7 @@
   {
    "data": "2026-12-19T19:32:00+00:00",
    "fonte": "ADNKRONOS",
-   "titolo": "Protesta a Tel Aviv contro governo Eisenkot. Netanyahu: \"Non ci arrenderemo\"",
+   "titolo": "Israele, manifestanti anti-Eisenkot bloccano autostrada: scontri con la polizia",
    "url": "https://www.adnkronos.com/internazionale/esteri/israele-protesta-governo-eisenkot-oggi_NYvKBAs11TzQbLI816NlW"
   },
   {
@@ -77,27 +137,15 @@
    "url": "https://www.adnkronos.com/spettacoli/club-1-hunziker-game-show_5IVEdYTDvuIik3mFaNqlin"
   },
   {
-   "data": "2026-12-19T19:20:51+00:00",
-   "fonte": "ANSA",
-   "titolo": "Naufragio a Lampedusa, i morti salgono a 19.&nbsp; Piantedosi: 'Nessuna sottovalutazione'&nbsp;",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/naufragio-a-lampedusa-i-morti-salgono-a-19.-piantedosi-nessuna-sottovalutazione_2cc5aef9-708c-4b5d-84ef-2ec78846f88c.html"
-  },
-  {
    "data": "2026-12-19T19:15:00+00:00",
    "fonte": "ADNKRONOS",
    "titolo": "SuperEnalotto, numeri vincenti oggi sabato 19 dicembre: la combinazione e le quote",
    "url": "https://www.adnkronos.com/cronaca/superenalotto-estrazione-oggi-numeri-vincenti-quote-jackpot_6TksLCnq5k4N8itRdP9van"
   },
   {
-   "data": "2026-12-19T18:52:47+00:00",
-   "fonte": "ANSA",
-   "titolo": "Dal fondo per Crans all'indipendenza economica delle donne, le novità della manovra",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/19/dal-fondo-per-crans-allindipendenza-economica-delle-donne-le-novita-della_0539bc14-3c69-4056-9747-187054ea5f5f.html"
-  },
-  {
    "data": "2026-12-19T18:50:00+00:00",
    "fonte": "ADNKRONOS",
-   "titolo": "Serie A, oggi Roma-Juve 0-1: Kolo Muani firma il vantaggio bianconero - Diretta",
+   "titolo": "Roma-Juve 0-3, tris bianconero all'Olimpico e Spalletti torna a -6 dal quarto posto",
    "url": "https://www.adnkronos.com/sport/diretta-roma-juve-oggi-serie-a-live_71WV6A7Ar9gxmQk8LdxDan"
   },
   {
@@ -111,12 +159,6 @@
    "fonte": "ANSA CRONACA",
    "titolo": "A Parigi e in diverse città francesi manifestazioni sotto alta tensione",
    "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/a-parigi-e-in-diverse-citta-francesi-manifestazioni-sotto-alta-tensione_dbee4f23-91c4-42e9-a9e5-cd5bf445f961.html"
-  },
-  {
-   "data": "2026-12-19T18:11:48+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "F1, Aci celebra Antonelli a Imola con trofeo kart che lo laureò campione d'Europa",
-   "url": "https://www.adnkronos.com/sport/f1-aci-celebra-antonelli-a-imola-con-trofeo-kart-che-lo-laureo-campione-deuropa_5iotmG4t88z7J6Gfito0Ll"
   },
   {
    "data": "2026-12-19T18:10:34+00:00",
@@ -137,24 +179,6 @@
    "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/processo-cutro-consulente-ong-il-peggioramento-del-mare-non-era-imprevedibile_5ffddb99-f937-4e14-8f34-cf89cfb3305c.html"
   },
   {
-   "data": "2026-12-19T17:56:19+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Morto Cesare Mazzonis, fu direttore artistico della Scala e del Maggio",
-   "url": "https://www.adnkronos.com/spettacoli/morto-cesare-mazzonis-chi-era_6Iaj4UqxmhBwS2ntZD6yva"
-  },
-  {
-   "data": "2026-12-19T17:56:12+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "\"Sono la più felice del mondo\", Sinner sorprende una piccola fan con... una volpe",
-   "url": "https://www.adnkronos.com/sport/jannik-volpe-tifosa-ucraina-sasha_48qWC33ST7N7yoT2dhgCXR"
-  },
-  {
-   "data": "2026-12-19T17:56:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Milan-Como, allo stadio c'è anche Sinner (senza stampelle): l'incontro con Cardinale e Ibrahimovic",
-   "url": "https://www.adnkronos.com/sport/milan-como-sinner-stadio-senza-stampelle-ibrahimovic-cardinale_2m1GZDqthCU91QCzavYZXV"
-  },
-  {
    "data": "2026-12-19T17:53:43+00:00",
    "fonte": "ANSA",
    "titolo": "Resta in carcere l'aggressore della studentessa a Milano",
@@ -165,30 +189,6 @@
    "fonte": "ANSA CRONACA",
    "titolo": "Incendio in un'abitazione a Livorno, morti marito e moglie",
    "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/-incendio-in-abitazione-a-livorno-morti-marito-e-moglie_7d1f78fa-c901-4163-9213-54fd5f0eba4d.html"
-  },
-  {
-   "data": "2026-12-19T17:50:05+00:00",
-   "fonte": "ANSA",
-   "titolo": "'È violento', trasferito in carcere il 16enne dei blitz in minicar",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/banda-della-minicar-16enne-trasferito-dalla-comunita-in-carcere.-e-violento_d886e66b-4fca-4a3d-8a59-7aa1c2b4efa7.html"
-  },
-  {
-   "data": "2026-12-19T17:47:02+00:00",
-   "fonte": "ANSA",
-   "titolo": "Libero dopo 30 anni e 3 'ultimi pasti' nel braccio della morte",
-   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/19/libero-dopo-30-anni-e-3-ultimi-pasti-nel-braccio-della-morte_a4db5f93-dc38-425a-8373-e072c78af40c.html"
-  },
-  {
-   "data": "2026-12-19T17:42:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Roma, entra a Villa Albani Torlonia e distrugge opere d'arte per 11 milioni di euro: arrestato",
-   "url": "https://www.adnkronos.com/cronaca/entra-villa-albani-torlonia-distrugge-statue-opere-darte-roma-oggi_2oUtXilCu5CUzJGq0ALE8L"
-  },
-  {
-   "data": "2026-12-19T17:38:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Milan-Como, grave infortunio e lacrime per Gila: il difensore rossonero lascia il campo in barella",
-   "url": "https://www.adnkronos.com/sport/milan-como-grave-infortunio-gila-condizioni-come-sta_3WzfE81DOBO1IHrCDk4U3J"
   }
  ]
 }
