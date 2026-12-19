@@ -25,17 +25,17 @@ build:
 
 ## Cosa è successo
 
-Sabato 20 giugno 2026 IT-alert ha fatto una **prova** nelle Marche. Il Dipartimento della Protezione Civile ha programmato il messaggio alle 11:20.
+Sabato 20 giugno 2026 IT-alert fa una **prova** nelle Marche. Il Dipartimento della Protezione Civile ha programmato il messaggio alle 11:20.
 
 La prova immagina che una grande **diga** crolli. La diga è quella di **Castreccioni**. Non c'è nessun pericolo vero.
 
-Il messaggio è arrivato in **14 comuni** delle province di Ancona e Macerata.
+La prova riguarda **14 comuni** delle province di Ancona e Macerata.
 
 ## Come si riconosce un messaggio di prova
 
 Il testo comincia e finisce con le parole **TEST TEST**. Dice che il messaggio è una prova. Poi manda al sito di IT-alert.
 
-Sul sito si può leggere il messaggio che arriverebbe in un pericolo vero. Si può anche compilare un **questionario**. Il Dipartimento chiede di rispondere anche a chi non ha ricevuto il messaggio.
+Sul sito si può leggere il messaggio che arriverebbe in un pericolo vero. Si può anche compilare un **questionario**. Il Dipartimento chiede di rispondere anche a chi non riceve il messaggio.
 
 ## A cosa servono le prove
 
