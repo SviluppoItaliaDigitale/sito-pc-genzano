@@ -15,6 +15,7 @@ social: false
 social_citazione: ""
 social_punti: []
 draft: false
+versione_facile: "2026-06-20-it-alert-test-diga-castreccioni-facile"
 ---
 
 Sabato 20 giugno 2026 il sistema di allarme pubblico **IT-alert** fa un test nelle Marche. Lo scenario simulato è il **collasso della Diga di Castreccioni**, tra le province di Ancona e Macerata. Il Dipartimento della Protezione Civile ha programmato l'invio del messaggio di prova alle 11:20. Il messaggio riguarda l'area che un'eventuale onda di piena potrebbe raggiungere.
