@@ -68,6 +68,8 @@ La preparazione riguarda anche ciascuno di noi:
 - se hai sintomi di una malattia respiratoria o febbre, **resta a casa** e chiama il tuo medico. Se hai difficoltà respiratoria grave o un malessere improvviso e serio, chiama il **112**;
 - **informati solo da fonti ufficiali**: Ministero della Salute, Istituto Superiore di Sanità, Regione Lazio, ASL. Non condividere notizie non verificate.
 
+Vaccinazioni, igiene delle mani e respiratoria e «restare a casa con i sintomi» sono le indicazioni dell'Istituto Superiore di Sanità per le malattie respiratorie ([EpiCentro, «Influenza»](https://www.epicentro.iss.it/influenza/influenza)).
+
 In questi giorni circola l'influenza stagionale: le indicazioni sono nella nostra scheda sull'[influenza di dicembre e gennaio](/comunicazioni/2026-12-18-influenza-picco-stagionale/).
 
 ## Per approfondire
@@ -82,6 +84,7 @@ In questi giorni circola l'influenza stagionale: le indicazioni sono nella nostr
 **Fonti istituzionali**
 
 - [INMI Lazzaro Spallanzani — sito ufficiale](https://www.inmi.it/).
+- [Istituto Superiore di Sanità, EpiCentro — Influenza](https://www.epicentro.iss.it/influenza/influenza) — prevenzione e vaccinazione.
 - [CDC, Public Health Image Library — foto n. 10728, laboratorio di livello 4](https://phil.cdc.gov/Details.aspx?pid=10728) (in inglese, pubblico dominio).
 - [Organizzazione Mondiale della Sanità — Manuale di biosicurezza nei laboratori, quarta edizione](https://www.who.int/publications/i/item/9789240011311) (in inglese).
 
