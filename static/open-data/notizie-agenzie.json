@@ -5,34 +5,58 @@
    "https://www.ansa.it/sito/notizie/cronaca/cronaca_rss.xml",
    "https://www.adnkronos.com/RSS_PrimaPagina.xml"
   ],
-  "generato": "2026-12-18T22:20:06+00:00",
+  "generato": "2026-12-19T01:33:19+00:00",
   "nota": "Titoli e link dai feed RSS pubblici delle agenzie, con attribuzione. Copia locale per lettura same-origin dalla Sala situazioni."
  },
  "count": 30,
  "notizie": [
   {
-   "data": "2026-12-18T21:47:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Luigi Mangione condannato a 35 anni e 4 mesi di carcere: uccise l'amministratore delegato di UnitedHealthcare",
-   "url": "https://www.adnkronos.com/internazionale/esteri/luigi-mangione-processo-omicidio-ad-brian-thompson_XfqH6lg6BATUoUNvfA7vV"
+   "data": "2026-12-19T00:54:22+00:00",
+   "fonte": "ANSA",
+   "titolo": "Manovra: via libera al silenzio-assenso, ma fallisce l'ultimo blitz sul condono",
+   "url": "https://www.ansa.it/sito/notizie/politica/2026/12/18/manovra-ok-della-commissione-allemendamento-sul-condono-ce-il-silenzio-assenso_0dd98c5d-e9e9-4b8c-ba69-a8831ec6bb98.html"
   },
   {
-   "data": "2026-12-18T21:41:26+00:00",
+   "data": "2026-12-18T23:49:00+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Centrosinistra, ricerca dell'intesa continua. Schlein: \"Non permetterò che l'unità venga meno\"",
+   "url": "https://www.adnkronos.com/politica/centrosinistra-ricerca-intesa-programmi_6V6Li1EV4AszkhTcqzy2aP"
+  },
+  {
+   "data": "2026-12-18T23:11:20+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Ucraina, Zelensky: \"Possibili nuovi colloqui con Usa e Russia ad Abu Dhabi dopo Capodanno\"",
+   "url": "https://www.adnkronos.com/internazionale/esteri/ucraina-zelensky-tavolo-abu-dhabi-usa-russia-dopo-capodanno_73hFkrvCJ6qyRvTonFYjl"
+  },
+  {
+   "data": "2026-12-18T23:05:00+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Migranti, naufragio a Lampedusa: gommone contro gli scogli, 16 morti. Piantedosi oggi sull'isola",
+   "url": "https://www.adnkronos.com/cronaca/naufragio-lampedusa-oggi-piantedosi-isola-ultime-notizie_6haBbW69Q8djNmI3WIxlYF"
+  },
+  {
+   "data": "2026-12-18T23:00:21+00:00",
    "fonte": "ANSA",
-   "titolo": "L'Inter risponde alla Lazio con un'altra goleada, i nerazzurri si impongono a Lecce 5-1",
-   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/18/linter-risponde-alla-lazio-con-unaltra-goleada-i-nerazzurri-si-impongono-a-lecce_a8a6d264-51f3-4d9c-970f-aa702f477687.html"
+   "titolo": "Luigi Mangione condannato a poco più di 35 anni di carcere",
+   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/18/luigi-mangione-condannato-a-poco-piu-di-35-anni-di-carcere_9cb06a4e-4ae6-4c49-a2ad-9f4ffc86cdfe.html"
+  },
+  {
+   "data": "2026-12-18T22:16:34+00:00",
+   "fonte": "ANSA",
+   "titolo": "A Frosinone una Lazio da scudetto, l'Inter risponde. Attesa per Milan-Como",
+   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/18/a-frosinone-una-lazio-da-scudetto-linter-risponde.-attesa-per-milan-como_a8a6d264-51f3-4d9c-970f-aa702f477687.html"
+  },
+  {
+   "data": "2026-12-18T21:47:00+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Luigi Mangione condannato a 35 anni e mezzo di carcere: uccise l'amministratore delegato di UnitedHealthcare",
+   "url": "https://www.adnkronos.com/internazionale/esteri/luigi-mangione-processo-omicidio-ad-brian-thompson-oggi_XfqH6lg6BATUoUNvfA7vV"
   },
   {
    "data": "2026-12-18T21:39:37+00:00",
    "fonte": "ANSA",
    "titolo": "Aggredita dal pitbull di famiglia, 52enne muore a Latina",
    "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/18/aggredita-dal-pitbull-di-famiglia-52enne-muore-a-latina_06d5701d-4888-42a7-9158-d552d5966733.html"
-  },
-  {
-   "data": "2026-12-18T21:30:53+00:00",
-   "fonte": "ANSA",
-   "titolo": "++ Luigi Mangione condannato a 35 anni di carcere ++",
-   "url": "https://www.ansa.it/sito/notizie/flash/2026/12/18/-luigi-mangione-condannato-a-35-anni-di-carcere-_42fc62c8-4db3-4070-aae3-dee180c39318.html"
   },
   {
    "data": "2026-12-18T21:23:38+00:00",
@@ -65,12 +89,6 @@
    "url": "https://www.ansa.it/sito/notizie/cultura/2026/12/18/addio-genevieve-bujold-lanna-bolena-da-oscar-a-70-anni-una-scena-di-nudo_490d8038-a27f-4814-97bd-fc260e5947d9.html"
   },
   {
-   "data": "2026-12-18T19:55:05+00:00",
-   "fonte": "ANSA",
-   "titolo": "Manovra: via libera al silenzio-assenso, ma fallisce l'ultimo blitz sul condono",
-   "url": "https://www.ansa.it/sito/notizie/politica/2026/12/18/manovra-ok-della-commissione-allemendamento-sul-condono-ce-il-silenzio-assenso_0dd98c5d-e9e9-4b8c-ba69-a8831ec6bb98.html"
-  },
-  {
    "data": "2026-12-18T19:49:00+00:00",
    "fonte": "ADNKRONOS",
    "titolo": "Corteo Askatasuna a Torino, scontri tra manifestanti e polizia: lancio di bombe carta, razzi e lacrimogeni",
@@ -93,12 +111,6 @@
    "fonte": "ADNKRONOS",
    "titolo": "Vaiolo delle scimmie, Oms: \"Primo focolaio a trasmissione eterosessuale in Europa, 5 casi in Germania\"",
    "url": "https://www.adnkronos.com/internazionale/esteri/vaiolo-scimmie-oms-focolaio-eterosessuale-germania_3bHk5rhlj1S4LQEb74sFU0"
-  },
-  {
-   "data": "2026-12-18T19:20:38+00:00",
-   "fonte": "ANSA",
-   "titolo": "Stati Uniti: il giorno del giudizio per Luigi Mangione, rischia l'ergastolo",
-   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/18/attesa-la-sentenza-per-luigi-mangione-i-fan-gia-in-fila-davanti-al-tribunale_9cb06a4e-4ae6-4c49-a2ad-9f4ffc86cdfe.html"
   },
   {
    "data": "2026-12-18T19:20:00+00:00",
@@ -177,18 +189,6 @@
    "fonte": "ANSA",
    "titolo": "Gli assistenti sociali: 'I bimbi della famiglia nel bosco regrediscono dopo le visite ai genitori'",
    "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/18/gli-assistenti-sociali-i-bimbi-della-famiglia-nel-bosco-regrediscono-dopo_dffa2c28-7a66-4532-9b6b-4d0e16d477fb.html"
-  },
-  {
-   "data": "2026-12-18T18:24:03+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Allerta Mers in Cina, 3 casi e un morto nello Xinjiang",
-   "url": "https://www.adnkronos.com/internazionale/esteri/allerta-mers-cina-oggi_3popePuClqXQtU7JTh0ffV"
-  },
-  {
-   "data": "2026-12-18T18:18:17+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Incidente aliscafo, un membro dell'equipaggio indagato",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/18/incidente-aliscafo-un-membro-dellequipaggio-indagato_f9357862-f194-4da4-83ea-e43b3cfb1dd6.html"
   }
  ]
 }
