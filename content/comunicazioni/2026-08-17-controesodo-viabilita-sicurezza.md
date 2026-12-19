@@ -35,7 +35,7 @@ Il **controesodo** è il fenomeno dei rientri dalle vacanze estive. I primi flus
 
 ## In caso di incidente
 
-1. **Mettere** in sicurezza: accendere frecce, indossare giubbotto rifrangente prima di scendere, posizionare triangolo a 50 metri.
+1. **Mettere** in sicurezza: accendere frecce, indossare giubbotto rifrangente prima di scendere, posizionare il triangolo ad almeno 50 metri (in autostrada almeno 100 metri) se l'auto resta sulla carreggiata.
 2. **Chiamare il 112** per persone ferite.
 3. **Non attraversare** la carreggiata senza necessità.
 4. **Raccogliere** dati e foto per la compilazione del modulo CID.

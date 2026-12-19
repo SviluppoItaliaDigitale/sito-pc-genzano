@@ -40,7 +40,7 @@ Dopo Ferragosto molte persone tornano a casa. Le strade sono più trafficate. Qu
 ## Se hai un incidente
 
 1. Accendi le frecce. Metti il giubbotto. Poi scendi.
-2. Posiziona il triangolo a 50 metri dall'auto.
+2. Metti il triangolo almeno a 50 metri dall'auto. In autostrada almeno a 100 metri.
 3. Chiama il 112, il numero unico di emergenza, se ci sono feriti.
 4. Non attraversare la carreggiata senza bisogno.
 5. Fai le foto e raccogli i dati per il modulo CID (il documento di incidente).

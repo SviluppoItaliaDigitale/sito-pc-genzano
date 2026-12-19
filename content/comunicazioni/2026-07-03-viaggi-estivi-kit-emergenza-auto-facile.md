@@ -110,7 +110,7 @@ I bambini e gli anziani soffrono di più il caldo.
 2. Accosta a destra, fuori dalla strada.
 3. Scendi **dal lato destro** (lontano dal traffico).
 4. Metti il **giubbotto arancione** prima di uscire dall'auto.
-5. Metti il **triangolo** a 50 metri dietro l'auto (150 metri in autostrada).
+5. Metti il **triangolo** almeno a 50 metri dietro l'auto. In autostrada almeno a 100 metri.
 6. Allontanati dalla carreggiata con tutti.
 7. Chiama il **soccorso stradale** della tua assicurazione.
 8. Se c'è pericolo, chiama il **112**, il numero unico di emergenza.

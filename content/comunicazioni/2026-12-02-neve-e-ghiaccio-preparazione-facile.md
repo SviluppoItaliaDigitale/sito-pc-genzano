@@ -37,7 +37,7 @@ Tieni queste cose a casa:
 
 ### In auto
 
-- Metti i pneumatici invernali. Sono obbligatori dal 15 novembre.
+- Su alcune strade servono le gomme da neve o le catene in auto. Lo dicono i cartelli.
 - Tieni le catene nel bagagliaio.
 - Controlla il liquido antigelo.
 - Porta raschietto e spazzola per il parabrezza.

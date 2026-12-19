@@ -51,7 +51,7 @@ Le condizioni previste giorno per giorno sono nei bollettini del **Centro Funzio
 - **monossido di carbonio**: rilevatore testato.
 
 #### Auto
-- **pneumatici** invernali (obbligatori dal 15 novembre);
+- **pneumatici invernali o catene a bordo** dove un'ordinanza lo impone, di norma dal 15 novembre al 15 aprile (lo indicano i cartelli);
 - **catene** a bordo;
 - **liquido antigelo** al massimo;
 - **batteria** controllata;
