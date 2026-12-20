@@ -1,7 +1,7 @@
 ---
 title: "Marche, 15 settembre 2022: garage, piano terra e auto, dove l'alluvione ha colpito"
 date: 2027-09-15
-description: "Cinque anni fa l'alluvione nelle Marche fece 12 vittime. Metà erano in garage o al piano terra, l'altra metà quasi tutte in auto. Che cosa dice questo dato."
+description: "Cinque anni fa l'alluvione nelle Marche. Delle vittime di cui il CNR-IRPI ha ricostruito le circostanze, sei erano in garage o al piano terra, cinque in auto. Che cosa dice questo dato."
 badge: "Prevenzione"
 canale: "approfondimenti"
 priorita: "normale"
@@ -17,24 +17,24 @@ lis_section: "rischio-idrogeologico"
 social_citazione: "Non scendere in garage o in cantina per salvare l'auto: l'acqua sale più in fretta di quanto sembri."
 social_punti:
   - "La sera del 15 settembre 2022 fino a 400 millimetri di pioggia in 6 ore caddero fra il Monte Catria e il Monte Cucco."
-  - "Le inondazioni fecero 12 vittime nell'entroterra di Senigallia."
+  - "Il bilancio fu di 13 vittime; il CNR-IRPI ne lega all'alluvione dodici, nell'entroterra di Senigallia."
   - "Tre uomini morirono nei garage seminterrati dove erano scesi per salvare l'auto; tre persone al piano terra di casa."
   - "Cinque persone furono travolte mentre erano in macchina: con l'acqua in strada, l'auto non è un riparo."
 ---
 
 La sera del **15 settembre 2022** un temporale autorigenerante rimase per ore sulla dorsale appenninica fra il **Monte Catria** e il **Monte Cucco**. Secondo il CNR-IRPI, nel bacino del Burano, vicino a Cantiano, caddero **400 millimetri di pioggia in 6 ore**, con punte di 90 millimetri in un'ora. Le piene scesero lungo il Burano e il **Nevola**, affluente del Misa.
 
-Le vittime furono **dodici**, tutte nei comuni dell'entroterra di Senigallia. Sono passati cinque anni. Lo scorso anno abbiamo raccontato quella notte e il sistema di allerta. Quest'anno guardiamo a un dato del CNR-IRPI che riguarda tutti: **dove** si trovavano le persone quando l'acqua le ha raggiunte.
+Il bilancio complessivo fu di **tredici vittime**. Il CNR-IRPI ne collega all'alluvione **dodici**, tutte nei comuni dell'entroterra di Senigallia; per la tredicesima, un uomo anziano ritrovato nel fiume Esino, le autorità non hanno stabilito un legame con la piena. Sono passati cinque anni. Lo scorso anno abbiamo raccontato quella notte e il sistema di allerta. Quest'anno guardiamo a un dato del CNR-IRPI che riguarda tutti: **dove** si trovavano le persone quando l'acqua le ha raggiunte.
 
-## Metà in casa, metà in strada
+## Sei in casa, cinque in strada
 
-Il CNR-IRPI ha ricostruito le circostanze di ogni decesso:
+Il CNR-IRPI ha ricostruito le circostanze di undici decessi:
 
 - **tre uomini** sono rimasti intrappolati nei **garage seminterrati**, dove erano scesi per salvare le auto;
 - **tre persone** sono annegate nei locali al **piano terra** delle loro case;
 - **cinque persone** sono state travolte dalla piena mentre erano **in macchina**.
 
-Metà delle vittime, quindi, era in locali al piano terra o seminterrati, l'altra metà era all'esterno, quasi tutte in auto. Il CNR-IRPI osserva che percorrere una strada invasa da acqua che corre è, anche nei dati storici, una delle circostanze più pericolose.
+Sei di queste undici persone, quindi, erano in locali al piano terra o seminterrati; le altre cinque erano all'esterno, in auto. Il CNR-IRPI osserva che percorrere una strada invasa da acqua che corre è, anche nei dati storici, una delle circostanze più pericolose.
 
 ## Che cosa ci dice
 

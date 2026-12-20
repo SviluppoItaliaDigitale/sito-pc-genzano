@@ -36,11 +36,12 @@ Un'alluvione può interrompere la corrente in molti modi: per l'acqua nelle cabi
 
 Il CNR-IRPI consiglia di preparare, quando il tempo è bello, alcune cose semplici:
 
-- **torce elettriche** e una **radio a batterie**, controllando ogni tanto la carica;
-- candele con accendino o fiammiferi, da usare con prudenza e lontano da tende e tessuti;
+- **torce elettriche** con pile di ricambio e una **radio a batterie**, controllando ogni tanto la carica;
 - una **scorta d'acqua** in bottiglia e cibo che non si deteriora;
 - **carta e matita**, perché una penna bagnata non scrive;
 - i numeri utili scritti su un foglio, non solo nel telefono.
+
+Il CNR-IRPI cita anche le candele: noi consigliamo le torce, perché una candela accesa in casa può causare un incendio, come spieghiamo nella pagina sul [blackout](/rischi-prevenzione/blackout/).
 
 A queste si aggiunge una **batteria esterna** carica per il cellulare. Con un'allerta in arrivo, ricarica il telefono e la batteria prima che inizi a piovere forte.
 

@@ -28,7 +28,7 @@ Ricordiamo oggi quei bambini, la loro maestra e le loro famiglie.
 
 ## Un Comune che non era classificato
 
-L'INGV ricorda che la maggior parte dei paesi danneggiati da quella sequenza, San Giuliano compreso, **non era classificata come sismica**. Dopo quella tragedia l'Italia ha accelerato la revisione della classificazione: l'**ordinanza del Presidente del Consiglio dei ministri n. 3274 del 2003** ha eliminato la dicitura «non classificato». Da allora **tutti i Comuni italiani** sono considerati sismici, con livelli di pericolosità diversi, dalla zona 4 alla zona 1. Con la classificazione è arrivato l'obbligo di costruire e anche di **adeguare** gli edifici esistenti.
+L'INGV ricorda che la maggior parte dei paesi danneggiati da quella sequenza, San Giuliano compreso, **non era classificata come sismica**. Dopo quella tragedia l'Italia ha accelerato la revisione della classificazione: l'**ordinanza del Presidente del Consiglio dei ministri n. 3274 del 2003** ha eliminato la dicitura «non classificato». Da allora **tutti i Comuni italiani** sono considerati sismici, con livelli di pericolosità diversi, dalla zona 4 alla zona 1. Con la classificazione le **nuove costruzioni** devono rispettare le norme antisismiche della loro zona, e gli **edifici strategici e rilevanti**, come scuole e ospedali, devono essere **verificati**; gli eventuali lavori di adeguamento si programmano dopo le verifiche.
 
 Di questo abbiamo parlato lo scorso anno. Oggi ci fermiamo su una parte della sicurezza scolastica che passa ogni anno dalle mani di insegnanti, alunni e famiglie: le **prove di evacuazione**.
 
