@@ -36,9 +36,9 @@ Le conseguenze furono serie. Alcuni edifici ebbero **cedimenti e rotazioni** e f
 
 ## Che cos'è la liquefazione
 
-Lo stesso rapporto la definisce così: una **perdita improvvisa di resistenza e di rigidezza del terreno**, causata dalle sollecitazioni ripetute che il terremoto produce nel suolo. Per qualche istante il terreno non regge più il peso come prima e si deforma.
+Lo stesso rapporto la definisce così: una **perdita improvvisa di resistenza e di rigidezza del terreno**, causata dalle sollecitazioni ripetute che il terremoto produce nel suolo. Il terreno si deforma in modo evidente.
 
-Non tutti i terreni si comportano così. Secondo il rapporto sono suscettibili **le sabbie e i limi sabbiosi**, mentre i terreni più fini, come le argille, lo sono molto meno. Le fondazioni possono affondare o inclinarsi, e acqua e sabbia possono risalire in superficie.
+Non tutti i terreni si comportano così. Secondo il rapporto sono suscettibili **le sabbie e i limi sabbiosi**, mentre i terreni più fini, come limi plastici e argille, possono degradarsi e deformarsi ma senza liquefarsi. Le fondazioni possono affondare o inclinarsi, e acqua e sabbia possono risalire in superficie.
 
 Il rapporto osserva che la liquefazione fu innescata dalle scosse del 20 maggio. Quelle successive, anche forti come la scossa del 29 maggio, non produssero aggravamenti visibili a un'ispezione.
 
