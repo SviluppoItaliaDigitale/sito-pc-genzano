@@ -5,28 +5,178 @@
    "https://www.ansa.it/sito/notizie/cronaca/cronaca_rss.xml",
    "https://www.adnkronos.com/RSS_PrimaPagina.xml"
   ],
-  "generato": "2026-12-20T18:12:21+00:00",
+  "generato": "2026-12-20T21:39:12+00:00",
   "nota": "Titoli e link dai feed RSS pubblici delle agenzie, con attribuzione. Copia locale per lettura same-origin dalla Sala situazioni."
  },
  "count": 30,
  "notizie": [
   {
-   "data": "2026-12-20T17:58:57+00:00",
+   "data": "2026-12-20T21:16:48+00:00",
+   "fonte": "ANSA",
+   "titolo": "Scarcerato dopo 20 anni a Memphis perché innocente, il giudice si commuove",
+   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/20/scarcerato-dopo-20-anni-a-memphis-perche-innocente-il-giudice-si-commuove_9603e341-e959-45e3-b8fa-df57a1dba05b.html"
+  },
+  {
+   "data": "2026-12-20T21:14:39+00:00",
+   "fonte": "ANSA",
+   "titolo": "Serie A: Atalanta-Napoli 2-2 DIRETTA e FOTO",
+   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/20/serie-a-atalanta-napoli-2-2-diretta-e-foto_1160cd80-ce72-40e5-bcdd-6fa9430b726a.html"
+  },
+  {
+   "data": "2026-12-20T21:12:16+00:00",
+   "fonte": "ANSA",
+   "titolo": "Licenziato perché in malattia aveva postato una foto dello stadio, reintegrato",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/20/licenziato-perche-in-malattia-aveva-postato-una-foto-dello-stadio-reintegrato_7e32f92f-f217-4f7b-adad-fba50b2339d4.html"
+  },
+  {
+   "data": "2026-12-20T20:34:33+00:00",
+   "fonte": "ANSA",
+   "titolo": "Il rischio dello 'scippo' dalla legge Usa, dal Parmigiano al Nero D'avola",
+   "url": "https://www.ansa.it/canale_terraegusto/notizie/in_breve/2026/12/20/lollobrigida-su-farm-bill-spiegheremo-la-verita-anche-ai-consumatori-usa_009352fa-5bc4-44d0-8f5b-6e74c6ee6dce.html"
+  },
+  {
+   "data": "2026-12-20T20:14:31+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "Bloccati in casa dall'acqua nel Bolognese, soccorsi due uomini",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/20/bloccati-in-casa-dallacqua-nel-bolognese-soccorsi-due-uomini_3292625f-7e77-4d9a-a4f5-b427149f12a5.html"
+  },
+  {
+   "data": "2026-12-20T20:12:50+00:00",
+   "fonte": "ANSA",
+   "titolo": "La manovra in Aula per la fiducia, rush finale con pasticcio",
+   "url": "https://www.ansa.it/sito/notizie/politica/2026/12/20/manovra-183-milioni-in-3-anni-a-disposizione-dei-parlamentari-anche-per-micro_c83b9b90-4d46-4904-8399-15730866616c.html"
+  },
+  {
+   "data": "2026-12-20T19:58:18+00:00",
    "fonte": "ANSA",
    "titolo": "Leone, messa ai Parioli a Roma. Mattarella a sorpresa in chiesa",
-   "url": "https://www.ansa.it/sito/notizie/politica/2026/12/20/mattarella-a-sorpresa-alla-messa-del-papa-breve-incontro-con-leone_5fcec0f2-fe34-4e95-a1fa-7447b5f37657.html"
+   "url": "https://www.ansa.it/sito/notizie/politica/2026/12/20/leone-messa-ai-parioli-a-roma.-mattarella-a-sorpresa-in-chiesa_5fcec0f2-fe34-4e95-a1fa-7447b5f37657.html"
   },
   {
-   "data": "2026-12-20T17:57:11+00:00",
+   "data": "2026-12-20T19:53:28+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "La cartolina di auguri di Natale di William e Kate: nel bosco felici (e informali) insieme ai figli",
+   "url": "https://www.adnkronos.com/internazionale/esteri/william-kate-auguri-natale_CyxZNeqyNn8FvK0WUDQWz"
+  },
+  {
+   "data": "2026-12-20T19:52:56+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Burioni e la nuova variante covid: \"Più casi rispetto a scorso anno, non sappiamo se malattia più grave\"",
+   "url": "https://www.adnkronos.com/cronaca/burioni-covid-nuova-variante-canadese_EoGAxU6367Pm0xTvSPLtt"
+  },
+  {
+   "data": "2026-12-20T19:52:17+00:00",
    "fonte": "ANSA",
-   "titolo": "L'Italia accelera sull'hub in Ruanda, missione del Viminale",
-   "url": "https://www.ansa.it/sito/notizie/politica/2026/12/20/migranti-litalia-accelera-sullhub-in-ruanda-missione-del-viminale_cc4f792a-b0ec-41b2-af8f-ad340b3159be.html"
+   "titolo": "Raffica di arrivi a Lampedusa, Sea Watch: 'Non rintracciamo una barca'",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/20/raffica-di-sbarchi-con-mare-in-tempesta-a-lampedusa-muore-una-donna_7316b6d0-b0f5-4f2a-9f2f-b82d3a3d424f.html"
   },
   {
-   "data": "2026-12-20T17:52:00+00:00",
+   "data": "2026-12-20T19:51:42+00:00",
+   "fonte": "ANSA",
+   "titolo": "Ubriaco alla guida travolge un'auto, muore la fidanzata di 28 anni",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/20/ragazza-28enne-morta-in-un-frontale-tra-due-auto-il-compagno-positivo-allalcol_9a8d08a2-fb39-46ad-9df7-1ddbcfe89d59.html"
+  },
+  {
+   "data": "2026-12-20T19:50:29+00:00",
+   "fonte": "ANSA",
+   "titolo": "Violente proteste a Tel Aviv. Golan, 'No all'Intifada di Bibi'",
+   "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/20/violente-proteste-a-tel-aviv.-golan-no-allintifada-di-bibi_f37d0afe-f610-45a6-b45e-8b20b89fa2c7.html"
+  },
+  {
+   "data": "2026-12-20T19:48:20+00:00",
+   "fonte": "ANSA",
+   "titolo": "Kiev torna a colpire il ponte di Crimea, ancora allerta nel Mar Nero",
+   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/20/mosca-nuovo-attacco-ucraino-al-ponte-di-kerch-in-crimea.-tre-morti-a-zaporizhzhia_ca74d820-52a3-4a4c-9aef-e4a6f02d7e35.html"
+  },
+  {
+   "data": "2026-12-20T19:46:32+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Caso Pamela Mastropietro, la madre deposita istanza per riapertura delle indagini",
+   "url": "https://www.adnkronos.com/cronaca/pamela-mastropietro-mamma-richiesta-istanza-revisione_53WZyv3GVsGIbJ3AqHHpek"
+  },
+  {
+   "data": "2026-12-20T19:44:13+00:00",
+   "fonte": "ANSA",
+   "titolo": "A Londra freccette-show, una donna abbatte il muro al Mondiale",
+   "url": "https://www.ansa.it/sito/notizie/sport/2026/12/20/a-londra-freccette-show-una-donna-abbatte-il-muro-al-mondiale_4b2670e7-0de2-4144-8d79-7b274e7e3624.html"
+  },
+  {
+   "data": "2026-12-20T19:42:03+00:00",
+   "fonte": "ANSA",
+   "titolo": "Nuove macchie bianche nella Cappella Sistina, verifiche sugli affreschi",
+   "url": "https://www.ansa.it/sito/notizie/cultura/2026/12/20/macchie-bianche-nella-cappella-sistina-verifiche-sugli-affreschi-_dfbe7cc3-c974-44ee-9be1-6092c701011d.html"
+  },
+  {
+   "data": "2026-12-20T19:37:56+00:00",
+   "fonte": "ANSA",
+   "titolo": "Crolla un muro di contenimento, morte due amiche nell'auto parcheggiata",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/20/crolla-un-muro-di-contenimento-morte-due-amiche-nellauto-parcheggiata_d896a822-d0e4-4895-8664-648ea11c99b7.html"
+  },
+  {
+   "data": "2026-12-20T19:33:19+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "Incendio in casa, muore un uomo, gravi moglie e 2 figli a Prato",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/20/incendio-in-casa-a-prato-muore-un-uomo-tre-feriti-gravi_374fcc57-1e86-4644-b23e-ed7194d3f08b.html"
+  },
+  {
+   "data": "2026-12-20T19:31:09+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "'Un'aula separata per un alunno disabile', polemica a Cerignola",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/20/unaula-separata-per-un-alunno-disabile-polemica-a-cerignola_dca404c4-651d-41d1-bb70-f770dbf1f87a.html"
+  },
+  {
+   "data": "2026-12-20T19:27:00+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Migranti, dopo la strage di Lampedusa altre 3 operazione di soccorso. Sea Watch: \"Non rintracciamo barca con 35 a bordo\"",
+   "url": "https://www.adnkronos.com/cronaca/migranti-soccorso-sea-watch_6YlIHuhT3hIa4kY9jol2zW"
+  },
+  {
+   "data": "2026-12-20T19:12:42+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "La rotta del gommone naufragato sorvolata da aerei Frontex, i pm chiederanno dati",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/20/la-rotta-del-gommone-naufragato-sorvolata-da-aerei-frontex-i-pm-chiederanno-dati_512013bb-24e9-4d9b-a382-1d2d23774473.html"
+  },
+  {
+   "data": "2026-12-20T19:09:44+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "#AccadeOggi",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/20/accadeoggi_dd38a7d3-309c-4e12-a6b9-d7b1590e0cf6.html"
+  },
+  {
+   "data": "2026-12-20T19:06:00+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Serie A, oggi Atalanta-Napoli 2-2: Krstovic firma il pari - Diretta",
+   "url": "https://www.adnkronos.com/sport/diretta-atalanta-napoli-oggi-serie-a-live_4dpm6yXZqHQoXYxvZH5niD"
+  },
+  {
+   "data": "2026-12-20T18:50:00+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "\"Una scimmia è il vostro grido di battaglia?\", striscione choc dei tifosi romanisti contro Noslin: il caso dopo il derby vinto dalla Lazio",
+   "url": "https://www.adnkronos.com/sport/noslin-scimmia-striscione-choc-tifosi-roma-dopo-derby-lazio_66ds9FotQodokStqKrNyth"
+  },
+  {
+   "data": "2026-12-20T18:36:23+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "Naufragio Lampedusa, superstiti in partenza per Porto Empedocle",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/20/naufragio-lampedusa-superstiti-in-partenza-per-porto-empedocle_c5a54940-1a82-4621-8c0f-fac635427a0f.html"
+  },
+  {
+   "data": "2026-12-20T18:33:01+00:00",
    "fonte": "ANSA",
    "titolo": "Dopo quella di Harry e Meghan, arriva la cartolina di auguri di Kate e William&nbsp;",
    "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/20/dopo-quella-di-harry-e-meghan-arriva-la-cartolina-di-auguri-di-kate-e-williamnbsp_e9733931-f519-4d5c-936d-8b165723c867.html"
+  },
+  {
+   "data": "2026-12-20T18:18:03+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Scuole chiuse per allerta meteo domani lunedì 21 dicembre: l'elenco dei Comuni",
+   "url": "https://www.adnkronos.com/cronaca/scuole-chiuse-lunedi-21-dicembre-allerta-meteo_16FFeqdq3E7M0dKjLrQfbN"
+  },
+  {
+   "data": "2026-12-20T18:16:21+00:00",
+   "fonte": "ANSA",
+   "titolo": "Il maltempo sferza l'Italia, frane e smottamenti al Nord",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/20/il-maltempo-sferza-litalia-frane-e-smottamenti-al-nord-_40f5c352-e914-4afa-8ade-da1ebc5c2b57.html"
   },
   {
    "data": "2026-12-20T17:47:19+00:00",
@@ -35,160 +185,10 @@
    "url": "https://www.adnkronos.com/sport/atalanta-napoli-oggi-serie-a-orario-formazioni-dove-vederla_7h2ft9L6mcgaqcuGS1Pjv1"
   },
   {
-   "data": "2026-12-20T17:39:05+00:00",
-   "fonte": "ANSA",
-   "titolo": "Serie A: Genoa-Udinese 0-0 DIRETTA e FOTO",
-   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/20/serie-a-genoa-udinese-diretta-e-foto_ee8fcf89-e337-4c2a-896b-da8943442550.html"
-  },
-  {
    "data": "2026-12-20T17:37:24+00:00",
    "fonte": "ADNKRONOS",
    "titolo": "Samantha De Grenet: \"Sono stata operata per artrite settica, ho pensato di morire\"",
    "url": "https://www.adnkronos.com/spettacoli/samantha-de-grenet-come-sta-verissimo_2kZyvlQINxuYZ1JrpnYlCY"
-  },
-  {
-   "data": "2026-12-20T17:36:15+00:00",
-   "fonte": "ANSA",
-   "titolo": "Giocattoli con l'IA, gift card e auguri virtuali: a Natale occhio alla privacy",
-   "url": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/20/ansagiocattoli-con-lia-gift-card-e-auguri-virtuali-a-natale-occhio-alla_98904c37-ac28-477d-8b14-ccfda6e26483.html"
-  },
-  {
-   "data": "2026-12-20T17:34:54+00:00",
-   "fonte": "ANSA",
-   "titolo": "Un fegato diviso per due, salvati un uomo e un bimbo di tre anni",
-   "url": "https://www.ansa.it/canale_saluteebenessere/notizie/ospedali_italiani/2026/12/20/ansa-un-fegato-diviso-per-due-salvati-un-uomo-e-un-bimbo-di-tre-anni_127ed7fe-606c-46d2-ac1f-d67ddd8e9663.html"
-  },
-  {
-   "data": "2026-12-20T17:33:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Il maltempo flagella l'Italia: in Friuli donna bloccata in auto nel torrente in piena, frane in Toscana",
-   "url": "https://www.adnkronos.com/cronaca/maltempo-friuli-toscana-frane-piogge_2VEuytNGg8vFAhgeYEaErq"
-  },
-  {
-   "data": "2026-12-20T17:15:52+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "L'arbitro non fischia, il difensore rischia di morire e il portiere gli salva la vita: l'assurdo episodio in campo",
-   "url": "https://www.adnkronos.com/sport/difensore-rischia-morire-portiere-salva-vita-video_48T2O4A85sNab1vqz5I69N"
-  },
-  {
-   "data": "2026-12-20T17:04:24+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Michelle Hunziker: \"Aurora è stata bullizzata per anni, abbiamo sofferto molto\"",
-   "url": "https://www.adnkronos.com/spettacoli/michelle-hunziker-verissimo-bullismo-aurora-ramazzotti_1BZNiV37BN5vxveqpUNsUs"
-  },
-  {
-   "data": "2026-12-20T16:54:00+00:00",
-   "fonte": "ANSA",
-   "titolo": "Ballando con le stelle, trionfo di Noemi Bocchi e Giovanni Pernice. Le foto della finale",
-   "url": "https://www.ansa.it/sito/notizie/cultura/2026/12/20/ballando-con-le-stelle-trionfo-di-noemi-bocchi-e-giovanni-pernice_583c5631-32a3-467c-afbe-66b8e025b12f.html"
-  },
-  {
-   "data": "2026-12-20T16:50:28+00:00",
-   "fonte": "ANSA",
-   "titolo": "Ragazza 28enne morta in un frontale tra due auto, il compagno positivo all'alcol test",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/20/ragazza-28enne-morta-in-un-frontale-tra-due-auto-il-compagno-positivo-allalcol_9a8d08a2-fb39-46ad-9df7-1ddbcfe89d59.html"
-  },
-  {
-   "data": "2026-12-20T16:39:22+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Milan, operazione riuscita per Gila. Il messaggio ai tifosi: \"Grazie per l'affetto, non vi lascerò mai da soli\"",
-   "url": "https://www.adnkronos.com/sport/milan-mario-gila-operato-stagione-finita-messaggio_7jSIfffyd3l026m4kbqxWn"
-  },
-  {
-   "data": "2026-12-20T16:36:31+00:00",
-   "fonte": "ANSA",
-   "titolo": "La manovra tornerà in Commissione per un aggiustamento tecnico",
-   "url": "https://www.ansa.it/sito/notizie/politica/2026/12/20/manovra-183-milioni-in-3-anni-a-disposizione-dei-parlamentari-anche-per-micro_c83b9b90-4d46-4904-8399-15730866616c.html"
-  },
-  {
-   "data": "2026-12-20T16:35:38+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Matri fuori dal podio di Ballando e Nargi non ci sta: \"Certe dinamiche le conosco bene\"",
-   "url": "https://www.adnkronos.com/spettacoli/matri-nargi-ballando-con-le-stelle-critiche-cosa-e-successo_EOucF2zQeg4VyTKEpfQHy"
-  },
-  {
-   "data": "2026-12-20T16:29:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Roma, Mattarella a sorpresa alla messa di Papa Leone a San Bellarmino. Il Pontefice: \"Il benessere non è privilegio da difendere\"",
-   "url": "https://www.adnkronos.com/cronaca/papa-messa-san-bellarmino-sorpresa-mattarella_72UrL12ZhXLrboNlRWVI2p"
-  },
-  {
-   "data": "2026-12-20T16:21:01+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Serie A, il Monza rimonta il Venezia con super Varela. Torino-Cagliari 1-0, i granata tornano al successo dopo due mesi",
-   "url": "https://www.adnkronos.com/sport/serie-a-risultati-oggi-gol-marcatori_12lHu2LCZ4IkbCwobRJmlh"
-  },
-  {
-   "data": "2026-12-20T16:14:45+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Lucarelli affonda Noemi Bocchi: \"Ballando? Meritava di vincere ma l'aria da Madonnina infilzata mi irrita\"",
-   "url": "https://www.adnkronos.com/spettacoli/lucarelli-bocchi-ballando-vittoria-totti_POESL1L3Lv41QOJwXuXmQ"
-  },
-  {
-   "data": "2026-12-20T16:09:29+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Serie A, oggi Genoa-Udinese: orario, formazioni ufficiali e dove vederla in tv e streaming",
-   "url": "https://www.adnkronos.com/sport/genoa-udinese-oggi-serie-a-orario-formazioni-ufficiali-dove-vederla_26tSpTsFlRFoE7kBIAUh27"
-  },
-  {
-   "data": "2026-12-20T16:09:02+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Mattarella a sorpresa alla messa del Papa, breve incontro con Leone",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/20/mattarella-a-sorpresa-alla-messa-del-papa-breve-incontro-con-leone_fe5a6e53-5c6a-43d3-9003-4f90af86ea70.html"
-  },
-  {
-   "data": "2026-12-20T16:06:41+00:00",
-   "fonte": "ANSA",
-   "titolo": "Negli Emirati la straordinaria collezione di uno sceicco appassionato di fuoristrada",
-   "url": "https://www.ansa.it/sito/videogallery/mondo/2026/12/20/negli-emirati-la-straordinaria-collezione-di-uno-sceicco-appassionato-di-fuoristrada_79d02bbc-63cb-4ad7-a688-951da432087c.html"
-  },
-  {
-   "data": "2026-12-20T16:04:09+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Video inedito Crans-Montana, il capo della polizia alle famiglie: 'E' una catastrofe'",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/20/video-inedito-crans-montana-il-capo-della-polizia-alle-famiglie-e-una_b6b5a2d0-0316-4e84-a951-197b82afc3af.html"
-  },
-  {
-   "data": "2026-12-20T15:56:49+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Naufragio a Lampedusa: i superstiti si trovano ancora in hotspot, sospese le ricerche dei dispersi",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/20/soccorso-gommone-con-48-migranti-nuovo-sbarco-a-lampedusa_32f6dea8-10de-4ba0-a412-cd9579232952.html"
-  },
-  {
-   "data": "2026-12-20T15:56:29+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Eventuali allarmi e mancati soccorsi, l'inchiesta sul naufragio",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/eventuali-allarmi-e-mancati-soccorsi-linchiesta-sul-naufragio_3ba6c253-5636-4449-b438-9ae41bbdd990.html"
-  },
-  {
-   "data": "2026-12-20T15:55:48+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Dalle primarie in cirillico alle pistole ad acqua, Sensi (Pd) ironizza sui social sulle richieste del M5S",
-   "url": "https://www.adnkronos.com/politica/centrosinistra-sensi-pd-post-ironia-m5s_75flAs8sXtSEPk56RVxcP2"
-  },
-  {
-   "data": "2026-12-20T15:49:08+00:00",
-   "fonte": "ANSA",
-   "titolo": "Fisco sempre più digitale, dalla precompilata all'Ia",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/20/fisco-sempre-piu-digitale-dalla-precompilata-allia_03b543d4-81c7-4de8-8d24-c1c3b9aa8ccd.html"
-  },
-  {
-   "data": "2026-12-20T15:21:08+00:00",
-   "fonte": "ANSA",
-   "titolo": "Tifosa di calcio 13enne sfida il regime iraniano e invade il campo",
-   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/20/iran-a-13-anni-sfida-il-regime-e-invade-il-campo-a-volto-scoperto_e42476fd-35cb-476d-b465-bb1736920c0f.html"
-  },
-  {
-   "data": "2026-12-20T14:26:23+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Migranti in cattive condizioni salute, una donna muore dopo il trasferimento da Lampedusa all'ospedale di Palermo",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/20/migranti-in-cattive-condizioni-salute-una-donna-muore-dopo-il-trasferimento-da-lampedusa_fe066169-93d1-421f-bb2a-7c6b090fc331.html"
-  },
-  {
-   "data": "2026-12-20T14:25:15+00:00",
-   "fonte": "ANSA",
-   "titolo": "Il sindaco di Gaza: 'Distrutto l'80% della città, non lasciateci soli'",
-   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/20/il-sindaco-di-gaza-distrutto-l80-della-citta-non-lasciateci-soli_31258443-4036-4156-8f96-93bb46fd21a2.html"
   }
  ]
 }
