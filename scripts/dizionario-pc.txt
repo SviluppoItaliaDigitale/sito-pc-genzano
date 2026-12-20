@@ -2226,3 +2226,7 @@ mammografo
 suit
 paleoalvei
 vulcanelli
+sovralluvionamento
+contennero
+valor
+macrosismici
