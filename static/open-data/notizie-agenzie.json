@@ -5,11 +5,47 @@
    "https://www.ansa.it/sito/notizie/cronaca/cronaca_rss.xml",
    "https://www.adnkronos.com/RSS_PrimaPagina.xml"
   ],
-  "generato": "2026-12-19T23:19:25+00:00",
+  "generato": "2026-12-20T02:01:17+00:00",
   "nota": "Titoli e link dai feed RSS pubblici delle agenzie, con attribuzione. Copia locale per lettura same-origin dalla Sala situazioni."
  },
  "count": 30,
  "notizie": [
+  {
+   "data": "2026-12-20T01:09:37+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Noemi Bocchi ha vinto Ballando, Aurora Ramazzotti seconda e Monica Guerritore fuori dal podio: il racconto della finale",
+   "url": "https://www.adnkronos.com/spettacoli/bocchi-vince-ballando-finale-classifica_2L9642td4JBk026yZJggHJ"
+  },
+  {
+   "data": "2026-12-19T23:56:00+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Ballando choc, Guerritore eliminata da Ravagnani e il pubblico fischia: Mariotto 'sotto accusa'",
+   "url": "https://www.adnkronos.com/spettacoli/guerritore-eliminata-ballando-con-le-stelle_7EUDSnLLxQ5pmCyZLAEOZp"
+  },
+  {
+   "data": "2026-12-19T23:31:00+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Ucraina, un avversario per Zelensky: Zaluzhny si dimette da ambasciatore a Londra, sfida il presidente?",
+   "url": "https://www.adnkronos.com/internazionale/esteri/zaluzhny-zelensky-elezioni-presidente-ucraina_2xBZQxIDRGOqO9Wd1wSp0P"
+  },
+  {
+   "data": "2026-12-19T23:24:36+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Maltempo, allerta arancione oggi in Friuli Venezia Giulia, Liguria, Emilia-Romagna e Toscana: il bollettino della Protezione civile",
+   "url": "https://www.adnkronos.com/cronaca/maltempo-allerta-meteo-arancione-domenica-20-dicembre-regioni_7Mx73yjEPOYUzaLIP7jjnN"
+  },
+  {
+   "data": "2026-12-19T23:19:00+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Manovra, dalle pensioni con Quota 64 al condono fino alle rottamazioni: come cambia il disegno di legge",
+   "url": "https://www.adnkronos.com/economia/manovra-novita-testo-quota-64-condono-rottamazioni_5wddVvIqqDqD9E5t9TJLj9"
+  },
+  {
+   "data": "2026-12-19T23:16:27+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Ballando, cadono le maschere: per la giuria Bocchi deve vincere e Mariotto dà il suo primo 10",
+   "url": "https://www.adnkronos.com/spettacoli/mariotto-bocchi-pernice-ballando-con-le-stelle_7AnT2SoX1BfzMrol2oDxOv"
+  },
   {
    "data": "2026-12-19T22:43:41+00:00",
    "fonte": "ADNKRONOS",
@@ -101,12 +137,6 @@
    "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/19/nuova-strage-a-gaza-uccisa-una-famiglia-in-un-campo-rifugiati_77b1e0f9-53ec-4394-bd3f-5e40d458d970.html"
   },
   {
-   "data": "2026-12-19T20:12:08+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Maignan dopo Milan-Como: \"Infortunio Gila? Se l'arbitro avesse fatto il suo lavoro...\"",
-   "url": "https://www.adnkronos.com/sport/maignan-milan-como-critica-arbitro-infortunio-gila_7JfIL90LBWHKrkQ8OoxoTt"
-  },
-  {
    "data": "2026-12-19T19:50:47+00:00",
    "fonte": "ANSA",
    "titolo": "Meloni rinnova il Comitato di bioetica, entra Susanna Tamaro",
@@ -117,36 +147,6 @@
    "fonte": "ANSA",
    "titolo": "Meloni difende il condono, sul Ponte l'ultimo scontro della manovra",
    "url": "https://www.ansa.it/sito/notizie/politica/2026/12/19/meloni-nessun-condono-per-nuovi-abusi-solo-ordine-dove-altri_aaa32bfc-b2ce-4a94-ae23-409efe45b707.html"
-  },
-  {
-   "data": "2026-12-19T19:49:04+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Benevento, 41 anne trovata morta in casa con una ferita alla testa: si indaga anche per omicidio",
-   "url": "https://www.adnkronos.com/cronaca/donna-morta-casa-ferita-testa-tra-ipotesi-omicidio_2wQwaZc1ZFCXPukDx2mdFb"
-  },
-  {
-   "data": "2026-12-19T19:32:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Israele, manifestanti anti-Eisenkot bloccano autostrada: scontri con la polizia",
-   "url": "https://www.adnkronos.com/internazionale/esteri/israele-protesta-governo-eisenkot-oggi_NYvKBAs11TzQbLI816NlW"
-  },
-  {
-   "data": "2026-12-19T19:31:06+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "'Il club dell'1%', al via nuovo game show condotto da Michelle Hunziker su Canale 5",
-   "url": "https://www.adnkronos.com/spettacoli/club-1-hunziker-game-show_5IVEdYTDvuIik3mFaNqlin"
-  },
-  {
-   "data": "2026-12-19T19:15:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "SuperEnalotto, numeri vincenti oggi sabato 19 dicembre: la combinazione e le quote",
-   "url": "https://www.adnkronos.com/cronaca/superenalotto-estrazione-oggi-numeri-vincenti-quote-jackpot_6TksLCnq5k4N8itRdP9van"
-  },
-  {
-   "data": "2026-12-19T18:50:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Roma-Juve 0-3, tris bianconero all'Olimpico e Spalletti torna a -6 dal quarto posto",
-   "url": "https://www.adnkronos.com/sport/diretta-roma-juve-oggi-serie-a-live_71WV6A7Ar9gxmQk8LdxDan"
   },
   {
    "data": "2026-12-19T18:30:51+00:00",
