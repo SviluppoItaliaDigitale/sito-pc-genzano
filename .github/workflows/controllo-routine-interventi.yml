@@ -39,8 +39,10 @@ jobs:
           # del giro della sera prima non copre un giro del mattino mancato.
           DAL=$(date -u -d "$(TZ=Europe/Rome date +%Y-%m-%d) 09:30 $(TZ=Europe/Rome date +%z)" +%Y-%m-%dT%H:%M:%SZ)
           OGGI=$(TZ=Europe/Rome date +%Y%m%d)
-          NUM=$(gh api "repos/$REPO/issues?labels=automazione&state=all&per_page=100" \
-            --jq '[.[] | select(.title == "Interventi: controllo quotidiano")][0].number // empty')
+          # Tutte le pagine: con molte issue «automazione» quella stabile può
+          # non essere nella prima.
+          NUM=$(gh api --paginate "repos/$REPO/issues?labels=automazione&state=all&per_page=100" \
+            --jq '.[] | select(.title == "Interventi: controllo quotidiano") | .number' | awk 'NR==1')
           SEGNI=0
           if [ -n "$NUM" ]; then
             SEGNI=$(gh api "repos/$REPO/issues/$NUM/comments?since=$DAL&per_page=100" --jq 'length')
@@ -48,8 +50,8 @@ jobs:
           PR=$(gh api "repos/$REPO/pulls?state=all&head=${REPO%%/*}:claude/interventi-$OGGI&per_page=5" \
             --jq "[.[] | select(.created_at >= \"$DAL\")] | length")
           echo "issue=${NUM:-nessuna} commenti dal $DAL: $SEGNI, PR del giorno: $PR"
-          APERTA=$(gh api "repos/$REPO/issues?labels=fonte-rotta&state=open&per_page=100" \
-            --jq '[.[] | select(.title == "Routine degli interventi: giro mancato")][0].number // empty')
+          APERTA=$(gh api --paginate "repos/$REPO/issues?labels=fonte-rotta&state=open&per_page=100" \
+            --jq '.[] | select(.title == "Routine degli interventi: giro mancato") | .number' | awk 'NR==1')
           if [ "$SEGNI" -gt 0 ] || [ "$PR" -gt 0 ]; then
             if [ -n "$APERTA" ]; then
               gh api -X POST "repos/$REPO/issues/$APERTA/comments" -f body="La routine ha di nuovo lasciato il segno del giro: chiudo."
