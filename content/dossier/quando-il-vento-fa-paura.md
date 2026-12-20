@@ -58,7 +58,7 @@ Dalla **Stazione Spaziale Internazionale** un grande uragano appare come una spi
 È la stessa fisica del vento di casa nostra, ma su scala planetaria. Questa vista insegna a riconoscere la struttura dei sistemi che generano le raffiche più estreme, e ricorda quanto vale l'osservazione dallo spazio per le allerte.
 {{< /dossier-scena >}}
 
-{{< dossier-scena id="vaia" image="/images/dossier/vento-schianti.webp" alt="Veduta dall'alto di un bosco di abeti dopo la tempesta Vaia: ampie strisce di alberi schiantati e abbattuti tutti nella stessa direzione" align="top" kicker="26-30 ottobre 2018 · Nord-Est italiano" title="Vaia, 14 milioni<br>di alberi in tre giorni" credito="Schianti di Vaia in Val dei Mocheni (Trentino) · foto Syrio · CC BY-SA 4.0, via Wikimedia Commons" >}}
+{{< dossier-scena id="vaia" image="/images/dossier/vento-schianti.webp" alt="Veduta dall'alto di un bosco di abeti dopo la tempesta Vaia: ampie strisce di alberi schiantati e abbattuti tutti nella stessa direzione" align="top" kicker="26-30 ottobre 2018 · Nord-Est italiano" title="Vaia, 42.500 ettari<br>di bosco in tre giorni" credito="Schianti di Vaia in Val dei Mocheni (Trentino) · foto Syrio · CC BY-SA 4.0, via Wikimedia Commons" >}}
 Tra il 26 e il 30 ottobre 2018 la tempesta **Vaia** investì il Nord-Est italiano con venti tra **100 e 200 km/h** per ore. Abbatté circa **8,6 milioni di metri cubi di alberi** e danneggiò 42.500 ettari di bosco, secondo l'ERSAF Lombardia.
 
 I danni superarono **1,7 miliardi di euro** nel solo Veneto. È il più grave evento di schianto forestale della storia italiana recente. Lo stesso meccanismo, in piccolo, abbatte rami e alberi nelle pinete e nei viali dei Castelli Romani.

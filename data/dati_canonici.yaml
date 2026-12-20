@@ -1082,7 +1082,7 @@ dati:
       - nome: "ERSAF Lombardia, «Tempesta Vaia» (42.500 ettari danneggiati, 494 Comuni, 8,6 milioni di metri cubi abbattuti; verificato il 20/12/2026)"
         url: "https://www.ersaf.lombardia.it/tempesta-vaia/"
     vietati:
-      - regex: '(?i)14 milioni di alberi|41\.000 ettari'
+      - regex: '(?i)14 milioni(?:\s|<br\s*/?>)+di alberi|41\.000 ettari'
         perche: "Il numero di alberi abbattuti non si trova in una fonte primaria; l'ERSAF misura i danni in ettari (42.500) e in metri cubi (8,6 milioni). Corretto in cinque pagine il 20/12/2026."
         contesto: '(?i)Vaia'
         finestra: 400
