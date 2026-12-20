@@ -5,11 +5,71 @@
    "https://www.ansa.it/sito/notizie/cronaca/cronaca_rss.xml",
    "https://www.adnkronos.com/RSS_PrimaPagina.xml"
   ],
-  "generato": "2026-12-20T02:01:17+00:00",
+  "generato": "2026-12-20T07:48:22+00:00",
   "nota": "Titoli e link dai feed RSS pubblici delle agenzie, con attribuzione. Copia locale per lettura same-origin dalla Sala situazioni."
  },
  "count": 30,
  "notizie": [
+  {
+   "data": "2026-12-20T07:42:41+00:00",
+   "fonte": "ANSA",
+   "titolo": "Mosca: 'Nuovo attacco ucraino al ponte di Kerch in Crimea'. Tre morti a Zaporizhzhia nei raid russi",
+   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/20/mosca-nuovo-attacco-ucraino-al-ponte-di-kerch-in-crimea.-tre-morti-a-zaporizhzhia_ca74d820-52a3-4a4c-9aef-e4a6f02d7e35.html"
+  },
+  {
+   "data": "2026-12-20T07:30:41+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Covid, contagi più che raddoppiati in una settimana: aumentano anche i casi di influenza, quadro dicembre 2026",
+   "url": "https://www.adnkronos.com/cronaca/covid-contagio-influenza-dicembre-2026_1x0p8rkOytvFOjL2wWvhDm"
+  },
+  {
+   "data": "2026-12-20T07:26:08+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Crolla muro di contenimento e travolge auto, morte due ragazze: tragedia nel Frusinate",
+   "url": "https://www.adnkronos.com/cronaca/vallerotonda-ragazze-morte-crollo-muro_3IPNVQq5K3yvQCbQ5us4JN"
+  },
+  {
+   "data": "2026-12-20T07:12:14+00:00",
+   "fonte": "ANSA",
+   "titolo": "Crolla un muro di contenimento, morte due amiche nell'auto parcheggiata",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/20/crolla-un-muro-di-contenimento-morte-due-amiche-nellauto-parcheggiata_d896a822-d0e4-4895-8664-648ea11c99b7.html"
+  },
+  {
+   "data": "2026-12-20T07:10:54+00:00",
+   "fonte": "ANSA",
+   "titolo": "Si ingrossa un fiume a Ventimigilia, 15 migranti salvati dai vigili del fuoco",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/20/si-ingrossa-un-fiume-a-ventimigilia-15-migranti-salvati-dai-vigili-del-fuoco_40f5c352-e914-4afa-8ade-da1ebc5c2b57.html"
+  },
+  {
+   "data": "2026-12-20T07:09:13+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Esplosione fabbrica in Serbia, intelligence Usa: \"Dietro ci sono spie di Mosca\"",
+   "url": "https://www.adnkronos.com/internazionale/esteri/esplosioni-fabbrica-serbia-servizi-usa-ruolo-russia_561Kn7fQZsmZcR97glEDas"
+  },
+  {
+   "data": "2026-12-20T06:52:20+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Ucraina, gli annunci di Putin e la vera guerra della Russia: i dati smentiscono il Cremlino",
+   "url": "https://www.adnkronos.com/internazionale/esteri/putin-guerra-ucraina-russia-dati_5I5wsdQIyKvPfMGlfgKwrd"
+  },
+  {
+   "data": "2026-12-20T06:23:20+00:00",
+   "fonte": "ANSA",
+   "titolo": "Le sponde dell'atlantico sempre più' lontane",
+   "url": "https://www.ansa.it/sito/podcast/la_scelta_del_direttore/2026/12/18/le-sponde-dellatlantico-sempre-piu-lontane_1666109c-6c19-4f7d-9c7a-39be7775a296.html"
+  },
+  {
+   "data": "2026-12-20T06:21:20+00:00",
+   "fonte": "ANSA",
+   "titolo": "Disordini a Tel Aviv nelle proteste anti-Eisenkot, 45 arresti e 43 agenti feriti",
+   "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/20/disordini-a-tel-aviv-45-manifestanti-arrestati-e-43-agenti-feriti_f37d0afe-f610-45a6-b45e-8b20b89fa2c7.html"
+  },
+  {
+   "data": "2026-12-20T06:20:56+00:00",
+   "fonte": "ANSA",
+   "titolo": "Giordania, nove persone giustiziate per 'terrorismo'",
+   "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/20/giordania-nove-persone-giustiziate-per-terrorismo_1587d6f0-2626-49cb-966d-6fa6117eac2a.html"
+  },
   {
    "data": "2026-12-20T01:09:37+00:00",
    "fonte": "ADNKRONOS",
@@ -71,28 +131,10 @@
    "url": "https://www.adnkronos.com/spettacoli/noemi-bocchi-ballando-con-le-stelle_2QFRBpobVnAo1d6oCzShoP"
   },
   {
-   "data": "2026-12-19T22:11:41+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Roma-Juve 0-3, contestazione per i giallorossi all'Olimpico: tutti i giocatori sotto la Curva",
-   "url": "https://www.adnkronos.com/sport/roma-juve-contestazione-olimpico-giallorossi-cosa-e-successo_7cLrC6vTyZgetxjfUGqtLx"
-  },
-  {
-   "data": "2026-12-19T21:56:38+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Ballando con le stelle, d'Urso parla e Mariotto... finge di dormire: il dettaglio che non sfugge",
-   "url": "https://www.adnkronos.com/spettacoli/mariotto-durso-ballando-finale_6JJP419nZNwNL0eaQBBXwP"
-  },
-  {
    "data": "2026-12-19T21:21:42+00:00",
    "fonte": "ANSA",
    "titolo": "Donna uccisa a Benevento con colpi alla testa, ascoltato il marito",
    "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/donna-morta-a-benevento-gli-investigatori-stanno-ascoltando-il-marito_25d00123-651b-426c-9b3b-29a3970ff1a6.html"
-  },
-  {
-   "data": "2026-12-19T20:48:21+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Francia, 73mila manifestanti in piazza contro il carovita: 662 fermi",
-   "url": "https://www.adnkronos.com/internazionale/esteri/manifestazioni-contro-carovita-francia_4tXXbaPgkCUsVvrxgibkj2"
   },
   {
    "data": "2026-12-19T20:44:03+00:00",
@@ -101,22 +143,10 @@
    "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/e-violento-trasferito-in-carcere-il-16enne-dei-blitz-in-minicar_39d8b4d2-aa89-42e8-96bd-6546d22256e0.html"
   },
   {
-   "data": "2026-12-19T20:32:07+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Ballando con le stelle, come votare in finale? RaiPlay e social, regole e cosa sapere",
-   "url": "https://www.adnkronos.com/spettacoli/ballando-come-si-vota-raiplay-social_4AEcn5fU2cAbDWOBEFrnE3"
-  },
-  {
    "data": "2026-12-19T20:30:16+00:00",
    "fonte": "ANSA CRONACA",
    "titolo": "Imbratta e rompe statue a Villa Albani Torlonia, danni per 11 milioni euro",
    "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/imbratta-e-rompe-statue-a-villa-albani-torlonia-danni-per-11-milioni-euro_135e3560-cc90-47e4-8d33-1a606ca906ac.html"
-  },
-  {
-   "data": "2026-12-19T20:20:19+00:00",
-   "fonte": "ANSA",
-   "titolo": "La Romania: 'Droni russi contro tre navi mercantili'. Allerta nel Mar Nero",
-   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/19/romania-ad-attaccare-le-navi-mercantili-sono-stati-droni-russi.-il-presidente-dan_3097370b-40df-4bce-926d-71a848eea9aa.html"
   },
   {
    "data": "2026-12-19T20:19:44+00:00",
@@ -129,12 +159,6 @@
    "fonte": "ANSA",
    "titolo": "È morta Ersilia Salvato, la comunista femminista che sfidava i compagni",
    "url": "https://www.ansa.it/sito/notizie/politica/2026/12/19/e-morta-ersilia-salvato-e-stata-vicepresidente-del-senato-_557ffcb8-d2d2-41ad-b705-7e0b7b7970cf.html"
-  },
-  {
-   "data": "2026-12-19T20:15:47+00:00",
-   "fonte": "ANSA",
-   "titolo": "Nuova strage a Gaza, uccisa una famiglia in un campo rifugiati",
-   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/19/nuova-strage-a-gaza-uccisa-una-famiglia-in-un-campo-rifugiati_77b1e0f9-53ec-4394-bd3f-5e40d458d970.html"
   },
   {
    "data": "2026-12-19T19:50:47+00:00",
@@ -165,30 +189,6 @@
    "fonte": "ANSA CRONACA",
    "titolo": "#AccadeOggi",
    "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/accadeoggi_dd38a7d3-309c-4e12-a6b9-d7b1590e0cf6.html"
-  },
-  {
-   "data": "2026-12-19T18:04:50+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Dramma nel Forlivese, lite tra vicini finisce a fucilate",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/spara-al-vicino-durante-una-lite-ferito-grave-in-ospedale_affbfb65-cec6-42aa-b754-76a36ac6c5ee.html"
-  },
-  {
-   "data": "2026-12-19T18:02:58+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "'Cutro non fu una fatalità, quelle morti si potevano evitare'",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/processo-cutro-consulente-ong-il-peggioramento-del-mare-non-era-imprevedibile_5ffddb99-f937-4e14-8f34-cf89cfb3305c.html"
-  },
-  {
-   "data": "2026-12-19T17:53:43+00:00",
-   "fonte": "ANSA",
-   "titolo": "Resta in carcere l'aggressore della studentessa a Milano",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/aggredisce-una-ragazza-alluniversita-a-milano-disposto-il-carcere_57df6f3c-290f-4b6f-8dc3-4e622b3c4c5e.html"
-  },
-  {
-   "data": "2026-12-19T17:51:37+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Incendio in un'abitazione a Livorno, morti marito e moglie",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/-incendio-in-abitazione-a-livorno-morti-marito-e-moglie_7d1f78fa-c901-4163-9213-54fd5f0eba4d.html"
   }
  ]
 }
