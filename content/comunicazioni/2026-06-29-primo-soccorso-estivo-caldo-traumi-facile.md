@@ -47,7 +47,7 @@ Cosa fare:
 1. Chiama il 112 subito.
 2. Porta la persona all'ombra o in un posto fresco.
 3. Togli i vestiti stretti.
-4. Bagna tutto il corpo con acqua fresca. Puoi usare una doccia o panni bagnati. Cambia i panni spesso. Fai aria.
+4. Bagna tutto il corpo con acqua fredda. Puoi usare una doccia o panni bagnati. Cambia i panni spesso. Fai aria.
 5. Falla bere lentamente se è sveglia.
 6. Se non è sveglia, fai quello che ti dice l'operatore del 112. Se respira bene e non è caduta, girala su un fianco. Se non respira, o fa respiri strani e rumorosi, l'operatore ti spiega come fare il massaggio cardiaco.
 
@@ -203,10 +203,10 @@ Ecco i passi da seguire:
 
 1. Verifica che il posto sia sicuro.
 2. Scuoti la persona e chiama il suo nome.
-3. Inclina la testa indietro e alza il mento per aprire le vie aeree.
-4. Guarda, ascolta e senti se respira per 10 secondi.
-5. Se non respira, chiama il 112. Chiedi il DAE (il defibrillatore automatico esterno).
-6. Metti le mani al centro del petto. Premi forte e veloce: 100-120 volte al minuto, per 5-6 cm di profondità.
+3. La persona non risponde? Chiama subito il 112. Metti il telefono in vivavoce.
+4. Mentre aspetti l'operatore, inclina la testa indietro e alza il mento. Guarda, ascolta e senti se respira, per 10 secondi al massimo.
+5. Non respira bene? Fatti portare il DAE (il defibrillatore automatico esterno). Respira bene e non è caduta? Girala su un fianco.
+6. Se non respira bene, metti le mani al centro del petto. Premi forte e veloce: 100-120 volte al minuto, per 5-6 cm di profondità.
 7. Continua finché non arrivano i soccorsi.
 8. Usa il DAE appena è disponibile. Il DAE ti dice cosa fare con la voce.
 

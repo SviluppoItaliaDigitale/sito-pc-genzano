@@ -22,7 +22,7 @@ Sono passati **trentanove anni**. Alle **7:23 del mattino del 28 luglio 1987**, 
          alt="Foto in bianco e nero: veduta dall'alto di un abitato di montagna dopo la frana della Val Pola, con alcune case travolte e semidistrutte dai detriti, altre danneggiate lungo il pendio, un ponte e una strada ancora percorribili sullo sfondo del versante franato"
          caption="L'abitato colpito dalla frana della Val Pola, 28 luglio 1987. 40 milioni di metri cubi di roccia precipitarono in valle: 29 morti. Da quell'evento si stabilisce in Italia la prassi del monitoraggio continuo dei versanti instabili." >}}
 
-L'evento del 28 luglio fu **l'apice** di un'**alluvione** che da metà luglio aveva già messo in ginocchio l'intera Valtellina, con frane minori, allagamenti, crolli stradali, vittime sparse. Il bilancio finale di quella stagione drammatica fu di **53 vittime** in tutta la valle, di cui **29 nella sola frana del 28 luglio**: 27 abitanti dell'abitato di Aquilone non evacuato perché ritenuto fuori pericolo, e una squadra di operai impegnati sulla **Strada Statale 38**.
+L'evento del 28 luglio fu **l'apice** di un'**alluvione** che da metà luglio aveva già messo in ginocchio l'intera Valtellina, con frane minori, allagamenti, crolli stradali, vittime sparse. Secondo il CNR-IRPI, le frane e le inondazioni dei giorni precedenti avevano già fatto **28 vittime**, compresi due dispersi. La frana del 28 luglio ne fece altre **29**: una squadra di operai impegnati sulla **Strada Statale 38** e abitanti di Aquilone, non evacuati perché la loro zona era ritenuta fuori pericolo.
 
 Eppure Val Pola è ricordata anche come una **storia di vite salvate**. Sant'Antonio Morignone, infatti, era stato **evacuato preventivamente** nelle settimane precedenti: i tecnici incaricati dalla Regione e dalla Protezione Civile avevano riconosciuto i **segnali premonitori** del cedimento del versante. Centinaia di persone furono allontanate da casa qualche giorno prima del disastro. Quella decisione — coraggiosa e per molti ancora controversa al momento — salvò la vita.
 
@@ -78,7 +78,7 @@ I **Castelli Romani** non hanno versanti come quelli alpini. Ma frane di tipo di
 
 ## In ricordo
 
-Le **53 vittime dell'alluvione della Valtellina del 1987**, di cui 29 della sola Val Pola, sono ricordate ogni anno il **28 luglio**. Sant'Antonio Morignone non è mai stato ricostruito: il sito è oggi un'**area di silenzio** segnalata da una piccola targa. Aquilone è stato ricostruito in un'altra posizione, più sicura.
+Le vittime dell'alluvione della Valtellina del 1987 (28 secondo il CNR-IRPI) e della frana della Val Pola (29) sono ricordate ogni anno il **28 luglio**. Sant'Antonio Morignone non è mai stato ricostruito: il sito è oggi un'**area di silenzio** segnalata da una piccola targa. Aquilone è stato ricostruito in un'altra posizione, più sicura.
 
 Quarant'anni quasi dopo, la Valtellina è una valle che convive con la propria geologia attraverso il **monitoraggio costante**: una rete di sensori invisibili lungo i versanti più fragili che ascoltano la roccia e parlano alle Sale Operative. È un modello che il nostro Paese ha costruito da quel giorno di luglio in cui imparammo, alla maniera più dura, che il territorio va **letto** prima di essere **abitato**.
 

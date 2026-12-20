@@ -80,7 +80,7 @@ Chiama il **112** se una persona presenta:
 Nell'attesa dei soccorsi:
 
 - **Spostala in ambiente fresco e ombreggiato**.
-- **Bagnala con acqua fresca** (non ghiacciata), soprattutto nuca, polsi, inguine.
+- **Raffreddala subito e in fretta**: bagnala con acqua fredda su tutto il corpo, con una doccia o con panni bagnati da cambiare spesso, e falle aria.
 - **Dalle piccole sorsate di acqua** se è cosciente.
 - **Non darle farmaci** come paracetamolo: in un colpo di calore non servono e possono far male.
 

@@ -139,7 +139,7 @@ Cosa fare:
 1. **Chiama il 112** subito se è confuso, ha convulsioni o perde i sensi, e segui le istruzioni dell'operatore.
 2. **Sposta** il bambino in un ambiente fresco.
 3. **Togli** i vestiti in eccesso.
-4. **Raffreddalo subito e in fretta**: bagnalo con acqua fresca su tutto il corpo, con una doccia o con panni bagnati da cambiare spesso, e fagli aria.
+4. **Raffreddalo subito e in fretta**: bagnalo con acqua fredda su tutto il corpo, con una doccia o con panni bagnati da cambiare spesso, e fagli aria.
 5. **Fallo bere** a piccoli sorsi se è cosciente.
 6. **Chiama il 112** anche se i sintomi sono gravi o non passano.
 

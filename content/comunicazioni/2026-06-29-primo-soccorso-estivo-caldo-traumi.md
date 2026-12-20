@@ -45,7 +45,7 @@ Cosa fare:
 1. **Chiama il 112**.
 2. **Sposta** la persona all'ombra o in luogo fresco.
 3. **Togli** abiti stretti.
-4. **Raffredda subito e in fretta**: acqua fresca su tutto il corpo, con una doccia o con panni bagnati da cambiare spesso. Continua per circa 15 minuti, o finché torna lucida, se prima non arrivano i soccorsi.
+4. **Raffredda subito e in fretta**: acqua fredda su tutto il corpo, con una doccia o con panni bagnati da cambiare spesso. Continua per circa 15 minuti, o finché torna lucida, se prima non arrivano i soccorsi.
 5. **Ventila** con un ventaglio o indumento.
 6. **Se cosciente**: dissetala lentamente con acqua.
 7. **Se incosciente**: segui le istruzioni dell'operatore del 112. Se respira normalmente e non ha subito un trauma, posizione laterale di sicurezza; se non respira o respira in modo anomalo, rianimazione cardiopolmonare.
@@ -170,10 +170,10 @@ A terra:
 Schema base:
 1. **Verifica** sicurezza scena.
 2. **Controlla coscienza** (scuoti e chiama).
-3. **Apri le vie aeree** (iperestensione capo, sollevamento mento).
-4. **Valuta respiro** 10 secondi (GAS: guarda, ascolta, senti).
-5. **Se non respira**: chiama il 112, chiedi il DAE.
-6. **Inizia** compressioni toraciche: 30 al centro del torace, 5-6 cm di profondità, frequenza 100-120/min.
+3. **Se non risponde, chiama subito il 112** e attiva il vivavoce.
+4. **Valuta il respiro** mentre aspetti la risposta dell'operatore: apri le vie aeree (iperestensione capo, sollevamento mento) e guarda, ascolta, senti per non più di 10 secondi.
+5. **Se non respira normalmente** (anche respiro lento o affannoso): inizia le compressioni e fai portare il DAE. Se respira normalmente e non ha subito un trauma: posizione laterale di sicurezza.
+6. **Compressioni toraciche**: 30 al centro del torace, 5-6 cm di profondità, frequenza 100-120/min.
 7. **2 insufflazioni** (se formato) o compressioni continue (se non formato).
 8. **Continua** fino all'arrivo dei soccorsi o ripresa del respiro.
 9. **Usa il DAE** appena disponibile (segue le istruzioni vocali).

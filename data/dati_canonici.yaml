@@ -408,15 +408,19 @@ dati:
 
   - id: colpo-di-calore-raffreddamento
     dato: "Che cosa fare in attesa dei soccorsi con un sospetto colpo di calore"
-    valore: "chiamare subito il 112 e seguire l'operatore; portare la persona all'ombra o al fresco, togliere i vestiti in eccesso e raffreddarla subito e in fretta con acqua fresca su tutto il corpo (doccia o panni bagnati da cambiare spesso) e aria per circa 15 minuti o finché torna lucida, se prima non arrivano i soccorsi"
+    valore: "chiamare subito il 112 e seguire l'operatore; portare la persona all'ombra o al fresco, togliere i vestiti in eccesso e raffreddarla subito e in fretta con acqua fredda su tutto il corpo (doccia o panni bagnati da cambiare spesso) e aria per circa 15 minuti o finché torna lucida, se prima non arrivano i soccorsi"
     fonti:
-      - nome: "Italian Resuscitation Council, Linee Guida RCP 2025, Capitolo 12 — Primo soccorso, § «Colpo di calore» (pp. 19-20)"
+      - nome: "Italian Resuscitation Council, Linee Guida RCP 2025, Capitolo 12 — Primo soccorso, § «Colpo di calore» (pp. 19-20: «acqua fredda (1-26 °C)», «doccia fredda», verificato il 20/12/2026)"
         url: "https://www.ircouncil.it/wp-content/uploads/2026/04/CAPITOLO_12-PRIMO-SOCCORSO_15.04.2026.pdf#page=20"
     vietati:
       - regex: "(?i)(?:bagn\\w*|acqua)[^.\\n]{0,30}tiepid[^.\\n]{0,80}(?:polsi|collo|fronte|inguine|corpo)|gambe (?:sollevate|rialzate|alzate|in alto)[^.\\n]{0,80}panni (?:umidi|bagnati)|panni (?:umidi|bagnati) (?:sulla|su) fronte e (?:sul )?collo|raffredda(?:re)? gradualmente|bagnala con acqua tiepida"
         perche: "Verificato il 18/12/2026 sul capitolo 12 delle Linee Guida RCP 2025: nel colpo di calore si raffredda subito e in fretta tutto il corpo (acqua fredda, doccia, panni bagnati, aria); acqua tiepida su pochi punti, panni su fronte e collo e gambe sollevate non sono le indicazioni. Trovato nel podcast «Il caldo estremo», nella pagina «Ondate di calore» e in una ventina di copie."
         contesto: "calore|caldo"
         finestra: 300
+      - regex: "(?i)acqua fresca su tutto il corpo|tutto il corpo con acqua fresca|acqua fresca\\W{0,3}(?:\\(|,)?\\s*(?:non ghiacciata)\\W{0,3}\\s*soprattutto|soprattutto (?:la )?nuca(?: e i| e|,) polsi|acqua fresca sul collo, sui polsi e sulla fronte"
+        perche: "Decisione di Alessandro del 20/12/2026 sulle Linee Guida RCP 2025, cap. 12, p. 20: nel colpo di calore si raffredda tutto il corpo con acqua fredda (1-26 °C, doccia fredda), non con acqua «fresca» o solo su nuca, polsi e fronte."
+        contesto: "colpo di calore|sta(?:i)? male per il caldo|soccorsi"
+        finestra: 400
 
   - id: triangolo-distanze
     dato: "Distanza del segnale mobile di pericolo (triangolo) dal veicolo fermo"
@@ -1058,6 +1062,52 @@ dati:
         perche: "Le vittime del Vajont sono 1.917, come nel resto del sito."
         contesto: '(?i)Vajont|Longarone'
         stessa_frase: true
+
+  - id: vajont-1963-volume-frana
+    dato: "Volume della frana del Monte Toc, Vajont, 9 ottobre 1963"
+    valore: "circa 270 milioni di metri cubi"
+    fonti:
+      - nome: "CNR-IRPI, «9 ottobre 1963: il disastro del Vajont» («Un volume di roccia di circa 270 milioni di metri cubi», verificato il 20/12/2026)"
+        url: "https://polaris.irpi.cnr.it/9-ottobre-1963-il-disastro-del-vajont/"
+    vietati:
+      - regex: '(?<![\d.])260 milioni'
+        perche: "Il CNR-IRPI indica circa 270 milioni di metri cubi per la frana del Vajont, come il resto del sito; 260 era in due pagine (corretto il 20/12/2026)."
+        contesto: '(?i)Vajont|Monte Toc|monte Toc'
+        finestra: 300
+
+  - id: vaia-2018-danni-forestali
+    dato: "Danni ai boschi della tempesta Vaia, 27-30 ottobre 2018"
+    valore: "42.500 ettari di bosco danneggiati in 494 Comuni, circa 8,6 milioni di metri cubi di alberi abbattuti"
+    fonti:
+      - nome: "ERSAF Lombardia, «Tempesta Vaia» (42.500 ettari danneggiati, 494 Comuni, 8,6 milioni di metri cubi abbattuti; verificato il 20/12/2026)"
+        url: "https://www.ersaf.lombardia.it/tempesta-vaia/"
+    vietati:
+      - regex: '(?i)14 milioni(?:\s|<br\s*/?>)+di alberi|41\.000 ettari'
+        perche: "Il numero di alberi abbattuti non si trova in una fonte primaria; l'ERSAF misura i danni in ettari (42.500) e in metri cubi (8,6 milioni). Corretto in cinque pagine il 20/12/2026."
+        contesto: '(?i)Vaia'
+        finestra: 400
+
+  - id: valtellina-1987-vittime
+    dato: "Vittime del dissesto geo-idrologico della Valtellina, 18-28 luglio 1987"
+    valore: "28 vittime (compresi due dispersi) nelle frane e inondazioni dei giorni precedenti; 29 nella frana della Val Pola del 28 luglio"
+    fonti:
+      - nome: "CNR-IRPI, Polaris, «Il disastro geo-idrologico della Valtellina 18-28 luglio 1987» («Complessivamente le vittime furono 28, compresi due dispersi»; Val Pola: «Le persone che persero la vita in questa seconda tragedia furono 29», verificato il 20/12/2026)"
+        url: "https://polaris.irpi.cnr.it/event/dissesto-geo-idrologico-valtellina/"
+    vietati:
+      - regex: '(?<![\d.])53 vittime'
+        perche: "Il CNR-IRPI dà due cifre separate (28 e 29), non un totale di 53; corretto il 20/12/2026."
+        contesto: '(?i)Valtellina|Val Pola'
+        finestra: 300
+
+  - id: decreto-capo-dipartimento-12-gennaio-2012
+    dato: "Natura dell'atto del 12 gennaio 2012 sugli indirizzi per la sicurezza e la formazione dei volontari"
+    valore: "decreto del Capo del Dipartimento della Protezione Civile del 12 gennaio 2012 (Gazzetta Ufficiale n. 82 del 6 aprile 2012), non un DPCM né una direttiva del Presidente del Consiglio"
+    fonti:
+      - nome: "Dipartimento della Protezione Civile, «Decreto del Capo Dipartimento del 12 gennaio 2012» (verificato il 20/12/2026)"
+        url: "https://www.protezionecivile.gov.it/it/normativa/decreto-del-capo-dipartimento-del-12-gennaio-2012-intesa-tra-il-dipartimento-della-protezione-civile-e-le-regioni-e-province-autonome-sulla-0"
+    vietati:
+      - regex: '(?i)(?:DPCM|D\.P\.C\.M\.|direttiva del presidente del consiglio(?: dei ministri)?)(?: del)? 12 gennaio 2012'
+        perche: "L'atto del 12 gennaio 2012 è un decreto del Capo del Dipartimento della Protezione Civile; due articoli lo chiamavano DPCM o direttiva PCM (corretti il 20/12/2026)."
 
   - id: obbligo-invernale-chi-lo-stabilisce
     dato: "Chi stabilisce l'obbligo di gomme invernali o catene a bordo"
