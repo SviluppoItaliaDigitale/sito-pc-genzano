@@ -29,7 +29,7 @@ Sono i dati del comunicato ISTAT «La povertà in Italia – Anno 2025», pubbli
 ### Povertà nel Centro Italia
 - il **Centro**, di cui fa parte il Lazio, ha i valori più bassi d'Italia: **338mila** famiglie in povertà assoluta, il **6,3%**;
 - fra le persone l'incidenza nel Centro è del **7,4%**, fra i minori del **10,7%**;
-- anche ai **Castelli Romani** ci sono situazioni di fragilità non sempre visibili.
+- anche a **Genzano** il bisogno c'è. Secondo il Rapporto 2025 della Caritas diocesana di Albano, l'**Emporio solidale di Genzano** ha aiutato **462 famiglie** (1.125 persone). La **Stazione di posta** di Albano e Genzano ha accolto **470 persone**. Sono numeri dei servizi, non una misura della povertà in città.
 
 ## La solidarietà a Genzano
 
@@ -167,10 +167,11 @@ Le situazioni di grave emarginazione sono meno visibili. Per segnalazioni:
 
 ### Iniziative
 - **pacchi** specifici per bambini;
-- **regali di Natale** per bambini poveri (Caritas, Telefono Azzurro);
 - **Befana** solidale (6 gennaio);
 - **borse di studio** e sostegni scolastici;
 - **attività** extrascolastiche gratuite.
+
+Se un bambino o un ragazzo ha bisogno di parlare con qualcuno, anche durante le feste risponde il **19696** di Telefono Azzurro, gratuito, 24 ore su 24. Per segnalare una situazione di pericolo che coinvolge un minore c'è il **114 Emergenza Infanzia**, anch'esso attivo 24 ore su 24. In pericolo immediato chiama il **112**.
 
 ### A Genzano
 - **scuole** con progetti di solidarietà;
@@ -243,6 +244,7 @@ Sul nostro sito:
 Fonti istituzionali:
 
 - [ISTAT, «La povertà in Italia – Anno 2025»](https://www.istat.it/comunicato-stampa/la-poverta-in-italia-anno-2025/).
+- [Caritas diocesana di Albano: Rapporto 2025, sintesi su «Lazio Sette» del 14 giugno 2026](https://www.diocesidialbano.it/wp-content/uploads/sites/2/2026/06/LAZIO7_ALB1_140626.pdf).
 - [Caritas Italiana](https://www.caritas.it/).
 - [Banco Alimentare](https://www.bancoalimentare.it/).
 - [FEANTSA — European Federation Homelessness](https://www.feantsa.org/).
