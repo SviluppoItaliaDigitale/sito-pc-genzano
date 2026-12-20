@@ -2231,3 +2231,6 @@ contennero
 valor
 macrosismici
 short
+ondametrica
+global
+road
