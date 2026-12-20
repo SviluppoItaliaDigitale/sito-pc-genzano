@@ -16,7 +16,7 @@ tts: true
 social_citazione: "Se vedi un albero inclinato o con rami spezzati vicino a una scuola, tieniti lontano e segnalalo."
 social_punti:
   - "Sabato 19 dicembre, da poco dopo le 9 a quasi le 18: taglio di un albero pericolante nell'asilo comunale di via Tevere."
-  - "Quattro volontari, con il pickup EVO Cross 4, su richiesta del Comune."
+  - "Quattro volontari, su richiesta del Comune."
   - "Il 26 novembre eravamo già intervenuti sul verde del plesso scolastico della stessa via."
   - "Se c'è un pericolo immediato per le persone, chiama il 112."
 ---
@@ -27,7 +27,7 @@ social_punti:
 
 Siamo arrivati poco dopo le **9** e abbiamo finito verso le **18**: circa **otto ore e mezza** di lavoro.
 
-Sul posto c'erano **quattro volontari**, con il pickup **EVO Cross 4**. Hanno tagliato la pianta.
+Sul posto c'erano **quattro volontari**, che hanno tagliato la pianta.
 
 Non è la prima volta che lavoriamo in quella via. Il **26 novembre** avevamo messo in sicurezza il verde pericolante del plesso scolastico di via Tevere, come abbiamo raccontato nel [resoconto di quel giorno](/comunicazioni/2026-11-26-albero-parco-verde-plesso-via-tevere-interventi/).
 
