@@ -7,7 +7,7 @@ name: "🕵️ Controllo della routine degli interventi"
 # fermava subito (repository non collegato alla sua sessione) e nessuno se ne
 # accorgeva: l'export di ActivePager del 19/12 è rimasto in posta senza
 # articolo. Questo controllo guarda ogni mattina, dopo il giro delle 09:41, se
-# c'è un segno del giro nelle ultime 12 ore; se manca apre o aggiorna la issue
+# c'è un segno del giro dopo le 09:30 italiane di oggi; se manca apre o aggiorna la issue
 # «Routine degli interventi: giro mancato» (automazione + fonte-rotta) e il run
 # diventa rosso. La issue si chiude da sola quando il segno torna.
 
@@ -35,7 +35,9 @@ jobs:
       - name: "🔎 Cerca il segno dell'ultimo giro"
         run: |
           set -euo pipefail
-          DAL=$(date -u -d '12 hours ago' +%Y-%m-%dT%H:%M:%SZ)
+          # Soglia: poco prima del giro di oggi alle 09:41 italiane, così il segno
+          # del giro della sera prima non copre un giro del mattino mancato.
+          DAL=$(date -u -d "$(TZ=Europe/Rome date +%Y-%m-%d) 09:30 $(TZ=Europe/Rome date +%z)" +%Y-%m-%dT%H:%M:%SZ)
           OGGI=$(TZ=Europe/Rome date +%Y%m%d)
           NUM=$(gh api "repos/$REPO/issues?labels=automazione&state=all&per_page=100" \
             --jq '[.[] | select(.title == "Interventi: controllo quotidiano")][0].number // empty')
@@ -43,7 +45,8 @@ jobs:
           if [ -n "$NUM" ]; then
             SEGNI=$(gh api "repos/$REPO/issues/$NUM/comments?since=$DAL&per_page=100" --jq 'length')
           fi
-          PR=$(gh api "repos/$REPO/pulls?state=all&head=${REPO%%/*}:claude/interventi-$OGGI&per_page=5" --jq 'length')
+          PR=$(gh api "repos/$REPO/pulls?state=all&head=${REPO%%/*}:claude/interventi-$OGGI&per_page=5" \
+            --jq "[.[] | select(.created_at >= \"$DAL\")] | length")
           echo "issue=${NUM:-nessuna} commenti dal $DAL: $SEGNI, PR del giorno: $PR"
           APERTA=$(gh api "repos/$REPO/issues?labels=fonte-rotta&state=open&per_page=100" \
             --jq '[.[] | select(.title == "Routine degli interventi: giro mancato")][0].number // empty')
@@ -54,7 +57,7 @@ jobs:
             fi
             exit 0
           fi
-          TESTO="Nessun segno della routine «Interventi del giorno → open data e articoli» nelle ultime 12 ore (dal $DAL): né un commento nella issue «Interventi: controllo quotidiano» né una PR sul ramo \`claude/interventi-$OGGI\`.
+          TESTO="Nessun segno della routine «Interventi del giorno → open data e articoli» dopo le 09:30 italiane di oggi (dal $DAL): né un commento nella issue «Interventi: controllo quotidiano» né una PR sul ramo \`claude/interventi-$OGGI\`.
 
           Cosa controllare: l'ultimo giro della routine (claude.ai → Routine), se la sua sessione ha raggiunto il repository e il connettore Gmail, e se in posta c'è un export di ActivePager non lavorato (\`from:noreply@activepager.com subject:(rapporti intervento)\`). Procedura: \`riferimenti-interni/routine-prompts/interventi-quotidiani.md\`."
           if [ -n "$APERTA" ]; then
@@ -63,5 +66,5 @@ jobs:
             gh api -X POST "repos/$REPO/issues" -f title="Routine degli interventi: giro mancato" \
               -f body="$TESTO" -f 'labels[]=automazione' -f 'labels[]=fonte-rotta'
           fi
-          echo "::error::Routine degli interventi senza segno del giro nelle ultime 12 ore"
+          echo "::error::Routine degli interventi senza segno del giro del mattino"
           exit 1

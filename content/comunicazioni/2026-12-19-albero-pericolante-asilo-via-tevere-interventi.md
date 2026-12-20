@@ -1,7 +1,7 @@
 ---
 title: "Un albero pericolante nell'asilo comunale di via Tevere: l'intervento del 19 dicembre"
 date: 2026-12-19T00:03:00+01:00
-description: "Sabato 19 dicembre cinque volontari hanno lavorato quasi una giornata intera per tagliare un albero pericolante nell'asilo comunale di via Tevere."
+description: "Sabato 19 dicembre quattro volontari hanno lavorato quasi una giornata intera per tagliare un albero pericolante nell'asilo comunale di via Tevere."
 badge: "Attività"
 canale: "territorio"
 priorita: "normale"
@@ -16,7 +16,7 @@ tts: true
 social_citazione: "Se vedi un albero inclinato o con rami spezzati vicino a una scuola, tieniti lontano e segnalalo."
 social_punti:
   - "Sabato 19 dicembre, da poco dopo le 9 a quasi le 18: taglio di un albero pericolante nell'asilo comunale di via Tevere."
-  - "Cinque volontari, con il pickup EVO Cross 4, su richiesta del Comune."
+  - "Quattro volontari, con il pickup EVO Cross 4, su richiesta del Comune."
   - "Il 26 novembre eravamo già intervenuti sul verde del plesso scolastico della stessa via."
   - "Se c'è un pericolo immediato per le persone, chiama il 112."
 ---
@@ -27,7 +27,7 @@ social_punti:
 
 Siamo arrivati poco dopo le **9** e abbiamo finito verso le **18**: circa **otto ore e mezza** di lavoro.
 
-Sul posto c'erano **cinque volontari**, con il pickup **EVO Cross 4**. Hanno tagliato la pianta.
+Sul posto c'erano **quattro volontari**, con il pickup **EVO Cross 4**. Hanno tagliato la pianta.
 
 Non è la prima volta che lavoriamo in quella via. Il **26 novembre** avevamo messo in sicurezza il verde pericolante del plesso scolastico di via Tevere, come abbiamo raccontato nel [resoconto di quel giorno](/comunicazioni/2026-11-26-albero-parco-verde-plesso-via-tevere-interventi/).
 
@@ -41,7 +41,7 @@ Gli aggregati, le tipologie, l'impiego dei mezzi e i grafici sono nella pagina [
 
 ## Cosa impariamo
 
-- **Un solo albero può richiedere un'intera giornata.** Questa volta sono serviti cinque volontari e circa otto ore e mezza di lavoro.
+- **Un solo albero può richiedere un'intera giornata.** Questa volta sono serviti quattro volontari e circa otto ore e mezza di lavoro.
 - **Il verde delle scuole va controllato prima che diventi un pericolo.** Se noti un albero inclinato o rami spezzati vicino a un asilo o a una scuola, segnalalo al Comune: cosa fare con il vento e dopo il maltempo è nella pagina sul [vento forte](/rischi-prevenzione/vento-forte/).
 
 ## Cosa puoi fare tu
