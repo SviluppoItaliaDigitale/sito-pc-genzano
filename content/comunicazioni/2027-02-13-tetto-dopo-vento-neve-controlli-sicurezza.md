@@ -1,6 +1,6 @@
 ---
 title: "Tegole, antenne e neve sul tetto: i controlli di fine inverno, restando a terra"
-date: 2027-02-13
+date: 2027-02-13T00:01:00+01:00
 description: "Dopo le raffiche e le nevicate dell'inverno conviene guardare il tetto. Che cosa osservare dal basso, perché non salire e chi chiamare se qualcosa può cadere sulla strada."
 badge: "Prevenzione"
 canale: "approfondimenti"
