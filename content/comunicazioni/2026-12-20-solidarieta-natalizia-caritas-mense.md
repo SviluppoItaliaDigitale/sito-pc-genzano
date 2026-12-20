@@ -18,18 +18,18 @@ Il **Natale** è tempo di famiglia, regali, tavole imbandite. Ma per **molti** a
 
 ## Povertà in Italia oggi
 
-### Dati (ISTAT 2024)
-- **5,7 milioni** di persone in povertà assoluta;
-- **8,4%** della popolazione (quasi 1 su 10);
-- **1 famiglia su 10** non riesce ad affrontare spese impreviste;
-- **bambini** in povertà: oltre 1 milione;
-- **anziani** soli con reddito basso: centinaia di migliaia.
+### Dati (ISTAT, anno 2025)
+- **oltre 2,1 milioni** di famiglie in povertà assoluta, l'**8,0%** delle famiglie residenti;
+- **5,4 milioni** di persone in povertà assoluta, il **9,3%** dei residenti;
+- **oltre 1,1 milioni** di minori, il **12,5%** dei minori residenti;
+- **oltre 891mila** persone con più di 65 anni, il **6,1%**.
 
-### Povertà nel Lazio
-- **dati** simili alla media nazionale;
-- **Castelli Romani**: presenza di situazioni di fragilità non sempre visibili;
-- **immigrazione** con bisogni specifici;
-- **occupazione precaria** diffusa.
+Sono i dati del comunicato ISTAT «La povertà in Italia – Anno 2025», pubblicato il 15 ottobre 2026.
+
+### Povertà nel Centro Italia
+- il **Centro**, di cui fa parte il Lazio, ha i valori più bassi d'Italia: **338mila** famiglie in povertà assoluta, il **6,3%**;
+- fra le persone l'incidenza nel Centro è del **7,4%**, fra i minori del **10,7%**;
+- anche ai **Castelli Romani** ci sono situazioni di fragilità non sempre visibili.
 
 ## La solidarietà a Genzano
 
@@ -242,6 +242,7 @@ Sul nostro sito:
 
 Fonti istituzionali:
 
+- [ISTAT, «La povertà in Italia – Anno 2025»](https://www.istat.it/comunicato-stampa/la-poverta-in-italia-anno-2025/).
 - [Caritas Italiana](https://www.caritas.it/).
 - [Banco Alimentare](https://www.bancoalimentare.it/).
 - [FEANTSA — European Federation Homelessness](https://www.feantsa.org/).
