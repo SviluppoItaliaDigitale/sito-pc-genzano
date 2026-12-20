@@ -21,7 +21,7 @@ social_punti:
   - "Parlare di ciò che si è visto, in squadra, fa parte della sicurezza."
 ---
 
-Il **28 aprile** è la Giornata mondiale per la salute e la sicurezza sul lavoro, promossa dall'Organizzazione internazionale del lavoro (OIL). L'edizione 2026 aveva un tema preciso: **garantire un ambiente di lavoro sano dal punto di vista psicosociale**. Non solo cadute, tagli e fatica fisica, quindi, ma anche stress, carichi eccessivi, esperienze difficili.
+Il **28 aprile** è la Giornata mondiale per la salute e la sicurezza sul lavoro, promossa dall'Organizzazione internazionale del lavoro (OIL). L'edizione 2026 aveva un tema preciso: **garantire un ambiente di lavoro sano dal punto di vista psicosociale**. Oltre alle cadute e alla fatica fisica, conta anche ciò che pesa sulla mente: stress, carichi eccessivi, esperienze difficili.
 
 Il tema riguarda da vicino anche chi fa volontariato di protezione civile.
 

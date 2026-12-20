@@ -61,4 +61,3 @@ Ascoltare non richiede patenti. Una radio che riceve le onde corte, o un ricevit
 
 - [IARU — World Amateur Radio Day](https://www.iaru.org/on-the-air/world-amateur-radio-day/) (tema 2027 verificato il 20/12/2026)
 - [Ministero delle imprese e del made in Italy — Radioamatori](https://www.mimit.gov.it/it/comunicazioni/radio/autorizzazioni-e-licenze/radioamatori)
-- [Ispettorati territoriali del Ministero](https://ispettorati.mise.gov.it/)

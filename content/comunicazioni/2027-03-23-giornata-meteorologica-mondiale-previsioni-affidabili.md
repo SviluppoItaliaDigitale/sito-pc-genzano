@@ -58,6 +58,6 @@ Un'allerta gialla non è un motivo per avere paura. È un motivo per fare attenz
 
 **Fonti istituzionali:**
 
-- [Organizzazione meteorologica mondiale — World Meteorological Day](https://wmo.int/site/world-meteorological-day) (tema 2027 verificato il 20/12/2026)
+- [Organizzazione meteorologica mondiale — World Meteorological Day](https://wmo.int/world-meteorological-day) (tema 2027 verificato il 20/12/2026)
 - [Dipartimento della Protezione Civile — Rischio meteo-idro, sei preparato?](https://rischi.protezionecivile.gov.it/it/meteo-idro/sei-preparato/)
 - [Regione Lazio — Centro Funzionale regionale](https://www.regione.lazio.it/protezione-civile/centro-funzionale-regionale)
