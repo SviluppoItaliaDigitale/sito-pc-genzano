@@ -1,6 +1,6 @@
 ---
 title: "«Sempre al tuo fianco»: la fiction Rai sul rischio Vulcani con Ambra Angiolini"
-date: 2027-02-24
+date: 2027-02-24T00:01:00+01:00
 description: "«Sempre al tuo fianco» (Rai 1, 2024): la serie con Ambra Angiolini sulla Protezione Civile e il rischio Vulcani. Cosa convince e cosa è romanzato."
 badge: "Informazione"
 canale: "approfondimenti"

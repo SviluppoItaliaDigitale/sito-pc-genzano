@@ -1,6 +1,6 @@
 ---
 title: "Il tetto dopo il vento e la neve"
-date: 2027-02-13
+date: 2027-02-13T00:01:00+01:00
 description: "Il vento e la neve possono rompere il tetto. Guarda dal basso e non salire."
 badge: "Prevenzione"
 priorita: "normale"
