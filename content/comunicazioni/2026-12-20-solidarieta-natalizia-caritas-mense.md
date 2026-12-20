@@ -171,7 +171,7 @@ Le situazioni di grave emarginazione sono meno visibili. Per segnalazioni:
 - **borse di studio** e sostegni scolastici;
 - **attività** extrascolastiche gratuite.
 
-Se un bambino o un ragazzo ha bisogno di parlare con qualcuno, anche durante le feste sono attivi il **19696** di Telefono Azzurro e il **114 Emergenza Infanzia**, gratuiti, 24 ore su 24. In pericolo immediato chiama il **112**.
+Se un bambino o un ragazzo ha bisogno di parlare con qualcuno, anche durante le feste risponde il **19696** di Telefono Azzurro, gratuito, 24 ore su 24. Per segnalare una situazione di pericolo che coinvolge un minore c'è il **114 Emergenza Infanzia**, anch'esso attivo 24 ore su 24. In pericolo immediato chiama il **112**.
 
 ### A Genzano
 - **scuole** con progetti di solidarietà;
