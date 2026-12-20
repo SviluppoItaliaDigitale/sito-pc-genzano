@@ -50,7 +50,7 @@ Le **Linee guida 2025** dell'Italian Resuscitation Council chiedono di **sospett
 
 ## 4. Se una persona non risponde
 
-Chiama subito il **112** e metti il telefono in **vivavoce**: l'operatore ti guida. Controlla se respira normalmente. Se **non respira normalmente**, l'operatore ti dirà come iniziare le compressioni toraciche. Se la persona è a pancia in giù e serve liberarle le vie aeree, girala solo con l'aiuto di altre persone, tenendo testa e collo allineati al corpo.
+Chiama subito il **112** e metti il telefono in **vivavoce**: l'operatore ti guida. Controlla se respira normalmente. Se **non respira normalmente**, l'operatore ti dirà come iniziare le compressioni toraciche. Se la persona è a pancia in giù e serve liberarle le vie aeree, chiedi aiuto a chi è vicino e girala con cautela sulla schiena, tenendo testa e collo allineati al corpo; se sei da solo, non aspettare: segui subito le indicazioni dell'operatore del 112, perché far respirare la persona viene prima di tutto.
 
 ## Un pensiero
 
