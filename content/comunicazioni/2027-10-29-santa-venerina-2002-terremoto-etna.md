@@ -1,6 +1,6 @@
 ---
 title: "Santa Venerina, 29 ottobre 2002: il terremoto sul fianco dell'Etna in eruzione"
-date: 2027-10-29
+date: 2027-10-29T00:01:00+02:00
 description: "Venticinque anni fa una scossa colpì il versante orientale dell'Etna, già in eruzione: oltre 3.000 edifici inagibili nella sequenza e 1.120 persone assistite."
 badge: "Informazione"
 canale: "approfondimenti"

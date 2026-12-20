@@ -1,6 +1,6 @@
 ---
 title: "Nord-Ovest, 13-16 ottobre 2000: l'alluvione di Piemonte e Valle d'Aosta"
-date: 2027-10-13
+date: 2027-10-13T00:01:00+02:00
 description: "Ventisette anni fa quattro giorni di pioggia, fino a 740 mm, colpirono Piemonte e Valle d'Aosta: 23 vittime secondo il CNR-IRPI, 25 per l'ANPA."
 badge: "Informazione"
 canale: "approfondimenti"
