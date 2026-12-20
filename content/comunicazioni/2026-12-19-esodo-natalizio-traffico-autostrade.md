@@ -180,7 +180,11 @@ Le condizioni meteo vanno verificate **il giorno della partenza**, non prima:
 
 ## Rientri
 
-Dopo Natale, le previsioni di Viabilità Italia indicano più traffico **domenica 27 e la mattina di lunedì 28 dicembre**, e poi la **mattina di giovedì 31**. Per i giorni dopo Capodanno e per l'Epifania le previsioni escono più avanti: controllale sul sito del CCISS prima di partire.
+Dopo Natale, le previsioni di Viabilità Italia indicano più traffico **domenica 27 e la mattina di lunedì 28 dicembre**, e poi la **mattina di giovedì 31**. Il comunicato prevede poi traffico intenso dal pomeriggio di **venerdì 1° gennaio**. Il flusso di auto cresce ancora la **mattina di sabato 2 gennaio** e dal **pomeriggio di domenica 3** fino alla **mattina di lunedì 4 gennaio**. Per questi giorni non sono previste particolari criticità.
+
+Per l'Epifania, **mercoledì 6 gennaio**, il traffico cresce già dal mattino. Le possibili criticità sono attese nel **tardo pomeriggio** e in **serata**. Giovedì 7, in mattinata, il traffico resta intenso, senza particolari criticità.
+
+Sono previsioni per l'intera rete nazionale, non per singole uscite o strade dei Castelli Romani. Prima di partire controlla gli aggiornamenti sul sito del CCISS.
 
 Valgono gli stessi consigli dell'andata: partenza riposati, pause ogni due ore, niente alcol prima di guidare, meteo verificato il giorno stesso.
 
