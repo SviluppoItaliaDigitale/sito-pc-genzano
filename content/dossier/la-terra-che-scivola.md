@@ -40,7 +40,7 @@ Cambia tutto la velocità. I **crolli** di roccia e gli **scivolamenti** lascian
 {{< /dossier-dati >}}
 
 {{< dossier-scena id="vajont" image="/images/dossier/frane-vajont.webp" alt="La diga del Vajont, sbarramento ad arco ancora integro incastonato tra le pareti rocciose della valle, vista dal basso" align="top" kicker="9 ottobre 1963 · Vajont" title="Fu la frana,<br>non la diga" credito="Foto: Tor91 · pubblico dominio, via Wikimedia Commons" >}}
-Alle 22:39 del 9 ottobre 1963 circa **260 milioni di metri cubi di roccia** si staccarono dal **Monte Toc** e precipitarono nel bacino. L'onda d'acqua scavalcò il coronamento della diga di oltre **200 metri** e cancellò Longarone e altri abitati. Le vittime furono **1.917**, tra cui 487 bambini e ragazzi.
+Alle 22:39 del 9 ottobre 1963 circa **270 milioni di metri cubi di roccia** si staccarono dal **Monte Toc** e precipitarono nel bacino. L'onda d'acqua scavalcò il coronamento della diga di oltre **200 metri** e cancellò Longarone e altri abitati. Le vittime furono **1.917**, tra cui 487 bambini e ragazzi.
 
 Il punto, ancora oggi spesso frainteso: la **diga non cedette**. Restò in piedi, nonostante forze venti volte superiori a quelle di progetto. Fu una catastrofe geologica, non un crollo strutturale.
 

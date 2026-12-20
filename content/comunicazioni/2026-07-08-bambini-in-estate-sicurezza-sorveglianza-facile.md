@@ -130,7 +130,7 @@ Il colpo di calore è pericoloso. Il bambino può avere:
 1. Se è confuso, ha convulsioni o perde i sensi, chiama subito il 112.
 2. Porta il bambino in un posto fresco.
 3. Togli i vestiti in più.
-4. Bagna tutto il corpo con acqua fresca. Puoi usare una doccia o panni bagnati. Cambia i panni spesso. Fai aria.
+4. Bagna tutto il corpo con acqua fredda. Puoi usare una doccia o panni bagnati. Cambia i panni spesso. Fai aria.
 5. Fagli bere acqua a piccoli sorsi se è sveglio.
 6. Chiama il 112 anche se gli altri sintomi sono forti o non passano.
 

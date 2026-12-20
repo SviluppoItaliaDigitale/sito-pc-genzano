@@ -53,7 +53,7 @@ Per chi la vive, intanto, valgono le regole pratiche che raccontiamo nella sched
 {{< /dossier-scena >}}
 
 {{< dossier-scena id="bosco" image="/images/dossier/vento-schianti.webp" alt="Abeti schiantati dalla tempesta Vaia in Val dei Mocheni, con tronchi a terra tra gli alberi rimasti in piedi" align="right" kicker="Dopo Vaia" title="Anche un bosco<br>va ricostruito" credito="Schianti di Vaia in Val dei Mocheni · foto Syrio · CC BY-SA 4.0, via Wikimedia Commons" >}}
-Non si ricostruiscono solo case. Dopo la tempesta **Vaia** (2018), con i suoi **14 milioni di alberi** a terra, le foreste del Nord-Est hanno affrontato un «dopo» tutto loro — e il colpo peggiore è arrivato **dopo il disastro**: il **bostrico tipografo**, un coleottero che prolifera nel legno schiantato, si è propagato agli abeti superstiti, uccidendo negli anni successivi più alberi della tempesta stessa.
+Non si ricostruiscono solo case. Dopo la tempesta **Vaia** (2018), con circa **8,6 milioni di metri cubi di alberi** a terra, le foreste del Nord-Est hanno affrontato un «dopo» tutto loro — e il colpo peggiore è arrivato **dopo il disastro**: il **bostrico tipografo**, un coleottero che prolifera nel legno schiantato, si è propagato agli abeti superstiti, uccidendo negli anni successivi più alberi della tempesta stessa.
 
 È la versione forestale di una regola generale: **il dopo-disastro ha i suoi rischi**, diversi da quelli dell'evento. Trascurarli significa subire un secondo disastro al rallentatore. La risposta — esbosco, monitoraggio, rimboschimenti misti più resistenti — è l'equivalente verde del «ricostruire meglio».
 {{< /dossier-scena >}}

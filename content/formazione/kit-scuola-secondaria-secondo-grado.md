@@ -1031,7 +1031,7 @@ Per ogni caso sono indicati: (1) fenomeno fisico, (2) fattori predisponenti, (3)
 - *Lezione*: rischio idrogeologico + abusivismo + clima = tragedia annunciata. Il cittadino ha il diritto ma anche la **responsabilità** di conoscere la classificazione di rischio della propria area.
 
 **Caso 3 — Vaia ottobre-novembre 2018**
-- *Fenomeno*: tempesta "Vaia" (medicane) con raffiche fino a 200 km/h che ha abbattuto 41.000 ettari di foreste tra Trentino, Veneto e Friuli.
+- *Fenomeno*: tempesta "Vaia" con raffiche oltre i 200 km/h che ha danneggiato 42.500 ettari di bosco tra Lombardia, Trentino-Alto Adige, Veneto e Friuli-Venezia Giulia (dati ERSAF).
 - *Fattori predisponenti*: monoculture di abete rosso vulnerabili, cambiamento climatico, infrastruttura elettrica aerea.
 - *Risposta*: rimozione 8 milioni di metri cubi di legname, prevenzione bostrico tipografo.
 - *Criticità*: sottovalutata la portata dell'evento nei primi giorni; comunicazione locale carente.

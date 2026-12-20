@@ -71,7 +71,7 @@ Il 112 è il numero unico di emergenza. È gratuito. Funziona in tutta Italia.
 1. Chiama il 112 subito. Fai quello che ti dice l'operatore.
 2. Porta la persona in un posto fresco e all'ombra.
 3. Togli i vestiti in più.
-4. Bagna tutto il corpo con acqua fresca. Puoi usare una doccia o panni bagnati. Cambia i panni spesso.
+4. Bagna tutto il corpo con acqua fredda. Puoi usare una doccia o panni bagnati. Cambia i panni spesso.
 5. Usa un ventaglio o un cartone per fare aria.
 6. Dai da bere solo se la persona è sveglia e cosciente.
 7. Rimani vicino alla persona finché arriva l'ambulanza.

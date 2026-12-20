@@ -16,7 +16,7 @@ allegati: []
 draft: false
 ---
 
-Sono passati **dieci anni esatti**. Erano le **21:18 del 26 ottobre 2016**, quando una scossa di **magnitudo 5.9** della scala Richter colpì il **Maceratese**, nelle **Marche**. Esattamente **due mesi dopo Amatrice** (24 agosto 2016, magnitudo 6.0, 299 vittime), la sequenza sismica del **Centro Italia** tornava attiva con grande violenza, spostandosi più a nord rispetto all'epicentro originario laziale-abruzzese.
+Sono passati **dieci anni esatti**. Erano le **21:18 del 26 ottobre 2016**, quando una scossa di **magnitudo momento (Mw) 5.9**, secondo l'INGV, colpì il **Maceratese**, nelle **Marche**. Esattamente **due mesi dopo Amatrice** (24 agosto 2016, magnitudo 6.0, 299 vittime), la sequenza sismica del **Centro Italia** tornava attiva con grande violenza, spostandosi più a nord rispetto all'epicentro originario laziale-abruzzese.
 
 {{< foto src="/images/2026-evento-norcia-2016-basilica-crollata.webp"
          alt="La basilica di San Benedetto a Norcia crollata dopo il terremoto del 30 ottobre 2016"

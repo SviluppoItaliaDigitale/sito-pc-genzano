@@ -170,7 +170,7 @@ Cosa fare:
 4. **Falle bere** acqua a piccoli sorsi, se è lucida.
 5. **Chiama il 112** se i sintomi sono gravi o non passano.
 
-Se è **confusa**, ha convulsioni o perde i sensi può essere un **colpo di calore**: chiama subito il 112 e segui le istruzioni dell'operatore. Intanto raffreddala in fretta: acqua fresca su tutto il corpo e aria. Usa una doccia o panni bagnati da cambiare spesso. Continua per circa 15 minuti, o finché torna lucida, se prima non arrivano i soccorsi.
+Se è **confusa**, ha convulsioni o perde i sensi può essere un **colpo di calore**: chiama subito il 112 e segui le istruzioni dell'operatore. Intanto raffreddala in fretta: acqua fredda su tutto il corpo e aria. Usa una doccia o panni bagnati da cambiare spesso. Continua per circa 15 minuti, o finché torna lucida, se prima non arrivano i soccorsi.
 
 ## Per approfondire
 

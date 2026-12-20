@@ -20,9 +20,9 @@ Sono passati **otto anni**. Fra il **27 e il 30 ottobre 2018**, una **tempesta a
 
 {{< foto src="/images/2026-10-29-vaia-foreste-schiantate-dolomiti.webp"
          alt="Versante montano alpino con ampie chiazze di bosco di conifere abbattuto: centinaia di tronchi caduti e incrociati al suolo fra le fustaie ancora in piedi, catena montuosa dolomitica sullo sfondo"
-         caption="Danni da vento della tempesta Vaia (28 ottobre 2018) su un versante boschivo del Friuli-Venezia Giulia, fotografati l'anno successivo: 14 milioni di alberi abbattuti su tutto l'arco alpino orientale. Foto: Naturpuur — CC BY 4.0 — via Wikimedia Commons. [Fonte originale](https://commons.wikimedia.org/wiki/File:Sturmsch%C3%A4den_28.10.2018,_Friaul-Julisch-Venetien,_Italien.jpg)." >}}
+         caption="Danni da vento della tempesta Vaia (28 ottobre 2018) su un versante boschivo del Friuli-Venezia Giulia, fotografati l'anno successivo. Foto: Naturpuur — CC BY 4.0 — via Wikimedia Commons. [Fonte originale](https://commons.wikimedia.org/wiki/File:Sturmsch%C3%A4den_28.10.2018,_Friaul-Julisch-Venetien,_Italien.jpg)." >}}
 
-Il risultato fu **biblico**. La tempesta venne battezzata **Vaia** dal Servizio Meteorologico tedesco. Quando si esaurì, sui versanti del Trentino, dell'Alto Adige, del Friuli-Venezia Giulia, del Veneto e di parte della Lombardia c'erano **14 milioni di alberi abbattuti**. Distesi a terra come stuzzicadenti, su un'area complessiva di **42.500 ettari di foresta** distrutti o gravemente danneggiati. Le fotografie aeree mostravano centinaia di chilometri quadrati di bosco rovesciato in un'unica direzione, allineato come dopo l'esplosione di un'arma nucleare.
+Il risultato fu **biblico**. La tempesta venne battezzata **Vaia** dal Servizio Meteorologico tedesco. Quando si esaurì, sui versanti del Trentino, dell'Alto Adige, del Friuli-Venezia Giulia, del Veneto e di parte della Lombardia c'erano circa **8,6 milioni di metri cubi di alberi abbattuti**, distesi a terra come stuzzicadenti. Secondo l'ERSAF, l'Ente regionale lombardo per i servizi all'agricoltura e alle foreste, i boschi danneggiati erano **42.500 ettari**, in 494 Comuni. Le fotografie aeree mostravano centinaia di chilometri quadrati di bosco rovesciato in un'unica direzione, allineato come dopo l'esplosione di un'arma nucleare.
 
 Vaia è la **più grande catastrofe forestale** della storia europea recente. Ha imposto al sistema italiano della protezione civile una nuova categoria di rischio: il **rischio "vento estremo"** sui boschi montani. E ha aperto un capitolo lungo della **gestione delle foreste in crisi**, destinato a protrarsi per decenni.
 
@@ -86,11 +86,9 @@ Vaia ha anche generato un fenomeno positivo. Il legname schiantato — milioni d
 
 ## Per approfondire (fonti istituzionali)
 
-- [Provincia Autonoma di Trento — Tempesta Vaia](https://www.provincia.tn.it/)
-- [ARPAV Veneto — Rapporto evento Vaia](https://www.arpa.veneto.it/)
-- [Dipartimento di Protezione Civile — Rischio meteo idro](https://www.protezionecivile.gov.it/)
-- [Servizio Foreste e Fauna provincia di Trento](https://www.provincia.tn.it/)
-- [Foresta dei Violini — Val di Fiemme](https://www.visitfiemme.it/)
+- [ERSAF Lombardia — Tempesta Vaia](https://www.ersaf.lombardia.it/tempesta-vaia/) (verificato il 20/12/2026)
+- [Provincia autonoma di Trento, Servizio Foreste — Primo report sulla gestione degli schianti di Vaia (PDF)](https://forestefauna.provincia.tn.it/content/download/14720/249769/file/PrimoReport2019.pdf) (verificato il 20/12/2026)
+- [Dipartimento della Protezione Civile — Rischio meteo-idro, sei preparato?](https://rischi.protezionecivile.gov.it/it/meteo-idro/sei-preparato/) (verificato il 20/12/2026)
 
 ## Approfondimenti dal nostro archivio
 

@@ -82,9 +82,11 @@ A volte il caldo fa stare male. I sintomi sono questi:
 Cosa fare:
 1. Vai in una stanza fresca.
 2. Togli i vestiti pesanti.
-3. Metti acqua fresca sul collo, sui polsi e sulla fronte.
+3. Bagnati con acqua fresca e fai aria.
 4. Bevi acqua a piccoli sorsi.
 5. Chiama il **112, il numero unico di emergenza**, se stai molto male.
+
+Una persona è confusa, ha convulsioni o sviene? Può essere un **colpo di calore**. Chiama subito il 112. Intanto bagna tutto il corpo con acqua fredda e fai aria. Usa una doccia o panni bagnati. Continua per circa 15 minuti, o finché la persona torna lucida, se prima non arrivano i soccorsi.
 
 ## Leggi anche
 

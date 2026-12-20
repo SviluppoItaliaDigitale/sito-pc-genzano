@@ -63,7 +63,7 @@ Il colpo di calore è la fase **grave** del disagio da caldo. Si riconosce da:
 1. **Chiamare il 112** immediatamente e seguire le istruzioni dell'operatore.
 2. **Spostare** la persona in un luogo fresco e ventilato.
 3. **Rimuovere** o allentare gli indumenti.
-4. **Raffreddarla subito e in fretta**: bagnarla con acqua fresca su tutto il corpo, con una doccia o con panni bagnati da cambiare spesso, e farle aria.
+4. **Raffreddarla subito e in fretta**: bagnarla con acqua fredda su tutto il corpo, con una doccia o con panni bagnati da cambiare spesso, e farle aria.
 5. Se la persona è cosciente, **far bere** piccoli sorsi d'acqua.
 6. **Non dare** farmaci senza indicazione medica.
 7. **Attendere** l'arrivo dei soccorsi.

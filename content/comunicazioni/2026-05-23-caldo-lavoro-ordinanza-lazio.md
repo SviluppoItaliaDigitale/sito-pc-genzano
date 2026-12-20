@@ -117,7 +117,7 @@ Se noti questi segnali in te o in un collega, agisci subito:
 
 1. **Chiama il 112** e segui le istruzioni dell'operatore.
 2. Sposta la persona all'ombra o in un luogo fresco e toglile i vestiti in eccesso.
-3. **Raffreddala subito e in fretta**: bagnala con acqua fresca su tutto il corpo, con una doccia o con panni bagnati da cambiare spesso, e falle aria.
+3. **Raffreddala subito e in fretta**: bagnala con acqua fredda su tutto il corpo, con una doccia o con panni bagnati da cambiare spesso, e falle aria.
 4. Falle bere a piccoli sorsi se è cosciente.
 
 ## Una tutela che vale per tutti

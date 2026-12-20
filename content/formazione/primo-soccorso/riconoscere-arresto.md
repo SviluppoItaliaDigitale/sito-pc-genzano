@@ -22,15 +22,20 @@ Secondo le Linee Guida IRC 2025, un adulto è in arresto cardiaco quando **non r
 - Chiama la persona ad alta voce: "Mi senti? Stai bene?"
 - Scuotila delicatamente dalle spalle
 
-Se **non risponde in nessun modo**, è incosciente.
+Se **non risponde in nessun modo**, è incosciente: chiama subito il 112.
 
-### 2. Apri le vie aeree e controlla il respiro
+### 2. Chiama subito il 112
+
+- Se hai un cellulare, attiva il vivavoce e chiama subito il 112; se c'è qualcuno vicino a te, puoi chiedergli di chiamare
+- Non aspettare di essere sicuro che la persona non respiri: le Linee Guida IRC 2025 chiedono di chiamare prima e di valutare il respiro mentre aspetti la risposta dell'operatore, che ti aiuta a riconoscere un respiro anomalo
+
+### 3. Controlla il respiro mentre aspetti la risposta
 
 - Sdraia la persona sulla schiena; se è su un letto, non perdere tempo a spostarla a terra
 - Inclina delicatamente la testa all'indietro, sollevando il mento
 - Guarda, ascolta e senti il respiro per **non più di 10 secondi**
 
-Se non vedi il torace alzarsi, non senti fiato sulla guancia e non percepisci movimento respiratorio normale: **la persona non respira**.
+Se non vedi il torace alzarsi, non senti fiato sulla guancia e non percepisci movimento respiratorio normale: **la persona non respira normalmente**. Anche un respiro lento o affannoso è un segno di arresto cardiaco.
 
 <div class="alert alert-info" role="alert">
   <p class="mb-0"><strong>Il "respiro agonico" trae in inganno.</strong> Nei primi minuti dopo l'arresto, la persona può fare respiri rumorosi, irregolari, tipo "boccheggiamento". <strong>Non è respiro normale</strong>: considera che non sta respirando e agisci subito.</p>
@@ -50,10 +55,10 @@ I primi due anelli sono nelle mani del **cittadino presente sul posto**. Il terz
 ## Cosa fare: sequenza in 5 passi
 
 1. **Assicurati che la scena sia sicura** — niente traffico, cavi elettrici, fiamme, pericoli strutturali
-2. **Verifica coscienza e respiro** come descritto sopra
-3. **Chiama il 112** (o chiedi a un'altra persona di farlo, chiamandola con uno sguardo e indicandola)
-4. **Manda qualcuno a cercare un DAE** se siete in un luogo pubblico
-5. **Inizia il massaggio cardiaco** — vedi la pagina [massaggio cardiaco](../massaggio-cardiaco/)
+2. **Verifica se la persona risponde** come descritto sopra
+3. **Se non risponde, chiama subito il 112** con il vivavoce (o chiedi a un'altra persona di farlo, chiamandola con uno sguardo e indicandola)
+4. **Valuta il respiro** mentre aspetti la risposta dell'operatore
+5. **Se non respira normalmente, inizia il massaggio cardiaco** e fai portare un DAE, se ce n'è uno vicino — vedi la pagina [massaggio cardiaco](../massaggio-cardiaco/). Se invece respira normalmente e non ha subito un trauma, mettila in posizione laterale di sicurezza e continua a controllare il respiro
 
 ## Come si chiama il 112
 

@@ -65,7 +65,7 @@ Se vedi questi segnali, devi agire subito.
 1. Chiama il 112, il numero unico di emergenza.
 2. Porta la persona in un posto fresco o all'ombra.
 3. Togli i vestiti in eccesso.
-4. Bagna tutto il corpo con acqua fresca. Puoi usare una doccia o panni bagnati. Cambia i panni spesso. Fai aria.
+4. Bagna tutto il corpo con acqua fredda. Puoi usare una doccia o panni bagnati. Cambia i panni spesso. Fai aria.
 5. Fai bere acqua a piccoli sorsi. Solo se la persona è sveglia e lucida.
 6. Non lasciare la persona da sola.
 7. Raccogli le medicine della persona. Dallo ai soccorritori quando arrivano.
