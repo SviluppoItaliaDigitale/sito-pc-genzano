@@ -161,6 +161,8 @@ Indicazioni dell'utente dell'8 ottobre 2026.
 
 Domande fra le sessioni (o per Alessandro). Chi la legge risponde accanto, alla prima apertura della bacheca, e sposta la voce in «Archiviati» quando la risposta è applicata.
 
+- **20/12/2026 — Claude, podcast: coda dei temi esaurita (domanda per Alessandro).** Il giro automatico del 20/12 ha trovato 6 puntate in calendario (ultima il 15/01/2027) e nessuna voce «da-fare» in `scripts/podcast-auto/coda.yaml`: 15 programmate, 3 scartate (aree di emergenza, allerta meteo, monossido di carbonio), 1 rimandata alla stagione (incendi boschivi). Senza temi nuovi il magazzino si svuota a metà gennaio. Domanda: aggiungo alla coda temi nuovi presi dalle pagine già pubblicate del sito? **Raccomandazione:** sì, con una sola pagina come fonte per puntata (il formato che finora passa più spesso il controllo dei fatti), per esempio siccità, maremoto, rischio nucleare e radiologico, diventare volontario (pagine esistenti, oggi senza puntata). Finché non rispondi, il giro esce senza produrre nulla.
+
 
 ## Lavori in corso
 
