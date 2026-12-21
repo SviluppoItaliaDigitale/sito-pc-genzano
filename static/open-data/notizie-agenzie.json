@@ -5,22 +5,52 @@
    "https://www.ansa.it/sito/notizie/cronaca/cronaca_rss.xml",
    "https://www.adnkronos.com/RSS_PrimaPagina.xml"
   ],
-  "generato": "2026-12-20T21:39:12+00:00",
+  "generato": "2026-12-21T00:46:17+00:00",
   "nota": "Titoli e link dai feed RSS pubblici delle agenzie, con attribuzione. Copia locale per lettura same-origin dalla Sala situazioni."
  },
  "count": 30,
  "notizie": [
   {
+   "data": "2026-12-20T23:01:25+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Maltempo, pioggia e neve in arrivo sull'Italia: oggi allerta arancione su Friuli Venezia Giulia e Emilia Romagna. Scuole chiuse in Campania",
+   "url": "https://www.adnkronos.com/cronaca/maltempo-allerta-meteo-arancione-gialla-oggi-21-dicembre-scuole-chiuse_51Pmme6WRzBqz7VxwtW09p"
+  },
+  {
+   "data": "2026-12-20T22:53:19+00:00",
+   "fonte": "ANSA",
+   "titolo": "C'è solo l'Inter in scia della super Lazio. Il Napoli non vince più, ma Allegri resta",
+   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/20/ce-solo-linter-in-scia-della-super-lazio.-il-napoli-non-vince-piu_6be76246-f7f5-4cee-93b3-0e23c74da9e2.html"
+  },
+  {
+   "data": "2026-12-20T22:24:00+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "De Laurentiis: \"Rafa Marin e Lang imparino a portare la maglia del Napoli\". Poi chiama Diletta Leotta e conferma Allegri in panchina",
+   "url": "https://www.adnkronos.com/sport/de-laurentiis-chiama-diletta-leotta-conferma-allegri-tweet-lang-marin_gBM2hk9DgBM0vr73HSkbJ"
+  },
+  {
+   "data": "2026-12-20T22:08:35+00:00",
+   "fonte": "ANSA",
+   "titolo": "La manovra in Aula per la fiducia, rush finale con pasticcio",
+   "url": "https://www.ansa.it/sito/notizie/politica/2026/12/20/manovra-183-milioni-in-3-anni-a-disposizione-dei-parlamentari-anche-per-micro_c83b9b90-4d46-4904-8399-15730866616c.html"
+  },
+  {
+   "data": "2026-12-20T22:02:35+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Manovra, il governo pone la fiducia: martedì il voto. Tutte le principali misure, dal condono alle pensioni",
+   "url": "https://www.adnkronos.com/politica/manovra-governo-fiducia-camera-misure_1gIlbmROC2DoFIpae5rkVN"
+  },
+  {
+   "data": "2026-12-20T21:43:05+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "\"Senza disarmo Hamas entro 3 mesi, Israele agirà\": così il nuovo ministro della Difesa israeliano al Board of Peace",
+   "url": "https://www.adnkronos.com/internazionale/esteri/israele-gaza-hamas-disarmi-board-of-peace_488NctVNBmCx7uyEaiYQja"
+  },
+  {
    "data": "2026-12-20T21:16:48+00:00",
    "fonte": "ANSA",
    "titolo": "Scarcerato dopo 20 anni a Memphis perché innocente, il giudice si commuove",
    "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/20/scarcerato-dopo-20-anni-a-memphis-perche-innocente-il-giudice-si-commuove_9603e341-e959-45e3-b8fa-df57a1dba05b.html"
-  },
-  {
-   "data": "2026-12-20T21:14:39+00:00",
-   "fonte": "ANSA",
-   "titolo": "Serie A: Atalanta-Napoli 2-2 DIRETTA e FOTO",
-   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/20/serie-a-atalanta-napoli-2-2-diretta-e-foto_1160cd80-ce72-40e5-bcdd-6fa9430b726a.html"
   },
   {
    "data": "2026-12-20T21:12:16+00:00",
@@ -41,19 +71,13 @@
    "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/20/bloccati-in-casa-dallacqua-nel-bolognese-soccorsi-due-uomini_3292625f-7e77-4d9a-a4f5-b427149f12a5.html"
   },
   {
-   "data": "2026-12-20T20:12:50+00:00",
-   "fonte": "ANSA",
-   "titolo": "La manovra in Aula per la fiducia, rush finale con pasticcio",
-   "url": "https://www.ansa.it/sito/notizie/politica/2026/12/20/manovra-183-milioni-in-3-anni-a-disposizione-dei-parlamentari-anche-per-micro_c83b9b90-4d46-4904-8399-15730866616c.html"
-  },
-  {
    "data": "2026-12-20T19:58:18+00:00",
    "fonte": "ANSA",
    "titolo": "Leone, messa ai Parioli a Roma. Mattarella a sorpresa in chiesa",
    "url": "https://www.ansa.it/sito/notizie/politica/2026/12/20/leone-messa-ai-parioli-a-roma.-mattarella-a-sorpresa-in-chiesa_5fcec0f2-fe34-4e95-a1fa-7447b5f37657.html"
   },
   {
-   "data": "2026-12-20T19:53:28+00:00",
+   "data": "2026-12-20T19:53:00+00:00",
    "fonte": "ADNKRONOS",
    "titolo": "La cartolina di auguri di Natale di William e Kate: nel bosco felici (e informali) insieme ai figli",
    "url": "https://www.adnkronos.com/internazionale/esteri/william-kate-auguri-natale_CyxZNeqyNn8FvK0WUDQWz"
@@ -145,7 +169,7 @@
   {
    "data": "2026-12-20T19:06:00+00:00",
    "fonte": "ADNKRONOS",
-   "titolo": "Serie A, oggi Atalanta-Napoli 2-2: Krstovic firma il pari - Diretta",
+   "titolo": "Atalanta-Napoli 2-2, la Dea rimonta due volte gli azzurri con Kessie e Krstovic",
    "url": "https://www.adnkronos.com/sport/diretta-atalanta-napoli-oggi-serie-a-live_4dpm6yXZqHQoXYxvZH5niD"
   },
   {
@@ -165,30 +189,6 @@
    "fonte": "ANSA",
    "titolo": "Dopo quella di Harry e Meghan, arriva la cartolina di auguri di Kate e William&nbsp;",
    "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/20/dopo-quella-di-harry-e-meghan-arriva-la-cartolina-di-auguri-di-kate-e-williamnbsp_e9733931-f519-4d5c-936d-8b165723c867.html"
-  },
-  {
-   "data": "2026-12-20T18:18:03+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Scuole chiuse per allerta meteo domani lunedì 21 dicembre: l'elenco dei Comuni",
-   "url": "https://www.adnkronos.com/cronaca/scuole-chiuse-lunedi-21-dicembre-allerta-meteo_16FFeqdq3E7M0dKjLrQfbN"
-  },
-  {
-   "data": "2026-12-20T18:16:21+00:00",
-   "fonte": "ANSA",
-   "titolo": "Il maltempo sferza l'Italia, frane e smottamenti al Nord",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/20/il-maltempo-sferza-litalia-frane-e-smottamenti-al-nord-_40f5c352-e914-4afa-8ade-da1ebc5c2b57.html"
-  },
-  {
-   "data": "2026-12-20T17:47:19+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Atalanta-Napoli, oggi Serie A: orario, probabili formazioni e dove vederla in tv e streaming",
-   "url": "https://www.adnkronos.com/sport/atalanta-napoli-oggi-serie-a-orario-formazioni-dove-vederla_7h2ft9L6mcgaqcuGS1Pjv1"
-  },
-  {
-   "data": "2026-12-20T17:37:24+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Samantha De Grenet: \"Sono stata operata per artrite settica, ho pensato di morire\"",
-   "url": "https://www.adnkronos.com/spettacoli/samantha-de-grenet-come-sta-verissimo_2kZyvlQINxuYZ1JrpnYlCY"
   }
  ]
 }
