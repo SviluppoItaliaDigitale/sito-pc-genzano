@@ -1,7 +1,7 @@
 {
  "_snapshot": {
   "fonte": "https://rapidmapping.emergency.copernicus.eu/backend/dashboard-api/public-activations-info/",
-  "generato": "2026-12-21T00:46:20+00:00",
+  "generato": "2026-12-21T15:59:26+00:00",
   "licenza": "Copernicus Emergency Management Service — dati pubblici",
   "nota": "Copia locale: l'API non espone CORS, il browser non può leggerla direttamente."
  },
@@ -27,14 +27,14 @@
    "activationTime": "2026-12-07T14:15:00",
    "category": "Flood",
    "centroid": "POINT (-80.408174 -0.585691)",
-   "closed": false,
+   "closed": true,
    "code": "EMSR939",
    "countries": [
     "Ecuador"
    ],
    "eventTime": "2026-12-04T22:00:00",
    "gdacsId": "FL1104167",
-   "lastUpdate": "2026-12-13T20:27:01.746340",
+   "lastUpdate": "2026-12-21T09:42:24.567940",
    "n_aois": 1,
    "n_products": 3,
    "name": "Flood in Manabi, Ecuador"
