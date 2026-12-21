@@ -1,17 +1,17 @@
 {
-  "aggiornato": "2026-12-21T06:24",
+  "aggiornato": "2026-12-21T07:05",
   "data_lunga": "lunedì 21 dicembre 2026",
-  "aggiornato_label": "lunedì 21 dicembre 2026, ore 06:24",
+  "aggiornato_label": "lunedì 21 dicembre 2026, ore 07:05",
   "alba": "07:32",
   "tramonto": "16:41",
   "corrente": {
-    "temp": 8.8,
-    "percepita": 7.6,
+    "temp": 8.5,
+    "percepita": 7.4,
     "cielo": "Temporale",
     "icona": "<g><g><ellipse cx=\"28.0\" cy=\"30.1\" rx=\"24.5\" ry=\"11.9\" fill=\"#cfd8e0\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><circle cx=\"17.4\" cy=\"24.8\" r=\"10.9\" fill=\"#cfd8e0\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><circle cx=\"36.4\" cy=\"22.5\" r=\"9.4\" fill=\"#cfd8e0\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><circle cx=\"28.0\" cy=\"18.0\" r=\"10.9\" fill=\"#cfd8e0\" stroke=\"#9aa7b4\" stroke-width=\"1\"/></g><polygon points=\"26.4,42.4 36.0,42.4 28.8,58.4 32.8,45.6 24.8,45.6\" fill=\"#f6a800\"/></g>",
     "umidita": 99,
-    "vento": 6,
-    "raffiche": 35
+    "vento": 5,
+    "raffiche": 34
   },
   "giorni": [
     {
@@ -21,7 +21,7 @@
       "tmax": 10,
       "tmin": 7,
       "pioggia": 100,
-      "pioggia_mm": 24.1,
+      "pioggia_mm": 20.2,
       "raffiche": 48,
       "uv": 2,
       "uv_label": "basso"
@@ -69,12 +69,12 @@
       "nome": "Viterbo",
       "tmax": 12,
       "tmin": 7,
-      "cielo": "Rovesci"
+      "cielo": "Temporale"
     },
     {
       "nome": "Rieti",
       "tmax": 11,
-      "tmin": 7,
+      "tmin": 6,
       "cielo": "Coperto"
     },
     {
