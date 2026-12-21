@@ -20,7 +20,7 @@ social_punti:
   - "Con il caldo forte, confusione, agitazione o disorientamento possono essere segni di colpo di calore."
   - "Chiama subito il 112 e porta la persona all'ombra o in un luogo fresco."
   - "Togli i vestiti in eccesso, bagna tutto il corpo con acqua fresca o con teli bagnati e fai aria di continuo, senza aspettare l'ambulanza."
-  - "Dopo uno sforzo intenso, se c'è una vasca, immergila dal collo in giù in acqua fredda per 15 minuti, sorretta e con la testa fuori."
+  - "Dopo uno sforzo intenso, se c'è una vasca, immergila dal collo in giù in acqua fredda, sorretta e con la testa fuori, per 15 minuti o finché passa la confusione."
 ---
 
 Il **15 giugno** apriamo ogni anno la stagione del caldo. Nel 2026 abbiamo parlato di anziani e persone fragili. Quest'anno ci fermiamo sul momento più grave: il **colpo di calore**, e su che cosa fare nei minuti in cui conta di più.

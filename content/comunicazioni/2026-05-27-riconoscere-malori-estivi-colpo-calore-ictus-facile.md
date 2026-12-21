@@ -58,7 +58,7 @@ Il colpo di calore succede d'estate con molto caldo.
 2. **Porta la persona in un posto fresco**, all'ombra o dentro casa.
 3. **Togli i vestiti pesanti**.
 4. **Raffredda la persona**: bagna tutto il corpo con acqua fresca, o avvolgilo in teli bagnati. Bagna di nuovo i teli quando si asciugano. Fai aria senza fermarti.
-5. Se ha fatto una corsa, una partita o un lavoro pesante al sole e c'è una vasca, mettila in acqua fredda fino al collo per 15 minuti, tenendole la testa fuori dall'acqua.
+5. Se ha fatto una corsa, una partita o un lavoro pesante al sole e c'è una vasca, mettila in acqua fredda fino al collo, tenendole la testa fuori dall'acqua. Tienila lì per 15 minuti, o meno se prima torna lucida.
 6. **Fai bere acqua a piccoli sorsi** solo se la persona è sveglia e non vomita.
 7. **Non mettere ghiaccio direttamente sulla pelle**.
 

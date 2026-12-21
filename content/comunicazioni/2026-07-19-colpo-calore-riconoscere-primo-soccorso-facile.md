@@ -73,7 +73,7 @@ Il 112 è il numero unico di emergenza. È gratuito. Funziona in tutta Italia.
 3. Togli i vestiti in più.
 4. Bagna tutto il corpo con acqua fresca, o avvolgilo in teli bagnati. Bagna di nuovo i teli quando si asciugano.
 5. Usa un ventaglio o un cartone per fare aria senza fermarti.
-6. Se ha fatto una corsa, una partita o un lavoro pesante al sole e c'è una vasca, mettila in acqua fredda fino al collo per 15 minuti, tenendole la testa fuori dall'acqua.
+6. Se ha fatto una corsa, una partita o un lavoro pesante al sole e c'è una vasca, mettila in acqua fredda fino al collo, tenendole la testa fuori dall'acqua. Tienila lì per 15 minuti, o meno se prima torna lucida.
 7. Dai da bere a piccoli sorsi solo se la persona è ben sveglia e non ha nausea.
 8. Rimani vicino alla persona finché arriva l'ambulanza.
 

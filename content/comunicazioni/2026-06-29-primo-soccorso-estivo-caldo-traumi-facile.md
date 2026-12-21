@@ -48,7 +48,7 @@ Cosa fare:
 2. Porta la persona all'ombra o in un posto fresco.
 3. Togli i vestiti stretti.
 4. Bagna tutto il corpo con acqua fresca, o avvolgilo in teli bagnati. Bagna di nuovo i teli quando si asciugano. Fai aria senza fermarti.
-5. Se ha fatto una corsa, una partita o un lavoro pesante al sole e c'è una vasca, mettila in acqua fredda fino al collo per 15 minuti, tenendole la testa fuori dall'acqua.
+5. Se ha fatto una corsa, una partita o un lavoro pesante al sole e c'è una vasca, mettila in acqua fredda fino al collo, tenendole la testa fuori dall'acqua. Tienila lì per 15 minuti, o meno se prima torna lucida.
 6. Falla bere lentamente, solo se è ben sveglia e non ha nausea.
 7. Se non è sveglia, fai quello che ti dice l'operatore del 112. Se respira bene e non è caduta, girala su un fianco. Se non respira, o fa respiri strani e rumorosi, l'operatore ti spiega come fare il massaggio cardiaco.
 

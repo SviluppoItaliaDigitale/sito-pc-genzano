@@ -41,7 +41,7 @@ Fa molto caldo. La persona è molto calda. E poi:
 
 Se la persona non ha fatto sforzi, niente doccia fredda e niente ghiaccio.
 
-Se ha fatto una corsa, una partita o un lavoro pesante al sole e c'è una vasca, mettila in acqua fredda fino al collo per 15 minuti, tenendole la testa fuori dall'acqua.
+Se ha fatto una corsa, una partita o un lavoro pesante al sole e c'è una vasca, mettila in acqua fredda fino al collo, tenendole la testa fuori dall'acqua. Tienila lì per 15 minuti, o meno se prima torna lucida.
 
 Non bagnare solo i polsi o la fronte. Serve raffreddare **tutto il corpo**, in fretta.
 
