@@ -79,7 +79,7 @@ Il **112 è il numero unico europeo di emergenza**. Chiamalo subito se una perso
 Mentre aspetti i soccorsi:
 
 - Porta la persona in un posto fresco e all'ombra.
-- Bagna tutto il corpo con acqua fresca, o avvolgila in teli bagnati. Bagna di nuovo i teli quando si asciugano. Fai aria senza fermarti. Se non ha fatto sforzi: niente doccia fredda e niente ghiaccio. Dopo una corsa o una partita, invece, mettila in acqua fredda fino al collo, con la testa fuori dall'acqua. Tienila sempre sorretta, per 15 minuti o meno se prima torna lucida.
+- Bagna tutto il corpo con acqua fresca, o avvolgila in teli bagnati. Bagna di nuovo i teli quando si asciugano. Fai aria senza fermarti. Se non ha fatto sforzi, meglio acqua fresca e aria. L'acqua fredda non è il metodo indicato. Dopo una corsa o una partita, invece, mettila in acqua fredda fino al collo, con la testa fuori dall'acqua. Tienila sempre sorretta, per 15 minuti o meno se prima torna lucida.
 - Dalle piccoli sorsi d'acqua solo se è ben sveglia e non ha nausea.
 - Non darle farmaci.
 

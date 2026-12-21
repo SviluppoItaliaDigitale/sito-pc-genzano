@@ -71,7 +71,7 @@ Se compare **anche uno solo** dei sintomi avanzati: **emergenza**.
 4. **Raffredda** subito, senza aspettare l'ambulanza, e continua finché arrivano i soccorsi:
    - acqua fresca su tutto il corpo, oppure teli bagnati avvolti intorno al corpo, da bagnare di nuovo quando si asciugano;
    - aria di continuo, con un ventilatore, un ventaglio o un cartone, cambiando la parte del corpo esposta;
-   - se non ha fatto sforzi (per esempio una persona anziana in casa durante un'ondata di calore), niente vasca, doccia fredda o ghiaccio: bastano acqua fresca e aria.
+   - se non ha fatto sforzi (per esempio una persona anziana in casa durante un'ondata di calore), il Ministero della Salute indica come preferibile questo raffreddamento per evaporazione; l'acqua fredda (vasca, doccia fredda, ghiaccio) non è il metodo indicato.
 5. **Dopo uno sforzo intenso** (corsa, gara, partita, lavoro pesante al sole) il modo più rapido è immergere la persona dal collo in giù in acqua fredda, in una vasca o in una piscina gonfiabile riempita con il tubo, sorretta e con la testa fuori dall'acqua, per 15 minuti o finché passa la confusione. Se la vasca non c'è, acqua fresca, teli bagnati e aria come sopra.
 6. **Dagli acqua** a piccoli sorsi solo se è **ben sveglio e non ha nausea**.
 7. **Monitora** stato di coscienza e respirazione.
@@ -205,7 +205,7 @@ Conoscere il **primo soccorso** è un dovere civile.
 - Articolo: [Anziani e caldo: aiutare i vicini](/comunicazioni/2026-07-14-anziani-caldo-come-aiutare-vicini/)
 - Articolo: [Casa sicura in estate](/comunicazioni/2026-07-05-casa-sicura-estate-ventilazione-refrigerio/)
 - [Ministero della Salute — Caldo](https://www.salute.gov.it/)
-- [Ministero della Salute — Linee di indirizzo per la prevenzione degli effetti del caldo e dell'inquinamento, aggiornamento luglio 2026, p. 14](https://www.salute.gov.it/new/sites/default/files/2026-07/LG%20CALDO%20INQUINAMENTO%20AGG%202026_0.pdf) (PDF): raffreddamento per evaporazione nel colpo di calore senza sforzo
+- [Ministero della Salute — Linee di indirizzo per la prevenzione degli effetti del caldo e dell'inquinamento, aggiornamento luglio 2026, p. 14](https://www.salute.gov.it/new/sites/default/files/2026-07/LG%20CALDO%20INQUINAMENTO%20AGG%202026_0.pdf) (PDF, verificato sul documento ufficiale il 21/12/2026): nel colpo di calore senza sforzo è preferibile il raffreddamento per evaporazione, perché l'acqua fredda «non è ottimale»; a p. 56 il colpo di calore da sforzo è distinto da quello classico
 - [Italian Resuscitation Council — Linee guida RCP 2025, capitolo 12, Primo soccorso, p. 20](https://www.ircouncil.it/wp-content/uploads/2026/04/CAPITOLO_12-PRIMO-SOCCORSO_15.04.2026.pdf#page=20) (PDF): immersione in acqua fredda dopo uno sforzo
 - [Croce Rossa Italiana](https://www.cri.it/)
 - [Numero 1500 "Proteggiamoci dal caldo": chiama il 1500](tel:1500)

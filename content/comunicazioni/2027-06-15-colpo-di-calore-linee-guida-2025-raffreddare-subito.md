@@ -53,7 +53,7 @@ Le linee guida IRC indicano anche che è meglio raffreddare la persona **prima**
 
 ## Perché due modi diversi
 
-Per il colpo di calore che arriva **senza sforzo**, come quello di una persona anziana in casa durante un'ondata di calore o di un bambino, il Ministero della Salute scrive che il raffreddamento con acqua fredda «non è ottimale» e che è preferibile quello **per evaporazione**: acqua fresca sulla pelle e aria che la fa evaporare. Per questo, in questi casi, niente vasca, doccia fredda o ghiaccio.
+Per il colpo di calore che arriva **senza sforzo**, come quello di una persona anziana in casa durante un'ondata di calore o di un bambino, il Ministero della Salute scrive che il raffreddamento con acqua fredda «non è ottimale» e che è preferibile quello **per evaporazione**: acqua fresca sulla pelle e aria che la fa evaporare. Per questo, in questi casi, l'acqua fredda (vasca, doccia fredda, ghiaccio) non è il metodo indicato: meglio acqua fresca e aria.
 
 Dopo uno **sforzo intenso**, invece, le linee guida IRC indicano per prima l'immersione in acqua fredda.
 
@@ -79,7 +79,7 @@ La prevenzione resta la parte più importante:
 
 **Fonti istituzionali:**
 
-- [Ministero della Salute — Linee di indirizzo per la prevenzione degli effetti del caldo e dell'inquinamento, aggiornamento luglio 2026, p. 14](https://www.salute.gov.it/new/sites/default/files/2026-07/LG%20CALDO%20INQUINAMENTO%20AGG%202026_0.pdf) (PDF, verificato il 7/12/2026)
+- [Ministero della Salute — Linee di indirizzo per la prevenzione degli effetti del caldo e dell'inquinamento, aggiornamento luglio 2026, p. 14](https://www.salute.gov.it/new/sites/default/files/2026-07/LG%20CALDO%20INQUINAMENTO%20AGG%202026_0.pdf) (PDF, verificato sul documento ufficiale il 21/12/2026)
 - [Italian Resuscitation Council — Linee guida RCP 2025, capitolo 12, Primo soccorso, § «Colpo di calore»](https://www.ircouncil.it/wp-content/uploads/2026/04/CAPITOLO_12-PRIMO-SOCCORSO_15.04.2026.pdf#page=20) (PDF, verificato il 20/12/2026)
 - [Istituto Superiore di Sanità, EpiCentro — Caldo e salute](https://www.epicentro.iss.it/caldo/) (verificato il 20/12/2026)
 - [Ministero della Salute — Ondate di calore, dieci consigli utili](https://www.salute.gov.it/new/it/tema/ondate-di-calore/dieci-consigli-utili/)
