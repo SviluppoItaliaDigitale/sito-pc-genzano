@@ -47,9 +47,10 @@ Cosa fare:
 1. Chiama il 112 subito.
 2. Porta la persona all'ombra o in un posto fresco.
 3. Togli i vestiti stretti.
-4. Bagna tutto il corpo con acqua fredda. Puoi usare una doccia o panni bagnati. Cambia i panni spesso. Fai aria.
-5. Falla bere lentamente se è sveglia.
-6. Se non è sveglia, fai quello che ti dice l'operatore del 112. Se respira bene e non è caduta, girala su un fianco. Se non respira, o fa respiri strani e rumorosi, l'operatore ti spiega come fare il massaggio cardiaco.
+4. Bagna tutto il corpo con acqua fresca, o avvolgilo in teli bagnati. Bagna di nuovo i teli quando si asciugano. Fai aria senza fermarti.
+5. Se ha fatto una corsa, una partita o un lavoro pesante al sole e c'è una vasca, mettila in acqua fredda fino al collo per 15 minuti, tenendole la testa fuori dall'acqua.
+6. Falla bere lentamente, solo se è ben sveglia e non ha nausea.
+7. Se non è sveglia, fai quello che ti dice l'operatore del 112. Se respira bene e non è caduta, girala su un fianco. Se non respira, o fa respiri strani e rumorosi, l'operatore ti spiega come fare il massaggio cardiaco.
 
 Il colpo di calore è un'emergenza medica. Chiama sempre il 112.
 

@@ -117,8 +117,8 @@ Se noti questi segnali in te o in un collega, agisci subito:
 
 1. **Chiama il 112** e segui le istruzioni dell'operatore.
 2. Sposta la persona all'ombra o in un luogo fresco e toglile i vestiti in eccesso.
-3. **Raffreddala subito e in fretta**: bagnala con acqua fredda su tutto il corpo, con una doccia o con panni bagnati da cambiare spesso, e falle aria.
-4. Falle bere a piccoli sorsi se è cosciente.
+3. **Raffreddala subito**, senza aspettare l'ambulanza. Dopo uno sforzo come il lavoro pesante al sole il modo più rapido è immergerla dal collo in giù in acqua fredda, in una vasca o in una piscina gonfiabile riempita con il tubo, sorretta e con la testa fuori dall'acqua, per 15 minuti o finché passa la confusione. Se la vasca non c'è, bagnala tutta con acqua fresca o avvolgila in teli bagnati e falle aria di continuo.
+4. Falle bere a piccoli sorsi solo se è ben sveglia e non ha nausea.
 
 ## Una tutela che vale per tutti
 

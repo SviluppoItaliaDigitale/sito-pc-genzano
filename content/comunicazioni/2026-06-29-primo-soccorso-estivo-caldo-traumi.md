@@ -45,9 +45,9 @@ Cosa fare:
 1. **Chiama il 112**.
 2. **Sposta** la persona all'ombra o in luogo fresco.
 3. **Togli** abiti stretti.
-4. **Raffredda subito e in fretta**: acqua fredda su tutto il corpo, con una doccia o con panni bagnati da cambiare spesso. Continua per circa 15 minuti, o finché torna lucida, se prima non arrivano i soccorsi.
-5. **Ventila** con un ventaglio o indumento.
-6. **Se cosciente**: dissetala lentamente con acqua.
+4. **Raffreddala subito**, senza aspettare l'ambulanza: bagnala tutta con acqua fresca o avvolgila in teli bagnati e falle aria di continuo; quando i teli si asciugano, bagnali di nuovo. Se non ha fatto sforzi, niente vasca, doccia fredda o ghiaccio. Continua finché arrivano i soccorsi.
+5. **Dopo uno sforzo intenso** (corsa, gara, partita, lavoro pesante al sole) il modo più rapido è immergerla dal collo in giù in acqua fredda, in una vasca o in una piscina gonfiabile riempita con il tubo, sorretta e con la testa fuori dall'acqua, per 15 minuti o finché passa la confusione; se la vasca non c'è, acqua fresca, teli bagnati e aria.
+6. **Se è ben sveglia e non ha nausea**: falle bere acqua a piccoli sorsi.
 7. **Se incosciente**: segui le istruzioni dell'operatore del 112. Se respira normalmente e non ha subito un trauma, posizione laterale di sicurezza; se non respira o respira in modo anomalo, rianimazione cardiopolmonare.
 
 Il colpo di calore è **un'emergenza medica**. Non sottovalutarlo.

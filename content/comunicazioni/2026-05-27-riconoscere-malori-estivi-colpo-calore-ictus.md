@@ -51,7 +51,7 @@ Si presenta **d'estate**, con temperature elevate, soprattutto in persone anzian
 1. **Chiama subito il 112**: il colpo di calore può essere un'emergenza.
 2. **Sposta la persona in un luogo fresco**, all'ombra o al chiuso.
 3. **Togli vestiti in eccesso**, se possibile.
-4. **Raffreddala subito e in fretta**: bagnala con acqua fredda su tutto il corpo, con una doccia o con panni bagnati da cambiare spesso, e falle aria. Continua per circa 15 minuti, o finché torna lucida, se prima non arrivano i soccorsi.
+4. **Raffreddala subito**, senza aspettare l'ambulanza: bagnala tutta con acqua fresca o avvolgila in teli bagnati e falle aria di continuo; quando i teli si asciugano, bagnali di nuovo. Se non ha fatto sforzi, niente vasca, doccia fredda o ghiaccio. Continua finché arrivano i soccorsi. Se il malore arriva **dopo uno sforzo intenso** (corsa, gara, partita, lavoro pesante al sole), il modo più rapido è immergerla dal collo in giù in acqua fredda, in una vasca o in una piscina gonfiabile riempita con il tubo, sorretta e con la testa fuori dall'acqua, per 15 minuti o finché passa la confusione; se la vasca non c'è, acqua fresca, teli bagnati e aria.
 5. **Fai bere acqua a piccoli sorsi solo se la persona è cosciente, vigile e non vomita**.
 6. **Non mettere ghiaccio direttamente sulla pelle** e non forzare la persona a bere.
 

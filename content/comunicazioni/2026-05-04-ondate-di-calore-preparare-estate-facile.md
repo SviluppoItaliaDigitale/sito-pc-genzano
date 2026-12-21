@@ -79,8 +79,8 @@ Il **112 è il numero unico europeo di emergenza**. Chiamalo subito se una perso
 Mentre aspetti i soccorsi:
 
 - Porta la persona in un posto fresco e all'ombra.
-- Bagna tutto il corpo con acqua fredda. Puoi usare una doccia o panni bagnati. Cambia i panni spesso. Fai aria.
-- Dagli piccoli sorsi d'acqua se è sveglia.
+- Bagna tutto il corpo con acqua fresca, o avvolgilo in teli bagnati. Bagna di nuovo i teli quando si asciugano. Fai aria senza fermarti. Niente doccia fredda e niente ghiaccio.
+- Dalle piccoli sorsi d'acqua solo se è ben sveglia e non ha nausea.
 - Non darle farmaci.
 
 ## Per sapere di più
