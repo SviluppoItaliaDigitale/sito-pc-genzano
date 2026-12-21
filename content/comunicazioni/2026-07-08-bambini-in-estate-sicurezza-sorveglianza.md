@@ -139,7 +139,7 @@ Cosa fare:
 1. **Chiama il 112** subito se è confuso, ha convulsioni o perde i sensi, e segui le istruzioni dell'operatore.
 2. **Sposta** il bambino in un ambiente fresco.
 3. **Togli** i vestiti in eccesso.
-4. **Raffreddalo subito**, senza aspettare l'ambulanza: bagnalo tutto con acqua fresca o avvolgilo in teli bagnati e fagli aria di continuo; quando i teli si asciugano, bagnali di nuovo. Niente vasca, doccia fredda o ghiaccio.
+4. **Raffreddalo subito**, senza aspettare l'ambulanza: bagnalo tutto con acqua fresca o avvolgilo in teli bagnati e fagli aria di continuo; quando i teli si asciugano, bagnali di nuovo. Se non ha fatto sforzi, niente vasca, doccia fredda o ghiaccio. Dopo una corsa o una partita il modo più rapido è immergerlo dal collo in giù in acqua fredda, in una vasca o in una piscina gonfiabile, sorretto e con la testa fuori dall'acqua, per 15 minuti o finché passa la confusione.
 5. **Fallo bere** a piccoli sorsi solo se è ben sveglio e non ha nausea.
 6. **Chiama il 112** anche se i sintomi sono gravi o non passano.
 
