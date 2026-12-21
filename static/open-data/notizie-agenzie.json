@@ -5,11 +5,35 @@
    "https://www.ansa.it/sito/notizie/cronaca/cronaca_rss.xml",
    "https://www.adnkronos.com/RSS_PrimaPagina.xml"
   ],
-  "generato": "2026-12-21T00:46:17+00:00",
+  "generato": "2026-12-21T06:26:58+00:00",
   "nota": "Titoli e link dai feed RSS pubblici delle agenzie, con attribuzione. Copia locale per lettura same-origin dalla Sala situazioni."
  },
  "count": 30,
  "notizie": [
+  {
+   "data": "2026-12-22T05:33:00+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Manovra, il governo pone la fiducia: domani il voto. Tutte le principali misure, dal condono alle pensioni",
+   "url": "https://www.adnkronos.com/politica/manovra-governo-fiducia-camera-misure_1gIlbmROC2DoFIpae5rkVN"
+  },
+  {
+   "data": "2026-12-21T06:06:46+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Morto Frankie Valli, la voce dei Four Seasons aveva 92 anni",
+   "url": "https://www.adnkronos.com/spettacoli/frankie-valli-morto-fuor-season_18GNOG4lnkcwGfyefZZjSG"
+  },
+  {
+   "data": "2026-12-21T06:03:24+00:00",
+   "fonte": "ANSA",
+   "titolo": "Mosca colpisce il ponte Vantovy a Zaporizhzhia'",
+   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/21/mosca-colpito-il-ponte-vantovy-a-zaporizhzhia_4e71dc71-14ef-4a32-86cd-711b6c1cf38d.html"
+  },
+  {
+   "data": "2026-12-21T05:56:52+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Lotto e SuperEnalotto, cambiano le date delle estrazioni la settimana di Natale: il calendario di recuperi e posticipi",
+   "url": "https://www.adnkronos.com/cronaca/lotto-superenalotto-estrazioni-natale-calendario-date_1xPFL4JTPcbJCULIViJUBp"
+  },
   {
    "data": "2026-12-20T23:01:25+00:00",
    "fonte": "ADNKRONOS",
@@ -33,12 +57,6 @@
    "fonte": "ANSA",
    "titolo": "La manovra in Aula per la fiducia, rush finale con pasticcio",
    "url": "https://www.ansa.it/sito/notizie/politica/2026/12/20/manovra-183-milioni-in-3-anni-a-disposizione-dei-parlamentari-anche-per-micro_c83b9b90-4d46-4904-8399-15730866616c.html"
-  },
-  {
-   "data": "2026-12-20T22:02:35+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Manovra, il governo pone la fiducia: martedì il voto. Tutte le principali misure, dal condono alle pensioni",
-   "url": "https://www.adnkronos.com/politica/manovra-governo-fiducia-camera-misure_1gIlbmROC2DoFIpae5rkVN"
   },
   {
    "data": "2026-12-20T21:43:05+00:00",
@@ -90,7 +108,7 @@
   },
   {
    "data": "2026-12-20T19:52:17+00:00",
-   "fonte": "ANSA",
+   "fonte": "ANSA CRONACA",
    "titolo": "Raffica di arrivi a Lampedusa, Sea Watch: 'Non rintracciamo una barca'",
    "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/20/raffica-di-sbarchi-con-mare-in-tempesta-a-lampedusa-muore-una-donna_7316b6d0-b0f5-4f2a-9f2f-b82d3a3d424f.html"
   },
@@ -105,12 +123,6 @@
    "fonte": "ANSA",
    "titolo": "Violente proteste a Tel Aviv. Golan, 'No all'Intifada di Bibi'",
    "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/20/violente-proteste-a-tel-aviv.-golan-no-allintifada-di-bibi_f37d0afe-f610-45a6-b45e-8b20b89fa2c7.html"
-  },
-  {
-   "data": "2026-12-20T19:48:20+00:00",
-   "fonte": "ANSA",
-   "titolo": "Kiev torna a colpire il ponte di Crimea, ancora allerta nel Mar Nero",
-   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/20/mosca-nuovo-attacco-ucraino-al-ponte-di-kerch-in-crimea.-tre-morti-a-zaporizhzhia_ca74d820-52a3-4a4c-9aef-e4a6f02d7e35.html"
   },
   {
    "data": "2026-12-20T19:46:32+00:00",
@@ -177,18 +189,6 @@
    "fonte": "ADNKRONOS",
    "titolo": "\"Una scimmia è il vostro grido di battaglia?\", striscione choc dei tifosi romanisti contro Noslin: il caso dopo il derby vinto dalla Lazio",
    "url": "https://www.adnkronos.com/sport/noslin-scimmia-striscione-choc-tifosi-roma-dopo-derby-lazio_66ds9FotQodokStqKrNyth"
-  },
-  {
-   "data": "2026-12-20T18:36:23+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Naufragio Lampedusa, superstiti in partenza per Porto Empedocle",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/20/naufragio-lampedusa-superstiti-in-partenza-per-porto-empedocle_c5a54940-1a82-4621-8c0f-fac635427a0f.html"
-  },
-  {
-   "data": "2026-12-20T18:33:01+00:00",
-   "fonte": "ANSA",
-   "titolo": "Dopo quella di Harry e Meghan, arriva la cartolina di auguri di Kate e William&nbsp;",
-   "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/20/dopo-quella-di-harry-e-meghan-arriva-la-cartolina-di-auguri-di-kate-e-williamnbsp_e9733931-f519-4d5c-936d-8b165723c867.html"
   }
  ]
 }

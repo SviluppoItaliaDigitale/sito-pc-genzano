@@ -1,11 +1,11 @@
 {
  "_snapshot": {
-  "generato": "2026-12-21T00:46:26+00:00",
+  "generato": "2026-12-21T06:27:08+00:00",
   "fonte": "MeteoAlarm — EUMETNET, feed ufficiale per l'Italia",
   "fonte_url": "https://meteoalarm.org/",
   "avvisi": 35,
   "scaduti_scartati": 26,
-  "in_corso": 22,
+  "in_corso": 24,
   "avvertenza": "Quadro nazionale, non sostituisce il bollettino di criticità del Dipartimento della Protezione Civile: per Genzano di Roma fa fede la Zona F del bollettino DPC."
  },
  "avvisi": [
@@ -62,7 +62,7 @@
    "identificativo": "2.49.0.0.380.3.IT.261220110219.185"
   },
   {
-   "in_corso": false,
+   "in_corso": true,
    "regione": "Campania",
    "fenomeno": "Temporali",
    "livello": "arancione",
@@ -75,7 +75,7 @@
    "identificativo": "2.49.0.0.380.3.IT.261220110219.172"
   },
   {
-   "in_corso": false,
+   "in_corso": true,
    "regione": "Campania",
    "fenomeno": "Pioggia",
    "livello": "arancione",
