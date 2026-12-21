@@ -60,7 +60,7 @@ Se osservi questi segnali, agisci subito.
 1. **Chiama il 112** subito e segui le istruzioni dell'operatore.
 2. **Sposta la persona** in un luogo fresco, all'ombra o con aria condizionata.
 3. **Spoglia** la persona dai vestiti in eccesso.
-4. **Raffreddala subito**, senza aspettare l'ambulanza. Bagnala tutta con acqua fresca o avvolgila in teli bagnati e falle aria di continuo; quando i teli si asciugano, bagnali di nuovo. Niente vasca, doccia fredda o ghiaccio: per una persona anziana in casa bastano acqua fresca e aria.
+4. **Raffreddala subito**, senza aspettare l'ambulanza. Bagnala tutta con acqua fresca o avvolgila in teli bagnati e falle aria di continuo; quando i teli si asciugano, bagnali di nuovo. Per una persona anziana in casa il Ministero della Salute indica come preferibile questo raffreddamento per evaporazione; l'acqua fredda (vasca, doccia fredda, ghiaccio) non è il metodo indicato.
 5. **Fai bere acqua a piccoli sorsi** solo se è ben sveglia e non ha nausea.
 6. **Non lasciare la persona da sola** fino all'arrivo dei soccorsi.
 7. **Raccogli farmaci** che prende regolarmente, per consegnarli al personale sanitario.

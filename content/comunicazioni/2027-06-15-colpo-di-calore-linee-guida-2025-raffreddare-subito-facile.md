@@ -39,7 +39,7 @@ Fa molto caldo. La persona è molto calda. E poi:
 5. Continua finché arrivano i soccorsi.
 6. Dai da bere a piccoli sorsi solo se la persona è ben sveglia e non ha nausea. Non darle medicine per la febbre.
 
-Se la persona non ha fatto sforzi, niente doccia fredda e niente ghiaccio.
+Se la persona non ha fatto sforzi, meglio acqua fresca e aria. L'acqua fredda non è il metodo indicato.
 
 Se ha fatto una corsa, una partita o un lavoro pesante al sole e c'è una vasca, mettila in acqua fredda fino al collo, tenendole la testa fuori dall'acqua. Tienila lì per 15 minuti, o meno se prima torna lucida.
 

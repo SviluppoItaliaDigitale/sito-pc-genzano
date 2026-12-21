@@ -63,7 +63,7 @@ Il colpo di calore è la fase **grave** del disagio da caldo. Si riconosce da:
 1. **Chiamare il 112** immediatamente e seguire le istruzioni dell'operatore.
 2. **Spostare** la persona in un luogo fresco e ventilato.
 3. **Rimuovere** o allentare gli indumenti.
-4. **Raffreddarla subito**, senza aspettare l'ambulanza: bagnarla tutta con acqua fresca o avvolgerla in teli bagnati e farle aria di continuo, bagnando di nuovo i teli quando si asciugano. Se non ha fatto sforzi, niente vasca, doccia fredda o ghiaccio. Dopo uno sforzo intenso (corsa, gara, partita, lavoro pesante al sole) il modo più rapido è immergerla dal collo in giù in acqua fredda, in una vasca o in una piscina gonfiabile riempita con il tubo, sorretta e con la testa fuori dall'acqua, per 15 minuti o finché passa la confusione.
+4. **Raffreddarla subito**, senza aspettare l'ambulanza: bagnarla tutta con acqua fresca o avvolgerla in teli bagnati e farle aria di continuo, bagnando di nuovo i teli quando si asciugano. Se non ha fatto sforzi, il Ministero della Salute indica come preferibile questo raffreddamento per evaporazione; l'acqua fredda (vasca, doccia fredda, ghiaccio) non è il metodo indicato. Dopo uno sforzo intenso (corsa, gara, partita, lavoro pesante al sole) il modo più rapido è immergerla dal collo in giù in acqua fredda, in una vasca o in una piscina gonfiabile riempita con il tubo, sorretta e con la testa fuori dall'acqua, per 15 minuti o finché passa la confusione.
 5. Solo se la persona è ben sveglia e non ha nausea, **far bere** piccoli sorsi d'acqua.
 6. **Non dare** farmaci senza indicazione medica.
 7. **Attendere** l'arrivo dei soccorsi.
