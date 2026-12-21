@@ -1,10 +1,10 @@
 {
  "_snapshot": {
-  "generato": "2026-12-21T15:59:33+00:00",
+  "generato": "2026-12-21T22:53:58+00:00",
   "fonte": "MeteoAlarm — EUMETNET, feed ufficiale per l'Italia",
   "fonte_url": "https://meteoalarm.org/",
-  "avvisi": 30,
-  "scaduti_scartati": 17,
+  "avvisi": 28,
+  "scaduti_scartati": 19,
   "in_corso": 14,
   "avvertenza": "Quadro nazionale, non sostituisce il bollettino di criticità del Dipartimento della Protezione Civile: per Genzano di Roma fa fede la Zona F del bollettino DPC."
  },
@@ -179,7 +179,7 @@
    "identificativo": "2.49.0.0.380.3.IT.261221112241.113"
   },
   {
-   "in_corso": false,
+   "in_corso": true,
    "regione": "Emilia e Romagna",
    "fenomeno": "Pioggia",
    "livello": "gialla",
@@ -203,19 +203,6 @@
    "fine": "2026-12-23T05:59:00+00:00",
    "emesso": "2026-12-21T10:22:42+00:00",
    "identificativo": "2.49.0.0.380.3.IT.261221112241.124"
-  },
-  {
-   "in_corso": true,
-   "regione": "Lazio",
-   "fenomeno": "Temporali",
-   "livello": "gialla",
-   "evento_originale": "Yellow Thunderstorm Warning",
-   "severita": "Moderate",
-   "certezza": "Likely",
-   "inizio": "2026-12-21T10:00:00+00:00",
-   "fine": "2026-12-21T17:59:00+00:00",
-   "emesso": "2026-12-21T10:22:42+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.261221112241.111"
   },
   {
    "in_corso": false,
@@ -244,7 +231,7 @@
    "identificativo": "2.49.0.0.380.3.IT.261221112241.123"
   },
   {
-   "in_corso": false,
+   "in_corso": true,
    "regione": "Marche",
    "fenomeno": "Pioggia",
    "livello": "gialla",
@@ -255,19 +242,6 @@
    "fine": "2026-12-21T23:59:00+00:00",
    "emesso": "2026-12-21T10:22:42+00:00",
    "identificativo": "2.49.0.0.380.3.IT.261221112241.110"
-  },
-  {
-   "in_corso": true,
-   "regione": "Puglia",
-   "fenomeno": "Temporali",
-   "livello": "gialla",
-   "evento_originale": "Yellow Thunderstorm Warning",
-   "severita": "Moderate",
-   "certezza": "Likely",
-   "inizio": "2026-12-21T10:00:00+00:00",
-   "fine": "2026-12-21T17:59:00+00:00",
-   "emesso": "2026-12-21T10:22:42+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.261221112241.112"
   },
   {
    "in_corso": false,
