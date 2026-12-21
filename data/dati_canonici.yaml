@@ -408,19 +408,23 @@ dati:
 
   - id: colpo-di-calore-raffreddamento
     dato: "Che cosa fare in attesa dei soccorsi con un sospetto colpo di calore"
-    valore: "chiamare subito il 112 e seguire l'operatore; portare la persona all'ombra o al fresco, togliere i vestiti in eccesso e raffreddarla subito e in fretta con acqua fredda su tutto il corpo (doccia o panni bagnati da cambiare spesso) e aria per circa 15 minuti o finché torna lucida, se prima non arrivano i soccorsi"
+    valore: "chiamare subito il 112 e seguire l'operatore; all'ombra o al fresco, togliere più vestiti possibile e raffreddare subito, senza aspettare l'ambulanza. Senza sforzo (per esempio una persona anziana in casa durante un'ondata di calore, un bambino): raffreddamento per evaporazione, bagnando tutto il corpo con acqua fresca o avvolgendolo in teli bagnati e facendo aria di continuo, niente vasca, doccia fredda o ghiaccio. Dopo uno sforzo intenso (corsa, gara, partita, lavoro pesante al sole): immersione dal collo in giù in acqua fredda, sorretta e con la testa fuori, per 15 minuti o finché passa la confusione; senza vasca, acqua fresca, teli bagnati e aria. Da bere a piccoli sorsi solo se ben sveglia e senza nausea; niente farmaci per la febbre né alcol sulla pelle"
     fonti:
-      - nome: "Italian Resuscitation Council, Linee Guida RCP 2025, Capitolo 12 — Primo soccorso, § «Colpo di calore» (pp. 19-20: «acqua fredda (1-26 °C)», «doccia fredda», verificato il 20/12/2026)"
+      - nome: "Ministero della Salute, Linee di indirizzo per la prevenzione degli effetti del caldo e dell'inquinamento, aggiornamento luglio 2026, p. 14 a stampa (p. 12 del PDF): «Il raffreddamento diretto, ovvero da esposizione ad acqua fredda, non è ottimale … È preferibile il raffreddamento per evaporazione» (citazione verificata il 7/12/2026 per il sito della Misericordia di Ariccia; il 21/12/2026 il PDF è dietro la verifica anti-bot)"
+        url: "https://www.salute.gov.it/new/sites/default/files/2026-07/LG%20CALDO%20INQUINAMENTO%20AGG%202026_0.pdf"
+      - nome: "Italian Resuscitation Council, Linee Guida RCP 2025, Capitolo 12 — Primo soccorso, § «Colpo di calore», p. 20: immersione dell'intero corpo esclusa la testa in acqua fredda (1-26 °C); senza termometro raffreddare per 15 minuti o fino alla scomparsa dei sintomi neurologici (verificato il 21/12/2026)"
         url: "https://www.ircouncil.it/wp-content/uploads/2026/04/CAPITOLO_12-PRIMO-SOCCORSO_15.04.2026.pdf#page=20"
     vietati:
       - regex: "(?i)(?:bagn\\w*|acqua)[^.\\n]{0,30}tiepid[^.\\n]{0,80}(?:polsi|collo|fronte|inguine|corpo)|gambe (?:sollevate|rialzate|alzate|in alto)[^.\\n]{0,80}panni (?:umidi|bagnati)|panni (?:umidi|bagnati) (?:sulla|su) fronte e (?:sul )?collo|raffredda(?:re)? gradualmente|bagnala con acqua tiepida"
-        perche: "Verificato il 18/12/2026 sul capitolo 12 delle Linee Guida RCP 2025: nel colpo di calore si raffredda subito e in fretta tutto il corpo (acqua fredda, doccia, panni bagnati, aria); acqua tiepida su pochi punti, panni su fronte e collo e gambe sollevate non sono le indicazioni. Trovato nel podcast «Il caldo estremo», nella pagina «Ondate di calore» e in una ventina di copie."
+        perche: "Verificato il 18/12/2026 e il 21/12/2026: nel colpo di calore si raffredda subito tutto il corpo (Ministero della Salute 2026, p. 14: acqua fresca o teli bagnati e aria; IRC 2025, cap. 12, p. 20). Acqua tiepida su pochi punti, panni su fronte e collo e gambe sollevate non sono le indicazioni. Trovato nel podcast «Il caldo estremo», nella pagina «Ondate di calore» e in una ventina di copie."
         contesto: "calore|caldo"
         finestra: 300
-      - regex: "(?i)acqua fresca su tutto il corpo|tutto il corpo con acqua fresca|acqua fresca\\W{0,3}(?:\\(|,)?\\s*(?:non ghiacciata)\\W{0,3}\\s*soprattutto|soprattutto (?:la )?nuca(?: e i| e|,) polsi|acqua fresca sul collo, sui polsi e sulla fronte"
-        perche: "Decisione di Alessandro del 20/12/2026 sulle Linee Guida RCP 2025, cap. 12, p. 20: nel colpo di calore si raffredda tutto il corpo con acqua fredda (1-26 °C, doccia fredda), non con acqua «fresca» o solo su nuca, polsi e fronte."
-        contesto: "colpo di calore|sta(?:i)? male per il caldo|soccorsi"
+      - regex: "(?i)acqua fredda su tutto il corpo|tutto il corpo con acqua fredda|bagn\\w*(?: \\w+){0,3} con acqua fredda(?! corrente)|doccia fredda|(?:con|una) doccia o (?:con )?panni bagnati|immerg\\w*[^.\\n]{0,60}acqua fredda|acqua fredda fino al collo"
+        perche: "Decisione di Alessandro del 21/12/2026, la stessa regola del sito della Misericordia di Ariccia: per il colpo di calore senza sforzo il Ministero della Salute (linee di indirizzo sul caldo, luglio 2026, p. 14) scrive che l'acqua fredda «non è ottimale» e preferisce il raffreddamento per evaporazione (acqua fresca o teli bagnati e aria; niente vasca, doccia fredda o ghiaccio). L'immersione in acqua fredda si scrive solo per il colpo di calore dopo uno sforzo intenso, nella stessa frase (IRC 2025, cap. 12, p. 20). La PR del 20/12/2026 aveva portato tutto il sito ad «acqua fredda su tutto il corpo»."
+        contesto: "colpo di calore|sta(?:i)? male per il caldo|raffredd|rinfresc"
         finestra: 400
+        salvo_se_frase: "(?i)sforz|corsa|gara|partita|lavoro pesante|zamp|cane|gatt|animal|ustion|bruciatur|scottatur"
+        salvo_se_prima: "(?i)\\b(?:niente|non|né|senza|mai)\\b"
 
   - id: triangolo-distanze
     dato: "Distanza del segnale mobile di pericolo (triangolo) dal veicolo fermo"

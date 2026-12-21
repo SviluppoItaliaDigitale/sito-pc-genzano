@@ -1,13 +1,13 @@
 ---
-title: "Colpo di calore: le linee guida 2025 dicono di raffreddare subito tutto il corpo"
+title: "Colpo di calore: come raffreddare subito, in casa e dopo uno sforzo"
 date: 2027-06-15
-description: "Con l'estate tornano le ondate di calore. Come riconoscere un colpo di calore e che cosa fare in attesa dei soccorsi, secondo le Linee guida 2025 dell'Italian Resuscitation Council."
+description: "Con l'estate tornano le ondate di calore. Come riconoscere un colpo di calore e come raffreddare la persona in attesa dei soccorsi: con acqua fresca e aria in casa, in acqua fredda dopo uno sforzo. Indicazioni del Ministero della Salute e dell'Italian Resuscitation Council."
 badge: "Prevenzione"
 canale: "approfondimenti"
 priorita: "normale"
 autore: "Gruppo Comunale Volontari PC Genzano"
 image: "/images/2027-06-15-colpo-di-calore-linee-guida-2025-raffreddare-subito.webp"
-image_alt: "Cover dell'articolo: Colpo di calore: le linee guida 2025 dicono di raffreddare subito tutto il corpo"
+image_alt: "Cover dell'articolo: Colpo di calore: come raffreddare subito, in casa e dopo uno sforzo"
 scadenza: ""
 area: ""
 allegati: []
@@ -19,13 +19,13 @@ social_citazione: "In caso di sospetto colpo di calore, allontana la persona dal
 social_punti:
   - "Con il caldo forte, confusione, agitazione o disorientamento possono essere segni di colpo di calore."
   - "Chiama subito il 112 e porta la persona all'ombra o in un luogo fresco."
-  - "Togli i vestiti in eccesso e raffredda tutto il corpo con acqua fredda, panni bagnati e aria."
-  - "Continua per circa 15 minuti o finché la persona torna lucida, se i soccorsi non arrivano prima."
+  - "Togli i vestiti in eccesso, bagna tutto il corpo con acqua fresca o con teli bagnati e fai aria di continuo, senza aspettare l'ambulanza."
+  - "Dopo uno sforzo intenso, se c'è una vasca, immergila dal collo in giù in acqua fredda, sorretta e con la testa fuori, per 15 minuti o finché passa la confusione."
 ---
 
 Il **15 giugno** apriamo ogni anno la stagione del caldo. Nel 2026 abbiamo parlato di anziani e persone fragili. Quest'anno ci fermiamo sul momento più grave: il **colpo di calore**, e su che cosa fare nei minuti in cui conta di più.
 
-Le indicazioni che seguono vengono dalle **Linee guida 2025** dell'Italian Resuscitation Council (IRC), capitolo dedicato al primo soccorso.
+Le indicazioni che seguono vengono da due documenti ufficiali: le **Linee di indirizzo per la prevenzione degli effetti del caldo** del Ministero della Salute (aggiornamento di luglio 2026) e le **Linee guida 2025** dell'Italian Resuscitation Council (IRC), capitolo dedicato al primo soccorso.
 
 ## Come riconoscerlo
 
@@ -42,14 +42,22 @@ Il colpo di calore non colpisce solo chi sta al sole. Può arrivare anche in cas
 1. **Chiama il 112** e segui le indicazioni dell'operatore.
 2. **Allontana la persona dal calore**: portala all'ombra o in una stanza più fresca.
 3. **Togli i vestiti in eccesso.**
-4. **Raffreddala subito e in fretta**, con quello che hai: doccia o acqua fredda su tutto il corpo, lenzuola o asciugamani bagnati da cambiare spesso, aria di un ventilatore.
-5. **Continua per circa 15 minuti** o finché la persona torna lucida, se prima non arrivano i soccorsi.
+4. **Raffreddala subito**, senza aspettare l'ambulanza: **bagnala tutta con acqua fresca** o avvolgila in lenzuola o asciugamani bagnati e **falle aria di continuo**, con un ventilatore o un ventaglio, cambiando la parte del corpo esposta. Quando i teli si asciugano, bagnali di nuovo. Continua finché arrivano i soccorsi.
+5. **Dalle da bere** solo se è ben sveglia e non ha nausea, a piccoli sorsi. Niente farmaci per la febbre e niente alcol sulla pelle.
 
-Le linee guida indicano anche che è meglio raffreddare la persona **prima** di trasportarla e continuare durante il viaggio. In ambulanza e in ospedale si usano tecniche più efficaci, come l'immersione in acqua fredda, che i soccorritori sanno gestire.
+## Se il malore arriva dopo uno sforzo
 
-## Che cosa è cambiato
+Il colpo di calore da sforzo colpisce chi corre, gioca una partita, fa una gara o un lavoro pesante al sole. Dopo uno sforzo così il modo più rapido è **immergere la persona dal collo in giù in acqua fredda**, in una vasca o in una piscina gonfiabile riempita con il tubo, con qualcuno che la sorregge e le tiene la testa fuori dall'acqua: per **15 minuti** o finché passa la confusione, se succede prima. Se la vasca non c'è, acqua fresca, teli bagnati e aria, come sopra.
 
-In passato circolavano consigli più prudenti: bagnare solo i polsi o la fronte, usare acqua tiepida, raffreddare piano. Le linee guida 2025 vanno nella direzione opposta: **il raffreddamento deve essere rapido e riguardare tutto il corpo**. Ogni minuto a temperatura molto alta aumenta il danno.
+Le linee guida IRC indicano anche che è meglio raffreddare la persona **prima** di trasportarla e continuare durante il viaggio.
+
+## Perché due modi diversi
+
+Per il colpo di calore che arriva **senza sforzo**, come quello di una persona anziana in casa durante un'ondata di calore o di un bambino, il Ministero della Salute scrive che il raffreddamento con acqua fredda «non è ottimale» e che è preferibile quello **per evaporazione**: acqua fresca sulla pelle e aria che la fa evaporare. Per questo, in questi casi, niente vasca, doccia fredda o ghiaccio.
+
+Dopo uno **sforzo intenso**, invece, le linee guida IRC indicano per prima l'immersione in acqua fredda.
+
+In tutti e due i casi vale la stessa regola: **si raffredda subito e tutto il corpo**, non solo i polsi o la fronte.
 
 ## Prima che succeda
 
@@ -71,6 +79,7 @@ La prevenzione resta la parte più importante:
 
 **Fonti istituzionali:**
 
+- [Ministero della Salute — Linee di indirizzo per la prevenzione degli effetti del caldo e dell'inquinamento, aggiornamento luglio 2026, p. 14](https://www.salute.gov.it/new/sites/default/files/2026-07/LG%20CALDO%20INQUINAMENTO%20AGG%202026_0.pdf) (PDF, verificato il 7/12/2026)
 - [Italian Resuscitation Council — Linee guida RCP 2025, capitolo 12, Primo soccorso, § «Colpo di calore»](https://www.ircouncil.it/wp-content/uploads/2026/04/CAPITOLO_12-PRIMO-SOCCORSO_15.04.2026.pdf#page=20) (PDF, verificato il 20/12/2026)
 - [Istituto Superiore di Sanità, EpiCentro — Caldo e salute](https://www.epicentro.iss.it/caldo/) (verificato il 20/12/2026)
 - [Ministero della Salute — Ondate di calore, dieci consigli utili](https://www.salute.gov.it/new/it/tema/ondate-di-calore/dieci-consigli-utili/)

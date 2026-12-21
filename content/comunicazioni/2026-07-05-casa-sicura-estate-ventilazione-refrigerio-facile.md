@@ -86,7 +86,7 @@ Cosa fare:
 4. Bevi acqua a piccoli sorsi.
 5. Chiama il **112, il numero unico di emergenza**, se stai molto male.
 
-Una persona è confusa, ha convulsioni o sviene? Può essere un **colpo di calore**. Chiama subito il 112. Intanto bagna tutto il corpo con acqua fredda e fai aria. Usa una doccia o panni bagnati. Continua per circa 15 minuti, o finché la persona torna lucida, se prima non arrivano i soccorsi.
+Una persona è confusa, ha convulsioni o sviene? Può essere un **colpo di calore**. Chiama subito il 112. Intanto bagna tutto il corpo con acqua fresca, o avvolgilo in teli bagnati, e fai aria senza fermarti. Continua finché arrivano i soccorsi. Niente doccia fredda e niente ghiaccio.
 
 ## Leggi anche
 

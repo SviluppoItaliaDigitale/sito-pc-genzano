@@ -71,10 +71,11 @@ Il colpo di calore è molto pericoloso. Lo riconosci così:
 1. **Chiama subito il 112**. Il 112 è il numero unico di emergenza.
 2. Porta la persona in un posto fresco.
 3. Togli o allenta i vestiti.
-4. Bagna tutto il corpo con acqua fredda. Puoi usare una doccia o panni bagnati. Cambia i panni spesso. Fai aria.
-5. Se la persona è sveglia, falla bere a piccoli sorsi.
-6. Non darle medicine.
-7. Aspetta i soccorsi.
+4. Bagna tutto il corpo con acqua fresca, o avvolgilo in teli bagnati. Bagna di nuovo i teli quando si asciugano. Fai aria senza fermarti.
+5. Se ha fatto una corsa, una partita o un lavoro pesante al sole e c'è una vasca, mettila in acqua fredda fino al collo, tenendole la testa fuori dall'acqua. Tienila lì per 15 minuti, o meno se prima torna lucida.
+6. Se la persona è ben sveglia e non ha nausea, falla bere a piccoli sorsi.
+7. Non darle medicine.
+8. Aspetta i soccorsi.
 
 ## Sportivi e lavoratori all'aperto
 

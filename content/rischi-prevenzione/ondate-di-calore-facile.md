@@ -38,8 +38,9 @@ A Genzano di Roma fa molto caldo da giugno ad agosto. A volte ci sono 38-40 grad
 
 - Se una persona sta molto male per il caldo, chiama il 112. Il 112 è il numero unico di emergenza.
 - Portala all'ombra. Togli i vestiti in più.
-- Bagna tutto il corpo con acqua fredda. Puoi usare una doccia o panni bagnati. Cambia i panni spesso.
-- Fai aria. Continua per circa 15 minuti, o finché la persona sta meglio.
+- Bagna tutto il corpo con acqua fresca, o avvolgilo in teli bagnati. Bagna di nuovo i teli quando si asciugano.
+- Fai aria senza fermarti. Se la persona non ha fatto sforzi, niente doccia fredda e niente ghiaccio.
+- Se ha fatto una corsa, una partita o un lavoro pesante al sole e c'è una vasca, mettila in acqua fredda fino al collo, tenendole la testa fuori dall'acqua. Tienila lì per 15 minuti, o meno se prima torna lucida.
 - Resta con lei finché arrivano i soccorsi.
 - Continua a bere acqua anche quando fa meno caldo.
 
