@@ -57,6 +57,14 @@ Il campo di addestramento è allestito e gestito dal **Comitato tecnico consunti
 
 La Regione collega il corso all'alta vulnerabilità del Lazio agli incendi boschivi. Cita il Piano regionale di previsione, prevenzione e lotta attiva contro gli incendi boschivi 2023-2025 e i dati di ISPRA e del Comando Unità Forestali, Ambientali e Agroalimentari dei Carabinieri. Ricorda che gli eventi sono aumentati di recente, in un clima che favorisce la propagazione del fuoco. Per questo considera prioritario formare i volontari e diffondere la cultura dell'autoprotezione.
 
+## Aggiornamento del 21 dicembre: le prove sono concluse
+
+Il 21 dicembre 2026 la Regione Lazio ha comunicato la conclusione delle tre giornate di prove pratiche, svolte a via della Pisana 1031. Hanno partecipato circa 250 volontari di protezione civile del Lazio, divisi a rotazione in quattro classi.
+
+Le prove sono state quelle annunciate: squadre e attrezzi manuali per l'attacco diretto, pick-up con modulo AIB attivato dalla Sala operativa, vasca AIB con stendimento delle tubazioni, simulazione dell'Heliskid. Ogni mattina l'elicottero della flotta regionale ha dimostrato il pescaggio dell'acqua dalla vasca e i lanci a terra.
+
+Con queste giornate si completa la parte pratica del corso, dopo la teoria svolta in presenza in tutte le province del Lazio.
+
 ## Che cosa cambia per i cittadini
 
 Niente cambia nei comportamenti da tenere. Se vedi fumo o fiamme in un bosco o in un'area verde, chiama il **112**. La centrale inoltra la segnalazione al servizio di soccorso competente. Il Gruppo Comunale non può essere attivato direttamente dai cittadini.
@@ -66,3 +74,4 @@ Niente cambia nei comportamenti da tenere. Se vedi fumo o fiamme in un bosco o i
 - Sul nostro sito: [Regione Lazio, 350 mila euro per i dispositivi di protezione dei volontari antincendio boschivo](/comunicazioni/2026-12-01-regione-lazio-350mila-euro-dpi-antincendio-boschivo-volontari/)
 - Sul nostro sito: [Il volontariato di protezione civile e il Gruppo di Genzano](/diventa-volontario/)
 - Fonte istituzionale: [Regione Lazio, notizia sulle prove pratiche del corso AIB](https://www.regione.lazio.it/notizie/protezione-civile/prove-pratiche-del-corso-di-formazione-antincendio-boschivo-per-250-operatori-protezione-civile-lazio), 16 dicembre 2026
+- Fonte istituzionale: [Regione Lazio, notizia sulla conclusione dei corsi AIB 2026](https://www.regione.lazio.it/notizie/protezione-civile/conclusione-corsi-antincendio-boschivo), 21 dicembre 2026
