@@ -1,17 +1,17 @@
 {
-  "aggiornato": "2026-12-21T22:05",
+  "aggiornato": "2026-12-21T23:06",
   "data_lunga": "lunedì 21 dicembre 2026",
-  "aggiornato_label": "lunedì 21 dicembre 2026, ore 22:05",
+  "aggiornato_label": "lunedì 21 dicembre 2026, ore 23:06",
   "alba": "07:32",
   "tramonto": "16:41",
   "corrente": {
     "temp": 7.1,
-    "percepita": 5.5,
+    "percepita": 5.4,
     "cielo": "Coperto",
     "icona": "<g><g><ellipse cx=\"28.0\" cy=\"33.6\" rx=\"25.8\" ry=\"12.5\" fill=\"#cfd8e0\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><circle cx=\"16.8\" cy=\"28.0\" r=\"11.5\" fill=\"#cfd8e0\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><circle cx=\"36.8\" cy=\"25.6\" r=\"9.9\" fill=\"#cfd8e0\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><circle cx=\"28.0\" cy=\"20.8\" r=\"11.5\" fill=\"#cfd8e0\" stroke=\"#9aa7b4\" stroke-width=\"1\"/></g></g>",
     "umidita": 96,
-    "vento": 5,
-    "raffiche": 26
+    "vento": 6,
+    "raffiche": 24
   },
   "giorni": [
     {
@@ -21,7 +21,7 @@
       "tmax": 10,
       "tmin": 7,
       "pioggia": 100,
-      "pioggia_mm": 20.0,
+      "pioggia_mm": 19.9,
       "raffiche": 50,
       "uv": 2,
       "uv_label": "basso"
@@ -32,9 +32,9 @@
       "cielo": "Rovesci",
       "tmax": 10,
       "tmin": 5,
-      "pioggia": 28,
-      "pioggia_mm": 0.6,
-      "raffiche": 41,
+      "pioggia": 30,
+      "pioggia_mm": 0.3,
+      "raffiche": 39,
       "uv": 2,
       "uv_label": "basso"
     },
@@ -45,8 +45,8 @@
       "tmax": 13,
       "tmin": 7,
       "pioggia": 28,
-      "pioggia_mm": 2.0,
-      "raffiche": 35,
+      "pioggia_mm": 1.2,
+      "raffiche": 31,
       "uv": 2,
       "uv_label": "basso"
     },
@@ -54,11 +54,11 @@
       "label": "Gio 24",
       "icona": "<g><g><ellipse cx=\"16.0\" cy=\"19.1\" rx=\"14.5\" ry=\"7.0\" fill=\"#cfd8e0\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><circle cx=\"9.7\" cy=\"16.0\" r=\"6.5\" fill=\"#cfd8e0\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><circle cx=\"20.9\" cy=\"14.7\" r=\"5.6\" fill=\"#cfd8e0\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><circle cx=\"16.0\" cy=\"11.9\" r=\"6.5\" fill=\"#cfd8e0\" stroke=\"#9aa7b4\" stroke-width=\"1\"/></g></g>",
       "cielo": "Coperto",
-      "tmax": 11,
+      "tmax": 12,
       "tmin": 5,
-      "pioggia": 2,
+      "pioggia": 0,
       "pioggia_mm": 0,
-      "raffiche": 53,
+      "raffiche": 39,
       "uv": 2,
       "uv_label": "basso"
     }
@@ -92,7 +92,7 @@
     {
       "nome": "Frosinone",
       "tmax": 13,
-      "tmin": 8,
+      "tmin": 7,
       "cielo": "Temporale"
     }
   ]
