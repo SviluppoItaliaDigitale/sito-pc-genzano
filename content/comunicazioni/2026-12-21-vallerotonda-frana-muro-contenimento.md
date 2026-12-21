@@ -61,4 +61,8 @@ Nel Lazio il livello di allerta in corso si consulta sempre sulla **barra di all
 - Fonte istituzionale: [Consiglio regionale del Lazio, seduta del 21 dicembre 2026](https://www.consiglio.regione.lazio.it/consiglio-regionale/?vw=newsDettaglio&id=3725)
 - Fonte istituzionale: [ISPRA, dissesto idrogeologico](https://www.isprambiente.gov.it/it/attivita/suolo-e-territorio/dissesto-idrogeologico)
 
-Cronache consultate: Il Fatto Quotidiano, Today.it, Frosinone News (20-21 dicembre 2026).
+Cronache consultate, parafrasate in questo articolo:
+
+- [Il Fatto Quotidiano, 20 dicembre 2026](https://www.ilfattoquotidiano.it/2026/12/20/parcheggiano-auto-travolte-da-frana-morte-due-amiche-di-24-e-25-anni/8608395/)
+- [Today.it, 20 dicembre 2026](https://www.today.it/cronaca/frana-donne-morte-uccise-vallerotonda-frosinone.html)
+- [Frosinone News, 21 dicembre 2026](https://www.frosinonenews.eu/frana-killer-di-vallerotonda-evacuata-anche-la-famiglia-di-arianna-lo-smottamento-continua-a-far-paura/)
