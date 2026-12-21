@@ -5,8 +5,8 @@
 # Usato dal partial Hugo `video-correlati.html` per renderizzare la
 # sezione 'Approfondimenti video' in fondo agli articoli pertinenti.
 #
-# Pagine coperte: 408 / Video unici usati: 317 /
-# Link totali: 1482 (max 5 per pagina,
+# Pagine coperte: 433 / Video unici usati: 327 /
+# Link totali: 1543 (max 5 per pagina,
 # soglia score >= 2.0).
 
 canali:
@@ -29,7 +29,7 @@ canali:
     nome: CMCC — Centro Euro-Mediterraneo sui Cambiamenti Climatici
     tematico_pc: false
     url: https://www.youtube.com/@CMCCvideo/videos
-    video_count: 986
+    video_count: 988
   cnsas:
     nome: CNSAS — Corpo Nazionale Soccorso Alpino e Speleologico
     tematico_pc: true
@@ -39,7 +39,7 @@ canali:
     nome: Dario Bressanini — chimica e scienza dell'alimentazione
     tematico_pc: false
     url: https://www.youtube.com/@dariobressanini/videos
-    video_count: 146
+    video_count: 147
   dpc-gov:
     nome: Dipartimento della Protezione Civile (PCM)
     tematico_pc: true
@@ -49,12 +49,12 @@ canali:
     nome: Geopop — divulgazione scientifica
     tematico_pc: false
     url: https://www.youtube.com/@geopop/videos
-    video_count: 1381
+    video_count: 1388
   ingv-terremoti:
     nome: INGV — Istituto Nazionale di Geofisica e Vulcanologia
     tematico_pc: true
     url: https://www.youtube.com/@INGVterremoti/videos
-    video_count: 167
+    video_count: 168
   ingv-vulcani:
     nome: INGVvulcani — Osservatorio Vesuviano e Vulcani INGV
     tematico_pc: true
@@ -74,12 +74,12 @@ canali:
     nome: Link4Universe — Adrian Fartade
     tematico_pc: false
     url: https://www.youtube.com/@link4universe/videos
-    video_count: 1232
+    video_count: 1234
   natgeo-italia:
     nome: National Geographic Italia
     tematico_pc: false
     url: https://www.youtube.com/@natgeoit/videos
-    video_count: 650
+    video_count: 651
   rai-cultura:
     nome: Rai Cultura (documentari)
     tematico_pc: false
@@ -89,12 +89,12 @@ canali:
     nome: Rai News
     tematico_pc: false
     url: https://www.youtube.com/@RaiNews/videos
-    video_count: 2171
+    video_count: 2186
   solarino-sismologo:
     nome: Stefano Solarino — sismologo INGV (divulgazione sismica)
     tematico_pc: true
     url: https://www.youtube.com/@solarinosismologo/videos
-    video_count: 131
+    video_count: 136
   wired-italia:
     nome: Wired Italia
     tematico_pc: false
@@ -159,6 +159,64 @@ pagine:
       score: 2.0
       titolo: 'Grecia, Creta in fiamme: maxi incendio vicino a hotel, evacuazioni di massa'
       url: https://youtu.be/Qobk6sTXalY
+  catalogo-giochi/brigata-anti-incendio:
+    title: 'Gioco: Squadra antincendio'
+    url: /catalogo-giochi/brigata-anti-incendio/
+    video:
+    - anchored:
+      - antincendio
+      canale: abili-a-proteggere
+      id: GVKQznWv4eE
+      is_lis: true
+      overlap:
+      - antincendio
+      - boschivo
+      - campagna
+      score: 3.4
+      titolo: 'Glossario in LIS: CAMPAGNA ANTINCENDIO BOSCHIVO ESTIVA'
+      url: https://youtu.be/GVKQznWv4eE
+    - anchored:
+      - evacuazione
+      canale: abili-a-proteggere
+      id: jy4kGt-eFWg
+      is_lis: false
+      overlap:
+      - comunale
+      - evacuazione
+      score: 2.2
+      titolo: Esercitazione TWIST 2013 - Evacuazione di un disabile uditivo dagli uffici comunali
+      url: https://youtu.be/jy4kGt-eFWg
+    - anchored:
+      - evacuazione
+      canale: rai-news
+      id: Qobk6sTXalY
+      is_lis: false
+      overlap:
+      - evacuazione
+      - incendio
+      score: 2.2
+      titolo: 'Grecia, Creta in fiamme: maxi incendio vicino a hotel, evacuazioni di massa'
+      url: https://youtu.be/Qobk6sTXalY
+    - anchored:
+      - evacuazione
+      canale: abili-a-proteggere
+      id: Ia_Uf9i6BTk
+      is_lis: false
+      overlap:
+      - evacuazione
+      score: 2.0
+      titolo: Esercitazione TWIST 2013 - Evacuazione di una persona con disabilità motoria - Procedure SAF
+      url: https://youtu.be/Ia_Uf9i6BTk
+    - anchored:
+      - evacuazione
+      canale: geopop
+      id: HjhnA7sC1OU
+      is_lis: false
+      overlap:
+      - evacuazione
+      score: 2.0
+      titolo: PIANO DI EVACUAZIONE DEI CAMPI FLEGREI E VESUVIO - Intervista a chi li progetta
+      url: https://youtu.be/HjhnA7sC1OU
   catalogo-giochi/codice-arancione:
     title: 'Gioco: Codice Arancione'
     url: /catalogo-giochi/codice-arancione/
@@ -176,6 +234,65 @@ pagine:
       score: 2.6
       titolo: 'Glossario in LIS: COC - Centro Operativo Comunale'
       url: https://youtu.be/Q9JaOMzqd1w
+  catalogo-giochi/fuga-dal-terremoto:
+    title: 'Gioco: Fuga dal terremoto'
+    url: /catalogo-giochi/fuga-dal-terremoto/
+    video:
+    - anchored:
+      - scossa
+      canale: dpc-gov
+      id: 0--y1oKrz-4
+      is_lis: false
+      overlap:
+      - scossa
+      - terremoto
+      score: 2.6
+      titolo: San Carlo, i danni dopo la scossa del 20 maggio – Terremoto Emilia
+      url: https://youtu.be/0--y1oKrz-4
+    - anchored:
+      - scossa
+      canale: dpc-gov
+      id: 4-r2rPCOEPM
+      is_lis: false
+      overlap:
+      - scossa
+      - terremoto
+      score: 2.6
+      titolo: Finale Emilia, i danni dopo la scossa del 20 maggio – Terremoto Emilia
+      url: https://youtu.be/4-r2rPCOEPM
+    - anchored:
+      - scossa
+      canale: dpc-gov
+      id: KjQSuaVrjlY
+      is_lis: false
+      overlap:
+      - scossa
+      - terremoto
+      score: 2.6
+      titolo: Mirandola, i danni dopo la scossa del 29 maggio – Terremoto Emilia
+      url: https://youtu.be/KjQSuaVrjlY
+    - anchored:
+      - scossa
+      canale: dpc-gov
+      id: beYhBfj9LoE
+      is_lis: false
+      overlap:
+      - scossa
+      - terremoto
+      score: 2.6
+      titolo: Sant'Agostino, i danni dopo la scossa del 20 maggio – Terremoto Emilia
+      url: https://youtu.be/beYhBfj9LoE
+    - anchored:
+      - scossa
+      canale: dpc-gov
+      id: cRTmbi7MFSo
+      is_lis: false
+      overlap:
+      - scossa
+      - terremoto
+      score: 2.6
+      titolo: Concordia, i danni dopo la scossa del 29 maggio – Terremoto Emilia
+      url: https://youtu.be/cRTmbi7MFSo
   catalogo-giochi/genzano-si-prepara:
     title: 'Gioco: Genzano si prepara'
     url: /catalogo-giochi/genzano-si-prepara/
@@ -561,63 +678,6 @@ pagine:
       score: 6.6
       titolo: Terremoti in pillole 14. Richter e la sua magnitudo
       url: https://youtu.be/F6809gcJmXQ
-  comunicazioni/2026-01-15-maltempo-gennaio-richiesta-stato-calamita:
-    title: 'Maltempo del 5 e 6 gennaio: il Comune chiede lo stato di calamità naturale'
-    url: /comunicazioni/2026-01-15-maltempo-gennaio-richiesta-stato-calamita/
-    video:
-    - anchored:
-      - frana
-      canale: geopop
-      id: Lu7IXn90TBQ
-      is_lis: false
-      overlap:
-      - frana
-      - idrogeologico
-      - rischio
-      score: 3.2
-      titolo: 'La mappa delle frane in Italia: i territori più a rischio e i dati sul dissesto idrogeologico'
-      url: https://youtu.be/Lu7IXn90TBQ
-    - anchored:
-      - frana
-      canale: rai-news
-      id: XqAePTXBEWg
-      is_lis: false
-      overlap:
-      - altri
-      - frana
-      score: 2.2
-      titolo: 'Frana Niscemi: chi sono i 13 indagati. La Procura: "Presto altri"'
-      url: https://youtu.be/XqAePTXBEWg
-    - anchored:
-      - frana
-      canale: cima-foundation
-      id: gsBgcnO6qfc
-      is_lis: false
-      overlap:
-      - frana
-      score: 2.0
-      titolo: Frana di Arenzano 2016
-      url: https://youtu.be/gsBgcnO6qfc
-    - anchored:
-      - frana
-      canale: dpc-gov
-      id: 6eeYoCoFn5M
-      is_lis: false
-      overlap:
-      - frana
-      score: 2.0
-      titolo: Le attività operative in corso – Frana Niscemi 2026
-      url: https://youtu.be/6eeYoCoFn5M
-    - anchored:
-      - frana
-      canale: dpc-gov
-      id: 9olWlF0VMDM
-      is_lis: false
-      overlap:
-      - frana
-      score: 2.0
-      titolo: Il Capo Dipartimento fa il punto sulle attività in corso – Frana Niscemi 2026
-      url: https://youtu.be/9olWlF0VMDM
   comunicazioni/2026-01-25-niscemi-seconda-frana-evacuazioni:
     title: Niscemi, una seconda frana colpisce il sud del paese
     url: /comunicazioni/2026-01-25-niscemi-seconda-frana-evacuazioni/
@@ -634,7 +694,7 @@ pagine:
       - palazzetto
       - sport
       - torre
-      score: 15.0
+      score: 10.8
       titolo: La mensa allestita presso il palazzetto dello sport Pio La Torre – Frana Niscemi 2026
       url: https://youtu.be/YKzuDqox1qE
     - anchored:
@@ -647,7 +707,7 @@ pagine:
       - altri
       - frana
       - niscemi
-      score: 12.2
+      score: 8.0
       titolo: 'Frana Niscemi: chi sono i 13 indagati. La Procura: "Presto altri"'
       url: https://youtu.be/XqAePTXBEWg
     - anchored:
@@ -659,7 +719,7 @@ pagine:
       overlap:
       - frana
       - niscemi
-      score: 12.0
+      score: 7.8
       titolo: Le attività operative in corso – Frana Niscemi 2026
       url: https://youtu.be/6eeYoCoFn5M
     - anchored:
@@ -671,7 +731,7 @@ pagine:
       overlap:
       - frana
       - niscemi
-      score: 12.0
+      score: 7.8
       titolo: Il Capo Dipartimento fa il punto sulle attività in corso – Frana Niscemi 2026
       url: https://youtu.be/9olWlF0VMDM
     - anchored:
@@ -683,7 +743,7 @@ pagine:
       overlap:
       - frana
       - niscemi
-      score: 12.0
+      score: 7.8
       titolo: Il Professor Casagli illustra le caratteristiche della frana – Frana Niscemi 2026
       url: https://youtu.be/L98tBMJZn0k
   comunicazioni/2026-01-30-ordinanza-1180-maltempo-gennaio:
@@ -700,22 +760,9 @@ pagine:
       - capo
       - frana
       - niscemi
-      score: 5.0
+      score: 4.2
       titolo: Il Capo Dipartimento fa il punto sulle attività in corso – Frana Niscemi 2026
       url: https://youtu.be/9olWlF0VMDM
-    - anchored:
-      - frana
-      canale: geopop
-      id: Lu7IXn90TBQ
-      is_lis: false
-      overlap:
-      - dissesto
-      - frana
-      - idrogeologico
-      - rischio
-      score: 4.2
-      titolo: 'La mappa delle frane in Italia: i territori più a rischio e i dati sul dissesto idrogeologico'
-      url: https://youtu.be/Lu7IXn90TBQ
     - anchored:
       - frana
       - niscemi
@@ -725,7 +772,7 @@ pagine:
       overlap:
       - frana
       - niscemi
-      score: 4.0
+      score: 3.2
       titolo: Le attività operative in corso – Frana Niscemi 2026
       url: https://youtu.be/6eeYoCoFn5M
     - anchored:
@@ -737,7 +784,7 @@ pagine:
       overlap:
       - frana
       - niscemi
-      score: 4.0
+      score: 3.2
       titolo: Il Professor Casagli illustra le caratteristiche della frana – Frana Niscemi 2026
       url: https://youtu.be/L98tBMJZn0k
     - anchored:
@@ -749,9 +796,21 @@ pagine:
       overlap:
       - frana
       - niscemi
-      score: 4.0
+      score: 3.2
       titolo: La mensa allestita presso il palazzetto dello sport Pio La Torre – Frana Niscemi 2026
       url: https://youtu.be/YKzuDqox1qE
+    - anchored:
+      - frana
+      - niscemi
+      canale: dpc-gov
+      id: k90I_coJTsA
+      is_lis: false
+      overlap:
+      - frana
+      - niscemi
+      score: 3.2
+      titolo: Operazioni di salvataggio animali – Frana Niscemi 2026
+      url: https://youtu.be/k90I_coJTsA
   comunicazioni/2026-01-31-neve-castelli-romani-organizzazione:
     title: 'Neve nei Castelli Romani: come ci organizziamo'
     url: /comunicazioni/2026-01-31-neve-castelli-romani-organizzazione/
@@ -843,42 +902,6 @@ pagine:
     url: /comunicazioni/2026-02-02-giornata-zone-umide-rischio-idrogeologico/
     video:
     - anchored:
-      - frana
-      - idrogeologico
-      canale: geopop
-      id: Lu7IXn90TBQ
-      is_lis: false
-      overlap:
-      - frana
-      - idrogeologico
-      - rischio
-      score: 8.6
-      titolo: 'La mappa delle frane in Italia: i territori più a rischio e i dati sul dissesto idrogeologico'
-      url: https://youtu.be/Lu7IXn90TBQ
-    - anchored:
-      - idrogeologico
-      canale: cmcc
-      id: CiSTPzoI_zs
-      is_lis: false
-      overlap:
-      - idrogeologico
-      - rischio
-      score: 6.6
-      titolo: Rilocalizzazioni degli edifici residenziali dalle aree a rischio idrogeologico
-      url: https://youtu.be/CiSTPzoI_zs
-    - anchored:
-      - alluvione
-      - frana
-      canale: geopop
-      id: fpeEmFI5G8s
-      is_lis: false
-      overlap:
-      - alluvione
-      - frana
-      score: 3.2
-      titolo: Alluvione di Sarno del 5 maggio 1998, le cause della frana e la ricostruzione della tragedia
-      url: https://youtu.be/fpeEmFI5G8s
-    - anchored:
       - siccità
       canale: geopop
       id: xbkBI9oAO9w
@@ -899,6 +922,38 @@ pagine:
       score: 2.0
       titolo: 'Kit siccità: cittadini IT'
       url: https://youtu.be/3zLaQO7QvTw
+    - anchored:
+      - siccità
+      canale: cima-foundation
+      id: 6go6B2sB2SY
+      is_lis: false
+      overlap:
+      - siccità
+      score: 2.0
+      titolo: 'Kit siccità: turisti IT'
+      url: https://youtu.be/6go6B2sB2SY
+    - anchored:
+      - siccità
+      canale: cima-foundation
+      id: d3PnplO-uGI
+      is_lis: false
+      overlap:
+      - siccità
+      score: 2.0
+      titolo: 'Kit siccità: gestori di strutture turistiche IT'
+      url: https://youtu.be/d3PnplO-uGI
+    - anchored:
+      - alluvione
+      canale: io-non-rischio
+      id: pRNdk6d1tWg
+      is_lis: true
+      overlap:
+      - alluvione
+      - rischio
+      - subito
+      score: 2.0
+      titolo: Io non rischio Alluvione – Cosa sapere e cosa fare fin da subito
+      url: https://youtu.be/pRNdk6d1tWg
   comunicazioni/2026-02-12-it-alert-proroga-sperimentazione:
     title: 'IT-alert: prorogata la sperimentazione per maremoto e Stromboli'
     url: /comunicazioni/2026-02-12-it-alert-proroga-sperimentazione/
@@ -976,7 +1031,7 @@ pagine:
       - capo
       - frana
       - niscemi
-      score: 13.0
+      score: 8.8
       titolo: Il Capo Dipartimento fa il punto sulle attività in corso – Frana Niscemi 2026
       url: https://youtu.be/9olWlF0VMDM
     - anchored:
@@ -989,7 +1044,7 @@ pagine:
       - altri
       - frana
       - niscemi
-      score: 12.2
+      score: 8.0
       titolo: 'Frana Niscemi: chi sono i 13 indagati. La Procura: "Presto altri"'
       url: https://youtu.be/XqAePTXBEWg
     - anchored:
@@ -1001,7 +1056,7 @@ pagine:
       overlap:
       - frana
       - niscemi
-      score: 12.0
+      score: 7.8
       titolo: Le attività operative in corso – Frana Niscemi 2026
       url: https://youtu.be/6eeYoCoFn5M
     - anchored:
@@ -1013,7 +1068,7 @@ pagine:
       overlap:
       - frana
       - niscemi
-      score: 12.0
+      score: 7.8
       titolo: Il Professor Casagli illustra le caratteristiche della frana – Frana Niscemi 2026
       url: https://youtu.be/L98tBMJZn0k
     - anchored:
@@ -1025,7 +1080,7 @@ pagine:
       overlap:
       - frana
       - niscemi
-      score: 12.0
+      score: 7.8
       titolo: La mensa allestita presso il palazzetto dello sport Pio La Torre – Frana Niscemi 2026
       url: https://youtu.be/YKzuDqox1qE
   comunicazioni/2026-03-10-terremoto-profondo-golfo-napoli:
@@ -1534,67 +1589,9 @@ pagine:
       overlap:
       - area
       - esercitazione
-      score: 6.6
+      score: 6.2
       titolo: NEAMWave 2023 - Esercitazione per rischio tsunami nell'area Euro-Mediterranea. INGV-Alessandro Amato
       url: https://youtu.be/qKfP_mrgJdc
-  comunicazioni/2026-04-15-frana-costone-nemi-chiusura-via-nemorense:
-    title: 'Frana di un costone nel territorio di Nemi: supporto alla chiusura di via Nemorense'
-    url: /comunicazioni/2026-04-15-frana-costone-nemi-chiusura-via-nemorense/
-    video:
-    - anchored:
-      - frana
-      canale: geopop
-      id: Lu7IXn90TBQ
-      is_lis: false
-      overlap:
-      - dissesto
-      - frana
-      - idrogeologico
-      - rischio
-      score: 8.2
-      titolo: 'La mappa delle frane in Italia: i territori più a rischio e i dati sul dissesto idrogeologico'
-      url: https://youtu.be/Lu7IXn90TBQ
-    - anchored:
-      - frana
-      canale: rai-news
-      id: i5Yj1DQExuo
-      is_lis: false
-      overlap:
-      - cedimento
-      - frana
-      score: 7.0
-      titolo: Frana a Niscemi, il video di un nuovo cedimento in diretta
-      url: https://youtu.be/i5Yj1DQExuo
-    - anchored:
-      - frana
-      canale: cima-foundation
-      id: gsBgcnO6qfc
-      is_lis: false
-      overlap:
-      - frana
-      score: 6.0
-      titolo: Frana di Arenzano 2016
-      url: https://youtu.be/gsBgcnO6qfc
-    - anchored:
-      - frana
-      canale: dpc-gov
-      id: 6eeYoCoFn5M
-      is_lis: false
-      overlap:
-      - frana
-      score: 6.0
-      titolo: Le attività operative in corso – Frana Niscemi 2026
-      url: https://youtu.be/6eeYoCoFn5M
-    - anchored:
-      - frana
-      canale: dpc-gov
-      id: 9olWlF0VMDM
-      is_lis: false
-      overlap:
-      - frana
-      score: 6.0
-      titolo: Il Capo Dipartimento fa il punto sulle attività in corso – Frana Niscemi 2026
-      url: https://youtu.be/9olWlF0VMDM
   comunicazioni/2026-04-16-catena-comunicazioni-protezione-civile-dpc-cor-com-coc:
     title: 'La catena delle comunicazioni in protezione civile: DPC, COR, COM, COI, COC'
     url: /comunicazioni/2026-04-16-catena-comunicazioni-protezione-civile-dpc-cor-com-coc/
@@ -1746,19 +1743,6 @@ pagine:
     url: /comunicazioni/2026-04-24-frane-movimenti-terreno-castelli-romani/
     video:
     - anchored:
-      - frana
-      canale: geopop
-      id: Lu7IXn90TBQ
-      is_lis: false
-      overlap:
-      - dissesto
-      - frana
-      - idrogeologico
-      - rischio
-      score: 8.2
-      titolo: 'La mappa delle frane in Italia: i territori più a rischio e i dati sul dissesto idrogeologico'
-      url: https://youtu.be/Lu7IXn90TBQ
-    - anchored:
       - caratteristiche
       - frana
       canale: dpc-gov
@@ -1767,7 +1751,7 @@ pagine:
       overlap:
       - caratteristiche
       - frana
-      score: 8.0
+      score: 3.8
       titolo: Il Professor Casagli illustra le caratteristiche della frana – Frana Niscemi 2026
       url: https://youtu.be/L98tBMJZn0k
     - anchored:
@@ -1778,7 +1762,7 @@ pagine:
       overlap:
       - corso
       - frana
-      score: 6.6
+      score: 2.4
       titolo: Le attività operative in corso – Frana Niscemi 2026
       url: https://youtu.be/6eeYoCoFn5M
     - anchored:
@@ -1789,75 +1773,7 @@ pagine:
       overlap:
       - corso
       - frana
-      score: 6.6
-      titolo: Il Capo Dipartimento fa il punto sulle attività in corso – Frana Niscemi 2026
-      url: https://youtu.be/9olWlF0VMDM
-    - anchored:
-      - frana
-      canale: cima-foundation
-      id: gsBgcnO6qfc
-      is_lis: false
-      overlap:
-      - frana
-      score: 6.0
-      titolo: Frana di Arenzano 2016
-      url: https://youtu.be/gsBgcnO6qfc
-  comunicazioni/2026-04-24-frane-movimenti-terreno-castelli-romani-facile:
-    title: 'Frane ai Castelli Romani: cosa sono e cosa fare'
-    url: /comunicazioni/2026-04-24-frane-movimenti-terreno-castelli-romani-facile/
-    video:
-    - anchored:
-      - frana
-      canale: geopop
-      id: Lu7IXn90TBQ
-      is_lis: false
-      overlap:
-      - dissesto
-      - frana
-      - idrogeologico
-      - rischio
-      score: 8.2
-      titolo: 'La mappa delle frane in Italia: i territori più a rischio e i dati sul dissesto idrogeologico'
-      url: https://youtu.be/Lu7IXn90TBQ
-    - anchored:
-      - frana
-      canale: geopop
-      id: fpeEmFI5G8s
-      is_lis: false
-      overlap:
-      - alluvione
-      - frana
-      score: 6.6
-      titolo: Alluvione di Sarno del 5 maggio 1998, le cause della frana e la ricostruzione della tragedia
-      url: https://youtu.be/fpeEmFI5G8s
-    - anchored:
-      - frana
-      canale: cima-foundation
-      id: gsBgcnO6qfc
-      is_lis: false
-      overlap:
-      - frana
-      score: 6.0
-      titolo: Frana di Arenzano 2016
-      url: https://youtu.be/gsBgcnO6qfc
-    - anchored:
-      - frana
-      canale: dpc-gov
-      id: 6eeYoCoFn5M
-      is_lis: false
-      overlap:
-      - frana
-      score: 6.0
-      titolo: Le attività operative in corso – Frana Niscemi 2026
-      url: https://youtu.be/6eeYoCoFn5M
-    - anchored:
-      - frana
-      canale: dpc-gov
-      id: 9olWlF0VMDM
-      is_lis: false
-      overlap:
-      - frana
-      score: 6.0
+      score: 2.4
       titolo: Il Capo Dipartimento fa il punto sulle attività in corso – Frana Niscemi 2026
       url: https://youtu.be/9olWlF0VMDM
   comunicazioni/2026-04-25-nepal-2015-gorkha-terremoto:
@@ -2063,7 +1979,7 @@ pagine:
       - irpinia
       - sismico
       - terremoto
-      score: 3.2
+      score: 2.8
       titolo: 'SHAKEMOVIE: propagazione onde sismiche del terremoto Mw 6.9 del 23/11/1980 in Irpinia e Basilicata'
       url: https://youtu.be/NfgA9KZ3IWo
     - anchored:
@@ -2203,23 +2119,9 @@ pagine:
       - ricostruzione
       - sarno
       - tragedia
-      score: 14.0
+      score: 9.8
       titolo: Alluvione di Sarno del 5 maggio 1998, le cause della frana e la ricostruzione della tragedia
       url: https://youtu.be/fpeEmFI5G8s
-    - anchored:
-      - frana
-      - idrogeologico
-      canale: geopop
-      id: Lu7IXn90TBQ
-      is_lis: false
-      overlap:
-      - frana
-      - idrogeologico
-      - mappa
-      - rischio
-      score: 13.6
-      titolo: 'La mappa delle frane in Italia: i territori più a rischio e i dati sul dissesto idrogeologico'
-      url: https://youtu.be/Lu7IXn90TBQ
     - anchored:
       - sarno
       canale: dpc-gov
@@ -2231,27 +2133,6 @@ pagine:
       score: 7.0
       titolo: 'Sarno 1998-2023: il ricordo dei funzionari del Dipartimento'
       url: https://youtu.be/8v4izQL7MuA
-    - anchored:
-      - idrogeologico
-      canale: cmcc
-      id: CiSTPzoI_zs
-      is_lis: false
-      overlap:
-      - idrogeologico
-      - rischio
-      score: 6.6
-      titolo: Rilocalizzazioni degli edifici residenziali dalle aree a rischio idrogeologico
-      url: https://youtu.be/CiSTPzoI_zs
-    - anchored:
-      - frana
-      canale: cima-foundation
-      id: gsBgcnO6qfc
-      is_lis: false
-      overlap:
-      - frana
-      score: 6.0
-      titolo: Frana di Arenzano 2016
-      url: https://youtu.be/gsBgcnO6qfc
   comunicazioni/2026-05-06-friuli-1976-cinquant-anni-protezione-civile:
     title: 'Friuli 1976, cinquant''anni dopo: il terremoto che ha fatto nascere la protezione civile italiana'
     url: /comunicazioni/2026-05-06-friuli-1976-cinquant-anni-protezione-civile/
@@ -2751,63 +2632,6 @@ pagine:
       score: 2.6
       titolo: Sant'Agostino, i danni dopo la scossa del 20 maggio – Terremoto Emilia
       url: https://youtu.be/beYhBfj9LoE
-  comunicazioni/2026-05-23-riapertura-via-nemorense-genzano-nemi:
-    title: 'Riaperta via Nemorense tra Genzano di Roma e Nemi: strada percorribile nei due sensi'
-    url: /comunicazioni/2026-05-23-riapertura-via-nemorense-genzano-nemi/
-    video:
-    - anchored:
-      - frana
-      canale: geopop
-      id: Lu7IXn90TBQ
-      is_lis: false
-      overlap:
-      - frana
-      - idrogeologico
-      - rischio
-      score: 3.2
-      titolo: 'La mappa delle frane in Italia: i territori più a rischio e i dati sul dissesto idrogeologico'
-      url: https://youtu.be/Lu7IXn90TBQ
-    - anchored:
-      - frana
-      canale: rai-news
-      id: i5Yj1DQExuo
-      is_lis: false
-      overlap:
-      - cedimento
-      - frana
-      score: 3.0
-      titolo: Frana a Niscemi, il video di un nuovo cedimento in diretta
-      url: https://youtu.be/i5Yj1DQExuo
-    - anchored:
-      - frana
-      canale: cima-foundation
-      id: gsBgcnO6qfc
-      is_lis: false
-      overlap:
-      - frana
-      score: 2.0
-      titolo: Frana di Arenzano 2016
-      url: https://youtu.be/gsBgcnO6qfc
-    - anchored:
-      - frana
-      canale: dpc-gov
-      id: 6eeYoCoFn5M
-      is_lis: false
-      overlap:
-      - frana
-      score: 2.0
-      titolo: Le attività operative in corso – Frana Niscemi 2026
-      url: https://youtu.be/6eeYoCoFn5M
-    - anchored:
-      - frana
-      canale: dpc-gov
-      id: 9olWlF0VMDM
-      is_lis: false
-      overlap:
-      - frana
-      score: 2.0
-      titolo: Il Capo Dipartimento fa il punto sulle attività in corso – Frana Niscemi 2026
-      url: https://youtu.be/9olWlF0VMDM
   comunicazioni/2026-05-26-iso-22398-esercitazioni-protezione-civile:
     title: Perché si fanno le esercitazioni di Protezione Civile? Lo standard ISO 22398
     url: /comunicazioni/2026-05-26-iso-22398-esercitazioni-protezione-civile/
@@ -3367,120 +3191,6 @@ pagine:
       score: 2.0
       titolo: Chi ha paura dei temporali?
       url: https://youtu.be/kT-m1l4haIQ
-  comunicazioni/2026-06-05-iso-22327-allerta-frane-comunita:
-    title: 'Frane e allerta locale: ISO 22327 e il ruolo della comunità'
-    url: /comunicazioni/2026-06-05-iso-22327-allerta-frane-comunita/
-    video:
-    - anchored:
-      - frana
-      canale: geopop
-      id: Lu7IXn90TBQ
-      is_lis: false
-      overlap:
-      - frana
-      - idrogeologico
-      - mappa
-      - rischio
-      score: 8.2
-      titolo: 'La mappa delle frane in Italia: i territori più a rischio e i dati sul dissesto idrogeologico'
-      url: https://youtu.be/Lu7IXn90TBQ
-    - anchored:
-      - frana
-      canale: rai-news
-      id: ZYOGuQP7N4I
-      is_lis: false
-      overlap:
-      - frana
-      - isolati
-      score: 7.0
-      titolo: I paesi isolati dalle frane in Abruzzo
-      url: https://youtu.be/ZYOGuQP7N4I
-    - anchored:
-      - frana
-      canale: cima-foundation
-      id: gsBgcnO6qfc
-      is_lis: false
-      overlap:
-      - frana
-      score: 6.0
-      titolo: Frana di Arenzano 2016
-      url: https://youtu.be/gsBgcnO6qfc
-    - anchored:
-      - frana
-      canale: dpc-gov
-      id: 6eeYoCoFn5M
-      is_lis: false
-      overlap:
-      - frana
-      score: 6.0
-      titolo: Le attività operative in corso – Frana Niscemi 2026
-      url: https://youtu.be/6eeYoCoFn5M
-    - anchored:
-      - frana
-      canale: dpc-gov
-      id: 9olWlF0VMDM
-      is_lis: false
-      overlap:
-      - frana
-      score: 6.0
-      titolo: Il Capo Dipartimento fa il punto sulle attività in corso – Frana Niscemi 2026
-      url: https://youtu.be/9olWlF0VMDM
-  comunicazioni/2026-06-05-iso-22327-allerta-frane-comunita-facile:
-    title: 'Frane e allerta locale: come aiuta chi vive qui. Versione facile'
-    url: /comunicazioni/2026-06-05-iso-22327-allerta-frane-comunita-facile/
-    video:
-    - anchored:
-      - frana
-      canale: geopop
-      id: Lu7IXn90TBQ
-      is_lis: false
-      overlap:
-      - frana
-      - mappa
-      - rischio
-      score: 7.2
-      titolo: 'La mappa delle frane in Italia: i territori più a rischio e i dati sul dissesto idrogeologico'
-      url: https://youtu.be/Lu7IXn90TBQ
-    - anchored:
-      - frana
-      canale: cima-foundation
-      id: gsBgcnO6qfc
-      is_lis: false
-      overlap:
-      - frana
-      score: 6.0
-      titolo: Frana di Arenzano 2016
-      url: https://youtu.be/gsBgcnO6qfc
-    - anchored:
-      - frana
-      canale: dpc-gov
-      id: 6eeYoCoFn5M
-      is_lis: false
-      overlap:
-      - frana
-      score: 6.0
-      titolo: Le attività operative in corso – Frana Niscemi 2026
-      url: https://youtu.be/6eeYoCoFn5M
-    - anchored:
-      - frana
-      canale: dpc-gov
-      id: 9olWlF0VMDM
-      is_lis: false
-      overlap:
-      - frana
-      score: 6.0
-      titolo: Il Capo Dipartimento fa il punto sulle attività in corso – Frana Niscemi 2026
-      url: https://youtu.be/9olWlF0VMDM
-    - anchored:
-      - frana
-      canale: dpc-gov
-      id: L98tBMJZn0k
-      is_lis: false
-      overlap:
-      - frana
-      score: 6.0
-      titolo: Il Professor Casagli illustra le caratteristiche della frana – Frana Niscemi 2026
-      url: https://youtu.be/L98tBMJZn0k
   comunicazioni/2026-06-06-sport-movimento-resilienza-comunita:
     title: '6 giugno: sport, movimento e resilienza della comunità'
     url: /comunicazioni/2026-06-06-sport-movimento-resilienza-comunita/
@@ -3819,18 +3529,27 @@ pagine:
     url: /comunicazioni/2026-06-15-sentinel-1c-radar-deformazione-suolo/
     video:
     - anchored:
-      - frana
-      canale: geopop
-      id: Lu7IXn90TBQ
+      - vulcano
+      canale: ingv-vulcani
+      id: VXsy3q9Bq3Y
       is_lis: false
       overlap:
-      - dati
-      - frana
-      - mappa
-      - rischio
-      score: 3.8
-      titolo: 'La mappa delle frane in Italia: i territori più a rischio e i dati sul dissesto idrogeologico'
-      url: https://youtu.be/Lu7IXn90TBQ
+      - monitoraggio
+      - vulcano
+      score: 3.0
+      titolo: Attività di monitoraggio sull'isola di Vulcano, ottobre 2020
+      url: https://youtu.be/VXsy3q9Bq3Y
+    - anchored:
+      - vulcano
+      canale: dpc-gov
+      id: 5Cds6O7BFp4
+      is_lis: false
+      overlap:
+      - sotto
+      - vulcano
+      score: 2.2
+      titolo: Marco Rossari a partire da "Sotto il Vulcano" di Malcolm Lowry – SalTo24
+      url: https://youtu.be/5Cds6O7BFp4
   comunicazioni/2026-06-16-ispra-incendi-2025-superficie-bruciata-prevenzione:
     title: 'Incendi boschivi: nel 2025 la superficie bruciata è quasi raddoppiata. ISPRA: investire nella prevenzione'
     url: /comunicazioni/2026-06-16-ispra-incendi-2025-superficie-bruciata-prevenzione/
@@ -4247,34 +3966,6 @@ pagine:
     url: /comunicazioni/2026-06-22-rischio-idrogeologico-estivo-siccita-piogge/
     video:
     - anchored:
-      - frana
-      - idrogeologico
-      canale: geopop
-      id: Lu7IXn90TBQ
-      is_lis: false
-      overlap:
-      - frana
-      - idrogeologico
-      - mappa
-      - rischio
-      score: 9.6
-      titolo: 'La mappa delle frane in Italia: i territori più a rischio e i dati sul dissesto idrogeologico'
-      url: https://youtu.be/Lu7IXn90TBQ
-    - anchored:
-      - idrogeologico
-      canale: cmcc
-      id: CiSTPzoI_zs
-      is_lis: false
-      overlap:
-      - aree
-      - degli
-      - edifici
-      - idrogeologico
-      - rischio
-      score: 8.4
-      titolo: Rilocalizzazioni degli edifici residenziali dalle aree a rischio idrogeologico
-      url: https://youtu.be/CiSTPzoI_zs
-    - anchored:
       - siccità
       canale: cima-foundation
       id: d3PnplO-uGI
@@ -4305,64 +3996,26 @@ pagine:
       score: 6.0
       titolo: 'Kit siccità: turisti IT'
       url: https://youtu.be/6go6B2sB2SY
-  comunicazioni/2026-06-22-rischio-idrogeologico-estivo-siccita-piogge-facile:
-    title: 'Estate e piogge forti: cosa può succedere e cosa fare'
-    url: /comunicazioni/2026-06-22-rischio-idrogeologico-estivo-siccita-piogge-facile/
-    video:
     - anchored:
-      - frana
+      - siccità
       canale: geopop
-      id: Lu7IXn90TBQ
+      id: xbkBI9oAO9w
       is_lis: false
       overlap:
-      - frana
-      - idrogeologico
-      - rischio
-      score: 3.4
-      titolo: 'La mappa delle frane in Italia: i territori più a rischio e i dati sul dissesto idrogeologico'
-      url: https://youtu.be/Lu7IXn90TBQ
+      - siccità
+      score: 6.0
+      titolo: Cos'è il cuneo salino? Sintesi sull'emergenza siccità in Italia e la crisi idrica del Po
+      url: https://youtu.be/xbkBI9oAO9w
     - anchored:
-      - frana
-      canale: dpc-gov
-      id: 6eeYoCoFn5M
+      - temporali
+      canale: io-non-rischio
+      id: kT-m1l4haIQ
       is_lis: false
       overlap:
-      - corso
-      - frana
-      score: 2.6
-      titolo: Le attività operative in corso – Frana Niscemi 2026
-      url: https://youtu.be/6eeYoCoFn5M
-    - anchored:
-      - frana
-      canale: dpc-gov
-      id: 9olWlF0VMDM
-      is_lis: false
-      overlap:
-      - corso
-      - frana
-      score: 2.6
-      titolo: Il Capo Dipartimento fa il punto sulle attività in corso – Frana Niscemi 2026
-      url: https://youtu.be/9olWlF0VMDM
-    - anchored:
-      - frana
-      canale: cima-foundation
-      id: gsBgcnO6qfc
-      is_lis: false
-      overlap:
-      - frana
+      - temporali
       score: 2.0
-      titolo: Frana di Arenzano 2016
-      url: https://youtu.be/gsBgcnO6qfc
-    - anchored:
-      - frana
-      canale: dpc-gov
-      id: L98tBMJZn0k
-      is_lis: false
-      overlap:
-      - frana
-      score: 2.0
-      titolo: Il Professor Casagli illustra le caratteristiche della frana – Frana Niscemi 2026
-      url: https://youtu.be/L98tBMJZn0k
+      titolo: Chi ha paura dei temporali?
+      url: https://youtu.be/kT-m1l4haIQ
   comunicazioni/2026-06-25-cartografia-operativa-piano-comunale:
     title: La cartografia operativa del Piano Comunale di Protezione Civile
     url: /comunicazioni/2026-06-25-cartografia-operativa-piano-comunale/
@@ -4733,54 +4386,6 @@ pagine:
       score: 2.0
       titolo: Nel crepuscolo artico, la luna piena sorge mentre un orso polare si muove tra le rocce
       url: https://youtu.be/87iroPg26Qk
-  comunicazioni/2026-07-03-iride-costellazione-osservazione-terra-operativa:
-    title: 'IRIDE operativa nel 2026: i nuovi occhi italiani sul territorio'
-    url: /comunicazioni/2026-07-03-iride-costellazione-osservazione-terra-operativa/
-    video:
-    - anchored:
-      - frana
-      canale: dpc-gov
-      id: 6eeYoCoFn5M
-      is_lis: false
-      overlap:
-      - corso
-      - frana
-      score: 2.6
-      titolo: Le attività operative in corso – Frana Niscemi 2026
-      url: https://youtu.be/6eeYoCoFn5M
-    - anchored:
-      - frana
-      canale: dpc-gov
-      id: 9olWlF0VMDM
-      is_lis: false
-      overlap:
-      - corso
-      - frana
-      score: 2.6
-      titolo: Il Capo Dipartimento fa il punto sulle attività in corso – Frana Niscemi 2026
-      url: https://youtu.be/9olWlF0VMDM
-    - anchored:
-      - frana
-      canale: geopop
-      id: Lu7IXn90TBQ
-      is_lis: false
-      overlap:
-      - dati
-      - frana
-      score: 2.6
-      titolo: 'La mappa delle frane in Italia: i territori più a rischio e i dati sul dissesto idrogeologico'
-      url: https://youtu.be/Lu7IXn90TBQ
-    - anchored:
-      - frana
-      canale: rai-news
-      id: XqAePTXBEWg
-      is_lis: false
-      overlap:
-      - altri
-      - frana
-      score: 2.2
-      titolo: 'Frana Niscemi: chi sono i 13 indagati. La Procura: "Presto altri"'
-      url: https://youtu.be/XqAePTXBEWg
   comunicazioni/2026-07-09-esercitazioni-pc-a-cosa-servono:
     title: 'Le esercitazioni di Protezione Civile: a cosa servono davvero'
     url: /comunicazioni/2026-07-09-esercitazioni-pc-a-cosa-servono/
@@ -5297,6 +4902,17 @@ pagine:
     - anchored:
       - rogo
       canale: rai-news
+      id: ZDgG8tgmJRM
+      is_lis: false
+      overlap:
+      - fumo
+      - rogo
+      score: 3.0
+      titolo: Pakistan, rogo in un ospedale a Islamabad, morti per asfissia da fumo 15 neonati
+      url: https://youtu.be/ZDgG8tgmJRM
+    - anchored:
+      - rogo
+      canale: rai-news
       id: C4LRWz7Cyrk
       is_lis: false
       overlap:
@@ -5305,17 +4921,6 @@ pagine:
       score: 2.6
       titolo: 'Andalusia, carbonizzati in auto: il dramma di alcune vittime del rogo di Los Gallardos'
       url: https://youtu.be/C4LRWz7Cyrk
-    - anchored:
-      - rogo
-      canale: rai-news
-      id: ZDgG8tgmJRM
-      is_lis: false
-      overlap:
-      - fumo
-      - rogo
-      score: 2.6
-      titolo: Pakistan, rogo in un ospedale a Islamabad, morti per asfissia da fumo 15 neonati
-      url: https://youtu.be/ZDgG8tgmJRM
     - anchored:
       - rogo
       canale: rai-news
@@ -5447,58 +5052,56 @@ pagine:
     url: /comunicazioni/2026-07-28-val-pola-1987-frana-monitoraggio-continuo/
     video:
     - anchored:
-      - frana
+      - evacuazione
       canale: rai-news
-      id: i5Yj1DQExuo
+      id: Qobk6sTXalY
       is_lis: false
       overlap:
-      - cedimento
-      - frana
-      score: 7.0
-      titolo: Frana a Niscemi, il video di un nuovo cedimento in diretta
-      url: https://youtu.be/i5Yj1DQExuo
+      - evacuazione
+      - massa
+      score: 3.0
+      titolo: 'Grecia, Creta in fiamme: maxi incendio vicino a hotel, evacuazioni di massa'
+      url: https://youtu.be/Qobk6sTXalY
     - anchored:
-      - frana
+      - evacuazione
+      canale: abili-a-proteggere
+      id: Ia_Uf9i6BTk
+      is_lis: false
+      overlap:
+      - evacuazione
+      score: 2.0
+      titolo: Esercitazione TWIST 2013 - Evacuazione di una persona con disabilità motoria - Procedure SAF
+      url: https://youtu.be/Ia_Uf9i6BTk
+    - anchored:
+      - evacuazione
+      canale: abili-a-proteggere
+      id: jy4kGt-eFWg
+      is_lis: false
+      overlap:
+      - evacuazione
+      score: 2.0
+      titolo: Esercitazione TWIST 2013 - Evacuazione di un disabile uditivo dagli uffici comunali
+      url: https://youtu.be/jy4kGt-eFWg
+    - anchored:
+      - evacuazione
       canale: geopop
-      id: fpeEmFI5G8s
+      id: HjhnA7sC1OU
       is_lis: false
       overlap:
-      - alluvione
-      - frana
-      score: 6.6
-      titolo: Alluvione di Sarno del 5 maggio 1998, le cause della frana e la ricostruzione della tragedia
-      url: https://youtu.be/fpeEmFI5G8s
+      - evacuazione
+      score: 2.0
+      titolo: PIANO DI EVACUAZIONE DEI CAMPI FLEGREI E VESUVIO - Intervista a chi li progetta
+      url: https://youtu.be/HjhnA7sC1OU
     - anchored:
-      - frana
+      - evacuazione
       canale: geopop
-      id: Lu7IXn90TBQ
+      id: xwXlvUH1sa0
       is_lis: false
       overlap:
-      - frana
-      - rischio
-      score: 6.2
-      titolo: 'La mappa delle frane in Italia: i territori più a rischio e i dati sul dissesto idrogeologico'
-      url: https://youtu.be/Lu7IXn90TBQ
-    - anchored:
-      - frana
-      canale: cima-foundation
-      id: gsBgcnO6qfc
-      is_lis: false
-      overlap:
-      - frana
-      score: 6.0
-      titolo: Frana di Arenzano 2016
-      url: https://youtu.be/gsBgcnO6qfc
-    - anchored:
-      - frana
-      canale: dpc-gov
-      id: 6eeYoCoFn5M
-      is_lis: false
-      overlap:
-      - frana
-      score: 6.0
-      titolo: Le attività operative in corso – Frana Niscemi 2026
-      url: https://youtu.be/6eeYoCoFn5M
+      - evacuazione
+      score: 2.0
+      titolo: Vesuvio - piano d'evacuazione pronto? Non è quello che dice la protezione civile. Facciamo chiarezza
+      url: https://youtu.be/xwXlvUH1sa0
   comunicazioni/2026-07-29-piano-evacuazione-familiare-preparazione:
     title: 'Piano di evacuazione familiare: preparare la propria casa'
     url: /comunicazioni/2026-07-29-piano-evacuazione-familiare-preparazione/
@@ -6657,7 +6260,7 @@ pagine:
       - area
       - esercitazione
       - rischio
-      score: 6.8
+      score: 6.4
       titolo: NEAMWave 2023 - Esercitazione per rischio tsunami nell'area Euro-Mediterranea. INGV-Alessandro Amato
       url: https://youtu.be/qKfP_mrgJdc
     - anchored:
@@ -7045,7 +6648,7 @@ pagine:
       overlap:
       - frana
       - niscemi
-      score: 4.0
+      score: 3.2
       titolo: Le attività operative in corso – Frana Niscemi 2026
       url: https://youtu.be/6eeYoCoFn5M
     - anchored:
@@ -7057,7 +6660,7 @@ pagine:
       overlap:
       - frana
       - niscemi
-      score: 4.0
+      score: 3.2
       titolo: Il Capo Dipartimento fa il punto sulle attività in corso – Frana Niscemi 2026
       url: https://youtu.be/9olWlF0VMDM
     - anchored:
@@ -7069,7 +6672,7 @@ pagine:
       overlap:
       - frana
       - niscemi
-      score: 4.0
+      score: 3.2
       titolo: Il Professor Casagli illustra le caratteristiche della frana – Frana Niscemi 2026
       url: https://youtu.be/L98tBMJZn0k
     - anchored:
@@ -7081,7 +6684,7 @@ pagine:
       overlap:
       - frana
       - niscemi
-      score: 4.0
+      score: 3.2
       titolo: La mensa allestita presso il palazzetto dello sport Pio La Torre – Frana Niscemi 2026
       url: https://youtu.be/YKzuDqox1qE
     - anchored:
@@ -7093,7 +6696,7 @@ pagine:
       overlap:
       - frana
       - niscemi
-      score: 4.0
+      score: 3.2
       titolo: Operazioni di salvataggio animali – Frana Niscemi 2026
       url: https://youtu.be/k90I_coJTsA
   comunicazioni/2026-09-03-temporali-settembre-prevenzione:
@@ -7592,18 +7195,6 @@ pagine:
     - anchored:
       - esercitazione
       canale: dpc-gov
-      id: 6ImZj3WaeQY
-      is_lis: false
-      overlap:
-      - esercitazione
-      - rischio
-      - sismico
-      score: 7.2
-      titolo: 'MODEX SICILY 2019: esercitazione internazionale sul rischio sismico'
-      url: https://youtu.be/6ImZj3WaeQY
-    - anchored:
-      - esercitazione
-      canale: dpc-gov
       id: Qdr1TEgicd8
       is_lis: false
       overlap:
@@ -7616,15 +7207,26 @@ pagine:
     - anchored:
       - esercitazione
       canale: dpc-gov
-      id: UIpzlwhK2ik
+      id: _AYUUv69F3U
       is_lis: false
       overlap:
       - esercitazione
       - rischio
-      - sismico
+      - vulcanico
       score: 7.2
-      titolo: 'CALABRIA 2011: esercitazione nazionale sul rischio sismico'
-      url: https://youtu.be/UIpzlwhK2ik
+      titolo: L'esercitazione nazionale di protezione civile sul rischio vulcanico – Esercitazione VULCANO 2022
+      url: https://youtu.be/_AYUUv69F3U
+    - anchored:
+      - esercitazione
+      canale: dpc-gov
+      id: YInihWkOdI0
+      is_lis: false
+      overlap:
+      - esercitazione
+      - flegrei
+      score: 7.0
+      titolo: Esercitazione nazionale "Exe Flegrei 2024"
+      url: https://youtu.be/YInihWkOdI0
   comunicazioni/2026-09-19-giornata-aggiornamento-volontari:
     title: Giornata di aggiornamento per i volontari attivi
     url: /comunicazioni/2026-09-19-giornata-aggiornamento-volontari/
@@ -7861,57 +7463,55 @@ pagine:
     url: /comunicazioni/2026-09-24-nisar-radar-nasa-isro-suolo/
     video:
     - anchored:
-      - dati
-      - frana
-      canale: geopop
-      id: Lu7IXn90TBQ
+      - satellite
+      canale: ingv-vulcani
+      id: -7lSBNfnToM
       is_lis: false
       overlap:
-      - dati
-      - frana
-      score: 7.2
-      titolo: 'La mappa delle frane in Italia: i territori più a rischio e i dati sul dissesto idrogeologico'
-      url: https://youtu.be/Lu7IXn90TBQ
+      - satellite
+      score: 2.0
+      titolo: Etna, 18 febbraio 2021 – L’eruzione vista dal satellite
+      url: https://youtu.be/-7lSBNfnToM
     - anchored:
-      - frana
-      canale: cima-foundation
-      id: gsBgcnO6qfc
+      - satellite
+      canale: ingv-vulcani
+      id: 0pcdcnhfG-E
       is_lis: false
       overlap:
-      - frana
-      score: 6.0
-      titolo: Frana di Arenzano 2016
-      url: https://youtu.be/gsBgcnO6qfc
+      - satellite
+      score: 2.0
+      titolo: Etna, 2 marzo 2021 – L’eruzione vista dal satellite
+      url: https://youtu.be/0pcdcnhfG-E
     - anchored:
-      - frana
-      canale: dpc-gov
-      id: 6eeYoCoFn5M
+      - satellite
+      canale: ingv-vulcani
+      id: 1HBw30dCsQU
       is_lis: false
       overlap:
-      - frana
-      score: 6.0
-      titolo: Le attività operative in corso – Frana Niscemi 2026
-      url: https://youtu.be/6eeYoCoFn5M
+      - satellite
+      score: 2.0
+      titolo: Etna, 7 marzo 2021 – L’eruzione vista dal satellite (2)
+      url: https://youtu.be/1HBw30dCsQU
     - anchored:
-      - frana
-      canale: dpc-gov
-      id: 9olWlF0VMDM
+      - satellite
+      canale: ingv-vulcani
+      id: 3oFaI9yE7nQ
       is_lis: false
       overlap:
-      - frana
-      score: 6.0
-      titolo: Il Capo Dipartimento fa il punto sulle attività in corso – Frana Niscemi 2026
-      url: https://youtu.be/9olWlF0VMDM
+      - satellite
+      score: 2.0
+      titolo: Etna, 18 febbraio 2021 – L’eruzione vista dal satellite (2)
+      url: https://youtu.be/3oFaI9yE7nQ
     - anchored:
-      - frana
-      canale: dpc-gov
-      id: L98tBMJZn0k
+      - satellite
+      canale: ingv-vulcani
+      id: 5ReEp8UbRmU
       is_lis: false
       overlap:
-      - frana
-      score: 6.0
-      titolo: Il Professor Casagli illustra le caratteristiche della frana – Frana Niscemi 2026
-      url: https://youtu.be/L98tBMJZn0k
+      - satellite
+      score: 2.0
+      titolo: Etna, 16 febbraio 2021 – L’eruzione vista dal satellite
+      url: https://youtu.be/5ReEp8UbRmU
   comunicazioni/2026-09-25-alluvione-forti-piogge-video:
     title: 'Alluvione e forti piogge in un video: come comportarsi'
     url: /comunicazioni/2026-09-25-alluvione-forti-piogge-video/
@@ -8130,65 +7730,9 @@ pagine:
       - frana
       - idrogeologico
       - rischio
-      score: 4.2
+      score: 3.4
       titolo: 'La mappa delle frane in Italia: i territori più a rischio e i dati sul dissesto idrogeologico'
       url: https://youtu.be/Lu7IXn90TBQ
-  comunicazioni/2026-10-01-ottobre-mese-rischio-idrogeologico:
-    title: 'Ottobre: il mese del rischio idrogeologico'
-    url: /comunicazioni/2026-10-01-ottobre-mese-rischio-idrogeologico/
-    video:
-    - anchored:
-      - idrogeologico
-      canale: cmcc
-      id: CiSTPzoI_zs
-      is_lis: false
-      overlap:
-      - aree
-      - degli
-      - edifici
-      - idrogeologico
-      - rischio
-      score: 8.4
-      titolo: Rilocalizzazioni degli edifici residenziali dalle aree a rischio idrogeologico
-      url: https://youtu.be/CiSTPzoI_zs
-    - anchored:
-      - idrogeologico
-      canale: geopop
-      id: Lu7IXn90TBQ
-      is_lis: false
-      overlap:
-      - idrogeologico
-      - rischio
-      score: 6.6
-      titolo: 'La mappa delle frane in Italia: i territori più a rischio e i dati sul dissesto idrogeologico'
-      url: https://youtu.be/Lu7IXn90TBQ
-  comunicazioni/2026-10-01-ottobre-mese-rischio-idrogeologico-facile:
-    title: 'Ottobre: attenzione al rischio idrogeologico'
-    url: /comunicazioni/2026-10-01-ottobre-mese-rischio-idrogeologico-facile/
-    video:
-    - anchored:
-      - idrogeologico
-      canale: geopop
-      id: Lu7IXn90TBQ
-      is_lis: false
-      overlap:
-      - frana
-      - idrogeologico
-      - rischio
-      score: 7.6
-      titolo: 'La mappa delle frane in Italia: i territori più a rischio e i dati sul dissesto idrogeologico'
-      url: https://youtu.be/Lu7IXn90TBQ
-    - anchored:
-      - idrogeologico
-      canale: cmcc
-      id: CiSTPzoI_zs
-      is_lis: false
-      overlap:
-      - idrogeologico
-      - rischio
-      score: 6.6
-      titolo: Rilocalizzazioni degli edifici residenziali dalle aree a rischio idrogeologico
-      url: https://youtu.be/CiSTPzoI_zs
   comunicazioni/2026-10-04-giampilieri-2009-colate-di-fango-messina:
     title: 'Giampilieri, 1° ottobre 2009: le colate di fango che travolsero i borghi di Messina'
     url: /comunicazioni/2026-10-04-giampilieri-2009-colate-di-fango-messina/
@@ -8201,7 +7745,7 @@ pagine:
       overlap:
       - area
       - messina
-      score: 6.6
+      score: 6.2
       titolo: Hunters killed in Messina area, sole survivor arrested for murder
       url: https://youtu.be/NSgEFMyBC4c
     - anchored:
@@ -8224,37 +7768,6 @@ pagine:
       score: 6.0
       titolo: 'Nat Geo Italia: nel numero di maggio la vita sullo Stretto di Messina e tanto altro'
       url: https://youtu.be/o4BFEUB_0ak
-  comunicazioni/2026-10-05-geoportali-strumenti-digitali-rischio:
-    title: 'Geoportali: come leggere le mappe di rischio del proprio territorio'
-    url: /comunicazioni/2026-10-05-geoportali-strumenti-digitali-rischio/
-    video:
-    - anchored:
-      - idrogeologico
-      canale: geopop
-      id: Lu7IXn90TBQ
-      is_lis: false
-      overlap:
-      - dati
-      - dissesto
-      - frana
-      - idrogeologico
-      - mappa
-      - rischio
-      score: 6.2
-      titolo: 'La mappa delle frane in Italia: i territori più a rischio e i dati sul dissesto idrogeologico'
-      url: https://youtu.be/Lu7IXn90TBQ
-    - anchored:
-      - idrogeologico
-      canale: cmcc
-      id: CiSTPzoI_zs
-      is_lis: false
-      overlap:
-      - aree
-      - idrogeologico
-      - rischio
-      score: 3.2
-      titolo: Rilocalizzazioni degli edifici residenziali dalle aree a rischio idrogeologico
-      url: https://youtu.be/CiSTPzoI_zs
   comunicazioni/2026-10-06-sismicita-castelli-romani-zona-2b:
     title: 'Sismicità dei Castelli Romani: perché siamo in zona 2B'
     url: /comunicazioni/2026-10-06-sismicita-castelli-romani-zona-2b/
@@ -8676,42 +8189,6 @@ pagine:
     video:
     - anchored:
       - esercitazione
-      canale: dpc-gov
-      id: 6ImZj3WaeQY
-      is_lis: false
-      overlap:
-      - esercitazione
-      - rischio
-      - sismico
-      score: 3.2
-      titolo: 'MODEX SICILY 2019: esercitazione internazionale sul rischio sismico'
-      url: https://youtu.be/6ImZj3WaeQY
-    - anchored:
-      - esercitazione
-      canale: dpc-gov
-      id: UIpzlwhK2ik
-      is_lis: false
-      overlap:
-      - esercitazione
-      - rischio
-      - sismico
-      score: 3.2
-      titolo: 'CALABRIA 2011: esercitazione nazionale sul rischio sismico'
-      url: https://youtu.be/UIpzlwhK2ik
-    - anchored:
-      - esercitazione
-      canale: dpc-gov
-      id: p8j5whUGlhI
-      is_lis: false
-      overlap:
-      - esercitazione
-      - rischio
-      - sismico
-      score: 3.2
-      titolo: 'TEREX 2010: esercitazione internazionale sul rischio sismico'
-      url: https://youtu.be/p8j5whUGlhI
-    - anchored:
-      - esercitazione
       canale: abili-a-proteggere
       id: Ia_Uf9i6BTk
       is_lis: false
@@ -8732,6 +8209,40 @@ pagine:
       score: 3.0
       titolo: Esercitazione TWIST 2013 - Evacuazione di un disabile uditivo dagli uffici comunali
       url: https://youtu.be/jy4kGt-eFWg
+    - anchored:
+      - esercitazione
+      canale: cima-foundation
+      id: UsSW6k87nXM
+      is_lis: false
+      overlap:
+      - droni
+      - esercitazione
+      score: 3.0
+      titolo: Esercitazione Droni Protezione Civile - Spotorno 2024
+      url: https://youtu.be/UsSW6k87nXM
+    - anchored:
+      - esercitazione
+      canale: dpc-gov
+      id: yPBNi9QoXa0
+      is_lis: false
+      overlap:
+      - esercitazione
+      - programma
+      score: 3.0
+      titolo: Le attività esercitative in programma – Esercitazione EXE PO 2026
+      url: https://youtu.be/yPBNi9QoXa0
+    - anchored:
+      - esercitazione
+      canale: dpc-gov
+      id: 6ImZj3WaeQY
+      is_lis: false
+      overlap:
+      - esercitazione
+      - rischio
+      - sismico
+      score: 2.8
+      titolo: 'MODEX SICILY 2019: esercitazione internazionale sul rischio sismico'
+      url: https://youtu.be/6ImZj3WaeQY
   comunicazioni/2026-10-16-chiusura-campagna-aib-2026-bilancio:
     title: 'Campagna antincendio 2026 chiusa: 86 interventi in quattro mesi'
     url: /comunicazioni/2026-10-16-chiusura-campagna-aib-2026-bilancio/
@@ -9070,52 +8581,19 @@ pagine:
       - frana
       - sarno
       - tragedia
-      score: 5.0
+      score: 4.2
       titolo: Alluvione di Sarno del 5 maggio 1998, le cause della frana e la ricostruzione della tragedia
       url: https://youtu.be/fpeEmFI5G8s
     - anchored:
-      - frana
-      canale: geopop
-      id: Lu7IXn90TBQ
-      is_lis: false
-      overlap:
-      - dati
-      - frana
-      score: 2.6
-      titolo: 'La mappa delle frane in Italia: i territori più a rischio e i dati sul dissesto idrogeologico'
-      url: https://youtu.be/Lu7IXn90TBQ
-    - anchored:
-      - frana
+      - sarno
       canale: dpc-gov
-      id: 6eeYoCoFn5M
+      id: 8v4izQL7MuA
       is_lis: false
       overlap:
-      - frana
-      - operativo
-      score: 2.2
-      titolo: Le attività operative in corso – Frana Niscemi 2026
-      url: https://youtu.be/6eeYoCoFn5M
-    - anchored:
-      - frana
-      canale: rai-news
-      id: XqAePTXBEWg
-      is_lis: false
-      overlap:
-      - altri
-      - frana
-      score: 2.2
-      titolo: 'Frana Niscemi: chi sono i 13 indagati. La Procura: "Presto altri"'
-      url: https://youtu.be/XqAePTXBEWg
-    - anchored:
-      - frana
-      canale: cima-foundation
-      id: gsBgcnO6qfc
-      is_lis: false
-      overlap:
-      - frana
+      - sarno
       score: 2.0
-      titolo: Frana di Arenzano 2016
-      url: https://youtu.be/gsBgcnO6qfc
+      titolo: 'Sarno 1998-2023: il ricordo dei funzionari del Dipartimento'
+      url: https://youtu.be/8v4izQL7MuA
   comunicazioni/2026-10-24-giornata-onu-risparmio-energetico-emergenze:
     title: 'Risparmio energetico e resilienza: come l''energia incide sulle emergenze'
     url: /comunicazioni/2026-10-24-giornata-onu-risparmio-energetico-emergenze/
@@ -9498,7 +8976,7 @@ pagine:
       - centro
       - dell
       - terremoto
-      score: 4.6
+      score: 4.2
       titolo: Allestimento dell'area di accoglienza ad Amatrice – Terremoto Centro Italia
       url: https://youtu.be/7LfXwR1HO7Y
     - anchored:
@@ -9617,20 +9095,9 @@ pagine:
       overlap:
       - area
       - messina
-      score: 6.6
+      score: 6.2
       titolo: Hunters killed in Messina area, sole survivor arrested for murder
       url: https://youtu.be/NSgEFMyBC4c
-    - anchored:
-      - faglie
-      canale: geopop
-      id: M-dt6lqpm6s
-      is_lis: false
-      overlap:
-      - faglie
-      - sismico
-      score: 3.0
-      titolo: Faglie en echelon su cubo sismico
-      url: https://youtu.be/M-dt6lqpm6s
     - anchored:
       - faglie
       canale: ingv-terremoti
@@ -9642,6 +9109,17 @@ pagine:
       score: 3.0
       titolo: 'Sequenza sismica in Pianura Padana 2012: Le Faglie Sepolte'
       url: https://youtu.be/vqcZOSupPMg
+    - anchored:
+      - faglie
+      canale: geopop
+      id: M-dt6lqpm6s
+      is_lis: false
+      overlap:
+      - faglie
+      - sismico
+      score: 2.6
+      titolo: Faglie en echelon su cubo sismico
+      url: https://youtu.be/M-dt6lqpm6s
   comunicazioni/2026-10-30-norcia-2016-decimo-anniversario-sequenza-centro-italia:
     title: 'Norcia, 30 ottobre 2016: la scossa più forte d''Italia degli ultimi 30 anni'
     url: /comunicazioni/2026-10-30-norcia-2016-decimo-anniversario-sequenza-centro-italia/
@@ -9821,35 +9299,6 @@ pagine:
       score: 2.6
       titolo: Sant'Agostino, i danni dopo la scossa del 20 maggio – Terremoto Emilia
       url: https://youtu.be/beYhBfj9LoE
-  comunicazioni/2026-11-03-vincolo-idrogeologico-lazio-mappe-1923-riordino:
-    title: 'Vincolo idrogeologico nel Lazio: la Regione propone di sostituire le mappe del 1923'
-    url: /comunicazioni/2026-11-03-vincolo-idrogeologico-lazio-mappe-1923-riordino/
-    video:
-    - anchored:
-      - idrogeologico
-      canale: geopop
-      id: Lu7IXn90TBQ
-      is_lis: false
-      overlap:
-      - dati
-      - frana
-      - idrogeologico
-      - rischio
-      score: 7.8
-      titolo: 'La mappa delle frane in Italia: i territori più a rischio e i dati sul dissesto idrogeologico'
-      url: https://youtu.be/Lu7IXn90TBQ
-    - anchored:
-      - idrogeologico
-      canale: cmcc
-      id: CiSTPzoI_zs
-      is_lis: false
-      overlap:
-      - aree
-      - idrogeologico
-      - rischio
-      score: 6.8
-      titolo: Rilocalizzazioni degli edifici residenziali dalle aree a rischio idrogeologico
-      url: https://youtu.be/CiSTPzoI_zs
   comunicazioni/2026-11-04-genova-2011-alluvione-fereggiano:
     title: 'Genova, 4 novembre 2011: l''alluvione del Fereggiano e la lezione dei rii tombati'
     url: /comunicazioni/2026-11-04-genova-2011-alluvione-fereggiano/
@@ -10108,34 +9557,9 @@ pagine:
       - frana
       - sarno
       - tragedia
-      score: 5.8
+      score: 5.4
       titolo: Alluvione di Sarno del 5 maggio 1998, le cause della frana e la ricostruzione della tragedia
       url: https://youtu.be/fpeEmFI5G8s
-    - anchored:
-      - idrogeologico
-      canale: geopop
-      id: Lu7IXn90TBQ
-      is_lis: false
-      overlap:
-      - frana
-      - idrogeologico
-      - rischio
-      score: 3.2
-      titolo: 'La mappa delle frane in Italia: i territori più a rischio e i dati sul dissesto idrogeologico'
-      url: https://youtu.be/Lu7IXn90TBQ
-    - anchored:
-      - idrogeologico
-      canale: cmcc
-      id: CiSTPzoI_zs
-      is_lis: false
-      overlap:
-      - aree
-      - degli
-      - idrogeologico
-      - rischio
-      score: 3.0
-      titolo: Rilocalizzazioni degli edifici residenziali dalle aree a rischio idrogeologico
-      url: https://youtu.be/CiSTPzoI_zs
     - anchored:
       - alluvione
       canale: io-non-rischio
@@ -10174,31 +9598,6 @@ pagine:
       score: 6.0
       titolo: SUV-scooter crash in Versilia, 17-year-old dies
       url: https://youtu.be/FFoUC5_3Ark
-    - anchored:
-      - idrogeologico
-      canale: cmcc
-      id: CiSTPzoI_zs
-      is_lis: false
-      overlap:
-      - aree
-      - edifici
-      - idrogeologico
-      - rischio
-      score: 3.8
-      titolo: Rilocalizzazioni degli edifici residenziali dalle aree a rischio idrogeologico
-      url: https://youtu.be/CiSTPzoI_zs
-    - anchored:
-      - idrogeologico
-      canale: geopop
-      id: Lu7IXn90TBQ
-      is_lis: false
-      overlap:
-      - frana
-      - idrogeologico
-      - rischio
-      score: 3.2
-      titolo: 'La mappa delle frane in Italia: i territori più a rischio e i dati sul dissesto idrogeologico'
-      url: https://youtu.be/Lu7IXn90TBQ
     - anchored:
       - alluvione
       canale: io-non-rischio
@@ -10329,116 +9728,6 @@ pagine:
       score: 2.0
       titolo: 'Glossario in LIS: Bradisismo'
       url: https://youtu.be/dXY08iwaj0k
-  comunicazioni/2026-11-12-frane-video-3d:
-    title: 'Frane: un video in 3D per riconoscerle e mettersi al sicuro'
-    url: /comunicazioni/2026-11-12-frane-video-3d/
-    video:
-    - anchored:
-      - frana
-      canale: geopop
-      id: Lu7IXn90TBQ
-      is_lis: false
-      overlap:
-      - dati
-      - frana
-      - rischio
-      score: 6.8
-      titolo: 'La mappa delle frane in Italia: i territori più a rischio e i dati sul dissesto idrogeologico'
-      url: https://youtu.be/Lu7IXn90TBQ
-    - anchored:
-      - frana
-      canale: cima-foundation
-      id: gsBgcnO6qfc
-      is_lis: false
-      overlap:
-      - frana
-      score: 6.0
-      titolo: Frana di Arenzano 2016
-      url: https://youtu.be/gsBgcnO6qfc
-    - anchored:
-      - frana
-      canale: dpc-gov
-      id: 6eeYoCoFn5M
-      is_lis: false
-      overlap:
-      - frana
-      score: 6.0
-      titolo: Le attività operative in corso – Frana Niscemi 2026
-      url: https://youtu.be/6eeYoCoFn5M
-    - anchored:
-      - frana
-      canale: dpc-gov
-      id: 9olWlF0VMDM
-      is_lis: false
-      overlap:
-      - frana
-      score: 6.0
-      titolo: Il Capo Dipartimento fa il punto sulle attività in corso – Frana Niscemi 2026
-      url: https://youtu.be/9olWlF0VMDM
-    - anchored:
-      - frana
-      canale: dpc-gov
-      id: L98tBMJZn0k
-      is_lis: false
-      overlap:
-      - frana
-      score: 6.0
-      titolo: Il Professor Casagli illustra le caratteristiche della frana – Frana Niscemi 2026
-      url: https://youtu.be/L98tBMJZn0k
-  comunicazioni/2026-11-12-frane-video-3d-facile:
-    title: 'Frane: come metterti al sicuro'
-    url: /comunicazioni/2026-11-12-frane-video-3d-facile/
-    video:
-    - anchored:
-      - frana
-      canale: cima-foundation
-      id: gsBgcnO6qfc
-      is_lis: false
-      overlap:
-      - frana
-      score: 6.0
-      titolo: Frana di Arenzano 2016
-      url: https://youtu.be/gsBgcnO6qfc
-    - anchored:
-      - frana
-      canale: dpc-gov
-      id: 6eeYoCoFn5M
-      is_lis: false
-      overlap:
-      - frana
-      score: 6.0
-      titolo: Le attività operative in corso – Frana Niscemi 2026
-      url: https://youtu.be/6eeYoCoFn5M
-    - anchored:
-      - frana
-      canale: dpc-gov
-      id: 9olWlF0VMDM
-      is_lis: false
-      overlap:
-      - frana
-      score: 6.0
-      titolo: Il Capo Dipartimento fa il punto sulle attività in corso – Frana Niscemi 2026
-      url: https://youtu.be/9olWlF0VMDM
-    - anchored:
-      - frana
-      canale: dpc-gov
-      id: L98tBMJZn0k
-      is_lis: false
-      overlap:
-      - frana
-      score: 6.0
-      titolo: Il Professor Casagli illustra le caratteristiche della frana – Frana Niscemi 2026
-      url: https://youtu.be/L98tBMJZn0k
-    - anchored:
-      - frana
-      canale: dpc-gov
-      id: YKzuDqox1qE
-      is_lis: false
-      overlap:
-      - frana
-      score: 6.0
-      titolo: La mensa allestita presso il palazzetto dello sport Pio La Torre – Frana Niscemi 2026
-      url: https://youtu.be/YKzuDqox1qE
   comunicazioni/2026-11-12-temporali-fulmini-video-3d:
     title: 'Temporali e fulmini: un video in 3D per sapere dove ripararsi'
     url: /comunicazioni/2026-11-12-temporali-fulmini-video-3d/
@@ -10831,35 +10120,6 @@ pagine:
       score: 2.0
       titolo: '3 dicembre 2026: vent''anni dalla Convenzione ONU sui diritti delle persone con disabilità'
       url: https://youtu.be/8CJmovgJ8Ds
-  comunicazioni/2026-11-21-giornata-nazionale-alberi:
-    title: 'Giornata nazionale degli alberi: boschi, prevenzione, rischio idrogeologico'
-    url: /comunicazioni/2026-11-21-giornata-nazionale-alberi/
-    video:
-    - anchored:
-      - idrogeologico
-      canale: cmcc
-      id: CiSTPzoI_zs
-      is_lis: false
-      overlap:
-      - aree
-      - degli
-      - idrogeologico
-      - rischio
-      score: 7.8
-      titolo: Rilocalizzazioni degli edifici residenziali dalle aree a rischio idrogeologico
-      url: https://youtu.be/CiSTPzoI_zs
-    - anchored:
-      - idrogeologico
-      canale: geopop
-      id: Lu7IXn90TBQ
-      is_lis: false
-      overlap:
-      - frana
-      - idrogeologico
-      - rischio
-      score: 7.6
-      titolo: 'La mappa delle frane in Italia: i territori più a rischio e i dati sul dissesto idrogeologico'
-      url: https://youtu.be/Lu7IXn90TBQ
   comunicazioni/2026-11-23-irpinia-1980-anniversario-46:
     title: '23 novembre 1980: 46 anni dal terremoto dell''Irpinia'
     url: /comunicazioni/2026-11-23-irpinia-1980-anniversario-46/
@@ -10874,7 +10134,7 @@ pagine:
       - irpinia
       - sismico
       - terremoto
-      score: 8.6
+      score: 8.2
       titolo: 'SHAKEMOVIE: propagazione onde sismiche del terremoto Mw 6.9 del 23/11/1980 in Irpinia e Basilicata'
       url: https://youtu.be/NfgA9KZ3IWo
     - anchored:
@@ -10889,65 +10149,6 @@ pagine:
       score: 7.6
       titolo: 'Quella domenica sera: il terremoto in Irpinia e Basilicata del 23 novembre 1980'
       url: https://youtu.be/NNl61pTtmkI
-  comunicazioni/2026-11-24-dove-costruiamo-urbanistica-e-rischio:
-    title: 'Dove e come costruiamo: il rischio visto dall''urbanista'
-    url: /comunicazioni/2026-11-24-dove-costruiamo-urbanistica-e-rischio/
-    video:
-    - anchored:
-      - frana
-      canale: geopop
-      id: Lu7IXn90TBQ
-      is_lis: false
-      overlap:
-      - dissesto
-      - frana
-      - idrogeologico
-      - rischio
-      score: 4.6
-      titolo: 'La mappa delle frane in Italia: i territori più a rischio e i dati sul dissesto idrogeologico'
-      url: https://youtu.be/Lu7IXn90TBQ
-    - anchored:
-      - frana
-      canale: geopop
-      id: fpeEmFI5G8s
-      is_lis: false
-      overlap:
-      - alluvione
-      - frana
-      score: 2.6
-      titolo: Alluvione di Sarno del 5 maggio 1998, le cause della frana e la ricostruzione della tragedia
-      url: https://youtu.be/fpeEmFI5G8s
-    - anchored:
-      - frana
-      canale: rai-news
-      id: XqAePTXBEWg
-      is_lis: false
-      overlap:
-      - altri
-      - frana
-      score: 2.2
-      titolo: 'Frana Niscemi: chi sono i 13 indagati. La Procura: "Presto altri"'
-      url: https://youtu.be/XqAePTXBEWg
-    - anchored:
-      - frana
-      canale: cima-foundation
-      id: gsBgcnO6qfc
-      is_lis: false
-      overlap:
-      - frana
-      score: 2.0
-      titolo: Frana di Arenzano 2016
-      url: https://youtu.be/gsBgcnO6qfc
-    - anchored:
-      - frana
-      canale: dpc-gov
-      id: 6eeYoCoFn5M
-      is_lis: false
-      overlap:
-      - frana
-      score: 2.0
-      titolo: Le attività operative in corso – Frana Niscemi 2026
-      url: https://youtu.be/6eeYoCoFn5M
   comunicazioni/2026-11-24-regione-lazio-protocollo-geologi-protezione-civile:
     title: 'Regione Lazio e Ordine dei Geologi: nuovo protocollo per l''emergenza e la prevenzione'
     url: /comunicazioni/2026-11-24-regione-lazio-protocollo-geologi-protezione-civile/
@@ -11094,64 +10295,6 @@ pagine:
       score: 8.8
       titolo: Il Centro Allerta Tsunami - Alessandro Amato (responsabile del Centro Allerta Tsunami - Ingv)
       url: https://youtu.be/yhCLcmFNZaI
-  comunicazioni/2026-11-26-ischia-2022-frana-casamicciola:
-    title: 'Casamicciola, 26 novembre 2022: la frana all''alba sull''isola d''Ischia'
-    url: /comunicazioni/2026-11-26-ischia-2022-frana-casamicciola/
-    video:
-    - anchored:
-      - frana
-      canale: geopop
-      id: Lu7IXn90TBQ
-      is_lis: false
-      overlap:
-      - dissesto
-      - frana
-      - idrogeologico
-      - rischio
-      score: 8.2
-      titolo: 'La mappa delle frane in Italia: i territori più a rischio e i dati sul dissesto idrogeologico'
-      url: https://youtu.be/Lu7IXn90TBQ
-    - anchored:
-      - frana
-      canale: geopop
-      id: fpeEmFI5G8s
-      is_lis: false
-      overlap:
-      - frana
-      - ricostruzione
-      score: 7.0
-      titolo: Alluvione di Sarno del 5 maggio 1998, le cause della frana e la ricostruzione della tragedia
-      url: https://youtu.be/fpeEmFI5G8s
-    - anchored:
-      - frana
-      canale: cima-foundation
-      id: gsBgcnO6qfc
-      is_lis: false
-      overlap:
-      - frana
-      score: 6.0
-      titolo: Frana di Arenzano 2016
-      url: https://youtu.be/gsBgcnO6qfc
-    - anchored:
-      - frana
-      canale: dpc-gov
-      id: 6eeYoCoFn5M
-      is_lis: false
-      overlap:
-      - frana
-      score: 6.0
-      titolo: Le attività operative in corso – Frana Niscemi 2026
-      url: https://youtu.be/6eeYoCoFn5M
-    - anchored:
-      - frana
-      canale: dpc-gov
-      id: 9olWlF0VMDM
-      is_lis: false
-      overlap:
-      - frana
-      score: 6.0
-      titolo: Il Capo Dipartimento fa il punto sulle attività in corso – Frana Niscemi 2026
-      url: https://youtu.be/9olWlF0VMDM
   comunicazioni/2026-11-28-dopo-emergenza-video-3d:
     title: 'Dopo l''emergenza: come tornare a casa, un controllo alla volta'
     url: /comunicazioni/2026-11-28-dopo-emergenza-video-3d/
@@ -11615,58 +10758,15 @@ pagine:
     url: /comunicazioni/2026-12-13-ancona-1982-frana-posatora/
     video:
     - anchored:
-      - frana
-      canale: geopop
-      id: Lu7IXn90TBQ
+      - evacuate
+      canale: rai-news
+      id: qxqDOFDc7h0
       is_lis: false
       overlap:
-      - dissesto
-      - frana
-      score: 7.0
-      titolo: 'La mappa delle frane in Italia: i territori più a rischio e i dati sul dissesto idrogeologico'
-      url: https://youtu.be/Lu7IXn90TBQ
-    - anchored:
-      - frana
-      canale: geopop
-      id: fpeEmFI5G8s
-      is_lis: false
-      overlap:
-      - frana
-      - ricostruzione
-      score: 7.0
-      titolo: Alluvione di Sarno del 5 maggio 1998, le cause della frana e la ricostruzione della tragedia
-      url: https://youtu.be/fpeEmFI5G8s
-    - anchored:
-      - frana
-      canale: dpc-gov
-      id: 6eeYoCoFn5M
-      is_lis: false
-      overlap:
-      - frana
-      - operativo
-      score: 6.2
-      titolo: Le attività operative in corso – Frana Niscemi 2026
-      url: https://youtu.be/6eeYoCoFn5M
-    - anchored:
-      - frana
-      canale: cima-foundation
-      id: gsBgcnO6qfc
-      is_lis: false
-      overlap:
-      - frana
-      score: 6.0
-      titolo: Frana di Arenzano 2016
-      url: https://youtu.be/gsBgcnO6qfc
-    - anchored:
-      - frana
-      canale: dpc-gov
-      id: 9olWlF0VMDM
-      is_lis: false
-      overlap:
-      - frana
-      score: 6.0
-      titolo: Il Capo Dipartimento fa il punto sulle attività in corso – Frana Niscemi 2026
-      url: https://youtu.be/9olWlF0VMDM
+      - evacuate
+      score: 2.0
+      titolo: 'L''uragano Melissa fa paura: già 600mila persone evacuate a Cuba'
+      url: https://youtu.be/qxqDOFDc7h0
   comunicazioni/2026-12-13-santa-lucia-1990-terremoto-sicilia-orientale:
     title: 'Sicilia orientale, 13 dicembre 1990: il terremoto di Santa Lucia'
     url: /comunicazioni/2026-12-13-santa-lucia-1990-terremoto-sicilia-orientale/
@@ -11731,6 +10831,147 @@ pagine:
       score: 3.2
       titolo: Finale Emilia, i danni dopo la scossa del 20 maggio – Terremoto Emilia
       url: https://youtu.be/4-r2rPCOEPM
+  comunicazioni/2026-12-15-serbia-baric-esplosioni-team-italiano-rischio-industriale:
+    title: 'Esplosioni a Barič, in Serbia: parte una squadra italiana, e cosa ci insegna il rischio industriale'
+    url: /comunicazioni/2026-12-15-serbia-baric-esplosioni-team-italiano-rischio-industriale/
+    video:
+    - anchored:
+      - esplosioni
+      canale: rai-news
+      id: EK_THzAfQko
+      is_lis: false
+      overlap:
+      - esplosioni
+      score: 6.0
+      titolo: Gli elicotteri sorvolano la capitale venezuelana mentre le esplosioni scuotono la città
+      url: https://youtu.be/EK_THzAfQko
+    - anchored:
+      - esplosioni
+      canale: rai-news
+      id: V_S-FS4aPu0
+      is_lis: false
+      overlap:
+      - esplosioni
+      score: 6.0
+      titolo: Esplosioni su Kiev, nuovo attacco russo
+      url: https://youtu.be/V_S-FS4aPu0
+  comunicazioni/2026-12-16-regione-lazio-corso-antincendio-boschivo-prove-pratiche-250-volontari:
+    title: 'Antincendio boschivo: dal 17 al 19 dicembre le prove pratiche per 250 volontari del Lazio'
+    url: /comunicazioni/2026-12-16-regione-lazio-corso-antincendio-boschivo-prove-pratiche-250-volontari/
+    video:
+    - anchored:
+      - boschivo
+      - pratiche
+      canale: dpc-gov
+      id: MzVgNeBjJSQ
+      is_lis: false
+      overlap:
+      - boschivo
+      - incendio
+      - pratiche
+      score: 8.0
+      titolo: 'Incendi boschivi: le buone pratiche'
+      url: https://youtu.be/MzVgNeBjJSQ
+    - anchored:
+      - antincendio
+      - boschivo
+      canale: abili-a-proteggere
+      id: GVKQznWv4eE
+      is_lis: true
+      overlap:
+      - antincendio
+      - boschivo
+      score: 3.6
+      titolo: 'Glossario in LIS: CAMPAGNA ANTINCENDIO BOSCHIVO ESTIVA'
+      url: https://youtu.be/GVKQznWv4eE
+    - anchored:
+      - boschivo
+      canale: dpc-gov
+      id: 4UBxxIfaGL4
+      is_lis: false
+      overlap:
+      - boschivo
+      - incendio
+      - rischio
+      score: 2.2
+      titolo: Spot 2006 sul rischio incendi boschivi
+      url: https://youtu.be/4UBxxIfaGL4
+    - anchored:
+      - boschivo
+      canale: dpc-gov
+      id: 53yYyLsFW3Q
+      is_lis: false
+      overlap:
+      - boschivo
+      - incendio
+      - rischio
+      score: 2.2
+      titolo: Spot 2012 sul rischio incendi boschivi
+      url: https://youtu.be/53yYyLsFW3Q
+    - anchored:
+      - boschivo
+      canale: io-non-rischio
+      id: 9tYSNBQY7OY
+      is_lis: true
+      overlap:
+      - boschivo
+      - incendio
+      - rischio
+      score: 2.2
+      titolo: Io non rischio Incendi Boschivi – Cosa sapere e cosa fare fin da subito
+      url: https://youtu.be/9tYSNBQY7OY
+  comunicazioni/2026-12-21-vallerotonda-frana-muro-contenimento:
+    title: 'Vallerotonda, il cedimento di un muro di contenimento e la frana: due giovani donne morte'
+    url: /comunicazioni/2026-12-21-vallerotonda-frana-muro-contenimento/
+    video:
+    - anchored:
+      - cedimento
+      - frana
+      canale: rai-news
+      id: i5Yj1DQExuo
+      is_lis: false
+      overlap:
+      - cedimento
+      - frana
+      score: 7.8
+      titolo: Frana a Niscemi, il video di un nuovo cedimento in diretta
+      url: https://youtu.be/i5Yj1DQExuo
+    - anchored:
+      - cause
+      - frana
+      canale: geopop
+      id: fpeEmFI5G8s
+      is_lis: false
+      overlap:
+      - alluvione
+      - cause
+      - frana
+      - ricostruzione
+      score: 5.4
+      titolo: Alluvione di Sarno del 5 maggio 1998, le cause della frana e la ricostruzione della tragedia
+      url: https://youtu.be/fpeEmFI5G8s
+    - anchored:
+      - frana
+      canale: dpc-gov
+      id: 6eeYoCoFn5M
+      is_lis: false
+      overlap:
+      - corso
+      - frana
+      score: 2.4
+      titolo: Le attività operative in corso – Frana Niscemi 2026
+      url: https://youtu.be/6eeYoCoFn5M
+    - anchored:
+      - frana
+      canale: dpc-gov
+      id: 9olWlF0VMDM
+      is_lis: false
+      overlap:
+      - corso
+      - frana
+      score: 2.4
+      titolo: Il Capo Dipartimento fa il punto sulle attività in corso – Frana Niscemi 2026
+      url: https://youtu.be/9olWlF0VMDM
   comunicazioni/2026-12-26-tsunami-indiano-2004-allerta-globale:
     title: 'Tsunami dell''Oceano Indiano, 26 dicembre 2004: il giorno che ha imposto al mondo un sistema globale di allerta
       tsunami'
@@ -11764,19 +11005,6 @@ pagine:
       url: https://youtu.be/lwtr8hdoQoU
     - anchored:
       - tsunami
-      canale: ingv-terremoti
-      id: qKfP_mrgJdc
-      is_lis: false
-      overlap:
-      - area
-      - ingv
-      - rischio
-      - tsunami
-      score: 7.8
-      titolo: NEAMWave 2023 - Esercitazione per rischio tsunami nell'area Euro-Mediterranea. INGV-Alessandro Amato
-      url: https://youtu.be/qKfP_mrgJdc
-    - anchored:
-      - tsunami
       canale: abili-a-proteggere
       id: yhCLcmFNZaI
       is_lis: false
@@ -11799,6 +11027,19 @@ pagine:
       score: 7.6
       titolo: Lo tsunami del 30.10.2020 nel Mar Egeo. Video dell'impatto in località Karlovasi, isola di Samos(GR)
       url: https://youtu.be/YM6hha4n5W4
+    - anchored:
+      - tsunami
+      canale: ingv-terremoti
+      id: qKfP_mrgJdc
+      is_lis: false
+      overlap:
+      - area
+      - ingv
+      - rischio
+      - tsunami
+      score: 7.4
+      titolo: NEAMWave 2023 - Esercitazione per rischio tsunami nell'area Euro-Mediterranea. INGV-Alessandro Amato
+      url: https://youtu.be/qKfP_mrgJdc
   comunicazioni/2026-12-28-messina-reggio-calabria-1908-soccorso-moderno:
     title: 'Messina e Reggio Calabria, 28 dicembre 1908: il terremoto che fece circa 80.000 vittime e fondò l''idea moderna
       di soccorso'
@@ -12294,116 +11535,6 @@ pagine:
       score: 2.6
       titolo: Mirandola, i danni dopo la scossa del 29 maggio – Terremoto Emilia
       url: https://youtu.be/KjQSuaVrjlY
-  comunicazioni/2027-01-16-frane-dopo-piogge-invernali-segnali:
-    title: 'Dopo le piogge d''inverno: i segnali di una frana da riconoscere intorno a casa'
-    url: /comunicazioni/2027-01-16-frane-dopo-piogge-invernali-segnali/
-    video:
-    - anchored:
-      - frana
-      canale: geopop
-      id: fpeEmFI5G8s
-      is_lis: false
-      overlap:
-      - cause
-      - frana
-      score: 7.0
-      titolo: Alluvione di Sarno del 5 maggio 1998, le cause della frana e la ricostruzione della tragedia
-      url: https://youtu.be/fpeEmFI5G8s
-    - anchored:
-      - frana
-      canale: geopop
-      id: Lu7IXn90TBQ
-      is_lis: false
-      overlap:
-      - frana
-      - rischio
-      score: 6.2
-      titolo: 'La mappa delle frane in Italia: i territori più a rischio e i dati sul dissesto idrogeologico'
-      url: https://youtu.be/Lu7IXn90TBQ
-    - anchored:
-      - frana
-      canale: cima-foundation
-      id: gsBgcnO6qfc
-      is_lis: false
-      overlap:
-      - frana
-      score: 6.0
-      titolo: Frana di Arenzano 2016
-      url: https://youtu.be/gsBgcnO6qfc
-    - anchored:
-      - frana
-      canale: dpc-gov
-      id: 6eeYoCoFn5M
-      is_lis: false
-      overlap:
-      - frana
-      score: 6.0
-      titolo: Le attività operative in corso – Frana Niscemi 2026
-      url: https://youtu.be/6eeYoCoFn5M
-    - anchored:
-      - frana
-      canale: dpc-gov
-      id: 9olWlF0VMDM
-      is_lis: false
-      overlap:
-      - frana
-      score: 6.0
-      titolo: Il Capo Dipartimento fa il punto sulle attività in corso – Frana Niscemi 2026
-      url: https://youtu.be/9olWlF0VMDM
-  comunicazioni/2027-01-16-frane-dopo-piogge-invernali-segnali-facile:
-    title: 'Frane: i segnali da guardare intorno a casa'
-    url: /comunicazioni/2027-01-16-frane-dopo-piogge-invernali-segnali-facile/
-    video:
-    - anchored:
-      - frana
-      canale: cima-foundation
-      id: gsBgcnO6qfc
-      is_lis: false
-      overlap:
-      - frana
-      score: 6.0
-      titolo: Frana di Arenzano 2016
-      url: https://youtu.be/gsBgcnO6qfc
-    - anchored:
-      - frana
-      canale: dpc-gov
-      id: 6eeYoCoFn5M
-      is_lis: false
-      overlap:
-      - frana
-      score: 6.0
-      titolo: Le attività operative in corso – Frana Niscemi 2026
-      url: https://youtu.be/6eeYoCoFn5M
-    - anchored:
-      - frana
-      canale: dpc-gov
-      id: 9olWlF0VMDM
-      is_lis: false
-      overlap:
-      - frana
-      score: 6.0
-      titolo: Il Capo Dipartimento fa il punto sulle attività in corso – Frana Niscemi 2026
-      url: https://youtu.be/9olWlF0VMDM
-    - anchored:
-      - frana
-      canale: dpc-gov
-      id: L98tBMJZn0k
-      is_lis: false
-      overlap:
-      - frana
-      score: 6.0
-      titolo: Il Professor Casagli illustra le caratteristiche della frana – Frana Niscemi 2026
-      url: https://youtu.be/L98tBMJZn0k
-    - anchored:
-      - frana
-      canale: dpc-gov
-      id: YKzuDqox1qE
-      is_lis: false
-      overlap:
-      - frana
-      score: 6.0
-      titolo: La mensa allestita presso il palazzetto dello sport Pio La Torre – Frana Niscemi 2026
-      url: https://youtu.be/YKzuDqox1qE
   comunicazioni/2027-01-18-rigopiano-2017-allerta-neve-valanga:
     title: 'Rigopiano, 18 gennaio 2017: la valanga sull''hotel e il limite dell''allerta meteo'
     url: /comunicazioni/2027-01-18-rigopiano-2017-allerta-neve-valanga/
@@ -12892,6 +12023,72 @@ pagine:
       score: 2.2
       titolo: Sant'Agostino, i danni dopo la scossa del 20 maggio – Terremoto Emilia
       url: https://youtu.be/beYhBfj9LoE
+  comunicazioni/2027-03-11-tohoku-2011-maremoto-cosa-fare-al-mare:
+    title: 'Tōhoku, 16 anni dopo: tre segnali di maremoto da riconoscere al mare'
+    url: /comunicazioni/2027-03-11-tohoku-2011-maremoto-cosa-fare-al-mare/
+    video:
+    - anchored:
+      - comportamenti
+      - maremoto
+      canale: ingv-terremoti
+      id: IFlOYHy5hmQ
+      is_lis: false
+      overlap:
+      - comportamenti
+      - maremoto
+      - tsunami
+      score: 9.0
+      titolo: Comportamenti pericolosi in caso di Tsunami. Gli effetti del maremoto del mar Egeo del 30.10.2020
+      url: https://youtu.be/IFlOYHy5hmQ
+    - anchored:
+      - maremoto
+      canale: ingv-terremoti
+      id: k7R6ei2sGqQ
+      is_lis: false
+      overlap:
+      - ingv
+      - maremoto
+      - rischio
+      - tsunami
+      score: 8.2
+      titolo: Il rischio maremoto - Io Non Rischio 2023 | Tsunami risk (Italian Civil Protection and INGV)
+      url: https://youtu.be/k7R6ei2sGqQ
+    - anchored:
+      - comportamenti
+      - maremoto
+      canale: ingv-terremoti
+      id: N-L-pSpuLQM
+      is_lis: false
+      overlap:
+      - comportamenti
+      - maremoto
+      score: 8.0
+      titolo: Comportamenti in caso di maremoto
+      url: https://youtu.be/N-L-pSpuLQM
+    - anchored:
+      - maremoto
+      canale: ingv-terremoti
+      id: UgAcbTC4rbA
+      is_lis: false
+      overlap:
+      - calabria
+      - maremoto
+      - tsunami
+      score: 8.0
+      titolo: 1908 Messina and Reggio Calabria Tsunami propagation- Simulazione propagazione del maremoto del 1908
+      url: https://youtu.be/UgAcbTC4rbA
+    - anchored:
+      - maremoto
+      canale: ingv-terremoti
+      id: NeG7TE6IihU
+      is_lis: false
+      overlap:
+      - giappone
+      - maremoto
+      - terremoto
+      score: 7.4
+      titolo: Terremoto e maremoto in Giappone
+      url: https://youtu.be/NeG7TE6IihU
   comunicazioni/2027-03-18-vesuvio-1944-ultima-eruzione:
     title: 'Vesuvio, 18 marzo 1944: l''ultima eruzione e la lezione della cenere'
     url: /comunicazioni/2027-03-18-vesuvio-1944-ultima-eruzione/
@@ -12959,6 +12156,235 @@ pagine:
       score: 12.0
       titolo: Simulazione di un'eruzione sub-Pliniana al Vesuvio
       url: https://youtu.be/8aQt7cv_93g
+  comunicazioni/2027-04-06-aquila-2009-fondo-prevenzione-sismica:
+    title: 'L''Aquila 2009: che cosa è nato, per la prevenzione, dopo il terremoto'
+    url: /comunicazioni/2027-04-06-aquila-2009-fondo-prevenzione-sismica/
+    video:
+    - anchored:
+      - aquila
+      canale: ingv-terremoti
+      id: GoDxS5h2BHI
+      is_lis: false
+      overlap:
+      - aquila
+      - onde
+      - terremoto
+      score: 7.6
+      titolo: 'Il terremoto de L''Aquila: propagazione delle onde sulla superficie'
+      url: https://youtu.be/GoDxS5h2BHI
+    - anchored:
+      - aquila
+      canale: ingv-terremoti
+      id: JrhWeWmFvJQ
+      is_lis: false
+      overlap:
+      - aquila
+      - terremoto
+      score: 6.6
+      titolo: 'Il terremoto de L''Aquila: i satelliti individuano la faglia'
+      url: https://youtu.be/JrhWeWmFvJQ
+    - anchored:
+      - aquila
+      canale: ingv-terremoti
+      id: UjMcwyDMnDw
+      is_lis: false
+      overlap:
+      - aquila
+      - terremoto
+      score: 6.6
+      titolo: 'Terremoto a L''Aquila: il sismologo Selvaggi commenta la condanna (da Oggiscienza)'
+      url: https://youtu.be/UjMcwyDMnDw
+    - anchored:
+      - aquila
+      canale: ingv-terremoti
+      id: c7-9lNkA-y4
+      is_lis: false
+      overlap:
+      - aquila
+      - terremoto
+      score: 6.6
+      titolo: Aquila 2009 - Terremoto Previsto?
+      url: https://youtu.be/c7-9lNkA-y4
+    - anchored:
+      - aquila
+      canale: ingv-terremoti
+      id: r6wzWVZCMno
+      is_lis: false
+      overlap:
+      - aquila
+      - terremoto
+      score: 6.6
+      titolo: 'Il terremoto de L''Aquila: la faglia di Paganica'
+      url: https://youtu.be/r6wzWVZCMno
+  comunicazioni/2027-04-22-giornata-della-terra-consumo-di-suolo-rischio:
+    title: 'Giornata della Terra: il suolo che perdiamo, anche dove c''è rischio di alluvione e di frana'
+    url: /comunicazioni/2027-04-22-giornata-della-terra-consumo-di-suolo-rischio/
+    video:
+    - anchored:
+      - alluvione
+      canale: dpc-gov
+      id: ecFfjMQCINM
+      is_lis: false
+      overlap:
+      - alluvione
+      - rischio
+      score: 2.4
+      titolo: Spot 2006 sul rischio alluvione
+      url: https://youtu.be/ecFfjMQCINM
+    - anchored:
+      - alluvione
+      canale: io-non-rischio
+      id: DbGSeVbDLCg
+      is_lis: true
+      overlap:
+      - alluvione
+      - rischio
+      score: 2.4
+      titolo: Io non rischio Alluvione – Cosa fare durante un’allerta, durante e dopo un’alluvione
+      url: https://youtu.be/DbGSeVbDLCg
+    - anchored:
+      - alluvione
+      canale: io-non-rischio
+      id: OnGj0IaLePA
+      is_lis: true
+      overlap:
+      - alluvione
+      - rischio
+      score: 2.4
+      titolo: Io non rischio Alluvione – Domande e risposte
+      url: https://youtu.be/OnGj0IaLePA
+    - anchored:
+      - alluvione
+      canale: io-non-rischio
+      id: pRNdk6d1tWg
+      is_lis: true
+      overlap:
+      - alluvione
+      - rischio
+      score: 2.4
+      titolo: Io non rischio Alluvione – Cosa sapere e cosa fare fin da subito
+      url: https://youtu.be/pRNdk6d1tWg
+  comunicazioni/2027-04-25-nepal-2015-scossa-dopo-la-scossa:
+    title: 'Nepal 2015: la seconda scossa arrivò diciassette giorni dopo'
+    url: /comunicazioni/2027-04-25-nepal-2015-scossa-dopo-la-scossa/
+    video:
+    - anchored:
+      - forte
+      - scossa
+      canale: geopop
+      id: ROlhXYtdP_w
+      is_lis: false
+      overlap:
+      - forte
+      - scossa
+      - terremoto
+      score: 7.6
+      titolo: Tanti terremoti ai Campi Flegrei, cosa succede e perché la scossa di M3.9 si è sentita così forte
+      url: https://youtu.be/ROlhXYtdP_w
+    - anchored:
+      - scossa
+      canale: dpc-gov
+      id: 0--y1oKrz-4
+      is_lis: false
+      overlap:
+      - scossa
+      - terremoto
+      score: 6.4
+      titolo: San Carlo, i danni dopo la scossa del 20 maggio – Terremoto Emilia
+      url: https://youtu.be/0--y1oKrz-4
+    - anchored:
+      - scossa
+      canale: dpc-gov
+      id: 4-r2rPCOEPM
+      is_lis: false
+      overlap:
+      - scossa
+      - terremoto
+      score: 6.4
+      titolo: Finale Emilia, i danni dopo la scossa del 20 maggio – Terremoto Emilia
+      url: https://youtu.be/4-r2rPCOEPM
+    - anchored:
+      - scossa
+      canale: dpc-gov
+      id: KjQSuaVrjlY
+      is_lis: false
+      overlap:
+      - scossa
+      - terremoto
+      score: 6.4
+      titolo: Mirandola, i danni dopo la scossa del 29 maggio – Terremoto Emilia
+      url: https://youtu.be/KjQSuaVrjlY
+    - anchored:
+      - scossa
+      canale: dpc-gov
+      id: beYhBfj9LoE
+      is_lis: false
+      overlap:
+      - scossa
+      - terremoto
+      score: 6.4
+      titolo: Sant'Agostino, i danni dopo la scossa del 20 maggio – Terremoto Emilia
+      url: https://youtu.be/beYhBfj9LoE
+  comunicazioni/2027-04-26-chernobyl-nube-radioattiva-cosa-fare:
+    title: 'Chernobyl, 41 anni dopo: se passasse una nube radioattiva, che cosa faresti?'
+    url: /comunicazioni/2027-04-26-chernobyl-nube-radioattiva-cosa-fare/
+    video:
+    - anchored:
+      - radioattiva
+      canale: geopop
+      id: 5xVsJivx4V4
+      is_lis: false
+      overlap:
+      - acqua
+      - dell
+      - facciamo
+      - radioattiva
+      score: 7.4
+      titolo: 'È iniziato lo sversamento in mare dell''acqua di Fukushima: è davvero radioattiva? Facciamo chiarezza'
+      url: https://youtu.be/5xVsJivx4V4
+    - anchored:
+      - chernobyl
+      canale: geopop
+      id: ogsZv_kQVZ4
+      is_lis: false
+      overlap:
+      - chernobyl
+      - nucleare
+      score: 7.0
+      titolo: 'Chernobyl 35 anni dopo: come il disastro nucleare ha cambiato oggi la nostra concezione del nucleare'
+      url: https://youtu.be/ogsZv_kQVZ4
+    - anchored:
+      - chernobyl
+      canale: geopop
+      id: yoTTJ9BJYIM
+      is_lis: false
+      overlap:
+      - chernobyl
+      - nucleare
+      score: 7.0
+      titolo: Il disastro nucleare di Fukushima - molto diverso da Chernobyl
+      url: https://youtu.be/yoTTJ9BJYIM
+    - anchored:
+      - chernobyl
+      canale: wired-italia
+      id: nm_19L5JQ98
+      is_lis: false
+      overlap:
+      - chernobyl
+      - nucleare
+      score: 7.0
+      titolo: 40 anni dal disastro nucleare di Chernobyl, racconti e memoria in una Ucraina che ancora resiste
+      url: https://youtu.be/nm_19L5JQ98
+    - anchored:
+      - chernobyl
+      canale: cicap
+      id: SO4uSy_h7k8
+      is_lis: false
+      overlap:
+      - chernobyl
+      score: 6.0
+      titolo: 'Il disastro di Chernobyl: il viaggio - con Silvia Kuna Ballero'
+      url: https://youtu.be/SO4uSy_h7k8
   comunicazioni/2027-05-03-senigallia-2014-alluvione-misa:
     title: 'Senigallia, 3 maggio 2014: l''esondazione del Misa'
     url: /comunicazioni/2027-05-03-senigallia-2014-alluvione-misa/
@@ -12973,6 +12399,538 @@ pagine:
       score: 2.0
       titolo: 'L''uragano Melissa fa paura: già 600mila persone evacuate a Cuba'
       url: https://youtu.be/qxqDOFDc7h0
+  comunicazioni/2027-05-05-sarno-1998-segnali-frana-cosa-fare:
+    title: 'Sarno, 5 maggio 1998: i segnali che annunciano una frana'
+    url: /comunicazioni/2027-05-05-sarno-1998-segnali-frana-cosa-fare/
+    video:
+    - anchored:
+      - frana
+      - sarno
+      canale: geopop
+      id: fpeEmFI5G8s
+      is_lis: false
+      overlap:
+      - frana
+      - ricostruzione
+      - sarno
+      score: 8.8
+      titolo: Alluvione di Sarno del 5 maggio 1998, le cause della frana e la ricostruzione della tragedia
+      url: https://youtu.be/fpeEmFI5G8s
+    - anchored:
+      - sarno
+      canale: dpc-gov
+      id: 8v4izQL7MuA
+      is_lis: false
+      overlap:
+      - sarno
+      score: 6.0
+      titolo: 'Sarno 1998-2023: il ricordo dei funzionari del Dipartimento'
+      url: https://youtu.be/8v4izQL7MuA
+    - anchored:
+      - dpc
+      canale: dpc-gov
+      id: NukrIN8jnE4
+      is_lis: false
+      overlap:
+      - dpc
+      score: 2.0
+      titolo: La Protezione Civile racconta il podcast DPC - Dove Parliamo di Clima con Filippo Thiery
+      url: https://youtu.be/NukrIN8jnE4
+  comunicazioni/2027-05-06-friuli-1976-anniversario-classificazione-sismica:
+    title: 'Friuli 1976: Gemona non era «zona sismica». Che cosa è cambiato da allora'
+    url: /comunicazioni/2027-05-06-friuli-1976-anniversario-classificazione-sismica/
+    video:
+    - anchored:
+      - friuli
+      - sismica
+      canale: ingv-terremoti
+      id: l1L-etpluYY
+      is_lis: false
+      overlap:
+      - cinquant
+      - friuli
+      - sismica
+      score: 13.0
+      titolo: 'Friuli, cinquant’anni dopo: quanto siamo preparati a gestire la prossima emergenza sismica?'
+      url: https://youtu.be/l1L-etpluYY
+  comunicazioni/2027-05-09-festa-europa-meccanismo-ue-pompe-alluvione:
+    title: 'Festa dell''Europa: quando le pompe europee arrivarono in Romagna'
+    url: /comunicazioni/2027-05-09-festa-europa-meccanismo-ue-pompe-alluvione/
+    video:
+    - anchored:
+      - alluvione
+      - romagna
+      canale: geopop
+      id: KZyAISKzqVc
+      is_lis: false
+      overlap:
+      - alluvione
+      - dell
+      - emilia
+      - romagna
+      score: 8.8
+      titolo: Cosa è successo realmente in Emilia-Romagna? Le cause dell'alluvione dal punto di vista scientifico
+      url: https://youtu.be/KZyAISKzqVc
+    - anchored:
+      - alluvione
+      canale: dpc-gov
+      id: KTRAcjsdxSg
+      is_lis: false
+      overlap:
+      - alluvione
+      - belgio
+      score: 2.2
+      titolo: 'Alluvione Belgio: l''intervento della protezione civile italiana'
+      url: https://youtu.be/KTRAcjsdxSg
+  comunicazioni/2027-05-16-emilia-romagna-2023-frane-appennino:
+    title: 'Emilia-Romagna 2023, quattro anni dopo: l''alluvione che fece muovere le colline'
+    url: /comunicazioni/2027-05-16-emilia-romagna-2023-frane-appennino/
+    video:
+    - anchored:
+      - alluvione
+      - emilia
+      - romagna
+      canale: geopop
+      id: KZyAISKzqVc
+      is_lis: false
+      overlap:
+      - alluvione
+      - dell
+      - emilia
+      - romagna
+      score: 14.0
+      titolo: Cosa è successo realmente in Emilia-Romagna? Le cause dell'alluvione dal punto di vista scientifico
+      url: https://youtu.be/KZyAISKzqVc
+    - anchored:
+      - emilia
+      - romagna
+      canale: geopop
+      id: kWvtPCXoLEY
+      is_lis: false
+      overlap:
+      - emilia
+      - romagna
+      score: 12.0
+      titolo: 'Terremoto in Emilia Romagna: l''analisi di cosa è successo e i timori legati al sisma del 2012'
+      url: https://youtu.be/kWvtPCXoLEY
+    - anchored:
+      - emilia
+      canale: dpc-gov
+      id: 0--y1oKrz-4
+      is_lis: false
+      overlap:
+      - emilia
+      score: 6.0
+      titolo: San Carlo, i danni dopo la scossa del 20 maggio – Terremoto Emilia
+      url: https://youtu.be/0--y1oKrz-4
+    - anchored:
+      - emilia
+      canale: dpc-gov
+      id: 4-r2rPCOEPM
+      is_lis: false
+      overlap:
+      - emilia
+      score: 6.0
+      titolo: Finale Emilia, i danni dopo la scossa del 20 maggio – Terremoto Emilia
+      url: https://youtu.be/4-r2rPCOEPM
+    - anchored:
+      - emilia
+      canale: dpc-gov
+      id: KjQSuaVrjlY
+      is_lis: false
+      overlap:
+      - emilia
+      score: 6.0
+      titolo: Mirandola, i danni dopo la scossa del 29 maggio – Terremoto Emilia
+      url: https://youtu.be/KjQSuaVrjlY
+  comunicazioni/2027-05-20-terremoto-emilia-2012-liquefazione-terreno:
+    title: 'Terremoto dell''Emilia 2012: quando il terreno sotto le case diventò come acqua'
+    url: /comunicazioni/2027-05-20-terremoto-emilia-2012-liquefazione-terreno/
+    video:
+    - anchored:
+      - carlo
+      - emilia
+      canale: dpc-gov
+      id: 0--y1oKrz-4
+      is_lis: false
+      overlap:
+      - carlo
+      - emilia
+      - scossa
+      - terremoto
+      score: 9.6
+      titolo: San Carlo, i danni dopo la scossa del 20 maggio – Terremoto Emilia
+      url: https://youtu.be/0--y1oKrz-4
+    - anchored:
+      - emilia
+      canale: dpc-gov
+      id: beYhBfj9LoE
+      is_lis: false
+      overlap:
+      - agostino
+      - emilia
+      - sant
+      - scossa
+      - terremoto
+      score: 9.6
+      titolo: Sant'Agostino, i danni dopo la scossa del 20 maggio – Terremoto Emilia
+      url: https://youtu.be/beYhBfj9LoE
+    - anchored:
+      - emilia
+      canale: dpc-gov
+      id: 4-r2rPCOEPM
+      is_lis: false
+      overlap:
+      - emilia
+      - finale
+      - scossa
+      - terremoto
+      score: 8.6
+      titolo: Finale Emilia, i danni dopo la scossa del 20 maggio – Terremoto Emilia
+      url: https://youtu.be/4-r2rPCOEPM
+    - anchored:
+      - emilia
+      canale: dpc-gov
+      id: KjQSuaVrjlY
+      is_lis: false
+      overlap:
+      - emilia
+      - scossa
+      - terremoto
+      score: 7.6
+      titolo: Mirandola, i danni dopo la scossa del 29 maggio – Terremoto Emilia
+      url: https://youtu.be/KjQSuaVrjlY
+    - anchored:
+      - emilia
+      canale: dpc-gov
+      id: cRTmbi7MFSo
+      is_lis: false
+      overlap:
+      - emilia
+      - scossa
+      - terremoto
+      score: 7.6
+      titolo: Concordia, i danni dopo la scossa del 29 maggio – Terremoto Emilia
+      url: https://youtu.be/cRTmbi7MFSo
+  comunicazioni/2027-05-29-emilia-2012-seconda-scossa-agibilita-aedes:
+    title: 'Emilia 2012, seconda scossa: chi decide se una casa è agibile, e come'
+    url: /comunicazioni/2027-05-29-emilia-2012-seconda-scossa-agibilita-aedes/
+    video:
+    - anchored:
+      - emilia
+      - scossa
+      canale: dpc-gov
+      id: 0--y1oKrz-4
+      is_lis: false
+      overlap:
+      - emilia
+      - scossa
+      - terremoto
+      score: 12.4
+      titolo: San Carlo, i danni dopo la scossa del 20 maggio – Terremoto Emilia
+      url: https://youtu.be/0--y1oKrz-4
+    - anchored:
+      - emilia
+      - scossa
+      canale: dpc-gov
+      id: 4-r2rPCOEPM
+      is_lis: false
+      overlap:
+      - emilia
+      - scossa
+      - terremoto
+      score: 12.4
+      titolo: Finale Emilia, i danni dopo la scossa del 20 maggio – Terremoto Emilia
+      url: https://youtu.be/4-r2rPCOEPM
+    - anchored:
+      - emilia
+      - scossa
+      canale: dpc-gov
+      id: KjQSuaVrjlY
+      is_lis: false
+      overlap:
+      - emilia
+      - scossa
+      - terremoto
+      score: 12.4
+      titolo: Mirandola, i danni dopo la scossa del 29 maggio – Terremoto Emilia
+      url: https://youtu.be/KjQSuaVrjlY
+    - anchored:
+      - emilia
+      - scossa
+      canale: dpc-gov
+      id: beYhBfj9LoE
+      is_lis: false
+      overlap:
+      - emilia
+      - scossa
+      - terremoto
+      score: 12.4
+      titolo: Sant'Agostino, i danni dopo la scossa del 20 maggio – Terremoto Emilia
+      url: https://youtu.be/beYhBfj9LoE
+    - anchored:
+      - emilia
+      - scossa
+      canale: dpc-gov
+      id: cRTmbi7MFSo
+      is_lis: false
+      overlap:
+      - emilia
+      - scossa
+      - terremoto
+      score: 12.4
+      titolo: Concordia, i danni dopo la scossa del 29 maggio – Terremoto Emilia
+      url: https://youtu.be/cRTmbi7MFSo
+  comunicazioni/2027-06-17-giornata-siccita-come-si-misura-indice-spi:
+    title: '17 giugno, Giornata contro desertificazione e siccità: come si misura una siccità'
+    url: /comunicazioni/2027-06-17-giornata-siccita-come-si-misura-indice-spi/
+    video:
+    - anchored:
+      - siccità
+      canale: geopop
+      id: xbkBI9oAO9w
+      is_lis: false
+      overlap:
+      - crisi
+      - idrica
+      - siccità
+      score: 8.0
+      titolo: Cos'è il cuneo salino? Sintesi sull'emergenza siccità in Italia e la crisi idrica del Po
+      url: https://youtu.be/xbkBI9oAO9w
+    - anchored:
+      - siccità
+      canale: cima-foundation
+      id: 3zLaQO7QvTw
+      is_lis: false
+      overlap:
+      - siccità
+      score: 6.0
+      titolo: 'Kit siccità: cittadini IT'
+      url: https://youtu.be/3zLaQO7QvTw
+    - anchored:
+      - siccità
+      canale: cima-foundation
+      id: 6go6B2sB2SY
+      is_lis: false
+      overlap:
+      - siccità
+      score: 6.0
+      titolo: 'Kit siccità: turisti IT'
+      url: https://youtu.be/6go6B2sB2SY
+    - anchored:
+      - siccità
+      canale: cima-foundation
+      id: d3PnplO-uGI
+      is_lis: false
+      overlap:
+      - siccità
+      score: 6.0
+      titolo: 'Kit siccità: gestori di strutture turistiche IT'
+      url: https://youtu.be/d3PnplO-uGI
+  comunicazioni/2027-06-19-versilia-1996-detriti-torrenti-sovralluvionamento:
+    title: 'Versilia, 19 giugno 1996: quando un torrente si riempie di sassi'
+    url: /comunicazioni/2027-06-19-versilia-1996-detriti-torrenti-sovralluvionamento/
+    video:
+    - anchored:
+      - versilia
+      canale: rai-news
+      id: FFoUC5_3Ark
+      is_lis: false
+      overlap:
+      - versilia
+      score: 6.0
+      titolo: SUV-scooter crash in Versilia, 17-year-old dies
+      url: https://youtu.be/FFoUC5_3Ark
+    - anchored:
+      - montagna
+      canale: cnsas
+      id: 7NKVJqnbt8c
+      is_lis: false
+      overlap:
+      - montagna
+      - regole
+      score: 2.6
+      titolo: Sicuri in Montagna - Fuori sentiero, ma dentro le regole
+      url: https://youtu.be/7NKVJqnbt8c
+    - anchored:
+      - montagna
+      canale: cnsas
+      id: YMfRmwyiQv4
+      is_lis: false
+      overlap:
+      - montagna
+      - regole
+      score: 2.6
+      titolo: 'Sicuri in Montagna - Freeride: free... Ma con delle regole'
+      url: https://youtu.be/YMfRmwyiQv4
+    - anchored:
+      - montagna
+      canale: cnsas
+      id: 9UvB3YmhwtA
+      is_lis: false
+      overlap:
+      - acqua
+      - montagna
+      score: 2.2
+      titolo: 'Sicuri in Montagna - Scalare l''acqua: affrontare le cascate di ghiaccio in sicurezza'
+      url: https://youtu.be/9UvB3YmhwtA
+    - anchored:
+      - montagna
+      canale: cnsas
+      id: bZpMjBE_KyA
+      is_lis: false
+      overlap:
+      - montagna
+      - rischio
+      score: 2.2
+      titolo: Sicuri in Montagna - Sul ghiacciaio, il rischio crepacci
+      url: https://youtu.be/bZpMjBE_KyA
+  comunicazioni/2027-07-10-seveso-1976-rifugio-al-chiuso-cosa-fare:
+    title: 'Seveso, 10 luglio 1976: che cosa vuol dire «rifugio al chiuso»'
+    url: /comunicazioni/2027-07-10-seveso-1976-rifugio-al-chiuso-cosa-fare/
+    video:
+    - anchored:
+      - diossina
+      canale: rai-news
+      id: -FgVZn_VNIQ
+      is_lis: false
+      overlap:
+      - diossina
+      - rischio
+      score: 2.2
+      titolo: 'A Caivano vasto incendio in un''azienda di prodotti chimici: c''è rischio diossina'
+      url: https://youtu.be/-FgVZn_VNIQ
+  comunicazioni/2027-07-28-val-pola-1987-quarant-anni-legge-valtellina:
+    title: 'Val Pola, quarant''anni dopo: la frana e la legge che mise la manutenzione della montagna nei conti'
+    url: /comunicazioni/2027-07-28-val-pola-1987-quarant-anni-legge-valtellina/
+    video:
+    - anchored:
+      - montagna
+      canale: cnsas
+      id: uG9xAid4xig
+      is_lis: false
+      overlap:
+      - montagna
+      - preparare
+      - prevenzione
+      score: 7.2
+      titolo: 'Sicuri in Montagna - Pianificazione è prevenzione: come preparare un''escursione'
+      url: https://youtu.be/uG9xAid4xig
+    - anchored:
+      - montagna
+      canale: cnsas
+      id: 9kMOL7z3yiw
+      is_lis: false
+      overlap:
+      - andare
+      - montagna
+      score: 7.0
+      titolo: 'Sicuri in Montagna: cartografia, sai dove andare?'
+      url: https://youtu.be/9kMOL7z3yiw
+    - anchored:
+      - montagna
+      canale: cnsas
+      id: 9UvB3YmhwtA
+      is_lis: false
+      overlap:
+      - acqua
+      - montagna
+      score: 6.2
+      titolo: 'Sicuri in Montagna - Scalare l''acqua: affrontare le cascate di ghiaccio in sicurezza'
+      url: https://youtu.be/9UvB3YmhwtA
+    - anchored:
+      - montagna
+      canale: cnsas
+      id: bZpMjBE_KyA
+      is_lis: false
+      overlap:
+      - montagna
+      - rischio
+      score: 6.2
+      titolo: Sicuri in Montagna - Sul ghiacciaio, il rischio crepacci
+      url: https://youtu.be/bZpMjBE_KyA
+    - anchored:
+      - montagna
+      canale: cnsas
+      id: -mLtpjwaJVQ
+      is_lis: false
+      overlap:
+      - montagna
+      score: 6.0
+      titolo: Sicuri in Montagna - Come chiamare i soccorsi in ambiente impervio
+      url: https://youtu.be/-mLtpjwaJVQ
+  comunicazioni/2027-08-14-morandi-2018-stato-di-emergenza-come-funziona:
+    title: 'Ponte Morandi, 14 agosto 2018: che cos''è uno stato di emergenza e come funziona'
+    url: /comunicazioni/2027-08-14-morandi-2018-stato-di-emergenza-come-funziona/
+    video:
+    - anchored:
+      - crollo
+      - morandi
+      - ponte
+      canale: dpc-gov
+      id: 3nXk4GzmP_M
+      is_lis: false
+      overlap:
+      - crollo
+      - morandi
+      - ponte
+      score: 14.0
+      titolo: Il racconto delle attività del sistema di protezione civile – Crollo Ponte Morandi
+      url: https://youtu.be/3nXk4GzmP_M
+    - anchored:
+      - crollo
+      - morandi
+      - ponte
+      canale: dpc-gov
+      id: Dnwz8rkOxIE
+      is_lis: false
+      overlap:
+      - crollo
+      - morandi
+      - ponte
+      score: 14.0
+      titolo: Conferenza stampa 14 agosto 2018 ore 15.00 – Crollo Ponte Morandi
+      url: https://youtu.be/Dnwz8rkOxIE
+    - anchored:
+      - crollo
+      - morandi
+      - ponte
+      canale: dpc-gov
+      id: qhy_CnfT_SU
+      is_lis: false
+      overlap:
+      - crollo
+      - morandi
+      - ponte
+      score: 14.0
+      titolo: Conferenza stampa 14 agosto 2018 ore 18.00 – Crollo Ponte Morandi
+      url: https://youtu.be/qhy_CnfT_SU
+    - anchored:
+      - crollo
+      - morandi
+      - ponte
+      canale: rai-news
+      id: F_mzBvpkzl8
+      is_lis: false
+      overlap:
+      - crollo
+      - morandi
+      - ponte
+      score: 14.0
+      titolo: Ponte Morandi, sette anni fa il crollo che spezzò 43 vite
+      url: https://youtu.be/F_mzBvpkzl8
+    - anchored:
+      - morandi
+      - ponte
+      canale: solarino-sismologo
+      id: D6L92HN1xYE
+      is_lis: false
+      overlap:
+      - morandi
+      - ponte
+      score: 12.0
+      titolo: Terremoto a seguito della demolizione del ponte Morandi
+      url: https://youtu.be/D6L92HN1xYE
   comunicazioni/2027-08-20-raganello-2018-piena-torrente:
     title: 'Gole del Raganello, 20 agosto 2018: la piena improvvisa nella forra di Civita'
     url: /comunicazioni/2027-08-20-raganello-2018-piena-torrente/
@@ -12987,6 +12945,394 @@ pagine:
       score: 6.0
       titolo: Nel crepuscolo artico, la luna piena sorge mentre un orso polare si muove tra le rocce
       url: https://youtu.be/87iroPg26Qk
+  comunicazioni/2027-08-21-ischia-2017-terremoto-in-vacanza-cosa-sapere:
+    title: 'Ischia, dieci anni fa: se il terremoto ti trova in vacanza'
+    url: /comunicazioni/2027-08-21-ischia-2017-terremoto-in-vacanza-cosa-sapere/
+    video:
+    - anchored:
+      - scossa
+      canale: geopop
+      id: ROlhXYtdP_w
+      is_lis: false
+      overlap:
+      - forte
+      - scossa
+      - terremoto
+      score: 3.2
+      titolo: Tanti terremoti ai Campi Flegrei, cosa succede e perché la scossa di M3.9 si è sentita così forte
+      url: https://youtu.be/ROlhXYtdP_w
+    - anchored:
+      - scossa
+      canale: dpc-gov
+      id: 0--y1oKrz-4
+      is_lis: false
+      overlap:
+      - scossa
+      - terremoto
+      score: 2.6
+      titolo: San Carlo, i danni dopo la scossa del 20 maggio – Terremoto Emilia
+      url: https://youtu.be/0--y1oKrz-4
+    - anchored:
+      - scossa
+      canale: dpc-gov
+      id: 4-r2rPCOEPM
+      is_lis: false
+      overlap:
+      - scossa
+      - terremoto
+      score: 2.6
+      titolo: Finale Emilia, i danni dopo la scossa del 20 maggio – Terremoto Emilia
+      url: https://youtu.be/4-r2rPCOEPM
+    - anchored:
+      - scossa
+      canale: dpc-gov
+      id: KjQSuaVrjlY
+      is_lis: false
+      overlap:
+      - scossa
+      - terremoto
+      score: 2.6
+      titolo: Mirandola, i danni dopo la scossa del 29 maggio – Terremoto Emilia
+      url: https://youtu.be/KjQSuaVrjlY
+    - anchored:
+      - scossa
+      canale: dpc-gov
+      id: beYhBfj9LoE
+      is_lis: false
+      overlap:
+      - scossa
+      - terremoto
+      score: 2.6
+      titolo: Sant'Agostino, i danni dopo la scossa del 20 maggio – Terremoto Emilia
+      url: https://youtu.be/beYhBfj9LoE
+  comunicazioni/2027-08-24-amatrice-2016-terremoto-di-notte-camera-da-letto:
+    title: 'Amatrice, 24 agosto 2016: la scossa delle 3.36 e la camera da letto più sicura'
+    url: /comunicazioni/2027-08-24-amatrice-2016-terremoto-di-notte-camera-da-letto/
+    video:
+    - anchored:
+      - amatrice
+      canale: rai-news
+      id: 6P6UuDy5_lY
+      is_lis: false
+      overlap:
+      - accumoli
+      - amatrice
+      - arquata
+      score: 8.0
+      titolo: 'Amatrice, Accumoli, and Arquata: a bell toll to remember every earthquake victim'
+      url: https://youtu.be/6P6UuDy5_lY
+    - anchored:
+      - scossa
+      canale: dpc-gov
+      id: 0--y1oKrz-4
+      is_lis: false
+      overlap:
+      - danni
+      - scossa
+      - terremoto
+      score: 7.0
+      titolo: San Carlo, i danni dopo la scossa del 20 maggio – Terremoto Emilia
+      url: https://youtu.be/0--y1oKrz-4
+    - anchored:
+      - scossa
+      canale: dpc-gov
+      id: 4-r2rPCOEPM
+      is_lis: false
+      overlap:
+      - danni
+      - scossa
+      - terremoto
+      score: 7.0
+      titolo: Finale Emilia, i danni dopo la scossa del 20 maggio – Terremoto Emilia
+      url: https://youtu.be/4-r2rPCOEPM
+    - anchored:
+      - amatrice
+      canale: dpc-gov
+      id: 6Hjhuui1tF8
+      is_lis: false
+      overlap:
+      - amatrice
+      - centro
+      - soccorso
+      - terremoto
+      score: 7.0
+      titolo: Le attività di ricerca e soccorso ad Amatrice – Terremoto Centro Italia
+      url: https://youtu.be/6Hjhuui1tF8
+    - anchored:
+      - scossa
+      canale: dpc-gov
+      id: KjQSuaVrjlY
+      is_lis: false
+      overlap:
+      - danni
+      - scossa
+      - terremoto
+      score: 7.0
+      titolo: Mirandola, i danni dopo la scossa del 29 maggio – Terremoto Emilia
+      url: https://youtu.be/KjQSuaVrjlY
+  comunicazioni/2027-08-26-colli-albani-1806-come-si-misura-terremoto-storico:
+    title: 'Colli Albani, 26 agosto 1806: come si misura un terremoto senza sismografi'
+    url: /comunicazioni/2027-08-26-colli-albani-1806-come-si-misura-terremoto-storico/
+    video:
+    - anchored:
+      - magnitudo
+      canale: solarino-sismologo
+      id: 0ZIMo5GmkTM
+      is_lis: false
+      overlap:
+      - forti
+      - magnitudo
+      - mercalli
+      - terremoto
+      score: 4.6
+      titolo: Terremoti di magnitudo 4 non sono forti. Lo dicono Mercalli e una convenzione tra scienziati
+      url: https://youtu.be/0ZIMo5GmkTM
+    - anchored:
+      - intensità
+      - magnitudo
+      canale: solarino-sismologo
+      id: uOeqEtkG4Go
+      is_lis: false
+      overlap:
+      - intensità
+      - magnitudo
+      - terremoto
+      score: 4.6
+      titolo: La "forza" del terremoto. Intensità e magnitudo.
+      url: https://youtu.be/uOeqEtkG4Go
+    - anchored:
+      - intensità
+      - magnitudo
+      canale: solarino-sismologo
+      id: KXzZ5LJvsX8
+      is_lis: false
+      overlap:
+      - intensità
+      - magnitudo
+      score: 4.0
+      titolo: La differenza tra magnitudo ed intensità...spiegata con una radio
+      url: https://youtu.be/KXzZ5LJvsX8
+    - anchored:
+      - scossa
+      canale: geopop
+      id: ROlhXYtdP_w
+      is_lis: false
+      overlap:
+      - scossa
+      - sentita
+      - terremoto
+      score: 3.6
+      titolo: Tanti terremoti ai Campi Flegrei, cosa succede e perché la scossa di M3.9 si è sentita così forte
+      url: https://youtu.be/ROlhXYtdP_w
+    - anchored:
+      - scossa
+      canale: geopop
+      id: kb3-B7bF6HM
+      is_lis: false
+      overlap:
+      - napoli
+      - scossa
+      - terremoto
+      score: 3.6
+      titolo: 'Scossa di terremoto a Napoli sul Vesuvio: sintesi della situazione'
+      url: https://youtu.be/kb3-B7bF6HM
+  comunicazioni/2027-09-10-soverato-2000-campeggio-nel-letto-del-torrente:
+    title: 'Soverato, 10 settembre 2000: un campeggio nel letto di una fiumara'
+    url: /comunicazioni/2027-09-10-soverato-2000-campeggio-nel-letto-del-torrente/
+    video:
+    - anchored:
+      - piena
+      canale: natgeo-italia
+      id: 87iroPg26Qk
+      is_lis: false
+      overlap:
+      - piena
+      score: 2.0
+      titolo: Nel crepuscolo artico, la luna piena sorge mentre un orso polare si muove tra le rocce
+      url: https://youtu.be/87iroPg26Qk
+  comunicazioni/2027-09-15-marche-2022-garage-piano-terra-auto-dove-si-rischia:
+    title: 'Marche, 15 settembre 2022: garage, piano terra e auto, dove l''alluvione ha colpito'
+    url: /comunicazioni/2027-09-15-marche-2022-garage-piano-terra-auto-dove-si-rischia/
+    video:
+    - anchored:
+      - marche
+      canale: abili-a-proteggere
+      id: jJpZO_erLUQ
+      is_lis: false
+      overlap:
+      - marche
+      score: 6.0
+      titolo: Intervista a David Piccinini - Direttore Generale servizio protezione civile regione Marche
+      url: https://youtu.be/jJpZO_erLUQ
+    - anchored:
+      - alluvione
+      - vittime
+      canale: geopop
+      id: cijPrtMm8o0
+      is_lis: false
+      overlap:
+      - alluvione
+      - vittime
+      score: 3.8
+      titolo: '▶️INONDAZIONI, NUBIFRAGI, ALLUVIONI, VITTIME: COSA STA SUCCEDENDO? |GeologiaPOP🌍'
+      url: https://youtu.be/cijPrtMm8o0
+    - anchored:
+      - alluvione
+      canale: io-non-rischio
+      id: DbGSeVbDLCg
+      is_lis: true
+      overlap:
+      - allerta
+      - alluvione
+      - rischio
+      score: 2.2
+      titolo: Io non rischio Alluvione – Cosa fare durante un’allerta, durante e dopo un’alluvione
+      url: https://youtu.be/DbGSeVbDLCg
+  comunicazioni/2027-09-26-marche-umbria-1997-trenta-anni-seconda-scossa:
+    title: 'Umbria e Marche, 26 settembre 1997: trent''anni fa la seconda scossa, nove ore dopo la prima'
+    url: /comunicazioni/2027-09-26-marche-umbria-1997-trenta-anni-seconda-scossa/
+    video:
+    - anchored:
+      - forte
+      - scossa
+      canale: geopop
+      id: ROlhXYtdP_w
+      is_lis: false
+      overlap:
+      - forte
+      - scossa
+      - terremoto
+      score: 7.6
+      titolo: Tanti terremoti ai Campi Flegrei, cosa succede e perché la scossa di M3.9 si è sentita così forte
+      url: https://youtu.be/ROlhXYtdP_w
+    - anchored:
+      - scossa
+      canale: dpc-gov
+      id: 0--y1oKrz-4
+      is_lis: false
+      overlap:
+      - danni
+      - scossa
+      - terremoto
+      score: 7.0
+      titolo: San Carlo, i danni dopo la scossa del 20 maggio – Terremoto Emilia
+      url: https://youtu.be/0--y1oKrz-4
+    - anchored:
+      - scossa
+      canale: dpc-gov
+      id: 4-r2rPCOEPM
+      is_lis: false
+      overlap:
+      - danni
+      - scossa
+      - terremoto
+      score: 7.0
+      titolo: Finale Emilia, i danni dopo la scossa del 20 maggio – Terremoto Emilia
+      url: https://youtu.be/4-r2rPCOEPM
+    - anchored:
+      - scossa
+      canale: dpc-gov
+      id: KjQSuaVrjlY
+      is_lis: false
+      overlap:
+      - danni
+      - scossa
+      - terremoto
+      score: 7.0
+      titolo: Mirandola, i danni dopo la scossa del 29 maggio – Terremoto Emilia
+      url: https://youtu.be/KjQSuaVrjlY
+    - anchored:
+      - scossa
+      canale: dpc-gov
+      id: beYhBfj9LoE
+      is_lis: false
+      overlap:
+      - danni
+      - scossa
+      - terremoto
+      score: 7.0
+      titolo: Sant'Agostino, i danni dopo la scossa del 20 maggio – Terremoto Emilia
+      url: https://youtu.be/beYhBfj9LoE
+  comunicazioni/2027-10-01-giampilieri-2009-pronti-a-lasciare-casa:
+    title: 'Giampilieri, 1° ottobre 2009: quando un''alluvione ti fa lasciare casa per settimane'
+    url: /comunicazioni/2027-10-01-giampilieri-2009-pronti-a-lasciare-casa/
+    video:
+    - anchored:
+      - alluvione
+      canale: io-non-rischio
+      id: OnGj0IaLePA
+      is_lis: true
+      overlap:
+      - alluvione
+      - domande
+      - rischio
+      score: 3.0
+      titolo: Io non rischio Alluvione – Domande e risposte
+      url: https://youtu.be/OnGj0IaLePA
+  comunicazioni/2027-10-07-genova-1970-948-millimetri-pioggia:
+    title: 'Genova, 7-8 ottobre 1970: che cosa vogliono dire 948 millimetri di pioggia'
+    url: /comunicazioni/2027-10-07-genova-1970-948-millimetri-pioggia/
+    video:
+    - anchored:
+      - genova
+      canale: natgeo-italia
+      id: 0D9l-vhRadU
+      is_lis: false
+      overlap:
+      - genova
+      score: 6.0
+      titolo: 'Codice rosso - Salvataggi in mare: Genova. Pericolo in fondo al mare'
+      url: https://youtu.be/0D9l-vhRadU
+    - anchored:
+      - genova
+      canale: solarino-sismologo
+      id: quun4sD4YQw
+      is_lis: false
+      overlap:
+      - genova
+      score: 6.0
+      titolo: Terremoti a Fontanigorda (Genova) ottobre 2024
+      url: https://youtu.be/quun4sD4YQw
+  comunicazioni/2027-10-09-genova-2014-bisagno-citta-senza-corrente:
+    title: 'Genova, 9 ottobre 2014: acqua nei piani terra e una città per ore senza corrente'
+    url: /comunicazioni/2027-10-09-genova-2014-bisagno-citta-senza-corrente/
+    video:
+    - anchored:
+      - genova
+      canale: natgeo-italia
+      id: 0D9l-vhRadU
+      is_lis: false
+      overlap:
+      - genova
+      score: 6.0
+      titolo: 'Codice rosso - Salvataggi in mare: Genova. Pericolo in fondo al mare'
+      url: https://youtu.be/0D9l-vhRadU
+    - anchored:
+      - genova
+      canale: solarino-sismologo
+      id: quun4sD4YQw
+      is_lis: false
+      overlap:
+      - genova
+      score: 6.0
+      titolo: Terremoti a Fontanigorda (Genova) ottobre 2024
+      url: https://youtu.be/quun4sD4YQw
+  comunicazioni/2027-10-09-vajont-1963-giornata-nazionale-memoria:
+    title: '9 ottobre, Vajont: perché è la Giornata nazionale delle vittime dei disastri causati dall''incuria dell''uomo'
+    url: /comunicazioni/2027-10-09-vajont-1963-giornata-nazionale-memoria/
+    video:
+    - anchored:
+      - vajont
+      canale: geopop
+      id: xUtCwhN8-pQ
+      is_lis: false
+      overlap:
+      - disastro
+      - tragedia
+      - vajont
+      score: 8.0
+      titolo: 'Il disastro del Vajont: l’analisi geologica e la ricostruzione della tragedia del 9 ottobre 1963'
+      url: https://youtu.be/xUtCwhN8-pQ
   comunicazioni/2027-10-13-nord-ovest-2000-alluvione-piemonte-valle-d-aosta:
     title: 'Nord-Ovest, 13-16 ottobre 2000: l''alluvione di Piemonte e Valle d''Aosta'
     url: /comunicazioni/2027-10-13-nord-ovest-2000-alluvione-piemonte-valle-d-aosta/
@@ -13003,64 +13349,141 @@ pagine:
       score: 3.8
       titolo: '▶️INONDAZIONI, NUBIFRAGI, ALLUVIONI, VITTIME: COSA STA SUCCEDENDO? |GeologiaPOP🌍'
       url: https://youtu.be/cijPrtMm8o0
+  comunicazioni/2027-10-15-reggio-emilia-1996-magnitudo-e-intensita:
+    title: 'Reggio Emilia, 15 ottobre 1996: magnitudo e intensità, due misure diverse dello stesso terremoto'
+    url: /comunicazioni/2027-10-15-reggio-emilia-1996-magnitudo-e-intensita/
+    video:
+    - anchored:
+      - differenza
+      - intensità
+      - magnitudo
+      canale: solarino-sismologo
+      id: KXzZ5LJvsX8
+      is_lis: false
+      overlap:
+      - differenza
+      - intensità
+      - magnitudo
+      score: 14.0
+      titolo: La differenza tra magnitudo ed intensità...spiegata con una radio
+      url: https://youtu.be/KXzZ5LJvsX8
+    - anchored:
+      - intensità
+      - magnitudo
+      canale: solarino-sismologo
+      id: uOeqEtkG4Go
+      is_lis: false
+      overlap:
+      - intensità
+      - magnitudo
+      - terremoto
+      score: 12.6
+      titolo: La "forza" del terremoto. Intensità e magnitudo.
+      url: https://youtu.be/uOeqEtkG4Go
+    - anchored:
+      - magnitudo
+      canale: ingv-terremoti
+      id: 2ZVvY4ufdYM
+      is_lis: false
+      overlap:
+      - magnitudo
+      - padana
+      - pianura
+      - sismica
+      - terremoto
+      score: 9.6
+      titolo: 'Sequenza sismica in Pianura Padana 2012: il terremoto di magnitudo 5.8 del 29 maggio'
+      url: https://youtu.be/2ZVvY4ufdYM
+    - anchored:
+      - magnitudo
+      canale: ingv-terremoti
+      id: RiIOiejhOHc
+      is_lis: false
+      overlap:
+      - magnitudo
+      - padana
+      - pianura
+      - sismica
+      - terremoto
+      score: 9.6
+      titolo: 'Sequenza sismica in Pianura Padana 2012: il terremoto di magnitudo 5.1 del 3 giugno'
+      url: https://youtu.be/RiIOiejhOHc
+    - anchored:
+      - magnitudo
+      - sola
+      canale: solarino-sismologo
+      id: nNyb1ch50Ms
+      is_lis: false
+      overlap:
+      - magnitudo
+      - sola
+      - terremoto
+      score: 8.6
+      titolo: Terremoti in pillole 16. Una sola magnitudo non basta!
+      url: https://youtu.be/nNyb1ch50Ms
+  comunicazioni/2027-10-15-sannio-2015-rientrare-in-casa-dopo-alluvione:
+    title: 'Sannio, 15 ottobre 2015: tornare a casa dopo un''alluvione, senza correre rischi'
+    url: /comunicazioni/2027-10-15-sannio-2015-rientrare-in-casa-dopo-alluvione/
+    video:
+    - anchored:
+      - alluvione
+      canale: io-non-rischio
+      id: DbGSeVbDLCg
+      is_lis: true
+      overlap:
+      - allerta
+      - alluvione
+      - rischio
+      score: 2.6
+      titolo: Io non rischio Alluvione – Cosa fare durante un’allerta, durante e dopo un’alluvione
+      url: https://youtu.be/DbGSeVbDLCg
+    - anchored:
+      - alluvione
+      canale: dpc-gov
+      id: ecFfjMQCINM
+      is_lis: false
+      overlap:
+      - alluvione
+      - rischio
+      score: 2.4
+      titolo: Spot 2006 sul rischio alluvione
+      url: https://youtu.be/ecFfjMQCINM
+    - anchored:
+      - alluvione
+      canale: io-non-rischio
+      id: OnGj0IaLePA
+      is_lis: true
+      overlap:
+      - alluvione
+      - rischio
+      score: 2.4
+      titolo: Io non rischio Alluvione – Domande e risposte
+      url: https://youtu.be/OnGj0IaLePA
+    - anchored:
+      - alluvione
+      canale: io-non-rischio
+      id: pRNdk6d1tWg
+      is_lis: true
+      overlap:
+      - alluvione
+      - rischio
+      score: 2.4
+      titolo: Io non rischio Alluvione – Cosa sapere e cosa fare fin da subito
+      url: https://youtu.be/pRNdk6d1tWg
   comunicazioni/2027-10-25-cinque-terre-2011-alluvione-lunigiana:
     title: 'Cinque Terre e Lunigiana, 25 ottobre 2011: l''alluvione di Vernazza, Monterosso e Aulla'
     url: /comunicazioni/2027-10-25-cinque-terre-2011-alluvione-lunigiana/
     video:
     - anchored:
-      - alluvione
-      - frana
-      canale: geopop
-      id: fpeEmFI5G8s
+      - temporale
+      canale: ingv-terremoti
+      id: bIM2mW9y_Ik
       is_lis: false
       overlap:
-      - alluvione
-      - frana
-      score: 3.8
-      titolo: Alluvione di Sarno del 5 maggio 1998, le cause della frana e la ricostruzione della tragedia
-      url: https://youtu.be/fpeEmFI5G8s
-    - anchored:
-      - frana
-      canale: rai-news
-      id: ZYOGuQP7N4I
-      is_lis: false
-      overlap:
-      - frana
-      - isolati
-      score: 3.0
-      titolo: I paesi isolati dalle frane in Abruzzo
-      url: https://youtu.be/ZYOGuQP7N4I
-    - anchored:
-      - frana
-      canale: geopop
-      id: Lu7IXn90TBQ
-      is_lis: false
-      overlap:
-      - dati
-      - frana
-      score: 2.6
-      titolo: 'La mappa delle frane in Italia: i territori più a rischio e i dati sul dissesto idrogeologico'
-      url: https://youtu.be/Lu7IXn90TBQ
-    - anchored:
-      - frana
-      canale: cima-foundation
-      id: gsBgcnO6qfc
-      is_lis: false
-      overlap:
-      - frana
+      - temporale
       score: 2.0
-      titolo: Frana di Arenzano 2016
-      url: https://youtu.be/gsBgcnO6qfc
-    - anchored:
-      - frana
-      canale: dpc-gov
-      id: 6eeYoCoFn5M
-      is_lis: false
-      overlap:
-      - frana
-      score: 2.0
-      titolo: Le attività operative in corso – Frana Niscemi 2026
-      url: https://youtu.be/6eeYoCoFn5M
+      titolo: Animazione spazio temporale sequenza sismica in Italia Centrale
+      url: https://youtu.be/bIM2mW9y_Ik
   comunicazioni/2027-10-25-salerno-1954-alluvione-costiera-amalfitana:
     title: 'Salerno, 25-26 ottobre 1954: l''alluvione di Vietri, Maiori e Cava de'' Tirreni'
     url: /comunicazioni/2027-10-25-salerno-1954-alluvione-costiera-amalfitana/
@@ -13096,29 +13519,82 @@ pagine:
       titolo: 'Local elections: Center-right takes Venice, De Luca returns to Salerno'
       url: https://youtu.be/l9BnKWLGgl4
     - anchored:
-      - alluvione
-      - frana
-      canale: geopop
-      id: fpeEmFI5G8s
+      - piena
+      canale: natgeo-italia
+      id: 87iroPg26Qk
       is_lis: false
       overlap:
-      - alluvione
-      - frana
-      - ricostruzione
-      - sarno
-      score: 5.8
-      titolo: Alluvione di Sarno del 5 maggio 1998, le cause della frana e la ricostruzione della tragedia
-      url: https://youtu.be/fpeEmFI5G8s
-    - anchored:
-      - frana
-      canale: cima-foundation
-      id: gsBgcnO6qfc
-      is_lis: false
-      overlap:
-      - frana
+      - piena
       score: 2.0
-      titolo: Frana di Arenzano 2016
-      url: https://youtu.be/gsBgcnO6qfc
+      titolo: Nel crepuscolo artico, la luna piena sorge mentre un orso polare si muove tra le rocce
+      url: https://youtu.be/87iroPg26Qk
+  comunicazioni/2027-10-26-pollino-2012-marche-2016-visso-terremoti-non-si-prevedono:
+    title: '26 ottobre: Mormanno 2012 e Visso 2016, due sequenze e la stessa domanda sulla previsione dei terremoti'
+    url: /comunicazioni/2027-10-26-pollino-2012-marche-2016-visso-terremoti-non-si-prevedono/
+    video:
+    - anchored:
+      - magnitudo
+      canale: ingv-terremoti
+      id: 2ZVvY4ufdYM
+      is_lis: false
+      overlap:
+      - magnitudo
+      - sequenza
+      - sismica
+      - terremoto
+      score: 4.6
+      titolo: 'Sequenza sismica in Pianura Padana 2012: il terremoto di magnitudo 5.8 del 29 maggio'
+      url: https://youtu.be/2ZVvY4ufdYM
+    - anchored:
+      - magnitudo
+      canale: ingv-terremoti
+      id: RiIOiejhOHc
+      is_lis: false
+      overlap:
+      - magnitudo
+      - sequenza
+      - sismica
+      - terremoto
+      score: 4.6
+      titolo: 'Sequenza sismica in Pianura Padana 2012: il terremoto di magnitudo 5.1 del 3 giugno'
+      url: https://youtu.be/RiIOiejhOHc
+    - anchored:
+      - forti
+      - magnitudo
+      canale: solarino-sismologo
+      id: 0ZIMo5GmkTM
+      is_lis: false
+      overlap:
+      - forti
+      - magnitudo
+      - terremoto
+      score: 4.6
+      titolo: Terremoti di magnitudo 4 non sono forti. Lo dicono Mercalli e una convenzione tra scienziati
+      url: https://youtu.be/0ZIMo5GmkTM
+    - anchored:
+      - magnitudo
+      canale: solarino-sismologo
+      id: TCALB5mhddU
+      is_lis: false
+      overlap:
+      - cambiato
+      - magnitudo
+      - terremoto
+      score: 3.6
+      titolo: Terremoti in pillole 28. Chi ha cambiato la magnitudo?
+      url: https://youtu.be/TCALB5mhddU
+    - anchored:
+      - scossa
+      canale: geopop
+      id: ROlhXYtdP_w
+      is_lis: false
+      overlap:
+      - forte
+      - scossa
+      - terremoto
+      score: 3.2
+      titolo: Tanti terremoti ai Campi Flegrei, cosa succede e perché la scossa di M3.9 si è sentita così forte
+      url: https://youtu.be/ROlhXYtdP_w
   comunicazioni/2027-10-29-santa-venerina-2002-terremoto-etna:
     title: 'Santa Venerina, 29 ottobre 2002: il terremoto sul fianco dell''Etna in eruzione'
     url: /comunicazioni/2027-10-29-santa-venerina-2002-terremoto-etna/
@@ -13188,6 +13664,158 @@ pagine:
       score: 12.6
       titolo: 'Una caldissima estate vulcanica: l''eruzione dell''Etna di agosto 2025 (parte 3: 28 agosto 2025)'
       url: https://youtu.be/y4MmRZ3S-3k
+  comunicazioni/2027-10-29-vaia-2018-vento-e-pioggia-insieme:
+    title: 'Tempesta Vaia, 29 ottobre 2018: quando il vento forte arriva insieme alla pioggia'
+    url: /comunicazioni/2027-10-29-vaia-2018-vento-e-pioggia-insieme/
+    video:
+    - anchored:
+      - danni
+      - tempesta
+      - vaia
+      canale: geopop
+      id: cmEzpKqaTEU
+      is_lis: false
+      overlap:
+      - abbattuti
+      - alberi
+      - danni
+      - tempesta
+      - vaia
+      score: 14.8
+      titolo: 14 milioni di alberi abbattuti e 3 miliardi di euro di danni, analizziamo la Tempesta Vaia del 2018
+      url: https://youtu.be/cmEzpKqaTEU
+    - anchored:
+      - tempesta
+      canale: link4universe
+      id: Z51K4zh0APg
+      is_lis: false
+      overlap:
+      - tempesta
+      score: 6.0
+      titolo: Una Super-Tempesta di Meteore in Arrivo?
+      url: https://youtu.be/Z51K4zh0APg
+  comunicazioni/2027-10-30-norcia-2016-faglia-in-superficie-vettore:
+    title: 'Norcia, 30 ottobre 2016: la faglia che arrivò in superficie sul Monte Vettore'
+    url: /comunicazioni/2027-10-30-norcia-2016-faglia-in-superficie-vettore/
+    video:
+    - anchored:
+      - faglia
+      - monte
+      canale: ingv-terremoti
+      id: iFLxrLjJkl4
+      is_lis: false
+      overlap:
+      - faglia
+      - monte
+      score: 12.0
+      titolo: Giornate ONT 2026 | A caccia di microterremoti sulla faglia del monte Morrone
+      url: https://youtu.be/iFLxrLjJkl4
+    - anchored:
+      - faglia
+      canale: ingv-terremoti
+      id: 75O7SEJMfuc
+      is_lis: false
+      overlap:
+      - amatrice
+      - faglia
+      - terremoto
+      score: 7.2
+      titolo: Visualizziamo in 3D la faglia sorgente del terremoto di Amatrice
+      url: https://youtu.be/75O7SEJMfuc
+    - anchored:
+      - faglia
+      canale: ingv-terremoti
+      id: JrhWeWmFvJQ
+      is_lis: false
+      overlap:
+      - faglia
+      - terremoto
+      score: 6.2
+      titolo: 'Il terremoto de L''Aquila: i satelliti individuano la faglia'
+      url: https://youtu.be/JrhWeWmFvJQ
+    - anchored:
+      - faglia
+      canale: ingv-terremoti
+      id: r6wzWVZCMno
+      is_lis: false
+      overlap:
+      - faglia
+      - terremoto
+      score: 6.2
+      titolo: 'Il terremoto de L''Aquila: la faglia di Paganica'
+      url: https://youtu.be/r6wzWVZCMno
+    - anchored:
+      - magnitudo
+      canale: ingv-terremoti
+      id: 2ZVvY4ufdYM
+      is_lis: false
+      overlap:
+      - magnitudo
+      - sequenza
+      - sismica
+      - terremoto
+      score: 4.2
+      titolo: 'Sequenza sismica in Pianura Padana 2012: il terremoto di magnitudo 5.8 del 29 maggio'
+      url: https://youtu.be/2ZVvY4ufdYM
+  comunicazioni/2027-10-31-san-giuliano-puglia-2002-prova-di-evacuazione-scuola:
+    title: 'San Giuliano di Puglia, 31 ottobre 2002: venticinque anni dopo, la sicurezza a scuola si costruisce anche con
+      le prove'
+    url: /comunicazioni/2027-10-31-san-giuliano-puglia-2002-prova-di-evacuazione-scuola/
+    video:
+    - anchored:
+      - evacuazione
+      canale: geopop
+      id: xwXlvUH1sa0
+      is_lis: false
+      overlap:
+      - dice
+      - evacuazione
+      - piano
+      score: 2.8
+      titolo: Vesuvio - piano d'evacuazione pronto? Non è quello che dice la protezione civile. Facciamo chiarezza
+      url: https://youtu.be/xwXlvUH1sa0
+    - anchored:
+      - evacuazione
+      canale: geopop
+      id: HjhnA7sC1OU
+      is_lis: false
+      overlap:
+      - evacuazione
+      - piano
+      score: 2.2
+      titolo: PIANO DI EVACUAZIONE DEI CAMPI FLEGREI E VESUVIO - Intervista a chi li progetta
+      url: https://youtu.be/HjhnA7sC1OU
+    - anchored:
+      - evacuazione
+      canale: rai-news
+      id: Qobk6sTXalY
+      is_lis: false
+      overlap:
+      - evacuazione
+      - incendio
+      score: 2.2
+      titolo: 'Grecia, Creta in fiamme: maxi incendio vicino a hotel, evacuazioni di massa'
+      url: https://youtu.be/Qobk6sTXalY
+    - anchored:
+      - evacuazione
+      canale: abili-a-proteggere
+      id: Ia_Uf9i6BTk
+      is_lis: false
+      overlap:
+      - evacuazione
+      score: 2.0
+      titolo: Esercitazione TWIST 2013 - Evacuazione di una persona con disabilità motoria - Procedure SAF
+      url: https://youtu.be/Ia_Uf9i6BTk
+    - anchored:
+      - evacuazione
+      canale: abili-a-proteggere
+      id: jy4kGt-eFWg
+      is_lis: false
+      overlap:
+      - evacuazione
+      score: 2.0
+      titolo: Esercitazione TWIST 2013 - Evacuazione di un disabile uditivo dagli uffici comunali
+      url: https://youtu.be/jy4kGt-eFWg
   comunicazioni/2027-11-02-toscana-2023-alluvione-campi-bisenzio:
     title: 'Toscana, 2 novembre 2023: l''alluvione di Campi Bisenzio, Prato e Montemurlo'
     url: /comunicazioni/2027-11-02-toscana-2023-alluvione-campi-bisenzio/
@@ -13281,6 +13909,478 @@ pagine:
       score: 2.0
       titolo: Nel crepuscolo artico, la luna piena sorge mentre un orso polare si muove tra le rocce
       url: https://youtu.be/87iroPg26Qk
+  comunicazioni/2027-11-04-firenze-1966-genova-2011-due-alluvioni-stessa-data:
+    title: '4 novembre: Firenze 1966 e Genova 2011, la stessa data e due alluvioni diverse'
+    url: /comunicazioni/2027-11-04-firenze-1966-genova-2011-due-alluvioni-stessa-data/
+    video:
+    - anchored:
+      - genova
+      canale: natgeo-italia
+      id: 0D9l-vhRadU
+      is_lis: false
+      overlap:
+      - genova
+      - pericolo
+      score: 6.2
+      titolo: 'Codice rosso - Salvataggi in mare: Genova. Pericolo in fondo al mare'
+      url: https://youtu.be/0D9l-vhRadU
+    - anchored:
+      - genova
+      canale: solarino-sismologo
+      id: quun4sD4YQw
+      is_lis: false
+      overlap:
+      - genova
+      score: 6.0
+      titolo: Terremoti a Fontanigorda (Genova) ottobre 2024
+      url: https://youtu.be/quun4sD4YQw
+    - anchored:
+      - alluvione
+      canale: io-non-rischio
+      id: DbGSeVbDLCg
+      is_lis: true
+      overlap:
+      - allerta
+      - alluvione
+      - rischio
+      score: 2.2
+      titolo: Io non rischio Alluvione – Cosa fare durante un’allerta, durante e dopo un’alluvione
+      url: https://youtu.be/DbGSeVbDLCg
+    - anchored:
+      - temporale
+      canale: ingv-terremoti
+      id: bIM2mW9y_Ik
+      is_lis: false
+      overlap:
+      - temporale
+      score: 2.0
+      titolo: Animazione spazio temporale sequenza sismica in Italia Centrale
+      url: https://youtu.be/bIM2mW9y_Ik
+  comunicazioni/2027-11-05-giornata-consapevolezza-maremoti-come-si-muove-onda:
+    title: 'Giornata mondiale sui maremoti: perché un''onda bassa al largo diventa pericolosa sulla costa'
+    url: /comunicazioni/2027-11-05-giornata-consapevolezza-maremoti-come-si-muove-onda/
+    video:
+    - anchored:
+      - maremoto
+      - onda
+      canale: solarino-sismologo
+      id: 2w1JaOKE_2M
+      is_lis: false
+      overlap:
+      - maremoto
+      - onda
+      - terremoto
+      score: 12.2
+      titolo: 'Terremoti in pillole 23. L''onda inarrestabile: il maremoto'
+      url: https://youtu.be/2w1JaOKE_2M
+    - anchored:
+      - maremoto
+      canale: ingv-terremoti
+      id: 1CnpbVOIQLA
+      is_lis: false
+      overlap:
+      - maremoto
+      - mediterraneo
+      score: 7.0
+      titolo: COMEN-Conferenza Mediterranea, presentazione sui maremoti nel mar Mediterraneo e in Italia 2022
+      url: https://youtu.be/1CnpbVOIQLA
+    - anchored:
+      - maremoto
+      canale: io-non-rischio
+      id: zEhSFKhma0Y
+      is_lis: true
+      overlap:
+      - maremoto
+      - rischio
+      - subito
+      score: 6.4
+      titolo: Io non rischio Maremoto – Cosa sapere e cosa fare fin da subito
+      url: https://youtu.be/zEhSFKhma0Y
+    - anchored:
+      - maremoto
+      canale: dpc-gov
+      id: xC2RSa_29WM
+      is_lis: false
+      overlap:
+      - maremoto
+      - rischio
+      score: 6.2
+      titolo: 'TWIST 2013: esercitazione internazionale sul rischio maremoto'
+      url: https://youtu.be/xC2RSa_29WM
+    - anchored:
+      - maremoto
+      canale: ingv-terremoti
+      id: Hci9uWayRxI
+      is_lis: false
+      overlap:
+      - maremoto
+      - terremoto
+      score: 6.2
+      titolo: Storie di terremoti e maremoti | Sumatra 2004
+      url: https://youtu.be/Hci9uWayRxI
+  comunicazioni/2027-11-18-sardegna-2013-come-arriva-un-allerta:
+    title: 'Sardegna, 18 novembre 2013: dal bollettino al telefono, come arriva un''allerta meteo'
+    url: /comunicazioni/2027-11-18-sardegna-2013-come-arriva-un-allerta/
+    video:
+    - anchored:
+      - ciclone
+      canale: rai-news
+      id: 053Z3hQd5Io
+      is_lis: false
+      overlap:
+      - ciclone
+      - furia
+      score: 3.0
+      titolo: 'Onde spaventose: il ciclone Harry scarica la propria furia sulla costa ionica'
+      url: https://youtu.be/053Z3hQd5Io
+    - anchored:
+      - ciclone
+      canale: dpc-gov
+      id: su6gTLmjvqY
+      is_lis: false
+      overlap:
+      - ciclone
+      - livello
+      - secondo
+      score: 2.8
+      titolo: Cos'è un Posto Medico Avanzato di secondo livello – Ciclone Mozambico
+      url: https://youtu.be/su6gTLmjvqY
+    - anchored:
+      - ciclone
+      canale: dpc-gov
+      id: 5dOUHCl-d9E
+      is_lis: false
+      overlap:
+      - ciclone
+      score: 2.0
+      titolo: Le attività del Posto Medico Avanzato – Ciclone Mozambico
+      url: https://youtu.be/5dOUHCl-d9E
+    - anchored:
+      - ciclone
+      canale: dpc-gov
+      id: 5vMTP0S0vQ8
+      is_lis: false
+      overlap:
+      - ciclone
+      score: 2.0
+      titolo: L'allestimento del Posto Medico Avanzato – Ciclone Mozambico
+      url: https://youtu.be/5vMTP0S0vQ8
+    - anchored:
+      - ciclone
+      canale: dpc-gov
+      id: gYvw6oz4o3M
+      is_lis: false
+      overlap:
+      - ciclone
+      score: 2.0
+      titolo: La partenza del team italiano – Ciclone Mozambico
+      url: https://youtu.be/gYvw6oz4o3M
+  comunicazioni/2027-11-23-irpinia-1980-quando-i-telefoni-tacciono:
+    title: 'Irpinia, 23 novembre 1980: quando i telefoni tacciono e le strade si bloccano'
+    url: /comunicazioni/2027-11-23-irpinia-1980-quando-i-telefoni-tacciono/
+    video:
+    - anchored:
+      - irpinia
+      canale: ingv-terremoti
+      id: NfgA9KZ3IWo
+      is_lis: false
+      overlap:
+      - basilicata
+      - irpinia
+      - sismico
+      - terremoto
+      score: 8.0
+      titolo: 'SHAKEMOVIE: propagazione onde sismiche del terremoto Mw 6.9 del 23/11/1980 in Irpinia e Basilicata'
+      url: https://youtu.be/NfgA9KZ3IWo
+    - anchored:
+      - irpinia
+      canale: ingv-terremoti
+      id: NNl61pTtmkI
+      is_lis: false
+      overlap:
+      - basilicata
+      - irpinia
+      - terremoto
+      score: 7.4
+      titolo: 'Quella domenica sera: il terremoto in Irpinia e Basilicata del 23 novembre 1980'
+      url: https://youtu.be/NNl61pTtmkI
+    - anchored:
+      - forte
+      - scossa
+      canale: geopop
+      id: ROlhXYtdP_w
+      is_lis: false
+      overlap:
+      - forte
+      - scossa
+      - terremoto
+      score: 3.6
+      titolo: Tanti terremoti ai Campi Flegrei, cosa succede e perché la scossa di M3.9 si è sentita così forte
+      url: https://youtu.be/ROlhXYtdP_w
+    - anchored:
+      - scossa
+      canale: dpc-gov
+      id: 0--y1oKrz-4
+      is_lis: false
+      overlap:
+      - scossa
+      - terremoto
+      score: 2.4
+      titolo: San Carlo, i danni dopo la scossa del 20 maggio – Terremoto Emilia
+      url: https://youtu.be/0--y1oKrz-4
+    - anchored:
+      - scossa
+      canale: dpc-gov
+      id: 4-r2rPCOEPM
+      is_lis: false
+      overlap:
+      - scossa
+      - terremoto
+      score: 2.4
+      titolo: Finale Emilia, i danni dopo la scossa del 20 maggio – Terremoto Emilia
+      url: https://youtu.be/4-r2rPCOEPM
+  comunicazioni/2027-11-26-ischia-2022-frana-casamicciola-autonoma-sistemazione:
+    title: 'Casamicciola, cinque anni dopo la frana: che cosa succede a chi deve lasciare casa'
+    url: /comunicazioni/2027-11-26-ischia-2022-frana-casamicciola-autonoma-sistemazione/
+    video:
+    - anchored:
+      - evacuazione
+      canale: abili-a-proteggere
+      id: Ia_Uf9i6BTk
+      is_lis: false
+      overlap:
+      - disabilità
+      - evacuazione
+      score: 3.0
+      titolo: Esercitazione TWIST 2013 - Evacuazione di una persona con disabilità motoria - Procedure SAF
+      url: https://youtu.be/Ia_Uf9i6BTk
+    - anchored:
+      - frana
+      canale: dpc-gov
+      id: 9olWlF0VMDM
+      is_lis: false
+      overlap:
+      - capo
+      - frana
+      score: 2.8
+      titolo: Il Capo Dipartimento fa il punto sulle attività in corso – Frana Niscemi 2026
+      url: https://youtu.be/9olWlF0VMDM
+    - anchored:
+      - evacuazione
+      canale: geopop
+      id: xwXlvUH1sa0
+      is_lis: false
+      overlap:
+      - dice
+      - evacuazione
+      - piano
+      score: 2.8
+      titolo: Vesuvio - piano d'evacuazione pronto? Non è quello che dice la protezione civile. Facciamo chiarezza
+      url: https://youtu.be/xwXlvUH1sa0
+    - anchored:
+      - evacuazione
+      canale: geopop
+      id: HjhnA7sC1OU
+      is_lis: false
+      overlap:
+      - evacuazione
+      - piano
+      score: 2.2
+      titolo: PIANO DI EVACUAZIONE DEI CAMPI FLEGREI E VESUVIO - Intervista a chi li progetta
+      url: https://youtu.be/HjhnA7sC1OU
+    - anchored:
+      - evacuazione
+      canale: abili-a-proteggere
+      id: jy4kGt-eFWg
+      is_lis: false
+      overlap:
+      - evacuazione
+      score: 2.0
+      titolo: Esercitazione TWIST 2013 - Evacuazione di un disabile uditivo dagli uffici comunali
+      url: https://youtu.be/jy4kGt-eFWg
+  comunicazioni/2027-12-13-ancona-1982-frana-attenzione-preallarme-allarme:
+    title: 'Ancona, frana del 1982: attenzione, preallarme e allarme, che cosa vogliono dire'
+    url: /comunicazioni/2027-12-13-ancona-1982-frana-attenzione-preallarme-allarme/
+    video:
+    - anchored:
+      - frana
+      canale: dpc-gov
+      id: 6eeYoCoFn5M
+      is_lis: false
+      overlap:
+      - frana
+      - operativo
+      score: 2.2
+      titolo: Le attività operative in corso – Frana Niscemi 2026
+      url: https://youtu.be/6eeYoCoFn5M
+  comunicazioni/2027-12-26-tsunami-indiano-2004-in-viaggio-informati:
+    title: 'Tsunami dell''Oceano Indiano, 26 dicembre 2004: partire informati per un viaggio all''estero'
+    url: /comunicazioni/2027-12-26-tsunami-indiano-2004-in-viaggio-informati/
+    video:
+    - anchored:
+      - maremoto
+      - tsunami
+      canale: ingv-terremoti
+      id: k7R6ei2sGqQ
+      is_lis: false
+      overlap:
+      - maremoto
+      - rischio
+      - tsunami
+      score: 8.2
+      titolo: Il rischio maremoto - Io Non Rischio 2023 | Tsunami risk (Italian Civil Protection and INGV)
+      url: https://youtu.be/k7R6ei2sGqQ
+    - anchored:
+      - tsunami
+      canale: ingv-terremoti
+      id: 8PYNiEWOBDY
+      is_lis: false
+      overlap:
+      - consapevolezza
+      - mondiale
+      - tsunami
+      score: 8.0
+      titolo: '5 novembre: giornata mondiale della consapevolezza sugli tsunami - l''esercitazione Latina 2019'
+      url: https://youtu.be/8PYNiEWOBDY
+    - anchored:
+      - maremoto
+      - tsunami
+      canale: ingv-terremoti
+      id: IFlOYHy5hmQ
+      is_lis: false
+      overlap:
+      - maremoto
+      - tsunami
+      score: 8.0
+      titolo: Comportamenti pericolosi in caso di Tsunami. Gli effetti del maremoto del mar Egeo del 30.10.2020
+      url: https://youtu.be/IFlOYHy5hmQ
+    - anchored:
+      - maremoto
+      - tsunami
+      canale: ingv-terremoti
+      id: UgAcbTC4rbA
+      is_lis: false
+      overlap:
+      - maremoto
+      - tsunami
+      score: 8.0
+      titolo: 1908 Messina and Reggio Calabria Tsunami propagation- Simulazione propagazione del maremoto del 1908
+      url: https://youtu.be/UgAcbTC4rbA
+    - anchored:
+      - tsunami
+      canale: ingv-terremoti
+      id: YM6hha4n5W4
+      is_lis: false
+      overlap:
+      - dell
+      - località
+      - tsunami
+      score: 7.6
+      titolo: Lo tsunami del 30.10.2020 nel Mar Egeo. Video dell'impatto in località Karlovasi, isola di Samos(GR)
+      url: https://youtu.be/YM6hha4n5W4
+  comunicazioni/2027-12-28-messina-reggio-calabria-1908-norme-1909-dove-ricostruire:
+    title: 'Messina e Reggio Calabria, 1908: dopo il terremoto, le prime regole su dove e come ricostruire'
+    url: /comunicazioni/2027-12-28-messina-reggio-calabria-1908-norme-1909-dove-ricostruire/
+    video:
+    - anchored:
+      - calabria
+      - messina
+      - reggio
+      canale: ingv-terremoti
+      id: UgAcbTC4rbA
+      is_lis: false
+      overlap:
+      - calabria
+      - maremoto
+      - messina
+      - reggio
+      score: 19.0
+      titolo: 1908 Messina and Reggio Calabria Tsunami propagation- Simulazione propagazione del maremoto del 1908
+      url: https://youtu.be/UgAcbTC4rbA
+    - anchored:
+      - messina
+      canale: natgeo-italia
+      id: o4BFEUB_0ak
+      is_lis: false
+      overlap:
+      - messina
+      - stretto
+      score: 7.0
+      titolo: 'Nat Geo Italia: nel numero di maggio la vita sullo Stretto di Messina e tanto altro'
+      url: https://youtu.be/o4BFEUB_0ak
+    - anchored:
+      - messina
+      canale: rai-news
+      id: NSgEFMyBC4c
+      is_lis: false
+      overlap:
+      - messina
+      score: 6.0
+      titolo: Hunters killed in Messina area, sole survivor arrested for murder
+      url: https://youtu.be/NSgEFMyBC4c
+  comunicazioni/2027-12-30-stromboli-2002-sirene-eolie-segnali:
+    title: 'Stromboli, 30 dicembre 2002: venticinque anni dopo, le sirene delle Eolie e i loro segnali'
+    url: /comunicazioni/2027-12-30-stromboli-2002-sirene-eolie-segnali/
+    video:
+    - anchored:
+      - eolie
+      - stromboli
+      canale: geopop
+      id: _6QHp5XkI0Q
+      is_lis: false
+      overlap:
+      - eolie
+      - stromboli
+      - vulcano
+      score: 13.0
+      titolo: 'La storia vulcanica di Stromboli: come e quando si è formato il vulcano delle Eolie?'
+      url: https://youtu.be/_6QHp5XkI0Q
+    - anchored:
+      - stromboli
+      canale: ingv-vulcani
+      id: CVv32w7aN1I
+      is_lis: false
+      overlap:
+      - livello
+      - mare
+      - stromboli
+      score: 7.6
+      titolo: 'Stromboli: colata da bocca che si apre a 700 m sul livello del mare il 4 luglio 2024'
+      url: https://youtu.be/CVv32w7aN1I
+    - anchored:
+      - stromboli
+      canale: ingv-vulcani
+      id: P-VBKUNlGO4
+      is_lis: false
+      overlap:
+      - dell
+      - ingv
+      - stromboli
+      score: 7.2
+      titolo: Nuova telecamera termica dell'INGV sul Pizzo dello Stromboli, giugno 2020
+      url: https://youtu.be/P-VBKUNlGO4
+    - anchored:
+      - stromboli
+      canale: ingv-vulcani
+      id: 2dEFxh7Y0gw
+      is_lis: false
+      overlap:
+      - ingv
+      - stromboli
+      score: 7.0
+      titolo: Stromboli Immagini INGV riprese il 17 luglio 2024
+      url: https://youtu.be/2dEFxh7Y0gw
+    - anchored:
+      - stromboli
+      canale: ingv-vulcani
+      id: 4Xkt1bPaZvM
+      is_lis: false
+      overlap:
+      - esplosione
+      - stromboli
+      score: 7.0
+      titolo: Esplosione maggiore dello Stromboli, 10 novembre 2020
+      url: https://youtu.be/4Xkt1bPaZvM
   conoscere/catalogo-dei-rischi/rischio-idrogeologico:
     title: 'Il rischio idrogeologico: frane, alluvioni e dissesto'
     url: /conoscere/catalogo-dei-rischi/rischio-idrogeologico/
@@ -13297,33 +14397,21 @@ pagine:
       - frana
       - idrogeologico
       - rischio
-      score: 18.6
+      score: 10.2
       titolo: 'La mappa delle frane in Italia: i territori più a rischio e i dati sul dissesto idrogeologico'
       url: https://youtu.be/Lu7IXn90TBQ
     - anchored:
       - alluvione
-      - frana
-      canale: geopop
-      id: fpeEmFI5G8s
-      is_lis: false
+      canale: io-non-rischio
+      id: DbGSeVbDLCg
+      is_lis: true
       overlap:
+      - allerta
       - alluvione
-      - frana
-      score: 7.8
-      titolo: Alluvione di Sarno del 5 maggio 1998, le cause della frana e la ricostruzione della tragedia
-      url: https://youtu.be/fpeEmFI5G8s
-    - anchored:
-      - idrogeologico
-      canale: cmcc
-      id: CiSTPzoI_zs
-      is_lis: false
-      overlap:
-      - aree
-      - idrogeologico
       - rischio
-      score: 7.2
-      titolo: Rilocalizzazioni degli edifici residenziali dalle aree a rischio idrogeologico
-      url: https://youtu.be/CiSTPzoI_zs
+      score: 2.6
+      titolo: Io non rischio Alluvione – Cosa fare durante un’allerta, durante e dopo un’alluvione
+      url: https://youtu.be/DbGSeVbDLCg
     - anchored:
       - frana
       canale: dpc-gov
@@ -13332,7 +14420,7 @@ pagine:
       overlap:
       - corso
       - frana
-      score: 6.6
+      score: 2.4
       titolo: Le attività operative in corso – Frana Niscemi 2026
       url: https://youtu.be/6eeYoCoFn5M
     - anchored:
@@ -13343,9 +14431,20 @@ pagine:
       overlap:
       - corso
       - frana
-      score: 6.6
+      score: 2.4
       titolo: Il Capo Dipartimento fa il punto sulle attività in corso – Frana Niscemi 2026
       url: https://youtu.be/9olWlF0VMDM
+    - anchored:
+      - alluvione
+      canale: dpc-gov
+      id: ecFfjMQCINM
+      is_lis: false
+      overlap:
+      - alluvione
+      - rischio
+      score: 2.4
+      titolo: Spot 2006 sul rischio alluvione
+      url: https://youtu.be/ecFfjMQCINM
   conoscere/catalogo-dei-rischi/rischio-incendio:
     title: Il rischio da incendi boschivi
     url: /conoscere/catalogo-dei-rischi/rischio-incendio/
@@ -13539,7 +14638,7 @@ pagine:
       overlap:
       - guida
       - nucleare
-      score: 6.2
+      score: 6.6
       titolo: 'Come sopravvivere a un''esplosione nucleare: guida tecnica per salvarsi da un attacco (ipotetico)'
       url: https://youtu.be/VNWX06NkitE
     - anchored:
@@ -13726,7 +14825,7 @@ pagine:
       - esercitazione
       - nell
       - rischio
-      score: 3.0
+      score: 2.6
       titolo: NEAMWave 2023 - Esercitazione per rischio tsunami nell'area Euro-Mediterranea. INGV-Alessandro Amato
       url: https://youtu.be/qKfP_mrgJdc
     - anchored:
@@ -14236,29 +15335,6 @@ pagine:
     url: /dossier/la-terra-che-scivola/
     video:
     - anchored:
-      - frana
-      canale: geopop
-      id: Lu7IXn90TBQ
-      is_lis: false
-      overlap:
-      - dissesto
-      - frana
-      - idrogeologico
-      score: 4.0
-      titolo: 'La mappa delle frane in Italia: i territori più a rischio e i dati sul dissesto idrogeologico'
-      url: https://youtu.be/Lu7IXn90TBQ
-    - anchored:
-      - frana
-      canale: geopop
-      id: fpeEmFI5G8s
-      is_lis: false
-      overlap:
-      - frana
-      - sarno
-      score: 3.0
-      titolo: Alluvione di Sarno del 5 maggio 1998, le cause della frana e la ricostruzione della tragedia
-      url: https://youtu.be/fpeEmFI5G8s
-    - anchored:
       - vajont
       canale: geopop
       id: xUtCwhN8-pQ
@@ -14269,27 +15345,6 @@ pagine:
       score: 3.0
       titolo: 'Il disastro del Vajont: l’analisi geologica e la ricostruzione della tragedia del 9 ottobre 1963'
       url: https://youtu.be/xUtCwhN8-pQ
-    - anchored:
-      - frana
-      canale: rai-news
-      id: XqAePTXBEWg
-      is_lis: false
-      overlap:
-      - altri
-      - frana
-      score: 2.2
-      titolo: 'Frana Niscemi: chi sono i 13 indagati. La Procura: "Presto altri"'
-      url: https://youtu.be/XqAePTXBEWg
-    - anchored:
-      - frana
-      canale: cima-foundation
-      id: gsBgcnO6qfc
-      is_lis: false
-      overlap:
-      - frana
-      score: 2.0
-      titolo: Frana di Arenzano 2016
-      url: https://youtu.be/gsBgcnO6qfc
   dossier/lo-stesso-temporale-molti-sguardi:
     title: Lo stesso temporale, molti sguardi
     url: /dossier/lo-stesso-temporale-molti-sguardi/
@@ -14551,17 +15606,6 @@ pagine:
       url: https://youtu.be/OkEoPVutZr4
     - anchored:
       - esercitazione
-      canale: ingv-terremoti
-      id: qKfP_mrgJdc
-      is_lis: false
-      overlap:
-      - area
-      - esercitazione
-      score: 2.6
-      titolo: NEAMWave 2023 - Esercitazione per rischio tsunami nell'area Euro-Mediterranea. INGV-Alessandro Amato
-      url: https://youtu.be/qKfP_mrgJdc
-    - anchored:
-      - esercitazione
       canale: abili-a-proteggere
       id: jy4kGt-eFWg
       is_lis: false
@@ -14571,6 +15615,17 @@ pagine:
       score: 2.2
       titolo: Esercitazione TWIST 2013 - Evacuazione di un disabile uditivo dagli uffici comunali
       url: https://youtu.be/jy4kGt-eFWg
+    - anchored:
+      - esercitazione
+      canale: ingv-terremoti
+      id: qKfP_mrgJdc
+      is_lis: false
+      overlap:
+      - area
+      - esercitazione
+      score: 2.2
+      titolo: NEAMWave 2023 - Esercitazione per rischio tsunami nell'area Euro-Mediterranea. INGV-Alessandro Amato
+      url: https://youtu.be/qKfP_mrgJdc
     - anchored:
       - esercitazione
       canale: abili-a-proteggere
@@ -15079,31 +16134,6 @@ pagine:
     url: /dossier/troppa-acqua/
     video:
     - anchored:
-      - idrogeologico
-      canale: geopop
-      id: Lu7IXn90TBQ
-      is_lis: false
-      overlap:
-      - dati
-      - frana
-      - idrogeologico
-      - rischio
-      score: 4.0
-      titolo: 'La mappa delle frane in Italia: i territori più a rischio e i dati sul dissesto idrogeologico'
-      url: https://youtu.be/Lu7IXn90TBQ
-    - anchored:
-      - idrogeologico
-      canale: cmcc
-      id: CiSTPzoI_zs
-      is_lis: false
-      overlap:
-      - aree
-      - idrogeologico
-      - rischio
-      score: 3.0
-      titolo: Rilocalizzazioni degli edifici residenziali dalle aree a rischio idrogeologico
-      url: https://youtu.be/CiSTPzoI_zs
-    - anchored:
       - piena
       canale: natgeo-italia
       id: 87iroPg26Qk
@@ -15281,7 +16311,7 @@ pagine:
       - area
       - esercitazione
       - rischio
-      score: 2.8
+      score: 2.4
       titolo: NEAMWave 2023 - Esercitazione per rischio tsunami nell'area Euro-Mediterranea. INGV-Alessandro Amato
       url: https://youtu.be/qKfP_mrgJdc
     - anchored:
@@ -15332,7 +16362,7 @@ pagine:
       overlap:
       - alert
       - earthquake
-      score: 2.6
+      score: 3.0
       titolo: 'Venezuela Earthquake: "That few-second alert saved our lives"'
       url: https://youtu.be/p1PCHFWQiV4
     - anchored:
@@ -16671,34 +17701,9 @@ pagine:
       - idrogeologico
       - mappa
       - rischio
-      score: 15.6
+      score: 7.2
       titolo: 'La mappa delle frane in Italia: i territori più a rischio e i dati sul dissesto idrogeologico'
       url: https://youtu.be/Lu7IXn90TBQ
-    - anchored:
-      - alluvione
-      - frana
-      canale: geopop
-      id: fpeEmFI5G8s
-      is_lis: false
-      overlap:
-      - alluvione
-      - frana
-      score: 7.8
-      titolo: Alluvione di Sarno del 5 maggio 1998, le cause della frana e la ricostruzione della tragedia
-      url: https://youtu.be/fpeEmFI5G8s
-    - anchored:
-      - idrogeologico
-      canale: cmcc
-      id: CiSTPzoI_zs
-      is_lis: false
-      overlap:
-      - aree
-      - degli
-      - idrogeologico
-      - rischio
-      score: 7.4
-      titolo: Rilocalizzazioni degli edifici residenziali dalle aree a rischio idrogeologico
-      url: https://youtu.be/CiSTPzoI_zs
     - anchored:
       - frana
       canale: dpc-gov
@@ -16707,7 +17712,7 @@ pagine:
       overlap:
       - corso
       - frana
-      score: 6.6
+      score: 2.4
       titolo: Le attività operative in corso – Frana Niscemi 2026
       url: https://youtu.be/6eeYoCoFn5M
     - anchored:
@@ -16718,9 +17723,31 @@ pagine:
       overlap:
       - corso
       - frana
-      score: 6.6
+      score: 2.4
       titolo: Il Capo Dipartimento fa il punto sulle attività in corso – Frana Niscemi 2026
       url: https://youtu.be/9olWlF0VMDM
+    - anchored:
+      - alluvione
+      canale: dpc-gov
+      id: ecFfjMQCINM
+      is_lis: false
+      overlap:
+      - alluvione
+      - rischio
+      score: 2.4
+      titolo: Spot 2006 sul rischio alluvione
+      url: https://youtu.be/ecFfjMQCINM
+    - anchored:
+      - alluvione
+      canale: io-non-rischio
+      id: DbGSeVbDLCg
+      is_lis: true
+      overlap:
+      - alluvione
+      - rischio
+      score: 2.4
+      titolo: Io non rischio Alluvione – Cosa fare durante un’allerta, durante e dopo un’alluvione
+      url: https://youtu.be/DbGSeVbDLCg
   manuale/714-rischio-meteo-idrologico:
     title: 'Il rischio meteo-idrologico: temporali, vento, neve, calore'
     url: /manuale/714-rischio-meteo-idrologico/
@@ -16902,7 +17929,7 @@ pagine:
       - ingv
       - rischio
       - tsunami
-      score: 10.2
+      score: 9.8
       titolo: NEAMWave 2023 - Esercitazione per rischio tsunami nell'area Euro-Mediterranea. INGV-Alessandro Amato
       url: https://youtu.be/qKfP_mrgJdc
     - anchored:
@@ -17133,30 +18160,6 @@ pagine:
     url: /museo-delle-calamita/
     video:
     - anchored:
-      - frana
-      canale: geopop
-      id: Lu7IXn90TBQ
-      is_lis: false
-      overlap:
-      - frana
-      - idrogeologico
-      - rischio
-      score: 3.2
-      titolo: 'La mappa delle frane in Italia: i territori più a rischio e i dati sul dissesto idrogeologico'
-      url: https://youtu.be/Lu7IXn90TBQ
-    - anchored:
-      - alluvione
-      - frana
-      canale: geopop
-      id: fpeEmFI5G8s
-      is_lis: false
-      overlap:
-      - alluvione
-      - frana
-      score: 3.2
-      titolo: Alluvione di Sarno del 5 maggio 1998, le cause della frana e la ricostruzione della tragedia
-      url: https://youtu.be/fpeEmFI5G8s
-    - anchored:
       - eruzioni
       canale: dpc-gov
       id: f1yJjfoUsv4
@@ -17187,6 +18190,26 @@ pagine:
       score: 2.0
       titolo: 'Glossario in LIS: Eruzioni effusive'
       url: https://youtu.be/gOnj_Lw0lMs
+    - anchored:
+      - eruzioni
+      canale: ingv-vulcani
+      id: 3cHlBWThSoo
+      is_lis: false
+      overlap:
+      - eruzioni
+      score: 2.0
+      titolo: Eruzioni esplosive - La pericolosità  (VolFilm)
+      url: https://youtu.be/3cHlBWThSoo
+    - anchored:
+      - eruzioni
+      canale: ingv-vulcani
+      id: iepV5CmURYo
+      is_lis: false
+      overlap:
+      - eruzioni
+      score: 2.0
+      titolo: ETNA | La ‘musica’ delle fontane di lava per monitorare le eruzioni
+      url: https://youtu.be/iepV5CmURYo
   pittogrammi:
     title: Catalogo dei pittogrammi del sito
     url: /pittogrammi/
@@ -17477,119 +18500,43 @@ pagine:
     url: /rischi-prevenzione/rischio-idrogeologico/
     video:
     - anchored:
-      - frana
-      - idrogeologico
-      canale: geopop
-      id: Lu7IXn90TBQ
-      is_lis: false
-      overlap:
-      - frana
-      - idrogeologico
-      - rischio
-      score: 8.6
-      titolo: 'La mappa delle frane in Italia: i territori più a rischio e i dati sul dissesto idrogeologico'
-      url: https://youtu.be/Lu7IXn90TBQ
-    - anchored:
-      - idrogeologico
-      canale: cmcc
-      id: CiSTPzoI_zs
-      is_lis: false
-      overlap:
-      - aree
-      - idrogeologico
-      - rischio
-      score: 7.2
-      titolo: Rilocalizzazioni degli edifici residenziali dalle aree a rischio idrogeologico
-      url: https://youtu.be/CiSTPzoI_zs
-    - anchored:
       - alluvione
-      - frana
-      canale: geopop
-      id: fpeEmFI5G8s
-      is_lis: false
+      canale: io-non-rischio
+      id: DbGSeVbDLCg
+      is_lis: true
       overlap:
+      - allerta
       - alluvione
-      - frana
-      score: 3.2
-      titolo: Alluvione di Sarno del 5 maggio 1998, le cause della frana e la ricostruzione della tragedia
-      url: https://youtu.be/fpeEmFI5G8s
+      - rischio
+      score: 2.0
+      titolo: Io non rischio Alluvione – Cosa fare durante un’allerta, durante e dopo un’alluvione
+      url: https://youtu.be/DbGSeVbDLCg
     - anchored:
-      - frana
-      canale: cima-foundation
-      id: gsBgcnO6qfc
+      - temporali
+      canale: io-non-rischio
+      id: kT-m1l4haIQ
       is_lis: false
       overlap:
-      - frana
+      - temporali
       score: 2.0
-      titolo: Frana di Arenzano 2016
-      url: https://youtu.be/gsBgcnO6qfc
-    - anchored:
-      - frana
-      canale: dpc-gov
-      id: 6eeYoCoFn5M
-      is_lis: false
-      overlap:
-      - frana
-      score: 2.0
-      titolo: Le attività operative in corso – Frana Niscemi 2026
-      url: https://youtu.be/6eeYoCoFn5M
+      titolo: Chi ha paura dei temporali?
+      url: https://youtu.be/kT-m1l4haIQ
   rischi-prevenzione/rischio-idrogeologico-facile:
     title: 'Alluvioni e frane: cosa fare (italiano semplice)'
     url: /rischi-prevenzione/rischio-idrogeologico-facile/
     video:
     - anchored:
       - alluvione
-      - frana
-      canale: geopop
-      id: fpeEmFI5G8s
-      is_lis: false
+      canale: io-non-rischio
+      id: DbGSeVbDLCg
+      is_lis: true
       overlap:
+      - allerta
       - alluvione
-      - frana
-      score: 7.8
-      titolo: Alluvione di Sarno del 5 maggio 1998, le cause della frana e la ricostruzione della tragedia
-      url: https://youtu.be/fpeEmFI5G8s
-    - anchored:
-      - frana
-      canale: geopop
-      id: Lu7IXn90TBQ
-      is_lis: false
-      overlap:
-      - frana
       - rischio
-      score: 6.2
-      titolo: 'La mappa delle frane in Italia: i territori più a rischio e i dati sul dissesto idrogeologico'
-      url: https://youtu.be/Lu7IXn90TBQ
-    - anchored:
-      - frana
-      canale: cima-foundation
-      id: gsBgcnO6qfc
-      is_lis: false
-      overlap:
-      - frana
-      score: 6.0
-      titolo: Frana di Arenzano 2016
-      url: https://youtu.be/gsBgcnO6qfc
-    - anchored:
-      - frana
-      canale: dpc-gov
-      id: 6eeYoCoFn5M
-      is_lis: false
-      overlap:
-      - frana
-      score: 6.0
-      titolo: Le attività operative in corso – Frana Niscemi 2026
-      url: https://youtu.be/6eeYoCoFn5M
-    - anchored:
-      - frana
-      canale: dpc-gov
-      id: 9olWlF0VMDM
-      is_lis: false
-      overlap:
-      - frana
-      score: 6.0
-      titolo: Il Capo Dipartimento fa il punto sulle attività in corso – Frana Niscemi 2026
-      url: https://youtu.be/9olWlF0VMDM
+      score: 2.2
+      titolo: Io non rischio Alluvione – Cosa fare durante un’allerta, durante e dopo un’alluvione
+      url: https://youtu.be/DbGSeVbDLCg
   rischi-prevenzione/rischio-incendio:
     title: Rischio Incendi Boschivi
     url: /rischi-prevenzione/rischio-incendio/
@@ -18276,62 +19223,6 @@ pagine:
       score: 6.0
       titolo: 'Verso una maggiore resilienza delle città transfrontaliere al rischio alluvioni: il progetto ADAPT'
       url: https://youtu.be/k0X5nx6BRmc
-  standard-iso/iso-22327:
-    title: ISO 22327 — Sistema di allerta frane di comunità
-    url: /standard-iso/iso-22327/
-    video:
-    - anchored:
-      - frana
-      canale: geopop
-      id: Lu7IXn90TBQ
-      is_lis: false
-      overlap:
-      - frana
-      - idrogeologico
-      - rischio
-      score: 7.2
-      titolo: 'La mappa delle frane in Italia: i territori più a rischio e i dati sul dissesto idrogeologico'
-      url: https://youtu.be/Lu7IXn90TBQ
-    - anchored:
-      - frana
-      canale: cima-foundation
-      id: gsBgcnO6qfc
-      is_lis: false
-      overlap:
-      - frana
-      score: 6.0
-      titolo: Frana di Arenzano 2016
-      url: https://youtu.be/gsBgcnO6qfc
-    - anchored:
-      - frana
-      canale: dpc-gov
-      id: 6eeYoCoFn5M
-      is_lis: false
-      overlap:
-      - frana
-      score: 6.0
-      titolo: Le attività operative in corso – Frana Niscemi 2026
-      url: https://youtu.be/6eeYoCoFn5M
-    - anchored:
-      - frana
-      canale: dpc-gov
-      id: 9olWlF0VMDM
-      is_lis: false
-      overlap:
-      - frana
-      score: 6.0
-      titolo: Il Capo Dipartimento fa il punto sulle attività in corso – Frana Niscemi 2026
-      url: https://youtu.be/9olWlF0VMDM
-    - anchored:
-      - frana
-      canale: dpc-gov
-      id: L98tBMJZn0k
-      is_lis: false
-      overlap:
-      - frana
-      score: 6.0
-      titolo: Il Professor Casagli illustra le caratteristiche della frana – Frana Niscemi 2026
-      url: https://youtu.be/L98tBMJZn0k
   standard-iso/iso-22328-2:
     title: ISO 22328-2 — Sistemi di allerta sismica precoce
     url: /standard-iso/iso-22328-2/
@@ -18345,7 +19236,7 @@ pagine:
       overlap:
       - earthquake
       - sismico
-      score: 4.0
+      score: 3.2
       titolo: Dove registriamo gli sciami sismici? Where do we record earthquake swarms?
       url: https://youtu.be/0GhmsBHH3XI
     - anchored:
@@ -18602,32 +19493,6 @@ pagine:
       score: 2.0
       titolo: 'Verso una maggiore resilienza delle città transfrontaliere al rischio alluvioni: il progetto ADAPT'
       url: https://youtu.be/k0X5nx6BRmc
-  strumenti:
-    title: Strumenti di consultazione in tempo reale
-    url: /strumenti/
-    video:
-    - anchored:
-      - idrogeologico
-      canale: cmcc
-      id: CiSTPzoI_zs
-      is_lis: false
-      overlap:
-      - idrogeologico
-      - rischio
-      score: 2.4
-      titolo: Rilocalizzazioni degli edifici residenziali dalle aree a rischio idrogeologico
-      url: https://youtu.be/CiSTPzoI_zs
-    - anchored:
-      - idrogeologico
-      canale: geopop
-      id: Lu7IXn90TBQ
-      is_lis: false
-      overlap:
-      - idrogeologico
-      - rischio
-      score: 2.4
-      titolo: 'La mappa delle frane in Italia: i territori più a rischio e i dati sul dissesto idrogeologico'
-      url: https://youtu.be/Lu7IXn90TBQ
   tabelle-comunicazione:
     title: Tabelle di comunicazione (CAA)
     url: /tabelle-comunicazione/

@@ -3,7 +3,7 @@
 # Aggiornato periodicamente; usato da scripts/genera-video-correlati.py
 # per il cross-match con i contenuti del sito.
 #
-# Totale: 9321 video (18 canali).
+# Totale: 9355 video (18 canali).
 
 canali:
   abili-a-proteggere:
@@ -25,7 +25,7 @@ canali:
     nome: CMCC — Centro Euro-Mediterraneo sui Cambiamenti Climatici
     tematico_pc: false
     url: https://www.youtube.com/@CMCCvideo/videos
-    video_count: 986
+    video_count: 988
   cnsas:
     nome: CNSAS — Corpo Nazionale Soccorso Alpino e Speleologico
     tematico_pc: true
@@ -35,7 +35,7 @@ canali:
     nome: Dario Bressanini — chimica e scienza dell'alimentazione
     tematico_pc: false
     url: https://www.youtube.com/@dariobressanini/videos
-    video_count: 146
+    video_count: 147
   dpc-gov:
     nome: Dipartimento della Protezione Civile (PCM)
     tematico_pc: true
@@ -45,12 +45,12 @@ canali:
     nome: Geopop — divulgazione scientifica
     tematico_pc: false
     url: https://www.youtube.com/@geopop/videos
-    video_count: 1381
+    video_count: 1388
   ingv-terremoti:
     nome: INGV — Istituto Nazionale di Geofisica e Vulcanologia
     tematico_pc: true
     url: https://www.youtube.com/@INGVterremoti/videos
-    video_count: 167
+    video_count: 168
   ingv-vulcani:
     nome: INGVvulcani — Osservatorio Vesuviano e Vulcani INGV
     tematico_pc: true
@@ -70,12 +70,12 @@ canali:
     nome: Link4Universe — Adrian Fartade
     tematico_pc: false
     url: https://www.youtube.com/@link4universe/videos
-    video_count: 1232
+    video_count: 1234
   natgeo-italia:
     nome: National Geographic Italia
     tematico_pc: false
     url: https://www.youtube.com/@natgeoit/videos
-    video_count: 650
+    video_count: 651
   rai-cultura:
     nome: Rai Cultura (documentari)
     tematico_pc: false
@@ -85,12 +85,12 @@ canali:
     nome: Rai News
     tematico_pc: false
     url: https://www.youtube.com/@RaiNews/videos
-    video_count: 2171
+    video_count: 2186
   solarino-sismologo:
     nome: Stefano Solarino — sismologo INGV (divulgazione sismica)
     tematico_pc: true
     url: https://www.youtube.com/@solarinosismologo/videos
-    video_count: 131
+    video_count: 136
   wired-italia:
     nome: Wired Italia
     tematico_pc: false
@@ -4592,6 +4592,11 @@ video:
     id: 0JmX_fHe7P0
     titolo: '#Chemarefarà: il Bollettino delle Previsioni del Mare del 17 e 18 ottobre'
     url: https://youtu.be/0JmX_fHe7P0
+  cmcc-0kmThfr4krY:
+    canale: cmcc
+    id: 0kmThfr4krY
+    titolo: Prospective site-specific life cycle assessment of ocean alkalinity enhancement
+    url: https://youtu.be/0kmThfr4krY
   cmcc-0lQdU2zT_hs:
     canale: cmcc
     id: 0lQdU2zT_hs
@@ -9237,6 +9242,11 @@ video:
     id: xoY1-xV4RNM
     titolo: 'Adapting to climate change: linking knowledge, policies and practices'
     url: https://youtu.be/xoY1-xV4RNM
+  cmcc-y0WrbxsBhY8:
+    canale: cmcc
+    id: y0WrbxsBhY8
+    titolo: Accelerating the transition to net zero in the agri-food sector
+    url: https://youtu.be/y0WrbxsBhY8
   cmcc-y2GY1aKACB8:
     canale: cmcc
     id: y2GY1aKACB8
@@ -9812,6 +9822,11 @@ video:
     id: Akdhz6QFY9Q
     titolo: 'Water and TOTAL DISSOLVED SOLIDS: high or low?'
     url: https://youtu.be/Akdhz6QFY9Q
+  dario-bressanini-AviLlw7ic6s:
+    canale: dario-bressanini
+    id: AviLlw7ic6s
+    titolo: La scomparsa delle arance rosse
+    url: https://youtu.be/AviLlw7ic6s
   dario-bressanini-BLVx95H8Ozo:
     canale: dario-bressanini
     id: BLVx95H8Ozo
@@ -13007,6 +13022,11 @@ video:
     id: 4yR4Edt3leU
     titolo: Come funzionano i 6 principi della persuasione per lo psicologo e prof di marketing Robert Cialdini
     url: https://youtu.be/4yR4Edt3leU
+  geopop-5-cfPil_vpI:
+    canale: geopop
+    id: 5-cfPil_vpI
+    titolo: Come torneremo sulla Luna? Ce lo racconta l'astronauta Luca Parmitano, pilota di Artemis III
+    url: https://youtu.be/5-cfPil_vpI
   geopop-53_ck1r6kJs:
     canale: geopop
     id: 53_ck1r6kJs
@@ -14737,6 +14757,11 @@ video:
     id: LcqMUEnXAh4
     titolo: 'How to become a real TOP GUN: Tom Cruise is actually inspired by an existing military school'
     url: https://youtu.be/LcqMUEnXAh4
+  geopop-Lf5KHku7fQ8:
+    canale: geopop
+    id: Lf5KHku7fQ8
+    titolo: La storia geologica della Sicilia (spoiler, è fatta di 3 pezzi diversi)
+    url: https://youtu.be/Lf5KHku7fQ8
   geopop-Lgr3FBt_QM8:
     canale: geopop
     id: Lgr3FBt_QM8
@@ -15832,6 +15857,11 @@ video:
     id: VL-cMhUoj1s
     titolo: 'How synthetic meat is produced in a lab: what it tastes like, how much it costs, and the benefits.'
     url: https://youtu.be/VL-cMhUoj1s
+  geopop-VNEms2ewa8o:
+    canale: geopop
+    id: VNEms2ewa8o
+    titolo: Cos'è l'agricoltura di precisione e come sta cambiando il settore con droni e sensori
+    url: https://youtu.be/VNEms2ewa8o
   geopop-VNWX06NkitE:
     canale: geopop
     id: VNWX06NkitE
@@ -15932,6 +15962,11 @@ video:
     id: WBVWfgA3lwY
     titolo: Why study geological sciences after high school?
     url: https://youtu.be/WBVWfgA3lwY
+  geopop-WERjwHADwOA:
+    canale: geopop
+    id: WERjwHADwOA
+    titolo: 'La genesi di Gomorra: dietro la scrittura di Roberto Saviano'
+    url: https://youtu.be/WERjwHADwOA
   geopop-WEyRS1_p2PA:
     canale: geopop
     id: WEyRS1_p2PA
@@ -16227,6 +16262,11 @@ video:
     id: YnhOqfyDxzw
     titolo: Popcorn Beach - Fuerteventura
     url: https://youtu.be/YnhOqfyDxzw
+  geopop-YozUzZbMO9s:
+    canale: geopop
+    id: YozUzZbMO9s
+    titolo: Cos'è l'Infinity Vision di Avengers Doomsday? Facciamo chiarezza
+    url: https://youtu.be/YozUzZbMO9s
   geopop-Yquveld-AKI:
     canale: geopop
     id: Yquveld-AKI
@@ -16962,6 +17002,11 @@ video:
     id: f3bi1DrM1dY
     titolo: The explanation of the Geopop logo
     url: https://youtu.be/f3bi1DrM1dY
+  geopop-f9r3H8YTp-4:
+    canale: geopop
+    id: f9r3H8YTp-4
+    titolo: Prova e collaudo di una nuova linea dell'Alta Velocità, cosa succede prima di aprire al pubblico
+    url: https://youtu.be/f9r3H8YTp-4
   geopop-fB9CFe5-yR8:
     canale: geopop
     id: fB9CFe5-yR8
@@ -17657,6 +17702,11 @@ video:
     id: lXShCEYUvjc
     titolo: Bhopal, the 3D reconstruction of the worst industrial disaster in history
     url: https://youtu.be/lXShCEYUvjc
+  geopop-lYPL-wT7yhc:
+    canale: geopop
+    id: lYPL-wT7yhc
+    titolo: Abbiamo fatto un po' di domande a.. Luca Parmitano!
+    url: https://youtu.be/lYPL-wT7yhc
   geopop-lZK5Ax4dWJw:
     canale: geopop
     id: lZK5Ax4dWJw
@@ -19902,6 +19952,11 @@ video:
     id: k7R6ei2sGqQ
     titolo: Il rischio maremoto - Io Non Rischio 2023 | Tsunami risk (Italian Civil Protection and INGV)
     url: https://youtu.be/k7R6ei2sGqQ
+  ingv-terremoti-kgj8sxUJGNI:
+    canale: ingv-terremoti
+    id: kgj8sxUJGNI
+    titolo: EP. 4 - INSIDE Speciale 10 anni sequenza sismica in Italia centrale | Il monitoraggio in emergenza
+    url: https://youtu.be/kgj8sxUJGNI
   ingv-terremoti-l1L-etpluYY:
     canale: ingv-terremoti
     id: l1L-etpluYY
@@ -24507,6 +24562,11 @@ video:
     id: RmeVkij9rT0
     titolo: Traces of water on Mars
     url: https://youtu.be/RmeVkij9rT0
+  link4universe-Rx58i50B-b0:
+    canale: link4universe
+    id: Rx58i50B-b0
+    titolo: LIVE - SpaceX - STARSHIP LANCIO E RECUPERO 16
+    url: https://youtu.be/Rx58i50B-b0
   link4universe-RxEIu4xBmAk:
     canale: link4universe
     id: RxEIu4xBmAk
@@ -26477,6 +26537,11 @@ video:
     id: ktz0_S2DTo4
     titolo: What was the first meal on the Moon?
     url: https://youtu.be/ktz0_S2DTo4
+  link4universe-l-s3-uQFJqk:
+    canale: link4universe
+    id: l-s3-uQFJqk
+    titolo: LIVE - SpaceX - STARSHIP LANCIO E RECUPERO 16
+    url: https://youtu.be/l-s3-uQFJqk
   link4universe-l1vof-r4py8:
     canale: link4universe
     id: l1vof-r4py8
@@ -28032,6 +28097,11 @@ video:
     id: 1guGiS4HYQ4
     titolo: 'Meerkats - le sentinelle del deserto: Le prima caccia'
     url: https://youtu.be/1guGiS4HYQ4
+  natgeo-italia-1iVMdQpBAjY:
+    canale: natgeo-italia
+    id: 1iVMdQpBAjY
+    titolo: Ascoltare i versi dei lemuri più grandi del mondo può aiutarci a salvarli dall'estinzione
+    url: https://youtu.be/1iVMdQpBAjY
   natgeo-italia-1qgtASSXbC4:
     canale: natgeo-italia
     id: 1qgtASSXbC4
@@ -31862,6 +31932,11 @@ video:
     id: 3GNXvnjR_hg
     titolo: Bayesian, riemerge anche l'albero del veliero.
     url: https://youtu.be/3GNXvnjR_hg
+  rai-news-3JdL2T5YK2c:
+    canale: rai-news
+    id: 3JdL2T5YK2c
+    titolo: 'Iran, a 13 anni sfida il regime: Arefeh invade il campo senza velo per abbracciare il suo idolo'
+    url: https://youtu.be/3JdL2T5YK2c
   rai-news-3KU3pX6eybw:
     canale: rai-news
     id: 3KU3pX6eybw
@@ -33417,6 +33492,11 @@ video:
     id: CaKFWu5qU8s
     titolo: '"Io, vittima da 12 anni dei siti sessisti, inseguita anche sul posto di lavoro”'
     url: https://youtu.be/CaKFWu5qU8s
+  rai-news-CbJY06mwWd8:
+    canale: rai-news
+    id: CbJY06mwWd8
+    titolo: 'Ballando con le stelle: la disco samba di Virginia Raffaele e Antonio Albanese'
+    url: https://youtu.be/CbJY06mwWd8
   rai-news-CcmCfKGUBOY:
     canale: rai-news
     id: CcmCfKGUBOY
@@ -34287,6 +34367,11 @@ video:
     id: HBj4NdITTw4
     titolo: 'A traffic warden and top scorer for the Italian national team, Sister Emilia: "I did my civic duty."'
     url: https://youtu.be/HBj4NdITTw4
+  rai-news-HCuQJe844Ec:
+    canale: rai-news
+    id: HCuQJe844Ec
+    titolo: 'Francesco Totti: “Ho visto tutte le esibizioni, Noemi una donna superlativa”'
+    url: https://youtu.be/HCuQJe844Ec
   rai-news-HD5wDBagGE0:
     canale: rai-news
     id: HD5wDBagGE0
@@ -35842,6 +35927,11 @@ video:
     id: PvyfyStVGww
     titolo: Physicist Cervellati dies after being struck by an e-scooter
     url: https://youtu.be/PvyfyStVGww
+  rai-news-Pyh6gtHaO7k:
+    canale: rai-news
+    id: Pyh6gtHaO7k
+    titolo: Italian News in English - 21/12/2026
+    url: https://youtu.be/Pyh6gtHaO7k
   rai-news-Q0WBWBX-5uU:
     canale: rai-news
     id: Q0WBWBX-5uU
@@ -36697,6 +36787,11 @@ video:
     id: VOoZV98EUZg
     titolo: 'Meloni, press briefing from Seoul: "Avoid escalation over Greenland."'
     url: https://youtu.be/VOoZV98EUZg
+  rai-news-VP0PNnmaYJ8:
+    canale: rai-news
+    id: VP0PNnmaYJ8
+    titolo: 'Ballando con le stelle: Noemi Bocchi e Giovanni Pernice vincono la ventunesima edizione'
+    url: https://youtu.be/VP0PNnmaYJ8
   rai-news-VPOwnKOPS24:
     canale: rai-news
     id: VPOwnKOPS24
@@ -36712,6 +36807,11 @@ video:
     id: VTAVHBLryBY
     titolo: Guardiola on the Italy bench? The blitz by Maldini and Leonardo fires up the fans
     url: https://youtu.be/VTAVHBLryBY
+  rai-news-VTfzWpLNnJw:
+    canale: rai-news
+    id: VTfzWpLNnJw
+    titolo: Libero dopo 20 anni di carcere da innocente, il giudice si commuove
+    url: https://youtu.be/VTfzWpLNnJw
   rai-news-VUB1sOJaTC8:
     canale: rai-news
     id: VUB1sOJaTC8
@@ -37207,6 +37307,11 @@ video:
     id: YOjhnoVHJBI
     titolo: News in English - 1/12/2026
     url: https://youtu.be/YOjhnoVHJBI
+  rai-news-YQ5c1iNNPC4:
+    canale: rai-news
+    id: YQ5c1iNNPC4
+    titolo: 'Due pianisti faccia a faccia suonano lo stesso strumento: la magia del doppio pianoforte a coda'
+    url: https://youtu.be/YQ5c1iNNPC4
   rai-news-YX3bpKHocHU:
     canale: rai-news
     id: YX3bpKHocHU
@@ -37747,6 +37852,11 @@ video:
     id: aefN_iL42EE
     titolo: Genova, la tromba marina spazza via tutto
     url: https://youtu.be/aefN_iL42EE
+  rai-news-afmAtnHg1n8:
+    canale: rai-news
+    id: afmAtnHg1n8
+    titolo: Rockefeller Center, la storia dell'italiano dietro l'albero di Natale
+    url: https://youtu.be/afmAtnHg1n8
   rai-news-aikREZdBkk8:
     canale: rai-news
     id: aikREZdBkk8
@@ -37852,6 +37962,11 @@ video:
     id: bJqnZr1gn0A
     titolo: 'MappaMondi: From the US vote to the world: what changes if Trump loses Congress'
     url: https://youtu.be/bJqnZr1gn0A
+  rai-news-bM_Foedjcvk:
+    canale: rai-news
+    id: bM_Foedjcvk
+    titolo: 'Neel Nanda lascia Google: serve un freno all''IA per creare sistemi di controllo'
+    url: https://youtu.be/bM_Foedjcvk
   rai-news-bN7bxGeIUME:
     canale: rai-news
     id: bN7bxGeIUME
@@ -38177,6 +38292,11 @@ video:
     id: dEYua_OQaIE
     titolo: 'La fine dei Ferragnez e l''impatto sul mondo degli influencer: meno followers più autenticità'
     url: https://youtu.be/dEYua_OQaIE
+  rai-news-dGh7JeuZ8bw:
+    canale: rai-news
+    id: dGh7JeuZ8bw
+    titolo: 'La strada scompare nel bianco della neve: è l''effetto whiteout'
+    url: https://youtu.be/dGh7JeuZ8bw
   rai-news-dGrlZWsFnQE:
     canale: rai-news
     id: dGrlZWsFnQE
@@ -38517,6 +38637,11 @@ video:
     id: fMahErTwP6c
     titolo: 'Romics 2026, Luca Bellagamba: i mostri immaginari? Ci piace crederci'
     url: https://youtu.be/fMahErTwP6c
+  rai-news-fNx07F1pA9Y:
+    canale: rai-news
+    id: fNx07F1pA9Y
+    titolo: Kimi Antonelli da Papa Leone XIV, gli regala un casco e gli chiede un autografo
+    url: https://youtu.be/fNx07F1pA9Y
   rai-news-fOf3Gdag9Nk:
     canale: rai-news
     id: fOf3Gdag9Nk
@@ -39167,6 +39292,11 @@ video:
     id: jVHcC3iIRuA
     titolo: 'The Pope''s surprise announcement: "I am having surgery in the coming days for a lung nodule"'
     url: https://youtu.be/jVHcC3iIRuA
+  rai-news-jWEmghZq1tw:
+    canale: rai-news
+    id: jWEmghZq1tw
+    titolo: 'Dolomiti: a Cortina la neve scende abbondante e in pista fanno capolino i camosci'
+    url: https://youtu.be/jWEmghZq1tw
   rai-news-jWkcGgkbmBQ:
     canale: rai-news
     id: jWkcGgkbmBQ
@@ -39227,6 +39357,11 @@ video:
     id: jpHb3wdGNaM
     titolo: 'Lady Bezos, Katy Perry and others float in zero gravity: "Wow, look at the moon!"'
     url: https://youtu.be/jpHb3wdGNaM
+  rai-news-jpkZxfySgCE:
+    canale: rai-news
+    id: jpkZxfySgCE
+    titolo: OpenAI, gli agenti IA organizzano nozze virtuali e creano una “figlia”
+    url: https://youtu.be/jpkZxfySgCE
   rai-news-jtGee0CDCAU:
     canale: rai-news
     id: jtGee0CDCAU
@@ -39982,6 +40117,11 @@ video:
     id: o6gFYiGBuW4
     titolo: 3 settembre 1982. L'omicidio del generale Dalla Chiesa
     url: https://youtu.be/o6gFYiGBuW4
+  rai-news-o8TJKw-9IxA:
+    canale: rai-news
+    id: o8TJKw-9IxA
+    titolo: 'Ballando con le stelle: Noemi Bocchi e Giovanni Pernice vincono la ventunesima edizione'
+    url: https://youtu.be/o8TJKw-9IxA
   rai-news-oBxzhX8Kv90:
     canale: rai-news
     id: oBxzhX8Kv90
@@ -41642,6 +41782,11 @@ video:
     id: xPoyjTtiGe0
     titolo: 'The Atlantic route emergency: Canary Islands, more landings and shipwrecks'
     url: https://youtu.be/xPoyjTtiGe0
+  rai-news-xTro6OVx-ig:
+    canale: rai-news
+    id: xTro6OVx-ig
+    titolo: 'Noemi Bocchi si infortuna in finale, Pernice: “Ha una contrattura alla gamba”'
+    url: https://youtu.be/xTro6OVx-ig
   rai-news-xUEEK0hxA6k:
     canale: rai-news
     id: xUEEK0hxA6k
@@ -42107,6 +42252,11 @@ video:
     id: 3WlKK07RGzY
     titolo: 'Un terremoto al giorno: 11 gennaio'
     url: https://youtu.be/3WlKK07RGzY
+  solarino-sismologo-3coCC-s_43I:
+    canale: solarino-sismologo
+    id: 3coCC-s_43I
+    titolo: Paesi abbandonati
+    url: https://youtu.be/3coCC-s_43I
   solarino-sismologo-4SVQtWGdYQ0:
     canale: solarino-sismologo
     id: 4SVQtWGdYQ0
@@ -42167,6 +42317,11 @@ video:
     id: 95nUCcgU84I
     titolo: Terremoti in pillole 21. Notte o giorno?
     url: https://youtu.be/95nUCcgU84I
+  solarino-sismologo-9QAT33dQeVc:
+    canale: solarino-sismologo
+    id: 9QAT33dQeVc
+    titolo: I miei follower sono differenti
+    url: https://youtu.be/9QAT33dQeVc
   solarino-sismologo-9bPC1Sn-Rxw:
     canale: solarino-sismologo
     id: 9bPC1Sn-Rxw
@@ -42177,6 +42332,11 @@ video:
     id: A2RnB_U337c
     titolo: 'Dove e quanto: gennaio 2025'
     url: https://youtu.be/A2RnB_U337c
+  solarino-sismologo-AdSprkAahwU:
+    canale: solarino-sismologo
+    id: AdSprkAahwU
+    titolo: Quanto "costa" un terremoto?
+    url: https://youtu.be/AdSprkAahwU
   solarino-sismologo-Bmv-4kjPWZ8:
     canale: solarino-sismologo
     id: Bmv-4kjPWZ8
@@ -42307,6 +42467,16 @@ video:
     id: KXzZ5LJvsX8
     titolo: La differenza tra magnitudo ed intensità...spiegata con una radio
     url: https://youtu.be/KXzZ5LJvsX8
+  solarino-sismologo-Kssy96LOLWQ:
+    canale: solarino-sismologo
+    id: Kssy96LOLWQ
+    titolo: Veloce come un'onda P
+    url: https://youtu.be/Kssy96LOLWQ
+  solarino-sismologo-LMddcxDGf5k:
+    canale: solarino-sismologo
+    id: LMddcxDGf5k
+    titolo: La magnitudo....0....10....o no?
+    url: https://youtu.be/LMddcxDGf5k
   solarino-sismologo-M5ChTBIc3iw:
     canale: solarino-sismologo
     id: M5ChTBIc3iw
