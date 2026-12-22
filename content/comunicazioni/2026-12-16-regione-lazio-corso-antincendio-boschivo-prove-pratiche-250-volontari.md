@@ -9,6 +9,7 @@ autore: "Gruppo Comunale Volontari PC Genzano"
 image: "/images/2026-12-16-regione-lazio-corso-antincendio-boschivo-prove-pratiche-250-volontari.webp"
 image_alt: "Cover dell'articolo: Antincendio boschivo, dal 17 al 19 dicembre le prove pratiche per 250 volontari del Lazio"
 scadenza: "2026-12-19"
+archiviato: true
 area: ""
 social_citazione: "Dal 17 al 19 dicembre circa 250 volontari di protezione civile del Lazio fanno le prove pratiche del corso antincendio boschivo, con i Vigili del Fuoco e un elicottero regionale."
 social_punti:
