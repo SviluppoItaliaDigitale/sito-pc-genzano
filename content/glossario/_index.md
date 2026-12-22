@@ -34,6 +34,9 @@ Luogo sicuro dove la popolazione può radunarsi nelle prime fasi di un'emergenza
 Accordo europeo sul trasporto internazionale di merci pericolose su strada. Regola le autocisterne e i colli con targa arancione e codici numerici di pericolo. Per la ferrovia esiste l'equivalente RID.
 *Approfondisci: [Il rischio chimico-industriale](/conoscere/catalogo-dei-rischi/rischio-chimico-industriale/).*
 
+### ACI {#aci}
+Automobile Club d'Italia. Ente pubblico che si occupa di mobilità e sicurezza stradale e gestisce il servizio di soccorso stradale (803 116). Nei nostri testi compare per il soccorso meccanico in caso di guasto o incidente.
+
 ### AeDES
 Scheda tecnica usata dopo un terremoto da tecnici abilitati per valutare il danno e l'agibilità degli edifici. Serve a stabilire se un edificio può essere usato, se servono limitazioni o se è inagibile.
 *Approfondisci: [Dopo l'emergenza](/conoscere/le-quattro-fasi/dopo-l-emergenza/).*
@@ -51,6 +54,9 @@ Antincendio Boschivo. Comprende prevenzione, avvistamento, contenimento e spegni
 ### Allerta
 Comunicazione preventiva emessa dalle autorità quando sono previsti fenomeni che possono causare criticità. Non indica per forza un'emergenza già in corso. I colori sono verde, giallo, arancione e rosso.
 *Approfondisci: [La scienza del rischio](/conoscere/scienza-del-rischio/).*
+
+### ANSA {#ansa}
+Agenzia Nazionale Stampa Associata. Agenzia di stampa italiana: diffonde notizie alle testate. Nei nostri articoli è indicata come fonte giornalistica, sempre parafrasata e citata in fondo al testo.
 
 ### ANAS {#anas}
 Società del gruppo FS Italiane che gestisce le strade e le autostrade statali italiane (l'acronimo storico deriva dall'ex Azienda Nazionale Autonoma delle Strade). Interviene su viabilità e infrastrutture stradali coinvolte in eventi ed emergenze.
@@ -689,6 +695,9 @@ Mappa che mostra l'intensità di scuotimento del terreno dopo un terremoto, calc
 ### Sistema di allertamento {#sistema-di-allertamento}
 Catena di soggetti (DPC, Centri Funzionali, Comuni) che valutano il rischio e fanno arrivare l'allerta al cittadino. Opera 24 ore su 24, 7 giorni su 7.
 *Approfondisci: [La scienza del rischio](/conoscere/scienza-del-rischio/).*
+
+### SNPA {#snpa}
+Sistema Nazionale a rete per la Protezione dell'Ambiente. Istituito dalla legge 132/2016, riunisce l'ISPRA e le agenzie regionali e delle province autonome per la protezione dell'ambiente (ARPA e APPA). Produce dati e controlli ambientali, che il sito cita come fonte, ad esempio per l'aria e per gli stabilimenti a rischio industriale.
 
 ### SNPC {#snpc}
 Servizio Nazionale della Protezione Civile. L'insieme di Stato, Regioni, Comuni, enti e volontariato che concorrono alle attività di protezione civile in Italia, coordinati dal Dipartimento (D.Lgs. 1/2018).
