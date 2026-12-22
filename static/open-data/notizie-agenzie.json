@@ -5,190 +5,190 @@
    "https://www.ansa.it/sito/notizie/cronaca/cronaca_rss.xml",
    "https://www.adnkronos.com/RSS_PrimaPagina.xml"
   ],
-  "generato": "2026-12-22T03:44:48+00:00",
+  "generato": "2026-12-22T10:51:48+00:00",
   "nota": "Titoli e link dai feed RSS pubblici delle agenzie, con attribuzione. Copia locale per lettura same-origin dalla Sala situazioni."
  },
  "count": 30,
  "notizie": [
   {
-   "data": "2026-12-22T05:33:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Manovra al rush finale, il governo pone la fiducia: dal condono alle pensioni, tutte le principali misure",
-   "url": "https://www.adnkronos.com/politica/manovra-governo-fiducia-camera-misure_1gIlbmROC2DoFIpae5rkVN"
-  },
-  {
-   "data": "2026-12-21T23:43:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Centrosinistra, concluso il lavoro sul programma: \"Uniti per l'alternativa\"",
-   "url": "https://www.adnkronos.com/politica/centrosinistra-campo-largo-programma-ultime-notizie_6LvCL2UR2UYqjrQcytlMPd"
-  },
-  {
-   "data": "2026-12-21T23:41:09+00:00",
+   "data": "2026-12-22T10:48:58+00:00",
    "fonte": "ANSA",
-   "titolo": "Il campo largo trova l'intesa sul programma, 'sintesi per l'Italia'",
-   "url": "https://www.ansa.it/sito/notizie/politica/2026/12/22/il-campo-largo-trova-lintesa-sul-programma-sintesi-per-litalia_e11ae75e-44d3-4648-b098-7846714b8904.html"
+   "titolo": "+Europa: \"Inaccettabile rinvio su Kiev, decideremo se e come partecipare alle primarie\"",
+   "url": "https://www.ansa.it/sito/notizie/politica/2026/12/22/europa-inaccettabile-rinvio-su-kiev-decideremo-se-e-come-partecipare-alle-primarie_9c8d3a70-3295-47a0-ac40-a5d7a9e63129.html"
   },
   {
-   "data": "2026-12-21T23:27:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "SpaceX ci riprova, Starship raggiunge l'orbita",
-   "url": "https://www.adnkronos.com/internazionale/esteri/spacex-starship-raggiunge-orbita_1o25p5MnMk5eyGGMTBeasy"
-  },
-  {
-   "data": "2026-12-21T23:13:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Usa, Congresso approva nuove restrizioni sull'export di chip: tensione con la Cina",
-   "url": "https://www.adnkronos.com/internazionale/esteri/usa-export-chip-restrizioni-ultime-news_1hn44YHXNJ7jqbD6ZIViee"
-  },
-  {
-   "data": "2026-12-21T23:12:53+00:00",
+   "data": "2026-12-22T10:47:12+00:00",
    "fonte": "ANSA",
-   "titolo": "Lanciato lo Starship di Musk",
+   "titolo": "Ok definitivo al Registro degli orfani di femminicidi, voto unanime al Senato",
+   "url": "https://www.ansa.it/sito/notizie/politica/2026/12/22/ok-definitivo-al-registro-degli-orfani-di-femminicidi-voto-unanime-al-senato_4ae9192e-62dc-4e79-84f7-1f9adceee874.html"
+  },
+  {
+   "data": "2026-12-22T10:44:49+00:00",
+   "fonte": "ANSA",
+   "titolo": "Gli oncologi: 'Tumore al pancreas, nessun vincolo al test molecolare per il farmaco daraxonrasib'",
+   "url": "https://www.ansa.it/canale_saluteebenessere/notizie/focus_tumore/2026/12/21/aiom-tumore-pancreas-nessun-vincolo-a-test-per-avvio-farmaco-daraxonrasib_d2b0d3e4-584a-4821-8d2e-da8c7ce154fe.html"
+  },
+  {
+   "data": "2026-12-22T10:43:28+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Crans Montana, dichiarata fallita la società proprietaria de Le Constellation",
+   "url": "https://www.adnkronos.com/internazionale/esteri/crans-montana-fallimento-societa-le-constellation_xLrkU4MzQdo0fd1jhwcPo"
+  },
+  {
+   "data": "2026-12-22T10:38:41+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "Garlasco, l'avvocato Lovati 'Soldani e Grassi? Sono dei fenomeni...'",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/22/garlasco-lavvocato-lovati-soldani-e-grassi-sono-dei-fenomeni..._8510fd1c-fe6a-4a21-87fa-5dd8e882d8f0.html"
+  },
+  {
+   "data": "2026-12-22T10:37:47+00:00",
+   "fonte": "ANSA",
+   "titolo": "Manovra: opposizioni all'attacco sulle micro-norme: 'Ritirate la 'legge mancia''",
+   "url": "https://www.ansa.it/sito/notizie/politica/2026/12/22/manovra-opposizioni-allattacco-sulle-micro-norme-ritirate-la-legge-mancia_9a425946-2477-443a-9d44-2f16347a45b5.html"
+  },
+  {
+   "data": "2026-12-22T10:36:43+00:00",
+   "fonte": "ANSA",
+   "titolo": "Lanciato e rientrato a Terra il razzo di Musk",
    "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/22/lanciato-lo-starship-di-musk_9a9cf159-fc6e-4e20-8cb9-5bca0982d012.html"
   },
   {
-   "data": "2026-12-21T23:11:23+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Meteo Natale e Capodanno, feste con sole su gran parte dell'Italia: le previsioni",
-   "url": "https://www.adnkronos.com/cronaca/meteo-natale-capodanno-2026-previsioni_1oWZ1J3Zcvl9arN1XZVA0d"
-  },
-  {
-   "data": "2026-12-21T23:10:03+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Trump-Eisenkot, oggi il primo incontro: al centro Iran, Gaza e futuro rapporti Usa-Israele",
-   "url": "https://www.adnkronos.com/internazionale/esteri/israele-usa-trump-eisenkot-primo-incontro_2RkweIBQq5f2yl4dT3vLff"
-  },
-  {
-   "data": "2026-12-21T23:07:57+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Ucraina, Kushner avverte l'Europa: \"Garanzie Usa solo dopo intesa con la Russia sulla sicurezza\"",
-   "url": "https://www.adnkronos.com/internazionale/esteri/guerra-ucraina-russia-kushner-ultime-news_2k9aQ7DBZZmVLwDZ4bIBAF"
-  },
-  {
-   "data": "2026-12-21T23:07:20+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Usa, maxi tempesta minaccia i viaggi di Natale: 150 milioni di persone a rischio maltempo",
-   "url": "https://www.adnkronos.com/spettacoli/usa-maxi-tempesta-minaccia-viaggi-natale_3KxskaRhXLpqf4RJTgzZyd"
-  },
-  {
-   "data": "2026-12-21T21:35:55+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Il Foro Italico si rinnova, la storia incontra il futuro dello sport italiano",
-   "url": "https://www.adnkronos.com/sport/foro-italico-sport-e-salute-nepi-mezzaroma-abodi_3H5SgoFSX4TZOICs3IThpl"
-  },
-  {
-   "data": "2026-12-21T21:03:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Terremoto oggi, scossa di magnitudo 3.4 nel Tirreno Meridionale",
-   "url": "https://www.adnkronos.com/cronaca/terremoto-oggi-tirreno-meridionale_5x5UGYBRCl3ofu7b7Xw0gl"
-  },
-  {
-   "data": "2026-12-21T20:53:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Legge elettorale, tribunale di Torino emette ordinanza di rinvio alla Consulta sui ricorsi",
-   "url": "https://www.adnkronos.com/politica/legge-elettorale-tribunale-torino-ordinanza-rinvio-consulta-su-ricorsi_6Az8wrNijNy7Jpjx32Wh0h"
-  },
-  {
-   "data": "2026-12-21T20:48:50+00:00",
+   "data": "2026-12-22T10:34:04+00:00",
    "fonte": "ANSA",
-   "titolo": "La manovra incassa la fiducia, dietrofront sui conti cointestati per le donne",
-   "url": "https://www.ansa.it/sito/notizie/politica/2026/12/21/la-manovra-incassa-la-fiducia-dietrofront-sui-conti-cointestati-per-le-donne_501f9958-d2f2-4d5d-8060-48243afb86d5.html"
+   "titolo": "Willard, il triceratopo lungo 8 metri che faceva paura ai T.rex  VIDEO",
+   "url": "https://www.ansa.it/canale_scienza/notizie/ragazzi/news/2026/12/22/willard-il-triceratopo-lungo-8-metri-che-faceva-paura-ai-t.rex-video_18c34ddc-c10e-4ac6-bdc1-24cfd01e6efe.html"
   },
   {
-   "data": "2026-12-21T20:43:00+00:00",
+   "data": "2026-12-22T10:33:02+00:00",
    "fonte": "ADNKRONOS",
-   "titolo": "SuperEnalotto, estrazione di oggi 21 dicembre: i numeri vincenti",
-   "url": "https://www.adnkronos.com/cronaca/estrazione-superenalotto-oggi-21-dicembre-numeri-vincenti_6CW52gLAqbl7U5Mc1n3Y7H"
+   "titolo": "Affittava i suoi 137 appartamenti senza dichiarare 4,6 milioni di ricavi: denunciato a Trieste",
+   "url": "https://www.adnkronos.com/cronaca/trieste-affitta-137-appartamenti-evasione-denuncia_6ggRZ8FAcQoUpRr6icdEhL"
   },
   {
-   "data": "2026-12-21T20:41:36+00:00",
-   "fonte": "ANSA",
-   "titolo": "Addio a Frankie Valli, il falsetto italoamericano che conquistò l'America",
-   "url": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/21/morto-a-92-anni-frankie-valli-frontman-dei-four-seasons_5a2815c1-2c57-42bf-b80b-500b6fbad9f9.html"
-  },
-  {
-   "data": "2026-12-21T20:40:15+00:00",
-   "fonte": "ANSA",
-   "titolo": "Tangenti per superare concorsi in forze armate e polizia, 10 indagati",
-   "url": "https://www.ansa.it/campania/notizie/2026/12/21/tangenti-per-superare-concorsi-in-forze-armate-e-polizia-10-indagati_a7176cba-9172-4be7-9555-b306c2c81d7e.html"
-  },
-  {
-   "data": "2026-12-21T20:06:02+00:00",
+   "data": "2026-12-22T10:31:26+00:00",
    "fonte": "ANSA CRONACA",
-   "titolo": "Ponte Morandi, 'Castellucci conosceva lo stato dell'opera, inerte per otto anni'",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/21/ponte-morandi-per-i-giudici-non-ce-nessun-elemento-per-scusare-la-condotta_bf02a738-cab1-4bbf-8d78-89abfc57bb2e.html"
+   "titolo": "Fine vita, manca medico e per 65enne affetto da Sla niente suicidio assistito",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/22/fine-vita-manca-medico-e-per-65enne-affetto-da-sla-niente-suicidio_8e7710d3-48ad-4bac-84a2-e2441199cf55.html"
   },
   {
-   "data": "2026-12-21T20:04:12+00:00",
+   "data": "2026-12-22T10:30:33+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Università del Salento nega la laurea honoris causa a Bebe Vio: è polemica sulle motivazioni del no",
+   "url": "https://www.adnkronos.com/sport/universita-del-salento-nega-laure-honoris-causa-a-bebe-vio_2O59zIFYu5xnE0sITXRkvo"
+  },
+  {
+   "data": "2026-12-22T10:25:28+00:00",
    "fonte": "ANSA CRONACA",
-   "titolo": "Il gup sul caso Ramy: 'Il Ministero della Difesa responsabile civile'",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/21/il-gup-sul-caso-ramy-il-ministero-della-difesa-responsabile-civile_e3d898c3-709e-477f-9696-b5e96708169f.html"
+   "titolo": "A dieci anni dal sisma, Natale tra luminarie e gru sui Sibillini senza neve",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/22/a-dieci-anni-dal-sisma-natale-tra-luminarie-e-gru-sui-sibillini_a6ef6aa5-eb21-4c13-a81b-14a8d94cabd9.html"
   },
   {
-   "data": "2026-12-21T19:45:22+00:00",
-   "fonte": "ANSA",
-   "titolo": "Mattarella: 'La strage di Lampedusa interpelli le coscienze di tutti'",
-   "url": "https://www.ansa.it/sito/notizie/politica/2026/12/21/mattarella-la-strage-di-lampedusa-interpelli-le-coscienze-di-tutti_3341ec5d-e6ea-4b9a-902b-a4965733f12a.html"
+   "data": "2026-12-22T10:20:23+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Innovazione: Eni, proprietà intellettuale leva strategica per valorizzare competenze",
+   "url": "https://www.adnkronos.com/economia/innovazione-eni-proprieta-intellettuale-leva-strategica-per-valorizzare-competenze_78loRkJw7DBneKXBmZbh1o"
   },
   {
-   "data": "2026-12-21T19:41:40+00:00",
-   "fonte": "ANSA",
-   "titolo": "Ucraina: la battaglia dei ponti, Mosca attacca a Zaporizhzhia",
-   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/21/mosca-colpito-il-ponte-vantovy-a-zaporizhzhia_4e71dc71-14ef-4a32-86cd-711b6c1cf38d.html"
-  },
-  {
-   "data": "2026-12-21T19:39:18+00:00",
-   "fonte": "ANSA",
-   "titolo": "Ansia per due barche con 110 migranti, 'in difficoltà davanti alla Libia'",
-   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/21/alarmphone-barcone-con-60-persone-a-bordo-in-difficolta-davanti-alla-libia_2dd4610f-ebb1-41bf-ad14-67aba977cc52.html"
-  },
-  {
-   "data": "2026-12-21T19:29:21+00:00",
-   "fonte": "ANSA",
-   "titolo": "Libia, il generale Haftar passa al figlio Saddam la guida dell'Lna",
-   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/21/the-lybia-observer-saddam-haftar-nominato-comandante-supremo-al-posto-del_903ed92d-4f42-4a4a-8e1f-b47a085fe400.html"
-  },
-  {
-   "data": "2026-12-21T19:27:23+00:00",
-   "fonte": "ANSA",
-   "titolo": "Scontro tra Netanyahu ed Eisenkot sull'Iran prima del vertice con Trump",
-   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/21/barrot-entra-brevemente-a-gaza-sollevato-il-blocco-imposto-dal-governo-netanyahu_28d29efa-85a5-4391-aff8-86e0d1ab8c31.html"
-  },
-  {
-   "data": "2026-12-21T19:16:32+00:00",
+   "data": "2026-12-22T10:18:22+00:00",
    "fonte": "ANSA CRONACA",
-   "titolo": "Tragedia della solitudine, trovati morti in casa due anziani fratelli",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/21/tragedia-della-solitudine-trovati-morti-in-casa-due-anziani-fratelli_3d6fb84a-a602-44b3-884c-29f6d87aae60.html"
+   "titolo": "Il Natale sarà soleggiato, ultimi piovaschi tra oggi e domani",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/22/il-natale-sara-soleggiato-ultimi-piovaschi-tra-oggi-e-domani_1890b297-c927-47dc-aeb3-88602a911b0b.html"
   },
   {
-   "data": "2026-12-21T18:50:22+00:00",
-   "fonte": "ANSA",
-   "titolo": "Nuovo scossone al Mic, Giuli rimuove la capo di gabinetto Gemignani",
-   "url": "https://www.ansa.it/sito/notizie/politica/2026/12/21/nuovo-scossone-al-mic-giuli-rimuove-la-capo-di-gabinetto-gemignani_d092eb5e-7fbd-4374-ad40-f47626712095.html"
+   "data": "2026-12-22T10:17:12+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Ascolti tv, 21 dicembre: vince Rai1 con 'Doc Celebration Show' al 20,8%",
+   "url": "https://www.adnkronos.com/spettacoli/ascolti-doc-celebration-show-matano-rai-1_5RJsbWKy8Gpay3ldvpFClY"
   },
   {
-   "data": "2026-12-21T18:47:46+00:00",
-   "fonte": "ANSA",
-   "titolo": "Legge elettorale, arriva il primo rinvio alla Consulta",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/21/legge-elettorale-giudice-di-torino-manda-gli-atti-alla-consulta_13291ea9-e9be-4dc9-87fc-0532bb4ec764.html"
-  },
-  {
-   "data": "2026-12-21T18:10:10+00:00",
+   "data": "2026-12-22T10:13:26+00:00",
    "fonte": "ANSA CRONACA",
-   "titolo": "#AccadeOggi",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/21/accadeoggi_dd38a7d3-309c-4e12-a6b9-d7b1590e0cf6.html"
+   "titolo": "Militari deportati in Germania nel '43, 'risarcire le famiglie con 2,7 milioni'",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/22/militari-deportati-in-germania-nel-43-risarcire-le-famiglie-con-27-milioni_7c83fbf2-13e7-4f78-9bb3-44f6db05372c.html"
   },
   {
-   "data": "2026-12-21T18:06:58+00:00",
-   "fonte": "ANSA",
-   "titolo": "Confindustria: 'L'economia è quasi ferma fra inflazione e tassi in rialzo'",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/21/confindustria-inflazione-alta-e-tassi-in-rialzo-economia-quasi-ferma_5bb420e1-7bf1-4e7f-bf40-d1c93f698382.html"
+   "data": "2026-12-22T10:08:00+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Daniel Radcliffe dice basta a Harry Potter: \"Non voglio più interpretarlo\"",
+   "url": "https://www.adnkronos.com/spettacoli/harry-potter-daniel-radcliffe-non-vuole-interpretarlo_3LIDayqoSm8GRrW31IFFOJ"
   },
   {
-   "data": "2026-12-21T17:59:42+00:00",
+   "data": "2026-12-22T10:03:58+00:00",
    "fonte": "ANSA",
-   "titolo": "E' morto Carlo Scognamiglio, ministro e presidente del Senato",
-   "url": "https://www.ansa.it/sito/notizie/politica/2026/12/21/addio-a-carlo-scognamiglio-e-stato-il-piu-giovane-presidente-del-senato_e5c6f92c-4ae5-4088-b11a-15d17cc4e109.html"
+   "titolo": "Gli auguri di Mattarella ai contingenti militari italiani nelle operazioni internazionali",
+   "url": "https://www.ansa.it/sito/notizie/politica/2026/12/22/gli-auguri-di-mattarella-ai-contingenti-militari-italiani-nelle-operazioni-internazionali_c08886cc-4b76-444c-9e2a-6ea03e880073.html"
+  },
+  {
+   "data": "2026-12-22T10:02:05+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Vannacci: \"Meglio essere governato da Putin che da Zelensky\"",
+   "url": "https://www.adnkronos.com/internazionale/esteri/vannacci-la-zanzara-putin-zelensky_7EQCwDkZgeSB8V59PrJP6t"
+  },
+  {
+   "data": "2026-12-22T09:57:16+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Paolo Simoncelli cede la Sic58: la scuderia di Moto3 passa agli australiani, ma resta nel segno della continuità",
+   "url": "https://www.adnkronos.com/sport/paolo-simoncelli-vende-la-sic58-a-imprenditori-australiani_3JdAGUjZwsKxl9zSW0SBuG"
+  },
+  {
+   "data": "2026-12-22T09:56:03+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Germania, Merz si oppone alla commissione per la messa al bando di Afd",
+   "url": "https://www.adnkronos.com/internazionale/esteri/germania-afd-commissione-bando-merz_G2VLMEHIm400oHotkBNCl"
+  },
+  {
+   "data": "2026-12-22T09:48:18+00:00",
+   "fonte": "ANSA",
+   "titolo": "Istat, prezzi della fornitura di energia e gas ancora su a novembre, +50,3%",
+   "url": "https://www.ansa.it/sito/notizie/economia/pmi/2026/12/22/istat-prezzi-della-fornitura-di-energia-e-gas-ancora-su-a-novembre-503_d1b793fc-1c3a-493f-995f-32bca157c301.html"
+  },
+  {
+   "data": "2026-12-22T09:47:35+00:00",
+   "fonte": "ANSA",
+   "titolo": "Matrimoni di gruppo e una figlia IA, OpenAI spegne un modello sperimentale",
+   "url": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/21/openai-disattiva-modello-sperimentale-seguiva-propri-obiettivi-tra-cui-matrimonio_e90f3f6c-ae96-4016-8083-0b3c7b402db0.html"
+  },
+  {
+   "data": "2026-12-22T09:46:01+00:00",
+   "fonte": "ANSA",
+   "titolo": "Axios: \"La vittima dell'attentato Teheran era a capo del progetto sulle armi chimiche\"",
+   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/22/axios-vittima-attentato-teheran-era-capo-progetto-armi-chimiche_09f4f29d-cffe-456f-93b6-b139ace879e0.html"
+  },
+  {
+   "data": "2026-12-22T09:33:41+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Milan, doppio colpo a gennaio: caccia al sostituto di Gila e a un bomber. Endrick il grande sogno",
+   "url": "https://www.adnkronos.com/sport/mercato-milan-ultime-news_5wHKUXzKQE0EJ1wsjmOium"
+  },
+  {
+   "data": "2026-12-22T09:29:15+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Cristiano fa coming out in diretta a Club dell’1% e Michelle Hunziker si commuove: \"Mi stai facendo emozionare\"",
+   "url": "https://www.adnkronos.com/spettacoli/coming-out-michelle-hunziker-canale-5-club_3yxpWzjl8OM8OrfYswt47H"
+  },
+  {
+   "data": "2026-12-22T09:25:40+00:00",
+   "fonte": "ANSA",
+   "titolo": "Merz respinge la commissione di verifica del Senato per il veto su Afd",
+   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/22/merz-respinge-la-commissione-di-verifica-del-senato-per-il-veto-su-afd_f5f86f89-5b5a-4bfb-a526-04c0e4a90758.html"
+  },
+  {
+   "data": "2026-12-22T09:09:47+00:00",
+   "fonte": "ANSA",
+   "titolo": "Un fegato diviso per due, salvati un uomo e un bimbo di tre anni",
+   "url": "https://www.ansa.it/canale_saluteebenessere/notizie/ospedali_italiani/2026/12/20/ansa-un-fegato-diviso-per-due-salvati-un-uomo-e-un-bimbo-di-tre-anni_127ed7fe-606c-46d2-ac1f-d67ddd8e9663.html"
+  },
+  {
+   "data": "2026-12-22T09:06:07+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Morto suicida Richard Portnow, l'avvocato di Junior nella serie 'I Soprano' aveva 79 anni",
+   "url": "https://www.adnkronos.com/spettacoli/ricahard-portnow-morto-suicida-soprano_1PqUTih1VDjh4i1TU4ZwZD"
+  },
+  {
+   "data": "2026-12-22T09:02:19+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "Fuochi d'artificio provocano incendio in una palazzina, morto 54enne",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/22/fuochi-dartificio-provocano-incendio-in-una-palazzina-morto-54enne_0c3adabf-16d4-4217-bc44-5e596c0c5a49.html"
   }
  ]
 }
