@@ -1,68 +1,29 @@
 {
  "_snapshot": {
-  "generato": "2026-12-21T22:53:58+00:00",
+  "generato": "2026-12-22T03:51:37+00:00",
   "fonte": "MeteoAlarm — EUMETNET, feed ufficiale per l'Italia",
   "fonte_url": "https://meteoalarm.org/",
-  "avvisi": 28,
-  "scaduti_scartati": 19,
-  "in_corso": 14,
+  "avvisi": 25,
+  "scaduti_scartati": 21,
+  "in_corso": 8,
   "avvertenza": "Quadro nazionale, non sostituisce il bollettino di criticità del Dipartimento della Protezione Civile: per Genzano di Roma fa fede la Zona F del bollettino DPC."
  },
  "avvisi": [
   {
-   "in_corso": true,
-   "regione": "Basilicata",
-   "fenomeno": "Pioggia",
-   "livello": "arancione",
-   "evento_originale": "Orange Rain Warning",
-   "severita": "Severe",
-   "certezza": "Likely",
-   "inizio": "2026-12-21T10:00:00+00:00",
-   "fine": "2026-12-21T23:59:00+00:00",
-   "emesso": "2026-12-21T10:22:42+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.261221112241.116"
-  },
-  {
-   "in_corso": true,
-   "regione": "Basilicata",
-   "fenomeno": "Temporali",
-   "livello": "arancione",
-   "evento_originale": "Orange Thunderstorm Warning",
-   "severita": "Severe",
-   "certezza": "Likely",
-   "inizio": "2026-12-21T10:00:00+00:00",
-   "fine": "2026-12-21T23:59:00+00:00",
-   "emesso": "2026-12-21T10:22:42+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.261221112241.115"
-  },
-  {
-   "in_corso": true,
-   "regione": "Calabria",
-   "fenomeno": "Pioggia",
-   "livello": "arancione",
-   "evento_originale": "Orange Rain Warning",
-   "severita": "Severe",
-   "certezza": "Likely",
-   "inizio": "2026-12-21T10:00:00+00:00",
-   "fine": "2026-12-21T23:59:00+00:00",
-   "emesso": "2026-12-21T10:22:42+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.261221112241.118"
-  },
-  {
-   "in_corso": true,
-   "regione": "Calabria",
-   "fenomeno": "Temporali",
-   "livello": "arancione",
-   "evento_originale": "Orange Thunderstorm Warning",
-   "severita": "Severe",
-   "certezza": "Likely",
-   "inizio": "2026-12-21T10:00:00+00:00",
-   "fine": "2026-12-21T23:59:00+00:00",
-   "emesso": "2026-12-21T10:22:42+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.261221112241.117"
-  },
-  {
    "in_corso": false,
+   "regione": "Basilicata",
+   "fenomeno": "Vento",
+   "livello": "gialla",
+   "evento_originale": "Yellow Wind Warning",
+   "severita": "Moderate",
+   "certezza": "Likely",
+   "inizio": "2026-12-23T12:00:00+00:00",
+   "fine": "2026-12-23T22:59:00+00:00",
+   "emesso": "2026-12-21T10:22:42+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.261221112241.139"
+  },
+  {
+   "in_corso": true,
    "regione": "Basilicata",
    "fenomeno": "Temporali",
    "livello": "gialla",
@@ -77,6 +38,45 @@
   {
    "in_corso": false,
    "regione": "Calabria",
+   "fenomeno": "Vento",
+   "livello": "gialla",
+   "evento_originale": "Yellow Wind Warning",
+   "severita": "Moderate",
+   "certezza": "Likely",
+   "inizio": "2026-12-23T12:00:00+00:00",
+   "fine": "2026-12-23T22:59:00+00:00",
+   "emesso": "2026-12-21T10:22:42+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.261221112241.142"
+  },
+  {
+   "in_corso": false,
+   "regione": "Calabria",
+   "fenomeno": "Pioggia",
+   "livello": "gialla",
+   "evento_originale": "Yellow Rain Warning",
+   "severita": "Moderate",
+   "certezza": "Likely",
+   "inizio": "2026-12-23T00:00:00+00:00",
+   "fine": "2026-12-23T22:59:00+00:00",
+   "emesso": "2026-12-21T10:22:42+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.261221112241.141"
+  },
+  {
+   "in_corso": false,
+   "regione": "Calabria",
+   "fenomeno": "Temporali",
+   "livello": "gialla",
+   "evento_originale": "Yellow Thunderstorm Warning",
+   "severita": "Moderate",
+   "certezza": "Likely",
+   "inizio": "2026-12-23T00:00:00+00:00",
+   "fine": "2026-12-23T22:59:00+00:00",
+   "emesso": "2026-12-21T10:22:42+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.261221112241.140"
+  },
+  {
+   "in_corso": true,
+   "regione": "Calabria",
    "fenomeno": "Temporali",
    "livello": "gialla",
    "evento_originale": "Yellow Thunderstorm Warning",
@@ -88,7 +88,7 @@
    "identificativo": "2.49.0.0.380.3.IT.261221112241.128"
   },
   {
-   "in_corso": false,
+   "in_corso": true,
    "regione": "Calabria",
    "fenomeno": "Vento",
    "livello": "gialla",
@@ -101,7 +101,7 @@
    "identificativo": "2.49.0.0.380.3.IT.261221112241.131"
   },
   {
-   "in_corso": false,
+   "in_corso": true,
    "regione": "Calabria",
    "fenomeno": "Pioggia",
    "livello": "gialla",
@@ -127,19 +127,6 @@
    "identificativo": "2.49.0.0.380.3.IT.261221112241.130"
   },
   {
-   "in_corso": true,
-   "regione": "Calabria",
-   "fenomeno": "Vento",
-   "livello": "gialla",
-   "evento_originale": "Yellow Wind Warning",
-   "severita": "Moderate",
-   "certezza": "Likely",
-   "inizio": "2026-12-21T10:00:00+00:00",
-   "fine": "2026-12-21T23:59:00+00:00",
-   "emesso": "2026-12-21T10:22:42+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.261221112241.119"
-  },
-  {
    "in_corso": false,
    "regione": "Campania",
    "fenomeno": "Temporali",
@@ -153,7 +140,7 @@
    "identificativo": "2.49.0.0.380.3.IT.261221112241.127"
   },
   {
-   "in_corso": false,
+   "in_corso": true,
    "regione": "Campania",
    "fenomeno": "Temporali",
    "livello": "gialla",
@@ -164,19 +151,6 @@
    "fine": "2026-12-22T05:59:00+00:00",
    "emesso": "2026-12-21T10:22:42+00:00",
    "identificativo": "2.49.0.0.380.3.IT.261221112241.125"
-  },
-  {
-   "in_corso": true,
-   "regione": "Campania",
-   "fenomeno": "Temporali",
-   "livello": "gialla",
-   "evento_originale": "Yellow Thunderstorm Warning",
-   "severita": "Moderate",
-   "certezza": "Likely",
-   "inizio": "2026-12-21T10:00:00+00:00",
-   "fine": "2026-12-21T23:59:00+00:00",
-   "emesso": "2026-12-21T10:22:42+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.261221112241.113"
   },
   {
    "in_corso": true,
@@ -231,17 +205,69 @@
    "identificativo": "2.49.0.0.380.3.IT.261221112241.123"
   },
   {
-   "in_corso": true,
+   "in_corso": false,
    "regione": "Marche",
    "fenomeno": "Pioggia",
    "livello": "gialla",
    "evento_originale": "Yellow Rain Warning",
    "severita": "Moderate",
    "certezza": "Likely",
-   "inizio": "2026-12-21T18:00:00+00:00",
-   "fine": "2026-12-21T23:59:00+00:00",
+   "inizio": "2026-12-23T00:00:00+00:00",
+   "fine": "2026-12-23T05:59:00+00:00",
    "emesso": "2026-12-21T10:22:42+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.261221112241.110"
+   "identificativo": "2.49.0.0.380.3.IT.261221112241.136"
+  },
+  {
+   "in_corso": false,
+   "regione": "Puglia",
+   "fenomeno": "Vento",
+   "livello": "gialla",
+   "evento_originale": "Yellow Wind Warning",
+   "severita": "Moderate",
+   "certezza": "Likely",
+   "inizio": "2026-12-23T12:00:00+00:00",
+   "fine": "2026-12-23T22:59:00+00:00",
+   "emesso": "2026-12-21T10:22:42+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.261221112241.138"
+  },
+  {
+   "in_corso": false,
+   "regione": "Puglia",
+   "fenomeno": "Temporali",
+   "livello": "gialla",
+   "evento_originale": "Yellow Thunderstorm Warning",
+   "severita": "Moderate",
+   "certezza": "Likely",
+   "inizio": "2026-12-23T06:00:00+00:00",
+   "fine": "2026-12-23T17:59:00+00:00",
+   "emesso": "2026-12-21T10:22:42+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.261221112241.137"
+  },
+  {
+   "in_corso": false,
+   "regione": "Sardegna",
+   "fenomeno": "Vento",
+   "livello": "gialla",
+   "evento_originale": "Yellow Wind Warning",
+   "severita": "Moderate",
+   "certezza": "Likely",
+   "inizio": "2026-12-23T00:00:00+00:00",
+   "fine": "2026-12-23T11:59:00+00:00",
+   "emesso": "2026-12-21T10:22:42+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.261221112241.145"
+  },
+  {
+   "in_corso": false,
+   "regione": "Sardegna",
+   "fenomeno": "Pioggia",
+   "livello": "gialla",
+   "evento_originale": "Yellow Rain Warning",
+   "severita": "Moderate",
+   "certezza": "Likely",
+   "inizio": "2026-12-23T00:00:00+00:00",
+   "fine": "2026-12-23T11:59:00+00:00",
+   "emesso": "2026-12-21T10:22:42+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.261221112241.144"
   },
   {
    "in_corso": false,
@@ -270,20 +296,20 @@
    "identificativo": "2.49.0.0.380.3.IT.261221112241.134"
   },
   {
-   "in_corso": true,
-   "regione": "Sardegna",
-   "fenomeno": "Vento",
+   "in_corso": false,
+   "regione": "Sicilia",
+   "fenomeno": "Pioggia",
    "livello": "gialla",
-   "evento_originale": "Yellow Wind Warning",
+   "evento_originale": "Yellow Rain Warning",
    "severita": "Moderate",
    "certezza": "Likely",
-   "inizio": "2026-12-21T10:00:00+00:00",
-   "fine": "2026-12-21T23:59:00+00:00",
+   "inizio": "2026-12-23T18:00:00+00:00",
+   "fine": "2026-12-23T22:59:00+00:00",
    "emesso": "2026-12-21T10:22:42+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.261221112241.121"
+   "identificativo": "2.49.0.0.380.3.IT.261221112241.143"
   },
   {
-   "in_corso": false,
+   "in_corso": true,
    "regione": "Sicilia",
    "fenomeno": "Temporali",
    "livello": "gialla",
@@ -296,7 +322,7 @@
    "identificativo": "2.49.0.0.380.3.IT.261221112241.132"
   },
   {
-   "in_corso": false,
+   "in_corso": true,
    "regione": "Sicilia",
    "fenomeno": "Pioggia",
    "livello": "gialla",
@@ -307,71 +333,6 @@
    "fine": "2026-12-22T05:59:00+00:00",
    "emesso": "2026-12-21T10:22:42+00:00",
    "identificativo": "2.49.0.0.380.3.IT.261221112241.133"
-  },
-  {
-   "in_corso": true,
-   "regione": "Sicilia",
-   "fenomeno": "Vento",
-   "livello": "gialla",
-   "evento_originale": "Yellow Wind Warning",
-   "severita": "Moderate",
-   "certezza": "Likely",
-   "inizio": "2026-12-21T10:00:00+00:00",
-   "fine": "2026-12-21T23:59:00+00:00",
-   "emesso": "2026-12-21T10:22:42+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.261221112241.120"
-  },
-  {
-   "in_corso": true,
-   "regione": "Sicilia",
-   "fenomeno": "Temporali",
-   "livello": "gialla",
-   "evento_originale": "Yellow Thunderstorm Warning",
-   "severita": "Moderate",
-   "certezza": "Likely",
-   "inizio": "2026-12-21T10:00:00+00:00",
-   "fine": "2026-12-21T23:59:00+00:00",
-   "emesso": "2026-12-21T10:22:42+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.261221112241.114"
-  },
-  {
-   "in_corso": true,
-   "regione": "Toscana",
-   "fenomeno": "Pioggia",
-   "livello": "gialla",
-   "evento_originale": "Yellow Rain Warning",
-   "severita": "Moderate",
-   "certezza": "Likely",
-   "inizio": "2026-12-21T09:00:00+00:00",
-   "fine": "2026-12-21T23:59:00+00:00",
-   "emesso": "2026-12-21T10:22:42+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.261221112241.107"
-  },
-  {
-   "in_corso": true,
-   "regione": "Umbria",
-   "fenomeno": "Pioggia",
-   "livello": "gialla",
-   "evento_originale": "Yellow Rain Warning",
-   "severita": "Moderate",
-   "certezza": "Likely",
-   "inizio": "2026-12-21T09:00:00+00:00",
-   "fine": "2026-12-21T23:59:00+00:00",
-   "emesso": "2026-12-21T10:22:42+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.261221112241.108"
-  },
-  {
-   "in_corso": true,
-   "regione": "Veneto",
-   "fenomeno": "Pioggia",
-   "livello": "gialla",
-   "evento_originale": "Yellow Rain Warning",
-   "severita": "Moderate",
-   "certezza": "Likely",
-   "inizio": "2026-12-21T09:00:00+00:00",
-   "fine": "2026-12-21T23:59:00+00:00",
-   "emesso": "2026-12-21T10:22:42+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.261221112241.106"
   }
  ]
 }

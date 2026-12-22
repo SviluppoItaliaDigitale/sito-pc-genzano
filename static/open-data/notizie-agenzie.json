@@ -5,7 +5,7 @@
    "https://www.ansa.it/sito/notizie/cronaca/cronaca_rss.xml",
    "https://www.adnkronos.com/RSS_PrimaPagina.xml"
   ],
-  "generato": "2026-12-21T22:53:49+00:00",
+  "generato": "2026-12-22T03:44:48+00:00",
   "nota": "Titoli e link dai feed RSS pubblici delle agenzie, con attribuzione. Copia locale per lettura same-origin dalla Sala situazioni."
  },
  "count": 30,
@@ -15,6 +15,60 @@
    "fonte": "ADNKRONOS",
    "titolo": "Manovra al rush finale, il governo pone la fiducia: dal condono alle pensioni, tutte le principali misure",
    "url": "https://www.adnkronos.com/politica/manovra-governo-fiducia-camera-misure_1gIlbmROC2DoFIpae5rkVN"
+  },
+  {
+   "data": "2026-12-21T23:43:00+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Centrosinistra, concluso il lavoro sul programma: \"Uniti per l'alternativa\"",
+   "url": "https://www.adnkronos.com/politica/centrosinistra-campo-largo-programma-ultime-notizie_6LvCL2UR2UYqjrQcytlMPd"
+  },
+  {
+   "data": "2026-12-21T23:41:09+00:00",
+   "fonte": "ANSA",
+   "titolo": "Il campo largo trova l'intesa sul programma, 'sintesi per l'Italia'",
+   "url": "https://www.ansa.it/sito/notizie/politica/2026/12/22/il-campo-largo-trova-lintesa-sul-programma-sintesi-per-litalia_e11ae75e-44d3-4648-b098-7846714b8904.html"
+  },
+  {
+   "data": "2026-12-21T23:27:00+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "SpaceX ci riprova, Starship raggiunge l'orbita",
+   "url": "https://www.adnkronos.com/internazionale/esteri/spacex-starship-raggiunge-orbita_1o25p5MnMk5eyGGMTBeasy"
+  },
+  {
+   "data": "2026-12-21T23:13:00+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Usa, Congresso approva nuove restrizioni sull'export di chip: tensione con la Cina",
+   "url": "https://www.adnkronos.com/internazionale/esteri/usa-export-chip-restrizioni-ultime-news_1hn44YHXNJ7jqbD6ZIViee"
+  },
+  {
+   "data": "2026-12-21T23:12:53+00:00",
+   "fonte": "ANSA",
+   "titolo": "Lanciato lo Starship di Musk",
+   "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/22/lanciato-lo-starship-di-musk_9a9cf159-fc6e-4e20-8cb9-5bca0982d012.html"
+  },
+  {
+   "data": "2026-12-21T23:11:23+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Meteo Natale e Capodanno, feste con sole su gran parte dell'Italia: le previsioni",
+   "url": "https://www.adnkronos.com/cronaca/meteo-natale-capodanno-2026-previsioni_1oWZ1J3Zcvl9arN1XZVA0d"
+  },
+  {
+   "data": "2026-12-21T23:10:03+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Trump-Eisenkot, oggi il primo incontro: al centro Iran, Gaza e futuro rapporti Usa-Israele",
+   "url": "https://www.adnkronos.com/internazionale/esteri/israele-usa-trump-eisenkot-primo-incontro_2RkweIBQq5f2yl4dT3vLff"
+  },
+  {
+   "data": "2026-12-21T23:07:57+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Ucraina, Kushner avverte l'Europa: \"Garanzie Usa solo dopo intesa con la Russia sulla sicurezza\"",
+   "url": "https://www.adnkronos.com/internazionale/esteri/guerra-ucraina-russia-kushner-ultime-news_2k9aQ7DBZZmVLwDZ4bIBAF"
+  },
+  {
+   "data": "2026-12-21T23:07:20+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Usa, maxi tempesta minaccia i viaggi di Natale: 150 milioni di persone a rischio maltempo",
+   "url": "https://www.adnkronos.com/spettacoli/usa-maxi-tempesta-minaccia-viaggi-natale_3KxskaRhXLpqf4RJTgzZyd"
   },
   {
    "data": "2026-12-21T21:35:55+00:00",
@@ -59,12 +113,6 @@
    "url": "https://www.ansa.it/campania/notizie/2026/12/21/tangenti-per-superare-concorsi-in-forze-armate-e-polizia-10-indagati_a7176cba-9172-4be7-9555-b306c2c81d7e.html"
   },
   {
-   "data": "2026-12-21T20:28:03+00:00",
-   "fonte": "ANSA",
-   "titolo": "Il campo largo torna al tavolo per chiudere la partita del programma",
-   "url": "https://www.ansa.it/sito/notizie/politica/2026/12/21/alle-18.30-riunione-dei-capigruppo-sul-programma-del-campo-largo_e11ae75e-44d3-4648-b098-7846714b8904.html"
-  },
-  {
    "data": "2026-12-21T20:06:02+00:00",
    "fonte": "ANSA CRONACA",
    "titolo": "Ponte Morandi, 'Castellucci conosceva lo stato dell'opera, inerte per otto anni'",
@@ -75,12 +123,6 @@
    "fonte": "ANSA CRONACA",
    "titolo": "Il gup sul caso Ramy: 'Il Ministero della Difesa responsabile civile'",
    "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/21/il-gup-sul-caso-ramy-il-ministero-della-difesa-responsabile-civile_e3d898c3-709e-477f-9696-b5e96708169f.html"
-  },
-  {
-   "data": "2026-12-21T20:03:06+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Gazzoli: \"Vivo con un defibrillatore nel petto, quando parte è come una bomba\"",
-   "url": "https://www.adnkronos.com/spettacoli/gazzoli-defibrillatore-passa-dal-bsmt_30mAhXe8iwZvWZtxlbvUT8"
   },
   {
    "data": "2026-12-21T19:45:22+00:00",
@@ -101,12 +143,6 @@
    "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/21/alarmphone-barcone-con-60-persone-a-bordo-in-difficolta-davanti-alla-libia_2dd4610f-ebb1-41bf-ad14-67aba977cc52.html"
   },
   {
-   "data": "2026-12-21T19:38:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Meloni: \"Dicevano che non sapevamo governare, siamo ancora qui\"",
-   "url": "https://www.adnkronos.com/politica/meloni-governo-ultime-dichiarazioni-premier_4Q9wNl0DqbQmi1qOrhlldg"
-  },
-  {
    "data": "2026-12-21T19:29:21+00:00",
    "fonte": "ANSA",
    "titolo": "Libia, il generale Haftar passa al figlio Saddam la guida dell'Lna",
@@ -119,22 +155,10 @@
    "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/21/barrot-entra-brevemente-a-gaza-sollevato-il-blocco-imposto-dal-governo-netanyahu_28d29efa-85a5-4391-aff8-86e0d1ab8c31.html"
   },
   {
-   "data": "2026-12-21T19:23:12+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Sondaggio Tg La7, Fratelli d'Italia e Pd crescono. Campo largo avanti ma centrodestra recupera: il voto oggi",
-   "url": "https://www.adnkronos.com/cronaca/sondaggio-tg-la7-elezioni-voto-oggi_3E3RPqf9wcVuCHyfrI9fFg"
-  },
-  {
    "data": "2026-12-21T19:16:32+00:00",
    "fonte": "ANSA CRONACA",
    "titolo": "Tragedia della solitudine, trovati morti in casa due anziani fratelli",
    "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/21/tragedia-della-solitudine-trovati-morti-in-casa-due-anziani-fratelli_3d6fb84a-a602-44b3-884c-29f6d87aae60.html"
-  },
-  {
-   "data": "2026-12-21T19:09:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Trieste, due anziani fratelli trovati morti in casa: uno si prendeva cura dell'altro costretto a letto",
-   "url": "https://www.adnkronos.com/cronaca/trieste-due-anziani-fratelli-trovati-morti-in-casa_3cvHDSKT6TuhkBaaUC6VLp"
   },
   {
    "data": "2026-12-21T18:50:22+00:00",
@@ -147,24 +171,6 @@
    "fonte": "ANSA",
    "titolo": "Legge elettorale, arriva il primo rinvio alla Consulta",
    "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/21/legge-elettorale-giudice-di-torino-manda-gli-atti-alla-consulta_13291ea9-e9be-4dc9-87fc-0532bb4ec764.html"
-  },
-  {
-   "data": "2026-12-21T18:36:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Castellano (Policlinico Milano): \"Con green dialysis meno 90% di plastica\"",
-   "url": "https://www.adnkronos.com/cronaca/castellano-policlinico-milano-con-green-dialysis-meno-90-di-plastica_3obKgoMaLc0nxyDYsnVPPT"
-  },
-  {
-   "data": "2026-12-21T18:35:46+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Saman Abbas, il papà di nuovo a processo. L'ex fidanzato in aula: \"Volevamo sposarci e andarcene insieme\"",
-   "url": "https://www.adnkronos.com/cronaca/saman-abbas-papa-processo-testimonianza-ex-matrimonio_1YYVPSembRImv7VrQWJ04v"
-  },
-  {
-   "data": "2026-12-21T18:29:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Carrafiello (Policlinico Milano): \"Radiologia interventistica oncologica d’avanguardia\"",
-   "url": "https://www.adnkronos.com/cronaca/carrafiello-policlinico-milano-radiologia-interventistica-oncologica-davanguardia_FgZIPJvf3qQXyJqJHP1mR"
   },
   {
    "data": "2026-12-21T18:10:10+00:00",
@@ -183,12 +189,6 @@
    "fonte": "ANSA",
    "titolo": "E' morto Carlo Scognamiglio, ministro e presidente del Senato",
    "url": "https://www.ansa.it/sito/notizie/politica/2026/12/21/addio-a-carlo-scognamiglio-e-stato-il-piu-giovane-presidente-del-senato_e5c6f92c-4ae5-4088-b11a-15d17cc4e109.html"
-  },
-  {
-   "data": "2026-12-21T17:51:25+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Piantedosi riceve Al Zoubi, 'Libia partner strategico nel Mediterraneo'",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/21/piantedosi-riceve-al-zoubi-libia-partner-strategico-nel-mediterraneo_98e6ab86-1e52-4fef-8c19-1a807835819b.html"
   }
  ]
 }
