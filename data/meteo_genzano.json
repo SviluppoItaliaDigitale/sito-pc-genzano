@@ -1,16 +1,16 @@
 {
-  "aggiornato": "2026-12-22T12:27",
+  "aggiornato": "2026-12-22T13:06",
   "data_lunga": "martedì 22 dicembre 2026",
-  "aggiornato_label": "martedì 22 dicembre 2026, ore 12:27",
+  "aggiornato_label": "martedì 22 dicembre 2026, ore 13:06",
   "alba": "07:33",
   "tramonto": "16:42",
   "corrente": {
-    "temp": 9.1,
-    "percepita": 6.7,
+    "temp": 9.0,
+    "percepita": 6.8,
     "cielo": "Rovesci",
     "icona": "<g><g><ellipse cx=\"28.0\" cy=\"30.1\" rx=\"24.5\" ry=\"11.9\" fill=\"#cfd8e0\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><circle cx=\"17.4\" cy=\"24.8\" r=\"10.9\" fill=\"#cfd8e0\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><circle cx=\"36.4\" cy=\"22.5\" r=\"9.4\" fill=\"#cfd8e0\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><circle cx=\"28.0\" cy=\"18.0\" r=\"10.9\" fill=\"#cfd8e0\" stroke=\"#9aa7b4\" stroke-width=\"1\"/></g><line x1=\"19.0\" y1=\"46.2\" x2=\"16.7\" y2=\"55.2\" stroke=\"#3a78c2\" stroke-width=\"4.4\" stroke-linecap=\"round\"/><line x1=\"28.0\" y1=\"46.2\" x2=\"25.7\" y2=\"55.2\" stroke=\"#3a78c2\" stroke-width=\"4.4\" stroke-linecap=\"round\"/><line x1=\"37.0\" y1=\"46.2\" x2=\"34.7\" y2=\"55.2\" stroke=\"#3a78c2\" stroke-width=\"4.4\" stroke-linecap=\"round\"/></g>",
-    "umidita": 86,
-    "vento": 11,
+    "umidita": 89,
+    "vento": 10,
     "raffiche": 36
   },
   "giorni": [
@@ -21,7 +21,7 @@
       "tmax": 9,
       "tmin": 6,
       "pioggia": 43,
-      "pioggia_mm": 0.9,
+      "pioggia_mm": 1.0,
       "raffiche": 36,
       "uv": 2,
       "uv_label": "basso"
@@ -34,7 +34,7 @@
       "tmin": 7,
       "pioggia": 25,
       "pioggia_mm": 0,
-      "raffiche": 30,
+      "raffiche": 28,
       "uv": 2,
       "uv_label": "basso"
     },
@@ -59,7 +59,7 @@
       "pioggia": 0,
       "pioggia_mm": 0,
       "raffiche": 63,
-      "uv": 2,
+      "uv": 1,
       "uv_label": "basso"
     }
   ],
@@ -73,7 +73,7 @@
     },
     {
       "nome": "Rieti",
-      "tmax": 12,
+      "tmax": 11,
       "tmin": 2,
       "cielo": "Nebbia"
     },
