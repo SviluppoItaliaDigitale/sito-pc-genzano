@@ -54,7 +54,7 @@ Queste schede sono **strumenti operativi pronti da stampare A4** per personale, 
 
 | Scheda | Quando usarla |
 |---|---|
-| [Carta del comfort sensoriale](/formazione/kit-calamita-strutture-sanitarie/18-comfort-sensoriale.html) | Musica, profumi, oggetti, trigger: una revisione Cochrane segnala benefici della musica su umore e comportamento, non sull'agitazione. |
+| [Carta del comfort sensoriale](/formazione/kit-calamita-strutture-sanitarie/18-comfort-sensoriale.html) | Musica, profumi, oggetti, trigger: una revisione Cochrane segnala benefici probabili della musica sui sintomi depressivi e effetto scarso o nullo su agitazione e aggressività. |
 | [Reminiscence box — la scatola dei ricordi](/formazione/kit-calamita-strutture-sanitarie/19-reminiscence-box.html) | Istruzioni per familiari: oggetti che evocano la vita. |
 | [Comunicazione pittografica minima](/formazione/kit-calamita-strutture-sanitarie/20-comunicazione-pittografica-minima.html) | Pittogrammi essenziali per MMSE basso. Caratteri 48pt. |
 
