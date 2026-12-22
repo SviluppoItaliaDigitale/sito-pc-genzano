@@ -4,19 +4,19 @@
   "licenza": "CC BY 4.0",
   "periodo": {
     "dal": "2026-04-04",
-    "al": "2026-12-19",
-    "ultimo_numero": "249/2026"
+    "al": "2026-12-21",
+    "ultimo_numero": "255/2026"
   },
   "nota": "Dati PROVVISORI: censiti solo dall'adozione del nuovo gestionale, non coprono l'intero anno (mancano i mesi precedenti). Aggregati e anonimi, senza dati personali.",
-  "generato_il": "2026-12-20",
+  "generato_il": "2026-12-22",
   "dati": [
     {
-      "automezzo": "AB01 Atego (Mezzo speciale)",
+      "automezzo": "M04 Evo (Pickup)",
       "interventi": 72
     },
     {
-      "automezzo": "M04 Evo (Pickup)",
-      "interventi": 70
+      "automezzo": "AB01 Atego (Mezzo speciale)",
+      "interventi": 72
     },
     {
       "automezzo": "M02 Defender 130 (Pickup)",
