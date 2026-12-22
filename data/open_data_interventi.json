@@ -1,7 +1,7 @@
 {
  "titolo": "Interventi del Gruppo Comunale Volontari di Protezione Civile di Genzano di Roma",
  "fonte": "Registro interventi del Gruppo Comunale Volontari di Protezione Civile di Genzano di Roma, dati aggregati e anonimi",
- "aggiornato": "2026-12-19",
+ "aggiornato": "2026-12-21",
  "testi": {
   "tutto": "tutto il periodo",
   "rivivi": "Rivivi l'attività del Gruppo giorno per giorno"
@@ -1306,6 +1306,16 @@
    "d": "2026-12-19",
    "n": 1,
    "ore": 8.5
+  },
+  {
+   "d": "2026-12-20",
+   "n": 5,
+   "ore": 2.5
+  },
+  {
+   "d": "2026-12-21",
+   "n": 1,
+   "ore": 1.2
   }
  ],
  "serie": {
@@ -1319,7 +1329,7 @@
     "Settembre",
     "Ottobre",
     "Novembre",
-    "Dicembre (fino al 19)"
+    "Dicembre (fino al 21)"
    ],
    "chiavi": [
     "2026-04",
@@ -1346,7 +1356,7 @@
       46,
       48,
       25,
-      3
+      9
      ]
     },
     {
@@ -1362,7 +1372,7 @@
       133.6,
       94.9,
       45.8,
-      13.9
+      17.5
      ]
     },
     {
@@ -1378,7 +1388,7 @@
       977,
       355,
       195,
-      45
+      55
      ]
     }
    ]
@@ -1389,8 +1399,8 @@
     "Alberi/Rami su suolo pubblico",
     "Evento Locale",
     "Oggetti su sede stradale",
-    "Taglio pianta",
     "Allagamento",
+    "Taglio pianta",
     "Attività Coordinamento",
     "Incendio sterpaglie",
     "Servizio tecnico",
@@ -1408,11 +1418,11 @@
      "unita1": "intervento",
      "valori": [
       87,
-      75,
-      25,
+      77,
+      27,
       16,
+      14,
       13,
-      12,
       5,
       5,
       4,
@@ -1431,8 +1441,8 @@
      1,
      0,
      0,
-     7,
      0,
+     7,
      0,
      1,
      3,
@@ -1448,8 +1458,8 @@
      1,
      0,
      1,
-     2,
      0,
+     2,
      0,
      3,
      1,
@@ -1465,8 +1475,8 @@
      2,
      3,
      0,
-     3,
      0,
+     3,
      0,
      1,
      0,
@@ -1499,8 +1509,8 @@
      5,
      2,
      3,
-     1,
      0,
+     1,
      2,
      0,
      0,
@@ -1516,8 +1526,8 @@
      13,
      7,
      3,
-     0,
      2,
+     0,
      1,
      0,
      0,
@@ -1533,8 +1543,8 @@
      24,
      6,
      6,
-     0,
      9,
+     0,
      1,
      0,
      0,
@@ -1550,8 +1560,8 @@
      16,
      5,
      2,
-     0,
      1,
+     0,
      1,
      0,
      0,
@@ -1564,10 +1574,10 @@
     ],
     "2026-12": [
      0,
+     4,
+     3,
+     0,
      2,
-     1,
-     0,
-     0,
      0,
      0,
      0,
@@ -1596,11 +1606,11 @@
      "unita": "interventi",
      "unita1": "intervento",
      "valori": [
-      80,
-      25,
-      49,
-      57,
+      81,
       26,
+      49,
+      60,
+      27,
       11
      ]
     }
@@ -1671,11 +1681,11 @@
      1
     ],
     "2026-12": [
-     2,
-     0,
+     3,
      1,
-     0,
-     0,
+     1,
+     3,
+     1,
      0
     ]
    }
@@ -1699,7 +1709,7 @@
      "unita1": "intervento",
      "valori": [
       72,
-      70,
+      72,
       64,
       57,
       13,
@@ -1801,7 +1811,7 @@
     ],
     "2026-12": [
      0,
-     1,
+     3,
      0,
      0,
      0,
