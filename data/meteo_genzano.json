@@ -1,17 +1,17 @@
 {
-  "aggiornato": "2026-12-22T02:06",
+  "aggiornato": "2026-12-22T03:05",
   "data_lunga": "martedì 22 dicembre 2026",
-  "aggiornato_label": "martedì 22 dicembre 2026, ore 02:06",
+  "aggiornato_label": "martedì 22 dicembre 2026, ore 03:05",
   "alba": "07:33",
   "tramonto": "16:42",
   "corrente": {
-    "temp": 6.6,
-    "percepita": 4.9,
+    "temp": 6.3,
+    "percepita": 4.6,
     "cielo": "Nebbia",
     "icona": "<g><line x1=\"8.8\" y1=\"24.8\" x2=\"47.2\" y2=\"24.8\" stroke=\"#9aa7b4\" stroke-width=\"4.8\" stroke-linecap=\"round\"/><line x1=\"8.8\" y1=\"32.0\" x2=\"47.2\" y2=\"32.0\" stroke=\"#9aa7b4\" stroke-width=\"4.8\" stroke-linecap=\"round\"/><line x1=\"8.8\" y1=\"39.2\" x2=\"47.2\" y2=\"39.2\" stroke=\"#9aa7b4\" stroke-width=\"4.8\" stroke-linecap=\"round\"/></g>",
     "umidita": 97,
     "vento": 5,
-    "raffiche": 15
+    "raffiche": 11
   },
   "giorni": [
     {
