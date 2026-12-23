@@ -14,7 +14,7 @@ allegati: []
 draft: false
 ---
 
-Sono passati **ventidue anni** da quel 26 dicembre 2004. La **mattina di Santo Stefano** resta una delle date scolpite nella memoria mondiale dei disastri naturali. Alle **7:58 ora locale** (le **2:58** del mattino in Italia), al largo della costa nord-occidentale di **Sumatra**, in Indonesia, una scossa sismica di **magnitudo 9.1** — fra le più potenti mai registrate — scosse il fondo dell'**Oceano Indiano** per **oltre otto minuti**.
+Sono passati **ventidue anni** da quel 26 dicembre 2004. La **mattina di Santo Stefano** resta una delle date scolpite nella memoria mondiale dei disastri naturali. Alle **7:58 ora locale** (le **2:58** del mattino in Italia), al largo della costa nord-occidentale di **Sumatra**, in Indonesia, una scossa sismica di **magnitudo 9.1** — fra le più potenti mai registrate — agitò il fondo dell'**Oceano Indiano** per **oltre otto minuti**.
 
 {{< foto src="/images/2026-evento-tsunami-2004-onda.webp"
          alt="L'onda di tsunami che colpisce le coste dell'Oceano Indiano il 26 dicembre 2004"
@@ -24,7 +24,7 @@ Il sisma sollevò un tratto di fondale lungo **1.200 chilometri** generando uno 
 
 In totale, **14 Paesi** affacciati sull'Oceano Indiano furono colpiti. Il bilancio finale fu spaventoso: **oltre 230.000 vittime**, di cui **170.000 nella sola Indonesia** (la provincia di Aceh fu devastata fino a 5 chilometri dall'acqua), **35.000 in Sri Lanka**, **18.000 in India**, **8.000 in Thailandia**. Più di **1.700.000 sfollati**. **Centinaia di migliaia di turisti europei** in vacanza nelle località costiere asiatiche furono colpiti: morirono **543 italiani**, **552 svedesi**, **544 tedeschi**, oltre 100 cittadini di numerosi altri Paesi.
 
-L'**Oceano Indiano**, prima del 26 dicembre 2004, **non aveva un sistema di allerta tsunami**. Per il **Pacifico** esisteva il PTWS (Pacific Tsunami Warning System), creato dopo lo tsunami del 1960 in Cile. Ma sull'Oceano Indiano gli tsunami "non erano un rischio statisticamente rilevante" e nessuno aveva costruito un sistema di rilevamento e allertamento. La conseguenza fu che, anche dopo la registrazione sismica del sisma, **non c'era nessuna catena operativa** per avvisare le coste della Thailandia, Sri Lanka, India in tempo utile.
+L'**Oceano Indiano**, prima del 26 dicembre 2004, **non aveva un sistema di allerta tsunami**. Per il **Pacifico** esisteva il PTWS (Pacific Tsunami Warning System), creato dopo lo tsunami del 1960 in Cile. Ma sull'Oceano Indiano gli tsunami "non erano un rischio statisticamente rilevante" e nessuno aveva costruito un sistema di rilevamento e allertamento. La conseguenza fu che, anche dopo la registrazione sismica del sisma, **non c'era nessuna catena operativa** per avvisare le coste della Thailandia, dello Sri Lanka e dell'India in tempo utile.
 
 Ventidue anni dopo, l'Oceano Indiano ha un sistema di allerta tsunami funzionante, e la lezione del 2004 ha **trasformato** la cultura mondiale del rischio costiero. Il sistema italiano di allertamento tsunami — **SiAM** dell'INGV — è un erede tecnico-operativo di quel cambiamento globale.
 
@@ -78,7 +78,7 @@ Per chi viaggia all'estero in aree a rischio (Asia sud-orientale, Pacifico, Cara
 
 ## Genzano e il rischio tsunami
 
-I **Castelli Romani** sono nell'entroterra laziale e non sono direttamente esposti al rischio tsunami. Ma molti dei nostri concittadini frequentano la **costa laziale tirrenica** (Anzio, Nettuno, Sabaudia, Terracina) o viaggiano in zone tropicali a rischio. La **conoscenza dei segnali e dei comportamenti** è quindi una conoscenza utile anche per chi vive a Genzano di Roma.
+I **Castelli Romani** sono nell'entroterra laziale e non sono direttamente esposti al rischio tsunami. Ma molti dei nostri concittadini frequentano la **costa laziale tirrenica** (Anzio, Nettuno, Sabaudia, Terracina) o viaggiano in zone tropicali a rischio. La **conoscenza dei segnali e dei comportamenti** è quindi utile anche per chi vive a Genzano di Roma.
 
 Per il rischio sismico locale del nostro territorio, vedi [Rischio sismico](/rischi-prevenzione/rischio-sismico/) e gli articoli su Friuli 1976, Centro Italia 2016, San Giuliano 2002.
 
