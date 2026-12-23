@@ -1,6 +1,6 @@
 ---
 title: "23 dicembre: cosa fare oggi"
-date: 2026-12-23
+date: 2026-12-23T00:01:00+01:00
 description: "Consigli semplici per l'ultimo giorno prima della vigilia di Natale."
 badge: "Prevenzione"
 priorita: "normale"

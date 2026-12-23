@@ -4,17 +4,17 @@
   "licenza": "CC BY 4.0",
   "periodo": {
     "dal": "2026-04-04",
-    "al": "2026-12-21",
-    "ultimo_numero": "255/2026"
+    "al": "2026-12-23",
+    "ultimo_numero": "256/2026"
   },
   "nota": "Dati PROVVISORI: censiti solo dall'adozione del nuovo gestionale, non coprono l'intero anno (mancano i mesi precedenti). Aggregati e anonimi, senza dati personali.",
-  "generato_il": "2026-12-22",
+  "generato_il": "2026-12-23",
   "dati": {
-    "Periodo (provvisorio)": "dal 4 aprile 2026 al 21 dicembre 2026",
-    "Interventi registrati": 254,
-    "Interventi con automezzo": 193,
+    "Periodo (provvisorio)": "dal 4 aprile 2026 al 23 dicembre 2026",
+    "Interventi registrati": 255,
+    "Interventi con automezzo": 194,
     "Automezzi impiegati (distinti)": 9,
-    "Ore di intervento totali": 719.1,
-    "Chilometri percorsi totali": 11682
+    "Ore di intervento totali": 721.7,
+    "Chilometri percorsi totali": 11692
   }
 }
