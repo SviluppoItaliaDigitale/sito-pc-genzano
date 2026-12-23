@@ -5,28 +5,64 @@
    "https://www.ansa.it/sito/notizie/cronaca/cronaca_rss.xml",
    "https://www.adnkronos.com/RSS_PrimaPagina.xml"
   ],
-  "generato": "2026-12-22T22:51:07+00:00",
+  "generato": "2026-12-23T03:10:07+00:00",
   "nota": "Titoli e link dai feed RSS pubblici delle agenzie, con attribuzione. Copia locale per lettura same-origin dalla Sala situazioni."
  },
  "count": 30,
  "notizie": [
   {
+   "data": "2026-12-23T02:10:12+00:00",
+   "fonte": "ANSA",
+   "titolo": "Clint Eastwood è morto a 96 anni",
+   "url": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/23/clint-eastwood-e-morto-a-96-anni_7b381c6c-d5de-4d34-9902-e675901f4e8d.html"
+  },
+  {
+   "data": "2026-12-23T01:00:51+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Lazio, festa Supercoppa divisa tra Roma e Milano. E Gattuso 'chiama' i tifosi allo stadio: \"Spero tornino, un peccato non vivere questo momento\"",
+   "url": "https://www.adnkronos.com/sport/lazio-festa-supercoppa-roma-milano_nI1a2ALf7ZC8CHpGb9b46"
+  },
+  {
+   "data": "2026-12-23T00:42:05+00:00",
+   "fonte": "ANSA",
+   "titolo": "Trump, 'nessun piano immediato per l'Iran'",
+   "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/23/trump-nessun-piano-immediato-per-liran_8301934b-7474-4f34-adf1-7d593891bbc6.html"
+  },
+  {
+   "data": "2026-12-22T23:48:09+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "#AccadeOggi",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/22/accadeoggi_dd38a7d3-309c-4e12-a6b9-d7b1590e0cf6.html"
+  },
+  {
+   "data": "2026-12-22T23:37:55+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Intesa nel centrosinistra, ma +Europa rompe sull'Ucraina. Ora primarie al centro del dibattito",
+   "url": "https://www.adnkronos.com/politica/centrosinistra-accordo-campo-largo-ucraina-primarie_1g02clRnSL18pNLOTXYf3v"
+  },
+  {
+   "data": "2026-12-22T23:30:24+00:00",
+   "fonte": "ANSA",
+   "titolo": "La Lazio di Gattuso trionfa in casa Inter, prova di forza ed è Supercoppa",
+   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/23/la-lazio-di-gattuso-trionfa-in-casa-inter-prova-di-forza-ed-e-supercoppa_965ed1ad-9d99-4b8f-8b10-06996bbdd477.html"
+  },
+  {
+   "data": "2026-12-22T23:17:29+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "A Natale 2 italiani su 3 con fastidi gastrointestinali: i 5 consigli salva intestino per le feste",
+   "url": "https://www.adnkronos.com/cronaca/natale-consigli-salva-intestino-fastidi-gastrointestinali_7v5Rx9wExcgldpcGmVzAhv"
+  },
+  {
+   "data": "2026-12-22T23:03:00+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Lotito show dopo il trionfo in Supercoppa Italiana: il presidente della Lazio festeggia in campo con... la 'ref-cam'",
+   "url": "https://www.adnkronos.com/sport/lotito-festa-supercoppa-italiana-lazio-refcam-maglia_fANBgfn1W7lmMCl5xp2JY"
+  },
+  {
    "data": "2026-12-22T22:46:00+00:00",
    "fonte": "ADNKRONOS",
    "titolo": "Coppa del Mondo di sci, Laura Colturi domina lo slalom di Courchevel",
    "url": "https://www.adnkronos.com/sport/coppa-mondo-sci-laura-colturi_5Ew98gWcUiBsX3dY9GWWRA"
-  },
-  {
-   "data": "2026-12-22T22:42:06+00:00",
-   "fonte": "ANSA",
-   "titolo": "La Lazio di Gattuso trionfa in casa Inter, prova di forza ed e' Supercoppa",
-   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/22/la-lazio-di-gattuso-trionfa-in-casa-inter-prova-di-forza-ed-e-supercoppa_965ed1ad-9d99-4b8f-8b10-06996bbdd477.html"
-  },
-  {
-   "data": "2026-12-22T22:39:28+00:00",
-   "fonte": "ANSA",
-   "titolo": "Il governo impugna la legge dell'Umbria sul fine vita",
-   "url": "https://www.ansa.it/sito/notizie/politica/2026/12/22/cdm-il-governo-impugna-la-legge-dellumbria-sul-fine-vita_bee2b1e1-06a5-4115-9886-1381ab445e15.html"
   },
   {
    "data": "2026-12-22T22:23:12+00:00",
@@ -39,12 +75,6 @@
    "fonte": "ADNKRONOS",
    "titolo": "Israele, Trump accoglie Eisenkot: \"Sembra gentile, con lui faremo molto bene\"",
    "url": "https://www.adnkronos.com/internazionale/esteri/israele-usa-incontro-trump-eisenkot_4R2U31123ALJcgy3irX030"
-  },
-  {
-   "data": "2026-12-22T22:20:48+00:00",
-   "fonte": "ANSA",
-   "titolo": "Trump: 'Credo che con Eisenkot andremo molto d'accordo'",
-   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/22/trump-credo-che-con-eisenkot-andremo-molto-daccordo_7cfa161c-6f5b-4cf6-8cf0-232a2f541d03.html"
   },
   {
    "data": "2026-12-22T22:10:14+00:00",
@@ -143,18 +173,6 @@
    "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/22/hanno-ucciso-diego-condannato-lo-staff-medico-di-maradona-_692e010f-59be-4051-92ae-fccfb610911d.html"
   },
   {
-   "data": "2026-12-22T19:05:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "La Lazio vince la Supercoppa Italiana: Inter ko 2-1 con super Isaksen, a San Siro è festa biancoceleste",
-   "url": "https://www.adnkronos.com/sport/inter-lazio-oggi-finale-supercoppa-italiana-live_6oU1uC3JYHIYfmCOs5q7qG"
-  },
-  {
-   "data": "2026-12-22T19:03:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Israele, Trump attacca Netanyahu: \"Sta cercando di sabotare il governo Eisenkot\"",
-   "url": "https://www.adnkronos.com/internazionale/esteri/israele-usa-incontro-trump-eisenkot-netanyahu_2rGGDclYFnckQRXzEOkx7s"
-  },
-  {
    "data": "2026-12-22T19:01:48+00:00",
    "fonte": "ANSA CRONACA",
    "titolo": "Un testimone: 'Vidi la borsa di Borsellino nell'ufficio di La Barbera'",
@@ -171,24 +189,6 @@
    "fonte": "ANSA",
    "titolo": "Via libera definitivo del Cdm alla riforma della legge quadro sull'artigianato",
    "url": "https://www.ansa.it/sito/notizie/politica/2026/12/22/via-libera-definitivo-del-cdm-alla-riforma-della-legge-quadro_b8833d16-d100-46f9-ae5d-a0ce083e830f.html"
-  },
-  {
-   "data": "2026-12-22T18:50:06+00:00",
-   "fonte": "ANSA",
-   "titolo": "Ondata di dimissioni al Mic, ma per il ministero non c'è \"nessun caos\"",
-   "url": "https://www.ansa.it/sito/notizie/cultura/2026/12/22/lascia-anche-la-direttrice-generale-di-gabinetto-del-ministero-della-cultura_e1253f16-987c-43a2-ba44-43ea7846d34a.html"
-  },
-  {
-   "data": "2026-12-22T18:33:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Milleproroghe, nel provvedimento Naspi estesa per ex Alitalia",
-   "url": "https://www.adnkronos.com/economia/milleproroghe-naspi-ex-alitalia_6l8qbnl4Yuj0aL4LCuXpzv"
-  },
-  {
-   "data": "2026-12-22T18:29:12+00:00",
-   "fonte": "ANSA",
-   "titolo": "Recuperato il corpo di un altro bambino a Lampedusa, 20 le vittime",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/22/naufragio-a-lampedusa-recuperato-il-corpo-di-un-bambino_db22fa99-ae73-4ef9-8d11-29cb7c997e4c.html"
   }
  ]
 }

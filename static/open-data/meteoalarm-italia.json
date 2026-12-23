@@ -1,14 +1,27 @@
 {
  "_snapshot": {
-  "generato": "2026-12-22T10:51:59+00:00",
+  "generato": "2026-12-23T03:10:15+00:00",
   "fonte": "MeteoAlarm — EUMETNET, feed ufficiale per l'Italia",
   "fonte_url": "https://meteoalarm.org/",
-  "avvisi": 6,
-  "scaduti_scartati": 24,
-  "in_corso": 0,
+  "avvisi": 9,
+  "scaduti_scartati": 16,
+  "in_corso": 1,
   "avvertenza": "Quadro nazionale, non sostituisce il bollettino di criticità del Dipartimento della Protezione Civile: per Genzano di Roma fa fede la Zona F del bollettino DPC."
  },
  "avvisi": [
+  {
+   "in_corso": false,
+   "regione": "Calabria",
+   "fenomeno": "Vento",
+   "livello": "gialla",
+   "evento_originale": "Yellow Wind Warning",
+   "severita": "Moderate",
+   "certezza": "Likely",
+   "inizio": "2026-12-24T00:00:00+00:00",
+   "fine": "2026-12-24T22:59:00+00:00",
+   "emesso": "2026-12-22T09:51:47+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.261222105147.056"
+  },
   {
    "in_corso": false,
    "regione": "Calabria",
@@ -50,6 +63,19 @@
   },
   {
    "in_corso": false,
+   "regione": "Puglia",
+   "fenomeno": "Vento",
+   "livello": "gialla",
+   "evento_originale": "Yellow Wind Warning",
+   "severita": "Moderate",
+   "certezza": "Likely",
+   "inizio": "2026-12-24T06:00:00+00:00",
+   "fine": "2026-12-24T22:59:00+00:00",
+   "emesso": "2026-12-22T09:51:47+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.261222105147.055"
+  },
+  {
+   "in_corso": true,
    "regione": "Sardegna",
    "fenomeno": "Pioggia",
    "livello": "gialla",
@@ -60,6 +86,19 @@
    "fine": "2026-12-23T11:59:00+00:00",
    "emesso": "2026-12-22T09:51:47+00:00",
    "identificativo": "2.49.0.0.380.3.IT.261222105147.054"
+  },
+  {
+   "in_corso": false,
+   "regione": "Sicilia",
+   "fenomeno": "Vento",
+   "livello": "gialla",
+   "evento_originale": "Yellow Wind Warning",
+   "severita": "Moderate",
+   "certezza": "Likely",
+   "inizio": "2026-12-24T00:00:00+00:00",
+   "fine": "2026-12-24T22:59:00+00:00",
+   "emesso": "2026-12-22T09:51:47+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.261222105147.057"
   },
   {
    "in_corso": false,
