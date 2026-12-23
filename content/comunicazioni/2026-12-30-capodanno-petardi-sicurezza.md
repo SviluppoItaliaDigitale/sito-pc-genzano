@@ -88,8 +88,8 @@ Le età minime le fissa il D.Lgs. 123/2015 (art. 5):
 
 ### Dove
 - **all'aperto**, lontano da case, auto e persone, alla distanza minima di sicurezza scritta sull'etichetta;
-- **lontani** da alberi (incendi boschivi!);
-- **lontani** da auto, garage, finestre;
+- **lontano** da alberi (incendi boschivi!);
+- **lontano** da auto, garage, finestre;
 - **mai** da balconi o terrazzi con altre costruzioni vicine;
 - **mai** verso persone o animali.
 
@@ -160,10 +160,10 @@ I **botti** spaventano molto cani e gatti:
 
 ### Animali persi
 Se il tuo cane/gatto **scappa** per paura:
-- **contatta** canile municipale;
+- **contatta** il canile municipale;
 - **microchip**: controlla che sia registrato e aggiornato;
 - **social locali**: gruppi "animali persi Genzano";
-- **veterinari** zona;
+- **veterinari** della zona;
 - **cerca** nei pressi di casa (spesso non vanno lontano).
 
 ## Fauna selvatica
@@ -192,9 +192,9 @@ Se il tuo cane/gatto **scappa** per paura:
 
 **Trauma da esplosione** (soprattutto mani):
 - **non** rimuovere oggetti conficcati;
-- **comprimi** con panno per fermare emorragia;
+- **comprimi** con un panno per fermare l'emorragia;
 - **solleva** la parte;
-- **chiama 112 immediatamente**.
+- **chiama il 112 immediatamente**.
 
 **Occhio colpito**:
 - **non strofinare**;

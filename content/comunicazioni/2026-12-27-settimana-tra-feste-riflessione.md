@@ -57,7 +57,7 @@ Siamo nella **settimana tra le feste**. Dal **27 al 31 dicembre**. Giorni tradiz
 - **vacanze** brevi fuori casa (se possibile).
 
 ### Per anziani
-- **familiari** rientrati: tornano routine;
+- **familiari** rientrati: tornano alla routine;
 - **ricordi** degli ultimi giorni;
 - **amici** e coetanei;
 - **movimento** fisico (se possibile);
@@ -148,7 +148,7 @@ Siamo nella **settimana tra le feste**. Dal **27 al 31 dicembre**. Giorni tradiz
 - **stretching** al risveglio;
 - **scale** invece di ascensore;
 - **se esistono**: palestre o centri sportivi del territorio;
-- **yoga**, **pilates** anche da casa (YouTube buoni tutorial).
+- **yoga**, **pilates** anche da casa (buoni tutorial su YouTube).
 
 ### Con il freddo
 - **abbigliamento** tecnico;
@@ -193,13 +193,13 @@ Siamo nella **settimana tra le feste**. Dal **27 al 31 dicembre**. Giorni tradiz
 ## La comunità nei giorni di "post-feste"
 
 ### Anziani
-- **familiari** rientrati: routine di solitudine ritorna;
+- **familiari** rientrati: la routine di solitudine ritorna;
 - **visite** di persone vicine;
 - **centri anziani** riaperti (post-feste);
 - **attività** riprendono;
 - **freddo** intenso: attenzione.
 
-### Fragili
+### Persone con fragilità
 - **servizi sociali**: ripresa a pieno regime;
 - **associazioni**: ripresa programma;
 - **accompagnamento** se necessario;
@@ -207,7 +207,7 @@ Siamo nella **settimana tra le feste**. Dal **27 al 31 dicembre**. Giorni tradiz
 
 ### Famiglie
 - **bambini** con genitori rientrati al lavoro (nonni, babysitter);
-- **adolescenti** tempo libero;
+- **adolescenti**: tempo libero;
 - **attività**: cinema, teatro, eventi;
 - **compiti** da non dimenticare.
 
@@ -222,7 +222,7 @@ Molti Comuni limitano o vietano i botti con un'ordinanza del Sindaco. Controlla 
 ## Un tempo prezioso
 
 Questa settimana **sospesa** è **preziosa**:
-- **non fa stretta** al tempo come feste e Capodanno;
+- **non stringe** il tempo come le feste e il Capodanno;
 - **non ha** pressioni specifiche;
 - **permette** il **passaggio** tra un anno e l'altro;
 - **accetta** il rallentamento;

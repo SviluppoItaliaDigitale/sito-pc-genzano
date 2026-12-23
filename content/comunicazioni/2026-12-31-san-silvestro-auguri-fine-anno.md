@@ -35,7 +35,7 @@ A **chiunque** oggi sente che il 2026 è stato un **buon anno**:
 
 A chi invece sente che è stato un **anno difficile**:
 - **non** sei solo;
-- **il 2026** ha portato a tanti **prove**;
+- **il 2026** ha portato a tante **prove**;
 - **c'è sempre** una possibilità di **ripartire**;
 - **il 2027** può essere diverso.
 
@@ -45,7 +45,7 @@ Questa sera, a tavola o nei pensieri, c'è sempre **qualcuno** che **manca**.
 **Parenti** e **amici** che nel 2026 ci hanno **lasciati**:
 - **ricordiamoli** con affetto;
 - **raccontiamoli** ai più giovani;
-- **non** fingiamo non siano esistiti;
+- **non** fingiamo che non siano esistiti;
 - **alziamo** un calice per loro a mezzanotte.
 
 Il **2027** li porterà nel cuore, come ci hanno insegnato.
@@ -56,14 +56,14 @@ Il **2027** li porterà nel cuore, come ci hanno insegnato.
 Per chi organizza:
 - **sicurezza in cucina**: pentole, olio, fornelli;
 - **allergeni** comunicati agli ospiti;
-- **vigilanza** bambini lontani da zone calde;
+- **vigilanza** sui bambini lontani da zone calde;
 - **alcol** moderato (soprattutto se si guida);
 - **rispetto** per chi non beve;
 - **atmosfera** da creare con poco sforzo.
 
 ### Per gli ospiti
 - **anziani**: spostamenti in sicurezza;
-- **bambini**: attenzione al freddo, a petardi, alla stanchezza;
+- **bambini**: attenzione al freddo, ai petardi, alla stanchezza;
 - **invitati fragili**: ambiente adatto;
 - **animali**: protetti dal rumore (vedi ieri).
 
@@ -97,7 +97,7 @@ Per chi organizza:
 ### Perché si mangiano
 - **forma** tonda ricorda le **monete**;
 - **augurio** di **prosperità** per l'anno nuovo;
-- **tradizione** antica, sia in nord che sud;
+- **tradizione** antica, sia al nord che al sud;
 - **si accompagnano** a cotechino, zampone o guancia;
 - **una cucchiaiata** minima per tradizione.
 
@@ -121,15 +121,15 @@ Per chi organizza:
 ### Allergie e intolleranze
 - **verifica** con ospiti;
 - **offri** alternativa;
-- **indica** etichette se preparato confezionato;
+- **indica** le etichette se il prodotto è confezionato;
 - **no** insistenze su diete altrui.
 
 ## Brindisi
 
 ### Spumante e moderazione
 - **un** calice basta;
-- **due** è già al limite;
-- **tre** inizia a essere troppo;
+- **due** sono già al limite;
+- **tre** iniziano a essere troppi;
 - **vino** se preferito;
 - **analcolici**: spumante analcolico, succhi gasati, tisane festive.
 
@@ -137,7 +137,7 @@ Per chi organizza:
 - **mai** alcol, nemmeno un "sorsino";
 - **spumante analcolico**: va benissimo;
 - **brindisi** con loro è bello e educativo;
-- **storia** del capodanno raccontata;
+- **storia** del Capodanno raccontata;
 - **coinvolgimento** in preparativi.
 
 ### Guida
@@ -157,7 +157,7 @@ La notte di Capodanno il **112** smista le chiamate a Vigili del Fuoco, soccorso
 - **infortuni** da petardi;
 - **incidenti** stradali (alcol);
 - **malori** da eccessi;
-- **chiamate** anziani soli.
+- **chiamate** di anziani soli.
 
 Per ogni **emergenza**: **112**.
 
