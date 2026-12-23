@@ -33,9 +33,11 @@ Il 25 novembre 2026 il Consiglio dei ministri (riunione n. 200) ha approvato **i
 - **Emergenze nazionali.** Già con la prima delibera del Consiglio dei ministri che dichiara lo stato di emergenza si possono stanziare risorse per le prime misure economiche di sostegno.
 - **Coordinamento con altre norme.** Il Codice viene allineato alla disciplina su ricostruzione post-calamità, contratti pubblici e meccanismo europeo di protezione civile, con semplificazione delle procedure.
 
-## Aggiornamento del 19 dicembre: le audizioni alla Camera
+## Aggiornamento del 23 dicembre: audizioni svolte, parere entro l'11 gennaio
 
-Lo schema di decreto è all'esame del Parlamento come atto del Governo n. 477. **Lunedì 21 dicembre 2026, alle 13:40**, la Commissione Ambiente della Camera dei deputati svolge le audizioni sulla riforma del Codice. Sono convocati l'Unione delle Province d'Italia, CGIL, CISL e UIL, il Corpo nazionale dei vigili del fuoco, l'Istituto nazionale di geofisica e vulcanologia, l'Associazione nazionale dei comuni italiani, il WWF e la Rete delle professioni tecniche. La seduta si segue in diretta sulla web tv della Camera. Le audizioni servono a raccogliere osservazioni sul testo: non cambiano il Codice in vigore.
+Lo schema di decreto è all'esame del Parlamento come atto del Governo n. 477. Alla Camera la Commissione Ambiente (VIII) ha svolto le audizioni informali in videoconferenza il **16 dicembre** (Autorità di bacino distrettuali, CNR, ISPRA, Coldiretti, CNA e Confartigianato) e il **21 dicembre** (UPI, CGIL, CISL e UIL, Corpo nazionale dei vigili del fuoco, INGV, ANCI, WWF e Rete delle professioni tecniche). Il **22 dicembre** la Commissione Bilancio (V) ha avviato l'esame per i rilievi di sua competenza.
+
+Per il parere della Commissione Ambiente e della Commissione parlamentare per la semplificazione il termine è l'**11 gennaio 2027**. Le audizioni e i pareri servono a raccogliere osservazioni sul testo: non cambiano il Codice in vigore.
 
 ## Che cosa significa per Genzano di Roma
 
@@ -46,5 +48,5 @@ Per sapere che cosa fare in caso di allerta o di emergenza restano valide le ind
 ## Fonti
 
 - Presidenza del Consiglio dei ministri: [Comunicato stampa del Consiglio dei Ministri n. 200](https://www.governo.it/it/articolo/comunicato-stampa-del-consiglio-dei-ministri-n-200/33190), 25 novembre 2026 (consultato il 30 novembre 2026).
-- Camera dei deputati: [Audizioni su codice protezione civile](https://comunicazione.camera.it/archivio-prima-pagina), notizia del 18 dicembre 2026 (consultata il 19 dicembre 2026); [diretta del 21 dicembre](https://webtv.camera.it/evento/33259).
+- Camera dei deputati: [Audizioni su codice protezione civile](https://comunicazione.camera.it/archivio-prima-pagina), notizia del 18 dicembre 2026 (consultata il 19 dicembre 2026); [diretta del 21 dicembre](https://webtv.camera.it/evento/33259); [scheda dell'atto del Governo n. 477](https://www.camera.it/leg19/682?atto=477&tipoAtto=Atto&idLegislatura=19&tab=), iter e audizioni (consultata il 23 dicembre 2026).
 - Normattiva: [legge 10 novembre 2025, n. 167](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2025-11-10;167), pubblicata nella Gazzetta Ufficiale n. 265 del 14 novembre 2025.
