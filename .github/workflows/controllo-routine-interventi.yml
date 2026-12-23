@@ -1,7 +1,7 @@
 name: "🕵️ Controllo della routine degli interventi"
 
-# La routine cloud «Interventi del giorno → open data e articoli» (09:41 e
-# 22:41 italiane) lascia a ogni giro un commento nella issue «Interventi:
+# La routine cloud «Interventi del giorno → open data e articoli» (ogni due
+# ore, dalle 07:41 alle 23:41 italiane) lascia alle 09:41 e alle 23:41 un commento nella issue «Interventi:
 # controllo quotidiano» (punto 6 di riferimenti-interni/routine-prompts/
 # interventi-quotidiani.md). Dal 15 al 20/12/2026 la routine partiva ma si
 # fermava subito (repository non collegato alla sua sessione) e nessuno se ne
