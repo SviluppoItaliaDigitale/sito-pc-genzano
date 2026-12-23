@@ -44,10 +44,9 @@ Il **23 dicembre** è la giornata tradizionalmente dedicata agli **ultimi prepar
 
 ### Surgelati
 - **congelatore** pieno ma non stracolmo (circolazione dell'aria);
-- **scongelamento** programmato per domani;
+- **scongelamento** in frigorifero, mai a temperatura ambiente: comincia in tempo per domani;
 - **ricongelamento** NO;
-- **dopo scongelamento**: consumare entro 24-48h;
-- **cottura** immediata dopo scongelamento se bolliti/fritti.
+- **dopo lo scongelamento**: cuoci e consuma al più presto, seguendo le istruzioni in etichetta.
 
 ## Pulizie
 
@@ -168,7 +167,7 @@ Chi lavora il 23-24 dicembre merita gratitudine. Se entriamo in un negozio, **ri
 ## Salute nei giorni di festa
 
 ### Attenzione a
-- **alcol**: moderazione, soprattutto alla guida;
+- **alcol**: se devi guidare, non bere alcolici;
 - **iperalimentazione**: evitare eccessi;
 - **allergie**: conoscere ingredienti;
 - **diabete**: dolci con attenzione;
@@ -194,14 +193,15 @@ Chi lavora il 23-24 dicembre merita gratitudine. Se entriamo in un negozio, **ri
 - **ustioni** (acqua, olio, forno);
 - **tagli** con coltelli;
 - **intossicazioni** alimentari (cottura inadeguata);
-- **allergie**: shock anafilattico possibile;
+- **allergie**: possibile reazione grave (anafilassi);
 - **incendi** (camino, fornelli).
 
 ### Come reagire
 - **112** per casi gravi;
+- **persona con una reazione allergica grave** (respiro difficile, gonfiore di labbra o lingua, svenimento): chiama subito il **112** e falla stare sdraiata, o seduta se respira male: non farla alzare. Se la persona ha un autoiniettore di adrenalina prescritto dal medico, va usato subito. L'antistaminico non lo sostituisce;
 - **Centro Antiveleni** Policlinico Gemelli: **06 3054343**;
 - **primo soccorso** di base;
-- **farmaci** (antistaminici, paracetamolo) a portata;
+- **farmaci** che usi di solito a portata di mano;
 - **calma** trasmessa ai presenti.
 
 ### Problemi familiari
@@ -243,6 +243,9 @@ Sul nostro sito:
 
 Fonti istituzionali:
 
+- [Istituto Superiore di Sanità — Se guidi non bere](https://www.epicentro.iss.it/alcol/materiali/pieghevoli/se-guidi_non-bere.pdf).
+- [EFSA — Manipolare correttamente gli alimenti](https://www.efsa.europa.eu/it/safe2eat/proper-food-handling).
+- [Italian Resuscitation Council — Linee guida 2025, primo soccorso](https://www.ircouncil.it/wp-content/uploads/2026/04/CAPITOLO_12-PRIMO-SOCCORSO_15.04.2026.pdf).
 - [Vigili del Fuoco](https://www.vigilfuoco.it/).
 - [Centro Antiveleni Roma — Policlinico Gemelli](https://www.policlinicogemelli.it/).
 - [Polizia di Stato — Polizia stradale](https://www.poliziadistato.it/).

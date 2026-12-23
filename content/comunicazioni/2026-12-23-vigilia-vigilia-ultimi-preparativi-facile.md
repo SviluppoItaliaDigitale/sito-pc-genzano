@@ -72,6 +72,7 @@ Il cenone della vigilia di solito ha il pesce. Fai attenzione:
 - Conserva il pesce in frigorifero, sotto i 4 gradi.
 - Cuoci bene il pesce prima di mangiarlo.
 - I resti di pesce vanno mangiati entro 24 ore.
+- Scongela il pesce e la carne in frigorifero. Non lasciarli fuori dal frigorifero.
 
 ### Allergeni
 
@@ -103,7 +104,14 @@ In caso di emergenza chiama il **112** (il numero unico di emergenza).
 
 Se pensi che qualcuno abbia ingerito qualcosa di pericoloso, chiama il Centro Antiveleni del Policlinico Gemelli di Roma al numero **06 3054343**. Risponde sempre, anche di notte.
 
-Tieni a portata di mano antistaminici e paracetamolo.
+### Se qualcuno ha una reazione allergica grave
+
+Alcuni segni sono gravi: respira male, ha le labbra o la lingua gonfie, sviene.
+
+- Chiama subito il **112**.
+- La persona sta sdraiata. Se respira male, sta seduta. Non deve alzarsi.
+- Alcune persone allergiche hanno una penna di adrenalina. L'adrenalina è una medicina che il medico dà per le allergie gravi. Se la persona ha la sua penna, deve usarla subito. Se non riesce, aiutala.
+- Le altre medicine per l'allergia non bastano.
 
 ## Un pensiero
 
