@@ -5,190 +5,190 @@
    "https://www.ansa.it/sito/notizie/cronaca/cronaca_rss.xml",
    "https://www.adnkronos.com/RSS_PrimaPagina.xml"
   ],
-  "generato": "2026-12-23T03:10:07+00:00",
+  "generato": "2026-12-23T10:03:35+00:00",
   "nota": "Titoli e link dai feed RSS pubblici delle agenzie, con attribuzione. Copia locale per lettura same-origin dalla Sala situazioni."
  },
  "count": 30,
  "notizie": [
   {
-   "data": "2026-12-23T02:10:12+00:00",
+   "data": "2026-12-23T09:45:00+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Pescara, ragazza muore accoltellata in strada: sospetti sul padre",
+   "url": "https://www.adnkronos.com/cronaca/pescara-ragazza-muore-accoltellata-in-strada_327J8tenKS4tmAB5RFue4v"
+  },
+  {
+   "data": "2026-12-23T09:39:14+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "Violentò una tredicenne in un minimarket a Torino, l'aggressore in carcere",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/23/violento-una-tredicenne-in-un-minimarket-a-torino-laggressore-in-carcere_c967ce66-ef7b-43e0-a034-47966fb7b856.html"
+  },
+  {
+   "data": "2026-12-23T09:35:41+00:00",
    "fonte": "ANSA",
    "titolo": "Clint Eastwood è morto a 96 anni",
    "url": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/23/clint-eastwood-e-morto-a-96-anni_7b381c6c-d5de-4d34-9902-e675901f4e8d.html"
   },
   {
-   "data": "2026-12-23T01:00:51+00:00",
+   "data": "2026-12-23T09:32:00+00:00",
    "fonte": "ADNKRONOS",
-   "titolo": "Lazio, festa Supercoppa divisa tra Roma e Milano. E Gattuso 'chiama' i tifosi allo stadio: \"Spero tornino, un peccato non vivere questo momento\"",
-   "url": "https://www.adnkronos.com/sport/lazio-festa-supercoppa-roma-milano_nI1a2ALf7ZC8CHpGb9b46"
+   "titolo": "Paolo Villaggio, il figlio Piero e la tossicodipendenza: \"Papà mi portò a San Patrignano con l'inganno\"",
+   "url": "https://www.adnkronos.com/spettacoli/paolo-villaggio-figlio-piero-tossicodipendenza_mNqHGDof3UlX7y2UhL9w9"
   },
   {
-   "data": "2026-12-23T00:42:05+00:00",
+   "data": "2026-12-23T09:29:56+00:00",
    "fonte": "ANSA",
-   "titolo": "Trump, 'nessun piano immediato per l'Iran'",
-   "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/23/trump-nessun-piano-immediato-per-liran_8301934b-7474-4f34-adf1-7d593891bbc6.html"
+   "titolo": "Polizia: 'Mamma e due figlie uccise in un raid russo a Zaporizhzhia, la città sotto assedio'",
+   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/23/media-due-morti-e-18-feriti-in-un-massiccio-attacco-russo-su-kiev_82994d48-e6a9-429e-b652-5c7d024d4189.html"
   },
   {
-   "data": "2026-12-22T23:48:09+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "#AccadeOggi",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/22/accadeoggi_dd38a7d3-309c-4e12-a6b9-d7b1590e0cf6.html"
+   "data": "2026-12-23T09:26:22+00:00",
+   "fonte": "ANSA",
+   "titolo": "Incendio in una casa di riposo nel Comasco, tre morti",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/23/incendio-in-una-casa-di-riposo-nel-comasco-tre-morti-_a9b4fe67-0df5-4848-811d-acf3de40ec4d.html"
   },
   {
-   "data": "2026-12-22T23:37:55+00:00",
+   "data": "2026-12-23T09:10:26+00:00",
    "fonte": "ADNKRONOS",
-   "titolo": "Intesa nel centrosinistra, ma +Europa rompe sull'Ucraina. Ora primarie al centro del dibattito",
-   "url": "https://www.adnkronos.com/politica/centrosinistra-accordo-campo-largo-ucraina-primarie_1g02clRnSL18pNLOTXYf3v"
+   "titolo": "Centrosinistra, Conte: \"Pronto a fare il premier per cambiare l'Italia\"",
+   "url": "https://www.adnkronos.com/politica/conte-schlein-premier-cambiare-italia_23YBd2Lo0I9hD9hI1RIiuF"
   },
   {
-   "data": "2026-12-22T23:30:24+00:00",
+   "data": "2026-12-23T09:09:00+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Braga: \"Premier Time il 18 febbraio, finalmente abbiamo una data\"",
+   "url": "https://www.adnkronos.com/politica/premier-time-18-febbraio-ultime-notizie-politica_2AXEsAPFbZxvO7NSVa4jX0"
+  },
+  {
+   "data": "2026-12-23T08:57:43+00:00",
+   "fonte": "ANSA",
+   "titolo": "Trump vende alla sua fondazione la sede della Croce Rossa, l'ira dei dem",
+   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/22/trump-vende-alla-sua-fondazione-la-sede-della-croce-rossa-lira_4762317f-1dd3-4f73-9ddb-eabbf53ded4b.html"
+  },
+  {
+   "data": "2026-12-23T08:57:24+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "Naufragio Lampedusa: in partenza 12 bare, 3 sono di bambini",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/23/naufragio-lampedusa-in-partenza-12-bare-3-sono-di-bambini_1e10a536-baf0-439e-8b0f-e50eb1a022ce.html"
+  },
+  {
+   "data": "2026-12-23T08:55:23+00:00",
    "fonte": "ANSA",
    "titolo": "La Lazio di Gattuso trionfa in casa Inter, prova di forza ed è Supercoppa",
    "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/23/la-lazio-di-gattuso-trionfa-in-casa-inter-prova-di-forza-ed-e-supercoppa_965ed1ad-9d99-4b8f-8b10-06996bbdd477.html"
   },
   {
-   "data": "2026-12-22T23:17:29+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "A Natale 2 italiani su 3 con fastidi gastrointestinali: i 5 consigli salva intestino per le feste",
-   "url": "https://www.adnkronos.com/cronaca/natale-consigli-salva-intestino-fastidi-gastrointestinali_7v5Rx9wExcgldpcGmVzAhv"
+   "data": "2026-12-23T08:54:41+00:00",
+   "fonte": "ANSA",
+   "titolo": "Femminicidio nel Pescarese, una ragazza muore accoltellata in strada",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/23/femminicidio-nel-pescarese-ragazza-muore-accoltellata-in-strada_5461ce06-7856-46e8-afa9-259e27fc67eb.html"
   },
   {
-   "data": "2026-12-22T23:03:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Lotito show dopo il trionfo in Supercoppa Italiana: il presidente della Lazio festeggia in campo con... la 'ref-cam'",
-   "url": "https://www.adnkronos.com/sport/lotito-festa-supercoppa-italiana-lazio-refcam-maglia_fANBgfn1W7lmMCl5xp2JY"
-  },
-  {
-   "data": "2026-12-22T22:46:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Coppa del Mondo di sci, Laura Colturi domina lo slalom di Courchevel",
-   "url": "https://www.adnkronos.com/sport/coppa-mondo-sci-laura-colturi_5Ew98gWcUiBsX3dY9GWWRA"
-  },
-  {
-   "data": "2026-12-22T22:23:12+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Supercoppa Italiana, maxi rissa nel finale di Inter-Lazio: cos'è successo a San Siro",
-   "url": "https://www.adnkronos.com/sport/inter-lazio-rissa-finale-supercoppa-italiana-video_17f60JmtjJZdXQUSxrPFZM"
-  },
-  {
-   "data": "2026-12-22T22:21:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Israele, Trump accoglie Eisenkot: \"Sembra gentile, con lui faremo molto bene\"",
-   "url": "https://www.adnkronos.com/internazionale/esteri/israele-usa-incontro-trump-eisenkot_4R2U31123ALJcgy3irX030"
-  },
-  {
-   "data": "2026-12-22T22:10:14+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Decreto Milleproroghe, ok del Cdm: dalla carta d'identità cartacea agli arretrati dei magistrati",
-   "url": "https://www.adnkronos.com/politica/dl-milleproroghe-misure_7f007G1XHdZ9Zx9U4kMEYG"
-  },
-  {
-   "data": "2026-12-22T21:55:50+00:00",
+   "data": "2026-12-23T08:45:12+00:00",
    "fonte": "ANSA CRONACA",
-   "titolo": "Ragazze morte nel crollo del muro, indagato il proprietario del parcheggio",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/22/ragazze-morte-nel-crollo-del-muro-indagato-il-proprietario-del-parcheggio_e3e1202d-98a8-4922-bcae-6b75a6c38651.html"
+   "titolo": "Bolognesi non impugnerà la condanna a risarcire Colosimo, 'darebbe un alibi'",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/23/bolognesi-non-impugnera-la-condanna-a-risarcire-colosimo-darebbe-un-alibi_bf12ef3f-810c-457e-bf5f-7d3260074c52.html"
   },
   {
-   "data": "2026-12-22T21:30:51+00:00",
-   "fonte": "ANSA",
-   "titolo": "Meloni regala ai ministri un profumo per ambiente, 'auguri, alla settimana prossima'",
-   "url": "https://www.ansa.it/sito/notizie/politica/2026/12/22/meloni-regala-ai-ministri-un-profumo-per-ambiente-auguri-alla-settimana-prossima_279eb9bd-3cff-4100-9776-b68791fd96a9.html"
-  },
-  {
-   "data": "2026-12-22T21:15:31+00:00",
-   "fonte": "ANSA",
-   "titolo": "Anna Ascani ha un lieve malore in Aula durante i lavori per la manovra",
-   "url": "https://www.ansa.it/sito/notizie/politica/2026/12/22/anna-ascani-ha-un-lieve-malore-in-aula-durante-i-lavori-per-la-manovra_5fd923f0-3e8d-4d43-bbce-157ba4631669.html"
-  },
-  {
-   "data": "2026-12-22T21:07:19+00:00",
-   "fonte": "ANSA",
-   "titolo": "Zelensky sente Trump: 'Presto dagli Usa gli intercettori aerei'",
-   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/22/mosca-nuovo-bombardamento-su-un-ponte-a-zaporizhzhia_cc672d80-24e0-4977-9605-2b57cdc04a86.html"
-  },
-  {
-   "data": "2026-12-22T20:57:18+00:00",
+   "data": "2026-12-23T08:43:53+00:00",
    "fonte": "ANSA CRONACA",
-   "titolo": "Ecco i video più visti nel 2026 di ANSA.IT",
+   "titolo": "Ex vertici della sanità trentina indagati per falsa testimonianza sull'ex primario",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/23/ex-vertici-della-sanita-trentina-indagati-per-falsa-testimonianza-sullex-primario_b0cd20e1-bf6d-44cb-bc14-bc9297962af8.html"
+  },
+  {
+   "data": "2026-12-23T08:40:51+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "Femminicidio a Cagliari, ergastolo definitivo per il marito reo confesso",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/23/femminicidio-a-cagliari-ergastolo-definitivo-per-il-marito-reo-confesso_c003deb7-33e9-41c1-b16d-5f3287b5447f.html"
+  },
+  {
+   "data": "2026-12-23T08:27:57+00:00",
+   "fonte": "ANSA",
+   "titolo": "Ecco le 10 notizie più lette del 2026 su ANSA.it",
+   "url": "https://www.ansa.it/sito/notizie/speciali/2026/12/20/ecco-le-10-notizie-piu-lette-del-2026-su-ansa.it_1d68896f-7130-4392-ac23-865a9d00f791.html"
+  },
+  {
+   "data": "2026-12-23T08:27:41+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "Ecco i video più visti nel 2026 di ANSA.it",
    "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/22/ecco-i-video-piu-visti-nel-2026-di-ansa.it_2217d110-0d8a-4bdf-aa8e-8aafe6712b9d.html"
   },
   {
-   "data": "2026-12-22T20:51:44+00:00",
+   "data": "2026-12-23T08:17:25+00:00",
    "fonte": "ANSA",
-   "titolo": "La manovra passa alla Camera. La sfida delle opposizioni: 'Pronti a battervi'",
-   "url": "https://www.ansa.it/sito/notizie/politica/2026/12/22/manovra-ok-allordine-del-giorno-di-fdi-per-modificare-la-norma-su-conti-correnti_9a425946-2477-443a-9d44-2f16347a45b5.html"
+   "titolo": "Cigni neri nella storia: le crisi che hanno sconvolto i mercati e i possibili rischi del 2027",
+   "url": "https://www.ansa.it/native/ansacom/2026/12/23/cigni-neri-nella-storia-le-crisi-che-hanno-sconvolto-i-mercati-e-i-possibili_88a63053-3e9c-4c2d-b691-fe3603ca3538.html"
   },
   {
-   "data": "2026-12-22T20:50:51+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Inter-Lazio, gol di Isaksen da annullare? Cos'è successo in Supercoppa Italiana",
-   "url": "https://www.adnkronos.com/sport/inter-lazio-gol-isaksen-var-proteste-cosa-e-successo_3IifmABCFzwXQ4yjjraZ9M"
-  },
-  {
-   "data": "2026-12-22T20:37:23+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Superenalotto, numeri vincenti oggi 22 dicembre: un 5 vince 149mila euro",
-   "url": "https://www.adnkronos.com/cronaca/superenalotto-numeri-vincenti-oggi-22-dicembre_5DD7WGuaTqB7gdkDIAhCqF"
-  },
-  {
-   "data": "2026-12-22T20:30:05+00:00",
-   "fonte": "ANSA",
-   "titolo": "Election day e Consulta, le variabili per il voto anticipato in primavera",
-   "url": "https://www.ansa.it/sito/notizie/politica/2026/12/22/election-day-e-consulta-le-variabili-per-il-voto-anticipato-in-primavera_68ea1502-8577-4c04-9625-d3792d7d4237.html"
-  },
-  {
-   "data": "2026-12-22T20:15:29+00:00",
-   "fonte": "ANSA",
-   "titolo": "Kiev incrina l'intesa nel campo largo, +Europa minaccia di sfilarsi",
-   "url": "https://www.ansa.it/sito/notizie/politica/2026/12/22/kiev-incrina-lintesa-nel-campo-largo-europa-minaccia-di-sfilarsi_9c8d3a70-3295-47a0-ac40-a5d7a9e63129.html"
-  },
-  {
-   "data": "2026-12-22T20:08:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Manovra, via libera della Camera con 210 sì. Ora la palla passa al Senato",
-   "url": "https://www.adnkronos.com/economia/manovra-2027-voto-finale-camera_2OpjQv24ZLHMCDrDQSWzK5"
-  },
-  {
-   "data": "2026-12-22T20:07:05+00:00",
-   "fonte": "ANSA",
-   "titolo": "Niente laurea honoris causa a Bebe Vio. Rappresentanti degli studenti: \"Pornografia del dolore\"",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/22/niente-laurea-honoris-causa-a-bebe-vio.-studenti-pornografia-del-dolore_481341fc-b292-4686-8a4a-753c31071ef9.html"
-  },
-  {
-   "data": "2026-12-22T19:49:04+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Sport e Salute: 342 mln destinati nel 2027 agli organismi sportivi, oltre 30 mln per progetti sociali",
-   "url": "https://www.adnkronos.com/sport/sport-e-salute-contributi-organismi-sportivi-figc-fitp_653YEZu26NGJAnj1bYBUhs"
-  },
-  {
-   "data": "2026-12-22T19:19:46+00:00",
-   "fonte": "ANSA",
-   "titolo": "IA, streaming e social, come cambiano i consumi digitali degli italiani",
-   "url": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/22/ia-streaming-e-social-come-cambiano-i-consumi-digitali-degli-italiani_b2da9fe8-1560-4b86-bfeb-134dd97ecf2c.html"
-  },
-  {
-   "data": "2026-12-22T19:13:49+00:00",
-   "fonte": "ANSA",
-   "titolo": "'Hanno ucciso Diego', condannato lo staff medico di Maradona",
-   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/22/hanno-ucciso-diego-condannato-lo-staff-medico-di-maradona-_692e010f-59be-4051-92ae-fccfb610911d.html"
-  },
-  {
-   "data": "2026-12-22T19:01:48+00:00",
+   "data": "2026-12-23T08:14:49+00:00",
    "fonte": "ANSA CRONACA",
-   "titolo": "Un testimone: 'Vidi la borsa di Borsellino nell'ufficio di La Barbera'",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/22/un-testimone-vidi-la-borsa-di-borsellino-nellufficio-di-la-barbera_4ab0e522-e61b-4ac4-a2b9-6172a661b487.html"
+   "titolo": "Incendio in residenza per anziani nel Comasco, salite a tre le vittime",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/23/incendio-in-residenza-per-anziani-nel-comasco-salite-a-tre-le-vittime_4150d9d7-6d6b-492d-9510-f14f82675f8f.html"
   },
   {
-   "data": "2026-12-22T18:53:04+00:00",
+   "data": "2026-12-23T08:07:00+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Hollywood piange Clint Eastwood, da Schwarzenegger a Spielberg il ricordo della leggenda del cinema",
+   "url": "https://www.adnkronos.com/spettacoli/clint-eastwood-morto-hollywood-in-lutto_3lj7guGyS8smofiyzIBOex"
+  },
+  {
+   "data": "2026-12-23T08:01:52+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Nappi (Sigo): \"Al centro del congresso la sfida dell’Ai e della denatalità\"",
+   "url": "https://www.adnkronos.com/cronaca/nappi-sigo-al-centro-del-congresso-la-sfida-dellai-e-della-denatalita_ljwbDf53EScHeEKnIMU1k"
+  },
+  {
+   "data": "2026-12-23T08:01:15+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Foggia, al policlinico è nato Sanad da una coppia di Gaza, il medico: \"Madre allo stremo\"",
+   "url": "https://www.adnkronos.com/cronaca/foggia-al-policlinico-e-nato-sanad-da-una-coppia-di-gaza-il-medico-madre-allo-stremo_1Bx05IfJiIHWJx4WRxmI8O"
+  },
+  {
+   "data": "2026-12-23T07:48:14+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Il meteo di Natale, sole al Centro-Nord e un po' di instabilità al Sud",
+   "url": "https://www.adnkronos.com/cronaca/meteo-che-tempo-fara-a-natale_1ujhCRjfTMG8CJDR7cNMxw"
+  },
+  {
+   "data": "2026-12-23T07:32:19+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "I ragazzi di Crans-Montana Italiani dell'anno 2026 per Famiglia Cristiana",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/23/i-ragazzi-di-crans-montana-italiani-dellanno-2026-per-famiglia-cristiana_948d6f98-62f1-4da3-b07f-d88c4676185c.html"
+  },
+  {
+   "data": "2026-12-23T07:30:10+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Scoperto arsenale da guerra in un nascondiglio nel cuore dell'Aspromonte",
+   "url": "https://www.adnkronos.com/cronaca/scoperto-arsenale-da-guerra-aspromonte_rV4Pzj75fxypyxfY8PNM3"
+  },
+  {
+   "data": "2026-12-23T07:21:00+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Ucraina, raid missilistici russi prima della tregua di Natale: 10 morti",
+   "url": "https://www.adnkronos.com/internazionale/esteri/guerra-ucraina-russia-ultime-news-oggi-23-dicembre_3DZyCeRhzSrJrrKpflysgl"
+  },
+  {
+   "data": "2026-12-23T07:19:38+00:00",
+   "fonte": "ANSA",
+   "titolo": "PRIME PAGINE | La Camera approva la manovra con 210 sì, il testo passa al Senato",
+   "url": "https://www.ansa.it/sito/podcast/ansa_voice_daily/2026/12/23/prime-pagine-la-camera-approva-la-manovra-con-210-si-il-testo-passa-al-senato_5ce8d171-2d35-4005-8e9f-4d20511f1fd1.html"
+  },
+  {
+   "data": "2026-12-23T07:02:00+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Terremoto ai Campi Flegrei, sciame sismico con punta di magnitudo 4﻿",
+   "url": "https://www.adnkronos.com/cronaca/terremoto-oggi-napoli-campi-flegrei-sciame-sismico_72RAAt2DiiLcuzPwVTWpnp"
+  },
+  {
+   "data": "2026-12-23T07:01:24+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "Arsenale scoperto in Aspromonte, sequestrate 12 armi e tre bombe a mano",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/23/arsenale-scoperto-in-aspromonte-sequestrate-12-armi-e-tre-bombe-a-mano_fbba8da4-df75-472f-ac93-aecff0881af0.html"
+  },
+  {
+   "data": "2026-12-23T06:49:43+00:00",
    "fonte": "ANSA",
    "titolo": "Il registro degli orfani di femminicidio diventa legge",
    "url": "https://www.ansa.it/sito/notizie/politica/2026/12/22/ok-definitivo-al-registro-degli-orfani-di-femminicidi-voto-unanime-al-senato_4ae9192e-62dc-4e79-84f7-1f9adceee874.html"
-  },
-  {
-   "data": "2026-12-22T18:50:26+00:00",
-   "fonte": "ANSA",
-   "titolo": "Via libera definitivo del Cdm alla riforma della legge quadro sull'artigianato",
-   "url": "https://www.ansa.it/sito/notizie/politica/2026/12/22/via-libera-definitivo-del-cdm-alla-riforma-della-legge-quadro_b8833d16-d100-46f9-ae5d-a0ce083e830f.html"
   }
  ]
 }

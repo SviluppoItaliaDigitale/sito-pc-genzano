@@ -1,6 +1,6 @@
 {
  "_snapshot": {
-  "generato": "2026-12-23T03:10:19+00:00",
+  "generato": "2026-12-23T10:03:50+00:00",
   "fonte": "NASA FIRMS — VIIRS (Suomi-NPP, NOAA-20 e NOAA-21), dati near real-time",
   "fonte_url": "https://firms.modaps.eosdis.nasa.gov/",
   "sensori": [
@@ -9,7 +9,7 @@
    "VIIRS_NOAA21_NRT"
   ],
   "finestra_ore": 24,
-  "punti": 1,
+  "punti": 7,
   "avvertenza": "Un punto caldo non è un incendio confermato: è un'anomalia termica vista dal satellite, che può essere anche una fiaccola industriale, una bruciatura agricola o un falso positivo. La segnalazione al 112 vale su ciò che si vede a terra, non su questa mappa."
  },
  "punti": [
@@ -22,6 +22,72 @@
    "satellite": "N21",
    "affidabilita": "n",
    "potenza_radiativa_mw": 0.85,
+   "giorno_notte": "N"
+  },
+  {
+   "lat": 36.5925,
+   "lon": 10.3163,
+   "data": "2026-12-23",
+   "ora_utc": "141",
+   "sensore": "VIIRS",
+   "satellite": "N20",
+   "affidabilita": "n",
+   "potenza_radiativa_mw": 0.96,
+   "giorno_notte": "N"
+  },
+  {
+   "lat": 43.5403,
+   "lon": 16.4412,
+   "data": "2026-12-23",
+   "ora_utc": "141",
+   "sensore": "VIIRS",
+   "satellite": "N20",
+   "affidabilita": "n",
+   "potenza_radiativa_mw": 0.56,
+   "giorno_notte": "N"
+  },
+  {
+   "lat": 43.7941,
+   "lon": 7.373,
+   "data": "2026-12-23",
+   "ora_utc": "141",
+   "sensore": "VIIRS",
+   "satellite": "N20",
+   "affidabilita": "n",
+   "potenza_radiativa_mw": 1.09,
+   "giorno_notte": "N"
+  },
+  {
+   "lat": 45.459,
+   "lon": 10.4539,
+   "data": "2026-12-23",
+   "ora_utc": "141",
+   "sensore": "VIIRS",
+   "satellite": "N20",
+   "affidabilita": "n",
+   "potenza_radiativa_mw": 1.25,
+   "giorno_notte": "N"
+  },
+  {
+   "lat": 45.4624,
+   "lon": 10.4552,
+   "data": "2026-12-23",
+   "ora_utc": "141",
+   "sensore": "VIIRS",
+   "satellite": "N20",
+   "affidabilita": "n",
+   "potenza_radiativa_mw": 8.38,
+   "giorno_notte": "N"
+  },
+  {
+   "lat": 45.5159,
+   "lon": 10.3444,
+   "data": "2026-12-23",
+   "ora_utc": "141",
+   "sensore": "VIIRS",
+   "satellite": "N20",
+   "affidabilita": "n",
+   "potenza_radiativa_mw": 0.76,
    "giorno_notte": "N"
   }
  ]
