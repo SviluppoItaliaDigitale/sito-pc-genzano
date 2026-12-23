@@ -35,7 +35,7 @@ Il 25 novembre 2026 il Consiglio dei ministri (riunione n. 200) ha approvato **i
 
 ## Aggiornamento del 23 dicembre: audizioni svolte, parere entro l'11 gennaio
 
-Lo schema di decreto è all'esame del Parlamento come atto del Governo n. 477. Alla Camera la Commissione Ambiente (VIII) ha svolto le audizioni informali in videoconferenza il **16 dicembre** (Autorità di bacino distrettuali, CNR, ISPRA, Coldiretti, CNA e Confartigianato) e il **21 dicembre** (UPI, CGIL, CISL e UIL, Corpo nazionale dei vigili del fuoco, INGV, ANCI, WWF e Rete delle professioni tecniche). Il **22 dicembre** la Commissione Bilancio (V) ha avviato l'esame per i rilievi di sua competenza.
+Lo schema di decreto è all'esame del Parlamento come atto del Governo n. 477. Alla Camera la Commissione Ambiente (VIII) ha svolto le audizioni informali in videoconferenza il **16 dicembre** (Autorità di bacino distrettuali, Consiglio nazionale delle ricerche, Istituto superiore per la protezione e la ricerca ambientale, Coldiretti, Confederazione nazionale dell'artigianato e della piccola e media impresa e Confartigianato) e il **21 dicembre** (Unione delle Province d'Italia, CGIL, CISL e UIL, Corpo nazionale dei vigili del fuoco, Istituto nazionale di geofisica e vulcanologia, Associazione nazionale dei comuni italiani, WWF e Rete delle professioni tecniche). Il **22 dicembre** la Commissione Bilancio (V) ha avviato l'esame per i rilievi di sua competenza.
 
 Per il parere della Commissione Ambiente e della Commissione parlamentare per la semplificazione il termine è l'**11 gennaio 2027**. Le audizioni e i pareri servono a raccogliere osservazioni sul testo: non cambiano il Codice in vigore.
 
