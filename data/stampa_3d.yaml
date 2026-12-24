@@ -5,6 +5,8 @@
 # Catalogo e pagina si aggiornano da soli.
 # Regole dei file: quelle di Craftcloud per la stampa FDM (un pezzo per file, millimetri,
 # pareti e tratti delle lettere dentro i minimi), controllate dallo script.
+# «bordo_adesione» = millimetri di «brim» che servono perché il pezzo non si stacchi dal piatto (e «bordo_pezzo», se serve a un pezzo
+# solo): lo verifica scripts/affetta-stampa-3d.py con PrusaSlicer. «provato» = "GG/MM/AAAA" quando qualcuno l'ha stampato e usato.
 # «bandiera» = riquadro del tricolore nel modello [x0, y0, x1, y1], per colorarlo nelle anteprime.
 # Materiale consigliato: PETG, più resistente agli urti e al caldo del PLA (in auto d'estate il PLA si deforma).
 
@@ -586,6 +588,7 @@ oggetti:
     misure: "9,5 × 5,4 cm, per cinture alte fino a 4 cm e spesse fino a 5 mm"
     lunghezza_mm: 95
     peso_g: 42
+    bordo_adesione: 8
     scheda:
       - ["Ingombro", "95 × 54 mm, spesso 15 mm"]
       - ["Peso", "circa 42 g"]
@@ -626,6 +629,7 @@ oggetti:
     misure: "8 × 10,1 cm, barra spessa 4 mm e alta 38 mm"
     lunghezza_mm: 101
     peso_g: 78
+    bordo_adesione: 8
     scheda:
       - ["Ingombro", "80 × 101 mm, sporge 17 mm dalla parete"]
       - ["Peso", "circa 78 g"]
@@ -738,6 +742,7 @@ oggetti:
     misure: "14 × 4,1 cm, profonda 3,9 cm"
     lunghezza_mm: 140
     peso_g: 54
+    bordo_adesione: 5
     scheda:
       - ["Ingombro", "140 mm di larghezza, alta 41 mm, profonda 39 mm"]
       - ["Peso", "circa 54 g"]
@@ -813,6 +818,7 @@ oggetti:
     misure: "5,6 × 1,6 cm, spesso 1,3 cm"
     lunghezza_mm: 56
     peso_g: 11
+    bordo_adesione: 5
     scheda:
       - ["Ingombro", "56 × 16 mm, spesso 13 mm (12 mm di corpo e 1 mm di scritte)"]
       - ["Peso", "circa 11 g"]
@@ -852,6 +858,7 @@ oggetti:
     misure: "6,6 × 7,5 cm, sporge 1,3 cm"
     lunghezza_mm: 75
     peso_g: 42
+    bordo_adesione: 8
     scheda:
       - ["Ingombro", "66 × 75 mm, sporge 13 mm dalla parete"]
       - ["Peso", "circa 42 g"]
@@ -1126,6 +1133,7 @@ oggetti:
     misure: "21,5 × 5 cm, spesso 2,7 cm"
     lunghezza_mm: 215
     peso_g: 80
+    bordo_adesione: 5
     scheda:
       - ["Ingombro", "215 × 50 mm, spesso 27 mm con le scritte"]
       - ["Peso", "circa 80 g"]
@@ -1539,6 +1547,8 @@ oggetti:
     misure: "45,4 × 24 cm montato, alto 5 cm"
     lunghezza_mm: 76
     peso_g: 628
+    bordo_adesione: 5
+    bordo_pezzo: "i rivetti"
     scheda:
       - ["Ingombro", "montato 454 × 240 mm; bordi alti 18 mm, sedi di bicchiere e bottiglietta alte 47 mm dal tavolo, colonnine alte 50 mm; pezzo sinistro 132 × 240 mm, pezzo centrale 181 × 240 mm, pezzo destro 143 × 240 mm; targhetta 76 × 50 mm, spessa 3,6 mm (4,6 mm con le scritte)"]
       - ["Peso", "circa 628 g in tutto: 159 g il pezzo sinistro, 217 g il centrale, 231 g il destro, 17 g la targhetta, 4 g la clip. I pezzi a incastro pesano 161, 218 e 231 g e le cinque chiavette 11 g in tutto"]
@@ -1617,6 +1627,8 @@ oggetti:
     misure: "45,4 × 24 cm montato, alto 5 cm"
     lunghezza_mm: 76
     peso_g: 626
+    bordo_adesione: 5
+    bordo_pezzo: "i rivetti"
     scheda:
       - ["Ingombro", "montato 454 × 240 mm; bordi alti 18 mm, sedi di bicchiere e bottiglietta alte 47 mm dal tavolo, colonnine alte 50 mm; pezzo sinistro 132 × 240 mm, pezzo centrale 181 × 240 mm, pezzo destro 143 × 240 mm; targhetta 76 × 50 mm, spessa 3,6 mm (4,6 mm con le scritte)"]
       - ["Peso", "circa 626 g in tutto: 158 g il pezzo sinistro, 217 g il centrale, 230 g il destro, 17 g la targhetta, 4 g la clip. I pezzi a incastro pesano 160, 218 e 231 g e le cinque chiavette 11 g in tutto"]
@@ -1692,6 +1704,8 @@ oggetti:
     misure: "69,4 × 24 cm montato, alto 5 cm"
     lunghezza_mm: 76
     peso_g: 956
+    bordo_adesione: 5
+    bordo_pezzo: "i rivetti"
     scheda:
       - ["Ingombro", "montato 694 × 240 mm; bordi alti 18 mm, sedi di bicchiere e bottiglietta alte 47 mm dal tavolo, colonnine alte 50 mm; pezzo sinistro 132 × 240 mm, pezzi A e B 130 e 112 × 240 mm, pezzo centrale 181 × 240 mm, pezzo destro 143 × 240 mm; targhetta 76 × 50 mm, spessa 3,6 mm (4,6 mm con le scritte)"]
       - ["Peso", "circa 956 g in tutto: 159 g il pezzo sinistro, 174 g il pezzo A, 155 g il pezzo B, 217 g il centrale, 230 g il destro, 17 g la targhetta, 4 g la clip"]
@@ -1767,6 +1781,8 @@ oggetti:
     misure: "22,0 × 34,8 cm montato, spesso 1,2 cm"
     lunghezza_mm: 126
     peso_g: 465
+    bordo_adesione: 5
+    bordo_pezzo: "la molla"
     scheda:
       - ["Ingombro", "montato 220 × 348 mm, spesso 12,4 mm; ogni metà della tavoletta misura 220 × 174 mm; piastra di giunzione 208 × 40 mm, spessa 4,6 mm; molla 70 × 63 mm, alta 17 mm; targhetta 126 × 15 mm, spessa 3,6 mm (4,6 mm con le scritte)"]
       - ["Peso", "circa 465 g in tutto: 195 g la metà alta, 188 g la metà bassa, 48 g la piastra, 25 g la molla, 9 g la targhetta"]
@@ -1830,6 +1846,8 @@ oggetti:
     misure: "18,6 × 30,1 cm montato, spesso 1,2 cm"
     lunghezza_mm: 126
     peso_g: 367
+    bordo_adesione: 5
+    bordo_pezzo: "la molla"
     scheda:
       - ["Ingombro", "montato 186 × 301 mm, spesso 12,4 mm; ogni metà della tavoletta misura 186 × 151 mm; piastra di giunzione 174 × 40 mm, spessa 4,6 mm; molla 70 × 63 mm, alta 17 mm; targhetta 126 × 15 mm, spessa 3,6 mm (4,6 mm con le scritte)"]
       - ["Peso", "circa 367 g in tutto: 148 g la metà alta, 145 g la metà bassa, 40 g la piastra, 25 g la molla, 9 g la targhetta"]
@@ -1981,6 +1999,7 @@ oggetti:
     misure: "14 × 5,3 cm, spesso 11 mm"
     lunghezza_mm: 140
     peso_g: 82
+    bordo_adesione: 8
     scheda:
       - ["Ingombro", "140 × 53 mm, spesso 10 mm (11 mm con le scritte)"]
       - ["Peso", "circa 82 g, più 4 g di moneta"]
@@ -2024,6 +2043,7 @@ oggetti:
     misure: "16,8 × 5,3 cm, spesso 11 mm"
     lunghezza_mm: 168
     peso_g: 83
+    bordo_adesione: 8
     scheda:
       - ["Ingombro", "168 × 53 mm con la linguetta, spesso 10 mm (11 mm con le scritte); la linguetta è spessa 2,2 mm"]
       - ["Peso", "circa 83 g, più 4 g di moneta"]
@@ -2482,6 +2502,7 @@ oggetti:
     misure: "8 × 10,1 cm, per torce con il corpo da 38 a 40 mm"
     lunghezza_mm: 101
     peso_g: 108
+    bordo_adesione: 5
     scheda:
       - ["Ingombro", "80 × 101 mm, sporge 43 mm dalla parete"]
       - ["Peso", "circa 108 g"]
@@ -2524,6 +2545,7 @@ oggetti:
     misure: "9,5 × 3,4 cm; il file pronto è per alette spesse 2 cm"
     lunghezza_mm: 95
     peso_g: 31
+    bordo_adesione: 5
     scheda:
       - ["Ingombro", "95 × 34 mm, profondo 30 mm"]
       - ["Peso", "circa 31 g"]
@@ -2567,6 +2589,7 @@ oggetti:
     misure: "15,6 × 7,8 cm, alta 1,1 cm"
     lunghezza_mm: 155.9
     peso_g: 34
+    bordo_adesione: 5
     scheda:
       - ["Telefono", "iPhone 17: 71.45 × 149.61 mm, spesso 7,95 mm, dai disegni di Apple"]
       - ["Ingombro", "155,9 × 77,8 mm agli angoli, alta 11,15 mm"]
@@ -2610,6 +2633,7 @@ oggetti:
     misure: "15,6 × 7,8 cm, alta 1,2 cm"
     lunghezza_mm: 156.2
     peso_g: 31
+    bordo_adesione: 5
     scheda:
       - ["Telefono", "iPhone 17 Pro: 71.85 × 150.01 mm, spesso 8,75 mm, dai disegni di Apple"]
       - ["Ingombro", "156,2 × 78,2 mm agli angoli, alta 11,95 mm"]
@@ -2653,6 +2677,7 @@ oggetti:
     misure: "17,0 × 8,4 cm, alta 1,2 cm"
     lunghezza_mm: 169.6
     peso_g: 36
+    bordo_adesione: 5
     scheda:
       - ["Telefono", "iPhone 17 Pro Max: 77.98 × 163.43 mm, spesso 8,75 mm, dai disegni di Apple"]
       - ["Ingombro", "169,6 × 84,4 mm agli angoli, alta 11,95 mm"]
@@ -2696,6 +2721,7 @@ oggetti:
     misure: "15,3 × 7,8 cm, alta 1,1 cm"
     lunghezza_mm: 153.2
     peso_g: 36
+    bordo_adesione: 5
     scheda:
       - ["Telefono", "iPhone 17e: 71.52 × 146.71 mm, spesso 7,80 mm, dai disegni di Apple"]
       - ["Ingombro", "153,2 × 78,1 mm agli angoli, alta 11,00 mm"]
@@ -2739,6 +2765,7 @@ oggetti:
     misure: "15,4 × 7,8 cm, alta 1,1 cm"
     lunghezza_mm: 154.0
     peso_g: 33
+    bordo_adesione: 5
     scheda:
       - ["Telefono", "iPhone 16: 71.63 × 147.64 mm, spesso 7,81 mm, dai disegni di Apple"]
       - ["Ingombro", "154,0 × 78,0 mm agli angoli, alta 11,01 mm"]

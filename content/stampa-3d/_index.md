@@ -3,7 +3,7 @@ title: "Stampa 3D"
 description: "Oggetti con il nominativo per i volontari del Gruppo: scegli l'oggetto, guardalo in 3D, scarica il file e ordinalo online."
 layout: "single"
 date: 2026-11-23
-dataUltimaRevisione: "2026-11-24"
+dataUltimaRevisione: "2026-12-24"
 image: ""
 tts: true
 aliases:
@@ -24,6 +24,13 @@ Qui trovi gli oggetti che il Gruppo ha progettato per i volontari, con il nomina
 <summary><strong>Quanto costa?</strong></summary>
 
 Il prezzo lo stabilisce il servizio di stampa e dipende da materiale, tempi e spedizione. Lo vedi prima di pagare: se non ti convince, puoi chiudere la pagina senza ordinare.
+
+</details>
+
+<details class="faq-item">
+<summary><strong>Gli oggetti sono stati provati?</strong></summary>
+
+Ogni file è controllato al computer: è un pezzo solo, chiuso, senza parti sospese nel vuoto, e lo prepariamo con un programma di stampa come si fa prima di stampare davvero. Al computer però non si vede tutto: quanto tiene una clip o quanto peso regge un gancio si scopre usandolo. Alla riga «Prova» della scheda c'è scritto se l'oggetto è già stato stampato. Se non lo è, stampane uno solo, provalo e raccontaci com'è andata dalla pagina [Contatti](/contatti/).
 
 </details>
 
