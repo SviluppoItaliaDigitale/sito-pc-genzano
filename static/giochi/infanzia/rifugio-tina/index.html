@@ -54,6 +54,19 @@
       0%,100% { filter: none; }
       50% { filter: drop-shadow(0 0 14px #4E8B3E); }
     }
+    /* Scena in 3D (rifugio3d.js): i posti sono pulsanti trasparenti sopra gli oggetti. */
+    .inf-main.tina-largo { max-width: 1040px; }
+    .scena-wrap.in-3d { position: relative; max-width: none; padding: 0; overflow: hidden; height: min(62vh, 560px); min-height: 340px; background: #cfe9f7; }
+    .scena-wrap.in-3d #scena-container { display: none; }
+    .tina-3d, .tina-3d-posti { position: absolute; inset: 0; }
+    .tina-3d-posti { pointer-events: none; }
+    .tina-posto { position: absolute; pointer-events: auto; min-width: 44px; min-height: 44px; padding: 0; border: 4px solid transparent; border-radius: 18px; background: none; cursor: pointer; }
+    .tina-nome { position: absolute; left: 50%; bottom: -14px; transform: translateX(-50%); padding: .2rem .8rem; border-radius: 999px; background: #fff; color: #17324D; font-weight: 800; font-size: 1.15rem; line-height: 1.3; white-space: nowrap; box-shadow: 0 2px 8px rgba(0,0,0,.28); }
+    .tina-posto:hover { border-color: rgba(255,255,255,.85); }
+    .tina-posto:focus-visible { outline: 4px solid #17324D; outline-offset: -2px; border-color: #ffbe2e; }
+    .tina-posto.giusto { border-color: #1E6B34; } .tina-posto.giusto .tina-nome { background: #1E6B34; color: #fff; }
+    .tina-posto.sbagliato { border-color: #B3261E; } .tina-posto.sbagliato .tina-nome { background: #B3261E; color: #fff; }
+    @media (max-width: 575.98px) { .scena-wrap.in-3d { height: 84vw; min-height: 0; max-height: 440px; } .tina-nome { bottom: -1.7rem; font-size: .85rem; padding: .15rem .5rem; } }
     .scena-label {
       display:flex; justify-content:center; align-items:center; gap:.5rem;
       font-weight: 800; color: var(--inf-testo);
@@ -89,7 +102,6 @@
     </nav>
             <div class="vg-copertina vg-bassa">
               <img class="vg-cop-img" src="img/copertina.jpg" alt="" width="1600" height="900" decoding="async">
-              <p class="vg-didascalia vg-cop-did">Immagine illustrativa, luogo immaginario</p>
               <div class="vg-cop-fascia">
               <h1 class="vg-cop-titolo">Il Rifugio di Tina</h1>
               <p class="vg-cop-sotto">Trema la terra! Tocca il <strong>posto sicuro</strong> dove Tina si nasconde.</p>
@@ -305,6 +317,7 @@
     var SCENE = [
       {
         label: '🏠 In cucina',
+        nome: 'cucina',
         html: SCENA_CUCINA,
         giusto: 'tavolo',
         tipGiusto: 'Bravissimo! Sotto il tavolo robusto sei più protetto.',
@@ -315,6 +328,7 @@
       },
       {
         label: '🏫 A scuola',
+        nome: 'scuola',
         html: SCENA_SCUOLA,
         giusto: 'banco',
         tipGiusto: 'Perfetto! Sotto il banco sei protetto.',
@@ -325,6 +339,7 @@
       },
       {
         label: '🌳 In giardino',
+        nome: 'giardino',
         html: SCENA_GIARDINO,
         giusto: 'prato',
         tipGiusto: 'Sì! Nel prato aperto, lontano da muri e alberi, sei più protetto.',
@@ -335,6 +350,7 @@
       },
       {
         label: '🛏️ In cameretta',
+        nome: 'cameretta',
         html: SCENA_CAMERETTA,
         giusto: 'scrivania',
         tipGiusto: 'Sì! Sotto la scrivania sei protetto da quello che cade dall\'alto.',
@@ -345,6 +361,7 @@
       },
       {
         label: '🛒 Al supermercato',
+        nome: 'supermercato',
         html: SCENA_SUPERMERCATO,
         giusto: 'basso',
         tipGiusto: 'Bravo! Vicino agli scaffali bassi, lontano da quelli alti, sei più protetto.',
@@ -370,6 +387,24 @@
     var endScreen = document.getElementById('end');
     var progressBolli = document.querySelectorAll('#progress .bollino');
 
+    function aree(){
+      container.querySelectorAll('.spot').forEach(function(spot){
+        if (spot.querySelector('.area') || !container.offsetWidth) return;
+        try {
+          var bb = spot.getBBox();
+          var area = document.createElementNS('http://www.w3.org/2000/svg', 'rect');
+          area.setAttribute('x', bb.x - 6); area.setAttribute('y', bb.y - 6);
+          area.setAttribute('width', bb.width + 12); area.setAttribute('height', bb.height + 12);
+          area.setAttribute('fill', 'transparent'); area.setAttribute('class', 'area');
+          spot.insertBefore(area, spot.firstChild);
+        } catch (err) { /* getBBox non disponibile: resta l'area del disegno */ }
+      });
+    }
+
+    // Dialogo con la scena in 3D (rifugio3d.js), se il browser la regge.
+    window.RifugioTina = { attuale: null, aree: aree };
+    function avvisa(nome, dati){ try { document.dispatchEvent(new CustomEvent('tina:' + nome, { detail: dati })); } catch (err) { /* resta il disegno */ } return dati; }
+
     function mostraScena(){
       locked = false;
       var s = SCENE[idx];
@@ -391,16 +426,8 @@
 
       // Area di tocco piena: senza questo rettangolo trasparente si poteva toccare solo il disegno
       // (le gambe del tavolo), non lo spazio sotto, che è proprio dove il bambino tocca.
-      container.querySelectorAll('.spot').forEach(function(spot){
-        try {
-          var bb = spot.getBBox();
-          var area = document.createElementNS('http://www.w3.org/2000/svg', 'rect');
-          area.setAttribute('x', bb.x - 6); area.setAttribute('y', bb.y - 6);
-          area.setAttribute('width', bb.width + 12); area.setAttribute('height', bb.height + 12);
-          area.setAttribute('fill', 'transparent');
-          spot.insertBefore(area, spot.firstChild);
-        } catch (err) { /* getBBox non disponibile: resta l'area del disegno */ }
-      });
+      aree();
+      window.RifugioTina.attuale = avvisaScena(s);
       container.querySelectorAll('.spot').forEach(function(spot){
         spot.addEventListener('click', function(){ scegli(spot, s); });
         spot.addEventListener('keydown', function(e){
@@ -409,9 +436,19 @@
       });
     }
 
+    function avvisaScena(s){
+      var posti = [];
+      container.querySelectorAll('.spot').forEach(function(spot){
+        posti.push({ pos: spot.getAttribute('data-pos'), nome: spot.querySelector('text').textContent, dove: spot.getAttribute('aria-label'), el: spot });
+      });
+      window.RifugioTina.attuale = { nome: s.nome, posti: posti };
+      return avvisa('scena', window.RifugioTina.attuale);
+    }
+
     function scegli(spot, s){
       if (locked || Date.now() < sbloccoAl) return;
       var pos = spot.getAttribute('data-pos');
+      var esito = avvisa('scelta', { pos: pos, giusto: pos === s.giusto, attesa: 2200 });
       if (pos === s.giusto){
         locked = true;
         spot.classList.add('right-flash');
@@ -426,7 +463,7 @@
           idx++;
           if (idx >= SCENE.length) fine();
           else mostraScena();
-        }, 2200);
+        }, esito.attesa);
       } else {
         spot.classList.add('wrong-flash');
         feedback.style.color = '#8B1F2E';
@@ -469,6 +506,7 @@
     mostraScena();
   })();
   </script>
+  <script type="module" src="rifugio3d.js"></script>
   <script src="/giochi/assets/js/tts-bambini.js" defer></script>
   <script src="/giochi/assets/js/coach.js" defer></script>
 </body>
