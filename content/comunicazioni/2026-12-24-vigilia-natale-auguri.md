@@ -133,6 +133,18 @@ Dal **Gruppo Comunale Volontari di Protezione Civile di Genzano di Roma**:
 
 E **tanti**, **tanti auguri** di un **Natale sereno**.
 
+## L'albero di Natale dei volontari
+
+Due composizioni illustrative dell'albero di Natale, realizzate con oggetti tipici della Protezione Civile.
+
+{{< foto src="/images/2026-12-24-albero-natale-pc-pavimento.webp"
+  alt="Manichette, caschi rossi, radio, estintori e giacca della Protezione Civile di Genzano disposti sul pavimento a forma di albero natalizio"
+  caption="Albero di Natale sul pavimento. Composizione illustrativa." >}}
+
+{{< foto src="/images/2026-12-24-albero-natale-pc-verticale.webp"
+  alt="Albero natalizio verticale composto da attrezzature di Protezione Civile, caschi rossi e giacca del Gruppo"
+  caption="Albero di Natale verticale. Composizione illustrativa." >}}
+
 ## Per approfondire
 
 Sul nostro sito:
