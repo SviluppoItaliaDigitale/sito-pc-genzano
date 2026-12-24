@@ -1,0 +1,34 @@
+name: "Stampa 3D: programma di stampa vero"
+
+# Dal 24/12/2026 (richiesta di Alessandro: controllare meglio i progetti delle stampe).
+# Prepara gli oggetti di /stampa-3d/ con PrusaSlicer, come per stamparli: rosso se un file non si prepara o se
+# il programma avvisa di un problema non previsto (appoggio troppo piccolo senza bordo, parti sospese, fili staccati).
+
+on:
+  pull_request:
+    paths:
+      - "static/stampa-3d/**/*.stl"
+      - "data/stampa_3d.yaml"
+      - "scripts/affetta-stampa-3d.py"
+      - ".github/workflows/stampa-3d.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: stampa-3d-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  affetta:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      - name: PrusaSlicer
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -yq prusa-slicer python3-yaml
+      - name: Prepara ogni oggetto come per stamparlo
+        run: /usr/bin/python3 scripts/affetta-stampa-3d.py
