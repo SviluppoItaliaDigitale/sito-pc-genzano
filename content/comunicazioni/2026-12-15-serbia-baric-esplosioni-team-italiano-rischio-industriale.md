@@ -1,6 +1,7 @@
 ---
 title: "Esplosioni a Barič, in Serbia: parte una squadra italiana, e cosa ci insegna il rischio industriale"
 date: 2026-12-15T00:02:00+01:00
+lastmod: 2026-12-24T19:00:00+01:00
 description: "Dopo le esplosioni nella fabbrica di Barič la Serbia ha chiesto aiuto all'Europa. L'Italia invia esperti della Protezione Civile e dei Vigili del Fuoco."
 badge: "Informazione"
 canale: "italia"
@@ -40,6 +41,20 @@ La Serbia fa parte del **Meccanismo unionale di protezione civile** dal 2015. Co
 Il [comunicato del Dipartimento della Protezione Civile](https://www.protezionecivile.gov.it/it/comunicato-stampa/protezione-civile-partenza-dallitalia-un-team-la-serbia/) del 15 dicembre annuncia la partenza nelle prossime ore di **funzionari del Dipartimento** e di **operatori del Corpo Nazionale dei Vigili del Fuoco**. Sono specializzati nelle attività **CBRN**: chimiche, biologiche, radiologiche e nucleari. L'operazione è coordinata dal Dipartimento insieme al Ministero degli Affari Esteri e della Cooperazione Internazionale e all'Ambasciata d'Italia in Serbia.
 
 L'assistenza serve soprattutto a **valutare le conseguenze per l'ambiente e per la salute** e a decidere le misure per proteggere i cittadini. Un docente di Chimica dell'Università di Belgrado avverte che il terreno resterà inquinato e che servirà una bonifica.
+
+## Il decreto di mobilitazione, in Gazzetta Ufficiale dal 24 dicembre
+
+Il **24 dicembre 2026** la Gazzetta Ufficiale ha pubblicato il [decreto del Ministro per la protezione civile del 17 dicembre](https://www.gazzettaufficiale.it/atto/serie_generale/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2026-12-24&atto.codiceRedazionale=26A06673&elenco30giorni=false). Dichiara la **mobilitazione straordinaria del Servizio nazionale della protezione civile** per un intervento all'estero, dopo le esplosioni del 12 dicembre a Barič. È la procedura prevista dagli articoli 23 e 29 del Codice della protezione civile.
+
+Il decreto ricostruisce i passaggi. Il 14 dicembre le autorità serbe hanno chiesto l'attivazione del Meccanismo unionale, per l'assistenza sui rischi di contaminazione chimica e ambientale. Il 15 dicembre il Ministro degli Affari esteri ha chiesto la mobilitazione straordinaria. Il testo riporta, come dato disponibile in quel momento, **14 vittime e circa 1.800 feriti**, e precisa che il bilancio può cambiare.
+
+Che cosa stabilisce:
+
+- il **Dipartimento della Protezione Civile coordina** l'intervento del Servizio nazionale, a supporto delle autorità locali serbe;
+- il Dipartimento fa la **ricognizione delle attività straordinarie** svolte dalle strutture nazionali che attiva;
+- se non verrà dichiarato lo stato di emergenza per intervento all'estero, un provvedimento del Capo del Dipartimento stabilirà come coprire le spese. Le risorse verranno dal **Fondo per le emergenze nazionali**.
+
+Il decreto non elenca le strutture che partono: le attiva il Dipartimento, caso per caso. Come funziona l'aiuto fra Paesi lo spiega l'articolo sul [decreto per l'incendio di Crans-Montana](/comunicazioni/2026-01-02-crans-montana-incendio-mobilitazione-servizio-nazionale/).
 
 ## Perché un incidente industriale è così pericoloso
 
@@ -84,6 +99,7 @@ Per i dettagli leggi la pagina [Rischio chimico-industriale: cosa fare](/rischi-
 
 **Fonti istituzionali**
 
+- [Gazzetta Ufficiale, Serie generale n. 299 del 24 dicembre 2026 — decreto 17 dicembre 2026 sulla mobilitazione del Servizio nazionale per le esplosioni di Barič](https://www.gazzettaufficiale.it/atto/serie_generale/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2026-12-24&atto.codiceRedazionale=26A06673&elenco30giorni=false).
 - [Dipartimento della Protezione Civile — comunicato sulla squadra per la Serbia](https://www.protezionecivile.gov.it/it/comunicato-stampa/protezione-civile-partenza-dallitalia-un-team-la-serbia/).
 - [Governo della Repubblica di Serbia — prosegue la ricerca nelle case e nei reparti della fabbrica di Barič, aggiornamento del 15 dicembre 2026 (in serbo)](https://www.srbija.gov.rs/vest/1014240/nastavljena-pretraga-stambenih-objekata-i-pogona-fabrike-u-baricu.php).
 - [Io non rischio — rischio industriale, che cosa sapere](https://iononrischio.protezionecivile.gov.it/it/preparati/industriale/cosa-sapere/) — il piano di emergenza esterna può prevedere il rifugio al chiuso o l'evacuazione.
