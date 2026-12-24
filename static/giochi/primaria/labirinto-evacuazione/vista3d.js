@@ -39,6 +39,8 @@ const tAlone = tela(128, 128, (g) => { const q = g.createRadialGradient(64, 64, 
 const tFreccia = tela(256, 256, (g) => { g.fillStyle = '#0a8f4f'; g.beginPath(); g.roundRect ? g.roundRect(14, 14, 228, 228, 34) : g.rect(14, 14, 228, 228); g.fill(); g.fillStyle = '#fff'; g.beginPath(); g.moveTo(128, 46); g.lineTo(208, 132); g.lineTo(156, 132); g.lineTo(156, 210); g.lineTo(100, 210); g.lineTo(100, 132); g.lineTo(48, 132); g.closePath(); g.fill(); });
 const tBacheca = [0, 1, 2].map((k) => tela(256, 160, (g) => { g.fillStyle = '#b98a57'; g.fillRect(0, 0, 256, 160); for (let i = 0; i < 9; i++) { g.save(); g.translate(26 + (i % 5) * 50 + caso(i, k, 1) * 8, 36 + Math.floor(i / 5) * 72 + caso(i, k, 2) * 10); g.rotate((caso(i, k, 3) - 0.5) * 0.25); g.fillStyle = ['#fffdf5', '#ffe08a', '#a9d8f5', '#f7b7a3', '#bfe5b0'][(i + k) % 5]; g.fillRect(-19, -24, 38, 48); g.fillStyle = ['#e0633f', '#2f7fb8', '#3f9a56', '#e3a72f'][(i * 3 + k) % 4]; g.beginPath(); if (i % 3 === 0) { g.arc(0, -4, 10, 0, 7); } else if (i % 3 === 1) { g.moveTo(-12, 8); g.lineTo(0, -14); g.lineTo(12, 8); } else g.rect(-11, -14, 22, 16); g.fill(); g.restore(); } }));
 
+const condivise = [tPavimento, tPrato, tNuvola, tAlone, tFreccia].concat(tBacheca);
+
 // ---------- personaggio: alunno di fantasia, tondo e con cinque dita per mano (pollice di due falangi, le altre di tre)
 function creaMano(pelle, lato) {
   const g = new THREE.Group(), M = mat(pelle, 0.6);
@@ -178,10 +180,18 @@ function crea(contenitore) {
   }
   function nube(c, o) { const s = new THREE.Sprite(new THREE.SpriteMaterial({ map: tNuvola, color: c, transparent: true, opacity: o, depthWrite: false })); s.renderOrder = 8; return s; }
   function aggiungiFumo(r, c) { const g = new THREE.Group(); g.position.set(c, 0, r); const l = []; for (let i = 0; i < 9; i++) { const s = nube(['#8b8885', '#a19e9b', '#75716e'][i % 3], 0); s.userData = { a: i * 2.4, r: 0.1 + caso(i, r, c) * 0.24, y: 0.12 + caso(i, c, r) * 0.5, d: 0.75 + caso(i, 4, c) * 0.4 }; g.add(s); l.push(s); } mondo.add(g); fumi.push({ g, l, n: 0, s: r + c, r, c }); }
-  function lascia() { if (!mondo) return; scena.remove(mondo); mondo.traverse((o) => { if (o.isInstancedMesh) o.dispose(); if (o.material && o.material.map && o.material.map !== tNuvola && o.material.map !== tAlone && o.material !== matFuoco && !mats[o.material]) o.material.dispose(); }); }
+  function lascia() { // libera la memoria grafica dello scenario; forme, materiali e immagini condivisi restano nelle cache
+    if (!mondo) return; scena.remove(mondo);
+    const tieniForme = new Set(Object.values(forme)), tieniMat = new Set(Object.values(mats).concat(matFuoco)), tieniImg = new Set(condivise.concat(sRaccolta, sAscensore));
+    mondo.traverse((o) => {
+      if (o.isInstancedMesh) o.dispose(); if (o.geometry && !o.isSprite && !tieniForme.has(o.geometry)) o.geometry.dispose();
+      if (!o.material || tieniMat.has(o.material)) return; if (o.material.map && !tieniImg.has(o.material.map)) o.material.map.dispose(); o.material.dispose();
+    });
+    if (coriandoli) { scena.remove(coriandoli); coriandoli.geometry.dispose(); coriandoli.material.dispose(); coriandoli = null; }
+  }
 
   function costruisci(s) {
-    lascia(); mondo = new THREE.Group(); scena.add(mondo); fuochi = []; fumi = []; vivi = []; festa = 0; if (coriandoli) { scena.remove(coriandoli); coriandoli = null; }
+    lascia(); mondo = new THREE.Group(); scena.add(mondo); fuochi = []; fumi = []; vivi = []; festa = 0;
     scuola(s.mappa); const nr = s.mappa.length, nc = s.mappa[0].length, D = Math.max(nr, nc) * 0.72 + 2;
     sole.position.set(nc / 2 - 7, 13, nr / 2 + 6); sole.target.position.set(nc / 2, 0, nr / 2); const sc = sole.shadow.camera; sc.left = -D; sc.right = D; sc.top = D; sc.bottom = -D; sc.near = 1; sc.far = 34; sc.updateProjectionMatrix();
     orme = new THREE.InstancedMesh(new THREE.CircleGeometry(0.5, 20).scale(0.13, 0.13, 1).rotateX(-PI / 2), new THREE.MeshBasicMaterial({ color: '#1fb56b', transparent: true, opacity: 0.55, depthWrite: false }), 200); orme.count = 0; orme.frustumCulled = false; mondo.add(orme);
@@ -229,7 +239,7 @@ function crea(contenitore) {
     },
     errore(dir) { const d = { up: [0, -1], down: [0, 1], left: [-1, 0], right: [1, 0] }[dir]; gioc.ux = d[0]; gioc.uz = d[1]; gioc.rotA = Math.atan2(d[0], d[1]); gioc.urto = 1; if (!ferma()) scossa = 1; },
     arrivo() { festa = 1; gioc.rotA = 0; if (ferma()) return; const n = 260, p = new Float32Array(n * 3), col = new Float32Array(n * 3), w = new Float32Array(n * 3), C = ['#f6c90e', '#19c46b', '#e8743b', '#3f8fc4', '#ffffff'].map((x) => new THREE.Color(x)); for (let i = 0; i < n; i++) { p.set([stato.c, 0.9, stato.r], i * 3); const a = Math.random() * 6.3, v = 0.6 + Math.random() * 2.4; w.set([Math.cos(a) * v, 1.6 + Math.random() * 2.4, Math.sin(a) * v], i * 3); C[i % 5].toArray(col, i * 3); } const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.BufferAttribute(p, 3)); g.setAttribute('color', new THREE.BufferAttribute(col, 3)); coriandoli = new THREE.Points(g, new THREE.PointsMaterial({ size: 0.085, vertexColors: true })); coriandoli.frustumCulled = false; coriandoli.userData.w = w; scena.add(coriandoli); },
-    troppoLento: null, info: () => ({ ms: lento, livello, disegni: R.info.render.calls, triangoli: R.info.render.triangles })
+    troppoLento: null, info: () => ({ ms: lento, livello, disegni: R.info.render.calls, triangoli: R.info.render.triangles, forme: R.info.memory.geometries, immagini: R.info.memory.textures })
   };
   requestAnimationFrame(giro); return api;
 }
