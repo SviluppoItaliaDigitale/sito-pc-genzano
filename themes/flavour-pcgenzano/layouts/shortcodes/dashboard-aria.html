@@ -59,6 +59,9 @@
     var lab={mean_pm10:'PM10 (media giornaliera)',max_no2:'biossido d’azoto NO₂ (massimo orario)',max8hr_o3:'ozono O₃ (massimo della media su 8 ore)',mean_dust:'polveri del deserto (media giornaliera)'};
     var giorno={'0':'oggi','24':'domani','48':'tra 2 giorni','72':'tra 3 giorni','96':'tra 4 giorni'};
     var img=document.getElementById('arpa-map'), cap=document.getElementById('arpa-cap');
+    var errMsg='La mappa di ARPA Lazio non è al momento raggiungibile: il servizio dell’ente non risponde. Restano valide le misure sul territorio, qui sopra, e il sito dell’ente.';
+    img.addEventListener('error',function(){ img.style.display='none'; cap.textContent=errMsg; });
+    img.addEventListener('load',function(){ img.style.display=''; });
     function upd(){
       var d=new Date(), bust=''+d.getFullYear()+('0'+(d.getMonth()+1)).slice(-2)+('0'+d.getDate()).slice(-2);
       img.src='https://qa.arpalazio.net/img/qa/forecast/LAZIO/plots/'+inq+'_'+h+'.gif?_='+bust;
