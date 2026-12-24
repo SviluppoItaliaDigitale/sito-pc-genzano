@@ -33,6 +33,8 @@ const ECCEZIONI = [
   // import() dinamico del disegno 3D e import.meta in three.js r160; senza WebGL il gioco passa alla vista 2D,
   // ma serve comunque un browser che legga i moduli ES (Chrome 64 e successivi). Stessa cosa per il Campo di accoglienza (17/12/2026).
   /\/giochi\/motore-castelli\//, /\/giochi\/pronto-intervento\//, /\/giochi\/campo-accoglienza\//,
+  // Labirinto di evacuazione: vista 3D (modulo ES con three.js); senza, il gioco resta sulla mappa semplice, in ES5.
+  /\/giochi\/primaria\/labirinto-evacuazione\/vista3d\.js$/,
   // Indice di ricerca generato da Pagefind: artefatto di build, non usato dalle pagine di scuola.
   /\/pagefind\//,
 ];

@@ -1,7 +1,13 @@
 #!/usr/bin/env python3
-"""Verifica risolvibilità dei labirinti."""
+"""Verifica i labirinti di «Labirinto di Evacuazione»: strada sempre possibile, budget sufficiente,
+nessuna casella da cui non si possa più uscire. Legge le mappe dal gioco; esce con 1 se qualcosa non va."""
 
+import re
+import sys
 from collections import deque
+from pathlib import Path
+
+GIOCO = Path(__file__).resolve().parent.parent / 'static/giochi/primaria/labirinto-evacuazione/index.html'
 
 WALL = '#'
 TRAPS = set('AFB')
@@ -47,129 +53,73 @@ def shortest_path(maze):
     return -1, 'nessun percorso'
 
 
+def senza_uscita(maze):
+    """Caselle raggiungibili (frecce comprese) da cui non si arriva più al punto di raccolta."""
+    start = next((r, c) for r, riga in enumerate(maze) for c, ch in enumerate(riga) if ch == 'S')
+    viste, coda = {start}, deque([start])
+    while coda:
+        r, c = coda.popleft()
+        for dname, dr, dc in DELTAS:
+            if maze[r][c] in ARROW_DIRS and ARROW_DIRS[maze[r][c]] != dname:
+                continue
+            n = (r + dr, c + dc)
+            if n in viste or maze[n[0]][n[1]] == WALL or maze[n[0]][n[1]] in TRAPS:
+                continue
+            viste.add(n)
+            coda.append(n)
+    ferme = []
+    for r, c in viste:
+        da_qui = [riga.replace('S', '.') for riga in maze]
+        # la casella di partenza conserva la sua freccia: si prova da ogni vicino ammesso
+        if maze[r][c] == 'E':
+            continue
+        if maze[r][c] in ARROW_DIRS:
+            dr, dc = next((a, b) for n, a, b in DELTAS if n == ARROW_DIRS[maze[r][c]])
+            r, c = r + dr, c + dc
+            if maze[r][c] == 'E':
+                continue
+            if maze[r][c] in ARROW_DIRS:
+                continue  # controllata a sua volta
+        da_qui[r] = da_qui[r][:c] + 'S' + da_qui[r][c + 1:]
+        if shortest_path(da_qui)[1]:
+            ferme.append((r, c))
+    return ferme
+
+
+def leggi_scenari():
+    """Le mappe vere, lette dal codice del gioco: mai una copia che può restare indietro."""
+    testo = GIOCO.read_text(encoding='utf-8')
+    blocco = testo[testo.index('var SCENARI = ['):testo.index('// Stato corrente')]
+    trovati = re.findall(r"titolo: '((?:\\\\.|[^'])*)'.*?righe: \[(.*?)\],\s*max: (\d+)", blocco, re.S)
+    return [(t, re.findall(r"'([^']+)'", righe), int(m)) for t, righe, m in trovati], blocco.count('titolo:')
+
+
 def verifica(label, maze, max_budget):
-    lens = {len(r) for r in maze}
-    if len(lens) > 1:
-        print(f'  [BUG] {label}: righe di lunghezza diversa: {sorted(lens)}')
-        return
-    cols = lens.pop()
-    rows = len(maze)
-    border_ok = (
-        all(c == '#' for c in maze[0]) and
-        all(c == '#' for c in maze[-1]) and
-        all(maze[r][0] == '#' and maze[r][cols - 1] == '#' for r in range(rows))
-    )
-    if not border_ok:
-        print(f'  [BUG] {label}: bordi non chiusi ({rows}x{cols})')
-        return
+    if len({len(r) for r in maze}) != 1:
+        return 'righe di lunghezza diversa'
+    if set(maze[0] + maze[-1] + ''.join(r[0] + r[-1] for r in maze)) != {WALL}:
+        return 'bordi non chiusi'
     d, err = shortest_path(maze)
     if err:
-        print(f'  [BUG] {label}: {err} ({rows}x{cols})')
-        return
-    slack = max_budget - d
-    flag = 'OK ' if slack >= 0 else 'STR'
-    n_traps = sum(1 for row in maze for ch in row if ch in TRAPS)
-    n_stairs = sum(1 for row in maze for ch in row if ch == 'X')
-    n_arrows = sum(1 for row in maze for ch in row if ch in ARROW_DIRS)
-    print(f'  [{flag}] {label}: {rows}x{cols}, shortest={d}, budget={max_budget}, '
-          f'slack={slack}, trappole={n_traps}, scale={n_stairs}, frecce={n_arrows}')
-
-
-SCENARI = [
-    ('S1 Aula primo piano', [
-        '#########',
-        '#S......#',
-        '#.#####.#',
-        '#.#...#.#',
-        '#.###.#X#',
-        '#A#...#.#',
-        '###.#.#.#',
-        '#.#.B.#.#',
-        '#.....#E#',
-        '#########',
-    ], 16),
-
-    ('S2 Fuoco corridoio', [
-        '##########',
-        '#S.B.....#',
-        '#.######.#',
-        '#.#......#',
-        '#.#.####.#',
-        '#...AF.#.#',
-        '#.#.####.#',
-        '#........#',
-        '#.######X#',
-        '#......BE#',
-        '##########',
-    ], 18),
-
-    ('S3 Evacuazione completa', [
-        '###########',
-        '#S.B......#',
-        '#.#######.#',
-        '#........A#',
-        '#.#######.#',
-        '#....X....#',
-        '#.#######.#',
-        '#...B.....#',
-        '#.#######.#',
-        '#...B.....#',
-        '#.###F###.#',
-        '#.#######.#',
-        '#........E#',
-        '###########',
-    ], 22),
-
-    ('S4 Fumo che si propaga', [
-        '##########',
-        '#S.B...A.#',
-        '#.######.#',
-        '#...F.B..#',
-        '###.######',
-        '#X......##',
-        '#.######.#',
-        '#..B.....#',
-        '#.......E#',
-        '##########',
-    ], 22),
-
-    ('S5 Doppio incendio', [
-        '##########',
-        '#S.B.....#',
-        '#.######.#',
-        '#.....F#.#',
-        '#.####.#.#',
-        '#.#X.#.#.#',
-        '#.#.######',
-        '#.#.B.F..#',
-        '#.######.#',
-        '#......RE#',
-        '##########',
-    ], 18),
-
-    ('S6 Finale completa', [
-        '############',
-        '#S.B.......#',
-        '#.##########',
-        '#.#....A...#',
-        '#.#.######.#',
-        '#.#.#X..B#.#',
-        '#.#.######D#',
-        '#.#.B......#',
-        '#.####F#####',
-        '#..........#',
-        '#.########.#',
-        '#.#......#.#',
-        '#.#.#####F.#',
-        '#...#......#',
-        '#####.######',
-        '#.........E#',
-        '############',
-    ], 38),
-]
+        return err
+    if d > max_budget:
+        return f'servono {d} mosse ma il budget è {max_budget}'
+    ferme = senza_uscita(maze)
+    if ferme:
+        return f'caselle da cui non si esce più: {ferme}'
+    print(f'  ok  {label}: {len(maze)}x{len(maze[0])}, strada più breve {d}, budget {max_budget}')
+    return None
 
 
 if __name__ == '__main__':
-    print('Verifica labirinti:')
-    for label, maze, max_b in SCENARI:
-        verifica(label, maze, max_b)
+    scenari, attesi = leggi_scenari()
+    errori = [] if scenari and len(scenari) == attesi else [f'letti {len(scenari)} scenari su {attesi}']
+    if f'<strong>{attesi} scenari</strong>' not in GIOCO.read_text(encoding='utf-8'):
+        errori.append(f'il testo del gioco non dice «{attesi} scenari»')
+    for label, maze, budget in scenari:
+        e = verifica(label, maze, budget)
+        if e:
+            errori.append(f'{label}: {e}')
+    for e in errori:
+        print(f'::error::Labirinto di evacuazione: {e}')
+    sys.exit(1 if errori else 0)

@@ -12,7 +12,7 @@ tts: true
 fascia: "primaria"
 fascia_eta: "6-11 anni"
 fascia_label: "Scuola primaria"
-durata: "circa 10 minuti"
+durata: "da 10 a 25 minuti"
 gioco_url: "/giochi/primaria/labirinto-evacuazione/"
 gioco_slug: "labirinto-evacuazione"
 tags: ["giochi", "primaria", "educazione-civica", "scuola"]
@@ -26,7 +26,7 @@ sitemap:
 ## A chi è rivolto
 
 - **Fascia d'età:** 6-11 anni
-- **Durata stimata:** circa 10 minuti
+- **Durata stimata:** da 10 a 25 minuti, 12 scenari di difficoltà crescente (si può partire da quello che si preferisce)
 - **Modalità:** interattiva, da computer, tablet o smartphone
 - **Lingua:** italiano standard
 
