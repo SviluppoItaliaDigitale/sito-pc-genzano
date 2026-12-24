@@ -1,6 +1,6 @@
 {
  "_snapshot": {
-  "generato": "2026-12-24T02:19:25+00:00",
+  "generato": "2026-12-24T09:00:27+00:00",
   "fonte": "NASA FIRMS — VIIRS (Suomi-NPP, NOAA-20 e NOAA-21), dati near real-time",
   "fonte_url": "https://firms.modaps.eosdis.nasa.gov/",
   "sensori": [
@@ -9,8 +9,306 @@
    "VIIRS_NOAA21_NRT"
   ],
   "finestra_ore": 24,
-  "punti": 0,
+  "punti": 27,
   "avvertenza": "Un punto caldo non è un incendio confermato: è un'anomalia termica vista dal satellite, che può essere anche una fiaccola industriale, una bruciatura agricola o un falso positivo. La segnalazione al 112 vale su ciò che si vede a terra, non su questa mappa."
  },
- "punti": []
+ "punti": [
+  {
+   "lat": 36.1581,
+   "lon": 10.2838,
+   "data": "2026-12-24",
+   "ora_utc": "26",
+   "sensore": "VIIRS",
+   "satellite": "N21",
+   "affidabilita": "n",
+   "potenza_radiativa_mw": 0.71,
+   "giorno_notte": "N"
+  },
+  {
+   "lat": 36.1584,
+   "lon": 10.2843,
+   "data": "2026-12-24",
+   "ora_utc": "26",
+   "sensore": "VIIRS",
+   "satellite": "N21",
+   "affidabilita": "n",
+   "potenza_radiativa_mw": 0.66,
+   "giorno_notte": "N"
+  },
+  {
+   "lat": 37.0264,
+   "lon": 9.4664,
+   "data": "2026-12-24",
+   "ora_utc": "26",
+   "sensore": "VIIRS",
+   "satellite": "N21",
+   "affidabilita": "n",
+   "potenza_radiativa_mw": 1.01,
+   "giorno_notte": "N"
+  },
+  {
+   "lat": 37.4391,
+   "lon": 15.0303,
+   "data": "2026-12-24",
+   "ora_utc": "26",
+   "sensore": "VIIRS",
+   "satellite": "N21",
+   "affidabilita": "n",
+   "potenza_radiativa_mw": 1.57,
+   "giorno_notte": "N"
+  },
+  {
+   "lat": 38.7941,
+   "lon": 15.2122,
+   "data": "2026-12-24",
+   "ora_utc": "26",
+   "sensore": "VIIRS",
+   "satellite": "N21",
+   "affidabilita": "n",
+   "potenza_radiativa_mw": 25.37,
+   "giorno_notte": "N"
+  },
+  {
+   "lat": 38.7947,
+   "lon": 15.2057,
+   "data": "2026-12-24",
+   "ora_utc": "26",
+   "sensore": "VIIRS",
+   "satellite": "N21",
+   "affidabilita": "n",
+   "potenza_radiativa_mw": 25.37,
+   "giorno_notte": "N"
+  },
+  {
+   "lat": 39.0816,
+   "lon": 9.0185,
+   "data": "2026-12-24",
+   "ora_utc": "26",
+   "sensore": "VIIRS",
+   "satellite": "N21",
+   "affidabilita": "n",
+   "potenza_radiativa_mw": 2.34,
+   "giorno_notte": "N"
+  },
+  {
+   "lat": 39.0823,
+   "lon": 9.0178,
+   "data": "2026-12-24",
+   "ora_utc": "26",
+   "sensore": "VIIRS",
+   "satellite": "N21",
+   "affidabilita": "n",
+   "potenza_radiativa_mw": 2.31,
+   "giorno_notte": "N"
+  },
+  {
+   "lat": 40.4921,
+   "lon": 17.1943,
+   "data": "2026-12-24",
+   "ora_utc": "24",
+   "sensore": "VIIRS",
+   "satellite": "N21",
+   "affidabilita": "n",
+   "potenza_radiativa_mw": 0.96,
+   "giorno_notte": "N"
+  },
+  {
+   "lat": 40.6296,
+   "lon": 17.9979,
+   "data": "2026-12-24",
+   "ora_utc": "24",
+   "sensore": "VIIRS",
+   "satellite": "N21",
+   "affidabilita": "n",
+   "potenza_radiativa_mw": 0.75,
+   "giorno_notte": "N"
+  },
+  {
+   "lat": 42.932,
+   "lon": 10.5332,
+   "data": "2026-12-24",
+   "ora_utc": "24",
+   "sensore": "VIIRS",
+   "satellite": "N21",
+   "affidabilita": "n",
+   "potenza_radiativa_mw": 0.76,
+   "giorno_notte": "N"
+  },
+  {
+   "lat": 35.9002,
+   "lon": 7.8929,
+   "data": "2026-12-24",
+   "ora_utc": "206",
+   "sensore": "VIIRS",
+   "satellite": "N21",
+   "affidabilita": "n",
+   "potenza_radiativa_mw": 1.55,
+   "giorno_notte": "N"
+  },
+  {
+   "lat": 35.9012,
+   "lon": 7.8917,
+   "data": "2026-12-24",
+   "ora_utc": "206",
+   "sensore": "VIIRS",
+   "satellite": "N21",
+   "affidabilita": "n",
+   "potenza_radiativa_mw": 1.4,
+   "giorno_notte": "N"
+  },
+  {
+   "lat": 39.0779,
+   "lon": 9.0194,
+   "data": "2026-12-24",
+   "ora_utc": "206",
+   "sensore": "VIIRS",
+   "satellite": "N21",
+   "affidabilita": "n",
+   "potenza_radiativa_mw": 1.29,
+   "giorno_notte": "N"
+  },
+  {
+   "lat": 39.0814,
+   "lon": 9.018,
+   "data": "2026-12-24",
+   "ora_utc": "206",
+   "sensore": "VIIRS",
+   "satellite": "N21",
+   "affidabilita": "n",
+   "potenza_radiativa_mw": 2.14,
+   "giorno_notte": "N"
+  },
+  {
+   "lat": 39.083,
+   "lon": 9.0219,
+   "data": "2026-12-24",
+   "ora_utc": "206",
+   "sensore": "VIIRS",
+   "satellite": "N21",
+   "affidabilita": "n",
+   "potenza_radiativa_mw": 1.84,
+   "giorno_notte": "N"
+  },
+  {
+   "lat": 35.776,
+   "lon": 9.89,
+   "data": "2026-12-24",
+   "ora_utc": "124",
+   "sensore": "VIIRS",
+   "satellite": "N20",
+   "affidabilita": "n",
+   "potenza_radiativa_mw": 1.03,
+   "giorno_notte": "N"
+  },
+  {
+   "lat": 35.9022,
+   "lon": 7.8909,
+   "data": "2026-12-24",
+   "ora_utc": "124",
+   "sensore": "VIIRS",
+   "satellite": "N20",
+   "affidabilita": "n",
+   "potenza_radiativa_mw": 0.56,
+   "giorno_notte": "N"
+  },
+  {
+   "lat": 38.7934,
+   "lon": 15.2113,
+   "data": "2026-12-24",
+   "ora_utc": "121",
+   "sensore": "VIIRS",
+   "satellite": "N20",
+   "affidabilita": "n",
+   "potenza_radiativa_mw": 10.33,
+   "giorno_notte": "N"
+  },
+  {
+   "lat": 38.7971,
+   "lon": 15.2132,
+   "data": "2026-12-24",
+   "ora_utc": "121",
+   "sensore": "VIIRS",
+   "satellite": "N20",
+   "affidabilita": "n",
+   "potenza_radiativa_mw": 10.33,
+   "giorno_notte": "N"
+  },
+  {
+   "lat": 39.0822,
+   "lon": 9.0166,
+   "data": "2026-12-24",
+   "ora_utc": "121",
+   "sensore": "VIIRS",
+   "satellite": "N20",
+   "affidabilita": "n",
+   "potenza_radiativa_mw": 1.05,
+   "giorno_notte": "N"
+  },
+  {
+   "lat": 40.5573,
+   "lon": 9.6695,
+   "data": "2026-12-24",
+   "ora_utc": "121",
+   "sensore": "VIIRS",
+   "satellite": "N20",
+   "affidabilita": "n",
+   "potenza_radiativa_mw": 0.69,
+   "giorno_notte": "N"
+  },
+  {
+   "lat": 40.6309,
+   "lon": 17.9988,
+   "data": "2026-12-24",
+   "ora_utc": "121",
+   "sensore": "VIIRS",
+   "satellite": "N20",
+   "affidabilita": "n",
+   "potenza_radiativa_mw": 0.73,
+   "giorno_notte": "N"
+  },
+  {
+   "lat": 41.9587,
+   "lon": 12.4884,
+   "data": "2026-12-24",
+   "ora_utc": "121",
+   "sensore": "VIIRS",
+   "satellite": "N20",
+   "affidabilita": "n",
+   "potenza_radiativa_mw": 0.41,
+   "giorno_notte": "N"
+  },
+  {
+   "lat": 42.0097,
+   "lon": 12.7156,
+   "data": "2026-12-24",
+   "ora_utc": "121",
+   "sensore": "VIIRS",
+   "satellite": "N20",
+   "affidabilita": "n",
+   "potenza_radiativa_mw": 0.7,
+   "giorno_notte": "N"
+  },
+  {
+   "lat": 42.9329,
+   "lon": 10.5332,
+   "data": "2026-12-24",
+   "ora_utc": "121",
+   "sensore": "VIIRS",
+   "satellite": "N20",
+   "affidabilita": "n",
+   "potenza_radiativa_mw": 0.43,
+   "giorno_notte": "N"
+  },
+  {
+   "lat": 43.7954,
+   "lon": 7.3751,
+   "data": "2026-12-24",
+   "ora_utc": "121",
+   "sensore": "VIIRS",
+   "satellite": "N20",
+   "affidabilita": "n",
+   "potenza_radiativa_mw": 0.77,
+   "giorno_notte": "N"
+  }
+ ]
 }

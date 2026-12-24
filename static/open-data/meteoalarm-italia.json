@@ -1,11 +1,11 @@
 {
  "_snapshot": {
-  "generato": "2026-12-24T02:19:21+00:00",
+  "generato": "2026-12-24T09:00:23+00:00",
   "fonte": "MeteoAlarm — EUMETNET, feed ufficiale per l'Italia",
   "fonte_url": "https://meteoalarm.org/",
-  "avvisi": 18,
-  "scaduti_scartati": 3,
-  "in_corso": 6,
+  "avvisi": 14,
+  "scaduti_scartati": 7,
+  "in_corso": 3,
   "avvertenza": "Quadro nazionale, non sostituisce il bollettino di criticità del Dipartimento della Protezione Civile: per Genzano di Roma fa fede la Zona F del bollettino DPC."
  },
  "avvisi": [
@@ -75,32 +75,6 @@
    "identificativo": "2.49.0.0.380.3.IT.261223104311.039"
   },
   {
-   "in_corso": true,
-   "regione": "Emilia e Romagna",
-   "fenomeno": "Nebbia",
-   "livello": "gialla",
-   "evento_originale": "Yellow Fog Warning",
-   "severita": "Moderate",
-   "certezza": "Likely",
-   "inizio": "2026-12-24T00:00:00+00:00",
-   "fine": "2026-12-24T05:59:00+00:00",
-   "emesso": "2026-12-23T09:43:11+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.261223104311.036"
-  },
-  {
-   "in_corso": true,
-   "regione": "Lombardia",
-   "fenomeno": "Nebbia",
-   "livello": "gialla",
-   "evento_originale": "Yellow Fog Warning",
-   "severita": "Moderate",
-   "certezza": "Likely",
-   "inizio": "2026-12-24T00:00:00+00:00",
-   "fine": "2026-12-24T05:59:00+00:00",
-   "emesso": "2026-12-23T09:43:11+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.261223104311.031"
-  },
-  {
    "in_corso": false,
    "regione": "Lombardia",
    "fenomeno": "Vento",
@@ -127,19 +101,6 @@
    "identificativo": "2.49.0.0.380.3.IT.261223104311.038"
   },
   {
-   "in_corso": true,
-   "regione": "Piemonte",
-   "fenomeno": "Nebbia",
-   "livello": "gialla",
-   "evento_originale": "Yellow Fog Warning",
-   "severita": "Moderate",
-   "certezza": "Likely",
-   "inizio": "2026-12-24T00:00:00+00:00",
-   "fine": "2026-12-24T05:59:00+00:00",
-   "emesso": "2026-12-23T09:43:11+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.261223104311.030"
-  },
-  {
    "in_corso": false,
    "regione": "Piemonte",
    "fenomeno": "Vento",
@@ -153,7 +114,7 @@
    "identificativo": "2.49.0.0.380.3.IT.261223104311.029"
   },
   {
-   "in_corso": false,
+   "in_corso": true,
    "regione": "Puglia",
    "fenomeno": "Vento",
    "livello": "gialla",
@@ -229,19 +190,6 @@
    "fine": "2026-12-25T05:59:00+00:00",
    "emesso": "2026-12-23T09:43:11+00:00",
    "identificativo": "2.49.0.0.380.3.IT.261223104311.035"
-  },
-  {
-   "in_corso": true,
-   "regione": "Veneto",
-   "fenomeno": "Nebbia",
-   "livello": "gialla",
-   "evento_originale": "Yellow Fog Warning",
-   "severita": "Moderate",
-   "certezza": "Likely",
-   "inizio": "2026-12-24T00:00:00+00:00",
-   "fine": "2026-12-24T05:59:00+00:00",
-   "emesso": "2026-12-23T09:43:11+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.261223104311.034"
   }
  ]
 }

@@ -5,22 +5,142 @@
    "https://www.ansa.it/sito/notizie/cronaca/cronaca_rss.xml",
    "https://www.adnkronos.com/RSS_PrimaPagina.xml"
   ],
-  "generato": "2026-12-24T02:19:12+00:00",
+  "generato": "2026-12-24T09:00:09+00:00",
   "nota": "Titoli e link dai feed RSS pubblici delle agenzie, con attribuzione. Copia locale per lettura same-origin dalla Sala situazioni."
  },
  "count": 30,
  "notizie": [
   {
+   "data": "2026-12-24T08:54:03+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "All'asta il quaderno scolastico di Carlo III, la matematica non era il suo forte",
+   "url": "https://www.adnkronos.com/internazionale/royalfamilynews/carlo-iii-asta-quaderno_5GiEicqvR4CldrJEaRYjsO"
+  },
+  {
+   "data": "2026-12-24T08:42:31+00:00",
+   "fonte": "ANSA",
+   "titolo": "Naufragio Lampedusa, impedito ai giornalisti di documentare l'omaggio alle vittime",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/24/naufragio-lampedusa-impedito-ai-giornalisti-di-documentare-lomaggio-alle-vittime_d3ee3f0e-f3e3-415e-8fe2-e6b580b8001a.html"
+  },
+  {
+   "data": "2026-12-24T08:39:58+00:00",
+   "fonte": "ANSA",
+   "titolo": "Chiuso il 'divorzio del secolo' in Corea Sud, magnate pagherà 700 milioni all'ex moglie",
+   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/24/chiuso-il-divorzio-del-secolo-in-corea-sud-magnate-paghera-700-milioni_7e9d945b-58ba-463f-933e-4f7431734b19.html"
+  },
+  {
+   "data": "2026-12-24T08:33:07+00:00",
+   "fonte": "ANSA",
+   "titolo": "Zelensky chiede una tregua ininterrotta per due settimane",
+   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/24/zelensky-la-tregua-sia-estesa-ininterrottamente-per-due-settimane_12ec7d40-7b00-41e9-8cfd-852f03b403bf.html"
+  },
+  {
+   "data": "2026-12-24T08:26:02+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Doppio femminicidio tra La Spezia e Pescara: \"Così Mohamed El Haouzi ha ucciso moglie e figlia\"",
+   "url": "https://www.adnkronos.com/cronaca/doppio-femminicidio-la-spezia-pescara-ricostruzione-carabinieri_Nc2YBhYd3gGTDaX9L6TQy"
+  },
+  {
+   "data": "2026-12-24T07:58:57+00:00",
+   "fonte": "ANSA",
+   "titolo": "Houthi, 'a segno tre attacchi contro l'Arabia Saudita'",
+   "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/24/houthi-a-segno-tre-attacchi-contro-larabia-saudita_688ef0fe-b571-42a7-a483-7aff5f2d9c77.html"
+  },
+  {
+   "data": "2026-12-24T07:54:55+00:00",
+   "fonte": "ANSA",
+   "titolo": "Mentana conduce il suo ultimo TgLa7: \"Fiero della nostra libertà\"",
+   "url": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/23/mentana-conduce-il-suo-ultimo-tgla7-fiero-della-nostra-liberta_0b002654-7187-41d2-a0d8-ae29a40aede4.html"
+  },
+  {
+   "data": "2026-12-24T07:54:40+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Natale mite, Capodanno tra freddo e neve: le previsioni meteo delle feste",
+   "url": "https://www.adnkronos.com/cronaca/meteo-previsioni-vigilia-natale-oggi_rLldrkyN8wzWVsrald2aq"
+  },
+  {
+   "data": "2026-12-24T07:43:01+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Trovato il corpo di Marco Pantaleone, morto il docente scomparso da Torino l'8 dicembre",
+   "url": "https://www.adnkronos.com/cronaca/marco-pantaleone-morto-docente-scomparso-torino_7i5FaBoZSiw1KgVpO8kpG6"
+  },
+  {
+   "data": "2026-12-24T07:36:18+00:00",
+   "fonte": "ANSA",
+   "titolo": "EssilorLuxottica acquisisce il gruppo canadese New Look Vision",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/24/essilorluxottica-acquisisce-il-gruppo-canadese-new-look-vision_be6a10ad-ec7e-496f-b6e2-5cd66e97b15f.html"
+  },
+  {
+   "data": "2026-12-24T07:13:23+00:00",
+   "fonte": "ANSA",
+   "titolo": "Natale con la Superluna  più spettacolare dal 2018",
+   "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/24/natale-con-la-superluna-piu-grandee-spettacolare-dal-2018-_864a169c-6a7d-478c-a436-81b1a8a02b30.html"
+  },
+  {
+   "data": "2026-12-24T07:01:00+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Tregua di Natale tra Ucraina e Russia, Mosca denuncia attacco. Monito di Trump a Putin e Zelensky",
+   "url": "https://www.adnkronos.com/internazionale/esteri/ucraina-russia-guerra-tregua-natale-news-oggi-24-dicembre_4ZhP4Mg6FQNKp36fQx8qTI"
+  },
+  {
+   "data": "2026-12-24T06:56:50+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "Sequestrate due tonnellate di fuochi d'artificio nel Reggino",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/24/sequestrate-due-tonnellate-di-fuochi-dartificio-nel-reggino_16835c2e-509d-471f-a47f-057c530f8425.html"
+  },
+  {
+   "data": "2026-12-24T06:51:40+00:00",
+   "fonte": "ANSA",
+   "titolo": "PRIME PAGINE | Strage in Ucraina prima della tregua, il Papa sente Zelensky",
+   "url": "https://www.ansa.it/sito/podcast/ansa_voice_daily/2026/12/24/prime-pagine-stragein-ucraina-prima-della-tregua-il-papa-sente-zelensky_b2bc8bc6-90fa-4d52-a242-6dc35fe242eb.html"
+  },
+  {
+   "data": "2026-12-24T06:23:41+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Dai film cult ai classici Disney, cosa vedere a Natale in tv: tutta la programmazione",
+   "url": "https://www.adnkronos.com/spettacoli/cosa-vedere-in-tv-stasera-programmi-rai1-canale5_1r4SawEoHjLJyE5UfbYllH"
+  },
+  {
+   "data": "2026-12-24T06:01:00+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Manovra, rush finale in Senato dopo Natale: martedì 29 atteso il via libera definitivo",
+   "url": "https://www.adnkronos.com/politica/manovra-2027-senato-calendario-lavori_4368wbfbKDfndxVVUEqNMy"
+  },
+  {
+   "data": "2026-12-24T05:54:12+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Ondata di maltempo negli Usa, aeroporti in tilt: quasi 10mila voli in ritardo e 450 cancellati",
+   "url": "https://www.adnkronos.com/internazionale/esteri/caos-voli-maltempo-usa_4XVUV64z7V3kxlhyg8OlvM"
+  },
+  {
+   "data": "2026-12-24T05:42:02+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Natale 'mammone' per i leader: da Meloni a Conte, vacanze dei politici tra famiglia e tradizione",
+   "url": "https://www.adnkronos.com/politica/natale-politici-dove-da-meloni-a-conte_1VzI8BBNoDlaGePe3hw6ry"
+  },
+  {
+   "data": "2026-12-24T05:38:09+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Covid, influenza e virus intestinali: il decalogo per proteggersi tra cenoni, viaggi e incontri",
+   "url": "https://www.adnkronos.com/cronaca/natale-covid-influenza-proteggersi_7np2XdyiMo9LztfgGlJYbQ"
+  },
+  {
+   "data": "2026-12-24T05:22:20+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Natale, dalle domande indiscrete agli orari dei pasti: il decalogo di sopravvivenza dell'esperta di bon ton",
+   "url": "https://www.adnkronos.com/cronaca/natale-decalogo-sopravvivenza_10DzS9Q6ydvlnIkMv7PvLL"
+  },
+  {
+   "data": "2026-12-24T03:21:56+00:00",
+   "fonte": "ANSA",
+   "titolo": "Il tycoon stringe su Cuba, \"ma non è il Venezuela, non ha petrolio\"",
+   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/23/il-tycoon-stringe-su-cuba-alta-tensione-per-oscurare-il-nuovo-congresso_a57f7a61-d9f2-46be-a6a2-a80bbacc3b8f.html"
+  },
+  {
    "data": "2026-12-23T23:07:05+00:00",
    "fonte": "ADNKRONOS",
    "titolo": "Da Loiero a Schlein breve storia delle primarie, un fascino che ha stregato anche Salvini e Meloni",
    "url": "https://www.adnkronos.com/politica/primarie-centrosinistra-storia_92O7XoXOJPxjR2WLNfaiW"
-  },
-  {
-   "data": "2026-12-23T23:03:23+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Covid, variante Perijove conquista il mondo: l'identikit e perché stavolta l'ondata potrebbe essere più lunga",
-   "url": "https://www.adnkronos.com/salute/sanita/covid-variante-perijove-identikit_7ne9bVs0jm0SPwIryT8xwh"
   },
   {
    "data": "2026-12-23T22:57:44+00:00",
@@ -29,28 +149,10 @@
    "url": "https://www.ansa.it/sito/notizie/cultura/2026/12/23/addio-a-clint-eastwood.-hollywood-listata-a-lutto-da-schwarzy-a-spielberg_15499491-d14a-467a-b72f-b7974d055f8d.html"
   },
   {
-   "data": "2026-12-23T22:53:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Trump firma il Farm Bill, parmesan diventa un nome comune: i rischi per il made in Italy",
-   "url": "https://www.adnkronos.com/internazionale/esteri/farm-bill-usa-nomi-comuni-parmesan_7D5S80Mdd5s15mWFgvOCQC"
-  },
-  {
    "data": "2026-12-23T22:20:20+00:00",
    "fonte": "ANSA",
    "titolo": "L'Italia ha la prima legge sui caregiver, opposizione vota contro",
    "url": "https://www.ansa.it/sito/notizie/politica/2026/12/23/locatelli-legge-sui-caregiver-e-una-svolta-da-fondi-certi-e-risposte_cf32189d-d4f7-456e-a53d-edf2a570ea51.html"
-  },
-  {
-   "data": "2026-12-23T21:58:13+00:00",
-   "fonte": "ANSA",
-   "titolo": "Mentana conduce il suo ultimo TgLa7: \"Fiero della nostra libertà\"",
-   "url": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/23/mentana-conduce-il-suo-ultimo-tgla7-fiero-della-nostra-liberta_0b002654-7187-41d2-a0d8-ae29a40aede4.html"
-  },
-  {
-   "data": "2026-12-23T21:57:37+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Onu, Assemblea generale nomina Catherine Pollard segretaria generale ad interim",
-   "url": "https://www.adnkronos.com/internazionale/esteri/onu-segretaria-generale-pollard_mx83tZCzN0vhZD2eqOsOF"
   },
   {
    "data": "2026-12-23T21:49:50+00:00",
@@ -60,21 +162,9 @@
   },
   {
    "data": "2026-12-23T21:40:31+00:00",
-   "fonte": "ANSA",
+   "fonte": "ANSA CRONACA",
    "titolo": "Morto in carcere il boss della 'ndrangheta Pino Piromalli",
    "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/23/morto-in-carcere-il-boss-della-ndrangheta-pino-piromalli_1fa45583-e726-4b6e-a82d-d5b6638a7df9.html"
-  },
-  {
-   "data": "2026-12-23T21:39:27+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Getta gemelline di 3 mesi dell'ex compagna dalla finestra, orrore in Francia",
-   "url": "https://www.adnkronos.com/internazionale/esteri/francia-gemelline-ex-finestra_6e1edTq8V83knAiF8ByMbr"
-  },
-  {
-   "data": "2026-12-23T21:30:15+00:00",
-   "fonte": "ANSA",
-   "titolo": "Scatta la tregua di Natale di 48 ore. Prima, missili e sangue in Ucraina. Il Papa sente Zelensky",
-   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/23/scatta-la-tregua-di-natale-di-48-ore.-prima-missili-e-sangue-in-ucraina.-il-papa-sente_82994d48-e6a9-429e-b652-5c7d024d4189.html"
   },
   {
    "data": "2026-12-23T21:18:34+00:00",
@@ -89,12 +179,6 @@
    "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/23/lassemblea-generale-onu-nomina-formalmente-pollard-segretaria-generale-ad-interim_3d8df21b-df2b-41a2-95df-faf5be36c008.html"
   },
   {
-   "data": "2026-12-23T21:05:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Ucraina-Russia, tregua di Natale in vigore. Telefonata tra Papa Leone XIV e Zelensky: \"Sia l'inizio della de-escalation\"",
-   "url": "https://www.adnkronos.com/internazionale/esteri/guerra-ucraina-russia-tregua-natale_8ZmIx8TTQVYxERvvaW3fD"
-  },
-  {
    "data": "2026-12-23T21:00:31+00:00",
    "fonte": "ANSA",
    "titolo": "L'Eliseo anticipa il voto di una settimana, ira di Le Pen e Mélenchon",
@@ -105,90 +189,6 @@
    "fonte": "ANSA",
    "titolo": "Reset Trump-Eisenkot, 'nessun attacco immediato all'Iran'",
    "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/23/reset-trump-eisenkot-nessun-attacco-immediato-alliran_94a8a15d-3316-4f35-8283-63dbdd27cb80.html"
-  },
-  {
-   "data": "2026-12-23T20:07:18+00:00",
-   "fonte": "ANSA",
-   "titolo": "Il tycoon stringe su Cuba, alta tensione per oscurare il nuovo Congresso",
-   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/23/il-tycoon-stringe-su-cuba-alta-tensione-per-oscurare-il-nuovo-congresso_a57f7a61-d9f2-46be-a6a2-a80bbacc3b8f.html"
-  },
-  {
-   "data": "2026-12-23T19:58:41+00:00",
-   "fonte": "ANSA",
-   "titolo": "Scandalo a Cambridge, il rettore sospeso per molestie gay",
-   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/23/scandalo-a-cambridge-il-rettore-sospeso-per-molestie-gay_a0dfbccf-40ca-4076-b627-a48479a76952.html"
-  },
-  {
-   "data": "2026-12-23T19:52:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Mentana, l'ultimo Tg La7 e il messaggio: \"Per 16 anni liberi di raccontare i fatti, partito più pericoloso è partito preso\"",
-   "url": "https://www.adnkronos.com/politica/mentana-tg-la7-messaggio-addio_5l296qvixunvzdHKRYQEN7"
-  },
-  {
-   "data": "2026-12-23T19:33:34+00:00",
-   "fonte": "ANSA",
-   "titolo": "Ammazza la moglie in Liguria, poi va fino in Abruzzo e uccide la figlia 22enne",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/23/ammazza-la-moglie-in-liguria-poi-va-fino-in-abruzzo-e-uccide-la-figlia-22enne_5461ce06-7856-46e8-afa9-259e27fc67eb.html"
-  },
-  {
-   "data": "2026-12-23T18:59:42+00:00",
-   "fonte": "ANSA",
-   "titolo": "Mattarella chiama Bebe Vio, gli auguri e la promessa di visitare la sua Academy",
-   "url": "https://www.ansa.it/sito/notizie/politica/2026/12/23/mattarella-chiama-bebe-vio-gli-auguri-e-la-promessa-di-visitare-la-sua-academy_b00af4f8-71b8-4663-907e-0904e536bd68.html"
-  },
-  {
-   "data": "2026-12-23T18:58:59+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "L'archivio dei servizi, il direttore dell'Aisi sentito dai pm",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/23/larchivio-dei-servizi-il-direttore-dellaisi-sentito-dai-pm_604c2ad9-d094-4679-b0b6-99792d0df084.html"
-  },
-  {
-   "data": "2026-12-23T18:55:53+00:00",
-   "fonte": "ANSA",
-   "titolo": "Si sblocca lo stallo in Serbia, gli studenti indicano il nome del premier",
-   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/23/gli-studenti-serbi-scelgono-come-premier-lex-governatore-della-banca_87a0335e-86fb-4ac8-aa3f-644befb9cc50.html"
-  },
-  {
-   "data": "2026-12-23T18:52:59+00:00",
-   "fonte": "ANSA",
-   "titolo": "Scialpinista italiano muore travolto da una valanga a Saint Moritz",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/23/valanga-vicino-s.moritz-su-scialpinisti-italiani-un-morto-e-due-feriti_a13b71eb-47fa-49d6-b789-f8402d60b151.html"
-  },
-  {
-   "data": "2026-12-23T18:49:59+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Incendio nella casa di riposo per anziani, 3 donne morte nel Comasco",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/23/incendio-in-una-casa-di-riposo-nel-comasco-tre-morti-_a9b4fe67-0df5-4848-811d-acf3de40ec4d.html"
-  },
-  {
-   "data": "2026-12-23T18:45:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Energia: Alperia-Alerion, nuova alleanza da 182 MW nell’eolico e nel fotovoltaico",
-   "url": "https://www.adnkronos.com/economia/energia-alperia-alerion-nuova-alleanza-da-182-mw-nelleolico-e-nel-fotovoltaico_7N1cuUILO5VMjCcEAiIUR0"
-  },
-  {
-   "data": "2026-12-23T18:13:43+00:00",
-   "fonte": "ANSA",
-   "titolo": "Gli animalisti della Peta chiedono di mandare in pensione le renne di Babbo Natale",
-   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/23/gli-animalisti-della-peta-chiedono-di-mandare-in-pensione-le-renne-di-babbo-natale_8a6376b2-00bd-4d1c-ae6b-ab820db0d38b.html"
-  },
-  {
-   "data": "2026-12-23T18:11:25+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Famiglia nel bosco, i bambini a casa per Natale: sei giorni con i genitori per le feste",
-   "url": "https://www.adnkronos.com/cronaca/famiglia-bosco-figli-natale_74vOYdRKJglifLVkSzMdGC"
-  },
-  {
-   "data": "2026-12-23T18:10:22+00:00",
-   "fonte": "ANSA",
-   "titolo": "Il gatto a gravità zero, storie di scienza eccentrica anche quotidiana",
-   "url": "https://www.ansa.it/canale_scienza/notizie/libri/2026/12/23/il-gatto-a-gravita-zero-storie-di-scienza-eccentrica-anche-quotidiana_d85627fa-74bf-4374-a061-604b1659d80f.html"
-  },
-  {
-   "data": "2026-12-23T18:01:29+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "\"Vietato dire Buon Natale, l'Islam lo proibisce\", l'imam detta le regole",
-   "url": "https://www.adnkronos.com/internazionale/esteri/natale-islam-imam-regole_7fSLhHpJU6TemBl3CRBfh3"
   }
  ]
 }
