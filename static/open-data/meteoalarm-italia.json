@@ -1,11 +1,11 @@
 {
  "_snapshot": {
-  "generato": "2026-12-24T09:00:23+00:00",
+  "generato": "2026-12-24T16:13:20+00:00",
   "fonte": "MeteoAlarm — EUMETNET, feed ufficiale per l'Italia",
   "fonte_url": "https://meteoalarm.org/",
-  "avvisi": 14,
+  "avvisi": 13,
   "scaduti_scartati": 7,
-  "in_corso": 3,
+  "in_corso": 9,
   "avvertenza": "Quadro nazionale, non sostituisce il bollettino di criticità del Dipartimento della Protezione Civile: per Genzano di Roma fa fede la Zona F del bollettino DPC."
  },
  "avvisi": [
@@ -18,9 +18,9 @@
    "severita": "Moderate",
    "certezza": "Likely",
    "inizio": "2026-12-25T00:00:00+00:00",
-   "fine": "2026-12-25T22:59:00+00:00",
-   "emesso": "2026-12-23T09:43:11+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.261223104311.037"
+   "fine": "2026-12-25T23:59:00+00:00",
+   "emesso": "2026-12-24T09:16:14+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.261224101613.025"
   },
   {
    "in_corso": false,
@@ -31,22 +31,9 @@
    "severita": "Moderate",
    "certezza": "Likely",
    "inizio": "2026-12-25T00:00:00+00:00",
-   "fine": "2026-12-25T22:59:00+00:00",
-   "emesso": "2026-12-23T09:43:11+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.261223104311.041"
-  },
-  {
-   "in_corso": false,
-   "regione": "Calabria",
-   "fenomeno": "Vento",
-   "livello": "gialla",
-   "evento_originale": "Yellow Wind Warning",
-   "severita": "Moderate",
-   "certezza": "Likely",
-   "inizio": "2026-12-25T00:00:00+00:00",
-   "fine": "2026-12-25T22:59:00+00:00",
-   "emesso": "2026-12-23T09:43:11+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.261223104311.042"
+   "fine": "2026-12-26T17:59:00+00:00",
+   "emesso": "2026-12-24T09:16:14+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.261224101613.030"
   },
   {
    "in_corso": true,
@@ -56,10 +43,10 @@
    "evento_originale": "Yellow Wind Warning",
    "severita": "Moderate",
    "certezza": "Likely",
-   "inizio": "2026-12-23T09:00:00+00:00",
-   "fine": "2026-12-24T23:59:00+00:00",
-   "emesso": "2026-12-23T09:43:11+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.261223104311.048"
+   "inizio": "2026-12-24T09:00:00+00:00",
+   "fine": "2026-12-26T22:59:00+00:00",
+   "emesso": "2026-12-24T09:16:14+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.261224101613.031"
   },
   {
    "in_corso": false,
@@ -69,23 +56,23 @@
    "evento_originale": "Yellow Wind Warning",
    "severita": "Moderate",
    "certezza": "Likely",
-   "inizio": "2026-12-25T00:00:00+00:00",
-   "fine": "2026-12-25T22:59:00+00:00",
-   "emesso": "2026-12-23T09:43:11+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.261223104311.039"
+   "inizio": "2026-12-25T18:00:00+00:00",
+   "fine": "2026-12-26T17:59:00+00:00",
+   "emesso": "2026-12-24T09:16:14+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.261224101613.028"
   },
   {
-   "in_corso": false,
+   "in_corso": true,
    "regione": "Lombardia",
    "fenomeno": "Vento",
    "livello": "gialla",
    "evento_originale": "Yellow Wind Warning",
    "severita": "Moderate",
    "certezza": "Likely",
-   "inizio": "2026-12-24T12:00:00+00:00",
+   "inizio": "2026-12-24T08:00:00+00:00",
    "fine": "2026-12-25T17:59:00+00:00",
-   "emesso": "2026-12-23T09:43:11+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.261223104311.032"
+   "emesso": "2026-12-24T09:16:13+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.261224101613.020"
   },
   {
    "in_corso": false,
@@ -96,22 +83,22 @@
    "severita": "Moderate",
    "certezza": "Likely",
    "inizio": "2026-12-25T00:00:00+00:00",
-   "fine": "2026-12-25T22:59:00+00:00",
-   "emesso": "2026-12-23T09:43:11+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.261223104311.038"
+   "fine": "2026-12-25T23:59:00+00:00",
+   "emesso": "2026-12-24T09:16:14+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.261224101613.026"
   },
   {
-   "in_corso": false,
+   "in_corso": true,
    "regione": "Piemonte",
    "fenomeno": "Vento",
    "livello": "gialla",
    "evento_originale": "Yellow Wind Warning",
    "severita": "Moderate",
    "certezza": "Likely",
-   "inizio": "2026-12-24T12:00:00+00:00",
+   "inizio": "2026-12-24T08:00:00+00:00",
    "fine": "2026-12-25T05:59:00+00:00",
-   "emesso": "2026-12-23T09:43:11+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.261223104311.029"
+   "emesso": "2026-12-24T09:16:13+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.261224101613.019"
   },
   {
    "in_corso": true,
@@ -121,75 +108,75 @@
    "evento_originale": "Yellow Wind Warning",
    "severita": "Moderate",
    "certezza": "Likely",
-   "inizio": "2026-12-24T06:00:00+00:00",
-   "fine": "2026-12-24T23:59:00+00:00",
-   "emesso": "2026-12-23T09:43:11+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.261223104311.044"
-  },
-  {
-   "in_corso": false,
-   "regione": "Puglia",
-   "fenomeno": "Vento",
-   "livello": "gialla",
-   "evento_originale": "Yellow Wind Warning",
-   "severita": "Moderate",
-   "certezza": "Likely",
-   "inizio": "2026-12-25T00:00:00+00:00",
-   "fine": "2026-12-25T22:59:00+00:00",
-   "emesso": "2026-12-23T09:43:11+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.261223104311.040"
+   "inizio": "2026-12-24T09:00:00+00:00",
+   "fine": "2026-12-26T17:59:00+00:00",
+   "emesso": "2026-12-24T09:16:14+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.261224101613.029"
   },
   {
    "in_corso": true,
-   "regione": "Sicilia",
-   "fenomeno": "Vento",
-   "livello": "gialla",
-   "evento_originale": "Yellow Wind Warning",
-   "severita": "Moderate",
-   "certezza": "Likely",
-   "inizio": "2026-12-23T09:00:00+00:00",
-   "fine": "2026-12-24T23:59:00+00:00",
-   "emesso": "2026-12-23T09:43:11+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.261223104311.046"
-  },
-  {
-   "in_corso": false,
    "regione": "Trentino Alto Adige",
    "fenomeno": "Vento",
    "livello": "gialla",
    "evento_originale": "Yellow Wind Warning",
    "severita": "Moderate",
    "certezza": "Likely",
-   "inizio": "2026-12-24T12:00:00+00:00",
+   "inizio": "2026-12-24T08:00:00+00:00",
    "fine": "2026-12-25T17:59:00+00:00",
-   "emesso": "2026-12-23T09:43:11+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.261223104311.033"
+   "emesso": "2026-12-24T09:16:13+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.261224101613.022"
   },
   {
-   "in_corso": false,
+   "in_corso": true,
+   "regione": "Trentino Alto Adige",
+   "fenomeno": "Neve e ghiaccio",
+   "livello": "gialla",
+   "evento_originale": "Yellow Snow-ice Warning",
+   "severita": "Moderate",
+   "certezza": "Likely",
+   "inizio": "2026-12-24T08:00:00+00:00",
+   "fine": "2026-12-24T23:59:00+00:00",
+   "emesso": "2026-12-24T09:16:13+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.261224101613.021"
+  },
+  {
+   "in_corso": true,
    "regione": "Valle d'Aosta",
    "fenomeno": "Vento",
    "livello": "gialla",
    "evento_originale": "Yellow Wind Warning",
    "severita": "Moderate",
    "certezza": "Likely",
-   "inizio": "2026-12-24T12:00:00+00:00",
+   "inizio": "2026-12-24T08:00:00+00:00",
    "fine": "2026-12-25T05:59:00+00:00",
-   "emesso": "2026-12-23T09:43:11+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.261223104311.028"
+   "emesso": "2026-12-24T09:16:13+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.261224101613.018"
   },
   {
-   "in_corso": false,
+   "in_corso": true,
    "regione": "Veneto",
    "fenomeno": "Vento",
    "livello": "gialla",
    "evento_originale": "Yellow Wind Warning",
    "severita": "Moderate",
    "certezza": "Likely",
-   "inizio": "2026-12-24T12:00:00+00:00",
+   "inizio": "2026-12-24T08:00:00+00:00",
    "fine": "2026-12-25T05:59:00+00:00",
-   "emesso": "2026-12-23T09:43:11+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.261223104311.035"
+   "emesso": "2026-12-24T09:16:13+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.261224101613.024"
+  },
+  {
+   "in_corso": true,
+   "regione": "Veneto",
+   "fenomeno": "Neve e ghiaccio",
+   "livello": "gialla",
+   "evento_originale": "Yellow Snow-ice Warning",
+   "severita": "Moderate",
+   "certezza": "Likely",
+   "inizio": "2026-12-24T08:00:00+00:00",
+   "fine": "2026-12-24T23:59:00+00:00",
+   "emesso": "2026-12-24T09:16:13+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.261224101613.023"
   }
  ]
 }
