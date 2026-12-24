@@ -11,7 +11,7 @@ Il numero del carosello è l'ordine di caricamento.
 
 | File | Dove si pubblica |
 |---|---|
-| `feed-carosello-1.jpg`, `feed-carosello-2.jpg` | FEED Instagram + Facebook — carosello: caricale **tutte, in ordine** (1080×1350) |
+| `feed-post.jpg` | FEED Instagram + Facebook — post singolo (1080×1350) |
 | `storia.jpg` | STORIE Instagram + Facebook — verticale, sparisce dopo 24h (1080×1920) |
 | `testi-alternativi.json` | testo alternativo di ogni immagine, per chi usa un lettore di schermo: la pubblicazione automatica lo invia a Instagram e Facebook; chi pubblica a mano lo incolla come testo alternativo di ciascuna immagine |
 | `instagram.txt` | testo per Instagram |

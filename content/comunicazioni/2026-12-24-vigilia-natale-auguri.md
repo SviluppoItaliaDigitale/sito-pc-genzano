@@ -1,18 +1,23 @@
 ---
 title: "Vigilia di Natale: auguri dalla Protezione Civile"
 date: 2026-12-24
+lastmod: 2026-12-24
 description: "Vigilia di Natale 2026. Auguri sinceri dalla Protezione Civile di Genzano di Roma a tutta la cittadinanza."
 badge: "Comunicazione"
 canale: "territorio"
 priorita: "normale"
 autore: "Gruppo Comunale Volontari PC Genzano"
-image: "/images/2026-12-24-vigilia-natale-auguri.webp"
-image_alt: "Cover dell'articolo: Vigilia di Natale: auguri dalla Protezione Civile"
+image: "/images/2026-12-24-buone-feste-genzano.webp"
+image_alt: "Buone Feste dal Gruppo Comunale Volontari di Protezione Civile di Genzano di Roma: Piazza San Sebastiano con la fontana addobbata, due alberi di Natale, sei automezzi e due droni"
 scadenza: "2026-12-26"
 area: "Genzano di Roma"
 allegati: []
 draft: false
 ---
+
+{{< foto src="/images/2026-12-24-buone-feste-genzano-verticale.webp"
+  alt="Buone Feste dal Gruppo Comunale Volontari di Protezione Civile di Genzano di Roma: Piazza San Sebastiano con la fontana addobbata, due alberi di Natale, sei automezzi e due droni"
+  caption="Il Gruppo Comunale Volontari di Protezione Civile di Genzano di Roma augura buone feste a tutte le cittadine e a tutti i cittadini, alle famiglie, agli enti e alle associazioni. Che siano giorni di serenità, solidarietà e condivisione. Buone feste! Grafica: Gruppo Comunale Volontari di Protezione Civile di Genzano di Roma." >}}
 
 **24 dicembre 2026**, **vigilia di Natale**. Un giorno che racchiude **attesa**, **raccoglimento**, **famiglia**. Il **Gruppo Comunale Volontari di Protezione Civile di Genzano di Roma** invia i propri **auguri sinceri**.
 
