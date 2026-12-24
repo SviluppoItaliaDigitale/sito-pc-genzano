@@ -68,7 +68,7 @@ import unicodedata
 from itertools import combinations
 from pathlib import Path
 
-from PIL import Image, ImageChops, ImageDraw, ImageFont, ImageFilter
+from PIL import Image, ImageChops, ImageDraw, ImageFont, ImageFilter, ImageOps
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import social_comune  # noqa: E402
@@ -482,8 +482,23 @@ def _disegna_badge(d: ImageDraw.ImageDraw, badge: str, x: int, y: int) -> None:
     d.text((x + px, y + py - tb[1]), txt, font=ft, fill=WHITE)
 
 
-def piano_titolo(titolo: str, badge: str) -> dict:
-    """Impaginazione del titolo nella prima slide (sotto il badge)."""
+# Copertina social con un'immagine dietro il titolo (`social_sfondo`): il titolo
+# sta in un pannello blu in fondo alla slide, alto quanto serve al testo.
+SFONDO_TITOLO_CORPO = (80, 58)
+SFONDO_TITOLO_ALTEZZA = 360
+SFONDO_TITOLO_FONDO = 1350 - 140   # sotto, l'indirizzo del sito
+
+
+def piano_titolo(titolo: str, badge: str, con_sfondo: bool = False) -> dict:
+    """Impaginazione del titolo nella prima slide (sotto il badge). Con
+    un'immagine di sfondo il titolo sta nel pannello in fondo alla slide."""
+    if con_sfondo:
+        nome = "titolo (prima slide con immagine)"
+        ft, righe, passo = adatta_blocco(titolo, "Bold", SFONDO_TITOLO_CORPO, 1080 - 140,
+                                         SFONDO_TITOLO_ALTEZZA, 88 / 80, nome)
+        controlla_integro(righe, titolo, nome)
+        area_top = SFONDO_TITOLO_FONDO - altezza_righe(len(righe), ft, passo)
+        return {"area_top": area_top, "ft": ft, "righe": righe, "passo": passo}
     area_top = 250 + (_altezza_badge(badge) + 56 if badge else 0)
     nome = "titolo (prima slide)"
     ft, righe, passo = adatta_blocco(titolo, "Bold", TITOLO_CORPO, 1080 - 200,
@@ -687,6 +702,39 @@ def crea_slide_titolo(titolo: str, badge: str, out_path: Path,
     d.text((60, H - 92), "protezionecivilegenzano.it",
            font=ImageFont.truetype(str(find_font("Bold")), 30), fill=WHITE)
 
+    _salva_jpeg(base, out_path)
+    return out_path
+
+
+def crea_slide_titolo_sfondo(titolo: str, badge: str, sfondo: Path, out_path: Path,
+                             W: int = 1080, H: int = 1350) -> Path:
+    """Slide 1 con un'immagine dietro il titolo (frontmatter `social_sfondo`).
+    L'immagine sta intera sopra il titolo, che sta su un pannello blu pieno, così il
+    contrasto (bianco su #003366) non dipende dall'immagine."""
+    piano = piano_titolo(titolo, badge, con_sfondo=True)
+    ty = piano["area_top"]
+    bordo = ty - 34
+    # L'immagine riempie lo spazio fra la barra del Gruppo e il pannello del
+    # titolo, così il soggetto non finisce sotto le fasce.
+    base = Image.new("RGBA", (W, H), (*PRIMARY, 255))
+    foto = ImageOps.fit(Image.open(sfondo).convert("RGB"), (W, bordo + 20 - 172), Image.LANCZOS)
+    base.paste(foto, (0, 172))
+    # Barra del Gruppo: fondo blu pieno, perché l'immagine può essere chiara.
+    d = ImageDraw.Draw(base)
+    d.rectangle([(0, 0), (W, 172)], fill=PRIMARY)
+    d.rectangle([(0, 172), (W, 180)], fill=ACCENT)
+    _barra_brand(base, W)
+
+    d = ImageDraw.Draw(base)
+    d.polygon([(0, bordo + 6), (W, bordo - 50), (W, H), (0, H)], fill=ACCENT)
+    d.polygon([(0, bordo + 18), (W, bordo - 38), (W, H), (0, H)], fill=PRIMARY)
+    if badge:
+        _disegna_badge(d, badge, 70, bordo - 62)
+    scrivi_righe(d, 70, ty, piano["righe"], piano["ft"], piano["passo"],
+                 (70, ty, W - 70, SFONDO_TITOLO_FONDO + 10), WHITE,
+                 "titolo (prima slide con immagine)")
+    d.text((70, H - 96), "protezionecivilegenzano.it",
+           font=ImageFont.truetype(str(find_font("Bold")), 34), fill=ACCENT)
     _salva_jpeg(base, out_path)
     return out_path
 
@@ -1280,7 +1328,7 @@ def alt_storia(art: dict) -> str:
     """Storia: etichetta, titolo e descrizione come compaiono (la descrizione
     solo se la storia la mostra), la foto in evidenza se c'è e l'invito finale.
     Usa la stessa impaginazione di crea_story_verticale()."""
-    hero = art["carousel"][1] if len(art.get("carousel") or []) > 1 else None
+    hero = art.get("sfondo") or (art["carousel"][1] if len(art.get("carousel") or []) > 1 else None)
     con_foto = bool(hero and Path(hero).exists())
     piano = piano_storia_completo(art["title"], art.get("description", ""),
                                   art.get("badge", ""), con_foto)
@@ -1310,6 +1358,10 @@ def testi_alternativi(art: dict, slides: list[tuple]) -> dict:
     for numero, (kind, data) in enumerate(slides, 1):
         if kind == "titolo":
             testo = alt_titolo(art["title"], art.get("badge", ""))
+            if art.get("sfondo"):
+                descrizione = _descrizione_foto(info_foto(art, art["sfondo"]))
+                if descrizione:
+                    testo += f" Dietro il titolo: {descrizione}"
         elif kind == "citazione":
             testo = alt_citazione(data)
         elif kind == "punti":
@@ -1436,6 +1488,17 @@ def estrai_articolo(path: Path, crea_cover: bool = True) -> dict | None:
     # Limite Instagram: 10 immagini per carosello
     carousel_unique = carousel_unique[:10]
 
+    # Immagine dietro il titolo della prima slide (`social_sfondo`): se il file
+    # manca è un errore di chi scrive, non un motivo per ripiegare in silenzio.
+    sfondo = None
+    sfondo_rel = social_comune.testo_campo(fm, "social_sfondo").strip()
+    if sfondo_rel:
+        sfondo = ROOT / "static" / sfondo_rel.lstrip("/")
+        if not sfondo.is_file():
+            raise FileNotFoundError(f"social_sfondo: {sfondo_rel} non esiste in static/")
+        foto_info[str(sfondo.resolve())] = {
+            "alt": social_comune.testo_campo(fm, "social_sfondo_alt"), "caption": ""}
+
     citazione = fm.get("social_citazione", "")
     if not isinstance(citazione, str):
         citazione = ""
@@ -1454,6 +1517,7 @@ def estrai_articolo(path: Path, crea_cover: bool = True) -> dict | None:
         "cover": cover_path,
         "carousel": carousel_unique,
         "foto_info": foto_info,
+        "sfondo": sfondo,
     }
 
 
@@ -1614,7 +1678,10 @@ def genera_immagini(art: dict, slides: list[tuple], out_dir: Path) -> None:
         for idx, (kind, data) in enumerate(slides, 1):
             dest = provvisoria / nome_feed(idx, len(slides))
             if kind == "titolo":
-                crea_slide_titolo(art["title"], art["badge"], dest)
+                if art.get("sfondo"):
+                    crea_slide_titolo_sfondo(art["title"], art["badge"], art["sfondo"], dest)
+                else:
+                    crea_slide_titolo(art["title"], art["badge"], dest)
             elif kind == "citazione":
                 crea_slide_citazione(data, dest)
             elif kind == "punti":
@@ -1625,8 +1692,8 @@ def genera_immagini(art: dict, slides: list[tuple], out_dir: Path) -> None:
             else:
                 crea_slide_foto(data, dest)
 
-        # Storia: foto reale (1ª inline) in evidenza se c'è, altrimenti titolo
-        hero = art["carousel"][1] if len(art["carousel"]) > 1 else None
+        # Storia: in evidenza l'immagine di `social_sfondo`, o la 1ª foto inline
+        hero = art.get("sfondo") or (art["carousel"][1] if len(art["carousel"]) > 1 else None)
         crea_story_verticale(art["cover"], art["title"], art["description"],
                              provvisoria / "storia.jpg", art["badge"], hero)
 

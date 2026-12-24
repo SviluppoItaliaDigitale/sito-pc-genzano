@@ -90,14 +90,22 @@ def controlla(path: Path) -> tuple[list[str], list[str]]:
     if not isinstance(punti, list):
         punti = []
     foto = G.estrai_foto_inline(corpo)
+    # Immagine dietro il titolo della prima slide (e in evidenza nella storia).
+    sfondo = _testo(fm.get("social_sfondo")).strip()
     art = {"title": titolo, "badge": badge, "description": descrizione,
            "citazione": citazione, "punti": [str(p).strip() for p in punti if str(p).strip()],
            "carousel": [None] + foto}
 
     errori, note = [], []
+    if sfondo:
+        if not (ROOT / "static" / sfondo.lstrip("/")).is_file():
+            errori.append(f"social_sfondo: {sfondo} non esiste in static/")
+        if not _testo(fm.get("social_sfondo_alt")).strip():
+            errori.append("social_sfondo senza social_sfondo_alt (testo alternativo)")
     prove = [
-        ("prima slide", lambda: G.piano_titolo(titolo, badge)),
-        ("storia", lambda: G.piano_storia_completo(titolo, descrizione, badge, bool(foto))),
+        ("prima slide", lambda: G.piano_titolo(titolo, badge, bool(sfondo))),
+        ("storia", lambda: G.piano_storia_completo(titolo, descrizione, badge,
+                                                       bool(foto or sfondo))),
     ]
     if citazione:
         prove.append(("citazione", lambda: G.piano_citazione(citazione)))
@@ -121,7 +129,7 @@ def controlla(path: Path) -> tuple[list[str], list[str]]:
             note.append(f"sintesi ridotta a corpo {corpo_punti} px per entrare in una slide")
     storia = esiti.get("storia")
     if storia:
-        if foto and not storia["con_foto"]:
+        if (foto or sfondo) and not storia["con_foto"]:
             note.append("storia senza la foto in evidenza, per far entrare il testo")
         if storia["descrizione_tolta"]:
             note.append("storia senza descrizione: troppo lunga anche senza foto")
