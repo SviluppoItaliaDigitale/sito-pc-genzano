@@ -32,7 +32,7 @@ document.addEventListener('DOMContentLoaded', () => {
         { name: 'Peluche gigante', icon: '\uD83E\uDDF8', correct: false, tip: 'Occupa troppo spazio nello zaino' },
         { name: 'Album figurine', icon: '\uD83C\uDCCF', correct: false, tip: 'Non aiuta in emergenza!' },
         { name: 'Ombrellone', icon: '\u26F1\uFE0F', correct: false, tip: 'Troppo grande, non entra nello zaino' },
-        { name: 'Mascherina FFP2', icon: '\uD83D\uDE37', correct: true, tip: 'Utile in caso di polveri, fumo o nube di gas.' },
+        { name: 'Mascherina FFP2', icon: '\uD83D\uDE37', correct: true, tip: 'Con fumo o polvere trattiene le particelle più fini. Non protegge dai gas.' },
         { name: 'Contanti', icon: '\uD83D\uDCB6', correct: true, tip: 'Piccola somma in banconote: se non c’è corrente i POS non funzionano.' },
         { name: 'Penna e blocco', icon: '\u270F\uFE0F', correct: true, tip: 'Per lasciare messaggi o annotare informazioni.' },
         { name: 'Chiavi di scorta', icon: '\uD83D\uDD11', correct: true, tip: 'Copia delle chiavi di casa e dell’auto.' },
@@ -106,11 +106,16 @@ document.addEventListener('DOMContentLoaded', () => {
             card.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); pickItem(card, item); } });
             itemsGrid.appendChild(card);
         });
+        // La stanza in 3D (stanza3d.js), se c'è, ascolta questi avvisi; altrimenti restano le schede.
+        avvisa('zaino:inizio', { oggetti: items, schede: Array.prototype.slice.call(itemsGrid.children), daTrovare: correctTotal });
     }
+
+    function avvisa(nome, dati) { document.dispatchEvent(new CustomEvent(nome, { detail: dati })); }
 
     function pickItem(card, item) {
         if (finito || card.classList.contains('correct') || card.classList.contains('wrong')) return;
         card.setAttribute('aria-disabled', 'true');
+        avvisa('zaino:scelta', { scheda: card, giusto: item.correct });
         if (window.AudioSintetico) {
             if (item.correct) window.AudioSintetico.dingPositivo(); else window.AudioSintetico.tonoNeutro();
         }
@@ -122,6 +127,7 @@ document.addEventListener('DOMContentLoaded', () => {
             showToast(item.tip, true);
             if (found === correctTotal) {
                 finito = true;
+                setTimeout(() => avvisa('zaino:fine'), 900);
                 const questa = partita;
                 setTimeout(() => {
                     if (questa !== partita) return;
@@ -135,7 +141,7 @@ document.addEventListener('DOMContentLoaded', () => {
                     winScreen.classList.remove('hide');
                     var punti = Math.max(0, correctTotal - errors);
                     if (window.GiochiUtil) window.GiochiUtil.salvaEMostraAttestato('zaino-emergenza', punti, correctTotal, '#win-screen .win-box');
-                }, 600);
+                }, document.querySelector('.zaino-3d') ? 2600 : 600);
             }
         } else {
             card.classList.add('wrong');
