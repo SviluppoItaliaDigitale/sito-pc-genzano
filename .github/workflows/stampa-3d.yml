@@ -26,9 +26,16 @@ jobs:
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          fetch-depth: 2
       - name: PrusaSlicer
         run: |
           sudo apt-get update -q
           sudo apt-get install -yq prusa-slicer python3-yaml
       - name: Prepara ogni oggetto come per stamparlo
-        run: /usr/bin/python3 scripts/affetta-stampa-3d.py
+        env:
+          EVENTO: ${{ github.event_name }}
+        run: |
+          # sulle PR il commit è l'unione con main: HEAD^1 è main
+          if [ "$EVENTO" = "pull_request" ]; then /usr/bin/python3 scripts/affetta-stampa-3d.py --da-git HEAD^1
+          else /usr/bin/python3 scripts/affetta-stampa-3d.py; fi

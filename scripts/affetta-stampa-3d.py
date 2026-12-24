@@ -2,6 +2,7 @@
 """Prepara i file di /stampa-3d/ con un programma di stampa vero (PrusaSlicer), come per stamparli.
 
   python3 scripts/affetta-stampa-3d.py [ID ...]    senza ID: tutti gli oggetti (primo e ultimo nominativo, più gli altri pezzi)
+  … --da-git origin/main                           in più, ogni STL aggiunto o cambiato rispetto a quel ramo
 
 Esce con 1 se un file non si prepara o se il programma avvisa di un problema non previsto in «NOTI».
 Il bordo di adesione («brim») è quello dichiarato in data/stampa_3d.yaml (bordo_adesione): se manca e serve,
@@ -43,13 +44,22 @@ def prova(voce):
 
 
 def main():
-    nom, scelti, lavori = DATI["nominativi"], sys.argv[1:], []
+    nom, scelti, lavori, cambiati = DATI["nominativi"], sys.argv[1:], [], []
+    if "--da-git" in scelti:
+        i = scelti.index("--da-git")
+        base = scelti[i + 1]
+        del scelti[i:i + 2]
+        r = subprocess.run(["git", "-C", str(RADICE), "diff", "--name-only", "--diff-filter=d", base, "--", "static/stampa-3d/*.stl"],
+                           capture_output=True, text=True, check=True)
+        cambiati = [Path(x) for x in r.stdout.split()]
     for o in DATI["oggetti"]:
         if scelti and o["id"] not in scelti:
             continue
         file = [f"alfa-{n:03d}.stl" for n in (nom["primo"], nom["ultimo"])]
         file += [p["file"] for p in ([o["secondo_pezzo"]] if o.get("secondo_pezzo") else []) + (o.get("altri_pezzi") or [])]
         # il bordo dei pezzi in più vale solo per quello che ne ha bisogno, ma non toglie nulla agli altri
+        montato = ((o.get("anteprima") or {}).get("insieme") or {}).get("file")      # solo per la vista: non si stampa
+        file += [c.name for c in cambiati if c.parent.name == o["id"] and c.name not in file and not ("montato" in c.name and c.name == montato)]
         lavori += [(o, RADICE / "static/stampa-3d" / o["id"] / f) for f in file]
     with ThreadPoolExecutor(4) as ex:
         errori = [e for e in ex.map(prova, lavori) if e]
