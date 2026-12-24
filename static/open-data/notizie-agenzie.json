@@ -5,16 +5,58 @@
    "https://www.ansa.it/sito/notizie/cronaca/cronaca_rss.xml",
    "https://www.adnkronos.com/RSS_PrimaPagina.xml"
   ],
-  "generato": "2026-12-23T21:58:11+00:00",
+  "generato": "2026-12-24T02:19:12+00:00",
   "nota": "Titoli e link dai feed RSS pubblici delle agenzie, con attribuzione. Copia locale per lettura same-origin dalla Sala situazioni."
  },
  "count": 30,
  "notizie": [
   {
-   "data": "2026-12-23T21:44:16+00:00",
+   "data": "2026-12-23T23:07:05+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Da Loiero a Schlein breve storia delle primarie, un fascino che ha stregato anche Salvini e Meloni",
+   "url": "https://www.adnkronos.com/politica/primarie-centrosinistra-storia_92O7XoXOJPxjR2WLNfaiW"
+  },
+  {
+   "data": "2026-12-23T23:03:23+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Covid, variante Perijove conquista il mondo: l'identikit e perché stavolta l'ondata potrebbe essere più lunga",
+   "url": "https://www.adnkronos.com/salute/sanita/covid-variante-perijove-identikit_7ne9bVs0jm0SPwIryT8xwh"
+  },
+  {
+   "data": "2026-12-23T22:57:44+00:00",
    "fonte": "ANSA",
    "titolo": "Addio a Clint Eastwood. Hollywood listata a lutto, da Schwarzy a Spielberg",
-   "url": "https://www.ansa.it/sito/notizie/cultura/2026/12/23/laddio-a-clint-eastwood-hollywood-listata-a-lutto-da-schwarzy-a-spielberg_15499491-d14a-467a-b72f-b7974d055f8d.html"
+   "url": "https://www.ansa.it/sito/notizie/cultura/2026/12/23/addio-a-clint-eastwood.-hollywood-listata-a-lutto-da-schwarzy-a-spielberg_15499491-d14a-467a-b72f-b7974d055f8d.html"
+  },
+  {
+   "data": "2026-12-23T22:53:00+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Trump firma il Farm Bill, parmesan diventa un nome comune: i rischi per il made in Italy",
+   "url": "https://www.adnkronos.com/internazionale/esteri/farm-bill-usa-nomi-comuni-parmesan_7D5S80Mdd5s15mWFgvOCQC"
+  },
+  {
+   "data": "2026-12-23T22:20:20+00:00",
+   "fonte": "ANSA",
+   "titolo": "L'Italia ha la prima legge sui caregiver, opposizione vota contro",
+   "url": "https://www.ansa.it/sito/notizie/politica/2026/12/23/locatelli-legge-sui-caregiver-e-una-svolta-da-fondi-certi-e-risposte_cf32189d-d4f7-456e-a53d-edf2a570ea51.html"
+  },
+  {
+   "data": "2026-12-23T21:58:13+00:00",
+   "fonte": "ANSA",
+   "titolo": "Mentana conduce il suo ultimo TgLa7: \"Fiero della nostra libertà\"",
+   "url": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/23/mentana-conduce-il-suo-ultimo-tgla7-fiero-della-nostra-liberta_0b002654-7187-41d2-a0d8-ae29a40aede4.html"
+  },
+  {
+   "data": "2026-12-23T21:57:37+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Onu, Assemblea generale nomina Catherine Pollard segretaria generale ad interim",
+   "url": "https://www.adnkronos.com/internazionale/esteri/onu-segretaria-generale-pollard_mx83tZCzN0vhZD2eqOsOF"
+  },
+  {
+   "data": "2026-12-23T21:49:50+00:00",
+   "fonte": "ANSA",
+   "titolo": "Si apre partita delle primarie. Schlein: \"Pronta a vincere\", Conte punta su competitività",
+   "url": "https://www.ansa.it/sito/notizie/politica/2026/12/23/si-apre-partita-delle-primarie.-schlein-pronta-a-vincere-conte-punta-su-competitivita_2332a069-591e-484f-9e0e-16aa5329d647.html"
   },
   {
    "data": "2026-12-23T21:40:31+00:00",
@@ -57,12 +99,6 @@
    "fonte": "ANSA",
    "titolo": "L'Eliseo anticipa il voto di una settimana, ira di Le Pen e Mélenchon",
    "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/23/leliseo-anticipa-il-voto-di-una-settimana-ira-di-le-pen-e-melenchon_24ecd864-2ca2-492d-8895-2105574d6de6.html"
-  },
-  {
-   "data": "2026-12-23T20:21:42+00:00",
-   "fonte": "ANSA",
-   "titolo": "Mentana conduce il suo ultimo TgLa7: \"Fiero della nostra libertà\"",
-   "url": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/23/mentana-conduce-il-suo-ultimo-tgla7-fiero-della-nostra-liberta_0b002654-7187-41d2-a0d8-ae29a40aede4.html"
   },
   {
    "data": "2026-12-23T20:18:38+00:00",
@@ -119,12 +155,6 @@
    "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/23/valanga-vicino-s.moritz-su-scialpinisti-italiani-un-morto-e-due-feriti_a13b71eb-47fa-49d6-b789-f8402d60b151.html"
   },
   {
-   "data": "2026-12-23T18:51:46+00:00",
-   "fonte": "ANSA",
-   "titolo": "L'Italia ha la prima legge sui caregiver, opposizione vota contro",
-   "url": "https://www.ansa.it/sito/notizie/politica/2026/12/23/locatelli-legge-sui-caregiver-e-una-svolta-da-fondi-certi-e-risposte_cf32189d-d4f7-456e-a53d-edf2a570ea51.html"
-  },
-  {
    "data": "2026-12-23T18:49:59+00:00",
    "fonte": "ANSA CRONACA",
    "titolo": "Incendio nella casa di riposo per anziani, 3 donne morte nel Comasco",
@@ -159,36 +189,6 @@
    "fonte": "ADNKRONOS",
    "titolo": "\"Vietato dire Buon Natale, l'Islam lo proibisce\", l'imam detta le regole",
    "url": "https://www.adnkronos.com/internazionale/esteri/natale-islam-imam-regole_7fSLhHpJU6TemBl3CRBfh3"
-  },
-  {
-   "data": "2026-12-23T17:42:37+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Giallo di Pietracatella, nessuna traccia di ricina sui 368 campioni: è ufficiale",
-   "url": "https://www.adnkronos.com/cronaca/giallo-pietracatella-ricina_5Dtm3yL6XX2swEgbrO1fP1"
-  },
-  {
-   "data": "2026-12-23T17:41:46+00:00",
-   "fonte": "ANSA",
-   "titolo": "Il naufragio di Lampedusa, recuperato il corpo della 21esima vittima",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/23/naufragio-lampedusa-ritrovato-cadavere-e-la-21esima-vittima_0734dbae-2fa5-4a23-8720-5f94b7d596ed.html"
-  },
-  {
-   "data": "2026-12-23T17:34:08+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Tangente da 30mila euro al ristorante, un video incastra due militari della Gdf",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/23/tangente-da-30mila-euro-al-ristorante-video-incastra-due-militari-della-gdf_7e5e10b3-c15b-4ed5-8b31-40129b34a267.html"
-  },
-  {
-   "data": "2026-12-23T17:30:49+00:00",
-   "fonte": "ANSA",
-   "titolo": "Pillon: \"I bimbi del bosco a casa a Natale, ma incontri rimodulati\"",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/23/pillon-i-bimbi-del-bosco-a-casa-a-natale-ma-incontri-rimodulati_82055530-61c0-4ca6-b93c-668b35c21cb1.html"
-  },
-  {
-   "data": "2026-12-23T17:24:24+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Galliani: \"Con Abodi pronti a collaborare su tutto, giovani e infrastrutture il mio chiodo fisso\"",
-   "url": "https://www.adnkronos.com/sport/galliani-abodi-consiglio-federale-nazionale-euro-2032_2arNjo0gaGvLK4n3DF6zYN"
   }
  ]
 }
