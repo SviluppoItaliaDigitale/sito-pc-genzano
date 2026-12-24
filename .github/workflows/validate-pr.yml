@@ -173,6 +173,9 @@ jobs:
           npm install --no-save --prefix /tmp/js-lim acorn@8.14.0 >/dev/null
           NODE_PATH=/tmp/js-lim/node_modules node scripts/check-sintassi-js.cjs --public public
 
+      - name: "🏫 Labirinto di evacuazione: ogni percorso ha una via d'uscita"
+        run: python3 scripts/verifica-labirinti.py
+
       - name: "🚒 Motore dei simulatori allineato alle impronte (uguale nel sito della Misericordia)"
         # 17/12/2026: le due copie di static/giochi/motore-castelli devono restare identiche.
         # --gemello: confronta anche con il sito della Misericordia (ramo con lo stesso nome, se c'è, altrimenti main).

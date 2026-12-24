@@ -151,6 +151,7 @@
       margin: 1rem auto;
     }
     .comandi button {
+      touch-action: manipulation; -webkit-user-select: none; user-select: none; -webkit-touch-callout: none;
       font-size: clamp(1.4rem, 5vw, 1.8rem); line-height: 1;
       border: 2px solid #003366; background: #fff; color: #003366;
       border-radius: 10px; cursor: pointer;
@@ -236,6 +237,46 @@
     }
 
     /* Sizing su mobile gestito direttamente da clamp() su .cell e .comandi */
+    /* Vista 3D (vista3d.js): la scena occupa lo schermo; indicatori, minimappa, messaggi e comandi stanno sopra */
+    .scelta-scenario { margin: 0 0 1.4rem; }
+    .scelta-scenario h2 { font-size: 1.15rem; color: #003366; text-align: center; margin: 1.2rem 0 .8rem; }
+    .scelta-griglia { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: .7rem; }
+    .scelta-btn { display: flex; flex-direction: column; align-items: center; justify-content: space-between; min-height: 150px; padding: .8rem .6rem; border: 2px solid #003366; border-radius: 12px; background: #fff; color: #003366; font-weight: 600; font-size: .92rem; line-height: 1.3; text-align: center; }
+    .scelta-btn canvas { height: 84px; width: auto; margin-bottom: .6rem; border-radius: 4px; }
+    .scelta-btn:hover, .scelta-btn:focus { background: #e8f0fe; }
+    .reset-wrap .btn { min-height: 44px; margin: 0 .25rem .4rem; }
+    .lab-largo { -webkit-box-flex: 0; flex: 0 0 100%; max-width: 100%; width: 100%; }
+    .lab-3d { position: absolute; top: 0; right: 0; bottom: 0; left: 0; }
+    .lab-tela { display: block; width: 100%; height: 100%; }
+    #game.lab-in-3d { --h: clamp(440px, calc(100vh - 92px), 900px); position: relative; display: flex; flex-direction: column; scroll-margin-top: 72px; }
+    .lab-in-3d .mappa-wrap { position: relative; order: 1; flex: none; padding: 0; margin: 0; height: var(--h); border-radius: 18px; overflow: hidden; background: #bfe0f2; box-shadow: 0 14px 40px rgba(0,31,66,.28); }
+    .lab-in-3d .reset-wrap { order: 2; margin-top: 1rem; }
+    .lab-in-3d .scenario-head { order: 3; }
+    .lab-in-3d .mappa-wrap::after { content: ""; position: absolute; top: 0; right: 0; bottom: 0; left: 0; pointer-events: none; box-shadow: inset 0 0 110px rgba(0,25,54,.34); border-radius: 18px; }
+    .lab-in-3d .mappa { position: absolute; z-index: 3; top: 14px; left: 14px; --mappa-cell: 13px; --mappa-gap: 1px; background: #001f42; box-shadow: 0 4px 14px rgba(0,0,0,.35); opacity: .95; }
+    .lab-in-3d .mappa .cell { border-radius: 2px; }
+    .lab-in-3d .mappa .cell.wall { background: #3a86a1; }
+    .lab-in-3d .hud { position: absolute; z-index: 4; top: 14px; left: 190px; right: 14px; margin: 0; justify-content: flex-end; pointer-events: none; }
+    .lab-in-3d .hud-pill { border: 0; color: #fff; background: #00264f; box-shadow: 0 4px 14px rgba(0,0,0,.3); padding: .45rem 1rem; font-size: 1rem; }
+    .lab-in-3d .hud-pill.budget.over { background: #9c1c28; color: #fff; }
+    .lab-in-3d .comandi, body.has-bottomnav .lab-in-3d .comandi { position: absolute; z-index: 6; top: var(--h); bottom: auto; right: 64px; margin: 0; padding: 0; background: none; -webkit-backdrop-filter: none; backdrop-filter: none; box-shadow: none; transform: translateY(calc(-100% - 24px)); --cmd-size: 68px; }
+    .lab-in-3d .comandi button { border: 2px solid #fff; color: #fff; background: #003366; border-radius: 18px; box-shadow: 0 5px 0 #001428, 0 10px 18px rgba(0,0,0,.35); }
+    .lab-in-3d .comandi button:active:not(:disabled) { transform: translateY(4px); box-shadow: 0 1px 0 #001428; }
+    .lab-in-3d #feedback { position: absolute; z-index: 5; top: var(--h); left: 24px; right: 304px; width: -moz-fit-content; width: fit-content; max-width: 560px; min-height: 0; margin: 0 auto; transform: translateY(calc(-100% - 30px)); animation: none; box-shadow: 0 8px 24px rgba(0,0,0,.35); font-size: 1.05rem; }
+    /* Consegna dello scenario: scheda sopra la scena fino alla prima mossa, poi sotto il gioco */
+    .lab-in-3d:not(.lab-partito) .scenario-head { position: absolute; z-index: 5; top: calc(var(--h) - 28px); left: 24px; right: 304px; max-width: 620px; margin: 0 auto; transform: translateY(-100%); padding: 1rem 1.2rem; border-left: 8px solid #f6c90e; box-shadow: 0 12px 30px rgba(0,0,0,.35); pointer-events: none; }
+    @media (max-width: 768px) {
+      #game.lab-in-3d { --h: clamp(400px, calc(100vh - 146px), 760px); }
+      .lab-in-3d .mappa-wrap, .lab-in-3d .mappa-wrap::after { border-radius: 14px; }
+      .lab-in-3d .mappa { top: 8px; left: 8px; --mappa-cell: 9px; }
+      .lab-in-3d .hud { top: 8px; right: 8px; left: 136px; gap: .3rem; }
+      .lab-in-3d .hud-pill { font-size: .8rem; padding: .25rem .55rem; }
+      .lab-in-3d .comandi, body.has-bottomnav .lab-in-3d .comandi { right: auto; left: 14px; transform: translateY(calc(-100% - 78px)); --cmd-size: 56px; }
+      .lab-in-3d #feedback { left: 10px; right: 10px; transform: translateY(calc(-100% - 212px)); font-size: .95rem; }
+      .lab-in-3d:not(.lab-partito) .scenario-head { left: 10px; right: 10px; top: calc(var(--h) - 212px); padding: .6rem .8rem; }
+      .lab-in-3d .scenario-head h2 { font-size: 1rem; }
+      .lab-in-3d .scenario-head p { font-size: .85rem; line-height: 1.4; }
+    }
   </style>
 </head>
 <body class="vg" data-coach-game="labirinto-evacuazione">
@@ -299,9 +340,15 @@
             <p class="lab-attribuzione">Punto di raccolta: cartello di sicurezza ISO 7010. Ascensore e scale: pittogrammi di Sergio Palao, <a href="/attribuzioni-pittogrammi/">ARASAAC (CC BY-NC-SA 4.0)</a>.</p>
 
             <p class="text-center">
-              Affronterai <strong>6 scenari</strong> di difficoltà crescente: dall'aula al primo piano fino a un'evacuazione completa con incendi che propagano fumo.
-              Muoviti con i pulsanti sotto la mappa o con le <strong>frecce della tastiera</strong>.
+              Affronterai <strong>12 scenari</strong> di difficoltà crescente: dall'aula al primo piano fino a una scuola di due piani con incendi che propagano fumo.
+              Puoi giocarli in ordine oppure partire da quello che preferisci.
+              Muoviti con i pulsanti (un tocco, un passo; tieni premuto per camminare) o con le <strong>frecce della tastiera</strong>.
             </p>
+
+            <div class="scelta-scenario" role="group" aria-labelledby="scelta-titolo">
+              <h2 id="scelta-titolo">Scegli da quale scenario partire</h2>
+              <div id="scelta-scenari" class="scelta-griglia"></div>
+            </div>
 
             <div class="text-center">
               
@@ -319,13 +366,14 @@
             </div>
 
             <div class="hud">
-              <span class="hud-pill"><i class="bi bi-flag-fill" aria-hidden="true"></i> Scenario <span id="scenario-num">1</span>/<span id="scenario-tot">6</span></span>
+              <span class="hud-pill"><i class="bi bi-flag-fill" aria-hidden="true"></i> Scenario <span id="scenario-num">1</span>/<span id="scenario-tot">12</span></span>
               <span class="hud-pill mosse"><i class="bi bi-arrows-move" aria-hidden="true"></i> Mosse: <span id="mosse">0</span></span>
               <span id="budget-pill" class="hud-pill budget" aria-live="polite"><i class="bi bi-stopwatch" aria-hidden="true"></i> Budget: <span id="budget-rest">0</span></span>
               <span class="hud-pill errori"><i class="bi bi-exclamation-triangle" aria-hidden="true"></i> Errori: <span id="errori">0</span></span>
             </div>
 
-            <div class="mappa-wrap">
+            <div class="mappa-wrap" id="scena-lab">
+              <div id="tela-lab" class="lab-3d" hidden></div>
               <div id="mappa" class="mappa" role="grid" aria-label="Mappa evacuazione"></div>
             </div>
 
@@ -342,6 +390,7 @@
               <button type="button" id="btn-reset" class="btn btn-outline-secondary btn-sm">
                 <i class="bi bi-arrow-counterclockwise" aria-hidden="true"></i> Ricomincia scenario
               </button>
+              <button type="button" id="btn-vista" class="btn btn-outline-secondary btn-sm" hidden></button>
             </div>
           </div>
 
@@ -350,8 +399,8 @@
             <div class="app-result-box">
               <div class="app-result-emoji" aria-hidden="true"><i class="bi bi-trophy-fill" style="color:#b8860b"></i></div>
               <h2>Evacuazione completata!</h2>
-              <p>Hai portato tutti gli alunni al punto di raccolta in sicurezza.</p>
-              <p class="mb-0">Scenari completati: <strong id="end-scenari">6</strong> su 6 &middot; Errori totali: <strong id="end-errori">0</strong></p>
+              <p>Hai raggiunto il punto di raccolta in sicurezza.</p>
+              <p class="mb-0">Scenari completati: <strong id="end-scenari">12</strong> su 12 &middot; Errori totali: <strong id="end-errori">0</strong></p>
             </div>
             <div class="text-center mt-4">
               <button type="button" id="btn-rigioca" class="btn btn-outline-primary">
@@ -503,6 +552,136 @@
           '############'
         ],
         max: 42
+      },
+      {
+        titolo: 'Scenario 7 — Dalla palestra al cortile',
+        desc: 'Sei in palestra, al piano terra, quando suona l\'allarme. Molte strade si incrociano: alcune finiscono contro un ostacolo o contro il fuoco. Guarda la mappa piccola prima di partire.',
+        righe: [
+          '###########',
+          '#S..#.....#',
+          '###.#.#.#.#',
+          '#...#.#...#',
+          '#.#B#.###.#',
+          '#...#.B...#',
+          '#A#.#.###.#',
+          '#.#....F#.#',
+          '#.#####.#.#',
+          '#E........#',
+          '###########'
+        ],
+        max: 44
+      },
+      {
+        titolo: 'Scenario 8 — Dalla biblioteca alle scale',
+        desc: 'La biblioteca è al primo piano. L\'ascensore è vicino, ma non si usa: cerca le scale, scendi e segui la freccia verde.',
+        righe: [
+          '###########',
+          '#S..#...#.#',
+          '###.#.#.#.#',
+          '#...#.#.#.#',
+          '#.###.#.#.#',
+          '#.....#...#',
+          '#####A###X#',
+          '#........L#',
+          '#.###.###B#',
+          '#...#.B...#',
+          '#.#.###.#.#',
+          '#.......#E#',
+          '###########'
+        ],
+        max: 54
+      },
+      {
+        titolo: 'Scenario 9 — La mensa affollata',
+        desc: 'Al piano terra ci sono due incendi e tanti corridoi. Scegli la strada più breve che resta libera e segui le frecce verdi.',
+        righe: [
+          '#############',
+          '#S.....F....#',
+          '#.#.#.###.#.#',
+          '#...#.....#.#',
+          '#######A###.#',
+          '#.......#...#',
+          '#.###.###.###',
+          '#R..#...#...#',
+          '#.#.###.#B#.#',
+          '#F#...#.#.#.#',
+          '#.#B#.#.#.#.#',
+          '#E....#.....#',
+          '#############'
+        ],
+        max: 62
+      },
+      {
+        titolo: 'Scenario 10 — Due scale, una scelta',
+        desc: 'Dal primo piano scendono due scale. In fondo a una c\'è un ostacolo: guarda bene la mappa prima di scegliere.',
+        righe: [
+          '#############',
+          '#S....#.....#',
+          '#####.#.#B#.#',
+          '#...#...#...#',
+          '#.#.#######.#',
+          '#D..........#',
+          '#X###X###A###',
+          '#...#BF.....#',
+          '#.#.#.#.###.#',
+          '#...#...#...#',
+          '#.###.###.###',
+          '#...#.#...#.#',
+          '###.#.#.###.#',
+          '#.....#....E#',
+          '#############'
+        ],
+        max: 70
+      },
+      {
+        titolo: 'Scenario 11 — Fumo al primo piano',
+        desc: 'Il fuoco è al piano di sopra e il fumo si allarga mentre ti muovi. Raggiungi le scale senza fermarti e scendi al punto di raccolta.',
+        fumo: true,
+        passiFumo: 6,
+        righe: [
+          '#############',
+          '#S..........#',
+          '#.#.#######.#',
+          '#...#.....#.#',
+          '#####.#.#.#.#',
+          '#.....#.#.B.#',
+          '#.###.#.#.#.#',
+          '#......F....#',
+          '#X#########A#',
+          '#.....B....D#',
+          '#.###.###.#.#',
+          '#...#...#.#.#',
+          '#.#####.#.#.#',
+          '#.........#E#',
+          '#############'
+        ],
+        max: 62
+      },
+      {
+        titolo: 'Scenario 12 — Tutta la scuola',
+        desc: 'La prova finale: due piani, due incendi, fumo che avanza e tante strade. Niente ascensore, usa le scale e segui le frecce verdi fino al cortile.',
+        fumo: true,
+        passiFumo: 7,
+        righe: [
+          '#############',
+          '#S..........#',
+          '#.#.#####F#.#',
+          '#...#...#...#',
+          '#####.#.###.#',
+          '#.....F.#...#',
+          '#.###.#.#.#.#',
+          '#.....#.....#',
+          '#X#X#######A#',
+          '#...#..R....#',
+          '###.###.###.#',
+          '#.....#.#.B.#',
+          '#.###.#.#.#.#',
+          '#...#B#...#.#',
+          '#B#.#.#.###.#',
+          '#.......#..E#',
+          '#############'
+        ],
+        max: 68
       }
     ];
 
@@ -545,12 +724,29 @@
     var endScen = document.getElementById('end-scenari');
     var endErr = document.getElementById('end-errori');
 
-    document.getElementById('btn-start').addEventListener('click', function(){
+    // Scelta dello scenario: un pulsante per ciascuno, con la sua piccola pianta.
+    var sceltaEl = document.getElementById('scelta-scenari');
+    SCENARI.forEach(function(s, i){
+      var b = document.createElement('button'), pianta = document.createElement('canvas'), nome = document.createElement('span');
+      b.type = 'button'; b.className = 'scelta-btn';
+      pianta.width = s.righe[0].length * 6; pianta.height = s.righe.length * 6; pianta.setAttribute('aria-hidden', 'true');
+      var g = pianta.getContext('2d'), colori = { '#': '#3a86a1', S: '#003366', E: '#0a8f4f', A: '#6b7780', F: '#d3202a', B: '#c8683f', X: '#f6c90e' };
+      s.righe.forEach(function(riga, r){ riga.split('').forEach(function(ch, c){ g.fillStyle = colori[ch] || '#f4efe4'; g.fillRect(c * 6, r * 6, 6, 6); }); });
+      nome.textContent = s.titolo.replace('Scenario ', '').replace(' — ', '. ');
+      b.appendChild(pianta); b.appendChild(nome);
+      b.addEventListener('click', function(){ inizia(i); });
+      sceltaEl.appendChild(b);
+    });
+    document.getElementById('btn-start').addEventListener('click', function(){ inizia(0); });
+
+    function inizia(da){
       if (window.AudioSintetico) window.AudioSintetico.init();
-      scenarioIdx = 0; erroriTotali = 0; overTotali = 0; scenariOk = 0;
+      scenarioIdx = da; erroriTotali = 0; overTotali = 0; scenariOk = 0;
       intro.classList.add('hide'); game.classList.remove('hide');
       caricaScenario();
-    });
+      inCima(); setTimeout(inCima, 60); // di nuovo quando l'intestazione della pagina si è chiusa
+    }
+    function inCima(){ if (in3d && game.scrollIntoView) { try { game.scrollIntoView({ block: 'start', behavior: 'instant' }); } catch (e) { game.scrollIntoView(true); } } }
 
     document.getElementById('btn-reset').addEventListener('click', function(){
       if (bloccato) return;
@@ -581,6 +777,8 @@
         }
       }
       aggiornaBudget();
+      partita++;
+      game.classList.remove('lab-partito');
       disegna();
     }
 
@@ -595,7 +793,33 @@
       }
     }
 
+    // Vista 3D (vista3d.js): parte solo dove WebGL e i moduli ES ci sono; altrimenti,
+    // o su un computer lento, resta la mappa semplice. La griglia è sempre nella pagina,
+    // anche sotto il 3D, per i lettori di schermo.
+    var partita = 0, lab3d = null, in3d = false;
+    var telaEl = document.getElementById('tela-lab'), btnVista = document.getElementById('btn-vista');
+    function manda3d(){ if (in3d && mappa) lab3d.sync({ id: partita, mappa: mappa, r: playerR, c: playerC, traccia: traccia }); }
+    function usa3d(si){
+      in3d = !!(si && lab3d);
+      telaEl.hidden = !in3d;
+      game.classList.toggle('lab-in-3d', in3d);
+      if (game.parentNode.classList) game.parentNode.classList.toggle('lab-largo', in3d);
+      btnVista.hidden = !lab3d;
+      btnVista.textContent = in3d ? 'Mappa semplice' : 'Vista 3D';
+      if (mappa && !game.classList.contains('hide')) disegna();
+    }
+    function avvia3d(){
+      if (lab3d) return;
+      telaEl.hidden = false; game.classList.add('lab-in-3d');
+      try { lab3d = window.Lab3DCrea(telaEl); } catch (e) { lab3d = null; }
+      if (lab3d) lab3d.troppoLento = function(){ usa3d(false); btnVista.hidden = true; lab3d = null; };
+      usa3d(true);
+    }
+    document.addEventListener('lab3d-pronto', function(){ if (!game.classList.contains('hide') || !mappa) avvia3d(); });
+    btnVista.addEventListener('click', function(){ usa3d(!in3d); });
+
     function disegna(){
+      manda3d();
       var cols = mappa[0].length;
       mappaEl.style.setProperty('--mappa-cols', cols);
       mappaEl.innerHTML = '';
@@ -623,7 +847,7 @@
       // puo uscire dal viewport e la barra comandi sticky copre il fondo, quindi
       // su schermi <=768px scorriamo per centrare il giocatore. Su desktop
       // 'nearest' evita scroll inutili quando tutto e gia visibile.
-      if (playerCell && playerCell.scrollIntoView){
+      if (!in3d && playerCell && playerCell.scrollIntoView){
         var mobile = window.innerWidth <= 768;
         try {
           playerCell.scrollIntoView({
@@ -786,6 +1010,8 @@
       }
       var target = mappa[nr][nc];
 
+      if (in3d && '#AFMB'.indexOf(target) >= 0) lab3d.errore(dir);
+
       // muro
       if (target === '#') {
         mostraMessaggio('Lì c\'è un muro, non puoi passare.', 'warning');
@@ -837,6 +1063,7 @@
                     (qui === 'L' && dir === 'left') ||
                     (qui === 'R' && dir === 'right');
         if (!rotta) {
+          if (in3d) lab3d.errore(dir);
           erroriScenario++; erroriTotali++; erroriEl.textContent = erroriScenario;
           mostraMessaggio('Le frecce verdi di emergenza indicano la via di fuga: seguile nella direzione giusta!', 'warning');
           suonoErrore();
@@ -845,6 +1072,7 @@
       }
 
       // movimento valido
+      game.classList.add('lab-partito');
       traccia.push([playerR, playerC]);
       playerR = nr; playerC = nc;
       mosse++; mosseEl.textContent = mosse;
@@ -876,6 +1104,7 @@
       // arrivo a destinazione
       if (target === 'E') {
         disegna();
+        if (in3d) lab3d.arrivo();
         bloccato = true;
         scenariOk++;
         var budgetEff = sc.max + budgetBonus;
@@ -911,7 +1140,8 @@
       // punteggio: max 10 per scenario, -1 per errore, -0.5 per ogni mossa oltre
       // budget (arrotondata per difetto). Min 0.
       var max = SCENARI.length * 10;
-      var punti = max - erroriTotali - Math.floor(overTotali / 2);
+      // chi parte da uno scenario più avanti prende i punti dei soli scenari giocati
+      var punti = scenariOk * 10 - erroriTotali - Math.floor(overTotali / 2);
       punti = Math.max(0, punti);
       // Form attestato gestito da /giochi/assets/js/attestato-inclusivo.js
       // (box verde "Hai partecipato!" senza soglia di punteggio).
@@ -927,9 +1157,30 @@
       fbEl.textContent = '';
     }
 
+    // La casella davanti si può percorrere? (muri, pericoli e frecce)
+    function passoLibero(dir){
+      var qui = { U: 'up', D: 'down', L: 'left', R: 'right' }[mappa[playerR][playerC]];
+      if (qui && qui !== dir) return false;
+      var r = playerR + (dir === 'up' ? -1 : dir === 'down' ? 1 : 0), c = playerC + (dir === 'left' ? -1 : dir === 'right' ? 1 : 0);
+      return '#AFMB'.indexOf(mappa[r][c]) < 0;
+    }
+
     // Controlli
     document.querySelectorAll('.comandi button').forEach(function(b){
-      b.addEventListener('click', function(){ muovi(b.dataset.dir); });
+      // Un tocco = un passo. Tenendo premuto si continua a camminare, fino a un muro o a un pericolo:
+      // lì ci si ferma da soli, così non si sommano errori.
+      var attesa = null, ripete = false;
+      function ferma(){ clearTimeout(attesa); clearInterval(attesa); attesa = null; }
+      function ancora(){
+        var r = playerR, c = playerC, davanti = passoLibero(b.dataset.dir);
+        if (!davanti || bloccato) { ferma(); return; }
+        ripete = true; muovi(b.dataset.dir);
+        if (r === playerR && c === playerC) ferma();
+      }
+      b.addEventListener('pointerdown', function(e){ try { b.setPointerCapture(e.pointerId); } catch (x) { /* la pagina può scorrere sotto il dito: senza cattura ci si ferma */ } ferma(); ripete = false; attesa = setTimeout(function(){ ancora(); if (ripete) attesa = setInterval(ancora, 270); }, 380); });
+      ['pointerup', 'pointercancel', 'pointerleave', 'blur'].forEach(function(n){ b.addEventListener(n, ferma); });
+      b.addEventListener('contextmenu', function(e){ e.preventDefault(); });
+      b.addEventListener('click', function(e){ if (ripete && e.detail !== 0) { ripete = false; return; } muovi(b.dataset.dir); });
     });
     document.addEventListener('keydown', function(e){
       if (game.classList.contains('hide')) return;
@@ -938,6 +1189,7 @@
     });
   })();
   </script>
+  <script type="module" src="vista3d.js"></script>
   <script src="/giochi/assets/js/attestato-inclusivo.js"></script>
 
   <script src="/giochi/assets/js/coach.js" defer></script>
