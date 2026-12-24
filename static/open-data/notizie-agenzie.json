@@ -5,11 +5,143 @@
    "https://www.ansa.it/sito/notizie/cronaca/cronaca_rss.xml",
    "https://www.adnkronos.com/RSS_PrimaPagina.xml"
   ],
-  "generato": "2026-12-24T16:13:12+00:00",
+  "generato": "2026-12-24T21:20:01+00:00",
   "nota": "Titoli e link dai feed RSS pubblici delle agenzie, con attribuzione. Copia locale per lettura same-origin dalla Sala situazioni."
  },
  "count": 30,
  "notizie": [
+  {
+   "data": "2026-12-24T21:05:27+00:00",
+   "fonte": "ANSA",
+   "titolo": "Esposto del Codacons all'Antitrust sul caso Gucci Marmont",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/24/esposto-del-codacons-allantitrust-sul-caso-gucci-marmont_83a479ff-0682-4aa6-a46b-b40ae909c00c.html"
+  },
+  {
+   "data": "2026-12-24T21:04:00+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Papa a sorpresa sul sagrato di San Pietro saluta i fedeli: \"Bello celebrare insieme la nostra fede\"",
+   "url": "https://www.adnkronos.com/cronaca/santa-messa-natale-vaticano-papa-leone_3mt3lAHMp556OfJtJ6mmAL"
+  },
+  {
+   "data": "2026-12-24T20:58:27+00:00",
+   "fonte": "ANSA",
+   "titolo": "Pizzaballa: 'Nessun'arma può estinguere il desiderio di vita a Gaza'",
+   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/24/pizzaballa-nessunarma-puo-estinguere-il-desiderio-di-vita-a-gaza_7b6f490d-7a99-418a-a489-603b5e4edd22.html"
+  },
+  {
+   "data": "2026-12-24T20:52:16+00:00",
+   "fonte": "ANSA",
+   "titolo": "Putin: 'Nessuno ci ha chiesto di prolungare la tregua'. E mette in dubbio la 'legittimità' di Zelensky per firmare la pace",
+   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/24/putin-nessuno-ci-ha-chiesto-di-prolungare-la-tregua.-e-mette-in-dubbio-la-legittimita-di-zelensky-per_12ec7d40-7b00-41e9-8cfd-852f03b403bf.html"
+  },
+  {
+   "data": "2026-12-24T20:33:30+00:00",
+   "fonte": "ANSA",
+   "titolo": "L'Iss: 'L'influenza cresce ma il Covid continua a circolare, 740mila casi da novembre'",
+   "url": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/24/iss-influenza-cresce-ma-covid-continua-a-circolare-740mila-casi-da-novembre_6bba7c06-005e-406e-b34c-dd3096e45742.html"
+  },
+  {
+   "data": "2026-12-24T20:29:53+00:00",
+   "fonte": "ANSA",
+   "titolo": "Meloni in Bosnia dai militari italiani: 'La pace si difende anche con la forza'",
+   "url": "https://www.ansa.it/sito/notizie/politica/2026/12/24/meloni-in-bosnia-in-visita-al-contingente-italiano_894160c6-6980-47aa-a4f8-ad8f0b42c060.html"
+  },
+  {
+   "data": "2026-12-24T20:10:00+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Usa, Trump: \"Nessun veto a legge per limitare export chip americani\"",
+   "url": "https://www.adnkronos.com/internazionale/esteri/usa-legge-export-chip-cosa-dice-trump_15zrCRtX39V28iOYzWhNLD"
+  },
+  {
+   "data": "2026-12-24T19:58:00+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "Ragazze morte in auto, Vallerotonda in lutto per Ornella e Arianna",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/24/ragazze-morte-in-auto-vallerotonda-in-lutto-per-ornella-e-arianna_bd8d1c6a-2ea4-48b8-9dcd-437da10f3c63.html"
+  },
+  {
+   "data": "2026-12-24T19:50:27+00:00",
+   "fonte": "ANSA",
+   "titolo": "Trump: 'Valuteremo se agire su Cuba nelle prossime settimane'",
+   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/24/trump-valuteremo-se-agire-su-cuba-nelle-prossime-settimane_9b455e6f-26c6-4cb6-9b84-aa3520ee0d60.html"
+  },
+  {
+   "data": "2026-12-24T19:23:00+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "SuperEnalotto, estrazione oggi 24 dicembre: numeri vincenti",
+   "url": "https://www.adnkronos.com/cronaca/superenalotto-oggi-24-dicembre-estrazione_4eCy8Du0Of3F7svDsK6iSV"
+  },
+  {
+   "data": "2026-12-24T19:19:03+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "Vigili del fuoco intervengono per un incendio e salvano due gattini",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/24/vigili-del-fuoco-intervengono-per-un-incendio-e-salvano-due-gattini_afcf8fc3-2789-4265-8619-b7b0f0cb4872.html"
+  },
+  {
+   "data": "2026-12-24T19:14:00+00:00",
+   "fonte": "ANSA",
+   "titolo": "Il Natale com'era e come è, le nuove abitudini di festeggiarlo",
+   "url": "https://www.ansa.it/canale_lifestyle/notizie/societa_diritti/2026/12/24/il-natale-comera-e-come-e-le-nuove-abitudini-di-festeggiarlo_0f339d3e-ed3c-4981-a322-5917fdcde51f.html"
+  },
+  {
+   "data": "2026-12-24T19:10:00+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Valanga in Val di Fassa, salvi tre scialpinisti polacchi",
+   "url": "https://www.adnkronos.com/cronaca/valanga-val-di-fassa-salvi-3-scialpinisti-polacchi_19uvIDX5s2LbqjONr8QwrX"
+  },
+  {
+   "data": "2026-12-24T18:55:03+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "Duemila babbi Natale in bicicletta a Padova per raccolta fondi solidale",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/24/duemila-babbi-natale-in-bicicletta-a-padova-per-raccolta-fondi-solidale_bd8ffbcd-7bef-489c-b30c-6b4f415ef680.html"
+  },
+  {
+   "data": "2026-12-24T18:16:17+00:00",
+   "fonte": "ANSA",
+   "titolo": "Garlasco, il Riesame respinge i ricorsi degli ex legali di Andrea Sempio",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/24/garlasco-il-riesame-respinge-i-ricorsi-degli-ex-legali-di-andrea-sempio_4cca3d0f-19c8-4a55-bf35-af99bc71a8df.html"
+  },
+  {
+   "data": "2026-12-24T18:08:00+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Zakharova: \"Deplorevole cancellazione concerto del coro di Sretensky a Sant'Ignazio\"",
+   "url": "https://www.adnkronos.com/internazionale/esteri/cancellato-concerto-coro-sretensky-santignazio-reazione-russia_6z7W8OLq1ZnaBiWrmd7Tam"
+  },
+  {
+   "data": "2026-12-24T17:58:26+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "A Courmayeur tre giorni di sci e arrampicata per persone con disabilità",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/24/a-courmayeur-tre-giorni-di-sci-e-arrampicata-per-persone-con-disabilita_dadf8eb8-e272-403b-be76-3e45d9c1bba7.html"
+  },
+  {
+   "data": "2026-12-24T17:52:20+00:00",
+   "fonte": "ANSA",
+   "titolo": "Mosca: 'Il no al coro russo nella basilica di Sant'Ignazio a Roma va oltre la cancel culture'",
+   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/24/mosca-il-no-al-coro-russo-nella-basilica-di-santignazio-a-roma-va-oltre-la-cancel-culture_0b580a07-15c0-4f45-87b7-decfce7b1967.html"
+  },
+  {
+   "data": "2026-12-24T17:04:43+00:00",
+   "fonte": "ANSA",
+   "titolo": "Intelligenza artificiale, Altman propone una nuova agenzia Usa per la sicurezza",
+   "url": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/24/intelligenza-artificiale-altman-propone-una-nuova-agenzia-usa-per-la-sicurezza_abd7b4f2-78c4-4fee-bddf-183ec91dad3c.html"
+  },
+  {
+   "data": "2026-12-24T16:39:54+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Ucraina, Salvini: \"Sì a sostegno a Kiev, ma no a nuove armi fino a fine legislatura\"",
+   "url": "https://www.adnkronos.com/politica/ucraina-salvini-kiev-sostegno-nuove-armi-legislatura_1iMUIjpmdgLswzTzgfZR3w"
+  },
+  {
+   "data": "2026-12-24T16:26:00+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Foibe, Giuli: \"Grazie soprattutto a Sangiuliano e Merlino per Museo del Ricordo\"",
+   "url": "https://www.adnkronos.com/politica/foibe-nasce-fondazione-museo-del-ricordo_zU4CcN3utTGmrh6kzZjZH"
+  },
+  {
+   "data": "2026-12-24T16:09:29+00:00",
+   "fonte": "ANSA",
+   "titolo": "Duplice femminicidio, la madre ha rivelato dove viveva la figlia",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/24/duplice-femminicidio-la-madre-ha-rivelato-dove-viveva-la-figlia_01f926d1-f7b8-4cd0-98f2-6f422c7bc0c2.html"
+  },
   {
    "data": "2026-12-24T15:54:53+00:00",
    "fonte": "ADNKRONOS",
@@ -23,28 +155,10 @@
    "url": "https://www.adnkronos.com/cronaca/covid-ricorso-barbara-balanzoni-sospesa-vaccinazioni_2akmoMoge43b56yTP1jz2B"
   },
   {
-   "data": "2026-12-24T15:40:06+00:00",
-   "fonte": "ANSA",
-   "titolo": "Duplice femminicidio, la madre ha rivelato dove viveva la figlia",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/24/duplice-femminicidio-la-madre-ha-rivelato-dove-viveva-la-figlia_01f926d1-f7b8-4cd0-98f2-6f422c7bc0c2.html"
-  },
-  {
-   "data": "2026-12-24T15:26:01+00:00",
-   "fonte": "ANSA",
-   "titolo": "Meloni in Bosnia dai militari italiani: 'La pace si difende anche con la forza'",
-   "url": "https://www.ansa.it/sito/notizie/politica/2026/12/24/meloni-in-bosnia-in-visita-al-contingente-italiano_894160c6-6980-47aa-a4f8-ad8f0b42c060.html"
-  },
-  {
    "data": "2026-12-24T15:19:11+00:00",
    "fonte": "ADNKRONOS",
    "titolo": "Lucca, ritrovato senza vita il 61enne scomparso da due giorni",
    "url": "https://www.adnkronos.com/cronaca/lucca-ritrovato-senza-vita-61enne-scomparso_6CTbQxyggv0QJsl16y7U90"
-  },
-  {
-   "data": "2026-12-24T15:18:35+00:00",
-   "fonte": "ANSA",
-   "titolo": "Zelensky chiede una tregua ininterrotta per due settimane. Mosca: 'Non è stata discussa'",
-   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/24/zelensky-la-tregua-sia-estesa-ininterrottamente-per-due-settimane_12ec7d40-7b00-41e9-8cfd-852f03b403bf.html"
   },
   {
    "data": "2026-12-24T15:09:51+00:00",
@@ -57,12 +171,6 @@
    "fonte": "ADNKRONOS",
    "titolo": "Jake Paul vs Cedric Doumbé oggi: orario e dove vederlo in tv",
    "url": "https://www.adnkronos.com/sport/jake-paul-cedric-doumbe-oggi-orario-dove-vederlo-tv_5zWEGSJoApvKnyCtIrLtmS"
-  },
-  {
-   "data": "2026-12-24T15:05:59+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Garlasco, il Riesame respinge i ricorsi degli ex legali di Andrea Sempio",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/24/garlasco-il-riesame-respinge-i-ricorsi-degli-ex-legali-di-andrea-sempio_4cca3d0f-19c8-4a55-bf35-af99bc71a8df.html"
   },
   {
    "data": "2026-12-24T15:04:58+00:00",
@@ -81,114 +189,6 @@
    "fonte": "ANSA CRONACA",
    "titolo": "Umilia, isola per anni e sfregia la moglie, arrestato",
    "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/24/umilia-isola-per-anni-e-sfregia-la-moglie-arrestato-_f051bf8c-1436-4575-a9cc-2546e23ddaa8.html"
-  },
-  {
-   "data": "2026-12-24T14:52:49+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Umilia, isola per anni e sfregia la moglie, arrestato nel Modenese",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/24/umilia-isola-per-anni-e-sfregia-la-moglie-arrestato-nel-modenese_2f5ddc78-43f8-4969-8e34-d0233af0511e.html"
-  },
-  {
-   "data": "2026-12-24T14:49:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Caso Garlasco, Riesame Pavia rigetta ricorso ex legali di Sempio: confermati sequestri e perquisizioni",
-   "url": "https://www.adnkronos.com/cronaca/caso-garlasco-ultime-notizie-oggi_31ij3eaZOmubOdKpoRejU9"
-  },
-  {
-   "data": "2026-12-24T14:46:39+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "\"Ho paura di restare a casa da solo\", Vinicius confessa la sua fobia più grande",
-   "url": "https://www.adnkronos.com/sport/vinicius-paura-fobia-real-madrid_1ZfPQ3Ac3onZtzxQGdvra6"
-  },
-  {
-   "data": "2026-12-24T14:45:00+00:00",
-   "fonte": "ANSA",
-   "titolo": "Intelligenza artificiale, Altman propone una nuova agenzia Usa per la sicurezza",
-   "url": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/24/intelligenza-artificiale-altman-propone-una-nuova-agenzia-usa-per-la-sicurezza_abd7b4f2-78c4-4fee-bddf-183ec91dad3c.html"
-  },
-  {
-   "data": "2026-12-24T14:37:08+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Oltre mille persone in una discoteca che può contenerne 245, licenza sospesa",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/24/oltre-mille-persone-in-una-discoteca-che-puo-contenerne-245-licenza_e42a59d7-414e-4b69-99ba-856d7cb58a0b.html"
-  },
-  {
-   "data": "2026-12-24T14:19:08+00:00",
-   "fonte": "ANSA",
-   "titolo": "Roberto Vecchioni torna a teatro, dal 18 marzo in tour",
-   "url": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/24/roberto-vecchioni-torna-a-teatro-dal-18-marzo-in-tour_68f3cc57-b9e0-4dc2-a3bb-3b1411a3d5a0.html"
-  },
-  {
-   "data": "2026-12-24T14:18:06+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Oltre mille persone in una discoteca che può contenerne 245, licenza sospesa",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/24/oltre-mille-persone-in-una-discoteca-che-puo-contenerne-245-licenza_cb54cc87-b918-4fa7-954f-e77f56c30ba6.html"
-  },
-  {
-   "data": "2026-12-24T14:15:23+00:00",
-   "fonte": "ANSA",
-   "titolo": "Corte ordina a Meta di interrompere la vendita degli occhiali smart nei Paesi Bassi",
-   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/24/corte-ordina-a-meta-di-interrompere-la-vendita-degli-occhiali-smart-nei-paesi_0f902f4f-9dfe-4aec-ac49-8967c8772f86.html"
-  },
-  {
-   "data": "2026-12-24T14:12:32+00:00",
-   "fonte": "ANSA",
-   "titolo": "Shakira annulla due concerti del suo tour in Brasile",
-   "url": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/24/shakira-annulla-due-concerti-del-suo-tour-in-brasile_a2370ac9-72bf-46cf-b7f7-f272b918276f.html"
-  },
-  {
-   "data": "2026-12-24T13:49:23+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Betlemme, migliaia di fedeli per Natale: tornano pellegrini e speranza dopo anni di guerra",
-   "url": "https://www.adnkronos.com/internazionale/esteri/betlemme-fedeli-natale-pellegrini-guerra_46O8ae4nmG6vxZZgufxMj3"
-  },
-  {
-   "data": "2026-12-24T13:28:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Meloni in Bosnia: \"Quest'anno qui dove la madre Patria ha perso quattro figli\"",
-   "url": "https://www.adnkronos.com/politica/meloni-bosnia-militari-missioni-internazionali_3lNZJDbAT7OG1KeOnQXLG6"
-  },
-  {
-   "data": "2026-12-24T13:27:47+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Base jumper perde la vita subito dopo il lancio in Trentino",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/24/base-jumper-perde-la-vita-subito-dopo-il-lancio-in-trentino_4ba6c502-fa55-4e08-90c6-f3bf10c8d426.html"
-  },
-  {
-   "data": "2026-12-24T13:24:18+00:00",
-   "fonte": "ANSA",
-   "titolo": "Iss, 'influenza cresce ma Covid continua a circolare, 740mila casi da novembre'",
-   "url": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/24/iss-influenza-cresce-ma-covid-continua-a-circolare-740mila-casi-da-novembre_6bba7c06-005e-406e-b34c-dd3096e45742.html"
-  },
-  {
-   "data": "2026-12-24T13:24:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Voleva un petto più muscoloso, si sveglia con un seno da donna: operazione choc per un influencer",
-   "url": "https://www.adnkronos.com/internazionale/esteri/petto-muscoloso-sveglia-seno-donna-operazione-influencer_3o6K5fxoN2C7vLSrQUVJX0"
-  },
-  {
-   "data": "2026-12-24T13:16:29+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Duplice femminicidio, la figlia ripeteva 'voglio stare lontana da lui'",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/24/duplice-femminicidio-la-figlia-ripeteva-voglio-stare-lontana-da-lui_24a7cb80-9564-4e42-829d-4aca8bec8483.html"
-  },
-  {
-   "data": "2026-12-24T13:09:01+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Pesaro, perde il controllo auto e finisce contro un albero: morti due giovani e altri due feriti gravemente",
-   "url": "https://www.adnkronos.com/cronaca/incidente-pesaro-morti-due-giovani_6wm7CXm61pgpUiyM4EnNFb"
-  },
-  {
-   "data": "2026-12-24T13:08:45+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Ambra, la replica al vetriolo a Fatma Ruffini: \"Mi costringeva a vestirmi di nero perché ero 'grassa'\"",
-   "url": "https://www.adnkronos.com/spettacoli/ambra-botta-risposta-fatma-ruffini_66kKfhHvxv22mKSARysKfb"
-  },
-  {
-   "data": "2026-12-24T12:01:03+00:00",
-   "fonte": "ANSA",
-   "titolo": "Consiglio dei ministri convocato il 29 dicembre, atteso il decreto Ucraina",
-   "url": "https://www.ansa.it/sito/notizie/politica/2026/12/24/consiglio-dei-ministri-convocato-il-29-dicembre-atteso-il-decreto-ucraina_f760c8d7-7ba4-4b88-80ec-ed4d74bc9c5e.html"
   }
  ]
 }
