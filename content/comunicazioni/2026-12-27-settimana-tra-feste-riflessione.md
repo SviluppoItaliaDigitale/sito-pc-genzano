@@ -1,6 +1,6 @@
 ---
 title: "Settimana tra feste: riflessione e preparazione al nuovo anno"
-date: 2026-12-27
+date: 2026-12-27T00:01:00+01:00
 description: "La settimana tra Natale e Capodanno è spesso sospesa. Come usarla bene per riflessione, riordino, prospettive."
 badge: "Informazione"
 canale: "approfondimenti"

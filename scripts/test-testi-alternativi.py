@@ -105,6 +105,40 @@ class TreCasi(Base):
             "«Prova del post singolo: “titolo” con virgolette».")
         self.assertIn("«Descrizione di prova della storia»", dati["storia"])
 
+    def test_prima_slide_con_immagine_di_sfondo(self):
+        sfondo = "/images/2026-12-27-vacanze-natale-giochi-protezione-civile-sfondo.webp"
+        fronte = [
+            'title: "Prova della copertina con immagine"',
+            "date: 2026-01-04",
+            'description: "Descrizione di prova."',
+            'badge: "Informazione"',
+            f'social_sfondo: "{sfondo}"',
+            'social_sfondo_alt: "Una tartaruga con il casco rosso."',
+        ]
+        md = scrivi_articolo(self.root, "2026-01-04-prova-sfondo", fronte)
+        vero = G.ROOT / "static" / sfondo.lstrip("/")
+        copia = self.root / "static" / sfondo.lstrip("/")
+        if not copia.exists():
+            copia.parent.mkdir(parents=True, exist_ok=True)
+            copia.write_bytes(vero.read_bytes() if vero.is_file() else (
+                Path(__file__).resolve().parent.parent / "static" / sfondo.lstrip("/")).read_bytes())
+        art = G.estrai_articolo(md)
+        self.assertTrue(art["sfondo"])
+        out = self.root / "uscita-sfondo"
+        G.genera_immagini(art, [("titolo", None)], out)
+        dati = self.leggi_json(out)
+        self.assertIn("Dietro il titolo: Una tartaruga con il casco rosso.",
+                      dati["feed"]["feed-post.jpg"])
+        self.assertIn("Una tartaruga con il casco rosso", dati["storia"])
+
+    def test_sfondo_che_manca_ferma_la_generazione(self):
+        md = scrivi_articolo(self.root, "2026-01-05-prova-sfondo-assente", [
+            'title: "Prova dello sfondo assente"', "date: 2026-01-05",
+            'description: "Descrizione."', 'badge: "Informazione"',
+            'social_sfondo: "/images/non-esiste.webp"', 'social_sfondo_alt: "x"'])
+        with self.assertRaises(FileNotFoundError):
+            G.estrai_articolo(md)
+
     def test_carosello_con_citazione_e_sintesi(self):
         punti = [f"Punto numero {i} della sintesi, scritto per intero e abbastanza "
                  f"lungo da occupare più righe nella slide della sintesi" for i in range(1, 7)]
