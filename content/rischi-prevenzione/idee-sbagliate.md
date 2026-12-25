@@ -325,7 +325,7 @@ Lo porti con te, anche se dorme. L'auto al sole non è mai un posto dove aspetta
 
 {{< pittogramma src="/pittogrammi/arasaac/fischietto.png" alt="Pittogramma: un fischietto" caption="Chi si perde si ferma, chiama, fischia e chiede aiuto a un adulto in divisa" size="medium" >}}
 
-**Perché è sbagliata.** Chi si muove è più difficile da trovare, perché chi lo cerca torna sui luoghi dove è stato visto l'ultima volta. La regola per i bambini è fermarsi, dire nome e cognome a un adulto con la divisa e aspettare; un fischietto nello zaino, tre fischi forti, aiuta a farsi sentire.
+**Perché è sbagliata.** Chi si muove è più difficile da trovare, perché chi lo cerca torna sui luoghi dove è stato visto l'ultima volta. La regola per i bambini è fermarsi, dire nome e cognome a un adulto con la divisa e aspettare; un fischietto nello zaino, con sei fischi in un minuto (uno ogni 10 secondi), aiuta a farsi sentire.
 
 **Fonte:** la scheda [Cosa faccio se mi perdo](/formazione/schede-stampabili/se-mi-perdo-infanzia/) e la storia [Il fischietto magico di Tina](/formazione/storie-e-racconti/tina-fischietto-magico/).
 

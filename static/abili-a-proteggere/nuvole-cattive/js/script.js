@@ -123,11 +123,11 @@
       feedbackBox.innerHTML = '<i class="bi bi-exclamation-triangle-fill me-2" aria-hidden="true"></i>' + scenario.feedback;
     }
     show(feedbackBox);
-    setTimeout(function () {
+    avanti(function () {
       currentIndex++;
       if (currentIndex < scenarios.length) loadScenario();
       else showEnd();
-    }, 3500);
+    });
   }
 
   function showEnd() {

@@ -12,7 +12,7 @@
         { text: 'Inizio a urlare', icon: '😱', correct: false },
         { text: 'Trattengo il respiro', icon: '😶', correct: false }
       ],
-      feedback: 'Il respiro lento (dentro 4 secondi, fuori 6) calma davvero il cuore. È la tecnica più semplice e funziona in pochi minuti.'
+      feedback: 'Il respiro lento (dentro 4 secondi, fuori 6) aiuta a calmarsi. È una tecnica semplice: ripetila finché ti senti meglio.'
     },
     {
       icon: '😵',
@@ -56,7 +56,7 @@
         { text: 'Provo a saltare in piedi all’improvviso', icon: '🦘', correct: false },
         { text: 'Mi sgrido per non muovermi', icon: '😤', correct: false }
       ],
-      feedback: 'Quando il corpo si blocca si riparte dal piccolo: un dito, una mano. È un trucco usato anche dai soccorritori per "scongelarsi".'
+      feedback: 'Quando il corpo si blocca si riparte dal piccolo: un dito, una mano, un piede. Con calma il corpo torna a muoversi.'
     },
     {
       icon: '🤝',
@@ -128,7 +128,7 @@
     }
     show(fb);
 
-    setTimeout(function () {
+    avanti(function () {
       currentIndex++;
       if (currentIndex < scenarios.length) {
         loadScenario();
@@ -138,7 +138,7 @@
         document.getElementById('final-total').textContent = scenarios.length;
         show(document.getElementById('end-screen'));
       }
-    }, 4000);
+    });
   }
 
   document.getElementById('start-btn').addEventListener('click', function () {

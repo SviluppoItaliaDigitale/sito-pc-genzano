@@ -56,7 +56,7 @@
         { text: 'Aspetto che torni il padrone', icon: '⏰', correct: false },
         { text: 'Rompo il vetro subito', icon: '🔨', correct: false }
       ],
-      feedback: 'Bravo! Un\'auto al sole arriva a 60 gradi: il cane può morire in 15 minuti. Chiama il 112: i Carabinieri o i Vigili intervengono. Rompere il vetro è reato se non c\'è autorità presente.'
+      feedback: 'Bravo! Un\'auto al sole diventa caldissima in pochi minuti e il cane può morire. Chiama subito il 112 e fai quello che ti dice l\'operatore. Non rompere il vetro da solo: puoi ferirti.'
     }
   ];
 
@@ -123,11 +123,11 @@
       feedbackBox.innerHTML = '<i class="bi bi-exclamation-triangle-fill me-2" aria-hidden="true"></i>' + scenario.feedback;
     }
     show(feedbackBox);
-    setTimeout(function () {
+    avanti(function () {
       currentIndex++;
       if (currentIndex < scenarios.length) loadScenario();
       else showEnd();
-    }, 3500);
+    });
   }
 
   function showEnd() {

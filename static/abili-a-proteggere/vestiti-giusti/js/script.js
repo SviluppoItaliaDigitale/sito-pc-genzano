@@ -33,10 +33,10 @@
     {
       emoji: '\uD83D\uDD25',
       title: 'Fumo in casa',
-      desc: 'C’è fumo e devi attraversare il corridoio per uscire.',
+      desc: 'Stai uscendo di casa e senti un po’ di fumo.',
       correct: 'antifumo',
       wrong: 'cappello',
-      feedback: 'Straccio bagnato sulla bocca. Filtra il fumo e ti aiuta a respirare meglio. Stai basso e cammina verso l’uscita.'
+      feedback: 'Straccio bagnato su bocca e naso. Stai basso ed esci subito. C’è troppo fumo? Non passare. Chiudi la porta, vai alla finestra e chiama il 112.'
     },
     {
       emoji: '\uD83C\uDF2A\uFE0F',
@@ -129,7 +129,7 @@
     }
     show(fb);
 
-    setTimeout(function () {
+    avanti(function () {
       currentIndex++;
       if (currentIndex < situations.length) {
         loadSituation();
@@ -139,7 +139,7 @@
         document.getElementById('final-total').textContent = situations.length;
         show(document.getElementById('end-screen'));
       }
-    }, 3500);
+    });
   }
 
   document.getElementById('start-btn').addEventListener('click', function () {

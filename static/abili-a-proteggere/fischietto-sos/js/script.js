@@ -8,18 +8,18 @@
       title: 'Quanti fischi per chiedere aiuto?',
       desc: 'Sei fermo e non riesci a muoverti. Ti hanno detto che il fischietto serve a chiamare aiuto. Quanti fischi fai?',
       choices: [
-        { text: 'Tre fischi forti, poi pausa, poi tre fischi forti', icon: '3️⃣', correct: true },
+        { text: 'Sei fischi in un minuto, poi una pausa, poi altri sei', icon: '6️⃣', correct: true },
         { text: 'Un solo fischio molto lungo', icon: '1️⃣', correct: false },
         { text: 'Tantissimi fischi velocissimi', icon: '🔁', correct: false }
       ],
-      feedback: 'Bravo! Il segnale internazionale è "tre fischi". Si ripete con pause: tre, pausa, tre, pausa, tre. Si distingue dai rumori normali della natura.'
+      feedback: 'Bravo! Fai un fischio, conta fino a 10, fai un altro fischio: sei volte. Poi riposa un minuto e ricomincia. Chi ti ha sentito risponde con tre fischi in un minuto.'
     },
     {
       icon: '🌳',
       title: 'Persi nel bosco',
       desc: 'Sei in gita con la famiglia e ti sei perso. Hai un fischietto al collo. Cosa fai?',
       choices: [
-        { text: 'Resto fermo e fischio tre volte ogni minuto', icon: '⏸️', correct: true },
+        { text: 'Resto fermo e fischio: un fischio ogni 10 secondi, per sei volte', icon: '⏸️', correct: true },
         { text: 'Cammino veloce cercando l\'uscita', icon: '🏃', correct: false },
         { text: 'Urlo "aiuto" più forte che posso', icon: '😱', correct: false }
       ],
@@ -30,33 +30,33 @@
       title: 'Sotto le macerie',
       desc: 'Dopo un terremoto sei intrappolato sotto qualcosa che è caduto. Senti voci dei soccorritori che cercano. Hai un fischietto in tasca. Cosa fai?',
       choices: [
-        { text: 'Fischio tre volte ogni 30 secondi', icon: '🦺', correct: true },
+        { text: 'Fischio, conto fino a 10, fischio di nuovo', icon: '🦺', correct: true },
         { text: 'Fischio senza fermarmi mai', icon: '♾️', correct: false },
         { text: 'Aspetto che mi trovino da soli', icon: '🤐', correct: false }
       ],
-      feedback: 'Bravo! Il fischio passa attraverso il rumore e i muri. Risparmia fiato: 3 fischi, pausa, 3 fischi. Battere su tubi metallici fa lo stesso effetto.'
+      feedback: 'Bravo! Il fischio si sente meglio della voce. Risparmia fiato: un fischio, una pausa, un altro fischio. Se non hai il fischietto, batti colpi su un tubo o su un muro.'
     },
     {
       icon: '🎒',
       title: 'Cosa metto nello zaino emergenza?',
       desc: 'Stai preparando il kit emergenza. C\'è un cassetto con vari oggetti. Cosa scegli?',
       choices: [
-        { text: 'Un fischietto a sfera, leggero e attaccato a un cordino', icon: '🪈', correct: true },
+        { text: 'Un fischietto leggero, attaccato a un cordino', icon: '🪈', correct: true },
         { text: 'Una tromba ad aria, fa più rumore', icon: '📯', correct: false },
         { text: 'Un campanello da bici', icon: '🔔', correct: false }
       ],
-      feedback: 'Bravo! Il fischietto a sfera (con la pallina dentro) funziona anche bagnato e con poco fiato. La tromba ad aria si esaurisce. Il campanello si sente poco.'
+      feedback: 'Bravo! Il fischietto è piccolo e basta poco fiato. Meglio quello senza pallina: funziona anche bagnato. La tromba ad aria si esaurisce. Il campanello si sente poco.'
     },
     {
       icon: '👶',
       title: 'Ho un fratellino piccolo',
       desc: 'Tuo fratello ha 4 anni. Vuoi insegnargli a usare il fischietto. Cosa gli dici?',
       choices: [
-        { text: 'Soffia 3 volte solo se hai bisogno di aiuto', icon: '👨‍👦', correct: true },
+        { text: 'Soffia solo se hai bisogno di aiuto', icon: '👨‍👦', correct: true },
         { text: 'Fischialo quando vuoi, è un giocattolo', icon: '🎮', correct: false },
         { text: 'Non glielo do, è troppo piccolo', icon: '🚫', correct: false }
       ],
-      feedback: 'Bravo! Anche un bambino di 4 anni può imparare la regola "3 fischi = aiuto". Spiega quando usarlo (perso, paura, male) e che NON è un giocattolo.'
+      feedback: 'Bravo! Anche un bambino di 4 anni può imparare la regola "mi fermo, fischio e aspetto". Spiega quando usarlo (perso, paura, male) e che NON è un giocattolo.'
     }
   ];
 
@@ -123,11 +123,11 @@
       feedbackBox.innerHTML = '<i class="bi bi-exclamation-triangle-fill me-2" aria-hidden="true"></i>' + scenario.feedback;
     }
     show(feedbackBox);
-    setTimeout(function () {
+    avanti(function () {
       currentIndex++;
       if (currentIndex < scenarios.length) loadScenario();
       else showEnd();
-    }, 3500);
+    });
   }
 
   function showEnd() {

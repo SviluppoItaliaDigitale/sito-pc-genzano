@@ -9,10 +9,10 @@
       desc: 'Sei in camera tua. Trema la terra. Dove ti metti?',
       choices: [
         { text: 'Sotto la scrivania o un tavolino robusto', icon: '🪑', correct: true },
-        { text: 'Sopra il letto, fermo', icon: '🛏️', correct: false },
+        { text: 'Sotto il lampadario', icon: '💡', correct: false },
         { text: 'Vicino allo specchio', icon: '🪞', correct: false }
       ],
-      feedback: 'Sotto un mobile robusto sei protetto da quello che può cadere dall’alto. Specchi e finestre sono pericolosi: possono rompersi.'
+      feedback: 'Sotto un mobile robusto sei protetto da quello che può cadere dall’alto. Specchi e finestre sono pericolosi: possono rompersi. Se sei già a letto, resta lì e copri la testa con il cuscino.'
     },
     {
       icon: '🍳',
@@ -23,7 +23,7 @@
         { text: 'Resto vicino al frigorifero', icon: '🥶', correct: false },
         { text: 'Mi metto sotto i pensili dei piatti', icon: '🍽️', correct: false }
       ],
-      feedback: 'In cucina cadono piatti, pentole e pensili. Allontanati subito da loro e cerca un muro portante (gli angoli sono i più solidi).'
+      feedback: 'In cucina cadono piatti, pentole e pensili. Allontanati subito da loro e cerca un muro portante: di solito è un muro spesso. Fattelo indicare da un adulto.'
     },
     {
       icon: '🛋️',
@@ -41,11 +41,11 @@
       title: 'Bagno',
       desc: 'Sei in bagno. Trema la terra. Dove ti metti?',
       choices: [
-        { text: 'Vicino alla porta, lontano dallo specchio e dal vetro della doccia', icon: '🚪', correct: true },
+        { text: 'Vicino a un muro portante, lontano dallo specchio e dalla doccia', icon: '🚪', correct: true },
         { text: 'Dentro la vasca da bagno', icon: '🛁', correct: false },
         { text: 'Davanti allo specchio', icon: '🪞', correct: false }
       ],
-      feedback: 'In bagno gli specchi e il vetro della doccia sono pericolosi. La porta del bagno è in genere solida e vicina al muro portante.'
+      feedback: 'In bagno specchi e vetri possono rompersi. Cerca un muro portante. Va bene anche il vano di una porta, se è in un muro portante.'
     },
     {
       icon: '🪜',
@@ -128,7 +128,7 @@
     }
     show(fb);
 
-    setTimeout(function () {
+    avanti(function () {
       currentIndex++;
       if (currentIndex < scenarios.length) {
         loadScenario();
@@ -138,7 +138,7 @@
         document.getElementById('final-total').textContent = scenarios.length;
         show(document.getElementById('end-screen'));
       }
-    }, 3500);
+    });
   }
 
   document.getElementById('start-btn').addEventListener('click', function () {

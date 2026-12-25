@@ -132,14 +132,14 @@
     }
     show(feedbackBox);
 
-    setTimeout(function () {
+    avanti(function () {
       currentIndex++;
       if (currentIndex < scenarios.length) {
         loadScenario();
       } else {
         showEnd();
       }
-    }, 3000);
+    });
   }
 
   function showEnd() {

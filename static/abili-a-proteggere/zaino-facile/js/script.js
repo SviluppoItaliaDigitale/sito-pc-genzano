@@ -46,7 +46,7 @@
     feedbackToast.textContent = msg;
     feedbackToast.className = 'feedback-toast ' + (ok ? 'toast-ok' : 'toast-no');
     show(feedbackToast);
-    toastTimer = setTimeout(function () { hide(feedbackToast); }, 2000);
+    toastTimer = setTimeout(function () { hide(feedbackToast); }, 7000);
   }
 
   function buildGrid() {

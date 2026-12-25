@@ -128,7 +128,7 @@
     }
     show(fb);
 
-    setTimeout(function () {
+    avanti(function () {
       currentIndex++;
       if (currentIndex < scenarios.length) {
         loadScenario();
@@ -138,7 +138,7 @@
         document.getElementById('final-total').textContent = scenarios.length;
         show(document.getElementById('end-screen'));
       }
-    }, 3500);
+    });
   }
 
   document.getElementById('start-btn').addEventListener('click', function () {

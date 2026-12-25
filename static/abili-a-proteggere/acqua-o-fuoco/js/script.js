@@ -117,7 +117,7 @@
     }
     show(fb);
 
-    setTimeout(function () {
+    avanti(function () {
       currentIndex++;
       if (currentIndex < actions.length) {
         loadAction();
@@ -127,7 +127,7 @@
         document.getElementById('final-total').textContent = actions.length;
         show(document.getElementById('end-screen'));
       }
-    }, 4000);
+    });
   }
 
   document.getElementById('start-btn').addEventListener('click', function () {

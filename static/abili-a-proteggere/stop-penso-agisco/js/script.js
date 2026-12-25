@@ -150,7 +150,7 @@
   }
 
   function scheduleNext() {
-    setTimeout(function () {
+    avanti(function () {
       currentIndex++;
       if (currentIndex < situations.length) {
         loadSituation();
@@ -160,7 +160,7 @@
         document.getElementById('final-total').textContent = situations.length;
         show(document.getElementById('end-screen'));
       }
-    }, 4000);
+    });
   }
 
   document.getElementById('start-btn').addEventListener('click', function () {

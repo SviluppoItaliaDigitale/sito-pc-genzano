@@ -23,7 +23,7 @@
         { text: 'Lascio aperto il frigo per vedere meglio', icon: '🚪', correct: false },
         { text: 'Tolgo tutto dal frigo e lo metto sul tavolo', icon: '🍽️', correct: false }
       ],
-      feedback: 'Bravo! Ogni volta che apri il frigo perdi freddo. Apri il meno possibile: così il cibo dura 4-6 ore anche senza corrente.'
+      feedback: 'Bravo! Ogni volta che apri il frigo perdi freddo. Apri il meno possibile: così il cibo resta freddo più a lungo.'
     },
     {
       icon: '🛗',
@@ -34,7 +34,7 @@
         { text: 'Forzo le porte per uscire', icon: '💪', correct: false },
         { text: 'Salto per riavviare l\'ascensore', icon: '🦘', correct: false }
       ],
-      feedback: 'Bravo! Il pulsante di allarme funziona anche senza corrente: si collega alla portineria o ai vigili del fuoco. Resta dentro: forzare le porte è pericoloso.'
+      feedback: 'Bravo! Il pulsante di allarme funziona anche senza corrente: chiama il servizio di assistenza. Se nessuno risponde, chiama il 112. Resta dentro: forzare le porte è pericoloso.'
     },
     {
       icon: '📱',
@@ -123,11 +123,11 @@
       feedbackBox.innerHTML = '<i class="bi bi-exclamation-triangle-fill me-2" aria-hidden="true"></i>' + scenario.feedback;
     }
     show(feedbackBox);
-    setTimeout(function () {
+    avanti(function () {
       currentIndex++;
       if (currentIndex < scenarios.length) loadScenario();
       else showEnd();
-    }, 3500);
+    });
   }
 
   function showEnd() {
