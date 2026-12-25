@@ -160,11 +160,12 @@ module scatola() {
 
 /* ---------- Capsula a vite ---------- */
 
-// Corpo diametro 26 mm, alto 60 mm più il collo filettato di 10 mm; interno diametro 18 mm e profondo 68 mm.
+// Corpo diametro 26 mm, alto 60 mm più il collo filettato di 10 mm; interno diametro 17 mm e profondo 68 mm.
+// Dal 25/12/2026 il collo ha almeno 2 mm di parete anche in fondo al filetto (prima 1,1): stampato in piedi, lì può spezzarsi.
 // Filetto a un principio con passo 5 mm, disegnato come un cerchio fuori centro che ruota salendo: i fianchi
 // restano sotto i 45 gradi, quindi il filetto si stampa senza supporti. Il tappo ha 0,5 mm di gioco, come la
 // tolleranza dei servizi di stampa.
-CA_R = 13; CA_IN = 9; CA_DRITTO = 60; CA_COLLO = 10; CA_PASSO = 5; CA_R0 = 10.8; CA_E = 0.7;
+CA_R = 13; CA_IN = 8.5; CA_DRITTO = 60; CA_COLLO = 10; CA_PASSO = 5; CA_R0 = 11.2; CA_E = 0.7;
 module filetto(h, r) {
     linear_extrude(h, twist = -360 * h / CA_PASSO, slices = 4 * h, convexity = 4)
         translate([CA_E, 0]) circle(r = r, $fn = 64);
