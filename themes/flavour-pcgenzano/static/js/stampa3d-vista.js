@@ -312,7 +312,7 @@ function motore() {
     c.dampingFactor = 0.1;
     c.minPolarAngle = 0;
     c.maxPolarAngle = Math.PI;
-    c.addEventListener('start', () => { us.regia = false; disegna(); });
+    c.addEventListener('start', () => { us.regia = false; tre.mano = true; disegna(); });
     c.addEventListener('change', disegna);
     tre.controlli = c;
     vista.box.appendChild(r.domElement);
@@ -586,9 +586,6 @@ async function entrata() {
   if (entrato) return;
   entrato = true;
   if (pocoMoto()) return;
-  let ferma = false;
-  const stop = () => { ferma = true; };
-  vista.box.addEventListener('pointerdown', stop, { once: true });
   if (SMONTA) {
     try { await preparaSmonta(); } catch (e) { return; }
     if (us.scena || misure.gruppo || sm.meta) return;
@@ -598,7 +595,7 @@ async function entrata() {
   }
   const c = tre.controlli, d = tre.camera.position.length(), verso0 = tre.camera.position.z < 0 ? -1 : 1, t0 = performance.now();
   const avanti = ora => {
-    if (ferma || us.scena || misure.gruppo || !tre.mesh.visible) return;
+    if (tre.mano || us.scena || misure.gruppo || !tre.mesh.visible) return;
     const x = pocoMoto() ? 1 : Math.min(1, (ora - t0) / 1900), y = 1 - Math.pow(1 - x, 3), a = (1 - y) * 2.1;
     tre.camera.position.set(Math.sin(a) * d * verso0, (1 - y) * d * 0.35, Math.cos(a) * d * verso0);
     c.update();
@@ -671,6 +668,7 @@ function avvia() {
   vista.comandi.addEventListener('click', ev => {
     const b = ev.target.closest('button');
     if (!b || tre.rotto || !tre.mesh || !tre.mesh.visible) return;
+    if (b.dataset.ruota || b.dataset.vista) { us.regia = false; tre.mano = true; }   // da qui l'inquadratura la decide chi guarda
     if (b.dataset.ruota) ruota(b.dataset.ruota);
     if (b.dataset.vista) posiziona(b.dataset.vista === 'retro' ? -1 : 1);
     // «Un colore solo»: fa vedere l'oggetto come esce da una stampante a un colore, senza le scritte evidenziate.
