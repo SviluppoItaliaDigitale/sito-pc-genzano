@@ -72,3 +72,7 @@ Per la **stesura di articoli con calma** prima della pubblicazione, il repo ha u
 3. Le bozze sono **tracciate da git** (sincronizzate fra desktop/mobile/cloud), ma restano fuori dal sito finché non vengono pubblicate.
 
 Indice e spiegazione anche in `bozze/README.md`. **Non considerare la presenza di "bozze" in `gestione-sito.sh` una regressione della regola no-draft**: è il pattern fuori-da-content, conforme.
+
+## Grafica comune dei giochi (dal 25/12/2026)
+
+Alessandro ha chiesto di portare qui la grafica dei giochi della Misericordia. Ogni gioco ha in `<head>`, per ultimi, `assets/css/ambiente.css` e `assets/js/ambiente.js` (senza `defer`; `data-tipo` = `copertina` se manca, `pannello`, `vetrina` per gli indici, `arena`) e in `img/` due file: `copertina.jpg` (1600×900) e `scheda.jpg` (640×360, per gli indici e l'Arena). Testata, percorso e colori istituzionali restano. Niente diciture sull'origine delle immagini. Lo controlla sulle PR `static/giochi/assets/prove/prova-veste.cjs`. La Misericordia tiene la sua veste: `scripts/gemello-pc/importa.py` del suo repository salta questi file.
