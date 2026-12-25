@@ -803,38 +803,36 @@ oggetti:
     articolo: "il fischietto"
     categoria: "giubbetto"
     breve: "Fischietto senza pallina per farsi sentire, con il foro per il cordino."
-    descrizione: "Fischietto senza pallina, come la testa di un flauto dolce, con la bandiera italiana, il nominativo e «PC Genzano di Roma» sul retro. Senza pallina non si blocca con il freddo o con lo sporco. Ha un foro in alto per il cordino. Non è un dispositivo di sicurezza certificato: è un aiuto in più per farsi sentire."
+    descrizione: "Fischietto senza pallina con accanto una piastrina, dove ci sono la bandiera italiana, il nominativo e «PC Genzano di Roma». Senza pallina non si blocca con il freddo o con lo sporco. Ha un foro per il cordino. Non è un dispositivo di sicurezza certificato: è un aiuto in più per farsi sentire."
     sorgente: "strumenti-nominativo.scad"
     anteprima:
       base: "#1d4f9a"
       rilievo: "#f07d00"
       rilievo_mm: 1.0
-      bandiera: [3, 0, 12, 6]
+      bandiera: [22.5, -11.5, 31.5, -5.5]
       vista_3d: true
-      assi: [[0, 0, 1], [-1, 0, 0], [0, -1, 0]]   # nella vista si mette sdraiato, con le scritte verso l'alto
     parametri:
       tipo: "fischietto"
       parte: "tutto"
-    misure: "5,6 × 1,6 cm, spesso 1,3 cm"
-    lunghezza_mm: 56
-    peso_g: 11
-    bordo_adesione: 5
+    misure: "7,7 × 2,4 cm, spesso 6 mm"
+    lunghezza_mm: 77
+    peso_g: 9
     scheda:
-      - ["Ingombro", "56 × 16 mm, spesso 13 mm (12 mm di corpo e 1 mm di scritte)"]
-      - ["Peso", "circa 11 g"]
-      - ["Bocca", "fessura per il fiato da 8 × 1,2 mm sul fondo"]
-      - ["Suono", "finestra da 8 × 3 mm con lo spigolo che rompe il getto d'aria; canna chiusa da 9 × 8,4 × 22 mm con il tetto a punta"]
-      - ["Foro per il cordino", "diametro 3,6 mm, in alto, da parte a parte"]
-      - ["Scritte", "sul retro: nominativo alto 6 mm, riga piccola 4 mm"]
-      - ["Scritte di un altro colore", "per come il pezzo è girato sul piatto di stampa, le scritte non sono l'ultimo strato: un cambio di filo non basta a colorarle. Lasciale del colore del pezzo: si leggono per il rilievo. Non usare pennarelli o vernici su questo oggetto: il fischietto va in bocca"]
-      - ["Posizione di stampa", "in piedi, con la bocca sul piano, già orientato nel file, senza supporti"]
+      - ["Ingombro", "77 × 23,5 mm, spesso 5,8 mm (piastrina di 4,8 mm e 1 mm di scritte); l'imboccatura sporge di 2 cm ed è larga 7 mm"]
+      - ["Peso", "circa 9 g"]
+      - ["Suono", "canna tonda da 4,1 mm, lunga 17,5 mm; il condotto dell'aria si stringe da 2,1 a 1,5 mm e finisce davanti allo spigolo che la taglia. Queste misure sono riprese da un fischietto di pubblico dominio, «Penne 2.0» (printables.com/model/1576969), controllate sul suo file il 25/12/2026: non cambiarle, perché ne dipende il suono"]
+      - ["Foro per il cordino", "diametro 4 mm, all'estremità opposta all'imboccatura"]
+      - ["Scritte", "sulla piastrina: nominativo alto 6 mm, riga piccola 4 mm"]
+      - ["Scritte di un altro colore", "le scritte sono in rilievo di 1 mm: per averle di un altro colore, nel programma di stampa aggiungi un cambio di filo dopo lo strato 24 con strati da 0,2 mm (il nuovo colore comincia dallo strato che arriva a 5 mm). Cambia colore anche il dorso del fischietto, che arriva alla stessa altezza. Senza cambio le scritte si leggono per il rilievo. Non usare pennarelli o vernici su questo oggetto: il fischietto va in bocca"]
+      - ["Posizione di stampa", "sdraiato, con la finestra e le scritte verso l'alto, già orientato nel file, senza supporti: così lo spigolo che fa il suono appoggia bene. Non girarlo"]
+      - ["Da sapere", "il nostro pezzo non è ancora stato stampato: il suono va provato. È molto acuto: non soffiare vicino alle orecchie. È personale, come uno spazzolino: lavalo con acqua tiepida e sapone e lascialo asciugare; fra gli strati della plastica lo sporco può restare, quindi sostituiscilo ogni tanto"]
     materiale: "PETG"
     colore: "blu"
     occorrente:
       - "un cordino sottile, da 3 mm al massimo"
     montaggio:
-      - "Appena arriva, provalo: soffia nella fessura sul fondo, con la finestra rivolta in avanti. Se fa poco suono, togli con uno stuzzicadenti i fili di plastica rimasti nella fessura e nella finestra."
-      - "Passa il cordino nel foro in alto e fai un nodo."
+      - "Appena arriva, provalo: soffia forte nell'imboccatura, senza coprire la finestra con le dita. Se fa poco suono, togli con uno stuzzicadenti i fili di plastica rimasti nel condotto e nella finestra, senza rovinare lo spigolo. Se non suona nemmeno così, non portarlo con te: serve un fischietto che funzioni."
+      - "Passa il cordino nel foro in fondo alla piastrina e fai un nodo."
       - "Tienilo come aiuto in più, insieme a quanto previsto dalle procedure del Gruppo: non è un dispositivo di sicurezza certificato."
 
   - id: "supporto-microfono"
