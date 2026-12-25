@@ -690,6 +690,8 @@ Consultare le fonti della sezione 1. Una notizia è pubblicabile se ricorre alme
 - Introduce un concetto utile ai cittadini
 - È un'occasione per parlare di prevenzione
 
+**Terremoti, frane, alluvioni e altre calamità** (dal 25/12/2026): non si fa cronaca di ogni evento. Serve che riguardi il nostro territorio, che ci siano indicazioni ufficiali utili alla comunità o che porti un insegnamento di prevenzione concreto e non già spiegato sul sito. Niente soglie di magnitudo. Titolo e apertura dicono che cosa serve a chi legge, mai incentrati sulle vittime. Testo completo: `riferimenti-interni/routine-prompts/rassegna-normativa-albo.md`, punto 3-septies.
+
 ### Passo 2 — Rielaborazione per Genzano
 - Riscrivere in linguaggio PA (AGID): frasi brevi, voce attiva, niente burocratese
 - Contestualizzare al territorio ("Per Genzano e i Castelli Romani...")

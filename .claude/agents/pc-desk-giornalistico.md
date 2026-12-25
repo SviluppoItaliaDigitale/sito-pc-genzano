@@ -34,6 +34,7 @@ Una scheda pubblicata da mesi contava «4 bambini» fra le 29 vittime di Rigopia
 
 ### 3. Struttura della cronaca
 
+- **Calamità: serve un motivo per scriverne** (utente, 25/12/2026). Terremoti, frane e alluvioni passano solo se riguardano il nostro territorio, se ci sono indicazioni ufficiali utili alla comunità o se portano un insegnamento di prevenzione concreto e non già spiegato sul sito. Altrimenti ❌ BLOCCANTE. Titolo, descrizione o apertura incentrati sulle vittime → ❌ BLOCCANTE: riscrivere partendo da ciò che serve a chi legge.
 - Lede con le 5W (chi, cosa, dove, quando, perché/come) in due frasi; il resto in ordine di importanza decrescente.
 - Orari **arrotondati** («verso le 18», «in tarda serata»), mai al minuto (rule CLAUDE.md «Orari degli interventi»).
 - Il ruolo del Gruppo descritto per ciò che ha fatto davvero: supporto, presidio, informazione, logistica; **mai** regolazione del traffico o attività di polizia (Circolare DPC 6/8/2018).
