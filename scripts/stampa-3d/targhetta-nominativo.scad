@@ -183,7 +183,14 @@ module rilievo2d() {
 // un decimo meno della moneta, perché una stampa può uscire più spessa del disegno; esce di 28 mm dal manico,
 // più del diametro della moneta, così la punta arriva dove arriverebbe la moneta.
 EURO_D = 23.25; LINGUA_S = 2.2; LINGUA_L = 28;
+// Raccordo alla base (25/12/2026): negli ultimi 4,5 mm la linguetta sale in obliquo fino allo spessore del manico. Lì si
+// concentra lo sforzo quando si spinge; restano liberi 23,5 mm, più del diametro della moneta, che è ciò che entra.
+RACCORDO = 4.5;
 module lingua() {
+    hull() {
+        translate([L / 2 - 4, -EURO_D / 2, 0]) cube([4, EURO_D, B - SMUSSO]);
+        translate([L / 2 - 4, -EURO_D / 2, 0]) cube([4 + RACCORDO, EURO_D, LINGUA_S]);
+    }
     linear_extrude(LINGUA_S) hull() {
         translate([L / 2 - 4, -EURO_D / 2]) square([4, EURO_D]);
         translate([L / 2 + LINGUA_L - EURO_D / 2, 0]) circle(d = EURO_D, $fn = 120);

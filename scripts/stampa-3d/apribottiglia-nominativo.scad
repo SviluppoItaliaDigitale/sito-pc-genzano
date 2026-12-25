@@ -39,7 +39,7 @@ LUNGO = 140; LARGO = 53; SPESSO = 10; SMUSSO = 6;   // spesso 10 mm: ai lati del
 MONETA_D = 21.25; MONETA_S = 1.67;
 GIOCO_D = 0.4; GIOCO_S = 0.3;          // la tasca è 0,4 mm più larga e 0,3 mm più spessa della moneta
 SPORGE = 4;                            // quanto la moneta esce dalla parete, dentro l'apertura (4 mm: la parete resta lontana dal collo)
-APERTURA_R = 18; CZ = 25;              // apertura tonda: il tappo da 32,1 mm ci passa di sbieco
+APERTURA_R = 18; CZ = 24.5;              // apertura tonda: il tappo da 32,1 mm ci passa di sbieco
 APPOGGIO_X = 20;                       // lato dell'apertura verso la punta: appoggia sopra il tappo
 DENTE_X = APPOGGIO_X + 22;             // punta della moneta
 PARETE_X = DENTE_X + SPORGE;           // dove finisce l'apertura e comincia la parete del manico
@@ -63,8 +63,12 @@ module profilo() {
              [LUNGO - SMUSSO, LARGO], [SMUSSO, LARGO], [0, LARGO - SMUSSO], [0, SMUSSO]]);
 }
 
+// LARGO resta 53: i vassoi hanno una tasca su questa misura. Fino al 25/12/2026 il tetto dell'apertura finiva in un tratto
+// piano di 4 mm e sopra restavano 4,5 mm di parete, il punto più debole quando si fa leva: ora il tratto è di
+// 5,6 mm e l'apertura sta mezzo millimetro più in basso, così restano 5,8 mm sopra e 6,5 sotto. Dente, appoggio e cerchio
+// dell'apertura non cambiano.
 // apertura: un cerchio tagliato dal lato di appoggio, con un tetto a 45 gradi che finisce in un tratto piano
-// di 4 mm (un ponte che si stampa senza supporti)
+// di 5,6 mm (un ponte che si stampa senza supporti)
 module apertura() {
     q = APERTURA_R / sqrt(2);
     // i due spigoli dove il lato di appoggio taglia il cerchio sono raccordati (3 mm): lì passano gli sforzi
@@ -73,7 +77,7 @@ module apertura() {
         translate([APPOGGIO_X, -1]) square([LUNGO, LARGO + 2]);
     }
     intersection() {
-        polygon([[CX - q, CZ + q], [CX + q, CZ + q], [CX + 2, CZ + 2 * q - 2], [CX - 2, CZ + 2 * q - 2]]);
+        polygon([[CX - q, CZ + q], [CX + q, CZ + q], [CX + 2.8, CZ + 2 * q - 2.8], [CX - 2.8, CZ + 2 * q - 2.8]]);
         translate([APPOGGIO_X, -1]) square([LUNGO, LARGO + 2]);
     }
 }
@@ -133,6 +137,11 @@ module base() {
     if (tipo == "tre_in_uno") in_piedi() linear_extrude(LINGUA_S, center = true) hull() {
         translate([LUNGO - 8, 0]) square([8, EURO_D]);
         translate([LUNGO + LINGUA_L - EURO_D / 2, EURO_D / 2]) circle(d = EURO_D, $fn = 120);
+    }
+    // raccordo alla base della linguetta: 4,5 mm in obliquo sulle due facce, dove si concentra lo sforzo
+    if (tipo == "tre_in_uno") in_piedi() hull() {
+        translate([LUNGO - 1, 0, -SPESSO / 2 + 1]) cube([1, EURO_D, SPESSO - 2]);
+        translate([LUNGO - 1, 0, -LINGUA_S / 2]) cube([5.5, EURO_D, LINGUA_S]);
     }
 }
 

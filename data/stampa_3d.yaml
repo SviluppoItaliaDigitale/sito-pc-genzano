@@ -441,7 +441,7 @@ oggetti:
     scheda:
       - ["Ingombro", "105 × 26 mm; manico spesso 5 mm (4 mm di base e 1 mm di scritte), linguetta spessa 2,2 mm"]
       - ["Peso", "circa 12 g"]
-      - ["Linguetta", "larga 23,25 mm e con la punta tonda, come una moneta da 1 euro (23,25 mm di diametro, spessa 2,33 mm: misure della Banca centrale europea); è spessa 2,2 mm ed esce di 28 mm dal manico. Non è detto che vada bene su ogni carrello: molte serrature controllano diametro e spessore della moneta, e quelle che vogliono solo la moneta da 50 centesimi o da 2 euro hanno la fessura di un'altra misura. Non è provata su nessun carrello"]
+      - ["Linguetta", "larga 23,25 mm e con la punta tonda, come una moneta da 1 euro (23,25 mm di diametro, spessa 2,33 mm: misure della Banca centrale europea); è spessa 2,2 mm ed esce di 28 mm dal manico; vicino al manico si ispessisce in rampa per 4,5 mm, quindi ne restano liberi 23,5. Non è detto che vada bene su ogni carrello: molte serrature controllano diametro e spessore della moneta, e quelle che vogliono solo la moneta da 50 centesimi o da 2 euro hanno la fessura di un'altra misura. Non è provata su nessun carrello"]
       - ["Occhiello", "diametro 16 mm, foro da 5 mm per l'anello"]
       - ["Altezza delle lettere", "nominativo 6,5 mm; righe piccole 4,5 mm"]
       - ["Scritte di un altro colore", "le scritte sono in rilievo di 1 mm in cima, l'ultimo millimetro del pezzo: per averle di un colore diverso dal fondo, nel programma di stampa aggiungi un cambio di filo al primo strato delle scritte, cioè dopo lo strato 20 con strati da 0,2 mm (il nuovo colore comincia dallo strato che arriva a 4,2 mm). Con le scritte cambiano colore anche la bandiera e la cornice, dove c'è, perché sono in rilievo alla stessa altezza. Il cambio di filo è facoltativo e si fa anche con una stampante a un colore solo: la stampa si ferma a quello strato, cambi il filo a mano e riparte. Senza cambio il pezzo esce di un colore solo e le scritte si leggono per il rilievo"]
@@ -938,7 +938,7 @@ oggetti:
     scheda:
       - ["Ingombro", "80 × 24 mm, spessa 2,2 mm (1,2 mm di base e 1 mm di scritte)"]
       - ["Peso", "circa 4 g"]
-      - ["Scritte", "nominativo alto 8 mm, riga piccola 4 mm, in rilievo di 1 mm"]
+      - ["Scritte", "nominativo alto 8 mm, riga piccola 4,4 mm, in rilievo di 1 mm"]
       - ["Fissaggio", "biadesivo in schiuma sul retro, che riempie la curva del casco; niente fori"]
       - ["Scritte di un altro colore", "le scritte sono in rilievo di 1 mm in cima, l'ultimo millimetro del pezzo: per averle di un colore diverso dal fondo, nel programma di stampa aggiungi un cambio di filo al primo strato delle scritte, cioè dopo lo strato 6 con strati da 0,2 mm (il nuovo colore comincia dallo strato che arriva a 1,4 mm). Con le scritte cambiano colore anche la bandiera e la cornice, dove c'è, perché sono in rilievo alla stessa altezza. Il cambio di filo è facoltativo e si fa anche con una stampante a un colore solo: la stampa si ferma a quello strato, cambi il filo a mano e riparte. Senza cambio il pezzo esce di un colore solo e le scritte si leggono per il rilievo"]
       - ["Posizione di stampa", "in piano, già orientata nel file, senza supporti"]
@@ -2002,7 +2002,7 @@ oggetti:
     bordo_adesione: 8
     scheda:
       - ["Ingombro", "140 × 53 mm, spesso 10 mm (11 mm con le scritte)"]
-      - ["Peso", "circa 82 g, più 4 g di moneta"]
+      - ["Peso", "circa 83 g, più 4 g di moneta"]
       - ["Dente", "una moneta da 5 centesimi di euro (21,25 mm di diametro, spessa 1,67 mm: misure della Banca centrale europea) in una tasca a metà spessore, 0,4 mm più larga e 0,3 mm più spessa della moneta, fra due pareti da 4 mm. La moneta esce di 4 mm dentro l'apertura, dal lato del manico: è il suo bordo di metallo a entrare sotto il tappo"]
       - ["Apertura", "tonda, larga 36 mm, per i tappi a corona da 26 mm. Il tappo, prima di essere chiuso sulla bottiglia, misura fuori 32,1 mm ed è alto 6 mm (norma DIN EN 17177, come la riporta la voce «Kronkorken» di de.wikipedia.org, letta il 25/11/2026: la norma è a pagamento); chiuso sulla bottiglia è un po' più stretto. Il lato dell'apertura verso la punta sta a 22 mm dal dente, appoggia sopra il tappo e ha il bordo smussato"]
       - ["Foro", "da 5 mm, in un angolo del manico, per un cordino o un anello"]
@@ -2046,10 +2046,10 @@ oggetti:
     bordo_adesione: 8
     scheda:
       - ["Ingombro", "168 × 53 mm con la linguetta, spesso 10 mm (11 mm con le scritte); la linguetta è spessa 2,2 mm"]
-      - ["Peso", "circa 83 g, più 4 g di moneta"]
+      - ["Peso", "circa 85 g, più 4 g di moneta"]
       - ["Dente", "una moneta da 5 centesimi di euro (21,25 mm di diametro, spessa 1,67 mm: misure della Banca centrale europea) in una tasca a metà spessore, 0,4 mm più larga e 0,3 mm più spessa della moneta, fra due pareti da 4 mm. La moneta esce di 4 mm dentro l'apertura, dal lato del manico: è il suo bordo di metallo a entrare sotto il tappo"]
       - ["Apertura", "tonda, larga 36 mm, per i tappi a corona da 26 mm. Il tappo, prima di essere chiuso sulla bottiglia, misura fuori 32,1 mm ed è alto 6 mm (norma DIN EN 17177, come la riporta la voce «Kronkorken» di de.wikipedia.org, letta il 25/11/2026: la norma è a pagamento); chiuso sulla bottiglia è un po' più stretto. Il lato dell'apertura verso la punta sta a 22 mm dal dente, appoggia sopra il tappo e ha il bordo smussato"]
-      - ["Linguetta per il carrello", "larga 23,25 mm e con la punta tonda, come una moneta da 1 euro (23,25 mm di diametro, spessa 2,33 mm: misure della Banca centrale europea); è spessa 2,2 mm ed esce di 28 mm dal manico. Non è detto che vada bene su ogni carrello: molte serrature controllano diametro e spessore della moneta, e qualcuna ha la fessura di un'altra misura. È disegnata sulle misure della moneta e non è provata su nessun carrello. Non forzarla e non lasciare l'attrezzo appeso alla serratura: è lungo e pesa, e la linguetta è sottile"]
+      - ["Linguetta per il carrello", "larga 23,25 mm e con la punta tonda, come una moneta da 1 euro (23,25 mm di diametro, spessa 2,33 mm: misure della Banca centrale europea); è spessa 2,2 mm ed esce di 28 mm dal manico; vicino al manico si ispessisce in rampa per 4,5 mm, quindi ne restano liberi 23,5. Non è detto che vada bene su ogni carrello: molte serrature controllano diametro e spessore della moneta, e qualcuna ha la fessura di un'altra misura. È disegnata sulle misure della moneta e non è provata su nessun carrello. Non forzarla e non lasciare l'attrezzo appeso alla serratura: è lungo e pesa, e la linguetta è sottile"]
       - ["Foro", "da 5 mm, in un angolo del manico, per un cordino o un anello"]
       - ["Altezza delle lettere", "nominativo 8 mm; righe piccole 4,5 mm"]
       - ["Spazio per nome e cognome", "fascia libera di 50 × 7 mm sotto le scritte"]
