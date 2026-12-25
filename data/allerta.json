@@ -9,5 +9,16 @@
     "titolo": "Previsto verde",
     "rischi": [],
     "data": "2026-12-26"
+  },
+  "avviso_meteo": {
+    "tipo": "vento",
+    "livello": "gialla",
+    "validita_inizio": "2026-12-25T18:00:00+01:00",
+    "validita_fine": "2026-12-27T12:00:00+01:00",
+    "url": "https://www.regione.lazio.it/sites/default/files/allertamentiregionali-allegati/2026/allertamento_25_12_2026__1_-signed.pdf",
+    "fonte_data": "2026-12-25",
+    "validita_dal": "dalla serata",
+    "validita_durata": "24-36 ore",
+    "descrizione": "venti forti dai quadranti settentrionali, con rinforzi di burrasca, specie sui settori costieri e sui crinali appenninici"
   }
 }
