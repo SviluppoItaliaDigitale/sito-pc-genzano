@@ -1,0 +1,91 @@
+/* ======================================================================
+   Ambiente dei giochi (25/12/2026, Alessandro: portare qui la grafica dei giochi della Misericordia)
+   Copertina a tutta larghezza, pannello di gioco sopra l'ambiente della copertina, indici per età
+   con le illustrazioni. Restano testata, percorso, colori e carattere istituzionali.
+   Le classi amb-* le mette ambiente.js sull'elemento html: senza JavaScript la pagina è quella di prima.
+   La Misericordia ha la sua veste: scripts/gemello-pc/importa.py non porta né questo file né ambiente.js.
+   ====================================================================== */
+html.amb { overflow-x: hidden; overflow-x: clip; }
+html.amb-gioco body, html.amb-gioco body.inf-body, html.amb-gioco body.rag-body, html.amb-vetrina body { background: #001a33; }
+html.amb-gioco body { position: relative; z-index: 0; }
+html.amb-gioco body::before { content: ""; position: fixed; z-index: -1; top: -40px; right: -40px; bottom: -40px; left: -40px; background: linear-gradient(rgba(0,31,63,.62), rgba(0,20,42,.86)), var(--copertina) center / cover no-repeat, #001a33; -webkit-filter: blur(14px); filter: blur(14px); }
+html.amb-gioco main, html.amb-vetrina main { background: transparent; }
+
+/* Titolo: nei giochi con la copertina sta già lì, sopra resta il percorso */
+html.amb-cop .app-page-hero { padding: .7rem 0; min-height: 0; background: #002347; }
+html.amb-cop .app-page-hero::before, html.amb-cop .app-page-hero::after { content: none; }
+html.amb-cop .app-page-hero .breadcrumb { margin: 0 !important; padding: 0; }
+html.amb-cop .app-page-hero .breadcrumb a, html.amb-cop .app-page-hero .breadcrumb-item, html.amb-cop .app-page-hero .breadcrumb-item::before { color: #fff !important; }
+html.amb-cop .app-page-hero h1, html.amb-cop .app-page-hero .lead { position: absolute; width: 1px; height: 1px; padding: 0; margin: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+html.amb-cop .inf-home { position: absolute; width: 1px; height: 1px; padding: 0; margin: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+html.amb-cop .inf-back { color: #fff; }
+html.amb-gioco .inf-attribuzione, html.amb-gioco .inf-attribuzione a { color: #fff; }
+#gioco-comandi { align-items: center; }
+#gioco-comandi > .amb-consigli { margin: 0 0 0 .5rem; min-height: 44px; }
+
+/* Pannello di gioco */
+html.amb-gioco main > .container { position: relative; max-width: 1180px; margin-top: 28px; margin-bottom: 40px; padding: 26px 30px 34px !important; background: #fff; border-radius: 16px; box-shadow: 0 24px 60px rgba(0,10,25,.5); }
+html.amb-cop main > .container { margin-top: 0; overflow: visible; }
+html.amb-gioco .rag-panel, html.amb-gioco .intro-card { border-top: 0; }
+html.amb-gioco .inf-body .inf-card { box-shadow: 0 24px 60px rgba(0,10,25,.45); }
+html.amb-gioco .lim-pronto { margin: 1.8rem 0 0 !important; }
+html.amb-gioco .inf-main > .lim-pronto { padding: 1rem; background: #fff; }
+html.amb-gioco [data-coach-game="emergency-responder"] main > .container { background: #0d1b2e; }
+
+/* Copertina */
+/* niente transizioni sul margine: ambiente.js lo misura subito dopo averlo cambiato */
+html.amb-cop .vg-copertina { -webkit-transition-property: none; transition-property: none; position: relative; display: flex; align-items: flex-end; width: 100vw; min-height: 520px; min-height: calc(100vh - 330px); margin: 0 0 30px calc(50% - 50vw); border-radius: 0; background: #001a33; box-shadow: none; overflow: hidden; text-align: left; }
+html.amb-cop .vg-copertina.vg-bassa { min-height: 260px; }
+html.amb-cop .vg-cop-img { position: absolute; top: 0; left: 0; width: 100%; height: 100%; aspect-ratio: auto; object-fit: cover; object-position: center 45%; animation: amb-entra 9s cubic-bezier(.2,.7,.2,1) both; }
+html.amb-cop .vg-copertina::after { content: ""; position: absolute; top: 0; right: 0; bottom: 0; left: 0; background: linear-gradient(to top, rgba(0,26,51,.96) 0, rgba(0,26,51,.86) 34%, rgba(0,26,51,.3) 64%, rgba(0,26,51,0) 84%); }
+html.amb-cop .vg-cop-fascia { position: relative; z-index: 2; width: 100%; max-width: 1240px; margin: 0 auto; padding: 30px 40px 48px; background: none; border: 0; grid-template-columns: minmax(0, 1fr) auto; grid-gap: .5rem 2.5rem; }
+html.amb-cop .vg-bassa .vg-cop-fascia { padding-bottom: 26px; }
+html.amb-cop .vg-cop-titolo { font-size: 2.8rem; font-size: clamp(2.2rem, 5.4vw, 4.4rem); line-height: 1; letter-spacing: -.025em; text-wrap: balance; }
+html.amb-cop .vg-bassa .vg-cop-titolo { font-size: 2.2rem; font-size: clamp(1.9rem, 4vw, 3.1rem); }
+html.amb-cop .vg-cop-sotto { max-width: 44rem; font-size: 1.15rem; line-height: 1.45; color: #fff; }
+html.amb-cop .vg-cop-fascia .vg-cop-btn, html.amb-cop .vg-cop-fascia .btn.vg-cop-btn { min-height: 68px; max-width: 21rem; padding: .7rem 2rem; font-size: 1.3rem; color: #1b1200; background: #E5A13A !important; border-radius: 999px; box-shadow: 0 5px 0 #8a5300, 0 8px 18px rgba(0,0,0,.3); }
+html.amb-cop .vg-cop-fascia .vg-cop-btn:hover, html.amb-cop .vg-cop-fascia .vg-cop-btn:focus { background: #f0b456 !important; color: #1b1200; }
+@keyframes amb-entra { from { transform: scale(1.08); } to { transform: scale(1); } }
+
+/* Indici: per età e Arena */
+html.amb-vetrina .app-page-hero, html.amb-arena .app-page-hero { position: relative; display: flex; align-items: flex-end; min-height: 400px; padding: 2rem 0 2.6rem; background: linear-gradient(to top, #001a33 2%, rgba(0,26,51,.86) 45%, rgba(0,26,51,.62) 100%), var(--copertina) center 40% / cover no-repeat, #001a33; }
+html.amb-vetrina .app-page-hero::before, html.amb-vetrina .app-page-hero::after, html.amb-arena .app-page-hero::before, html.amb-arena .app-page-hero::after { content: none; }
+html.amb-vetrina .app-page-hero h1, html.amb-arena .app-page-hero h1 { max-width: 18ch; font-size: 2.6rem; font-size: clamp(2.2rem, 5.4vw, 4.2rem); font-weight: 800; line-height: 1.02; color: #fff; }
+html.amb-vetrina .app-page-hero .lead, html.amb-arena .app-page-hero .lead { max-width: 46rem; color: #fff; }
+html.amb-vetrina .app-page-hero .breadcrumb a, html.amb-vetrina .app-page-hero .breadcrumb-item, html.amb-vetrina .app-page-hero .breadcrumb-item::before, html.amb-arena .app-page-hero .breadcrumb a, html.amb-arena .app-page-hero .breadcrumb-item, html.amb-arena .app-page-hero .breadcrumb-item::before { color: #fff !important; }
+.amb-primo { display: inline-flex; align-items: center; min-height: 60px; margin-top: .8rem; padding: .6rem 1.7rem; font-size: 1.2rem; font-weight: 800; color: #1b1200 !important; background: #E5A13A; border-radius: 999px; text-decoration: none !important; box-shadow: 0 5px 0 #8a5300, 0 8px 18px rgba(0,0,0,.3); }
+.amb-primo:hover, .amb-primo:focus { background: #f0b456; }
+.amb-primo:focus { outline: 3px solid #fff; outline-offset: 3px; }
+html.amb-vetrina main > .container > div:not(.row) .btn-outline-primary { color: #fff; border: 2px solid #fff; box-shadow: none; background: transparent; }
+html.amb-vetrina main > .container > div:not(.row) .btn-outline-primary:hover, html.amb-vetrina main > .container > div:not(.row) .btn-outline-primary:focus { color: #003366; background: #fff; }
+html.amb-vetrina .gioco-card { align-items: stretch !important; text-align: left !important; display: flex !important; flex-direction: column; height: 100%; padding: 0 0 1.1rem !important; overflow: hidden; border: 0 !important; border-radius: 14px; background: #fff; box-shadow: 0 12px 28px rgba(0,8,24,.4); transition: transform .2s ease, box-shadow .2s ease; }
+html.amb-vetrina .gioco-card:hover, html.amb-vetrina .gioco-card:focus { transform: translateY(-5px); box-shadow: 0 0 0 4px #ffbe2e, 0 20px 40px rgba(0,8,24,.5); }
+.amb-scheda-img { -webkit-align-self: stretch; align-self: stretch; width: 100%; position: relative; height: 0; padding-top: 58%; margin-bottom: 1rem; overflow: hidden; background: #002347; }
+.amb-scheda-img img { position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; }
+html.amb-vetrina .gioco-card h2 { margin: 0 1.2rem .4rem !important; font-size: 1.35rem !important; font-weight: 800; }
+html.amb-vetrina .gioco-card p { margin: 0 1.2rem !important; }
+html.amb-vetrina .gioco-card > div:last-child:not(.amb-scheda-img) { margin: auto 1.2rem 0 !important; }
+html.amb-vetrina .lim-pronto { margin-bottom: 1.5rem; }
+
+html.amb-cop .vg-copertina.vg-bassa::after { background: linear-gradient(to top, rgba(0,26,51,.96) 0, rgba(0,26,51,.84) 50%, rgba(0,26,51,.55) 74%, rgba(0,26,51,0) 100%); }
+/* Arena: la pagina resta chiara, cambiano testata e schede */
+.arena-card-img { position: relative; display: block; align-self: stretch; height: 0; padding-top: 56%; margin: -.9rem -.9rem .3rem; overflow: hidden; border-radius: 10px 10px 0 0; background: #002347; }
+.arena-card-img img { position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; }
+.arena-card-continua .arena-card-img { width: 9rem; height: 5.1rem; padding: 0; margin: 0; align-self: center; border-radius: 8px; }
+html.a11y-hide-images .arena-card-img, html.a11y-hide-images .amb-scheda-img { display: none; }
+
+@media (max-width: 767.98px) {
+  html.amb-gioco main > .container { margin-top: 0; margin-bottom: 0; border-radius: 0; padding: 0 14px 28px !important; }
+  html.amb-gioco:not(.amb-cop) main > .container { padding-top: 14px !important; }
+  html.amb-cop .vg-copertina { min-height: 380px; min-height: calc(100vh - 440px); margin-bottom: 20px; }
+  html.amb-cop .vg-copertina.vg-bassa { min-height: 210px; }
+  html.amb-cop .vg-cop-fascia { grid-template-columns: minmax(0, 1fr); padding: 20px 18px 28px; }
+  html.amb-cop .vg-bassa .vg-cop-fascia { padding-bottom: 18px; }
+  html.amb-cop .vg-cop-fascia .vg-cop-btn, html.amb-cop .vg-cop-fascia .btn.vg-cop-btn { width: 100%; max-width: none; min-height: 60px; margin-top: .8rem; font-size: 1.15rem; }
+  html.amb-vetrina .app-page-hero, html.amb-arena .app-page-hero { min-height: 330px; }
+}
+@media (prefers-reduced-motion: reduce) { html.amb-cop .vg-cop-img { animation: none; } html.amb-vetrina .gioco-card { transition: none; } html.amb-vetrina .gioco-card:hover, html.amb-vetrina .gioco-card:focus { transform: none; } }
+html.a11y-pause-animations .vg-cop-img { animation: none !important; }
+html.a11y-hide-images.amb-gioco body::before { background: #001a33; }
+html.a11y-hide-images.amb-vetrina .app-page-hero, html.a11y-hide-images.amb-arena .app-page-hero { background: #001a33; }
+@media print { html.amb body::before { display: none; } html.amb body { background: #fff !important; } html.amb-gioco main > .container { box-shadow: none; } }
