@@ -2465,12 +2465,13 @@ oggetti:
       peso_g: 5
     misure: "diametro 2,6 cm, alta 7,3 cm con il tappo"
     lunghezza_mm: 70
-    peso_g: 28
+    peso_g: 31
+    bordo_adesione: 5
     scheda:
       - ["Ingombro", "corpo diametro 26 mm (28 mm sulle scritte), alto 70 mm; con il tappo avvitato 72,5 mm"]
-      - ["Peso", "circa 28 g in tutto: 23 g il corpo, 5 g il tappo"]
-      - ["Spazio interno", "diametro 18 mm, profondo 68 mm"]
-      - ["Filetto", "a un principio, passo 5 mm, alto 10 mm, con 0,5 mm di gioco, quanto la tolleranza dei servizi di stampa; il tappo chiude sulla spalla del corpo con 0,5 mm di margine in cima"]
+      - ["Peso", "circa 31 g in tutto: 26 g il corpo, 5 g il tappo"]
+      - ["Spazio interno", "diametro 17 mm, profondo 68 mm"]
+      - ["Filetto", "a un principio, passo 5 mm, alto 10 mm, con 0,5 mm di gioco, quanto la tolleranza dei servizi di stampa; il collo ha almeno 2 mm di parete anche in fondo al filetto, perché non si spezzi; il tappo chiude sulla spalla del corpo con 0,5 mm di margine in cima"]
       - ["Tappo", "diametro 29 mm, alto 12,5 mm, con un'aletta e un foro da 4 mm per il cordino"]
       - ["Scritte di un altro colore", "per come il pezzo è girato sul piatto di stampa, le scritte non sono l'ultimo strato: un cambio di filo non basta a colorarle. Per metterle in evidenza, a pezzo finito ripassa il rilievo con un pennarello a vernice a punta fine. Provalo prima su un pezzo di scarto dello stesso filo: la tenuta dipende dal materiale. Con un colore solo non devi fare nulla: le scritte si leggono per il rilievo"]
       - ["Posizione di stampa", "due file, tutti e due in piedi, già orientati, senza supporti"]
