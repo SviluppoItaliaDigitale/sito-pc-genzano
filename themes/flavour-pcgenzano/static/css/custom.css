@@ -8745,8 +8745,8 @@ body.con-barra-gioco .inf-main > nav[aria-label="Percorso"] { display: none; }
 .s3d-voce:hover, .s3d-voce:focus-within { border-color: #003366; box-shadow: 0 2px 8px rgba(0, 51, 102, .15); }
 .s3d-voce-link:focus-visible { outline: none; }
 .s3d-voce:focus-within { outline: 3px solid #ffbe2e; outline-offset: 2px; }
-.s3d-visore { position: relative; width: 100%; max-width: 760px; aspect-ratio: 11 / 5; min-height: 200px;
-  background: #eef2f6; border: 1px solid #c5ceda; border-radius: 6px; overflow: hidden; touch-action: pan-y; }
+.s3d-visore { position: relative; width: 100%; max-width: 760px; aspect-ratio: 16 / 10; min-height: 240px;
+  background: radial-gradient(ellipse at 50% 38%, #ffffff 0%, #e6edf5 55%, #c7d4e2 100%); border: 1px solid #c5ceda; border-radius: 6px; overflow: hidden; touch-action: pan-y; }
 .s3d-visore .s3d-immagine { width: 100%; height: 100%; object-fit: contain; display: block; }
 .s3d-visore .s3d-tela { position: absolute; inset: 0; width: 100% !important; height: 100% !important; display: none; cursor: grab; }
 .s3d-visore.s3d-pronto .s3d-tela { display: block; }

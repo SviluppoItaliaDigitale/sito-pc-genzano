@@ -1,7 +1,7 @@
 {{- /*
   Pagina di un oggetto della stampa 3D (/stampa-3d/<id>/, creata da content/stampa-3d/_content.gotmpl).
   Impostata come i siti di modelli 3D: in alto la vista dell'oggetto e accanto il riquadro
-  «Personalizza e scarica» (nominativo, nome e cognome, file); sotto le schede Descrizione,
+  «Personalizza e scarica» (nominativo, nome e cognome, file); sotto le schede Descrizione, Scheda tecnica,
   Come stamparlo, Come si monta e Altri file. Senza JavaScript le schede restano una sotto l'altra.
   Parti in partials/stampa3d-parte.html; script js/stampa3d.js, stampa3d-vista.js, stampa3d-nome.js.
 */ -}}
@@ -35,6 +35,9 @@
     <section class="s3d-sezione" id="descrizione" data-s3d-titolo="Descrizione">
       <h2>Descrizione</h2>
       <div class="article-body">{{ .Content }}</div>
+    </section>
+    <section class="s3d-sezione" id="scheda-tecnica" data-s3d-titolo="Scheda tecnica">
+      <h2>Scheda tecnica</h2>
       {{ partial "stampa3d-parte.html" (dict "parte" "scheda" "oggetto" $id) }}
     </section>
     <section class="s3d-sezione" id="come-stamparlo" data-s3d-titolo="Come stamparlo">

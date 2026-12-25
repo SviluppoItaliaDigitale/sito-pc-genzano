@@ -11,7 +11,7 @@
 */
 import * as THREE from '../vendor/three/three.module.min.js';
 import { OrbitControls } from '../vendor/three/OrbitControls.js';
-import { creaScena, frase } from './uso3d.js';
+import { creaScena, creaMisure, frase, quando } from './uso3d.js';
 import { SCENE } from './uso3d-scene.js';
 
 const DATI = JSON.parse(document.getElementById('s3d-dati').textContent);
@@ -28,7 +28,7 @@ const vista = {
 const TRICOLORE_HEX = ['#009246', '#ffffff', '#ce2b37'];
 
 const tre = {
-  renderer: null, scena: null, camera: null, controlli: null, mesh: null,
+  renderer: null, scena: null, palco: null, luce: null, suolo: null, camera: null, controlli: null, mesh: null,
   url: '', geoUrl: '', richiesta: 0, distanza: 200, rotto: false, gira: false, fermo: 0, forza: false,
   visibile: false, avviato: false,
   nuovoFile(url) {
@@ -239,6 +239,15 @@ function misura() {
   disegna();
 }
 
+/* La luce segue ciò che si guarda, così le ombre restano nitide a ogni scala. */
+function illumina(raggio, centro) {
+  const l = tre.luce, c = l.shadow.camera;
+  l.position.set(-0.6, 1.15, 1.25).normalize().multiplyScalar(raggio * 3).add(centro);
+  l.target.position.copy(centro);
+  c.left = c.bottom = -raggio * 1.3; c.right = c.top = raggio * 1.3; c.near = 1; c.far = raggio * 7;
+  c.updateProjectionMatrix();
+}
+
 function posiziona(dir) {
   tre.camera.position.set(0, 0, dir * tre.distanza * (sm.zoom || 1)).add(tre.controlli.target);
   tre.camera.up.set(0, 1, 0);
@@ -274,22 +283,36 @@ function motore() {
       soloImmagine('La vista in 3D si è fermata: guarda l\'immagine.');
     });
     tre.scena = new THREE.Scene();
-    tre.scena.add(new THREE.HemisphereLight(0xffffff, 0x8899aa, 1.6));
-    const luce = new THREE.DirectionalLight(0xffffff, 1.6);
+    r.shadowMap.enabled = true;
+    r.shadowMap.type = THREE.PCFSoftShadowMap;
+    tre.palco = new THREE.Group();                    // oggetto, pezzi e scene: tutto ciò che può mettersi in piedi
+    tre.scena.add(tre.palco);
+    tre.scena.add(new THREE.HemisphereLight(0xffffff, 0x9fb2c8, 1.5));
+    const riflesso = new THREE.DirectionalLight(0xbfdcff, 0.9);      // luce fredda da dietro: stacca i bordi dal fondo
+    riflesso.position.set(80, 40, -90);
+    tre.scena.add(riflesso);
+    const luce = new THREE.DirectionalLight(0xffffff, 2.1);
+    luce.castShadow = true;
+    luce.shadow.mapSize.set(1024, 1024);
+    luce.shadow.normalBias = 0.6;
+    luce.shadow.radius = 5;
+    tre.luce = luce;
+    tre.scena.add(luce.target);
     luce.position.set(-40, 60, 120);
     tre.scena.add(luce);
     tre.camera = new THREE.PerspectiveCamera(30, 2, 1, 4000);
     tre.mesh = new THREE.Mesh(new THREE.BufferGeometry(),
-      new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.6, metalness: 0 }));
+      new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.42, metalness: 0.02 }));
     tre.mesh.visible = false;
-    tre.scena.add(tre.mesh);
+    tre.mesh.castShadow = tre.mesh.receiveShadow = true;
+    tre.palco.add(tre.mesh);
     const c = new OrbitControls(tre.camera, r.domElement);
     c.enablePan = false;
     c.enableDamping = true;
     c.dampingFactor = 0.1;
     c.minPolarAngle = 0;
     c.maxPolarAngle = Math.PI;
-    c.addEventListener('start', disegna);
+    c.addEventListener('start', () => { us.regia = false; disegna(); });
     c.addEventListener('change', disegna);
     tre.controlli = c;
     vista.box.appendChild(r.domElement);
@@ -334,38 +357,49 @@ async function preparaSmonta() {
     geo.computeVertexNormals();
     geo.computeBoundingBox();
     const m = new THREE.Mesh(geo, tre.mesh.material);
+    m.castShadow = m.receiveShadow = true;
     m.matrixAutoUpdate = true;
     g.add(m);
     return { m, via: verso(SMONTA.pezzi[k].via) };
   });
   g.visible = false;
   sm.gruppo = g;
-  tre.scena.add(g);
+  tre.palco.add(g);
 }
-/* Sposta tutto alla quota chiesta (0 = montato, 1 = smontato) e allarga l'inquadratura quanto serve. */
-function applicaSmonta() {
-  const t = sm.quota, su = verso(SMONTA.suo), c = tre.centro;
-  if (!sm.gruppo || !c) return;
-  const aperto = t > 0;
+/* I pezzi partono uno dopo l'altro: ognuno ha il suo tratto di corsa dentro la quota generale. */
+const RITARDO = 0.14;
+function quotaPezzo(k, t) {
+  const n = sm.voci.length, tot = 1 + RITARDO * n, x = Math.min(1, Math.max(0, t * tot - RITARDO * k));
+  return x * x * (3 - 2 * x);
+}
+/* Mette i pezzi alla quota chiesta (0 = montato, 1 = smontato). «tappe» = movimenti di una scena, al posto di «via». */
+function posaPezzi(t, tappe, tempo) {
+  const c = tre.centro, aperto = t > 0 || !!tappe;
   sm.gruppo.visible = aperto;
   tre.mesh.geometry.setDrawRange(0, aperto ? tre.suo / 3 : Infinity);
-  tre.mesh.position.copy(su).multiplyScalar(t);
+  tre.mesh.position.copy(verso(SMONTA.suo)).multiplyScalar(quotaPezzo(sm.voci.length, t));
   const orig = [0, 0, 0];
   orienta(orig);
   const perno = new THREE.Vector3(...orig), asse = verso([0, 0, 1]).normalize(), f = SMONTA.filetto;
-  sm.voci.forEach(({ m, via }) => {
-    const d = via.clone().multiplyScalar(t);
+  sm.voci.forEach(({ m, via }, k) => {
+    const mossa = tappe && tappe[k] ? quando(tappe[k], tempo) : null;
+    const d = mossa ? new THREE.Vector3(mossa[0], mossa[1], mossa[2]) : via.clone().multiplyScalar(quotaPezzo(k, t));
     m.quaternion.identity();
     if (f) m.quaternion.setFromAxisAngle(asse, Math.min(d.length(), f.alto) / f.passo * 2 * Math.PI);   // il tappo si svita
     // la rotazione è attorno all'asse del pezzo, non all'origine della vista
     m.position.copy(perno).applyQuaternion(m.quaternion).negate().add(perno).add(d).sub(c);
   });
-  const b = new THREE.Box3();
+}
+/* Smontando si allarga l'inquadratura quanto serve. */
+function applicaSmonta() {
+  if (!sm.gruppo || !tre.centro) return;
+  const t = sm.quota, su = verso(SMONTA.suo), c = tre.centro;
+  posaPezzi(t);
   tre.mesh.geometry.computeBoundingBox();
-  b.copy(tre.mesh.geometry.boundingBox);
+  const prima = tre.mesh.geometry.boundingBox, b = prima.clone();
   sm.voci.forEach(({ m, via }) => b.union(m.geometry.boundingBox.clone().translate(via.clone().sub(c))));
-  b.union(tre.mesh.geometry.boundingBox.clone().translate(su));
-  const lato = v => Math.max(v.x, v.y * 1.6, v.z), prima = tre.mesh.geometry.boundingBox;
+  b.union(prima.clone().translate(su));
+  const lato = v => Math.max(v.x, v.y * 1.6, v.z);
   const k = Math.max(1, lato(b.getSize(new THREE.Vector3())) / lato(prima.getSize(new THREE.Vector3())));
   const nuova = 1 + (k - 1) * t, centro = b.getCenter(new THREE.Vector3()).multiplyScalar(t);
   const ct = tre.controlli, off = tre.camera.position.clone().sub(ct.target).multiplyScalar(nuova / (sm.zoom || 1));
@@ -374,6 +408,7 @@ function applicaSmonta() {
   ct.target.copy(centro);
   tre.camera.position.copy(centro).add(off);
   ct.update();
+  illumina(tre.distanza * 0.3 * nuova, centro);
   disegna();
 }
 function scriviSmonta() {
@@ -382,7 +417,9 @@ function scriviSmonta() {
   sm.cursore.setAttribute('aria-valuetext', sm.quota === 0 ? 'montato' : sm.quota === 1 ? 'smontato' : `aperto al ${Math.round(sm.quota * 100)} per cento`);
   sm.tasto.textContent = aperto ? 'Rimonta' : 'Smonta';
 }
-async function vaiSmonta(meta, subito) {
+async function vaiSmonta(meta, subito, zitto) {
+  if (us.scena) { fineUso(); posiziona(1); }
+  if (misure.gruppo) togliMisure();
   sm.meta = meta;
   cancelAnimationFrame(sm.passo);
   try { await preparaSmonta(); } catch (e) {
@@ -395,16 +432,16 @@ async function vaiSmonta(meta, subito) {
   if (subito || pocoMoto()) {
     sm.quota = meta; applicaSmonta(); scriviSmonta();
   } else {
-    const da = sm.quota, t0 = performance.now(), durata = 1400;
+    const da = sm.quota, t0 = performance.now(), durata = 900 + 260 * sm.voci.length;
     const avanti = ora => {
-      const x = pocoMoto() ? 1 : Math.min(1, (ora - t0) / durata), y = x * x * (3 - 2 * x);
+      const x = pocoMoto() ? 1 : Math.min(1, (ora - t0) / durata), y = x;
       sm.quota = da + (meta - da) * y;
       applicaSmonta(); scriviSmonta();
       if (x < 1) sm.passo = requestAnimationFrame(avanti);
     };
     sm.passo = requestAnimationFrame(avanti);
   }
-  sm.nota.textContent = meta ? SMONTA.frase : 'Ora i pezzi sono di nuovo montati.';
+  if (zitto !== true) sm.nota.textContent = meta ? SMONTA.frase : 'Ora i pezzi sono di nuovo montati.';
 }
 /* Di fronte i pezzi si coprono: la vista si mette di tre quarti prima di aprirsi. */
 function inclina() {
@@ -424,47 +461,75 @@ const USO = SCENE[O.id] || null;
 const us = { scena: null, passo: 0, t: 0, box: document.querySelector('[data-s3d="uso-box"]'),
   tasto: document.querySelector('[data-s3d="uso"]'), nota: document.querySelector('[data-s3d="uso-nota"]') };
 const pocoMoto = () => matchMedia('(prefers-reduced-motion: reduce)').matches || /a11y-pause-anim/.test(document.documentElement.className);
+const inPiedi = () => (USO.piedi ? new THREE.Quaternion().setFromAxisAngle(new THREE.Vector3(1, 0, 0), -Math.PI / 2) : new THREE.Quaternion());
 function mettiUso(t) {
   us.t = t;
-  const m = us.scena.applica(t);
-  tre.mesh.position.set(m[0], m[1], m[2]);
-  us.scena.gruppo.position.copy(tre.centro).negate();
+  const m = us.scena.applica(t), c = tre.centro;
+  if (USO.smonta || USO.pezzi) {
+    const q = USO.smonta ? quando(USO.smonta, t)[0] : 0;
+    posaPezzi(q, USO.pezzi, t);
+    if (USO.oggetto) { const d = new THREE.Vector3(m[0], m[1], m[2]); tre.mesh.position.add(d); if (!USO.pezzi) sm.voci.forEach(v => v.m.position.add(d)); }
+  } else {
+    // giro dell'oggetto attorno a un punto (l'apribottiglia che fa leva)
+    const p = new THREE.Vector3(...(USO.perno || [0, 0, 0])).sub(c), r = Math.PI / 180;
+    tre.mesh.rotation.set(m[3] * r, m[4] * r, m[5] * r);
+    tre.mesh.position.copy(p).applyEuler(tre.mesh.rotation).negate().add(p).add(new THREE.Vector3(m[0], m[1], m[2]));
+  }
+  us.scena.gruppo.position.copy(c).negate();
+  if (us.regia) inquadraUso(t);
   const f = pocoMoto() ? USO.frasi.map(x => x[1]).join(' ') : frase(USO, t);
   if (us.nota.textContent !== f) us.nota.textContent = f;
   disegna();
 }
-function guardaUso() {
-  const c = tre.controlli, d = USO.largo * 0.5 / Math.tan(THREE.MathUtils.degToRad(15)) / Math.max(1, Math.min(1.6, tre.camera.aspect));
-  c.maxDistance = Math.max(tre.distanza, d) * 2.5;
+/* La telecamera gira piano intorno alla scena e si avvicina; se chi guarda la tocca, da lì in poi decide chi guarda. */
+function inquadraUso(t) {
+  const c = tre.controlli, q = inPiedi();
+  const d = USO.largo * 0.5 / Math.tan(THREE.MathUtils.degToRad(15)) / Math.max(1, Math.min(1.6, tre.camera.aspect)) * (1.12 - 0.12 * t);
+  c.target.set(...USO.mira).sub(tre.centro).applyQuaternion(q);
+  const da = new THREE.Vector3(...USO.da).normalize().applyAxisAngle(new THREE.Vector3(0, 1, 0), (0.42 - 0.62 * t) * (USO.verso || 1));
+  tre.camera.position.copy(da).multiplyScalar(d).add(c.target);
   c.minDistance = d * 0.3;
-  c.target.set(...USO.mira).sub(tre.centro);
-  tre.camera.up.set(0, 1, 0);
-  tre.camera.position.set(...USO.da).normalize().multiplyScalar(d).add(c.target);
+  c.maxDistance = Math.max(tre.distanza, d) * 2.5;
   c.update();
 }
 function fineUso() {
   if (!us.scena) return;
   cancelAnimationFrame(us.passo);
-  tre.scena.remove(us.scena.gruppo);
+  tre.palco.remove(us.scena.gruppo);
+  tre.palco.quaternion.identity();
   us.scena.libera();
   us.scena = null;
   tre.mesh.position.set(0, 0, 0);
+  tre.mesh.rotation.set(0, 0, 0);
+  if (sm.gruppo) { sm.quota = sm.meta = 0; sm.zoom = 1; posaPezzi(0); scriviSmonta(); }
   tre.controlli.minDistance = tre.distanza * 0.4;
   tre.controlli.maxDistance = tre.distanza * 2.5;
   tre.controlli.target.set(0, 0, 0);
   us.tasto.textContent = 'Guarda come si usa';
   us.nota.textContent = '';
 }
-function iniziaUso() {
+async function iniziaUso() {
+  if (us.attesa) return;
+  if (USO.smonta || USO.pezzi) {
+    us.attesa = true;
+    try { await preparaSmonta(); } catch (e) { us.nota.textContent = 'La scena non si è caricata. Riprova fra poco.'; return; } finally { us.attesa = false; }
+    cancelAnimationFrame(sm.passo);
+    sm.quota = sm.meta = 0; sm.zoom = 1; sm.nota.textContent = ''; scriviSmonta();
+  }
+  if (misure.gruppo) togliMisure();
   us.scena = creaScena(THREE, USO);
-  tre.scena.add(us.scena.gruppo);
+  tre.palco.add(us.scena.gruppo);
+  tre.palco.quaternion.copy(inPiedi());
+  tre.camera.up.set(0, 1, 0);
+  us.regia = true;
   us.tasto.textContent = 'Torna all\'oggetto';
-  guardaUso();
+  inquadraUso(0);
+  illumina(USO.largo * 0.55, tre.controlli.target);
   if (pocoMoto()) { mettiUso(1); return; }
   const t0 = performance.now();
   const avanti = ora => {
     if (!us.scena) return;
-    const t = pocoMoto() ? 1 : Math.max(0, Math.min(1, (ora - t0) / 6500));   // se si ferma il movimento, si va alla fine
+    const t = pocoMoto() ? 1 : Math.max(0, Math.min(1, (ora - t0) / (USO.durata || 7000)));   // se si ferma il movimento, si va alla fine
     mettiUso(t);
     if (t < 1) us.passo = requestAnimationFrame(avanti);
   };
@@ -474,6 +539,74 @@ function iniziaUso() {
 if (USO && us.box) us.tasto.addEventListener('click', () => {
   if (us.scena) { fineUso(); posiziona(1); } else iniziaUso();
 });
+
+/* ---------- Misure ----------
+   Quote di ingombro lette dal modello che si sta guardando, montato se ha più pezzi: larghezza, altezza e spessore. */
+const misure = { gruppo: null, tasto: document.querySelector('[data-s3d="misure"]') };
+function mettiMisure() {
+  const g = tre.mesh.geometry;
+  g.computeBoundingBox();
+  const gr = creaMisure(THREE, g.boundingBox, tre.distanza, '"Titillium Web", Arial, sans-serif', '#003366');
+  misure.gruppo = gr;
+  tre.palco.add(gr);
+  misure.tasto.setAttribute('aria-pressed', 'true');
+  misure.tasto.classList.add('active');
+  const n = document.querySelector('[data-s3d="colori-nota"]');
+  if (n) n.textContent = `Ingombro letto dal modello, scritte comprese: ${gr.userData.testo}. Le altre misure sono nella scheda tecnica.`;
+  posiziona(1);
+  const d = tre.distanza * 1.18;
+  tre.camera.position.set(0.32, -0.2, 0.93).normalize().multiplyScalar(d);
+  tre.controlli.update();
+  disegna();
+}
+function togliMisure() {
+  if (!misure.gruppo) return;
+  misure.gruppo.userData.libera();
+  tre.palco.remove(misure.gruppo);
+  misure.gruppo = null;
+  misure.tasto.setAttribute('aria-pressed', 'false');
+  misure.tasto.classList.remove('active');
+  const n = document.querySelector('[data-s3d="colori-nota"]');
+  if (n) n.textContent = '';
+  disegna();
+}
+if (misure.tasto) misure.tasto.addEventListener('click', () => {
+  if (!tre.mesh || !tre.mesh.visible || tre.rotto) return;
+  if (misure.gruppo) { togliMisure(); return; }
+  if (us.scena) fineUso();
+  if (sm.gruppo && sm.quota) { cancelAnimationFrame(sm.passo); sm.quota = sm.meta = 0; applicaSmonta(); scriviSmonta(); sm.nota.textContent = ''; }
+  mettiMisure();
+});
+
+/* ---------- Entrata ----------
+   La prima volta l'oggetto si presenta da sé, una volta sola: se ha più pezzi si monta, altrimenti fa mezzo giro.
+   Dura meno di cinque secondi, si ferma se si tocca la vista e non parte con le animazioni in pausa. */
+let entrato = false;
+async function entrata() {
+  if (entrato) return;
+  entrato = true;
+  if (pocoMoto()) return;
+  let ferma = false;
+  const stop = () => { ferma = true; };
+  vista.box.addEventListener('pointerdown', stop, { once: true });
+  if (SMONTA) {
+    try { await preparaSmonta(); } catch (e) { return; }
+    if (us.scena || misure.gruppo || sm.meta) return;
+    sm.quota = 1; inclina(); applicaSmonta(); scriviSmonta();
+    vaiSmonta(0, false, true);
+    return;
+  }
+  const c = tre.controlli, d = tre.camera.position.length(), verso0 = tre.camera.position.z < 0 ? -1 : 1, t0 = performance.now();
+  const avanti = ora => {
+    if (ferma || us.scena || misure.gruppo || !tre.mesh.visible) return;
+    const x = pocoMoto() ? 1 : Math.min(1, (ora - t0) / 1900), y = 1 - Math.pow(1 - x, 3), a = (1 - y) * 2.1;
+    tre.camera.position.set(Math.sin(a) * d * verso0, (1 - y) * d * 0.35, Math.cos(a) * d * verso0);
+    c.update();
+    disegna();
+    if (x < 1) requestAnimationFrame(avanti);
+  };
+  requestAnimationFrame(avanti);
+}
 
 /* Mostra una forma già pronta (posizione di stampa): il file STL scaricato o quello con nome e cognome.
    p2 = secondo pezzo già nella posizione di montaggio, se l'oggetto ne ha uno. */
@@ -501,9 +634,12 @@ function mostra(pos, chi, p2) {
   vista.carica.hidden = true;
   vista.comandi.hidden = false;
   vista.box.classList.add('s3d-pronto');
-  if (USO && us.box) { us.box.hidden = false; if (us.scena) { guardaUso(); mettiUso(us.t); } }
+  if (misure.gruppo) togliMisure();
+  illumina(tre.distanza * 0.3, new THREE.Vector3());
+  if (USO && us.box) { us.box.hidden = false; if (us.scena) mettiUso(us.t); }
   if (SMONTA && sm.box && p2) { sm.box.hidden = false; if (sm.quota) applicaSmonta(); }
   disegna();
+  entrata();
 }
 
 async function carica() {
