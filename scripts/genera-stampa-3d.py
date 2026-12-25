@@ -430,12 +430,43 @@ def anteprime_3d(voci):
         srv.shutdown()
 
 
+def quasi_appoggiata(m):
+    """Area piana rivolta in basso fra 0,05 e 2 mm dal piano che sporge nel vuoto: sembra appoggiata ma nasce sul nulla
+    (25/12/2026: l'aletta del tappo della capsula stava a 0,5 mm). Un incavo ha le pareti che scendono fino al piano e
+    si stampa come un ponte: qui contano solo le zone larghe più di 1,6 mm con almeno un terzo del bordo verso l'alto."""
+    import numpy as np
+    import trimesh
+    z = m.triangles_center[:, 2]
+    giu = np.where((m.face_normals[:, 2] < -0.999) & (z > 0.05) & (z < 2.0))[0]
+    if not len(giu):
+        return 0.0
+    vicini, tot = {}, 0.0
+    for (a, b), s in zip(m.face_adjacency, m.face_adjacency_edges):
+        vicini.setdefault(a, []).append((b, s))
+        vicini.setdefault(b, []).append((a, s))
+    for gr in trimesh.graph.connected_components(m.face_adjacency, nodes=giu):
+        dentro, giro, su = set(gr), 0.0, 0.0
+        for f in gr:
+            for altra, s in vicini.get(f, []):
+                if altra not in dentro:
+                    lungo = float(np.linalg.norm(m.vertices[s[0]] - m.vertices[s[1]]))
+                    giro += lungo
+                    su += lungo if z[altra] > z[f] else 0.0
+        area = float(m.area_faces[gr].sum())
+        if giro and 2 * area / giro > 1.6 and su / giro > 0.33:
+            tot += area
+    return tot
+
+
 def controlla_pezzo(m):
     """Le stesse regole dei file generati: niente supporti, chiuso, un pezzo, appoggiato sul piano."""
     errori = []
     sospesa = superficie_sospesa(m)
     if sospesa > 60:
         errori.append(f"{sospesa:.0f} mm² sospesi nel vuoto")
+    vicina = quasi_appoggiata(m)
+    if vicina > 30:
+        errori.append(f"{vicina:.0f} mm² a meno di 2 mm dal piano ma non appoggiati")
     if not m.is_watertight:
         errori.append("superficie non chiusa")
     if len(m.split(only_watertight=False)) != 1:

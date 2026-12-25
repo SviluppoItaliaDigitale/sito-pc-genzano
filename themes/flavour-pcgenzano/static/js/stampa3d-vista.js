@@ -11,6 +11,8 @@
 */
 import * as THREE from '../vendor/three/three.module.min.js';
 import { OrbitControls } from '../vendor/three/OrbitControls.js';
+import { creaScena, frase } from './uso3d.js';
+import { SCENE } from './uso3d-scene.js';
 
 const DATI = JSON.parse(document.getElementById('s3d-dati').textContent);
 const O = DATI.oggetto;
@@ -40,6 +42,7 @@ function soloImmagine(testo) {
   vista.img.classList.remove('visually-hidden');
   vista.comandi.hidden = true;
   if (sm.box) sm.box.hidden = true;
+  if (us.box) us.box.hidden = true;
   vista.carica.hidden = !testo;
   vista.carica.textContent = testo || '';
 }
@@ -389,7 +392,7 @@ async function vaiSmonta(meta, subito) {
   }
   if (meta !== sm.meta) return;
   if (sm.quota === 0 && meta) inclina();
-  if (subito || matchMedia('(prefers-reduced-motion: reduce)').matches || /a11y-pause-anim/.test(document.documentElement.className)) {
+  if (subito || pocoMoto()) {
     sm.quota = meta; applicaSmonta(); scriviSmonta();
   } else {
     const da = sm.quota, t0 = performance.now(), durata = 1400;
@@ -413,6 +416,64 @@ if (SMONTA && sm.box) {
   sm.tasto.addEventListener('click', () => vaiSmonta(sm.meta > 0.5 ? 0 : 1));
   sm.cursore.addEventListener('input', () => vaiSmonta(sm.cursore.value / 100, true));
 }
+
+/* ---------- Guarda come si usa ----------
+   L'oggetto vero e ciò a cui si aggancia (scene in uso3d-scene.js). A fine scena si può girare la vista; il
+   pulsante riporta all'oggetto da solo. Con le animazioni ridotte si vede subito la fine. */
+const USO = SCENE[O.id] || null;
+const us = { scena: null, passo: 0, t: 0, box: document.querySelector('[data-s3d="uso-box"]'),
+  tasto: document.querySelector('[data-s3d="uso"]'), nota: document.querySelector('[data-s3d="uso-nota"]') };
+const pocoMoto = () => matchMedia('(prefers-reduced-motion: reduce)').matches || /a11y-pause-anim/.test(document.documentElement.className);
+function mettiUso(t) {
+  us.t = t;
+  const m = us.scena.applica(t);
+  tre.mesh.position.set(m[0], m[1], m[2]);
+  us.scena.gruppo.position.copy(tre.centro).negate();
+  const f = pocoMoto() ? USO.frasi.map(x => x[1]).join(' ') : frase(USO, t);
+  if (us.nota.textContent !== f) us.nota.textContent = f;
+  disegna();
+}
+function guardaUso() {
+  const c = tre.controlli, d = USO.largo * 0.5 / Math.tan(THREE.MathUtils.degToRad(15)) / Math.max(1, Math.min(1.6, tre.camera.aspect));
+  c.maxDistance = Math.max(tre.distanza, d) * 2.5;
+  c.minDistance = d * 0.3;
+  c.target.set(...USO.mira).sub(tre.centro);
+  tre.camera.up.set(0, 1, 0);
+  tre.camera.position.set(...USO.da).normalize().multiplyScalar(d).add(c.target);
+  c.update();
+}
+function fineUso() {
+  if (!us.scena) return;
+  cancelAnimationFrame(us.passo);
+  tre.scena.remove(us.scena.gruppo);
+  us.scena.libera();
+  us.scena = null;
+  tre.mesh.position.set(0, 0, 0);
+  tre.controlli.minDistance = tre.distanza * 0.4;
+  tre.controlli.maxDistance = tre.distanza * 2.5;
+  tre.controlli.target.set(0, 0, 0);
+  us.tasto.textContent = 'Guarda come si usa';
+  us.nota.textContent = '';
+}
+function iniziaUso() {
+  us.scena = creaScena(THREE, USO);
+  tre.scena.add(us.scena.gruppo);
+  us.tasto.textContent = 'Torna all\'oggetto';
+  guardaUso();
+  if (pocoMoto()) { mettiUso(1); return; }
+  const t0 = performance.now();
+  const avanti = ora => {
+    if (!us.scena) return;
+    const t = Math.max(0, Math.min(1, (ora - t0) / 6500));
+    mettiUso(t);
+    if (t < 1) us.passo = requestAnimationFrame(avanti);
+  };
+  mettiUso(0);
+  us.passo = requestAnimationFrame(avanti);
+}
+if (USO && us.box) us.tasto.addEventListener('click', () => {
+  if (us.scena) { fineUso(); posiziona(1); } else iniziaUso();
+});
 
 /* Mostra una forma già pronta (posizione di stampa): il file STL scaricato o quello con nome e cognome.
    p2 = secondo pezzo già nella posizione di montaggio, se l'oggetto ne ha uno. */
@@ -440,6 +501,7 @@ function mostra(pos, chi, p2) {
   vista.carica.hidden = true;
   vista.comandi.hidden = false;
   vista.box.classList.add('s3d-pronto');
+  if (USO && us.box) { us.box.hidden = false; if (us.scena) { guardaUso(); mettiUso(us.t); } }
   if (SMONTA && sm.box && p2) { sm.box.hidden = false; if (sm.quota) applicaSmonta(); }
   disegna();
 }

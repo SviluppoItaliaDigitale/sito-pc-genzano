@@ -101,6 +101,10 @@
   <button type="button" class="btn btn-outline-primary" data-vista="retro">Retro</button>
   <button type="button" class="btn btn-outline-primary" data-colori aria-pressed="false">Un colore solo</button>
 </div>
+<div class="s3d-uso d-print-none" data-s3d="uso-box" hidden>
+  <button type="button" class="btn btn-primary" data-s3d="uso">Guarda come si usa</button>
+  <p class="s3d-guardi" role="status" data-s3d="uso-nota"></p>
+</div>
 {{- if isset site.Data.stampa_3d_smonta $o.id }}
 <div class="s3d-smonta d-print-none" data-s3d="smonta-box" hidden>
   <button type="button" class="btn btn-primary" data-s3d="smonta">Smonta</button>
