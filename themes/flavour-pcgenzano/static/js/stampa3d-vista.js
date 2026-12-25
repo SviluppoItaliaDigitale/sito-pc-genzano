@@ -397,7 +397,7 @@ async function vaiSmonta(meta, subito) {
   } else {
     const da = sm.quota, t0 = performance.now(), durata = 1400;
     const avanti = ora => {
-      const x = Math.min(1, (ora - t0) / durata), y = x * x * (3 - 2 * x);
+      const x = pocoMoto() ? 1 : Math.min(1, (ora - t0) / durata), y = x * x * (3 - 2 * x);
       sm.quota = da + (meta - da) * y;
       applicaSmonta(); scriviSmonta();
       if (x < 1) sm.passo = requestAnimationFrame(avanti);
@@ -464,7 +464,7 @@ function iniziaUso() {
   const t0 = performance.now();
   const avanti = ora => {
     if (!us.scena) return;
-    const t = Math.max(0, Math.min(1, (ora - t0) / 6500));
+    const t = pocoMoto() ? 1 : Math.max(0, Math.min(1, (ora - t0) / 6500));   // se si ferma il movimento, si va alla fine
     mettiUso(t);
     if (t < 1) us.passo = requestAnimationFrame(avanti);
   };

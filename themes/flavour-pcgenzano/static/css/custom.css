@@ -8764,6 +8764,9 @@ body.con-barra-gioco .inf-main > nav[aria-label="Percorso"] { display: none; }
 .s3d-smonta .form-range { min-height: 32px; }
 .s3d-smonta p { grid-column: 1 / -1; margin: 0; color: #1a1a1a; }
 .s3d-smonta p:empty { display: none; }
+/* Contrasti della barra di accessibilità: il riquadro prende il fondo della pagina, il testo il colore scelto lì */
+html:is(.a11y-contrast-high, .a11y-contrast-invert, .a11y-contrast-yellow-black, .a11y-contrast-blue-cream) :is(.s3d-uso, .s3d-smonta) { background: transparent; border: 2px solid currentColor; }
+html:is(.a11y-contrast-high, .a11y-contrast-invert, .a11y-contrast-yellow-black, .a11y-contrast-blue-cream) :is(.s3d-uso, .s3d-smonta) :is(p, label) { color: inherit; }
 .s3d-elenco li { margin-bottom: .45rem; }
 .s3d-scheda { max-width: 760px; margin: .8rem 0 0; }
 .s3d-scheda caption { caption-side: top; font-weight: 600; color: #003366; font-style: normal; }
