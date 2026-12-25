@@ -2466,6 +2466,7 @@ oggetti:
     misure: "diametro 2,6 cm, alta 7,3 cm con il tappo"
     lunghezza_mm: 70
     peso_g: 31
+    bordo_adesione: 5
     scheda:
       - ["Ingombro", "corpo diametro 26 mm (28 mm sulle scritte), alto 70 mm; con il tappo avvitato 72,5 mm"]
       - ["Peso", "circa 31 g in tutto: 26 g il corpo, 5 g il tappo"]
