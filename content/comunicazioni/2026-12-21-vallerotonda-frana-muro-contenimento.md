@@ -1,57 +1,57 @@
 ---
-title: "Vallerotonda, il cedimento di un muro di contenimento e la frana: due giovani donne morte"
+title: "Frana di Vallerotonda: riconoscere i segnali di cedimento e prevenire i rischi"
 date: 2026-12-21T00:03:00+01:00
-description: "Nella notte tra il 19 e il 20 dicembre a Vallerotonda, in provincia di Frosinone, un muro di contenimento ha ceduto su un'auto parcheggiata. Le cause sono in accertamento."
+description: "Crepe nei muri, alberi inclinati, distacchi di terra: i segnali di cedimento da riconoscere e che cosa fare, dopo la frana di Vallerotonda del 19-20 dicembre."
 badge: "Informazione"
 canale: "italia"
 priorita: "normale"
 autore: "Gruppo Comunale Volontari PC Genzano"
 image: "/images/2026-12-21-vallerotonda-frana-muro-contenimento.webp"
-image_alt: "Cover dell'articolo: Vallerotonda, il cedimento di un muro di contenimento e la frana: due giovani donne morte"
+image_alt: "Cover dell'articolo: Frana di Vallerotonda: riconoscere i segnali di cedimento e prevenire i rischi"
 scadenza: ""
 area: "Vallerotonda (FR)"
 allegati: []
 draft: false
 tts: true
-social_citazione: "Le cause sono in accertamento: la Procura di Cassino ha avviato le verifiche."
+social_citazione: "Se vedi uno di questi segnali, allontanati dalla zona e chiama il 112."
 social_punti:
-  - "Notte tra il 19 e il 20 dicembre: a Vallerotonda cede un muro di contenimento"
-  - "Due giovani donne sono morte nell'auto appena parcheggiata"
-  - "L'area è sotto sequestro e alcune famiglie sono state allontanate per precauzione"
-  - "Il Comune ha proclamato il lutto cittadino"
+  - "Segnali da riconoscere: crepe nel terreno o nei muri, alberi che si inclinano, piccoli distacchi di terra o sassi"
+  - "Se li vedi, allontanati e chiama il 112: non verificare da vicino"
+  - "Durante e dopo piogge intense non sostare sotto pendii, scarpate e muri, se noti segni di movimento"
+  - "Segnala al Comune un muro o un versante che mostra segni di cedimento"
 ---
 
-Nella notte tra il **19 e il 20 dicembre 2026**, a **Vallerotonda**, comune di circa 1.400 abitanti in provincia di Frosinone, nelle Mainarde, un **muro di contenimento ha ceduto** a causa di una frana. Ha travolto un'auto appena parcheggiata all'ingresso del paese. **Due giovani donne, di 24 e 25 anni, sono morte.** Il Gruppo Comunale di Genzano esprime cordoglio alle famiglie e alla comunità di Vallerotonda.
+Crepe nuove in un muro, alberi che si inclinano, piccoli distacchi di terra: possono indicare che un versante o un muro di sostegno rischia di cedere. Riconoscerli può permettere di allontanarsi in tempo e di avvisare chi può intervenire. Li ricordiamo dopo la **frana di Vallerotonda**, in provincia di Frosinone, dove nella notte tra il **19 e il 20 dicembre 2026** due giovani donne hanno perso la vita. Alle loro famiglie e alla comunità va il cordoglio del Gruppo Comunale di Genzano.
 
-Il 21 dicembre il Consiglio regionale del Lazio, riunito per la manovra economica 2027, ha osservato un minuto di raccoglimento per le vittime.
+## I segnali da riconoscere
 
-## Che cosa si sa
+Un versante, una scarpata o un muro di sostegno possono cedere anche dove nessuno se lo aspetta, soprattutto dopo giorni di pioggia. Fai attenzione a:
 
-Le notizie sono quelle riportate dalle cronache locali e nazionali. Non c'è ancora un comunicato tecnico delle autorità che le confermi tutte.
-
-- Sul posto sono intervenuti i **Vigili del fuoco**, la **Protezione Civile** e i **Carabinieri**.
-- La **Procura di Cassino** ha avviato accertamenti per chiarire le cause. L'area è stata **posta sotto sequestro**.
-- Per valutare l'estensione del dissesto è stato richiesto anche un drone. I Vigili del fuoco controllano gli edifici vicini.
-- **Alcune famiglie** sono state allontanate dalle loro case per precauzione, in attesa delle verifiche.
-- Il Comune ha proclamato il **lutto cittadino** e annullato gli eventi in programma.
-
-## Che cosa non si sa
-
-Le **cause non sono accertate**. Le cronache indicano tra le ipotesi un possibile ruolo del maltempo e delle piogge dei giorni scorsi. È un'ipotesi: la ricostruzione spetta ai tecnici incaricati e alla Procura. Finché non arrivano gli esiti, questo articolo non attribuisce responsabilità a nessuno. Lo aggiorneremo quando ci saranno comunicazioni ufficiali.
-
-## Perché ne parliamo
-
-Un versante, un muro di sostegno o una scarpata possono cedere anche in aree dove nessuno se lo aspetta, soprattutto dopo giorni di pioggia. I cedimenti di questo tipo sono inclusi nel **rischio idrogeologico**, che comprende le frane. Per questo ricordiamo i comportamenti di base.
+- crepe nel terreno o nei muri;
+- alberi che si inclinano;
+- piccoli distacchi di terra o di sassi;
+- rumori insoliti dal sottosuolo.
 
 ## Che cosa fare
 
-- **Non sostare sotto pendii, scarpate e muri di sostegno** durante e dopo piogge intense, se noti segni di movimento.
-- **Impara a riconoscere i segnali:** crepe nel terreno o nei muri, alberi che si inclinano, piccoli distacchi di terra o sassi, rumori insoliti dal sottosuolo.
 - **Se vedi uno di questi segnali, allontanati** dalla zona e chiama il **112**. Non cercare di verificare da vicino.
+- **Non sostare sotto pendii, scarpate e muri di sostegno** durante e dopo piogge intense, se noti segni di movimento.
+- **Segnala al Comune** un muro, una scarpata o un versante vicino a casa tua che mostra segni di cedimento.
 - **Segui le indicazioni** di Vigili del fuoco, Polizia Locale e Comune. Non rientrare in un edificio evacuato finché le autorità non lo consentono.
-- Se un muro, una scarpata o un versante vicino a casa tua mostra segni di cedimento, **segnalalo al Comune**.
 
-Nel Lazio il livello di allerta in corso si consulta sempre sulla **barra di allerta** nella home del sito e sulle fonti ufficiali della Regione.
+I cedimenti di questo tipo rientrano nel **rischio idrogeologico**, che comprende le frane. Il livello di allerta in corso nel Lazio si consulta sulla **barra di allerta** nella home del sito e sulle fonti ufficiali della Regione.
+
+## Che cosa è successo a Vallerotonda
+
+Le notizie sono quelle riportate dalle cronache locali e nazionali fino al 21 dicembre 2026. A quella data non c'era un comunicato tecnico delle autorità che le confermasse tutte.
+
+- Un **muro di contenimento ha ceduto** a causa di una frana e ha travolto un'auto appena parcheggiata all'ingresso del paese. Vallerotonda è un comune di circa 1.400 abitanti nelle Mainarde.
+- Sul posto sono intervenuti i **Vigili del fuoco**, la **Protezione Civile** e i **Carabinieri**. I Vigili del fuoco hanno controllato gli edifici vicini.
+- **Alcune famiglie** sono state allontanate dalle loro case per precauzione, in attesa delle verifiche.
+- La **Procura di Cassino** ha avviato accertamenti e l'area è stata **posta sotto sequestro**.
+- Il Comune ha proclamato il **lutto cittadino**. Il 21 dicembre il Consiglio regionale del Lazio ha osservato un minuto di raccoglimento.
+
+Le **cause non sono accertate**. Tra le ipotesi riportate c'è un possibile ruolo delle piogge dei giorni precedenti: la ricostruzione spetta ai tecnici incaricati e alla Procura. Questo articolo non attribuisce responsabilità a nessuno.
 
 ## Per approfondire
 
