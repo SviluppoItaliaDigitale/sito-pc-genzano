@@ -5,11 +5,29 @@
    "https://www.ansa.it/sito/notizie/cronaca/cronaca_rss.xml",
    "https://www.adnkronos.com/RSS_PrimaPagina.xml"
   ],
-  "generato": "2026-12-24T21:20:01+00:00",
+  "generato": "2026-12-25T01:28:27+00:00",
   "nota": "Titoli e link dai feed RSS pubblici delle agenzie, con attribuzione. Copia locale per lettura same-origin dalla Sala situazioni."
  },
  "count": 30,
  "notizie": [
+  {
+   "data": "2026-12-25T00:54:01+00:00",
+   "fonte": "ANSA",
+   "titolo": "Trump: 'Ho sentito Putin e Zelensky, speriamo che l'accordo regga'",
+   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/24/putin-nessuno-ci-ha-chiesto-di-prolungare-la-tregua.-e-mette-in-dubbio-la-legittimita-di-zelensky-per_12ec7d40-7b00-41e9-8cfd-852f03b403bf.html"
+  },
+  {
+   "data": "2026-12-25T00:26:34+00:00",
+   "fonte": "ANSA",
+   "titolo": "Il Natale com'era e come è, le nuove abitudini di festeggiarlo",
+   "url": "https://www.ansa.it/canale_lifestyle/notizie/societa_diritti/2026/12/24/il-natale-comera-e-come-e-le-nuove-abitudini-di-festeggiarlo_0f339d3e-ed3c-4981-a322-5917fdcde51f.html"
+  },
+  {
+   "data": "2026-12-24T23:07:00+00:00",
+   "fonte": "ANSA",
+   "titolo": "Il Papa alla messa di Natale a San Pietro: 'Servire l'umanità dove è ferita e umiliata'",
+   "url": "https://www.ansa.it/vaticano/notizie/2026/12/24/il-papa-alla-messa-di-natale-a-san-pietro-servire-lumanita-dove-e-ferita_d41bd0d7-768b-43ea-b5c8-b65bdaea948d.html"
+  },
   {
    "data": "2026-12-24T21:05:27+00:00",
    "fonte": "ANSA",
@@ -19,20 +37,8 @@
   {
    "data": "2026-12-24T21:04:00+00:00",
    "fonte": "ADNKRONOS",
-   "titolo": "Papa a sorpresa sul sagrato di San Pietro saluta i fedeli: \"Bello celebrare insieme la nostra fede\"",
-   "url": "https://www.adnkronos.com/cronaca/santa-messa-natale-vaticano-papa-leone_3mt3lAHMp556OfJtJ6mmAL"
-  },
-  {
-   "data": "2026-12-24T20:58:27+00:00",
-   "fonte": "ANSA",
-   "titolo": "Pizzaballa: 'Nessun'arma può estinguere il desiderio di vita a Gaza'",
-   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/24/pizzaballa-nessunarma-puo-estinguere-il-desiderio-di-vita-a-gaza_7b6f490d-7a99-418a-a489-603b5e4edd22.html"
-  },
-  {
-   "data": "2026-12-24T20:52:16+00:00",
-   "fonte": "ANSA",
-   "titolo": "Putin: 'Nessuno ci ha chiesto di prolungare la tregua'. E mette in dubbio la 'legittimità' di Zelensky per firmare la pace",
-   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/24/putin-nessuno-ci-ha-chiesto-di-prolungare-la-tregua.-e-mette-in-dubbio-la-legittimita-di-zelensky-per_12ec7d40-7b00-41e9-8cfd-852f03b403bf.html"
+   "titolo": "Papa Leone: \"Servire l'umanità dove è ferita e umiliata. La pace del Natale cresca e si diffonda in tutto il mondo\"",
+   "url": "https://www.adnkronos.com/cronaca/santa-messa-notte-natale-papa-leone-san-pietro_3mt3lAHMp556OfJtJ6mmAL"
   },
   {
    "data": "2026-12-24T20:33:30+00:00",
@@ -75,12 +81,6 @@
    "fonte": "ANSA CRONACA",
    "titolo": "Vigili del fuoco intervengono per un incendio e salvano due gattini",
    "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/24/vigili-del-fuoco-intervengono-per-un-incendio-e-salvano-due-gattini_afcf8fc3-2789-4265-8619-b7b0f0cb4872.html"
-  },
-  {
-   "data": "2026-12-24T19:14:00+00:00",
-   "fonte": "ANSA",
-   "titolo": "Il Natale com'era e come è, le nuove abitudini di festeggiarlo",
-   "url": "https://www.ansa.it/canale_lifestyle/notizie/societa_diritti/2026/12/24/il-natale-comera-e-come-e-le-nuove-abitudini-di-festeggiarlo_0f339d3e-ed3c-4981-a322-5917fdcde51f.html"
   },
   {
    "data": "2026-12-24T19:10:00+00:00",

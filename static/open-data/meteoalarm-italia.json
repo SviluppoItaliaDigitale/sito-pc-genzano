@@ -1,16 +1,16 @@
 {
  "_snapshot": {
-  "generato": "2026-12-24T16:13:20+00:00",
+  "generato": "2026-12-25T01:28:34+00:00",
   "fonte": "MeteoAlarm — EUMETNET, feed ufficiale per l'Italia",
   "fonte_url": "https://meteoalarm.org/",
   "avvisi": 13,
-  "scaduti_scartati": 7,
-  "in_corso": 9,
+  "scaduti_scartati": 9,
+  "in_corso": 10,
   "avvertenza": "Quadro nazionale, non sostituisce il bollettino di criticità del Dipartimento della Protezione Civile: per Genzano di Roma fa fede la Zona F del bollettino DPC."
  },
  "avvisi": [
   {
-   "in_corso": false,
+   "in_corso": true,
    "regione": "Abruzzo",
    "fenomeno": "Vento",
    "livello": "gialla",
@@ -23,7 +23,7 @@
    "identificativo": "2.49.0.0.380.3.IT.261224101613.025"
   },
   {
-   "in_corso": false,
+   "in_corso": true,
    "regione": "Basilicata",
    "fenomeno": "Vento",
    "livello": "gialla",
@@ -82,6 +82,19 @@
    "evento_originale": "Yellow Wind Warning",
    "severita": "Moderate",
    "certezza": "Likely",
+   "inizio": "2026-12-26T00:00:00+00:00",
+   "fine": "2026-12-26T17:59:00+00:00",
+   "emesso": "2026-12-24T09:16:14+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.261224101613.027"
+  },
+  {
+   "in_corso": true,
+   "regione": "Molise",
+   "fenomeno": "Vento",
+   "livello": "gialla",
+   "evento_originale": "Yellow Wind Warning",
+   "severita": "Moderate",
+   "certezza": "Likely",
    "inizio": "2026-12-25T00:00:00+00:00",
    "fine": "2026-12-25T23:59:00+00:00",
    "emesso": "2026-12-24T09:16:14+00:00",
@@ -114,6 +127,19 @@
    "identificativo": "2.49.0.0.380.3.IT.261224101613.029"
   },
   {
+   "in_corso": false,
+   "regione": "Sicilia",
+   "fenomeno": "Vento",
+   "livello": "gialla",
+   "evento_originale": "Yellow Wind Warning",
+   "severita": "Moderate",
+   "certezza": "Likely",
+   "inizio": "2026-12-26T00:00:00+00:00",
+   "fine": "2026-12-26T17:59:00+00:00",
+   "emesso": "2026-12-24T09:16:14+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.261224101613.032"
+  },
+  {
    "in_corso": true,
    "regione": "Trentino Alto Adige",
    "fenomeno": "Vento",
@@ -125,19 +151,6 @@
    "fine": "2026-12-25T17:59:00+00:00",
    "emesso": "2026-12-24T09:16:13+00:00",
    "identificativo": "2.49.0.0.380.3.IT.261224101613.022"
-  },
-  {
-   "in_corso": true,
-   "regione": "Trentino Alto Adige",
-   "fenomeno": "Neve e ghiaccio",
-   "livello": "gialla",
-   "evento_originale": "Yellow Snow-ice Warning",
-   "severita": "Moderate",
-   "certezza": "Likely",
-   "inizio": "2026-12-24T08:00:00+00:00",
-   "fine": "2026-12-24T23:59:00+00:00",
-   "emesso": "2026-12-24T09:16:13+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.261224101613.021"
   },
   {
    "in_corso": true,
@@ -164,19 +177,6 @@
    "fine": "2026-12-25T05:59:00+00:00",
    "emesso": "2026-12-24T09:16:13+00:00",
    "identificativo": "2.49.0.0.380.3.IT.261224101613.024"
-  },
-  {
-   "in_corso": true,
-   "regione": "Veneto",
-   "fenomeno": "Neve e ghiaccio",
-   "livello": "gialla",
-   "evento_originale": "Yellow Snow-ice Warning",
-   "severita": "Moderate",
-   "certezza": "Likely",
-   "inizio": "2026-12-24T08:00:00+00:00",
-   "fine": "2026-12-24T23:59:00+00:00",
-   "emesso": "2026-12-24T09:16:13+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.261224101613.023"
   }
  ]
 }
