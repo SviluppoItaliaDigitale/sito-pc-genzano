@@ -28,7 +28,7 @@
 
 {{- if eq $parte "dati" -}}
 {{- $dati := dict "base" $base "prefisso" $n.prefisso "primo" $n.primo "ultimo" $n.ultimo "pagina" "catalogo" -}}
-{{- with $o.id }}{{ $dati = merge $dati (dict "pagina" "oggetto" "oggetto" (dict "id" $o.id "nome" $o.nome "anteprima" $o.anteprima)) }}{{ end -}}
+{{- with $o.id }}{{ $dati = merge $dati (dict "pagina" "oggetto" "oggetto" (merge (dict "id" $o.id "nome" $o.nome "anteprima" $o.anteprima) (cond (isset site.Data.stampa_3d_smonta $o.id) (dict "smonta" (index site.Data.stampa_3d_smonta $o.id)) dict))) }}{{ end -}}
 <script type="application/json" id="s3d-dati">{{ $dati | jsonify | safeJS }}</script>
 {{- $vj := readFile "themes/flavour-pcgenzano/static/js/stampa3d.js" | hash.FNV32a }}
 <script type="module" src="{{ "js/stampa3d.js" | relURL }}?v={{ $vj }}"></script>
@@ -101,8 +101,16 @@
   <button type="button" class="btn btn-outline-primary" data-vista="retro">Retro</button>
   <button type="button" class="btn btn-outline-primary" data-colori aria-pressed="false">Un colore solo</button>
 </div>
+{{- if isset site.Data.stampa_3d_smonta $o.id }}
+<div class="s3d-smonta d-print-none" data-s3d="smonta-box" hidden>
+  <button type="button" class="btn btn-primary" data-s3d="smonta">Smonta</button>
+  <label for="s3d-smonta-cursore">Quanto aprirlo</label>
+  <input type="range" class="form-range" id="s3d-smonta-cursore" data-s3d="smonta-cursore" min="0" max="100" step="5" value="0" aria-valuetext="montato">
+  <p class="s3d-guardi" role="status" data-s3d="smonta-nota"></p>
+</div>
+{{- end }}
 <p class="s3d-guardi" role="status" data-s3d="colori-nota"></p>
-<p class="s3d-guardi">Stai guardando {{ $o.articolo }} con il nominativo <strong data-s3d="nominativo">{{ $n.prefisso }} {{ $n.primo }}</strong><span data-s3d="esempio">, come esempio</span><span data-s3d="con-nome" hidden></span>. {{ if $o.anteprima.insieme }}Nella vista {{ if $o.altri_pezzi }}i pezzi sono già montati: da stampare sono {{ add 1 $comuni }} file{{ else }}i due pezzi sono già montati: da stampare sono due file{{ end }}. {{ end }}Nella vista le scritte sono arancioni e la bandiera è colorata per farle vedere bene: il servizio online stampa in un solo colore.</p>
+<p class="s3d-guardi">Stai guardando {{ $o.articolo }} con il nominativo <strong data-s3d="nominativo">{{ $n.prefisso }} {{ $n.primo }}</strong><span data-s3d="esempio">, come esempio</span><span data-s3d="con-nome" hidden></span>. {{ if or $o.anteprima.insieme (isset site.Data.stampa_3d_smonta $o.id) }}Nella vista {{ if $o.altri_pezzi }}i pezzi sono già montati: da stampare sono {{ add 1 $comuni }} file{{ else }}i due pezzi sono già montati: da stampare sono due file{{ end }}. {{ end }}Nella vista le scritte sono arancioni e la bandiera è colorata per farle vedere bene: il servizio online stampa in un solo colore.</p>
 
 {{- else if eq $parte "campo" -}}
 {{ partial "stampa3d-campo.html" (dict "n" $n "etichetta" "1. Il tuo nominativo" "pulsante" "Mostra") }}
