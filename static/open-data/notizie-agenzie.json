@@ -5,16 +5,40 @@
    "https://www.ansa.it/sito/notizie/cronaca/cronaca_rss.xml",
    "https://www.adnkronos.com/RSS_PrimaPagina.xml"
   ],
-  "generato": "2026-12-25T01:28:27+00:00",
+  "generato": "2026-12-25T07:58:12+00:00",
   "nota": "Titoli e link dai feed RSS pubblici delle agenzie, con attribuzione. Copia locale per lettura same-origin dalla Sala situazioni."
  },
  "count": 30,
  "notizie": [
   {
-   "data": "2026-12-25T00:54:01+00:00",
+   "data": "2026-12-25T07:34:20+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Ucraina-Russia, ultime ore di tregua: accuse reciproche di violazioni. Trump: \"Invieremo missili Patriot a Kiev\"",
+   "url": "https://www.adnkronos.com/internazionale/esteri/ucraina-russia-guerra-news-oggi-25-dicembre-tregua_5yhU9jWOQiwmMCE3FCHEQm"
+  },
+  {
+   "data": "2026-12-25T07:25:55+00:00",
    "fonte": "ANSA",
    "titolo": "Trump: 'Ho sentito Putin e Zelensky, speriamo che l'accordo regga'",
-   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/24/putin-nessuno-ci-ha-chiesto-di-prolungare-la-tregua.-e-mette-in-dubbio-la-legittimita-di-zelensky-per_12ec7d40-7b00-41e9-8cfd-852f03b403bf.html"
+   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/25/trump-ho-sentito-putin-e-zelensky-speriamo-che-laccordo-regga_12ec7d40-7b00-41e9-8cfd-852f03b403bf.html"
+  },
+  {
+   "data": "2026-12-25T07:18:15+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Elezioni in Ue, 2027 anno di test per i moderati: sette appuntamenti alle urne, dove si vota",
+   "url": "https://www.adnkronos.com/internazionale/esteri/elezioni-ue-2027-dove-si-vota_3iWD1fYl5VBgUm3uGX8CX0"
+  },
+  {
+   "data": "2026-12-25T06:55:05+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "George Michael, dieci anni senza la voce di 'Last Christmas'",
+   "url": "https://www.adnkronos.com/spettacoli/george-michael-10-anni-last-christmas_ylIgzMH1Rp5qlOgPPEklf"
+  },
+  {
+   "data": "2026-12-25T06:38:22+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "San Silvestro e Capodanno, torna il maltempo con pioggia e neve: la tendenza meteo",
+   "url": "https://www.adnkronos.com/cronaca/san-silvestro-e-capodanno-tendenza-meteo_5n1t5vu7JhG25UPy1EyBkW"
   },
   {
    "data": "2026-12-25T00:26:34+00:00",
@@ -149,34 +173,10 @@
    "url": "https://www.adnkronos.com/politica/ilaria-salis-auguri-sinistra-natale_1ESPP8RaDxJrV2PhNwjwCW"
   },
   {
-   "data": "2026-12-24T15:46:37+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Covid, rigettato il ricorso di Barbara Balanzoni: la dottoressa sospesa che criticò le vaccinazioni",
-   "url": "https://www.adnkronos.com/cronaca/covid-ricorso-barbara-balanzoni-sospesa-vaccinazioni_2akmoMoge43b56yTP1jz2B"
-  },
-  {
-   "data": "2026-12-24T15:19:11+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Lucca, ritrovato senza vita il 61enne scomparso da due giorni",
-   "url": "https://www.adnkronos.com/cronaca/lucca-ritrovato-senza-vita-61enne-scomparso_6CTbQxyggv0QJsl16y7U90"
-  },
-  {
    "data": "2026-12-24T15:09:51+00:00",
    "fonte": "ANSA CRONACA",
    "titolo": "Duplice femminicidio, madre ha rivelato dove viveva figlia",
    "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/24/duplice-femminicidio-madre-ha-rivelato-dove-viveva-figlia_5a290f18-78ec-426b-845c-cc8437ffc6d4.html"
-  },
-  {
-   "data": "2026-12-24T15:06:17+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Jake Paul vs Cedric Doumbé oggi: orario e dove vederlo in tv",
-   "url": "https://www.adnkronos.com/sport/jake-paul-cedric-doumbe-oggi-orario-dove-vederlo-tv_5zWEGSJoApvKnyCtIrLtmS"
-  },
-  {
-   "data": "2026-12-24T15:04:58+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Lecce, nome a sorpresa: Bonucci in pole come nuovo allenatore",
-   "url": "https://www.adnkronos.com/sport/lecce-bonucci-nuovo-allenatore_250LNEEtmaTVQeJrrfDWaa"
   },
   {
    "data": "2026-12-24T15:00:11+00:00",

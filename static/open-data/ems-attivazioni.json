@@ -1,12 +1,28 @@
 {
  "_snapshot": {
   "fonte": "https://rapidmapping.emergency.copernicus.eu/backend/dashboard-api/public-activations-info/",
-  "generato": "2026-12-25T01:28:29+00:00",
+  "generato": "2026-12-25T07:58:14+00:00",
   "licenza": "Copernicus Emergency Management Service — dati pubblici",
   "nota": "Copia locale: l'API non espone CORS, il browser non può leggerla direttamente."
  },
  "count": 50,
  "results": [
+  {
+   "activationTime": "2026-12-22T17:35:00",
+   "category": "Storm",
+   "centroid": "POINT (-147.89622624787813 -15.09854180394393)",
+   "closed": false,
+   "code": "EMSR942",
+   "countries": [
+    "France"
+   ],
+   "eventTime": "2026-12-21T12:00:00",
+   "gdacsId": "TC1001357",
+   "lastUpdate": "2026-12-25T07:48:58.237123",
+   "n_aois": 1,
+   "n_products": 0,
+   "name": "Storm in Tuamotu Archipelago, French Polynesia"
+  },
   {
    "activationTime": "2026-12-12T12:58:00",
    "category": "Flood",
@@ -794,22 +810,6 @@
    "n_aois": 1,
    "n_products": 4,
    "name": "Wildfires in Les Gavarres, Spain"
-  },
-  {
-   "activationTime": "2026-07-03T11:17:00",
-   "category": "Wildfire",
-   "centroid": "POINT (-6.494080932059824 42.64167229370756)",
-   "closed": true,
-   "code": "EMSR887",
-   "countries": [
-    "Spain"
-   ],
-   "eventTime": "2026-06-24T19:17:00",
-   "gdacsId": null,
-   "lastUpdate": "2026-08-27T11:37:44.362398",
-   "n_aois": 1,
-   "n_products": 2,
-   "name": "Wildfire in Congosto, Spain"
   }
  ]
 }

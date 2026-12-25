@@ -1,11 +1,11 @@
 {
  "_snapshot": {
-  "generato": "2026-12-25T01:28:34+00:00",
+  "generato": "2026-12-25T07:58:21+00:00",
   "fonte": "MeteoAlarm — EUMETNET, feed ufficiale per l'Italia",
   "fonte_url": "https://meteoalarm.org/",
-  "avvisi": 13,
-  "scaduti_scartati": 9,
-  "in_corso": 10,
+  "avvisi": 10,
+  "scaduti_scartati": 12,
+  "in_corso": 7,
   "avvertenza": "Quadro nazionale, non sostituisce il bollettino di criticità del Dipartimento della Protezione Civile: per Genzano di Roma fa fede la Zona F del bollettino DPC."
  },
  "avvisi": [
@@ -102,19 +102,6 @@
   },
   {
    "in_corso": true,
-   "regione": "Piemonte",
-   "fenomeno": "Vento",
-   "livello": "gialla",
-   "evento_originale": "Yellow Wind Warning",
-   "severita": "Moderate",
-   "certezza": "Likely",
-   "inizio": "2026-12-24T08:00:00+00:00",
-   "fine": "2026-12-25T05:59:00+00:00",
-   "emesso": "2026-12-24T09:16:13+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.261224101613.019"
-  },
-  {
-   "in_corso": true,
    "regione": "Puglia",
    "fenomeno": "Vento",
    "livello": "gialla",
@@ -151,32 +138,6 @@
    "fine": "2026-12-25T17:59:00+00:00",
    "emesso": "2026-12-24T09:16:13+00:00",
    "identificativo": "2.49.0.0.380.3.IT.261224101613.022"
-  },
-  {
-   "in_corso": true,
-   "regione": "Valle d'Aosta",
-   "fenomeno": "Vento",
-   "livello": "gialla",
-   "evento_originale": "Yellow Wind Warning",
-   "severita": "Moderate",
-   "certezza": "Likely",
-   "inizio": "2026-12-24T08:00:00+00:00",
-   "fine": "2026-12-25T05:59:00+00:00",
-   "emesso": "2026-12-24T09:16:13+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.261224101613.018"
-  },
-  {
-   "in_corso": true,
-   "regione": "Veneto",
-   "fenomeno": "Vento",
-   "livello": "gialla",
-   "evento_originale": "Yellow Wind Warning",
-   "severita": "Moderate",
-   "certezza": "Likely",
-   "inizio": "2026-12-24T08:00:00+00:00",
-   "fine": "2026-12-25T05:59:00+00:00",
-   "emesso": "2026-12-24T09:16:13+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.261224101613.024"
   }
  ]
 }
