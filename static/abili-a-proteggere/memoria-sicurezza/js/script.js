@@ -76,7 +76,6 @@
       btn.className = 'mem-card';
       btn.dataset.idx = idx;
       btn.dataset.pair = card.pairId;
-      btn.setAttribute('role', 'gridcell');
       btn.setAttribute('aria-label', 'Carta ' + (idx + 1) + ', coperta');
       btn.innerHTML =
         '<span class="face-back" aria-hidden="true"></span>' +
