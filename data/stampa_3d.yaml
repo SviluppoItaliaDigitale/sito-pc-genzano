@@ -421,7 +421,7 @@ oggetti:
   - id: "chiave-carrello"
     nome: "Chiave per il carrello della spesa"
     articolo: "la chiave"
-    descrizione: "Portachiavi con una linguetta che ha la punta tonda e lo spessore di una moneta da 1 euro: si infila nella fessura del carrello della spesa al posto della moneta e si sfila tenendola dal manico. Sul manico porta la bandiera italiana, il nominativo e «Protezione Civile Genzano di Roma», e ha un occhiello rinforzato per l'anello delle chiavi. Utile quando si fa la spesa per un campo o per la mensa e non si ha la moneta in tasca."
+    descrizione: "Portachiavi con una linguetta grande e spessa come una moneta: si infila nella fessura del carrello della spesa al posto della moneta e si sfila tenendola dal manico. Sul manico porta la bandiera italiana, il nominativo e «Protezione Civile Genzano di Roma», e ha un occhiello rinforzato per l'anello delle chiavi. Utile quando si fa la spesa per un campo o per la mensa e non si ha la moneta in tasca."
     categoria: "giubbetto"
     breve: "Sblocca il carrello della spesa al posto della moneta da 1 euro; sta sul mazzo delle chiavi."
     sorgente: "targhetta-nominativo.scad"
@@ -435,18 +435,18 @@ oggetti:
     parametri:
       tipo: "carrello"
       parte: "tutto"
-    misure: "10,5 × 2,6 cm, spesso 5 mm"
-    lunghezza_mm: 105
+    misure: "11,1 × 2,6 cm, spesso 5 mm"
+    lunghezza_mm: 111
     peso_g: 12
     scheda:
-      - ["Ingombro", "105 × 26 mm; manico spesso 5 mm (4 mm di base e 1 mm di scritte), linguetta spessa 2,2 mm"]
+      - ["Ingombro", "111 × 26 mm; manico spesso 5 mm (4 mm di base e 1 mm di scritte), linguetta spessa 2,3 mm"]
       - ["Peso", "circa 12 g"]
-      - ["Linguetta", "larga 23,25 mm e con la punta tonda, come una moneta da 1 euro (23,25 mm di diametro, spessa 2,33 mm: misure della Banca centrale europea); è spessa 2,2 mm ed esce di 28 mm dal manico; vicino al manico si ispessisce in rampa per 4,5 mm, quindi ne restano liberi 23,5. Non è detto che vada bene su ogni carrello: molte serrature controllano diametro e spessore della moneta, e quelle che vogliono solo la moneta da 50 centesimi o da 2 euro hanno la fessura di un'altra misura. Non è provata su nessun carrello"]
+      - ["Linguetta", "un disco da 24 mm, spesso 2,3 mm, con un collo largo 10 mm: sta fra la moneta da 50 centesimi (24,25 mm) e quella da 1 euro (23,25 mm, spessa 2,33 mm: misure della Banca centrale europea). Esce di 34 mm dal manico. Misure ricontrollate su un modello stampato e usato da più di 300 persone («Shopping Cart Coin Key» di Platypus1987, printables.com/model/408121); il disegno è nostro. Non è detto che vada bene su ogni carrello: molte serrature controllano diametro e spessore della moneta, e quelle che vogliono solo la moneta da 50 centesimi o da 2 euro hanno la fessura di un'altra misura. Non è provata su nessun carrello"]
       - ["Occhiello", "diametro 16 mm, foro da 5 mm per l'anello"]
       - ["Altezza delle lettere", "nominativo 6,5 mm; righe piccole 4,5 mm"]
       - ["Scritte di un altro colore", "le scritte sono in rilievo di 1 mm in cima, l'ultimo millimetro del pezzo: per averle di un colore diverso dal fondo, nel programma di stampa aggiungi un cambio di filo al primo strato delle scritte, cioè dopo lo strato 20 con strati da 0,2 mm (il nuovo colore comincia dallo strato che arriva a 4,2 mm). Con le scritte cambiano colore anche la bandiera e la cornice, dove c'è, perché sono in rilievo alla stessa altezza. Il cambio di filo è facoltativo e si fa anche con una stampante a un colore solo: la stampa si ferma a quello strato, cambi il filo a mano e riparte. Senza cambio il pezzo esce di un colore solo e le scritte si leggono per il rilievo"]
       - ["Posizione di stampa", "in piano, già orientato nel file, senza supporti"]
-      - ["Da sapere", "è disegnata sulle misure della moneta, non provata su un carrello: le serrature non sono tutte uguali, e in qualcuna può entrare a fatica o non sbloccare. Non forzarla: la linguetta è sottile. Il carrello si riporta sempre al suo posto"]
+      - ["Da sapere", "le misure sono quelle di un modello già provato da altri, ma il nostro pezzo non è ancora stato provato su un carrello: le serrature non sono tutte uguali, e in qualcuna può entrare a fatica o non sbloccare. Spingila diritta e non fare leva: il collo è stretto e, piegandolo, si può rompere. Il carrello si riporta sempre al suo posto"]
     materiale: "PETG"
     colore: "blu"
     occorrente:
@@ -2003,6 +2003,7 @@ oggetti:
     scheda:
       - ["Ingombro", "140 × 53 mm, spesso 10 mm (11 mm con le scritte)"]
       - ["Peso", "circa 83 g, più 4 g di moneta"]
+      - ["Pareti", "almeno 6 (nel programma di stampa «perimetri» o «wall loops»): lo consiglia chi ha progettato un apribottiglia stampato e usato da altri, printables.com/model/254270, perché la forza la danno le pareti"]
       - ["Dente", "una moneta da 5 centesimi di euro (21,25 mm di diametro, spessa 1,67 mm: misure della Banca centrale europea) in una tasca a metà spessore, 0,4 mm più larga e 0,3 mm più spessa della moneta, fra due pareti da 4 mm. La moneta esce di 4 mm dentro l'apertura, dal lato del manico: è il suo bordo di metallo a entrare sotto il tappo"]
       - ["Apertura", "tonda, larga 36 mm, per i tappi a corona da 26 mm. Il tappo, prima di essere chiuso sulla bottiglia, misura fuori 32,1 mm ed è alto 6 mm (norma DIN EN 17177, come la riporta la voce «Kronkorken» di de.wikipedia.org, letta il 25/11/2026: la norma è a pagamento); chiuso sulla bottiglia è un po' più stretto. Il lato dell'apertura verso la punta sta a 22 mm dal dente, appoggia sopra il tappo e ha il bordo smussato"]
       - ["Foro", "da 5 mm, in un angolo del manico, per un cordino o un anello"]
@@ -2040,16 +2041,17 @@ oggetti:
     parametri:
       tipo: "tre_in_uno"
       parte: "tutto"
-    misure: "16,8 × 5,3 cm, spesso 11 mm"
-    lunghezza_mm: 168
+    misure: "17,4 × 5,3 cm, spesso 11 mm"
+    lunghezza_mm: 174
     peso_g: 83
     bordo_adesione: 8
     scheda:
-      - ["Ingombro", "168 × 53 mm con la linguetta, spesso 10 mm (11 mm con le scritte); la linguetta è spessa 2,2 mm"]
-      - ["Peso", "circa 85 g, più 4 g di moneta"]
+      - ["Ingombro", "174 × 53 mm con la linguetta, spesso 10 mm (11 mm con le scritte); la linguetta è spessa 2,3 mm"]
+      - ["Peso", "circa 86 g, più 4 g di moneta"]
+      - ["Pareti", "almeno 6 (nel programma di stampa «perimetri» o «wall loops»): lo consiglia chi ha progettato un apribottiglia stampato e usato da altri, printables.com/model/254270, perché la forza la danno le pareti"]
       - ["Dente", "una moneta da 5 centesimi di euro (21,25 mm di diametro, spessa 1,67 mm: misure della Banca centrale europea) in una tasca a metà spessore, 0,4 mm più larga e 0,3 mm più spessa della moneta, fra due pareti da 4 mm. La moneta esce di 4 mm dentro l'apertura, dal lato del manico: è il suo bordo di metallo a entrare sotto il tappo"]
       - ["Apertura", "tonda, larga 36 mm, per i tappi a corona da 26 mm. Il tappo, prima di essere chiuso sulla bottiglia, misura fuori 32,1 mm ed è alto 6 mm (norma DIN EN 17177, come la riporta la voce «Kronkorken» di de.wikipedia.org, letta il 25/11/2026: la norma è a pagamento); chiuso sulla bottiglia è un po' più stretto. Il lato dell'apertura verso la punta sta a 22 mm dal dente, appoggia sopra il tappo e ha il bordo smussato"]
-      - ["Linguetta per il carrello", "larga 23,25 mm e con la punta tonda, come una moneta da 1 euro (23,25 mm di diametro, spessa 2,33 mm: misure della Banca centrale europea); è spessa 2,2 mm ed esce di 28 mm dal manico; vicino al manico si ispessisce in rampa per 4,5 mm, quindi ne restano liberi 23,5. Non è detto che vada bene su ogni carrello: molte serrature controllano diametro e spessore della moneta, e qualcuna ha la fessura di un'altra misura. È disegnata sulle misure della moneta e non è provata su nessun carrello. Non forzarla e non lasciare l'attrezzo appeso alla serratura: è lungo e pesa, e la linguetta è sottile"]
+      - ["Linguetta per il carrello", "larga 24 mm e con la punta tonda, spessa 2,3 mm: sta fra la moneta da 50 centesimi (24,25 mm) e quella da 1 euro (23,25 mm, spessa 2,33 mm: misure della Banca centrale europea). Esce di 34 mm dal manico. Misure ricontrollate su un modello stampato e usato da più di 300 persone («Shopping Cart Coin Key» di Platypus1987, printables.com/model/408121); qui però resta larga fino al manico, perché il pezzo si stampa in piedi. Non è detto che vada bene su ogni carrello: molte serrature controllano diametro e spessore della moneta, e qualcuna ha la fessura di un'altra misura. È disegnata sulle misure della moneta e non è provata su nessun carrello. Non forzarla e non lasciare l'attrezzo appeso alla serratura: è lungo e pesa, e la linguetta è sottile"]
       - ["Foro", "da 5 mm, in un angolo del manico, per un cordino o un anello"]
       - ["Altezza delle lettere", "nominativo 8 mm; righe piccole 4,5 mm"]
       - ["Spazio per nome e cognome", "fascia libera di 50 × 7 mm sotto le scritte"]

@@ -233,7 +233,7 @@ export const SCENE = {
     frasi: [[0, 'Appoggia il cuneo a terra e spingilo sotto la porta, dalla punta.'], [0.7, 'La porta resta ferma. Prova la tenuta sul tuo pavimento prima di contarci.']],
   },
   'chiave-carrello': {
-    mira: [62, 0, 0], largo: 330, da: [0.3, 0.8, 1], oggetto: [[0, -45, 0, 0], [0.15, -45, 0, 0], [0.6, 28, 0, 0]],
+    mira: [62, 0, 0], largo: 330, da: [0.3, 0.8, 1], oggetto: [[0, -45, 0, 0], [0.15, -45, 0, 0], [0.6, 23, 0, 0]],
     cose: [
       { p: [92, 0, 2.5], pezzi: [
         { f: 'scatola', d: [50, 40, 12], p: [0, 0, 9.5], colore: '#d9364c' },

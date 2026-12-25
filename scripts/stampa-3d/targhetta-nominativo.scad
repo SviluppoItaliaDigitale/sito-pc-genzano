@@ -178,22 +178,21 @@ module rilievo2d() {
     if (cornice > 0) difference() { sagoma(SMUSSO); sagoma(SMUSSO + cornice); }
 }
 
-// Chiave per il carrello: una linguetta con la punta tonda come una moneta da 1 euro (23,25 mm di diametro,
-// spessa 2,33 mm: Banca centrale europea, «Facce comuni», ecb.europa.eu, letta il 25/11/2026). È spessa 2,2 mm,
-// un decimo meno della moneta, perché una stampa può uscire più spessa del disegno; esce di 28 mm dal manico,
-// più del diametro della moneta, così la punta arriva dove arriverebbe la moneta.
-EURO_D = 23.25; LINGUA_S = 2.2; LINGUA_L = 28;
-// Raccordo alla base (25/12/2026): negli ultimi 4,5 mm la linguetta sale in obliquo fino allo spessore del manico. Lì si
-// concentra lo sforzo quando si spinge; restano liberi 23,5 mm, più del diametro della moneta, che è ciò che entra.
+// Chiave per il carrello: un disco grande come una moneta, un collo stretto e il manico. Misure ricontrollate il 25/12/2026
+// su un modello che più di 300 persone hanno stampato e usato (Platypus1987, «Shopping Cart Coin Key», printables.com/model/408121):
+// disco da 24 mm, fra la moneta da 50 centesimi (24,25) e quella da 1 euro (23,25 mm, spessa 2,33: Banca centrale europea,
+// «Facce comuni», ecb.europa.eu), spesso 2,3 mm, e subito dietro un collo largo 10 mm. Il disegno è nostro.
+DISCO_D = 24; LINGUA_S = 2.3; LINGUA_L = 34; COLLO = 10;
+// Raccordo alla base: negli ultimi 4,5 mm il collo si allarga e sale fino allo spessore del manico, dove si concentra lo sforzo.
 RACCORDO = 4.5;
 module lingua() {
     hull() {
-        translate([L / 2 - 4, -EURO_D / 2, 0]) cube([4, EURO_D, B - SMUSSO]);
-        translate([L / 2 - 4, -EURO_D / 2, 0]) cube([4 + RACCORDO, EURO_D, LINGUA_S]);
+        translate([L / 2 - 4, -11, 0]) cube([4, 22, B - SMUSSO]);
+        translate([L / 2 - 4, -COLLO / 2, 0]) cube([4 + RACCORDO, COLLO, LINGUA_S]);
     }
-    linear_extrude(LINGUA_S) hull() {
-        translate([L / 2 - 4, -EURO_D / 2]) square([4, EURO_D]);
-        translate([L / 2 + LINGUA_L - EURO_D / 2, 0]) circle(d = EURO_D, $fn = 120);
+    linear_extrude(LINGUA_S) offset(r = -3, $fn = 60) offset(delta = 3) {     // spigoli rientranti arrotondati: lì si romperebbe
+        translate([L / 2 - 4, -COLLO / 2]) square([4 + LINGUA_L - DISCO_D / 2, COLLO]);
+        translate([L / 2 + LINGUA_L - DISCO_D / 2, 0]) circle(d = DISCO_D, $fn = 120);
     }
 }
 
