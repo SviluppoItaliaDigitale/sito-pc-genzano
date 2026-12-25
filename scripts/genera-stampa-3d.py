@@ -470,6 +470,20 @@ def quasi_appoggiata(m):
     return tot
 
 
+def dentino_contrastato(sorgente, base_stl):
+    """Nella clip da cintura il dentino trattiene solo se di fronte c'è una parete: senza, la cintura si sposta
+    in avanti e scavalca il dente (difetto trovato il 25/12/2026 confrontando il file con un modello già stampato)."""
+    s = sorgente.read_text(encoding="utf-8")
+    spazio = float(re.search(r"^spazio_cintura = ([\d.]+);", s, re.M).group(1))
+    altezza = float(re.search(r"^altezza_cintura = ([\d.]+);", s, re.M).group(1))
+    import trimesh
+
+    y = 34 / 2 - 10 - altezza + 3              # altezza del dentino (piastra alta 34 mm)
+    z = spazio + 3.5 + 2.5                     # dentro lo spessore della piastra davanti
+    punti = [(x, y, z) for x in (-30, 0, 30)]
+    return bool(trimesh.load(base_stl, force="mesh").contains(punti).all())
+
+
 def controlla_pezzo(m):
     """Le stesse regole dei file generati: niente supporti, chiuso, un pezzo, appoggiato sul piano."""
     errori = []
@@ -569,6 +583,8 @@ def main():
                 base_stl = Path(cartella_basi.name) / f'{ogg["id"]}-base.stl'
                 if not base_stl.exists():
                     scad(sorgente, {**ogg.get("parametri", {}), "parte": "base"}, base_stl)
+                    if ogg.get("parametri", {}).get("tipo") == "cintura" and not dentino_contrastato(sorgente, base_stl):
+                        errori.append(f"{ogg['id']}: di fronte al dentino della clip non c'è nessuna parete")
                 lavori.append((sorgente, ogg.get("parametri", {}), f'{nom["prefisso"]} {n}', dest,
                                ogg.get("anteprima"), retro, base_stl))
         sp = ogg.get("secondo_pezzo")

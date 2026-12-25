@@ -585,14 +585,14 @@ oggetti:
     parametri:
       tipo: "cintura"
       parte: "tutto"
-    misure: "9,5 × 5,4 cm, per cinture alte fino a 4 cm e spesse fino a 5 mm"
+    misure: "9,5 × 5,4 cm, per cinture alte fino a 4 cm e spesse fino a 4,5 mm"
     lunghezza_mm: 95
-    peso_g: 42
+    peso_g: 52
     bordo_adesione: 8
     scheda:
       - ["Ingombro", "95 × 54 mm, spesso 15 mm"]
-      - ["Peso", "circa 42 g"]
-      - ["Spazio per la cintura", "5,5 mm di spessore e 44 mm di altezza: cinture spesse fino a 5 mm e alte fino a 4 cm"]
+      - ["Peso", "circa 52 g"]
+      - ["Spazio per la cintura", "5,5 mm di spessore e 44 mm di altezza: cinture spesse fino a 4,5 mm e alte fino a 4 cm"]
       - ["Dentino", "lascia un passaggio di 3,5 mm; scivolo sotto per far entrare la cintura, fermo sopra per non farla uscire"]
       - ["Linguetta a molla", "80 × 49 mm, spessa 3,5 mm: si apre di circa 2 mm con una spinta di circa 2 kg (è un calcolo, non una prova)"]
       - ["Occhiello", "diametro 18 mm, foro da 8 mm per anello o moschettone"]

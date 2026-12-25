@@ -30,7 +30,7 @@ bandiera = true;
 spessore_anta = 20;
 // spessore del ponte che passa sopra l'anta (mm): sta nella fessura fra anta chiusa e mobile, di pochi millimetri
 spessore_ponte = 2;
-// spazio per la cintura (mm): cinture spesse fino a 5 mm, il dentino lascia passare 3,5 mm e la linguetta si piega
+// spazio per la cintura (mm): cinture spesse fino a 4,5 mm, il dentino lascia passare 3,5 mm e la linguetta si piega
 spazio_cintura = 5.5;
 // altezza utile per la cintura fra il ponte e il dentino (mm): entrano le cinture alte fino a 4 cm
 altezza_cintura = 44;
@@ -91,6 +91,8 @@ module forma() {
         translate([-L / 2, -60]) offset(r = R) offset(delta = -R) square([L, 50]);
     if (tipo == "torcia")                                  // pannello sotto la piastra per le due mezzelune
         translate([-L / 2, TOR_Y - TOR_R - 15]) offset(r = R) offset(delta = -R) square([L, -TOR_Y + TOR_R + 15 - 10]);
+    if (tipo == "cintura")                                  // pannello sotto la piastra: è la parete di fronte al dentino
+        translate([-L / 2, H / 2 - 10 - altezza_cintura]) offset(r = R) offset(delta = -R) square([L, altezza_cintura - 14]);
     if (tipo == "cintura" || tipo == "parasole")           // occhiello a destra per un moschettone
         hull() {
             translate([L / 2 + 6, 0]) circle(d = 18);
