@@ -13,7 +13,7 @@
     <tr><th scope="row">Bordo di adesione</th><td>{{ . }} mm{{ with $.bordo_pezzo }}, solo per {{ . }}{{ end }}: impostalo nel programma di stampa, dove di solito si chiama «brim». L'appoggio sul piatto è piccolo e senza bordo il pezzo può staccarsi. A fine stampa si toglie con le dita o con una lama</td></tr>
     {{- end }}
     <tr><th scope="row">Prova</th><td>{{ with $.provato }}stampato e provato il {{ . }}{{ else }}file controllato al computer e con un programma di stampa. <strong>Non l'abbiamo ancora stampato</strong>: fanne uno solo e provalo prima di farne altri{{ end }}</td></tr>
-    <tr><th scope="row">File</th><td>STL in millimetri, un solo pezzo con superficie chiusa, senza parti da sostenere</td></tr>
+    <tr><th scope="row">File</th><td>STL in millimetri, {{ with $.anteprima.corpi }}{{ . }} pezzi già uniti dalla cerniera{{ else }}un solo pezzo{{ end }} con superficie chiusa, senza parti da sostenere</td></tr>
   </tbody>
 </table>
 </div>

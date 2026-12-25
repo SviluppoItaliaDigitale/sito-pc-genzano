@@ -41,7 +41,7 @@ MISURE = [
     ["tesserino",   [94.2, 80, 4.0, 1.6, 6.5, -35.0, 4.0, -42.6, -48.0, 5.65]],
     ["avvolgicavo", [80, 32, 4.0, 3.0, 6.5, 6.5, 4.0, -1.8, -7.3, 5.65]],
     ["casco",       [80, 24, 4.0, 1.2, 8.0, 4.4, 4.4, -6.5, 0, 6.75]],
-    ["fischietto",  [16, 56, 1.5, 0, 6.0, 0, 4.0, 0, 0, 0]]
+    ["fischietto",  [77, 23.5, 3, 4.8, 6.0, 0, 4.0, 0, 0, 0]]
 ];
 M = MISURE[search([tipo], MISURE)[0]][1];
 L = M[0]; H = M[1]; R = M[2]; B = M[3];
@@ -257,46 +257,55 @@ module tesserino(parte) {
 
 /* ---------- Fischietto ---------- */
 
-// Fischietto senza pallina, come la testa di un flauto dolce: si soffia nella fessura in basso, il getto
-// d'aria passa davanti alla finestra e si rompe sullo spigolo (labbro); la canna chiusa sopra risuona.
-// Si stampa in piedi, con la bocca sul piano: la canna finisce con un tetto a punta (più di 45 gradi),
-// la finestra ha sopra solo lo spigolo, quindi niente supporti. Le misure seguono le proporzioni dei
-// fischietti a canna chiusa: fessura 8 × 1,2 mm, finestra alta 3 mm, canna lunga 22 mm.
-FW = [-8, 8]; FD = [-6, 6]; FH = H;
-FESSURA_ARIA = [8, 1.2]; FESSURA_Y = 3.4;   // fessura dove si soffia: y da 3,4 a 4,6
-FINESTRA = [12, 15]; CANNA_TOP = 34; PARETE_Y = 4.0;
-module fs_pianta(d) { offset(r = R) offset(delta = -R - d) translate([FW[0], FD[0]]) square([FW[1] - FW[0], FD[1] - FD[0]]); }
-module fischietto(parte) {
-    if (parte == "tutto" || parte == "base")
-        difference() {
-            // corpo con gli spigoli verticali arrotondati e il bordo alto smussato
-            union() {
-                linear_extrude(FH - 0.8) fs_pianta(0);
-                hull() { translate([0, 0, FH - 0.81]) linear_extrude(0.01) fs_pianta(0); translate([0, 0, FH - 0.01]) linear_extrude(0.01) fs_pianta(0.6); }
+// Fischietto senza pallina. La parte che suona (condotto dell'aria, finestra, spigolo e canna) riprende misura per misura il
+// «Penne 2.0 – Public Domain Safety Whistle», di pubblico dominio (CC0, printables.com/model/1576969), verificata sul file il
+// 25/12/2026. La versione di prima si stampava in piedi: lo spigolo che taglia l'aria, cioè la parte che fa il suono, nasceva
+// come un filo teso nel vuoto per 8 mm. Sdraiato, invece, appoggia. Accanto c'è la nostra piastrina con le scritte.
+// Asse della canna lungo x, imboccatura in x = 0, finestra verso l'alto. Non cambiare queste misure: ne dipende il suono.
+F_LARGO = 6.98; F_ALTO = 5.81;              // corpo: fianchi dritti e sopra mezzo tondo
+F_CANNA = 4.08; F_ASSE = 2.84;              // canna tonda: diametro e altezza del centro
+F_TAPPO = 13.72; F_FONDO = 31.27;           // inizio e fine della canna
+F_FINESTRA = 13.25;                         // dove finisce il tetto del condotto e comincia la finestra
+FP = [20, 77, -20];                         // piastrina: da x, a x, bordo basso
+FP_ALTA = 4.8;
+module f_corpo() {
+    rotate([90, 0, 90]) linear_extrude(37.66) difference() {
+        union() {
+            intersection() {
+                translate([0, F_ALTO - F_LARGO / 2]) circle(d = F_LARGO, $fn = 96);
+                translate([-F_LARGO, 0]) square([2 * F_LARGO, F_ALTO]);
             }
-            // fessura per l'aria, aperta sotto
-            translate([-FESSURA_ARIA[0] / 2, FESSURA_Y, -0.01]) cube([FESSURA_ARIA[0], FESSURA_ARIA[1], FINESTRA[0] + 0.02]);
-            // canna che risuona, con il tetto a punta
-            translate([-4.5, -4.4, FINESTRA[0]]) cube([9, PARETE_Y + 4.4, CANNA_TOP - FINESTRA[0]]);
-            hull() {
-                translate([-4.5, -4.4, CANNA_TOP - 0.01]) cube([9, PARETE_Y + 4.4, 0.01]);
-                translate([-0.2, -0.4, CANNA_TOP + 5.6]) cube([0.4, 0.4, 0.01]);
-            }
-            // finestra davanti
-            translate([-FESSURA_ARIA[0] / 2, FESSURA_Y, FINESTRA[0]]) cube([FESSURA_ARIA[0], FD[1] - FESSURA_Y + 0.01, FINESTRA[1] - FINESTRA[0]]);
-            // labbro: la parete sopra la finestra si assottiglia verso il basso fino allo spigolo
-            translate([-FESSURA_ARIA[0] / 2, 0, 0]) rotate([90, 0, 90]) linear_extrude(FESSURA_ARIA[0])
-                polygon([[PARETE_Y, FINESTRA[1] - 0.01], [FD[1] + 0.01, FINESTRA[1] - 0.01], [FD[1] + 0.01, FINESTRA[1] + 3]]);
-            // foro per il cordino, a goccia per stamparlo senza supporti
-            translate([FW[0] - 0.01, 0, FH - 4.5]) rotate([0, 90, 0]) rotate([0, 0, 0])
-                linear_extrude(FW[1] - FW[0] + 0.02) hull() { circle(d = 3.6); translate([-2.55, 0]) square(0.01, center = true); }
+            translate([-F_LARGO / 2, 0]) square([F_LARGO, F_ALTO - F_LARGO / 2]);
         }
-    // scritte sul retro (y = -6), che si leggono dal basso verso l'alto
+        for (v = [-1, 1]) translate([v * F_LARGO / 2, 0]) rotate(45) square(0.85, center = true);
+    }
+}
+module f_piastrina() {
+    linear_extrude(FP_ALTA) offset(r = 3) offset(delta = -3) translate([FP[0], FP[2]]) square([FP[1] - FP[0], F_LARGO / 2 - FP[2]]);
+}
+module f_vuoti() {
+    // canna
+    translate([F_TAPPO, 0, F_ASSE]) rotate([0, 90, 0]) cylinder(d = F_CANNA, h = F_FONDO - F_TAPPO, $fn = 96);
+    // condotto: stessa sezione tonda, con il pavimento che sale verso la finestra e stringe l'aria da 2,1 a 1,5 mm
+    difference() {
+        translate([-0.01, 0, F_ASSE]) rotate([0, 90, 0]) cylinder(d = F_CANNA, h = F_TAPPO + 0.02, $fn = 96);
+        translate([0, 5, 0]) rotate([90, 0, 0]) linear_extrude(10) polygon([[1.05, 0], [1.05, 2.73], [F_TAPPO, 3.39], [F_TAPPO, 0]]);
+    }
+    // finestra: un piano inclinato taglia il corpo da parte a parte; dove incontra il tetto della canna nasce lo spigolo
+    translate([0, 5, 0]) rotate([90, 0, 0]) linear_extrude(10)
+        polygon([[F_FINESTRA, 3.3], [F_FINESTRA, 7], [22.17, 7]]);
+}
+module fischietto(parte) {
+    if (parte == "tutto" || parte == "base") difference() {
+        union() { f_corpo(); f_piastrina(); }
+        f_vuoti();
+        translate([FP[1] - 5, -1.5, -1]) cylinder(d = 4, h = 8);      // cordino
+    }
     if (parte == "tutto" || parte == "testo")
-        translate([0, FD[0] + 0.01, 0]) rotate([90, 0, 0]) linear_extrude(rilievo + 0.01) {
-            if (bandiera) translate([-3, 3]) rotate(90) bandiera2d(S1);
-            translate([-3, 13.5]) rotate(90) text(riga1, size = S1, font = font, halign = "left", valign = "center");
-            translate([3.5, 5]) rotate(90) text(str(riga2 == "PROTEZIONE CIVILE" ? "PC" : riga2, " ", riga3), size = S2, font = font2, halign = "left", valign = "center");
+        translate([0, 0, FP_ALTA - 0.01]) linear_extrude(rilievo + 0.01) {
+            if (bandiera) translate([22.5, -8.5]) bandiera2d(S1);
+            translate([33.5, -8.5]) text(riga1, size = S1, font = font, halign = "left", valign = "center");
+            translate([22.5, -15.6]) text(str(riga2 == "PROTEZIONE CIVILE" ? "PC" : riga2, " ", riga3), size = S2, font = font2, halign = "left", valign = "center");
         }
 }
 

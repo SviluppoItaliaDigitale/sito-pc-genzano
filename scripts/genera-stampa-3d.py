@@ -257,6 +257,14 @@ def superficie_sospesa(m):
     return float(sum(a[gr].sum() for gr in gruppi if a[gr].sum() > 30 and largo(gr)))
 
 
+def gioco_minimo(corpi):
+    """Distanza minima (mm) fra parti stampate già montate: sotto 0,3 mm il filo le salda. Misura a campione, seme fisso."""
+    import trimesh
+    from scipy.spatial import cKDTree
+    punti = [trimesh.sample.sample_surface(c, 60000, seed=1)[0] for c in corpi]
+    return min(cKDTree(a).query(b)[0].min() for i, a in enumerate(punti) for b in punti[i + 1:])
+
+
 def compagno(cartella, insieme):
     """Secondo pezzo nella posizione di montaggio, per le anteprime. «ribalta» = spessore del pezzo quando il file
     è capovolto per la stampa (x diventa -x, z diventa ribalta - z): è una rotazione, il verso delle facce resta."""
@@ -292,8 +300,12 @@ def genera(sorgente, parametri, testo, destinazione, colori=None, retro=None, ba
         errori.append(f"{sospesa:.0f} mm² sospesi nel vuoto: servirebbero supporti")
     if not m.is_watertight:
         errori.append("superficie non chiusa")
-    if len(m.split(only_watertight=False)) != 1:
-        errori.append("più di un pezzo nel file")
+    corpi = m.split(only_watertight=False)
+    attesi = (colori or {}).get("corpi", 1)      # più di uno solo per gli oggetti che si stampano già montati (cerniere)
+    if len(corpi) != attesi:
+        errori.append(f"{len(corpi)} pezzi nel file invece di {attesi}")
+    elif attesi > 1 and (g := gioco_minimo(corpi)) < 0.28:
+        errori.append(f"parti mobili troppo vicine ({g:.2f} mm): in stampa si saldano")
     if abs(m.bounds[0][2]) > 1e-6:
         errori.append("non appoggia sul piano")
     if errori:

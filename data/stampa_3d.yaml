@@ -3,7 +3,7 @@
 # Per un oggetto nuovo: aggiungi una voce in «oggetti» con la sua «categoria» (se serve un tipo nuovo,
 # anche nel modello di partenza in scripts/stampa-3d/) e crea i file con «python3 scripts/genera-stampa-3d.py».
 # Catalogo e pagina si aggiornano da soli.
-# Regole dei file: quelle di Craftcloud per la stampa FDM (un pezzo per file, millimetri,
+# Regole dei file: quelle di Craftcloud per la stampa FDM (un pezzo per file, salvo la clip con la cerniera montata, millimetri,
 # pareti e tratti delle lettere dentro i minimi), controllate dallo script.
 # «bordo_adesione» = millimetri di «brim» che servono perché il pezzo non si stacchi dal piatto (e «bordo_pezzo», se serve a un pezzo
 # solo): lo verifica scripts/affetta-stampa-3d.py con PrusaSlicer. «provato» = "GG/MM/AAAA" quando qualcuno l'ha stampato e usato.
@@ -803,38 +803,36 @@ oggetti:
     articolo: "il fischietto"
     categoria: "giubbetto"
     breve: "Fischietto senza pallina per farsi sentire, con il foro per il cordino."
-    descrizione: "Fischietto senza pallina, come la testa di un flauto dolce, con la bandiera italiana, il nominativo e «PC Genzano di Roma» sul retro. Senza pallina non si blocca con il freddo o con lo sporco. Ha un foro in alto per il cordino. Non è un dispositivo di sicurezza certificato: è un aiuto in più per farsi sentire."
+    descrizione: "Fischietto senza pallina con accanto una piastrina, dove ci sono la bandiera italiana, il nominativo e «PC Genzano di Roma». Senza pallina non si blocca con il freddo o con lo sporco. Ha un foro per il cordino. Non è un dispositivo di sicurezza certificato: è un aiuto in più per farsi sentire."
     sorgente: "strumenti-nominativo.scad"
     anteprima:
       base: "#1d4f9a"
       rilievo: "#f07d00"
       rilievo_mm: 1.0
-      bandiera: [3, 0, 12, 6]
+      bandiera: [22.5, -11.5, 31.5, -5.5]
       vista_3d: true
-      assi: [[0, 0, 1], [-1, 0, 0], [0, -1, 0]]   # nella vista si mette sdraiato, con le scritte verso l'alto
     parametri:
       tipo: "fischietto"
       parte: "tutto"
-    misure: "5,6 × 1,6 cm, spesso 1,3 cm"
-    lunghezza_mm: 56
-    peso_g: 11
-    bordo_adesione: 5
+    misure: "7,7 × 2,4 cm, spesso 6 mm"
+    lunghezza_mm: 77
+    peso_g: 9
     scheda:
-      - ["Ingombro", "56 × 16 mm, spesso 13 mm (12 mm di corpo e 1 mm di scritte)"]
-      - ["Peso", "circa 11 g"]
-      - ["Bocca", "fessura per il fiato da 8 × 1,2 mm sul fondo"]
-      - ["Suono", "finestra da 8 × 3 mm con lo spigolo che rompe il getto d'aria; canna chiusa da 9 × 8,4 × 22 mm con il tetto a punta"]
-      - ["Foro per il cordino", "diametro 3,6 mm, in alto, da parte a parte"]
-      - ["Scritte", "sul retro: nominativo alto 6 mm, riga piccola 4 mm"]
-      - ["Scritte di un altro colore", "per come il pezzo è girato sul piatto di stampa, le scritte non sono l'ultimo strato: un cambio di filo non basta a colorarle. Lasciale del colore del pezzo: si leggono per il rilievo. Non usare pennarelli o vernici su questo oggetto: il fischietto va in bocca"]
-      - ["Posizione di stampa", "in piedi, con la bocca sul piano, già orientato nel file, senza supporti"]
+      - ["Ingombro", "77 × 23,5 mm, spesso 5,8 mm (piastrina di 4,8 mm e 1 mm di scritte); l'imboccatura sporge di 2 cm ed è larga 7 mm"]
+      - ["Peso", "circa 9 g"]
+      - ["Suono", "canna tonda da 4,1 mm, lunga 17,5 mm; il condotto dell'aria si stringe da 2,1 a 1,5 mm e finisce davanti allo spigolo che la taglia. Queste misure sono riprese da un fischietto di pubblico dominio, «Penne 2.0» (printables.com/model/1576969), controllate sul suo file il 25/12/2026: non cambiarle, perché ne dipende il suono"]
+      - ["Foro per il cordino", "diametro 4 mm, all'estremità opposta all'imboccatura"]
+      - ["Scritte", "sulla piastrina: nominativo alto 6 mm, riga piccola 4 mm"]
+      - ["Scritte di un altro colore", "le scritte sono in rilievo di 1 mm: per averle di un altro colore, nel programma di stampa aggiungi un cambio di filo dopo lo strato 24 con strati da 0,2 mm (il nuovo colore comincia dallo strato che arriva a 5 mm). Cambia colore anche il dorso del fischietto, che arriva alla stessa altezza. Senza cambio le scritte si leggono per il rilievo. Non usare pennarelli o vernici su questo oggetto: il fischietto va in bocca"]
+      - ["Posizione di stampa", "sdraiato, con la finestra e le scritte verso l'alto, già orientato nel file, senza supporti: così lo spigolo che fa il suono appoggia bene. Non girarlo"]
+      - ["Da sapere", "il nostro pezzo non è ancora stato stampato: il suono va provato. È molto acuto: non soffiare vicino alle orecchie. È personale, come uno spazzolino: lavalo con acqua tiepida e sapone e lascialo asciugare; fra gli strati della plastica lo sporco può restare, quindi sostituiscilo ogni tanto"]
     materiale: "PETG"
     colore: "blu"
     occorrente:
       - "un cordino sottile, da 3 mm al massimo"
     montaggio:
-      - "Appena arriva, provalo: soffia nella fessura sul fondo, con la finestra rivolta in avanti. Se fa poco suono, togli con uno stuzzicadenti i fili di plastica rimasti nella fessura e nella finestra."
-      - "Passa il cordino nel foro in alto e fai un nodo."
+      - "Appena arriva, provalo: soffia forte nell'imboccatura, senza coprire la finestra con le dita. Se fa poco suono, togli con uno stuzzicadenti i fili di plastica rimasti nel condotto e nella finestra, senza rovinare lo spigolo. Se non suona nemmeno così, non portarlo con te: serve un fischietto che funzioni."
+      - "Passa il cordino nel foro in fondo alla piastrina e fai un nodo."
       - "Tienilo come aiuto in più, insieme a quanto previsto dalle procedure del Gruppo: non è un dispositivo di sicurezza certificato."
 
   - id: "supporto-microfono"
@@ -1230,9 +1228,9 @@ oggetti:
   - id: "clip-sacchetti"
     nome: "Clip chiudi-sacchetti"
     articolo: "la clip"
-    descrizione: "Clip per richiudere i sacchetti aperti di pasta, biscotti o caffè: pieghi il bordo del sacchetto, lo metti fra i due bracci e chiudi finché senti lo scatto. I bracci sono uniti da una cerniera flessibile e si stampano in un pezzo solo. Il braccio largo porta la bandiera italiana, il nominativo e «Protezione Civile Genzano di Roma»."
+    descrizione: "Clip per richiudere i sacchetti aperti di pasta, biscotti o caffè: pieghi il bordo del sacchetto, lo metti fra i due bracci e chiudi finché senti lo scatto. I bracci sono uniti da una cerniera con il perno, che esce dalla stampante già montata. Il braccio largo porta la bandiera italiana, il nominativo e «Protezione Civile Genzano di Roma»."
     categoria: "campo"
-    breve: "Richiude i sacchetti aperti con uno scatto; un pezzo solo, senza viti."
+    breve: "Richiude i sacchetti aperti con uno scatto; esce già montata, senza viti."
     sorgente: "clip-nominativo.scad"
     anteprima:
       base: "#1d4f9a"
@@ -1240,27 +1238,29 @@ oggetti:
       rilievo_mm: 1.0
       bandiera: [-54.5, -4.0, -44.75, 2.5]
       quota_scritte: 10.0
+      corpi: 2   # due bracci con la cerniera già montata: il generatore controlla anche il gioco fra le parti
     parametri:
       tipo: "sacchetti"
       parte: "tutto"
-    misure: "13,7 × 5,2 cm aperta, spessa 1 cm"
-    lunghezza_mm: 137
-    peso_g: 31
+    misure: "13,4 × 5,4 cm aperta, spessa 1 cm"
+    lunghezza_mm: 134
+    peso_g: 35
     scheda:
-      - ["Ingombro", "aperta, come si stampa, 137 × 52 mm; chiusa circa 137 × 24 mm; spessa 10 mm (11 mm con le scritte)"]
-      - ["Peso", "circa 31 g"]
-      - ["Sacchetti", "chiude sacchetti larghi fino a 12 cm; per quelli più larghi piega il bordo su se stesso prima di chiudere. Fra i bracci chiusi restano 0,6 mm, lo spazio per le due pareti del sacchetto"]
-      - ["Chiusura", "una linguetta a scatto in fondo al braccio stretto aggancia lo spigolo del braccio largo con un dente di 1,4 mm; per riaprire si tira in fuori la piccola presa in fondo alla linguetta. Un rilievo lungo il braccio stretto entra in un incavo dell'altro e fa fare una piega al sacchetto"]
-      - ["Cerniera", "un arco di plastica spesso 1,2 mm: si piega di pochi gradi a ogni chiusura. Con il tempo può cedere: non forzarla oltre l'apertura con cui è stampata"]
+      - ["Ingombro", "aperta, come si stampa, 134 × 54 mm; chiusa circa 134 × 26 mm; spessa 10 mm (11 mm con le scritte)"]
+      - ["Peso", "circa 35 g"]
+      - ["Sacchetti", "chiude sacchetti larghi fino a 12 cm; per quelli più larghi piega il bordo su se stesso prima di chiudere. Fra i bracci chiusi restano 0,3 mm"]
+      - ["Chiusura", "una linguetta a scatto in fondo al braccio stretto aggancia lo spigolo del braccio largo con un dente di 1,7 mm; per riaprire si tira in fuori la piccola presa in fondo alla linguetta. Un rilievo lungo il braccio stretto entra in un incavo dell'altro e fa fare una piega al sacchetto"]
+      - ["Cerniera", "un perno con due coni, stampato già dentro il suo foro: 0,3 mm di gioco fra le parti che girano, 0,5 mm sul primo strato. Si apre fino a circa 140 gradi: non forzarla oltre. Il gioco e la larghezza dei bracci vengono da una clip già stampata da altri, «Print-in-Place Bag Clip 2» di neoyarus (printables.com/model/229538), misurata sul suo file il 25/12/2026; il disegno è nostro"]
       - ["Altezza delle lettere", "nominativo 6,5 mm; righe piccole 4 mm"]
       - ["Scritte di un altro colore", "le scritte sono l'ultimo millimetro: per averle di un colore diverso dal fondo, nel programma di stampa aggiungi un cambio di colore al primo strato delle scritte, cioè dopo lo strato 50 con strati da 0,2 mm (il nuovo colore comincia dallo strato che arriva a 10,2 mm). Il cambio di filo è facoltativo e si fa anche con una stampante a un colore solo: la stampa si ferma a quello strato, cambi il filo a mano e riparte. Senza cambio il pezzo esce di un colore solo e le scritte si leggono per il rilievo"]
-      - ["Posizione di stampa", "in piano, aperta, già orientata nel file, senza supporti"]
-      - ["Da sapere", "la clip tocca il sacchetto, non il cibo; con il bordo piegato può toccarne il lato interno, quindi non è un oggetto per alimenti: usala con cibi secchi e puliscila con un panno umido. Non stringe come una pinza e non è una chiusura ermetica: tiene il sacchetto per la piega, non lo sigilla. Non usarla per i surgelati: l'acqua di condensa entra fra gli strati della plastica. Tienila lontana da forno e fornelli: il PETG comincia a deformarsi a 68 gradi. È disegnata per una stampante da tavolo ben regolata: con un servizio di stampa, che può scostarsi di mezzo millimetro, lo scatto può risultare duro o lento"]
+      - ["Posizione di stampa", "in piano, aperta, già orientata nel file, senza supporti. Se il tuo programma di stampa aggiunge supporti da solo, toglili: nella cerniera la bloccherebbero. Se avvisa che il pezzo aderisce poco al piatto, è per il perno: pulisci bene il piatto e non aggiungere il bordo di adesione, che salderebbe i due bracci"]
+      - ["Da sapere", "la clip tocca il sacchetto, non il cibo; con il bordo piegato può toccarne il lato interno, quindi non è un oggetto per alimenti: usala con cibi secchi e puliscila con un panno umido. Non stringe come una pinza e non è una chiusura ermetica: tiene il sacchetto per la piega, non lo sigilla. Non usarla per i surgelati: l'acqua di condensa entra fra gli strati della plastica. Il nostro pezzo non è ancora stato stampato: prova prima una clip sola. Tienila lontana da forno e fornelli: il PETG comincia a deformarsi a 68 gradi. È disegnata per una stampante da tavolo ben regolata: non ordinarla a un servizio di stampa online se non conferma di accettare parti mobili con 0,3 mm di gioco, perché può scostarsi di mezzo millimetro e la cerniera uscirebbe bloccata"]
     materiale: "PETG"
     colore: "blu"
     occorrente:
-      - "niente: è un pezzo solo"
+      - "niente: esce già montata"
     montaggio:
+      - "La prima volta apri e chiudi piano i bracci qualche volta, per staccare i fili di plastica nella cerniera. Se non si muove, non forzare: ristampa con un po' meno plastica (flusso ridotto del 2-5%) e il primo strato meno schiacciato."
       - "Piega una o due volte il bordo aperto del sacchetto."
       - "Appoggia la piega sul braccio largo, vicino alla cerniera, e abbassa il braccio stretto."
       - "Premi in fondo finché la linguetta scatta sotto il braccio largo."
