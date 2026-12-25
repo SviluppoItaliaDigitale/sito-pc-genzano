@@ -3,7 +3,7 @@
 # Per un oggetto nuovo: aggiungi una voce in «oggetti» con la sua «categoria» (se serve un tipo nuovo,
 # anche nel modello di partenza in scripts/stampa-3d/) e crea i file con «python3 scripts/genera-stampa-3d.py».
 # Catalogo e pagina si aggiornano da soli.
-# Regole dei file: quelle di Craftcloud per la stampa FDM (un pezzo per file, millimetri,
+# Regole dei file: quelle di Craftcloud per la stampa FDM (un pezzo per file, salvo la clip con la cerniera montata, millimetri,
 # pareti e tratti delle lettere dentro i minimi), controllate dallo script.
 # «bordo_adesione» = millimetri di «brim» che servono perché il pezzo non si stacchi dal piatto (e «bordo_pezzo», se serve a un pezzo
 # solo): lo verifica scripts/affetta-stampa-3d.py con PrusaSlicer. «provato» = "GG/MM/AAAA" quando qualcuno l'ha stampato e usato.
@@ -1254,7 +1254,7 @@ oggetti:
       - ["Altezza delle lettere", "nominativo 6,5 mm; righe piccole 4 mm"]
       - ["Scritte di un altro colore", "le scritte sono l'ultimo millimetro: per averle di un colore diverso dal fondo, nel programma di stampa aggiungi un cambio di colore al primo strato delle scritte, cioè dopo lo strato 50 con strati da 0,2 mm (il nuovo colore comincia dallo strato che arriva a 10,2 mm). Il cambio di filo è facoltativo e si fa anche con una stampante a un colore solo: la stampa si ferma a quello strato, cambi il filo a mano e riparte. Senza cambio il pezzo esce di un colore solo e le scritte si leggono per il rilievo"]
       - ["Posizione di stampa", "in piano, aperta, già orientata nel file, senza supporti. Se il tuo programma di stampa aggiunge supporti da solo, toglili: nella cerniera la bloccherebbero. Se avvisa che il pezzo aderisce poco al piatto, è per il perno: pulisci bene il piatto e non aggiungere il bordo di adesione, che salderebbe i due bracci"]
-      - ["Da sapere", "la clip tocca il sacchetto, non il cibo; con il bordo piegato può toccarne il lato interno, quindi non è un oggetto per alimenti: usala con cibi secchi e puliscila con un panno umido. Non stringe come una pinza e non è una chiusura ermetica: tiene il sacchetto per la piega, non lo sigilla. Non usarla per i surgelati: l'acqua di condensa entra fra gli strati della plastica. Il nostro pezzo non è ancora stato stampato: prova prima una clip sola. Tienila lontana da forno e fornelli: il PETG comincia a deformarsi a 68 gradi. È disegnata per una stampante da tavolo ben regolata: con un servizio di stampa, che può scostarsi di mezzo millimetro, la cerniera può uscire bloccata e lo scatto duro o lento"]
+      - ["Da sapere", "la clip tocca il sacchetto, non il cibo; con il bordo piegato può toccarne il lato interno, quindi non è un oggetto per alimenti: usala con cibi secchi e puliscila con un panno umido. Non stringe come una pinza e non è una chiusura ermetica: tiene il sacchetto per la piega, non lo sigilla. Non usarla per i surgelati: l'acqua di condensa entra fra gli strati della plastica. Il nostro pezzo non è ancora stato stampato: prova prima una clip sola. Tienila lontana da forno e fornelli: il PETG comincia a deformarsi a 68 gradi. È disegnata per una stampante da tavolo ben regolata: non ordinarla a un servizio di stampa online se non conferma di accettare parti mobili con 0,3 mm di gioco, perché può scostarsi di mezzo millimetro e la cerniera uscirebbe bloccata"]
     materiale: "PETG"
     colore: "blu"
     occorrente:
