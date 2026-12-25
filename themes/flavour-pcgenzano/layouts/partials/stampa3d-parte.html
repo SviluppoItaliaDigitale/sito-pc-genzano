@@ -187,7 +187,11 @@
 {{ partial "stampa3d-scheda.html" $o }}
 
 {{- else if eq $parte "ordina" -}}
+{{- if $o.anteprima.corpi }}
+<p><strong>Questo oggetto non ordinarlo subito online.</strong> Esce dalla stampante con la cerniera già montata e 0,3 mm di gioco: serve una stampante da tavolo ben regolata, tua o di un laboratorio vicino a te. Se vuoi usare un servizio online, prima di pagare fatti confermare che accetta parti mobili già montate.</p>
+{{- else }}
 <p>Non serve avere una stampante: ordini la stampa a un servizio online e la ricevi a casa.</p>
+{{- end }}
 <p><a class="btn btn-outline-primary btn-lg" href="{{ $d.servizio.indirizzo }}" target="_blank" rel="noopener noreferrer"><i class="bi bi-box-arrow-up-right me-1" aria-hidden="true"></i> Apri {{ $d.servizio.nome }}<span class="visually-hidden"> (si apre in una nuova scheda)</span></a></p>
 <ol class="s3d-elenco">
   <li>{{ $d.servizio.nome }} si apre in una nuova scheda. Il sito è in inglese: se vuoi, usa la funzione «Traduci» del browser.</li>
