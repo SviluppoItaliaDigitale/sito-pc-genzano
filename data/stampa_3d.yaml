@@ -594,7 +594,7 @@ oggetti:
       - ["Peso", "circa 42 g"]
       - ["Spazio per la cintura", "5,5 mm di spessore e 44 mm di altezza: cinture spesse fino a 5 mm e alte fino a 4 cm"]
       - ["Dentino", "lascia un passaggio di 3,5 mm; scivolo sotto per far entrare la cintura, fermo sopra per non farla uscire"]
-      - ["Linguetta a molla", "80 × 49 mm, spessa 3,5 mm: si apre di 1,5 mm con una spinta di circa 2 kg"]
+      - ["Linguetta a molla", "80 × 49 mm, spessa 3,5 mm: si apre di circa 2 mm con una spinta di circa 2 kg (è un calcolo, non una prova)"]
       - ["Occhiello", "diametro 18 mm, foro da 8 mm per anello o moschettone"]
       - ["Scritte di un altro colore", "per come il pezzo è girato sul piatto di stampa, le scritte non sono l'ultimo strato: un cambio di filo non basta a colorarle. Per metterle in evidenza, a pezzo finito ripassa il rilievo con un pennarello a vernice a punta fine. Provalo prima su un pezzo di scarto dello stesso filo: la tenuta dipende dal materiale. Con un colore solo non devi fare nulla: le scritte si leggono per il rilievo"]
       - ["Posizione di stampa", "in piedi sul lato sinistro, già orientato nel file, senza supporti; così la linguetta è robusta nella direzione in cui si piega"]
@@ -2504,7 +2504,7 @@ oggetti:
     peso_g: 108
     bordo_adesione: 5
     scheda:
-      - ["Ingombro", "80 × 101 mm, sporge 43 mm dalla parete"]
+      - ["Ingombro", "80 × 101 mm, sporge 41,5 mm dalla parete"]
       - ["Peso", "circa 108 g"]
       - ["Anello", "largo 80 mm, spesso 3,5 mm, foro da 40,3 mm e bocca da 36,5 mm: per il corpo da 39,67 mm delle Maglite a 2 o 3 pile D (scheda del produttore, maglite.com, consultata il 24/11/2026); con i 38,1 mm della ML300LX la torcia ha 2,2 mm di gioco e si muove un poco"]
       - ["Fori", "3 per viti a testa svasata da 4 mm (foro 4,4 mm, svasatura 8,8 mm: la testa di una vite per legno da 4 mm è larga 8 mm e resta a filo): due nella piastra, uno sotto l'anello"]

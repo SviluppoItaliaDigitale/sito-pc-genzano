@@ -188,8 +188,8 @@ module tappo() {
         union() {
             cylinder(r = 14.5, h = CA_TAPPO_FONDO + 2, $fn = 96);
             hull() {
-                translate([14.5 + 3, 0, CA_COLLO - 1]) cylinder(d = 10, h = 3);
-                translate([10, 0, CA_COLLO - 1]) cylinder(d = 10, h = 3);
+                translate([14.5 + 3, 0, CA_COLLO - 0.5]) cylinder(d = 10, h = 3);
+                translate([10, 0, CA_COLLO - 0.5]) cylinder(d = 10, h = 3);   // a filo con il cielo: nel file capovolto poggia sul piatto
             }
         }
         translate([0, 0, -0.01]) filetto(CA_TAPPO_FONDO + 0.01, CA_R0 + 0.5);

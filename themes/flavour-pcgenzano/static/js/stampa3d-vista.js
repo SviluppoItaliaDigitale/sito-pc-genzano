@@ -6,9 +6,13 @@
   e disegna solo mentre l'oggetto si muove. Le scritte in rilievo si colorano dall'altezza.
   Negli oggetti in due pezzi che si montano (anteprima.insieme: gruccia, vassoio) mostra anche il secondo
   pezzo, nella posizione di montaggio: il file da scaricare resta quello del solo pezzo con il nominativo.
+  Gli oggetti di più pezzi si smontano e si rimontano (pulsante «Smonta» e cursore): pezzi, pose e distanze in
+  data/stampa_3d_smonta.yaml, che arriva qui come oggetto.smonta.
 */
 import * as THREE from '../vendor/three/three.module.min.js';
 import { OrbitControls } from '../vendor/three/OrbitControls.js';
+import { creaScena, frase } from './uso3d.js';
+import { SCENE } from './uso3d-scene.js';
 
 const DATI = JSON.parse(document.getElementById('s3d-dati').textContent);
 const O = DATI.oggetto;
@@ -37,6 +41,8 @@ function soloImmagine(testo) {
   vista.box.classList.remove('s3d-pronto');
   vista.img.classList.remove('visually-hidden');
   vista.comandi.hidden = true;
+  if (sm.box) sm.box.hidden = true;
+  if (us.box) us.box.hidden = true;
   vista.carica.hidden = !testo;
   vista.carica.textContent = testo || '';
 }
@@ -45,8 +51,15 @@ function soloImmagine(testo) {
    «ribalta» = spessore del pezzo quando il suo file è capovolto per la stampa (x diventa -x, z diventa
    ribalta - z). Se non si carica, la vista mostra il solo pezzo con il nominativo. */
 const INSIEME = (O.anteprima && O.anteprima.insieme) || null;
+const SMONTA = O.smonta || null;
 let secondoPezzo = null;
 function compagno() {
+  if (!INSIEME && SMONTA) return pezziSmonta().then(pp => {
+    const tutto = new Float32Array(pp.reduce((s, p) => s + p.length, 0));
+    let i = 0;
+    for (const p of pp) { tutto.set(p, i); i += p.length; }
+    return tutto;
+  }).catch(() => null);
   if (!INSIEME) return Promise.resolve(null);
   if (!secondoPezzo) secondoPezzo = fetch(`${DATI.base}${O.id}/${INSIEME.file}`)
     .then(r => { if (!r.ok) throw new Error(r.status); return r.arrayBuffer(); })
@@ -58,6 +71,22 @@ function compagno() {
     })
     .catch(() => { secondoPezzo = null; return null; });
   return secondoPezzo;
+}
+
+/* Pezzi da smontare, ognuno già nella posizione montata. Si scaricano la prima volta che servono. */
+let pezziPronti = null;
+function pezziSmonta() {
+  if (!pezziPronti) pezziPronti = Promise.all(SMONTA.pezzi.map(p => fetch(`${DATI.base}${O.id}/${p.file}`)
+    .then(r => { if (!r.ok) throw new Error(r.status); return r.arrayBuffer(); })
+    .then(buf => {
+      const v = leggiStl(buf), m = p.posa;
+      for (let i = 0; i < v.length; i += 3) {
+        const x = v[i], y = v[i + 1], z = v[i + 2];
+        for (let k = 0; k < 3; k++) v[i + k] = m[k * 4] * x + m[k * 4 + 1] * y + m[k * 4 + 2] * z + m[k * 4 + 3];
+      }
+      return v;
+    }))).catch(e => { pezziPronti = null; throw e; });
+  return pezziPronti;
 }
 
 function leggiStl(buf) {
@@ -171,6 +200,8 @@ function geometria(pos, suo) {
   }
   geo.setAttribute('color', new THREE.BufferAttribute(colori, 3));
   geo.translate(-c.x, -c.y, -c.z);
+  tre.centro = c;
+  tre.suo = suo;
   geo.computeVertexNormals();
   const lato = Math.max(b.max.x - b.min.x, (b.max.y - b.min.y) * 1.6);
   tre.distanza = lato * 0.5 / Math.tan(THREE.MathUtils.degToRad(15)) * 1.25;
@@ -209,9 +240,8 @@ function misura() {
 }
 
 function posiziona(dir) {
-  tre.camera.position.set(0, 0, dir * tre.distanza);
+  tre.camera.position.set(0, 0, dir * tre.distanza * (sm.zoom || 1)).add(tre.controlli.target);
   tre.camera.up.set(0, 1, 0);
-  tre.controlli.target.set(0, 0, 0);
   tre.controlli.update();
   disegna();
 }
@@ -272,6 +302,179 @@ function motore() {
   }
 }
 
+/* ---------- Smonta e rimonta ----------
+   Con quota = 0 si vede la forma montata di sempre; con quota > 0 il pezzo con il nominativo resta quello della
+   forma principale (setDrawRange) e gli altri sono pezzi separati, ognuno spostato di quota × via. */
+const sm = { quota: 0, meta: 0, gruppo: null, voci: [], passo: 0,
+  box: document.querySelector('[data-s3d="smonta-box"]'), cursore: document.querySelector('[data-s3d="smonta-cursore"]'),
+  tasto: document.querySelector('[data-s3d="smonta"]'), nota: document.querySelector('[data-s3d="smonta-nota"]') };
+const verso = v => {                                // una direzione del modello, girata come la vista
+  const a = [...v], z = [0, 0, 0];
+  orienta(a); orienta(z);
+  return new THREE.Vector3(a[0] - z[0], a[1] - z[1], a[2] - z[2]);
+};
+async function preparaSmonta() {
+  if (sm.gruppo) return;
+  const pp = await pezziSmonta();
+  if (sm.gruppo) return;
+  const g = new THREE.Group(), base = new THREE.Color((O.anteprima && O.anteprima.base) || '#1d4f9a');
+  const scritte = new THREE.Color((O.anteprima && O.anteprima.rilievo) || '#f07d00');
+  sm.voci = pp.map((orig, k) => {
+    const pos = orig.slice(), col = new Float32Array(pos.length);
+    const tinta = base.clone().offsetHSL(0, -0.08, 0.07 + 0.07 * (k % 3));     // toni diversi: si distinguono i pezzi
+    for (let t = 0; t < pos.length; t += 9) {
+      const zm = Math.max(pos[t + 2], pos[t + 5], pos[t + 8]), zn = Math.min(pos[t + 2], pos[t + 5], pos[t + 8]);
+      const inc = INSIEME && typeof INSIEME.incisioni_z === 'number' && Math.abs(zm - INSIEME.incisioni_z) < 0.05 && zm - zn < 1e-3;
+      for (let q = 0; q < 9; q += 3) (inc ? scritte : tinta).toArray(col, t + q);
+    }
+    orienta(pos);
+    const geo = new THREE.BufferGeometry();
+    geo.setAttribute('position', new THREE.BufferAttribute(pos, 3));
+    geo.setAttribute('color', new THREE.BufferAttribute(col, 3));
+    geo.computeVertexNormals();
+    geo.computeBoundingBox();
+    const m = new THREE.Mesh(geo, tre.mesh.material);
+    m.matrixAutoUpdate = true;
+    g.add(m);
+    return { m, via: verso(SMONTA.pezzi[k].via) };
+  });
+  g.visible = false;
+  sm.gruppo = g;
+  tre.scena.add(g);
+}
+/* Sposta tutto alla quota chiesta (0 = montato, 1 = smontato) e allarga l'inquadratura quanto serve. */
+function applicaSmonta() {
+  const t = sm.quota, su = verso(SMONTA.suo), c = tre.centro;
+  if (!sm.gruppo || !c) return;
+  const aperto = t > 0;
+  sm.gruppo.visible = aperto;
+  tre.mesh.geometry.setDrawRange(0, aperto ? tre.suo / 3 : Infinity);
+  tre.mesh.position.copy(su).multiplyScalar(t);
+  const orig = [0, 0, 0];
+  orienta(orig);
+  const perno = new THREE.Vector3(...orig), asse = verso([0, 0, 1]).normalize(), f = SMONTA.filetto;
+  sm.voci.forEach(({ m, via }) => {
+    const d = via.clone().multiplyScalar(t);
+    m.quaternion.identity();
+    if (f) m.quaternion.setFromAxisAngle(asse, Math.min(d.length(), f.alto) / f.passo * 2 * Math.PI);   // il tappo si svita
+    // la rotazione è attorno all'asse del pezzo, non all'origine della vista
+    m.position.copy(perno).applyQuaternion(m.quaternion).negate().add(perno).add(d).sub(c);
+  });
+  const b = new THREE.Box3();
+  tre.mesh.geometry.computeBoundingBox();
+  b.copy(tre.mesh.geometry.boundingBox);
+  sm.voci.forEach(({ m, via }) => b.union(m.geometry.boundingBox.clone().translate(via.clone().sub(c))));
+  b.union(tre.mesh.geometry.boundingBox.clone().translate(su));
+  const lato = v => Math.max(v.x, v.y * 1.6, v.z), prima = tre.mesh.geometry.boundingBox;
+  const k = Math.max(1, lato(b.getSize(new THREE.Vector3())) / lato(prima.getSize(new THREE.Vector3())));
+  const nuova = 1 + (k - 1) * t, centro = b.getCenter(new THREE.Vector3()).multiplyScalar(t);
+  const ct = tre.controlli, off = tre.camera.position.clone().sub(ct.target).multiplyScalar(nuova / (sm.zoom || 1));
+  sm.zoom = nuova;
+  ct.maxDistance = tre.distanza * 2.5 * nuova;
+  ct.target.copy(centro);
+  tre.camera.position.copy(centro).add(off);
+  ct.update();
+  disegna();
+}
+function scriviSmonta() {
+  const aperto = sm.meta > 0.5;
+  sm.cursore.value = Math.round(sm.quota * 100);
+  sm.cursore.setAttribute('aria-valuetext', sm.quota === 0 ? 'montato' : sm.quota === 1 ? 'smontato' : `aperto al ${Math.round(sm.quota * 100)} per cento`);
+  sm.tasto.textContent = aperto ? 'Rimonta' : 'Smonta';
+}
+async function vaiSmonta(meta, subito) {
+  sm.meta = meta;
+  cancelAnimationFrame(sm.passo);
+  try { await preparaSmonta(); } catch (e) {
+    sm.meta = 0; scriviSmonta();
+    sm.nota.textContent = 'I pezzi separati non si sono caricati. Riprova fra poco.';
+    return;
+  }
+  if (meta !== sm.meta) return;
+  if (sm.quota === 0 && meta) inclina();
+  if (subito || pocoMoto()) {
+    sm.quota = meta; applicaSmonta(); scriviSmonta();
+  } else {
+    const da = sm.quota, t0 = performance.now(), durata = 1400;
+    const avanti = ora => {
+      const x = pocoMoto() ? 1 : Math.min(1, (ora - t0) / durata), y = x * x * (3 - 2 * x);
+      sm.quota = da + (meta - da) * y;
+      applicaSmonta(); scriviSmonta();
+      if (x < 1) sm.passo = requestAnimationFrame(avanti);
+    };
+    sm.passo = requestAnimationFrame(avanti);
+  }
+  sm.nota.textContent = meta ? SMONTA.frase : 'Ora i pezzi sono di nuovo montati.';
+}
+/* Di fronte i pezzi si coprono: la vista si mette di tre quarti prima di aprirsi. */
+function inclina() {
+  const c = tre.controlli, d = tre.camera.position.distanceTo(c.target);
+  if (tre.camera.position.clone().sub(c.target).normalize().z < 0.97) return;     // l'ha già girata chi guarda
+  tre.camera.position.set(0.1, -0.62, 0.78).normalize().multiplyScalar(d * 0.82).add(c.target);
+}
+if (SMONTA && sm.box) {
+  sm.tasto.addEventListener('click', () => vaiSmonta(sm.meta > 0.5 ? 0 : 1));
+  sm.cursore.addEventListener('input', () => vaiSmonta(sm.cursore.value / 100, true));
+}
+
+/* ---------- Guarda come si usa ----------
+   L'oggetto vero e ciò a cui si aggancia (scene in uso3d-scene.js). A fine scena si può girare la vista; il
+   pulsante riporta all'oggetto da solo. Con le animazioni ridotte si vede subito la fine. */
+const USO = SCENE[O.id] || null;
+const us = { scena: null, passo: 0, t: 0, box: document.querySelector('[data-s3d="uso-box"]'),
+  tasto: document.querySelector('[data-s3d="uso"]'), nota: document.querySelector('[data-s3d="uso-nota"]') };
+const pocoMoto = () => matchMedia('(prefers-reduced-motion: reduce)').matches || /a11y-pause-anim/.test(document.documentElement.className);
+function mettiUso(t) {
+  us.t = t;
+  const m = us.scena.applica(t);
+  tre.mesh.position.set(m[0], m[1], m[2]);
+  us.scena.gruppo.position.copy(tre.centro).negate();
+  const f = pocoMoto() ? USO.frasi.map(x => x[1]).join(' ') : frase(USO, t);
+  if (us.nota.textContent !== f) us.nota.textContent = f;
+  disegna();
+}
+function guardaUso() {
+  const c = tre.controlli, d = USO.largo * 0.5 / Math.tan(THREE.MathUtils.degToRad(15)) / Math.max(1, Math.min(1.6, tre.camera.aspect));
+  c.maxDistance = Math.max(tre.distanza, d) * 2.5;
+  c.minDistance = d * 0.3;
+  c.target.set(...USO.mira).sub(tre.centro);
+  tre.camera.up.set(0, 1, 0);
+  tre.camera.position.set(...USO.da).normalize().multiplyScalar(d).add(c.target);
+  c.update();
+}
+function fineUso() {
+  if (!us.scena) return;
+  cancelAnimationFrame(us.passo);
+  tre.scena.remove(us.scena.gruppo);
+  us.scena.libera();
+  us.scena = null;
+  tre.mesh.position.set(0, 0, 0);
+  tre.controlli.minDistance = tre.distanza * 0.4;
+  tre.controlli.maxDistance = tre.distanza * 2.5;
+  tre.controlli.target.set(0, 0, 0);
+  us.tasto.textContent = 'Guarda come si usa';
+  us.nota.textContent = '';
+}
+function iniziaUso() {
+  us.scena = creaScena(THREE, USO);
+  tre.scena.add(us.scena.gruppo);
+  us.tasto.textContent = 'Torna all\'oggetto';
+  guardaUso();
+  if (pocoMoto()) { mettiUso(1); return; }
+  const t0 = performance.now();
+  const avanti = ora => {
+    if (!us.scena) return;
+    const t = pocoMoto() ? 1 : Math.max(0, Math.min(1, (ora - t0) / 6500));   // se si ferma il movimento, si va alla fine
+    mettiUso(t);
+    if (t < 1) us.passo = requestAnimationFrame(avanti);
+  };
+  mettiUso(0);
+  us.passo = requestAnimationFrame(avanti);
+}
+if (USO && us.box) us.tasto.addEventListener('click', () => {
+  if (us.scena) { fineUso(); posiziona(1); } else iniziaUso();
+});
+
 /* Mostra una forma già pronta (posizione di stampa): il file STL scaricato o quello con nome e cognome.
    p2 = secondo pezzo già nella posizione di montaggio, se l'oggetto ne ha uno. */
 function mostra(pos, chi, p2) {
@@ -291,12 +494,15 @@ function mostra(pos, chi, p2) {
   const c = tre.controlli;
   c.minDistance = tre.distanza * 0.4;
   c.maxDistance = tre.distanza * 2.5;
+  sm.zoom = 1;
   misura();
   posiziona(O.anteprima && O.anteprima.incise ? -1 : 1);   // la cover si mostra dal retro, dove sono le scritte
   vista.img.classList.add('visually-hidden');          // resta per i lettori di schermo
   vista.carica.hidden = true;
   vista.comandi.hidden = false;
   vista.box.classList.add('s3d-pronto');
+  if (USO && us.box) { us.box.hidden = false; if (us.scena) { guardaUso(); mettiUso(us.t); } }
+  if (SMONTA && sm.box && p2) { sm.box.hidden = false; if (sm.quota) applicaSmonta(); }
   disegna();
 }
 

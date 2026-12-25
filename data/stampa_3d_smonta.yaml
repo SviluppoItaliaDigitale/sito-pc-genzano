@@ -1,0 +1,103 @@
+# Oggetti di /stampa-3d/ fatti di più pezzi: la vista 3D li smonta e li rimonta (js/stampa3d-vista.js).
+# posa = come si passa dal file di stampa alla posizione montata, vista dal pezzo con il nominativo (matrice 3×4, per righe, in mm);
+# via = di quanto si allontana il pezzo quando si smonta; suo = lo stesso per il pezzo con il nominativo.
+# Le pose sono quelle dei moduli «montato» in scripts/stampa-3d/: scripts/check-smontaggio-3d.py le confronta con i modelli montati.
+segnaposto:
+  frase: "La targa si infila nella fessura del piede."
+  suo: [0, 45, 0]
+  pezzi:
+    - { file: "segnaposto-piede.stl", nome: "piede", posa: [1, 0, 0, 0, 0, 0.25882, 0.96593, -28.27792, 0, -0.96593, 0.25882, -0.98477], via: [0, 0, 0] }
+vassoio:
+  frase: "Fra un pezzo e l'altro ci vanno viti e dadi, che qui non si vedono."
+  suo: [55, 0, 70]
+  pezzi:
+    - { file: "vassoio-pezzo-sinistro-foro-180.stl", nome: "pezzo sinistro", posa: [1, 0, 0, -381, 0, -1, 0, 84, 0, 0, -1, 0], via: [-55, 0, 0] }
+    - { file: "vassoio-pezzo-centrale-foro-180.stl", nome: "pezzo centrale", posa: [1, 0, 0, -381, 0, -1, 0, 84, 0, 0, -1, 0], via: [0, 0, 0] }
+    - { file: "vassoio-pezzo-destro.stl", nome: "pezzo destro", posa: [1, 0, 0, -381, 0, -1, 0, 84, 0, 0, -1, 0], via: [55, 0, 0] }
+    - { file: "vassoio-clip-posate.stl", nome: "clip per le posate", posa: [1, 0, 0, -90, 0, 0, -1, 69, 0, 1, 0, 0], via: [0, 0, 70] }
+vassoio-aperto-piatto-fondo:
+  frase: "Fra un pezzo e l'altro ci vanno viti e dadi, che qui non si vedono."
+  suo: [55, 0, 70]
+  pezzi:
+    - { file: "vassoio-pezzo-sinistro.stl", nome: "pezzo sinistro", posa: [1, 0, 0, -381, 0, -1, 0, 84, 0, 0, -1, 0], via: [-55, 0, 0] }
+    - { file: "vassoio-pezzo-centrale.stl", nome: "pezzo centrale", posa: [1, 0, 0, -381, 0, -1, 0, 84, 0, 0, -1, 0], via: [0, 0, 0] }
+    - { file: "vassoio-pezzo-destro.stl", nome: "pezzo destro", posa: [1, 0, 0, -381, 0, -1, 0, 84, 0, 0, -1, 0], via: [55, 0, 0] }
+    - { file: "vassoio-clip-posate.stl", nome: "clip per le posate", posa: [1, 0, 0, -90, 0, 0, -1, 69, 0, 1, 0, 0], via: [0, 0, 70] }
+vassoio-aperto-doppio:
+  frase: "Fra un pezzo e l'altro ci vanno viti e dadi, che qui non si vedono."
+  suo: [110, 0, 70]
+  pezzi:
+    - { file: "vassoio-pezzo-sinistro-foro-180.stl", nome: "pezzo sinistro", posa: [1, 0, 0, -621, 0, -1, 0, 84, 0, 0, -1, 0], via: [-110, 0, 0] }
+    - { file: "vassoio-pezzo-a.stl", nome: "pezzo A", posa: [1, 0, 0, -473, 0, -1, 0, 84, 0, 0, -1, 0], via: [-55, 0, 0] }
+    - { file: "vassoio-pezzo-b.stl", nome: "pezzo B", posa: [1, 0, 0, -353, 0, -1, 0, 84, 0, 0, -1, 0], via: [0, 0, 0] }
+    - { file: "vassoio-pezzo-centrale-foro-180.stl", nome: "pezzo centrale", posa: [1, 0, 0, -381, 0, -1, 0, 84, 0, 0, -1, 0], via: [55, 0, 0] }
+    - { file: "vassoio-pezzo-destro.stl", nome: "pezzo destro", posa: [1, 0, 0, -381, 0, -1, 0, 84, 0, 0, -1, 0], via: [110, 0, 0] }
+    - { file: "vassoio-clip-posate.stl", nome: "clip per le posate", posa: [1, 0, 0, -90, 0, 0, -1, 69, 0, 1, 0, 0], via: [0, 0, 70] }
+vassoio-sagomato:
+  frase: "Fra un pezzo e l'altro ci vanno viti e dadi, che qui non si vedono."
+  suo: [55, 0, 70]
+  pezzi:
+    - { file: "vassoio-sagomato-pezzo-sinistro.stl", nome: "pezzo sinistro", posa: [1, 0, 0, -360, 0, 1, 0, 80, 0, 0, 1, -10.6], via: [-55, 0, 0] }
+    - { file: "vassoio-sagomato-pezzo-centrale.stl", nome: "pezzo centrale", posa: [1, 0, 0, -360, 0, 1, 0, 80, 0, 0, 1, -10.6], via: [0, 0, 0] }
+    - { file: "vassoio-sagomato-pezzo-destro.stl", nome: "pezzo destro", posa: [1, 0, 0, -360, 0, 1, 0, 80, 0, 0, 1, -10.6], via: [55, 0, 0] }
+    - { file: "vassoio-sagomato-clip-posate.stl", nome: "clip per le posate", posa: [1, 0, 0, -107, 0, 0, -1, 50, 0, 1, 0, -1.5999999999999996], via: [0, 0, 70] }
+vassoio-chiuso-piatto-fondo:
+  frase: "Fra un pezzo e l'altro ci vanno viti e dadi, che qui non si vedono."
+  suo: [55, 0, 70]
+  pezzi:
+    - { file: "vassoio-sagomato-pezzo-sinistro.stl", nome: "pezzo sinistro", posa: [1, 0, 0, -360, 0, 1, 0, 80, 0, 0, 1, -10.6], via: [-55, 0, 0] }
+    - { file: "vassoio-sagomato-pezzo-centrale.stl", nome: "pezzo centrale", posa: [1, 0, 0, -360, 0, 1, 0, 80, 0, 0, 1, -10.6], via: [0, 0, 0] }
+    - { file: "vassoio-sagomato-pezzo-destro.stl", nome: "pezzo destro", posa: [1, 0, 0, -360, 0, 1, 0, 80, 0, 0, 1, -10.6], via: [55, 0, 0] }
+    - { file: "vassoio-sagomato-clip-posate.stl", nome: "clip per le posate", posa: [1, 0, 0, -107, 0, 0, -1, 50, 0, 1, 0, -1.5999999999999996], via: [0, 0, 70] }
+vassoio-chiuso-doppio:
+  frase: "Fra un pezzo e l'altro ci vanno viti e dadi, che qui non si vedono."
+  suo: [110, 0, 70]
+  pezzi:
+    - { file: "vassoio-sagomato-pezzo-sinistro.stl", nome: "pezzo sinistro", posa: [1, 0, 0, -600, 0, 1, 0, 80, 0, 0, 1, -10.6], via: [-110, 0, 0] }
+    - { file: "vassoio-sagomato-pezzo-a.stl", nome: "pezzo A", posa: [1, 0, 0, -600, 0, 1, 0, 80, 0, 0, 1, -10.6], via: [-55, 0, 0] }
+    - { file: "vassoio-sagomato-pezzo-b.stl", nome: "pezzo B", posa: [1, 0, 0, -600, 0, 1, 0, 80, 0, 0, 1, -10.6], via: [0, 0, 0] }
+    - { file: "vassoio-sagomato-pezzo-centrale.stl", nome: "pezzo centrale", posa: [1, 0, 0, -600, 0, 1, 0, 80, 0, 0, 1, -10.6], via: [55, 0, 0] }
+    - { file: "vassoio-sagomato-pezzo-destro.stl", nome: "pezzo destro", posa: [1, 0, 0, -600, 0, 1, 0, 80, 0, 0, 1, -10.6], via: [110, 0, 0] }
+    - { file: "vassoio-sagomato-clip-posate.stl", nome: "clip per le posate", posa: [1, 0, 0, -107, 0, 0, -1, 50, 0, 1, 0, -1.5999999999999996], via: [0, 0, 70] }
+portablocco-a4:
+  frase: "Fra un pezzo e l'altro ci vanno viti e dadi, che qui non si vedono."
+  suo: [0, 40, 95]
+  pezzi:
+    - { file: "portablocco-a4-meta-alta.stl", nome: "metà alta", posa: [1, 0, 0, 0, 0, -1, 0, -163.5, 0, 0, -1, 0], via: [0, 28, 0] }
+    - { file: "portablocco-a4-meta-bassa.stl", nome: "metà bassa", posa: [1, 0, 0, 0, 0, -1, 0, -163.5, 0, 0, -1, 0], via: [0, -28, 0] }
+    - { file: "portablocco-a4-piastra.stl", nome: "piastra di giunzione", posa: [-1, 0, 0, 0, 0, 1, 0, -163.5, 0, 0, -1, -7.8], via: [0, 0, -60] }
+    - { file: "portablocco-a4-molla.stl", nome: "molla", posa: [0, 0, -1, 35, -1, 0, 0, -25.5, 0, 1, 0, 0], via: [0, 40, 50] }
+portablocco-b5:
+  frase: "Fra un pezzo e l'altro ci vanno viti e dadi, che qui non si vedono."
+  suo: [0, 40, 95]
+  pezzi:
+    - { file: "portablocco-b5-meta-alta.stl", nome: "metà alta", posa: [1, 0, 0, 0, 0, -1, 0, -140, 0, 0, -1, 0], via: [0, 28, 0] }
+    - { file: "portablocco-b5-meta-bassa.stl", nome: "metà bassa", posa: [1, 0, 0, 0, 0, -1, 0, -140, 0, 0, -1, 0], via: [0, -28, 0] }
+    - { file: "portablocco-b5-piastra.stl", nome: "piastra di giunzione", posa: [-1, 0, 0, 0, 0, 1, 0, -140, 0, 0, -1, -7.8], via: [0, 0, -60] }
+    - { file: "portablocco-b5-molla.stl", nome: "molla", posa: [0, 0, -1, 35, -1, 0, 0, -25.5, 0, 1, 0, 0], via: [0, 40, 50] }
+portapenne:
+  frase: "La targhetta scorre nella guida ed esce da destra."
+  suo: [125, 0, 0]
+  pezzi:
+    - { file: "portapenne-corpo.stl", nome: "corpo", posa: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, -6], via: [0, 0, 0] }
+porta-foglietti:
+  frase: "La targhetta scorre nella guida ed esce da destra."
+  suo: [125, 0, 0]
+  pezzi:
+    - { file: "porta-foglietti-corpo.stl", nome: "corpo", posa: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, -6], via: [0, 0, 0] }
+gruccia:
+  frase: "Il braccio destro si appoggia sul davanti e si ferma con quattro viti."
+  suo: [0, 0, 0]
+  pezzi:
+    - { file: "gruccia-braccio-destro.stl", nome: "pezzo destro", posa: [-1, 0, 0, 0, 0, 1, 0, 0, 0, 0, -1, 10.8], via: [70, 0, 0] }
+scatola-guanti:
+  frase: "Il coperchio con il nominativo scorre nelle scanalature della scatola."
+  suo: [125, 0, 0]
+  pezzi:
+    - { file: "scatola.stl", nome: "scatola", posa: [1, 0, 0, -4.6, 0, 1, 0, 0, 0, 0, 1, -32], via: [0, 0, 0] }
+capsula-vite:
+  frase: "Il tappo si svita: due giri e si toglie."
+  suo: [0, 0, 0]
+  filetto: { passo: 5, alto: 10 }
+  pezzi:
+    - { file: "tappo.stl", nome: "tappo", posa: [1, 0, 0, 0, 0, -1, 0, 0, 0, 0, -1, 72.5], via: [0, 0, 32] }
