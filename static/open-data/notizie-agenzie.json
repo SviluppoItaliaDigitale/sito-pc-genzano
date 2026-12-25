@@ -5,40 +5,178 @@
    "https://www.ansa.it/sito/notizie/cronaca/cronaca_rss.xml",
    "https://www.adnkronos.com/RSS_PrimaPagina.xml"
   ],
-  "generato": "2026-12-25T07:58:12+00:00",
+  "generato": "2026-12-25T15:32:32+00:00",
   "nota": "Titoli e link dai feed RSS pubblici delle agenzie, con attribuzione. Copia locale per lettura same-origin dalla Sala situazioni."
  },
  "count": 30,
  "notizie": [
   {
-   "data": "2026-12-25T07:34:20+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Ucraina-Russia, ultime ore di tregua: accuse reciproche di violazioni. Trump: \"Invieremo missili Patriot a Kiev\"",
-   "url": "https://www.adnkronos.com/internazionale/esteri/ucraina-russia-guerra-news-oggi-25-dicembre-tregua_5yhU9jWOQiwmMCE3FCHEQm"
+   "data": "2026-12-25T15:05:25+00:00",
+   "fonte": "ANSA",
+   "titolo": "Gli auguri di Vasco Rossi: \"Il 2027 l'anno del Giubileo rock\"",
+   "url": "https://www.ansa.it/sito/videogallery/spettacolo/2026/12/25/gli-auguri-di-vasco-rossi-il-2027-lanno-del-giubileo-rock_a7e2955c-07b8-431f-aee1-d078d242582f.html"
   },
   {
-   "data": "2026-12-25T07:25:55+00:00",
+   "data": "2026-12-25T15:04:51+00:00",
    "fonte": "ANSA",
-   "titolo": "Trump: 'Ho sentito Putin e Zelensky, speriamo che l'accordo regga'",
+   "titolo": "Il Papa: 'Bambini in Ucraina e Gaza ancora avvolti da buio e freddo'",
+   "url": "https://www.ansa.it/vaticano/notizie/2026/12/25/il-papa-guerre-ingiustizie-e-tecnologie-disprezzano-il-volto-umano-_58e2e95f-65c4-4d2a-962b-619938cca9a3.html"
+  },
+  {
+   "data": "2026-12-25T14:53:34+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Bianca Guaccero e Giovanni Pernice si sposano, da Ballando al matrimonio: l'annuncio",
+   "url": "https://www.adnkronos.com/spettacoli/guaccero-pernice-matrimonio-sposi-ballando-annuncio_6DXXM0Cvfow91q9pFhkvXw"
+  },
+  {
+   "data": "2026-12-25T14:32:44+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "\"Copilota sta male\": l'allarme del comandante, hostess prende i comandi",
+   "url": "https://www.adnkronos.com/internazionale/esteri/copilota-volo-hostess-denver-boston_4OYIzOxiypLu23r0CROsx8"
+  },
+  {
+   "data": "2026-12-25T14:06:43+00:00",
+   "fonte": "ANSA",
+   "titolo": "Stubb: 'Era un missile russo l'oggetto abbattuto la notte del 23 dicembre'",
+   "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/25/stubb-il-drone-abbattuto-la-notte-del-23-dicembre-era-un-missile-russo_ea1dbc12-445c-4a59-8fcf-7fe7288209f2.html"
+  },
+  {
+   "data": "2026-12-25T13:37:41+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "Valanga sul passo Fedaia sommerge auto, incolumi gli occupanti",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/25/valanga-sul-passo-fedaia-sommerge-auto-incolumi-gli-occupanti_8d135f92-720e-46c6-82fc-5a5f852f0cf7.html"
+  },
+  {
+   "data": "2026-12-25T13:11:00+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Morto Riccardo Pizzuti, il 'cattivo' dei film di Bud Spencer e Terence Hill aveva 91 anni",
+   "url": "https://www.adnkronos.com/spettacoli/riccardo-pizzuti-terecnde-hill-bud-spencer_5pEQyRHiehlEeORiTn66XQ"
+  },
+  {
+   "data": "2026-12-25T13:08:18+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "Venezia, a Natale Venturini visita anziani e Control Room Polizia locale",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/25/venezia-a-natale-venturini-visita-anziani-e-control-room-polizia-locale_3851001a-7303-4d22-90b4-64697a03b87b.html"
+  },
+  {
+   "data": "2026-12-25T13:05:01+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Sinner, l'anno dei record e dello stop: il 2026 tra trionfi e infortunio",
+   "url": "https://www.adnkronos.com/sport/il-2026-di-sinner-tra-trionfi-e-infortunio_5ciScqWQxgA9QCay9uNTL0"
+  },
+  {
+   "data": "2026-12-25T12:47:32+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "Nexi: 'Rilevato un accesso non autorizzato a uno dei nostri sistemi'",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/25/nexi-rilevato-un-accesso-non-autorizzato-a-uno-dei-nostri-sistemi_3db81a23-5e27-455f-a1ac-50130164f292.html"
+  },
+  {
+   "data": "2026-12-25T12:34:30+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Ragusa, 49enne muore soffocato da boccone durante cena vigilia Natale",
+   "url": "https://www.adnkronos.com/cronaca/ragusa-morto-boocone-natale_3VtDnSrKj0vr6C9XM9MemF"
+  },
+  {
+   "data": "2026-12-25T12:01:56+00:00",
+   "fonte": "ANSA",
+   "titolo": "Ultime ore di tregua per il Natale tra Russia e Ucraina. Mosca denuncia violazioni",
    "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/25/trump-ho-sentito-putin-e-zelensky-speriamo-che-laccordo-regga_12ec7d40-7b00-41e9-8cfd-852f03b403bf.html"
   },
   {
-   "data": "2026-12-25T07:18:15+00:00",
+   "data": "2026-12-25T11:44:00+00:00",
    "fonte": "ADNKRONOS",
-   "titolo": "Elezioni in Ue, 2027 anno di test per i moderati: sette appuntamenti alle urne, dove si vota",
-   "url": "https://www.adnkronos.com/internazionale/esteri/elezioni-ue-2027-dove-si-vota_3iWD1fYl5VBgUm3uGX8CX0"
+   "titolo": "Finlandia, Stubb: \"Due giorni fa abbattuto missile russo carico di esplosivo\"",
+   "url": "https://www.adnkronos.com/internazionale/esteri/finlandia-missile-russia-abbattuto_4m4HmPcyCthaX9qbMA9M2h"
   },
   {
-   "data": "2026-12-25T06:55:05+00:00",
+   "data": "2026-12-25T11:37:43+00:00",
    "fonte": "ADNKRONOS",
-   "titolo": "George Michael, dieci anni senza la voce di 'Last Christmas'",
-   "url": "https://www.adnkronos.com/spettacoli/george-michael-10-anni-last-christmas_ylIgzMH1Rp5qlOgPPEklf"
+   "titolo": "Il ritorno di Brignone, il bis di Sinner a Wimbledon, il trionfo di Antonelli: lo sport italiano e le sue 5 cartoline dal 2026",
+   "url": "https://www.adnkronos.com/sport/brignone-sinner-antonelli-milano-cortina-coppa-davis-2026-sport-momenti_2tTapasRfzCEecp3JD9Iiy"
   },
   {
-   "data": "2026-12-25T06:38:22+00:00",
+   "data": "2026-12-25T11:30:00+00:00",
    "fonte": "ADNKRONOS",
-   "titolo": "San Silvestro e Capodanno, torna il maltempo con pioggia e neve: la tendenza meteo",
-   "url": "https://www.adnkronos.com/cronaca/san-silvestro-e-capodanno-tendenza-meteo_5n1t5vu7JhG25UPy1EyBkW"
+   "titolo": "Natale, da Meloni a Schlein: gli auguri dei politici italiani sui social",
+   "url": "https://www.adnkronos.com/politica/natale-auguri-social-politici-italiani_2WwnZnAfN3XgPR9fZj8DfT"
+  },
+  {
+   "data": "2026-12-25T10:53:25+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "Incendio nel centro storico di Como, 22 persone sfollate",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/25/incendio-nel-centro-storico-di-como-22-persone-sfollate_072eb5a7-022c-4ce9-932f-22232597f7fe.html"
+  },
+  {
+   "data": "2026-12-25T10:41:28+00:00",
+   "fonte": "ANSA",
+   "titolo": "Si spara ancora a Napoli, nella notte colpi d'arma da fuoco anche a Posillipo",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/25/si-spara-ancora-a-napoli-nella-notte-colpi-darma-da-fuoco-anche-a-posillipo_ee03ccd3-1c81-40eb-a90e-fddfe94452f8.html"
+  },
+  {
+   "data": "2026-12-25T10:37:29+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Boxing Day in Premier League, quando si gioca? Programma, orari e dove vederlo in tv",
+   "url": "https://www.adnkronos.com/sport/boxing-day-premier-league-quando-gioca-programma-orari-dove-vederla-tv_658MMqT9CuR7Yy8BVZcZTw"
+  },
+  {
+   "data": "2026-12-25T10:28:58+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Salah, il post con 'Buon Natale' infiamma X: \"Sei musulmano, perché lo fai?\"",
+   "url": "https://www.adnkronos.com/sport/salah-post-x-buon-natale_4onhGluTcZa46vyvyOHy8S"
+  },
+  {
+   "data": "2026-12-25T10:27:50+00:00",
+   "fonte": "ANSA",
+   "titolo": "Duplice femminicidio, il 30 autopsia su Fatima Lmouden",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/25/duplice-femminicidio-il-30-autopsia-su-fatima-lmouden_8e45bd8d-3786-4c0d-b3a9-2bd6005fc74e.html"
+  },
+  {
+   "data": "2026-12-25T10:15:12+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Jake Paul finisce ko, un'altra sconfitta per il pugile youtuber",
+   "url": "https://www.adnkronos.com/sport/jake-paul-ko-match-doumbe_4uAwQKPvJd6Fbt21NCs1hQ"
+  },
+  {
+   "data": "2026-12-25T10:10:11+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Mobili, elettrodomestici e musica: tutti i bonus in Manovra per il 2027",
+   "url": "https://www.adnkronos.com/economia/bonus-manovra-2027-mobili-elettrodomestici-musica_58rVB8YeGQcHfbT1gCveiW"
+  },
+  {
+   "data": "2026-12-25T09:31:25+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "Patriarca Venezia, 'il presepe guarisce dalla tentazione di essere al posto di Dio'",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/25/patriarca-venezia-il-presepe-guarisce-dalla-tentazione-di-essere-al-posto-di-dio_68392e68-62e5-4252-aa32-04db8f49592e.html"
+  },
+  {
+   "data": "2026-12-25T09:25:25+00:00",
+   "fonte": "ANSA",
+   "titolo": "Media, 'violenti scontri a Taiz in Yemen tra Houthi e coalizione saudita'",
+   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/25/media-violenti-scontri-a-taiz-in-yemen-tra-houthi-e-coalizione-saudita_182c48df-ba6b-49ea-9e5d-1d46adf9733e.html"
+  },
+  {
+   "data": "2026-12-25T09:24:30+00:00",
+   "fonte": "ANSA",
+   "titolo": "Almeno 115 morti e 12 dispersi dopo le inondazioni a Kinshasa",
+   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/25/almeno-115-morti-e-12-dispersi-dopo-le-inondazioni-a-kinshasa_00222f40-5a5c-402f-aee5-379570429fc6.html"
+  },
+  {
+   "data": "2026-12-25T08:49:33+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "Duplice femminicidio, la madre ha rivelato dove viveva la figlia",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/24/duplice-femminicidio-la-madre-ha-rivelato-dove-viveva-la-figlia_01f926d1-f7b8-4cd0-98f2-6f422c7bc0c2.html"
+  },
+  {
+   "data": "2026-12-25T08:47:26+00:00",
+   "fonte": "ANSA",
+   "titolo": "Scontro frontale tra due automobili nel Trevigiano, due morti e due feriti",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/25/scontro-tra-due-automobili-nel-trevigiano-due-morti-e-due-feriti_18ebcef1-b53e-45a4-874a-1a9e334c3d78.html"
+  },
+  {
+   "data": "2026-12-25T08:32:14+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "Visita del comandante Luongo in Medio Oriente",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/25/visita-del-comandante-luongo-in-medio-oriente_7356fe8f-14c8-4a02-829f-9d39f4e24a64.html"
   },
   {
    "data": "2026-12-25T00:26:34+00:00",
@@ -47,148 +185,10 @@
    "url": "https://www.ansa.it/canale_lifestyle/notizie/societa_diritti/2026/12/24/il-natale-comera-e-come-e-le-nuove-abitudini-di-festeggiarlo_0f339d3e-ed3c-4981-a322-5917fdcde51f.html"
   },
   {
-   "data": "2026-12-24T23:07:00+00:00",
-   "fonte": "ANSA",
-   "titolo": "Il Papa alla messa di Natale a San Pietro: 'Servire l'umanità dove è ferita e umiliata'",
-   "url": "https://www.ansa.it/vaticano/notizie/2026/12/24/il-papa-alla-messa-di-natale-a-san-pietro-servire-lumanita-dove-e-ferita_d41bd0d7-768b-43ea-b5c8-b65bdaea948d.html"
-  },
-  {
-   "data": "2026-12-24T21:05:27+00:00",
-   "fonte": "ANSA",
-   "titolo": "Esposto del Codacons all'Antitrust sul caso Gucci Marmont",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/24/esposto-del-codacons-allantitrust-sul-caso-gucci-marmont_83a479ff-0682-4aa6-a46b-b40ae909c00c.html"
-  },
-  {
-   "data": "2026-12-24T21:04:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Papa Leone: \"Servire l'umanità dove è ferita e umiliata. La pace del Natale cresca e si diffonda in tutto il mondo\"",
-   "url": "https://www.adnkronos.com/cronaca/santa-messa-notte-natale-papa-leone-san-pietro_3mt3lAHMp556OfJtJ6mmAL"
-  },
-  {
    "data": "2026-12-24T20:33:30+00:00",
    "fonte": "ANSA",
    "titolo": "L'Iss: 'L'influenza cresce ma il Covid continua a circolare, 740mila casi da novembre'",
    "url": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/24/iss-influenza-cresce-ma-covid-continua-a-circolare-740mila-casi-da-novembre_6bba7c06-005e-406e-b34c-dd3096e45742.html"
-  },
-  {
-   "data": "2026-12-24T20:29:53+00:00",
-   "fonte": "ANSA",
-   "titolo": "Meloni in Bosnia dai militari italiani: 'La pace si difende anche con la forza'",
-   "url": "https://www.ansa.it/sito/notizie/politica/2026/12/24/meloni-in-bosnia-in-visita-al-contingente-italiano_894160c6-6980-47aa-a4f8-ad8f0b42c060.html"
-  },
-  {
-   "data": "2026-12-24T20:10:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Usa, Trump: \"Nessun veto a legge per limitare export chip americani\"",
-   "url": "https://www.adnkronos.com/internazionale/esteri/usa-legge-export-chip-cosa-dice-trump_15zrCRtX39V28iOYzWhNLD"
-  },
-  {
-   "data": "2026-12-24T19:58:00+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Ragazze morte in auto, Vallerotonda in lutto per Ornella e Arianna",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/24/ragazze-morte-in-auto-vallerotonda-in-lutto-per-ornella-e-arianna_bd8d1c6a-2ea4-48b8-9dcd-437da10f3c63.html"
-  },
-  {
-   "data": "2026-12-24T19:50:27+00:00",
-   "fonte": "ANSA",
-   "titolo": "Trump: 'Valuteremo se agire su Cuba nelle prossime settimane'",
-   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/24/trump-valuteremo-se-agire-su-cuba-nelle-prossime-settimane_9b455e6f-26c6-4cb6-9b84-aa3520ee0d60.html"
-  },
-  {
-   "data": "2026-12-24T19:23:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "SuperEnalotto, estrazione oggi 24 dicembre: numeri vincenti",
-   "url": "https://www.adnkronos.com/cronaca/superenalotto-oggi-24-dicembre-estrazione_4eCy8Du0Of3F7svDsK6iSV"
-  },
-  {
-   "data": "2026-12-24T19:19:03+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Vigili del fuoco intervengono per un incendio e salvano due gattini",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/24/vigili-del-fuoco-intervengono-per-un-incendio-e-salvano-due-gattini_afcf8fc3-2789-4265-8619-b7b0f0cb4872.html"
-  },
-  {
-   "data": "2026-12-24T19:10:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Valanga in Val di Fassa, salvi tre scialpinisti polacchi",
-   "url": "https://www.adnkronos.com/cronaca/valanga-val-di-fassa-salvi-3-scialpinisti-polacchi_19uvIDX5s2LbqjONr8QwrX"
-  },
-  {
-   "data": "2026-12-24T18:55:03+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Duemila babbi Natale in bicicletta a Padova per raccolta fondi solidale",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/24/duemila-babbi-natale-in-bicicletta-a-padova-per-raccolta-fondi-solidale_bd8ffbcd-7bef-489c-b30c-6b4f415ef680.html"
-  },
-  {
-   "data": "2026-12-24T18:16:17+00:00",
-   "fonte": "ANSA",
-   "titolo": "Garlasco, il Riesame respinge i ricorsi degli ex legali di Andrea Sempio",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/24/garlasco-il-riesame-respinge-i-ricorsi-degli-ex-legali-di-andrea-sempio_4cca3d0f-19c8-4a55-bf35-af99bc71a8df.html"
-  },
-  {
-   "data": "2026-12-24T18:08:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Zakharova: \"Deplorevole cancellazione concerto del coro di Sretensky a Sant'Ignazio\"",
-   "url": "https://www.adnkronos.com/internazionale/esteri/cancellato-concerto-coro-sretensky-santignazio-reazione-russia_6z7W8OLq1ZnaBiWrmd7Tam"
-  },
-  {
-   "data": "2026-12-24T17:58:26+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "A Courmayeur tre giorni di sci e arrampicata per persone con disabilità",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/24/a-courmayeur-tre-giorni-di-sci-e-arrampicata-per-persone-con-disabilita_dadf8eb8-e272-403b-be76-3e45d9c1bba7.html"
-  },
-  {
-   "data": "2026-12-24T17:52:20+00:00",
-   "fonte": "ANSA",
-   "titolo": "Mosca: 'Il no al coro russo nella basilica di Sant'Ignazio a Roma va oltre la cancel culture'",
-   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/24/mosca-il-no-al-coro-russo-nella-basilica-di-santignazio-a-roma-va-oltre-la-cancel-culture_0b580a07-15c0-4f45-87b7-decfce7b1967.html"
-  },
-  {
-   "data": "2026-12-24T17:04:43+00:00",
-   "fonte": "ANSA",
-   "titolo": "Intelligenza artificiale, Altman propone una nuova agenzia Usa per la sicurezza",
-   "url": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/24/intelligenza-artificiale-altman-propone-una-nuova-agenzia-usa-per-la-sicurezza_abd7b4f2-78c4-4fee-bddf-183ec91dad3c.html"
-  },
-  {
-   "data": "2026-12-24T16:39:54+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Ucraina, Salvini: \"Sì a sostegno a Kiev, ma no a nuove armi fino a fine legislatura\"",
-   "url": "https://www.adnkronos.com/politica/ucraina-salvini-kiev-sostegno-nuove-armi-legislatura_1iMUIjpmdgLswzTzgfZR3w"
-  },
-  {
-   "data": "2026-12-24T16:26:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Foibe, Giuli: \"Grazie soprattutto a Sangiuliano e Merlino per Museo del Ricordo\"",
-   "url": "https://www.adnkronos.com/politica/foibe-nasce-fondazione-museo-del-ricordo_zU4CcN3utTGmrh6kzZjZH"
-  },
-  {
-   "data": "2026-12-24T16:09:29+00:00",
-   "fonte": "ANSA",
-   "titolo": "Duplice femminicidio, la madre ha rivelato dove viveva la figlia",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/24/duplice-femminicidio-la-madre-ha-rivelato-dove-viveva-la-figlia_01f926d1-f7b8-4cd0-98f2-6f422c7bc0c2.html"
-  },
-  {
-   "data": "2026-12-24T15:54:53+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "\"Anche quest'anno la sinistra non ha abolito il Natale\", gli auguri (con polemica) di Ilaria Salis",
-   "url": "https://www.adnkronos.com/politica/ilaria-salis-auguri-sinistra-natale_1ESPP8RaDxJrV2PhNwjwCW"
-  },
-  {
-   "data": "2026-12-24T15:09:51+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Duplice femminicidio, madre ha rivelato dove viveva figlia",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/24/duplice-femminicidio-madre-ha-rivelato-dove-viveva-figlia_5a290f18-78ec-426b-845c-cc8437ffc6d4.html"
-  },
-  {
-   "data": "2026-12-24T15:00:11+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Attentato a Ranucci, interrogatorio in carcere per Lavitola",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/24/attentato-a-ranucci-interrogatorio-in-carcere-per-lavitola_a5d8a202-70e4-4486-b4c1-4e5ce79b4e90.html"
-  },
-  {
-   "data": "2026-12-24T14:59:09+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Umilia, isola per anni e sfregia la moglie, arrestato",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/24/umilia-isola-per-anni-e-sfregia-la-moglie-arrestato-_f051bf8c-1436-4575-a9cc-2546e23ddaa8.html"
   }
  ]
 }
