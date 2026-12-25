@@ -22,6 +22,9 @@ AVVISI = re.compile(r"low bed adhesion|loose extrusions|floating object part|flo
 NOTI = {
     "long bridging extrusions": re.compile(r"^(cover-iphone-|vassoio|portablocco-)"),   # tasche dei tasti profonde 0,55 mm; canali a T, bordi di 1,35 mm
     "floating bridge anchors": re.compile(r"^capsula-vite/tappo"),                        # inizio del filetto
+    # il perno della cerniera poggia da solo (3,4 mm) finché non incontra l'anello, a 3,7 mm. Lo stesso avviso esce sulla clip
+    # già stampata da altri da cui viene il gioco (perno da 2,8 mm). Niente bordo di adesione: salderebbe i bracci (25/12/2026)
+    "low bed adhesion": re.compile(r"^clip-sacchetti/"),
 }
 
 

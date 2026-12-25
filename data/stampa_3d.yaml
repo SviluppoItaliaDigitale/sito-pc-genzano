@@ -1228,9 +1228,9 @@ oggetti:
   - id: "clip-sacchetti"
     nome: "Clip chiudi-sacchetti"
     articolo: "la clip"
-    descrizione: "Clip per richiudere i sacchetti aperti di pasta, biscotti o caffè: pieghi il bordo del sacchetto, lo metti fra i due bracci e chiudi finché senti lo scatto. I bracci sono uniti da una cerniera flessibile e si stampano in un pezzo solo. Il braccio largo porta la bandiera italiana, il nominativo e «Protezione Civile Genzano di Roma»."
+    descrizione: "Clip per richiudere i sacchetti aperti di pasta, biscotti o caffè: pieghi il bordo del sacchetto, lo metti fra i due bracci e chiudi finché senti lo scatto. I bracci sono uniti da una cerniera con il perno, che esce dalla stampante già montata. Il braccio largo porta la bandiera italiana, il nominativo e «Protezione Civile Genzano di Roma»."
     categoria: "campo"
-    breve: "Richiude i sacchetti aperti con uno scatto; un pezzo solo, senza viti."
+    breve: "Richiude i sacchetti aperti con uno scatto; esce già montata, senza viti."
     sorgente: "clip-nominativo.scad"
     anteprima:
       base: "#1d4f9a"
@@ -1238,27 +1238,29 @@ oggetti:
       rilievo_mm: 1.0
       bandiera: [-54.5, -4.0, -44.75, 2.5]
       quota_scritte: 10.0
+      corpi: 2   # due bracci con la cerniera già montata: il generatore controlla anche il gioco fra le parti
     parametri:
       tipo: "sacchetti"
       parte: "tutto"
-    misure: "13,7 × 5,2 cm aperta, spessa 1 cm"
-    lunghezza_mm: 137
-    peso_g: 31
+    misure: "13,4 × 5,4 cm aperta, spessa 1 cm"
+    lunghezza_mm: 134
+    peso_g: 35
     scheda:
-      - ["Ingombro", "aperta, come si stampa, 137 × 52 mm; chiusa circa 137 × 24 mm; spessa 10 mm (11 mm con le scritte)"]
-      - ["Peso", "circa 31 g"]
-      - ["Sacchetti", "chiude sacchetti larghi fino a 12 cm; per quelli più larghi piega il bordo su se stesso prima di chiudere. Fra i bracci chiusi restano 0,6 mm, lo spazio per le due pareti del sacchetto"]
-      - ["Chiusura", "una linguetta a scatto in fondo al braccio stretto aggancia lo spigolo del braccio largo con un dente di 1,4 mm; per riaprire si tira in fuori la piccola presa in fondo alla linguetta. Un rilievo lungo il braccio stretto entra in un incavo dell'altro e fa fare una piega al sacchetto"]
-      - ["Cerniera", "un arco di plastica spesso 1,2 mm: si piega di pochi gradi a ogni chiusura. Con il tempo può cedere: non forzarla oltre l'apertura con cui è stampata"]
+      - ["Ingombro", "aperta, come si stampa, 134 × 54 mm; chiusa circa 134 × 26 mm; spessa 10 mm (11 mm con le scritte)"]
+      - ["Peso", "circa 35 g"]
+      - ["Sacchetti", "chiude sacchetti larghi fino a 12 cm; per quelli più larghi piega il bordo su se stesso prima di chiudere. Fra i bracci chiusi restano 0,3 mm"]
+      - ["Chiusura", "una linguetta a scatto in fondo al braccio stretto aggancia lo spigolo del braccio largo con un dente di 1,7 mm; per riaprire si tira in fuori la piccola presa in fondo alla linguetta. Un rilievo lungo il braccio stretto entra in un incavo dell'altro e fa fare una piega al sacchetto"]
+      - ["Cerniera", "un perno con due coni, stampato già dentro il suo foro: 0,3 mm di gioco fra le parti che girano, 0,5 mm sul primo strato. Si apre fino a circa 165 gradi. Il gioco e la larghezza dei bracci vengono da una clip già stampata da altri, «Print-in-Place Bag Clip 2» di neoyarus (printables.com/model/229538), misurata sul suo file il 25/12/2026; il disegno è nostro"]
       - ["Altezza delle lettere", "nominativo 6,5 mm; righe piccole 4 mm"]
       - ["Scritte di un altro colore", "le scritte sono l'ultimo millimetro: per averle di un colore diverso dal fondo, nel programma di stampa aggiungi un cambio di colore al primo strato delle scritte, cioè dopo lo strato 50 con strati da 0,2 mm (il nuovo colore comincia dallo strato che arriva a 10,2 mm). Il cambio di filo è facoltativo e si fa anche con una stampante a un colore solo: la stampa si ferma a quello strato, cambi il filo a mano e riparte. Senza cambio il pezzo esce di un colore solo e le scritte si leggono per il rilievo"]
-      - ["Posizione di stampa", "in piano, aperta, già orientata nel file, senza supporti"]
-      - ["Da sapere", "la clip tocca il sacchetto, non il cibo; con il bordo piegato può toccarne il lato interno, quindi non è un oggetto per alimenti: usala con cibi secchi e puliscila con un panno umido. Non stringe come una pinza e non è una chiusura ermetica: tiene il sacchetto per la piega, non lo sigilla. Non usarla per i surgelati: l'acqua di condensa entra fra gli strati della plastica. Tienila lontana da forno e fornelli: il PETG comincia a deformarsi a 68 gradi. È disegnata per una stampante da tavolo ben regolata: con un servizio di stampa, che può scostarsi di mezzo millimetro, lo scatto può risultare duro o lento"]
+      - ["Posizione di stampa", "in piano, aperta, già orientata nel file, senza supporti. Se il tuo programma di stampa aggiunge supporti da solo, toglili: nella cerniera la bloccherebbero. Se avvisa che il pezzo aderisce poco al piatto, è per il perno: pulisci bene il piatto e non aggiungere il bordo di adesione, che salderebbe i due bracci"]
+      - ["Da sapere", "la clip tocca il sacchetto, non il cibo; con il bordo piegato può toccarne il lato interno, quindi non è un oggetto per alimenti: usala con cibi secchi e puliscila con un panno umido. Non stringe come una pinza e non è una chiusura ermetica: tiene il sacchetto per la piega, non lo sigilla. Non usarla per i surgelati: l'acqua di condensa entra fra gli strati della plastica. Il nostro pezzo non è ancora stato stampato: prova prima una clip sola. Tienila lontana da forno e fornelli: il PETG comincia a deformarsi a 68 gradi. È disegnata per una stampante da tavolo ben regolata: con un servizio di stampa, che può scostarsi di mezzo millimetro, la cerniera può uscire bloccata e lo scatto duro o lento"]
     materiale: "PETG"
     colore: "blu"
     occorrente:
-      - "niente: è un pezzo solo"
+      - "niente: esce già montata"
     montaggio:
+      - "La prima volta apri e chiudi piano i bracci qualche volta, per staccare i fili di plastica nella cerniera. Se non si muove, non forzare: ristampa con un po' meno plastica (flusso ridotto del 2-5%) e il primo strato meno schiacciato."
       - "Piega una o due volte il bordo aperto del sacchetto."
       - "Appoggia la piega sul braccio largo, vicino alla cerniera, e abbassa il braccio stretto."
       - "Premi in fondo finché la linguetta scatta sotto il braccio largo."
