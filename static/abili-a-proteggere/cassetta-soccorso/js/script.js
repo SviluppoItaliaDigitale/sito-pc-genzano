@@ -108,11 +108,11 @@
         if (!b.classList.contains('wrong')) b.classList.add('correct');
       });
       fb.className = 'feedback-box fb-no';
-      fb.innerHTML = '<i class="bi bi-exclamation-triangle-fill me-2" aria-hidden="true"></i>' + item.feedback;
+      fb.innerHTML = '<i class="bi bi-exclamation-triangle-fill me-2" aria-hidden="true"></i>La risposta giusta è un\'altra. ' + item.feedback.replace(/^(Bravo|Giusto)!\s*/, '');
     }
     show(fb);
 
-    setTimeout(function () {
+    avanti(function () {
       currentIndex++;
       if (currentIndex < items.length) {
         loadItem();
@@ -122,7 +122,7 @@
         document.getElementById('final-total').textContent = items.length;
         show(document.getElementById('end-screen'));
       }
-    }, 3500);
+    });
   }
 
   document.getElementById('start-btn').addEventListener('click', function () {

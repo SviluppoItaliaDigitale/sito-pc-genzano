@@ -45,7 +45,7 @@
         { text: 'Riattacco e ci penso meglio', icon: '☎️', correct: false },
         { text: 'Dico un indirizzo a caso', icon: '🎲', correct: false }
       ],
-      feedback: 'Bravo! Il telefono sa sempre dove sei: apri Google Maps o Apple Mappe e leggi a voce. Mai riattaccare il 112: l\'operatore ti aiuta a trovare le parole.'
+      feedback: 'Bravo! Apri la mappa del telefono e leggi a voce dove sei. Mai riattaccare il 112: l\'operatore ti aiuta a trovare le parole.'
     },
     {
       icon: '🚗',
@@ -56,7 +56,7 @@
         { text: 'In autostrada', icon: '🚙', correct: false },
         { text: 'In direzione del Sud', icon: '🧭', correct: false }
       ],
-      feedback: 'Bravo! Sull\'autostrada ci sono cartelli verdi con il chilometro ogni 100 metri. Dai: nome dell\'autostrada (A1, A24...), direzione (Roma, Napoli), e il chilometro più vicino.'
+      feedback: 'Bravo! Sull\'autostrada ci sono cartelli con il numero del chilometro. Dai: nome dell\'autostrada (A1, A24...), direzione (Roma, Napoli), e il chilometro più vicino.'
     }
   ];
 
@@ -120,14 +120,14 @@
         if (b.querySelector('span:last-child').textContent === matchText) b.classList.add('correct');
       });
       feedbackBox.className = 'feedback-box feedback-wrong';
-      feedbackBox.innerHTML = '<i class="bi bi-exclamation-triangle-fill me-2" aria-hidden="true"></i>' + scenario.feedback;
+      feedbackBox.innerHTML = '<i class="bi bi-exclamation-triangle-fill me-2" aria-hidden="true"></i>La risposta giusta è un\'altra. ' + scenario.feedback.replace(/^(Bravo|Giusto)!\s*/, '');
     }
     show(feedbackBox);
-    setTimeout(function () {
+    avanti(function () {
       currentIndex++;
       if (currentIndex < scenarios.length) loadScenario();
       else showEnd();
-    }, 3500);
+    });
   }
 
   function showEnd() {

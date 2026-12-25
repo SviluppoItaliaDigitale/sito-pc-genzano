@@ -67,7 +67,7 @@
   {{- /* 3. Abili a Proteggere: sottocartelle di /static/abili-a-proteggere/ */ -}}
   {{- with os.ReadDir "static/abili-a-proteggere" }}
     {{- range . }}
-      {{- if and .IsDir (ne .Name "assets") }}
+      {{- if and .IsDir (ne .Name "assets") (os.FileExists (printf "static/abili-a-proteggere/%s/index.html" .Name)) }}
   <url>
     <loc>{{ printf "%s/abili-a-proteggere/%s/" (strings.TrimRight "/" $prodBase) .Name | safeHTML }}</loc>
   </url>

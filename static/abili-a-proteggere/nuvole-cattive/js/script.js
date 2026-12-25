@@ -34,7 +34,7 @@
         { text: 'Solo aria fresca, non importa', icon: '🍃', correct: false },
         { text: 'È normale, può restare cosi tutto il giorno', icon: '😌', correct: false }
       ],
-      feedback: 'Bravo! Vento forte improvviso è il segnale che arriva la corrente fredda del temporale. In 10-15 minuti piove e fulmina. Rientra subito.'
+      feedback: 'Bravo! Vento forte improvviso è il segnale che arriva la corrente fredda del temporale. La pioggia e i fulmini possono arrivare in pochi minuti. Rientra subito.'
     },
     {
       icon: '🌥️',
@@ -120,14 +120,14 @@
         if (b.querySelector('span:last-child').textContent === matchText) b.classList.add('correct');
       });
       feedbackBox.className = 'feedback-box feedback-wrong';
-      feedbackBox.innerHTML = '<i class="bi bi-exclamation-triangle-fill me-2" aria-hidden="true"></i>' + scenario.feedback;
+      feedbackBox.innerHTML = '<i class="bi bi-exclamation-triangle-fill me-2" aria-hidden="true"></i>La risposta giusta è un\'altra. ' + scenario.feedback.replace(/^(Bravo|Giusto)!\s*/, '');
     }
     show(feedbackBox);
-    setTimeout(function () {
+    avanti(function () {
       currentIndex++;
       if (currentIndex < scenarios.length) loadScenario();
       else showEnd();
-    }, 3500);
+    });
   }
 
   function showEnd() {

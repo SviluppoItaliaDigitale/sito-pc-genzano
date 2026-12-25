@@ -1624,3 +1624,17 @@ dati:
         perche: "La centrale del 112 inoltra la chiamata alle centrali di secondo livello (Polizia di Stato, Carabinieri, Vigili del Fuoco, Guardia Costiera, soccorso sanitario: Ministero dell'Interno, verificato il 16/12/2026), non alle squadre AIB. Formula di riferimento: «La centrale inoltra la segnalazione al servizio di soccorso competente»."
         contesto: '112|NUE|[Cc]entrale'
         stessa_frase: true
+
+  # Aggiunta il 25/12/2026: attività accessibili, storie e guide insegnavano
+  # «tre fischi» come segnale di soccorso; tre al minuto è la risposta.
+  - id: segnale-soccorso-sei
+    dato: "Segnale acustico di richiesta di soccorso"
+    valore: "sei segnali in un minuto, uno ogni 10 secondi, poi un minuto di pausa e si ricomincia; chi ha ricevuto risponde con tre segnali in un minuto, uno ogni 20 secondi"
+    fonti:
+      - nome: "Regione Valle d'Aosta, opuscolo sulla sicurezza in montagna, «Segnalazioni convenzionali»"
+        url: "https://gestionewww.regione.vda.it/allegato.aspx?pk=99429"
+      - nome: "CAI e Soccorso alpino, «Sicuri sul sentiero»"
+        url: "https://storage.laprovinciadicomo.it/media/old_attach/2010/07/Sicuri_sul_sentiero.pdf"
+    vietati:
+      - regex: '(?i)\b(?:tre|3) fischi\b(?! in un minuto)|\bfischi\w* (?:tre|3) volte|\bsoffia\w* (?:tre|3) volte'
+        perche: "La richiesta di soccorso è di sei segnali in un minuto (uno ogni 10 secondi); tre in un minuto sono la risposta di chi ha sentito (Regione Valle d'Aosta, CAI e Soccorso alpino, verificato il 25/12/2026)."

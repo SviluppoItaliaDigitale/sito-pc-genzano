@@ -44,7 +44,7 @@
       title: 'Non camminare nell’acqua alta',
       desc: 'Restare al riparo, non attraversare strade allagate.',
       correct: 'water',
-      feedback: 'In alluvione l’acqua corrente è pericolosa: bastano 15 cm d’acqua che corre per far cadere una persona. In incendio non c’entra: la regola è uscire.'
+      feedback: 'In alluvione l’acqua corrente è pericolosa: basta poca acqua che corre per far cadere una persona. In incendio non c’entra: la regola è uscire.'
     },
     {
       icon: '🔌',
@@ -113,11 +113,11 @@
       var corrBtn = document.querySelector('.ans-btn[data-key="' + action.correct + '"]');
       if (corrBtn) corrBtn.classList.add('correct');
       fb.className = 'feedback-box feedback-wrong';
-      fb.innerHTML = '<i class="bi bi-exclamation-triangle-fill me-2" aria-hidden="true"></i>' + action.feedback;
+      fb.innerHTML = '<i class="bi bi-exclamation-triangle-fill me-2" aria-hidden="true"></i>La risposta giusta è un\'altra. ' + action.feedback.replace(/^(Bravo|Giusto)!\s*/, '');
     }
     show(fb);
 
-    setTimeout(function () {
+    avanti(function () {
       currentIndex++;
       if (currentIndex < actions.length) {
         loadAction();
@@ -127,7 +127,7 @@
         document.getElementById('final-total').textContent = actions.length;
         show(document.getElementById('end-screen'));
       }
-    }, 4000);
+    });
   }
 
   document.getElementById('start-btn').addEventListener('click', function () {

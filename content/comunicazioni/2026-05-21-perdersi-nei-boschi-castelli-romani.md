@@ -88,7 +88,7 @@ La regola d'oro: **"STOP"**
 2. **Chiama il 112** il prima possibile, finché hai batteria e copertura. Descrivi la tua posizione (punti di riferimento, cartelli visti prima, percorso fatto).
 3. **Non spostarti** continuamente: chi ti cerca ti trova meglio se resti fermo in un punto conosciuto.
 4. **Rendi la tua posizione visibile**: indumenti colorati in vista, telo argentato su un albero.
-5. **Fai rumore** periodicamente: fischietto, colpi sui tronchi, urla. In un bosco, ogni 10-15 minuti.
+5. **Fai rumore** periodicamente: fischietto, colpi sui tronchi, urla. Il segnale di soccorso è di sei fischi o colpi in un minuto, uno ogni 10 secondi, poi un minuto di pausa. Ripetilo a intervalli, per non stancarti.
 6. **Risparmia batteria del telefono**: spegni app non necessarie, riduci luminosità. Rimanda chiamate non essenziali.
 7. **Cerca riparo** se fa freddo o piove: sotto un albero grande, appoggiato a una roccia. Evita letti di torrenti (piogge a monte possono farli crescere rapidamente).
 

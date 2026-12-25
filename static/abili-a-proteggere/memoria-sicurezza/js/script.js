@@ -58,6 +58,8 @@
     return arr;
   }
 
+  var attesa = null;
+
   function buildDeck() {
     deck = [];
     pairs.forEach(function (p) {
@@ -76,7 +78,6 @@
       btn.className = 'mem-card';
       btn.dataset.idx = idx;
       btn.dataset.pair = card.pairId;
-      btn.setAttribute('role', 'gridcell');
       btn.setAttribute('aria-label', 'Carta ' + (idx + 1) + ', coperta');
       btn.innerHTML =
         '<span class="face-back" aria-hidden="true"></span>' +
@@ -123,7 +124,7 @@
       lockBoard = false;
 
       if (pairsFound === pairs.length) {
-        setTimeout(function () {
+        attesa = setTimeout(function () {
           hide(document.getElementById('game-screen'));
           show(document.getElementById('end-screen'));
         }, 1200);
@@ -132,7 +133,7 @@
       // Mismatch: mostra brevemente e copri di nuovo
       first.btn.classList.add('wrong');
       second.btn.classList.add('wrong');
-      setTimeout(function () {
+      attesa = setTimeout(function () {
         first.btn.classList.remove('flipped', 'wrong');
         second.btn.classList.remove('flipped', 'wrong');
         first.btn.setAttribute('aria-label', 'Carta coperta');
@@ -145,6 +146,7 @@
   }
 
   function startGame() {
+    clearTimeout(attesa); // «Ricomincia» premuto mentre due carte aspettano di coprirsi
     pairsFound = 0;
     first = null;
     second = null;

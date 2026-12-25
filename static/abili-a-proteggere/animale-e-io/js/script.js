@@ -34,7 +34,7 @@
         { text: 'Lo lascio fuori legato a un palo', icon: '🪢', correct: false },
         { text: 'Lo nascondo nello zaino', icon: '🎒', correct: false }
       ],
-      feedback: 'Bravo! In Italia molti centri accolgono animali (legge nazionale). I volontari di Protezione Civile ti dicono come fare. Mai lasciarlo fuori al freddo o al caldo.'
+      feedback: 'Bravo! Alcuni centri accolgono anche gli animali, altri ti dicono dove portarli. I volontari di Protezione Civile ti dicono come fare. Mai lasciarlo fuori al freddo o al caldo.'
     },
     {
       icon: '🏷️',
@@ -45,7 +45,7 @@
         { text: 'Una foto sul telefono', icon: '📸', correct: false },
         { text: 'Un fischietto speciale per chiamarlo', icon: '🪈', correct: false }
       ],
-      feedback: 'Bravo! Microchip è obbligatorio per legge in Italia per i cani: i veterinari e i Carabinieri possono leggerlo. Medaglietta col tuo telefono = se chi lo trova è una persona normale, ti chiama subito.'
+      feedback: 'Bravo! Microchip è obbligatorio per legge in Italia per i cani: i veterinari possono leggerlo. Medaglietta col tuo telefono = se chi lo trova è una persona normale, ti chiama subito.'
     },
     {
       icon: '🐦',
@@ -56,7 +56,7 @@
         { text: 'Lo lascio andare libero, è meglio', icon: '🕊️', correct: false },
         { text: 'Lascio la gabbia in casa con cibo', icon: '🥣', correct: false }
       ],
-      feedback: 'Bravo! Copri la gabbia (riduce stress) e portala. Liberare un canarino domestico in città vuol dire morte certa: non sa procurarsi cibo. La gabbia in casa con cibo non basta in emergenza prolungata.'
+      feedback: 'Bravo! Copri la gabbia (riduce stress) e portala. Liberare un canarino domestico in città lo mette in pericolo: non sa procurarsi il cibo. La gabbia in casa con cibo non basta in emergenza prolungata.'
     }
   ];
 
@@ -120,14 +120,14 @@
         if (b.querySelector('span:last-child').textContent === matchText) b.classList.add('correct');
       });
       feedbackBox.className = 'feedback-box feedback-wrong';
-      feedbackBox.innerHTML = '<i class="bi bi-exclamation-triangle-fill me-2" aria-hidden="true"></i>' + scenario.feedback;
+      feedbackBox.innerHTML = '<i class="bi bi-exclamation-triangle-fill me-2" aria-hidden="true"></i>La risposta giusta è un\'altra. ' + scenario.feedback.replace(/^(Bravo|Giusto)!\s*/, '');
     }
     show(feedbackBox);
-    setTimeout(function () {
+    avanti(function () {
       currentIndex++;
       if (currentIndex < scenarios.length) loadScenario();
       else showEnd();
-    }, 3500);
+    });
   }
 
   function showEnd() {

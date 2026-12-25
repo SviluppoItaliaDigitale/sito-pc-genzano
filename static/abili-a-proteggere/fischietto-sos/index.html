@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Il Fischietto SOS — Abili a Proteggere</title>
   <link rel="canonical" href="https://www.protezionecivilegenzano.it/abili-a-proteggere/fischietto-sos/">
-  <meta name="description" content="A cosa serve il fischietto in emergenza: attività accessibile sul segnale universale di richiesta soccorso.">
+  <meta name="description" content="A cosa serve il fischietto in emergenza: attività accessibile sul segnale di richiesta di soccorso.">
   <meta name="robots" content="index, follow">
   <link rel="icon" type="image/x-icon" href="/images/favicon.ico">
   <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon.png">
@@ -14,11 +14,13 @@
   <link rel="stylesheet" href="/css/custom.css">
   <link rel="stylesheet" href="/app-shared/app-common.css">
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="../scene.css">
   <link rel="stylesheet" href="/giochi/assets/css/tts-bambini.css">
 </head>
-<body>
+<body class="abili">
   <main id="main-content" tabindex="-1">
-    <div class="app-page-hero">
+    <div class="app-page-hero abili-hero">
+      <img class="abili-scena" src="img/scena.jpg" alt="" width="1280" height="720">
       <div class="container">
         <nav aria-label="Percorso">
           <ol class="breadcrumb mb-2">
@@ -28,7 +30,7 @@
             <li class="breadcrumb-item active" aria-current="page">Il Fischietto SOS</li>
           </ol>
         </nav>
-        <h1>Il Fischietto SOS</h1>
+        <div class="abili-titolo"><img class="abili-simbolo" src="/pittogrammi/arasaac/fischietto.png" alt="" width="500" height="500"><h1>Il Fischietto SOS</h1></div>
       </div>
     </div>
     <div class="container py-4">
@@ -36,11 +38,11 @@
         <div class="col-lg-8">
 
           <div id="intro-screen">
-            <p class="lead text-center mb-3">Tre fischi forti = "Aiuto, sono qui!"</p>
+            <p class="lead text-center mb-3">Sei fischi forti, uno alla volta = "Aiuto, sono qui!"</p>
             <div class="tts-bambini-wrap" data-tts-intro="true">
               <button type="button" class="tts-bambini-btn" data-tts-target="#intro-screen p.lead" aria-label="Ascolta la presentazione">Ascolta</button>
             </div>
-            <p class="text-center text-muted mb-4">Il fischietto è leggero, costa poco e si sente da molto lontano. Tre fischi forti sono il segnale universale di richiesta soccorso. Va sempre nel kit emergenza, anche dei bambini.</p>
+            <p class="text-center text-muted mb-4">Il fischietto è leggero, costa poco e si sente da molto lontano. Il segnale di soccorso è di sei fischi in un minuto: uno ogni 10 secondi. Poi un minuto di pausa, e si ricomincia. Va sempre nel kit emergenza, anche dei bambini.</p>
             <div class="text-center">
               <button id="start-btn" class="btn btn-primary btn-lg px-5 py-3" style="font-size: 1.3rem;"><i class="bi bi-play-fill me-1" aria-hidden="true"></i> Inizia</button>
             </div>
@@ -84,6 +86,7 @@
   </main>
   <script src="/vendor/bootstrap-italia/js/bootstrap-italia.bundle.min.js"></script>
   <script src="/app-shared/site-chrome.js"></script>
+  <script src="/app-shared/avanti.js"></script>
   <script src="js/script.js" defer></script>
   <script src="/giochi/assets/js/tts-bambini.js" defer></script>
   <script src="/giochi/assets/js/attestato.js"></script>

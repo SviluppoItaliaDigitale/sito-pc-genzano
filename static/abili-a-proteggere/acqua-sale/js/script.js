@@ -34,7 +34,7 @@
         { text: 'Passiamo veloci, è solo acqua', icon: '⚡', correct: false },
         { text: 'Scendiamo e attraversiamo a piedi', icon: '🚶', correct: false }
       ],
-      feedback: 'Bravo! Bastano 30 cm d\'acqua per trascinare via un\'auto. Mai attraversare una strada allagata: torna indietro e cerca un\'altra via.'
+      feedback: 'Bravo! Bastano pochi centimetri d\'acqua per perdere il controllo dell\'auto. Mai attraversare una strada allagata: torna indietro e cerca un\'altra via.'
     },
     {
       icon: '🌉',
@@ -122,14 +122,14 @@
         }
       });
       feedbackBox.className = 'feedback-box feedback-wrong';
-      feedbackBox.innerHTML = '<i class="bi bi-exclamation-triangle-fill me-2" aria-hidden="true"></i>' + scenario.feedback;
+      feedbackBox.innerHTML = '<i class="bi bi-exclamation-triangle-fill me-2" aria-hidden="true"></i>La risposta giusta è un\'altra. ' + scenario.feedback.replace(/^(Bravo|Giusto)!\s*/, '');
     }
     show(feedbackBox);
-    setTimeout(function () {
+    avanti(function () {
       currentIndex++;
       if (currentIndex < scenarios.length) loadScenario();
       else showEnd();
-    }, 3500);
+    });
   }
 
   function showEnd() {

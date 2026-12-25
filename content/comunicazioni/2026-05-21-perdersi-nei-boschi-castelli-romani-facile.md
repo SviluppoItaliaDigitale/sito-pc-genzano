@@ -86,7 +86,7 @@ Fai così, nell'ordine:
 3. Descrivi dove sei. Racconta cosa hai visto. Racconta i punti di riferimento vicini.
 4. Non spostarti: chi ti cerca ti trova meglio se resti fermo.
 5. Metti indumenti colorati in vista. Apri la coperta argentata su un albero.
-6. Usa il fischietto ogni 10 o 15 minuti. Fai rumore.
+6. Usa il fischietto. Fai un fischio ogni 10 secondi, per 6 volte. Poi riposa un minuto e ricomincia.
 7. Risparmia la batteria del telefono. Chiudi le app inutili.
 8. Cerca riparo se fa freddo o piove. Siediti vicino a un albero grande. Non stare nei letti dei torrenti.
 

@@ -30,7 +30,7 @@
       title: 'A scuola, in classe',
       desc: 'Sei a scuola, la maestra grida "terremoto!". Cosa fai?',
       choices: [
-        { text: 'Vado sotto al banco e mi tengo le gambe', icon: '📚', correct: true },
+        { text: 'Vado sotto al banco e tengo le gambe del banco', icon: '📚', correct: true },
         { text: 'Corro subito alla finestra', icon: '🪟', correct: false },
         { text: 'Mi metto in fila per uscire', icon: '🚶', correct: false }
       ],
@@ -39,7 +39,7 @@
     {
       icon: '🛗',
       title: 'In ascensore',
-      desc: 'Stai usando l\'ascensore e sentì la terra tremare. Cosa fai?',
+      desc: 'Stai usando l\'ascensore e senti la terra tremare. Cosa fai?',
       choices: [
         { text: 'Premo il piano più vicino ed esco subito', icon: '🛑', correct: true },
         { text: 'Continuo a salire fino a casa', icon: '⬆️', correct: false },
@@ -125,18 +125,18 @@
         }
       });
       feedbackBox.className = 'feedback-box feedback-wrong';
-      feedbackBox.innerHTML = '<i class="bi bi-exclamation-triangle-fill me-2" aria-hidden="true"></i>' + scenario.feedback;
+      feedbackBox.innerHTML = '<i class="bi bi-exclamation-triangle-fill me-2" aria-hidden="true"></i>La risposta giusta è un\'altra. ' + scenario.feedback.replace(/^(Bravo|Giusto)!\s*/, '');
     }
     show(feedbackBox);
 
-    setTimeout(function () {
+    avanti(function () {
       currentIndex++;
       if (currentIndex < scenarios.length) {
         loadScenario();
       } else {
         showEnd();
       }
-    }, 3500);
+    });
   }
 
   function showEnd() {

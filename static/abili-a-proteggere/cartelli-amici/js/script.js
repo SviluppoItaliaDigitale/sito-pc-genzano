@@ -8,8 +8,8 @@
     danger:  { icon: 'bi-exclamation-lg',        label: 'Attenzione: pericolo', cls: 'si-danger' },
     ban:     { icon: 'bi-slash-circle-fill',     label: 'Divieto',              cls: 'si-ban' },
     info:    { icon: 'bi-info-lg',               label: 'Informazione',         cls: 'si-info' },
-    first:   { icon: 'bi-bandaid-fill',          label: 'Pronto soccorso',      cls: 'si-first' },
-    water:   { icon: 'bi-droplet-fill',          label: 'Acqua potabile',       cls: 'si-water' },
+    first:   { icon: 'bi-bandaid-fill',          label: 'Primo soccorso',       cls: 'si-first' },
+    water:   { icon: 'bi-cup-straw',             label: 'Acqua potabile',       cls: 'si-water' },
     meeting: { icon: 'bi-people-fill',           label: 'Punto di raccolta',    cls: 'si-meeting' }
   };
 
@@ -28,7 +28,7 @@
       desc: 'Mi serve un cerotto o una medicazione. Quale cartello cerco?',
       correct: 'first',
       wrong: 'ban',
-      feedback: 'Il cartello verde con la croce indica il pronto soccorso. Lì trovi i cerotti e chi ti cura.'
+      feedback: 'Il cartello verde con la croce indica il primo soccorso. Lì trovi i cerotti.'
     },
     {
       emoji: '\uD83D\uDEB7',
@@ -60,7 +60,7 @@
       desc: 'Durante una prova di evacuazione voglio bere. Quale cartello mi guida a una fontanella sicura?',
       correct: 'water',
       wrong: 'fire',
-      feedback: 'Il cartello azzurro con la goccia indica l’acqua potabile. L’acqua è sicura da bere.'
+      feedback: 'Il cartello verde con il bicchiere indica l’acqua potabile. L’acqua è sicura da bere.'
     }
   ];
 
@@ -125,11 +125,11 @@
         if (!b.classList.contains('wrong')) b.classList.add('correct');
       });
       fb.className = 'feedback-box fb-no';
-      fb.innerHTML = '<i class="bi bi-exclamation-triangle-fill me-2" aria-hidden="true"></i>' + situation.feedback;
+      fb.innerHTML = '<i class="bi bi-exclamation-triangle-fill me-2" aria-hidden="true"></i>La risposta giusta è un\'altra. ' + situation.feedback.replace(/^(Bravo|Giusto)!\s*/, '');
     }
     show(fb);
 
-    setTimeout(function () {
+    avanti(function () {
       currentIndex++;
       if (currentIndex < situations.length) {
         loadSituation();
@@ -139,7 +139,7 @@
         document.getElementById('final-total').textContent = situations.length;
         show(document.getElementById('end-screen'));
       }
-    }, 3500);
+    });
   }
 
   document.getElementById('start-btn').addEventListener('click', function () {
