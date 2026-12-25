@@ -39,6 +39,7 @@ let falliti = 0; const ok = (c, m) => { if (!c) { console.log('NO  ' + m); falli
           aderente: (function () { const q = [document.querySelector('.app-page-hero'), document.querySelector('.inf-main > nav'), document.getElementById('gioco-barra')].filter((e) => e && e.offsetHeight)[0]; return Math.abs(cr.top - q.getBoundingClientRect().bottom) <= 1.5; })(),
           sotto: cr.height > 150 && cr.top >= document.getElementById('gioco-barra').getBoundingClientRect().bottom - 2,
           lim: !!document.querySelector('main .lim-pronto'),
+          backLeggibile: [...document.querySelectorAll('.inf-back')].every((e) => { const c = getComputedStyle(e); return c.color !== c.backgroundColor; }),
           h1: document.querySelectorAll('h1').length,
           img: c.querySelector('img.vg-cop-img').naturalWidth > 0,
           titoloDentro: dentro(f.querySelector('.vg-cop-titolo')) && f.querySelector('.vg-cop-titolo').getBoundingClientRect().width > 150,
@@ -57,6 +58,7 @@ let falliti = 0; const ok = (c, m) => { if (!c) { console.log('NO  ' + m); falli
       ok(r.sotto, n + 'copertina nascosta sotto la barra');
       ok(r.larga, n + 'copertina non a tutta larghezza');
       ok(r.aderente, n + 'spazio fra la copertina e ciò che sta sopra');
+      ok(r.backLeggibile, n + '«Altri giochi» dello stesso colore del suo sfondo');
       ok(r.lim, n + 'manca il riquadro LIM');
       ok(r.img, n + 'illustrazione non caricata');
       ok(r.titoloDentro && r.btnDentro && !r.over, n + 'titolo o pulsante fuori dalla copertina o troppo stretti');

@@ -18,7 +18,6 @@ html.amb-cop .app-page-hero .breadcrumb { margin: 0 !important; padding: 0; }
 html.amb-cop .app-page-hero .breadcrumb a, html.amb-cop .app-page-hero .breadcrumb-item, html.amb-cop .app-page-hero .breadcrumb-item::before { color: #fff !important; }
 html.amb-cop .app-page-hero h1, html.amb-cop .app-page-hero .lead { position: absolute; width: 1px; height: 1px; padding: 0; margin: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 html.amb-cop .inf-home { position: absolute; width: 1px; height: 1px; padding: 0; margin: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
-html.amb-cop .inf-back { color: #fff; }
 html.amb-gioco .inf-attribuzione, html.amb-gioco .inf-attribuzione a { color: #fff; }
 #gioco-comandi { align-items: center; }
 #gioco-comandi > .amb-consigli { margin: 0 0 0 .5rem; min-height: 44px; }
