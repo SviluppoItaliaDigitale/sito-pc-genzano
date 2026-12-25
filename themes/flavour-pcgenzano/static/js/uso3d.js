@@ -11,7 +11,7 @@ export function creaScena(T, def) {
     let g;
     if (p.f === 'scatola') g = new T.BoxGeometry(a, b, c);
     else if (p.f === 'cilindro') g = new T.CylinderGeometry(c === undefined ? a : c, a, b, 40);
-    else if (p.f === 'anello') g = new T.LatheGeometry([[a, 0], [b, 0], [b, c], [a, c], [a, 0]].map(q => new T.Vector2(q[0], q[1] - c / 2)), 48);
+    else if (p.f === 'anello') g = new T.LatheGeometry([[a, 0], [b, 0], [b, c], [a, c], [a, 0]].map(q => new T.Vector2(q[0], q[1] - c / 2)), 96);
     else { g = new T.TorusGeometry(a, b, 14, 48, (c || 360) * r); g.rotateX(Math.PI / 2); }
     if (p.asse === 'x') g.rotateZ(-Math.PI / 2);
     if (p.asse === 'z') g.rotateX(Math.PI / 2);
@@ -22,7 +22,7 @@ export function creaScena(T, def) {
     if (p.pezzi) { o = new T.Group(); p.pezzi.forEach(q => metti(q, o)); }
     else {
       o = new T.Mesh(forma(p), new T.MeshStandardMaterial({ color: p.colore, roughness: p.lucido ? 0.25 : 0.75,
-        metalness: p.lucido ? 0.55 : 0, side: p.f === 'anello' ? T.DoubleSide : T.FrontSide }));
+        metalness: p.lucido ? 0.55 : 0, flatShading: p.f === 'anello', side: p.f === 'anello' ? T.DoubleSide : T.FrontSide }));
       o.castShadow = o.receiveShadow = true;
     }
     const pos = p.p || [0, 0, 0], giro = p.r || [0, 0, 0];
