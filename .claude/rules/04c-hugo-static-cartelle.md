@@ -76,3 +76,7 @@ Indice e spiegazione anche in `bozze/README.md`. **Non considerare la presenza d
 ## Grafica comune dei giochi (dal 25/12/2026)
 
 Alessandro ha chiesto di portare qui la grafica dei giochi della Misericordia. Ogni gioco ha in `<head>`, per ultimi, `assets/css/ambiente.css` e `assets/js/ambiente.js` (senza `defer`; `data-tipo` = `copertina` se manca, `pannello`, `vetrina` per gli indici, `arena`) e in `img/` due file: `copertina.jpg` (1600×900) e `scheda.jpg` (640×360, per gli indici e l'Arena). Testata, percorso e colori istituzionali restano. Niente diciture sull'origine delle immagini. Lo controlla sulle PR `static/giochi/assets/prove/prova-veste.cjs`. La Misericordia tiene la sua veste: `scripts/gemello-pc/importa.py` del suo repository salta questi file.
+
+## Abili a Proteggere: scene e simboli (dal 25/12/2026)
+
+Ogni attività di `static/abili-a-proteggere/` ha `img/scena.jpg` (1280×720) e `img/anteprima.jpg` (560×315), un pittogramma ARASAAC grande (`.abili-simbolo`) e la veste comune `scene.css`. Dopo la risposta si va avanti solo con il pulsante di `static/app-shared/avanti.js`: mai con un tempo che scade. Se la risposta è sbagliata la spiegazione non comincia con «Bravo!». Le attività arrivano da sole anche sul sito della Misericordia di Ariccia, con la sua veste.
