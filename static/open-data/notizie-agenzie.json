@@ -5,16 +5,142 @@
    "https://www.ansa.it/sito/notizie/cronaca/cronaca_rss.xml",
    "https://www.adnkronos.com/RSS_PrimaPagina.xml"
   ],
-  "generato": "2026-12-25T15:32:32+00:00",
+  "generato": "2026-12-25T20:49:45+00:00",
   "nota": "Titoli e link dai feed RSS pubblici delle agenzie, con attribuzione. Copia locale per lettura same-origin dalla Sala situazioni."
  },
  "count": 30,
  "notizie": [
   {
-   "data": "2026-12-25T15:05:25+00:00",
+   "data": "2026-12-25T20:25:48+00:00",
    "fonte": "ANSA",
-   "titolo": "Gli auguri di Vasco Rossi: \"Il 2027 l'anno del Giubileo rock\"",
-   "url": "https://www.ansa.it/sito/videogallery/spettacolo/2026/12/25/gli-auguri-di-vasco-rossi-il-2027-lanno-del-giubileo-rock_a7e2955c-07b8-431f-aee1-d078d242582f.html"
+   "titolo": "'Israele ha fissato al 15 aprile la scadenza per smantellare Hamas'",
+   "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/25/israele-ha-fissato-al-15-aprile-la-scadenza-per-smantellare-hamas_cb51a1e9-6199-422b-9d08-0bcd998a0e6f.html"
+  },
+  {
+   "data": "2026-12-25T20:23:28+00:00",
+   "fonte": "ANSA",
+   "titolo": "Kiev: raid russo in Zaporizhzhia nonostante le tregua, una donna uccisa",
+   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/25/kiev-raid-russo-in-zaporizhzhia-nonostante-le-tregua-una-donna-uccisa_12ec7d40-7b00-41e9-8cfd-852f03b403bf.html"
+  },
+  {
+   "data": "2026-12-25T19:26:17+00:00",
+   "fonte": "ANSA",
+   "titolo": "Nexi: 'Rilevato un accesso non autorizzato a uno dei nostri sistemi'",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/25/nexi-rilevato-un-accesso-non-autorizzato-a-uno-dei-nostri-sistemi_3db81a23-5e27-455f-a1ac-50130164f292.html"
+  },
+  {
+   "data": "2026-12-25T19:25:27+00:00",
+   "fonte": "ANSA",
+   "titolo": "Stubb: 'Era un missile russo l'oggetto abbattuto la notte del 23 dicembre'",
+   "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/25/stubb-il-drone-abbattuto-la-notte-del-23-dicembre-era-un-missile-russo_ea1dbc12-445c-4a59-8fcf-7fe7288209f2.html"
+  },
+  {
+   "data": "2026-12-25T19:04:18+00:00",
+   "fonte": "ANSA",
+   "titolo": "Pechino agli Usa: 'Cessino le minacce di ricorso alla forza contro Cuba'",
+   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/25/pechino-agli-usa-cessi-le-minacce-di-ricorso-alla-forza-contro-cuba_d446ca55-bd2a-48a6-87df-1375163d8fa2.html"
+  },
+  {
+   "data": "2026-12-25T18:45:38+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "E' morto Munyai, il re sudafricano dei 200 metri: aveva detto sì ai 'Giochi del doping'",
+   "url": "https://www.adnkronos.com/sport/munyai-morto-record-200-metri-sudafrica_LvOhYbG9MNn4z96MSpDfw"
+  },
+  {
+   "data": "2026-12-25T18:25:15+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Re Carlo e i pericoli dell'IA: \"La tecnologia non deve spegnere la luce dell'uomo\"",
+   "url": "https://www.adnkronos.com/internazionale/esteri/re-carlo-messaggio-natale-intelligenza-artificiale_1KPtouQML8E2UQN2ODlSvk"
+  },
+  {
+   "data": "2026-12-25T17:47:00+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Ciro Grillo: \"Mi piace la politica, mi considero di destra\"",
+   "url": "https://www.adnkronos.com/politica/ciro-grillo-m5s-voto-destra_2MVUEWGTZ00DWXBvVOf2WF"
+  },
+  {
+   "data": "2026-12-25T17:20:47+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "Nexi: 'L'incidente informatico ha coinvolto solo 42 mila transazioni'",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/25/nexi-lincidente-informatico-ha-coinvolto-solo-42-mila-transazioni_d3cafb77-85cc-4c9d-8218-a037a0c11bfd.html"
+  },
+  {
+   "data": "2026-12-25T17:18:58+00:00",
+   "fonte": "ANSA",
+   "titolo": "Otto appuntamenti a Greccio, dove nacque il primo presepe del mondo",
+   "url": "https://www.ansa.it/canale_viaggi/regione/umbria/2026/12/23/otto-appuntamenti-a-greccio-dove-nacque-il-primo-presepe-del-mondo_090104e0-5dd2-4e76-923d-23c79ddd7e24.html"
+  },
+  {
+   "data": "2026-12-25T17:11:00+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Alpinista bloccato sul Cervino, salvato con elicottero in extremis",
+   "url": "https://www.adnkronos.com/cronaca/cervino-alpinista-salvataggio-elicottero_2opjaSbVkhT1K5WBaOCVSt"
+  },
+  {
+   "data": "2026-12-25T17:10:05+00:00",
+   "fonte": "ANSA",
+   "titolo": "\"Buon Natale a tutti\", gli auguri di Kimi Antonelli e George Russell",
+   "url": "https://www.ansa.it/sito/videogallery/sport/2026/12/25/buon-natale-a-tutti-gli-auguri-di-kimi-antonelli-e-george-russell_b77408f3-20fc-4dc0-be7b-945a7a2c134c.html"
+  },
+  {
+   "data": "2026-12-25T17:01:26+00:00",
+   "fonte": "ANSA",
+   "titolo": "Vasco Rossi: 'Buon divertimento a tutti e buon 2027, l'anno del Giubileo Rock'",
+   "url": "https://www.ansa.it/sito/notizie/cultura/2026/12/25/vasco-rossi-buon-divertimento-a-tutti-e-buon-2027-lanno-del-giubileo_015be01e-1a62-4084-96bc-5587c656d18b.html"
+  },
+  {
+   "data": "2026-12-25T16:48:50+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "Il vescovo di Padova Cipolla celebra la messa di Natale per i detenuti",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/25/il-vescovo-di-padova-cipolla-celebra-la-messa-di-natale-per-i-detenuti_414409b8-f9b9-4478-9b5a-bdfe41f04d48.html"
+  },
+  {
+   "data": "2026-12-25T16:39:26+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "Donna completamente nuda gettata fuori da un'auto davanti all'Ospedale di Parma",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/25/donna-completamente-nuda-gettata-fuori-da-unauto-davanti-allospedale-di-parma_e19e227d-8183-415e-98af-7f6b05612991.html"
+  },
+  {
+   "data": "2026-12-25T16:35:10+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "Incendio nel centro storico di Como, 22 persone sfollate",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/25/incendio-nel-centro-storico-di-como-22-persone-sfollate_072eb5a7-022c-4ce9-932f-22232597f7fe.html"
+  },
+  {
+   "data": "2026-12-25T16:32:19+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "Valanga sul passo Fedaia sommerge auto, incolumi gli occupanti",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/25/valanga-sul-passo-fedaia-sommerge-auto-incolumi-gli-occupanti_8d135f92-720e-46c6-82fc-5a5f852f0cf7.html"
+  },
+  {
+   "data": "2026-12-25T16:28:49+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Empoli, madre di cinque figli tenta il suicidio dopo lo sfratto: salvata dalla polizia",
+   "url": "https://www.adnkronos.com/cronaca/empoli-sfratto-suicidio-polizia_4ZmbXCqnovfmy3xoTLe0bX"
+  },
+  {
+   "data": "2026-12-25T16:22:42+00:00",
+   "fonte": "ANSA",
+   "titolo": "Re Carlo III: 'Le nuove tecnologie non devono eclissare la nostra umanità'",
+   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/25/re-carlo-iii-le-nuove-tecnologie-non-devono-eclissare-la-nostra-umanita_5e22eaaa-9622-4f23-95b3-ebe80f1560ed.html"
+  },
+  {
+   "data": "2026-12-25T15:46:00+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Taranto, autista del bus aggredito: \"Colpito con inaudita violenza\"",
+   "url": "https://www.adnkronos.com/cronaca/taranto-autista-bus-aggressione-24-dicembre_1AvM4uWb3lNimqjK856Zgh"
+  },
+  {
+   "data": "2026-12-25T15:24:00+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Nexi, attacco informatico il 10 dicembre: \"Rubati dati ma non c'è allarme per operazioni con carte\"",
+   "url": "https://www.adnkronos.com/economia/nexi-furto-carte-codice-cvv_6QhpKEBBg0yDTGssCtBQyh"
+  },
+  {
+   "data": "2026-12-25T15:16:53+00:00",
+   "fonte": "ANSA",
+   "titolo": "Neve, vento e piogge torrenziali: il maltempo si abbatte sugli Usa a Natale",
+   "url": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/25/neve-vento-e-piogge-torrenziali-il-maltempo-si-abbatte-sugli-usa-a-natale_8a5428f0-c98d-47ec-8d66-a3671da35c19.html"
   },
   {
    "data": "2026-12-25T15:04:51+00:00",
@@ -35,18 +161,6 @@
    "url": "https://www.adnkronos.com/internazionale/esteri/copilota-volo-hostess-denver-boston_4OYIzOxiypLu23r0CROsx8"
   },
   {
-   "data": "2026-12-25T14:06:43+00:00",
-   "fonte": "ANSA",
-   "titolo": "Stubb: 'Era un missile russo l'oggetto abbattuto la notte del 23 dicembre'",
-   "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/25/stubb-il-drone-abbattuto-la-notte-del-23-dicembre-era-un-missile-russo_ea1dbc12-445c-4a59-8fcf-7fe7288209f2.html"
-  },
-  {
-   "data": "2026-12-25T13:37:41+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Valanga sul passo Fedaia sommerge auto, incolumi gli occupanti",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/25/valanga-sul-passo-fedaia-sommerge-auto-incolumi-gli-occupanti_8d135f92-720e-46c6-82fc-5a5f852f0cf7.html"
-  },
-  {
    "data": "2026-12-25T13:11:00+00:00",
    "fonte": "ADNKRONOS",
    "titolo": "Morto Riccardo Pizzuti, il 'cattivo' dei film di Bud Spencer e Terence Hill aveva 91 anni",
@@ -65,130 +179,16 @@
    "url": "https://www.adnkronos.com/sport/il-2026-di-sinner-tra-trionfi-e-infortunio_5ciScqWQxgA9QCay9uNTL0"
   },
   {
-   "data": "2026-12-25T12:47:32+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Nexi: 'Rilevato un accesso non autorizzato a uno dei nostri sistemi'",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/25/nexi-rilevato-un-accesso-non-autorizzato-a-uno-dei-nostri-sistemi_3db81a23-5e27-455f-a1ac-50130164f292.html"
-  },
-  {
-   "data": "2026-12-25T12:34:30+00:00",
+   "data": "2026-12-25T12:34:00+00:00",
    "fonte": "ADNKRONOS",
    "titolo": "Ragusa, 49enne muore soffocato da boccone durante cena vigilia Natale",
    "url": "https://www.adnkronos.com/cronaca/ragusa-morto-boocone-natale_3VtDnSrKj0vr6C9XM9MemF"
-  },
-  {
-   "data": "2026-12-25T12:01:56+00:00",
-   "fonte": "ANSA",
-   "titolo": "Ultime ore di tregua per il Natale tra Russia e Ucraina. Mosca denuncia violazioni",
-   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/25/trump-ho-sentito-putin-e-zelensky-speriamo-che-laccordo-regga_12ec7d40-7b00-41e9-8cfd-852f03b403bf.html"
-  },
-  {
-   "data": "2026-12-25T11:44:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Finlandia, Stubb: \"Due giorni fa abbattuto missile russo carico di esplosivo\"",
-   "url": "https://www.adnkronos.com/internazionale/esteri/finlandia-missile-russia-abbattuto_4m4HmPcyCthaX9qbMA9M2h"
-  },
-  {
-   "data": "2026-12-25T11:37:43+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Il ritorno di Brignone, il bis di Sinner a Wimbledon, il trionfo di Antonelli: lo sport italiano e le sue 5 cartoline dal 2026",
-   "url": "https://www.adnkronos.com/sport/brignone-sinner-antonelli-milano-cortina-coppa-davis-2026-sport-momenti_2tTapasRfzCEecp3JD9Iiy"
-  },
-  {
-   "data": "2026-12-25T11:30:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Natale, da Meloni a Schlein: gli auguri dei politici italiani sui social",
-   "url": "https://www.adnkronos.com/politica/natale-auguri-social-politici-italiani_2WwnZnAfN3XgPR9fZj8DfT"
-  },
-  {
-   "data": "2026-12-25T10:53:25+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Incendio nel centro storico di Como, 22 persone sfollate",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/25/incendio-nel-centro-storico-di-como-22-persone-sfollate_072eb5a7-022c-4ce9-932f-22232597f7fe.html"
   },
   {
    "data": "2026-12-25T10:41:28+00:00",
    "fonte": "ANSA",
    "titolo": "Si spara ancora a Napoli, nella notte colpi d'arma da fuoco anche a Posillipo",
    "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/25/si-spara-ancora-a-napoli-nella-notte-colpi-darma-da-fuoco-anche-a-posillipo_ee03ccd3-1c81-40eb-a90e-fddfe94452f8.html"
-  },
-  {
-   "data": "2026-12-25T10:37:29+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Boxing Day in Premier League, quando si gioca? Programma, orari e dove vederlo in tv",
-   "url": "https://www.adnkronos.com/sport/boxing-day-premier-league-quando-gioca-programma-orari-dove-vederla-tv_658MMqT9CuR7Yy8BVZcZTw"
-  },
-  {
-   "data": "2026-12-25T10:28:58+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Salah, il post con 'Buon Natale' infiamma X: \"Sei musulmano, perché lo fai?\"",
-   "url": "https://www.adnkronos.com/sport/salah-post-x-buon-natale_4onhGluTcZa46vyvyOHy8S"
-  },
-  {
-   "data": "2026-12-25T10:27:50+00:00",
-   "fonte": "ANSA",
-   "titolo": "Duplice femminicidio, il 30 autopsia su Fatima Lmouden",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/25/duplice-femminicidio-il-30-autopsia-su-fatima-lmouden_8e45bd8d-3786-4c0d-b3a9-2bd6005fc74e.html"
-  },
-  {
-   "data": "2026-12-25T10:15:12+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Jake Paul finisce ko, un'altra sconfitta per il pugile youtuber",
-   "url": "https://www.adnkronos.com/sport/jake-paul-ko-match-doumbe_4uAwQKPvJd6Fbt21NCs1hQ"
-  },
-  {
-   "data": "2026-12-25T10:10:11+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Mobili, elettrodomestici e musica: tutti i bonus in Manovra per il 2027",
-   "url": "https://www.adnkronos.com/economia/bonus-manovra-2027-mobili-elettrodomestici-musica_58rVB8YeGQcHfbT1gCveiW"
-  },
-  {
-   "data": "2026-12-25T09:31:25+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Patriarca Venezia, 'il presepe guarisce dalla tentazione di essere al posto di Dio'",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/25/patriarca-venezia-il-presepe-guarisce-dalla-tentazione-di-essere-al-posto-di-dio_68392e68-62e5-4252-aa32-04db8f49592e.html"
-  },
-  {
-   "data": "2026-12-25T09:25:25+00:00",
-   "fonte": "ANSA",
-   "titolo": "Media, 'violenti scontri a Taiz in Yemen tra Houthi e coalizione saudita'",
-   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/25/media-violenti-scontri-a-taiz-in-yemen-tra-houthi-e-coalizione-saudita_182c48df-ba6b-49ea-9e5d-1d46adf9733e.html"
-  },
-  {
-   "data": "2026-12-25T09:24:30+00:00",
-   "fonte": "ANSA",
-   "titolo": "Almeno 115 morti e 12 dispersi dopo le inondazioni a Kinshasa",
-   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/25/almeno-115-morti-e-12-dispersi-dopo-le-inondazioni-a-kinshasa_00222f40-5a5c-402f-aee5-379570429fc6.html"
-  },
-  {
-   "data": "2026-12-25T08:49:33+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Duplice femminicidio, la madre ha rivelato dove viveva la figlia",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/24/duplice-femminicidio-la-madre-ha-rivelato-dove-viveva-la-figlia_01f926d1-f7b8-4cd0-98f2-6f422c7bc0c2.html"
-  },
-  {
-   "data": "2026-12-25T08:47:26+00:00",
-   "fonte": "ANSA",
-   "titolo": "Scontro frontale tra due automobili nel Trevigiano, due morti e due feriti",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/25/scontro-tra-due-automobili-nel-trevigiano-due-morti-e-due-feriti_18ebcef1-b53e-45a4-874a-1a9e334c3d78.html"
-  },
-  {
-   "data": "2026-12-25T08:32:14+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Visita del comandante Luongo in Medio Oriente",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/25/visita-del-comandante-luongo-in-medio-oriente_7356fe8f-14c8-4a02-829f-9d39f4e24a64.html"
-  },
-  {
-   "data": "2026-12-25T00:26:34+00:00",
-   "fonte": "ANSA",
-   "titolo": "Il Natale com'era e come è, le nuove abitudini di festeggiarlo",
-   "url": "https://www.ansa.it/canale_lifestyle/notizie/societa_diritti/2026/12/24/il-natale-comera-e-come-e-le-nuove-abitudini-di-festeggiarlo_0f339d3e-ed3c-4981-a322-5917fdcde51f.html"
-  },
-  {
-   "data": "2026-12-24T20:33:30+00:00",
-   "fonte": "ANSA",
-   "titolo": "L'Iss: 'L'influenza cresce ma il Covid continua a circolare, 740mila casi da novembre'",
-   "url": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/24/iss-influenza-cresce-ma-covid-continua-a-circolare-740mila-casi-da-novembre_6bba7c06-005e-406e-b34c-dd3096e45742.html"
   }
  ]
 }
