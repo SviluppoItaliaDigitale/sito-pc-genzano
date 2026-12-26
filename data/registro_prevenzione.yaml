@@ -23,6 +23,22 @@
 # repository (data/allerta.json) che documentano apertura e chiusura dell'allerta.
 
 voci:
+  # Apertura: commit 5e3940311 (verde→gialla, 18/12 00:04)
+  # Chiusura: commit 9feba683c (gialla→verde, 21/12 14:48)
+  - data_evento: "2026-12-18"
+    livello_massimo: "gialla"
+    interventi_durante: 7
+    tipo: "Allerta gialla — rischio idrogeologico"
+    zona: "Zona F — Bacini Costieri Sud (Genzano)"
+    fonte_allerta: "Bollettino di criticità DPC/Regione Lazio del 17 dicembre 2026 (validità 18 dicembre), con allerta mantenuta fino al rientro a verde nel primo pomeriggio del 21 dicembre."
+    azioni:
+      - "Pubblicazione automatica della pre-allerta dal giorno precedente e dell'allerta sui canali del sito: barra in homepage, pagina Allerte meteo, pagina di emergenza essenziale e feed CAP."
+      - "Monitoraggio automatico dei bollettini DPC/Regione Lazio fino al rientro a verde, registrato nel primo pomeriggio del 21 dicembre."
+    esito: "Durante la validità dell'allerta il Gruppo ha registrato sette interventi. Il 19 dicembre: un albero pericolante nell'asilo comunale di via Tevere, su richiesta del Comune. Il 20 dicembre: un palo telefonico pericolante in via Fatebenefratelli, tre allagamenti stradali (via Stati Uniti d'America, via San Carlino, Tangenziale) e un sopralluogo in via Diana per un albero segnalato, che non è stato individuato. Il 21 dicembre, in mattinata: un albero a terra in via Stati Uniti d'America. Non risultano feriti documentati sui canali del Gruppo."
+    fonte_esito: "Registro interventi del Gruppo (dati aggregati negli open data del sito) e storico pubblico del sistema di allertamento."
+    articolo: "/comunicazioni/2026-12-20-allagamenti-palo-albero-interventi/"
+    articolo_titolo: "Strade allagate, un palo e un albero pericolanti: gli interventi del 20 dicembre"
+
   # Apertura: commit 5ad1bc4ee (verde→gialla, 25/11 00:04)
   # Chiusura: commit 9af6c479e (gialla→verde, 26/11 14:59)
   - data_evento: "2026-11-25"
