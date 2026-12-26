@@ -5,190 +5,190 @@
    "https://www.ansa.it/sito/notizie/cronaca/cronaca_rss.xml",
    "https://www.adnkronos.com/RSS_PrimaPagina.xml"
   ],
-  "generato": "2026-12-26T06:45:04+00:00",
+  "generato": "2026-12-26T13:46:47+00:00",
   "nota": "Titoli e link dai feed RSS pubblici delle agenzie, con attribuzione. Copia locale per lettura same-origin dalla Sala situazioni."
  },
  "count": 30,
  "notizie": [
   {
-   "data": "2026-12-26T06:38:51+00:00",
-   "fonte": "ANSA",
-   "titolo": "'Nave da guerra degli Usa al largo delle coste di Cuba'",
-   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/26/reuters-nave-da-guerra-usa-al-largo-delle-coste-di-cuba_3b3bd11b-d9d8-4731-85eb-3b2ccbcb1ec6.html"
+   "data": "2026-12-26T13:25:13+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "Scontro tra moto e auto, morto 51enne in Friuli",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/scontro-tra-moto-e-auto-morto-51enne-in-friuli_a91b4256-bf0b-479d-b7c1-0e511e2d9508.html"
   },
   {
-   "data": "2026-12-26T06:37:12+00:00",
+   "data": "2026-12-26T13:24:06+00:00",
+   "fonte": "ANSA",
+   "titolo": "Trovato morto Jonatan Bartoletti detto Scompiglio, fantino del Palio di Siena",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/trovato-morto-jonatan-bartoletti-detto-scompiglio-fantino-del-palio-di-siena_1e578a2e-a2c7-4c2c-aa9f-db5809b5b9c9.html"
+  },
+  {
+   "data": "2026-12-26T13:22:16+00:00",
+   "fonte": "ANSA",
+   "titolo": "Zelensky: 'Mosca sta preparando un nuovo massiccio attacco contro l'Ucraina'. Russia: 'L'operazione speciale continua dopo la tregua'",
+   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/26/-mosca-loperazione-speciale-militare-continua-dopo-la-tregua.-bombardata-kiev-_d9c22943-32d4-4e66-8aa3-a6e06fd9b38d.html"
+  },
+  {
+   "data": "2026-12-26T12:41:00+00:00",
    "fonte": "ADNKRONOS",
-   "titolo": "Cuba, sirene e timori a Guantanamo per l'attacco degli Stati Uniti",
-   "url": "https://www.adnkronos.com/internazionale/esteri/cuba-usa-attacco-trump-guantanamo_4y2FYOKDkG6A96kOIyDNGJ"
+   "titolo": "Tragedia a Campo Felice, pedone travolto e ucciso da uno spazzaneve",
+   "url": "https://www.adnkronos.com/cronaca/campo-felice-pedone-morto-spazzaneve_2c8BAzPcFzaoSIoJzlsm5N"
   },
   {
-   "data": "2026-12-26T06:35:08+00:00",
+   "data": "2026-12-26T12:32:34+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "Appalti: Pd chiede dimissione assessori coinvolti in Friuli",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/appalti-pd-chiede-dimissione-assessori-coinvolti-in-friuli_e036821a-6c08-40a5-988a-c27081d2956c.html"
+  },
+  {
+   "data": "2026-12-26T12:24:53+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Hilary Swank mamma per la terza volta a 52 anni: \"Il più bel regalo di Natale\"",
+   "url": "https://www.adnkronos.com/spettacoli/hilary-swank-terzo-figlio-52-anni_77zQyFiQRDNDXgkLk4PMKV"
+  },
+  {
+   "data": "2026-12-26T12:21:31+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "Ferito a Milano, l'uomo colpito con una pistola spara silicone di metallo",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/ferito-con-un-coltello-conficcato-nella-fronte-a-milano-e-grave_5953cd5c-1474-4542-a19b-6a95214a97b7.html"
+  },
+  {
+   "data": "2026-12-26T12:14:50+00:00",
    "fonte": "ANSA",
-   "titolo": "Nave da guerra Usa avvistata a 12 km da Cuba",
-   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/25/pechino-agli-usa-cessi-le-minacce-di-ricorso-alla-forza-contro-cuba_d446ca55-bd2a-48a6-87df-1375163d8fa2.html"
+   "titolo": "Iran: 'Monitoriamo le mosse di Trump-Eisenkot'",
+   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/26/iran-monitoriamo-le-mosse-di-trump-eisenkot_58227234-a872-475a-8d64-e3f1a5cd073e.html"
   },
   {
-   "data": "2026-12-26T06:28:42+00:00",
+   "data": "2026-12-26T12:12:47+00:00",
    "fonte": "ANSA",
-   "titolo": "Conclusa la tregua di Natale tra la Russia e l'Ucraina, bombardata Kiev",
-   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/26/conclusa-la-tregua-di-natale-tra-la-russia-e-lucraina-bombardata-kiev_d9c22943-32d4-4e66-8aa3-a6e06fd9b38d.html"
+   "titolo": "Studente 19enne rapinato e accoltellato da una banda di ragazzi a Termini",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/studente-19enne-rapinato-e-accoltellato-da-una-banda-di-ragazzi-a-termini_766687a2-cc42-4194-9115-2901e1d70590.html"
   },
   {
-   "data": "2026-12-26T00:01:21+00:00",
+   "data": "2026-12-26T12:11:55+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "Accoltellato in strada a Livorno, 18enne in codice rosso",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/accoltellato-in-strada-a-livorno-18enne-in-codice-rosso_a091b0ac-6aae-462a-975d-269978e64049.html"
+  },
+  {
+   "data": "2026-12-26T12:06:00+00:00",
+   "fonte": "ANSA",
+   "titolo": "Il Papa, 'troppe volte si chiede la pace ma si vuole la guerra'",
+   "url": "https://www.ansa.it/vaticano/notizie/2026/12/26/il-papa-troppe-volte-si-chiede-la-pace-ma-si-vuole-la-guerra_d0815523-aad8-4f8b-88c7-8f36b6a725a9.html"
+  },
+  {
+   "data": "2026-12-26T11:56:49+00:00",
+   "fonte": "ANSA",
+   "titolo": "Meteo, pericolo valanghe su tutto l'arco alpino dopo le intense nevicate",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/meteo-pericolo-valanghe-su-tutto-larco-alpino-dopo-le-intense-nevicate_df7278f0-b9f8-452d-8762-4d6b9af6f4e0.html"
+  },
+  {
+   "data": "2026-12-26T11:43:43+00:00",
+   "fonte": "ANSA",
+   "titolo": "Díaz-Canel: \"Se qualcuno fa un passo falso con Cuba troverà l'inferno\"",
+   "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/26/diaz-canel-se-qualcuno-fa-un-passo-falso-con-cuba-trovera-linferno_86946c23-2558-4265-93bf-5d09b39f887d.html"
+  },
+  {
+   "data": "2026-12-26T11:43:26+00:00",
+   "fonte": "ANSA",
+   "titolo": "In Ecuador almeno 17 morti nelle frane causate dal maltempo",
+   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/26/ecuador-almeno-17-morti-nelle-frane-causate-dal-maltempo_1c716e40-7194-44e7-9231-cb58e203f70d.html"
+  },
+  {
+   "data": "2026-12-26T11:23:00+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Trovato morto Jonatan Bartoletti detto Scompiglio, il fantino del palio di Siena aveva 45 anni",
+   "url": "https://www.adnkronos.com/cronaca/fantino-palio-siena-jonatan-bartoletti-scompiglio_5A69rNcoYrHNC9gT1pQo8m"
+  },
+  {
+   "data": "2026-12-26T11:05:47+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Roma, studente 19enne rapinato e accoltellato da 10 giovani a Termini",
+   "url": "https://www.adnkronos.com/cronaca/roma-19-accoltellato-banda_7EgTxDmGy7Jqzc2syN1v7f"
+  },
+  {
+   "data": "2026-12-26T11:05:19+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "Studente 19enne rapinato e accoltellato da banda di ragazzi a Termini",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/studente-19enne-rapinato-e-accoltellato-da-banda-di-ragazzi-a-termini_fd47d541-4423-4cf8-8500-ffbcbe4c35c7.html"
+  },
+  {
+   "data": "2026-12-26T11:03:29+00:00",
+   "fonte": "ANSA",
+   "titolo": "Duplice femminicidio, convalidato l'arresto del 49enne",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/duplice-femminicidio-convalidato-larresto-del-49enne_ba3dcd0e-6363-415c-8cb8-34ac821cea99.html"
+  },
+  {
+   "data": "2026-12-26T10:55:42+00:00",
+   "fonte": "ANSA",
+   "titolo": "Una cascata luminosa e fuochi d'artificio per Babbo Natale in canoa sul Tevere",
+   "url": "https://www.ansa.it/umbria/notizie/2026/12/26/una-cascata-luminosa-e-fuochi-dartificio-per-babbo-natale-in-canoa-sul_04b7b00c-2a6a-4cfc-99b9-d1e59c8e0c6d.html"
+  },
+  {
+   "data": "2026-12-26T10:54:03+00:00",
+   "fonte": "ANSA",
+   "titolo": "In Brasile almeno 14 morti nell'incendio di una casa di riposo",
+   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/26/in-brasile-almeno-14-morti-nellincendio-di-una-casa-di-riposo_4d040369-292c-4902-bd2b-3cc6cb47bf10.html"
+  },
+  {
+   "data": "2026-12-26T10:53:59+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Crans Montana, il messaggio choc di Jessica Moretti ai dipendenti: \"Attenti con le stelline o il locale brucia\"",
+   "url": "https://www.adnkronos.com/cronaca/crans-montana-messaggio-jessica-moretti_7wgawjAukqNgsPgpGWQJKu"
+  },
+  {
+   "data": "2026-12-26T10:20:12+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Ascolti tv, 'Stanotte a… Palermo' vince il prime time di Natale",
+   "url": "https://www.adnkronos.com/spettacoli/ascolti-tv-25-dicembre-natale_7IFQXwZnHRw6dUPrc4b5dz"
+  },
+  {
+   "data": "2026-12-26T10:05:11+00:00",
+   "fonte": "ANSA",
+   "titolo": "Padre, madre e figlio di 8 anni morti intossicati nel Cagliaritano",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/padre-madre-e-figlio-di-8-anni-morti-intossicati-nel-cagliaritano_8839a765-3e80-47c6-a22e-9856f0753d61.html"
+  },
+  {
+   "data": "2026-12-26T09:57:07+00:00",
+   "fonte": "ANSA",
+   "titolo": "Donazione multiorgano a Frosinone. Trapianti a Bergamo, Palermo e Roma",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/donazione-multiorgano-a-frosinone.-trapianti-a-bergamo-palermo-e-roma_99c1b2eb-7c02-4246-ba1f-132928d9189c.html"
+  },
+  {
+   "data": "2026-12-26T09:24:42+00:00",
+   "fonte": "ANSA",
+   "titolo": "'Pellegrinaggio' di turisti a Casere nonostante il rischio valanghe",
+   "url": "https://www.ansa.it/trentino/notizie/2026/12/26/pellegrinaggio-di-turisti-a-casere-nonostante-il-rischio-valanghe_69a941a0-9f00-4489-a86b-586f4bd10840.html"
+  },
+  {
+   "data": "2026-12-26T09:06:26+00:00",
    "fonte": "ANSA",
    "titolo": "Si rompe il ghiaccio, turisti italiani finiscono nel lago di St. Moritz",
    "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/26/si-rompe-il-ghiaccio-turisti-italiani-finiscono-nel-lago-di-st.-moritz_b3f2d89b-730f-473c-9cb2-28d016c45e3d.html"
   },
   {
-   "data": "2026-12-25T23:14:37+00:00",
+   "data": "2026-12-26T09:05:32+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "'Bentornati al Sud' è il film più visto del 25 dicembre",
+   "url": "https://www.adnkronos.com/spettacoli/box-office-natale-bentornati-sud_4zrryASswzjpGuLIz0Wu57"
+  },
+  {
+   "data": "2026-12-26T09:01:39+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "'Last Christmas' nella storia, primo brano al numero uno in classifica per il terzo Natale",
+   "url": "https://www.adnkronos.com/spettacoli/last-christmas-record-classifica-natale_4yTOHE0g78MlMoN6A7rCT3"
+  },
+  {
+   "data": "2026-12-26T08:48:53+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Napoli, raccoglie petardo inesploso: amputata una mano a un 13enne di Tufino",
+   "url": "https://www.adnkronos.com/cronaca/napoli-petardo-13enne-mano_4sHsZIjW14hNgv5QDBycZV"
+  },
+  {
+   "data": "2026-12-26T08:41:12+00:00",
    "fonte": "ANSA CRONACA",
-   "titolo": "Si rompe il ghiaccio, turisti italiani finiscono nel lago di St. Moritz",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/si-rompe-il-ghiaccio-turisti-italiani-finiscono-nel-lago-di-st.-moritz_4d140a73-8288-4232-a521-780f530bf094.html"
-  },
-  {
-   "data": "2026-12-25T23:03:10+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "St. Moritz, il ghiaccio del lago cede: turisti italiani feriti",
-   "url": "https://www.adnkronos.com/internazionale/esteri/st-moritz-lago-turisti-italiani_6zg3tXP3eSmkPr2woDBmm2"
-  },
-  {
-   "data": "2026-12-25T22:08:49+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Incidente stradale nell'Astigiano, gravissimo un bimbo di 4 anni",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/25/incidente-stradale-nellastigiano-gravissimo-un-bimbo-di-4-anni_bd5a767c-f417-4b10-a975-3d2833df2e42.html"
-  },
-  {
-   "data": "2026-12-25T21:01:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Ucraina, tregua di Natale scade e Russia colpisce Kiev: subito attacco con missili",
-   "url": "https://www.adnkronos.com/internazionale/esteri/ucraina-russia-tregua-natale-guerra-news_6wjnbGB3FTwxj4KJ8pmSoK"
-  },
-  {
-   "data": "2026-12-25T20:25:48+00:00",
-   "fonte": "ANSA",
-   "titolo": "'Israele ha fissato al 15 aprile la scadenza per smantellare Hamas'",
-   "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/25/israele-ha-fissato-al-15-aprile-la-scadenza-per-smantellare-hamas_cb51a1e9-6199-422b-9d08-0bcd998a0e6f.html"
-  },
-  {
-   "data": "2026-12-25T19:26:17+00:00",
-   "fonte": "ANSA",
-   "titolo": "Nexi: 'Rilevato un accesso non autorizzato a uno dei nostri sistemi'",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/25/nexi-rilevato-un-accesso-non-autorizzato-a-uno-dei-nostri-sistemi_3db81a23-5e27-455f-a1ac-50130164f292.html"
-  },
-  {
-   "data": "2026-12-25T18:45:38+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "E' morto Munyai, il re sudafricano dei 200 metri: aveva detto sì ai 'Giochi del doping'",
-   "url": "https://www.adnkronos.com/sport/munyai-morto-record-200-metri-sudafrica_LvOhYbG9MNn4z96MSpDfw"
-  },
-  {
-   "data": "2026-12-25T18:25:15+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Re Carlo e i pericoli dell'IA: \"La tecnologia non deve spegnere la luce dell'uomo\"",
-   "url": "https://www.adnkronos.com/internazionale/esteri/re-carlo-messaggio-natale-intelligenza-artificiale_1KPtouQML8E2UQN2ODlSvk"
-  },
-  {
-   "data": "2026-12-25T17:47:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Ciro Grillo: \"Mi piace la politica, mi considero di destra\"",
-   "url": "https://www.adnkronos.com/politica/ciro-grillo-m5s-voto-destra_2MVUEWGTZ00DWXBvVOf2WF"
-  },
-  {
-   "data": "2026-12-25T17:20:47+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Nexi: 'L'incidente informatico ha coinvolto solo 42 mila transazioni'",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/25/nexi-lincidente-informatico-ha-coinvolto-solo-42-mila-transazioni_d3cafb77-85cc-4c9d-8218-a037a0c11bfd.html"
-  },
-  {
-   "data": "2026-12-25T17:18:58+00:00",
-   "fonte": "ANSA",
-   "titolo": "Otto appuntamenti a Greccio, dove nacque il primo presepe del mondo",
-   "url": "https://www.ansa.it/canale_viaggi/regione/umbria/2026/12/23/otto-appuntamenti-a-greccio-dove-nacque-il-primo-presepe-del-mondo_090104e0-5dd2-4e76-923d-23c79ddd7e24.html"
-  },
-  {
-   "data": "2026-12-25T17:11:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Alpinista bloccato sul Cervino, salvato con elicottero in extremis",
-   "url": "https://www.adnkronos.com/cronaca/cervino-alpinista-salvataggio-elicottero_2opjaSbVkhT1K5WBaOCVSt"
-  },
-  {
-   "data": "2026-12-25T17:10:05+00:00",
-   "fonte": "ANSA",
-   "titolo": "\"Buon Natale a tutti\", gli auguri di Kimi Antonelli e George Russell",
-   "url": "https://www.ansa.it/sito/videogallery/sport/2026/12/25/buon-natale-a-tutti-gli-auguri-di-kimi-antonelli-e-george-russell_b77408f3-20fc-4dc0-be7b-945a7a2c134c.html"
-  },
-  {
-   "data": "2026-12-25T17:01:26+00:00",
-   "fonte": "ANSA",
-   "titolo": "Vasco Rossi: 'Buon divertimento a tutti e buon 2027, l'anno del Giubileo Rock'",
-   "url": "https://www.ansa.it/sito/notizie/cultura/2026/12/25/vasco-rossi-buon-divertimento-a-tutti-e-buon-2027-lanno-del-giubileo_015be01e-1a62-4084-96bc-5587c656d18b.html"
-  },
-  {
-   "data": "2026-12-25T16:48:50+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Il vescovo di Padova Cipolla celebra la messa di Natale per i detenuti",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/25/il-vescovo-di-padova-cipolla-celebra-la-messa-di-natale-per-i-detenuti_414409b8-f9b9-4478-9b5a-bdfe41f04d48.html"
-  },
-  {
-   "data": "2026-12-25T16:39:26+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Donna completamente nuda gettata fuori da un'auto davanti all'Ospedale di Parma",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/25/donna-completamente-nuda-gettata-fuori-da-unauto-davanti-allospedale-di-parma_e19e227d-8183-415e-98af-7f6b05612991.html"
-  },
-  {
-   "data": "2026-12-25T16:35:10+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Incendio nel centro storico di Como, 22 persone sfollate",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/25/incendio-nel-centro-storico-di-como-22-persone-sfollate_072eb5a7-022c-4ce9-932f-22232597f7fe.html"
-  },
-  {
-   "data": "2026-12-25T16:32:19+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Valanga sul passo Fedaia sommerge auto, incolumi gli occupanti",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/25/valanga-sul-passo-fedaia-sommerge-auto-incolumi-gli-occupanti_8d135f92-720e-46c6-82fc-5a5f852f0cf7.html"
-  },
-  {
-   "data": "2026-12-25T16:28:49+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Empoli, madre di cinque figli tenta il suicidio dopo lo sfratto: salvata dalla polizia",
-   "url": "https://www.adnkronos.com/cronaca/empoli-sfratto-suicidio-polizia_4ZmbXCqnovfmy3xoTLe0bX"
-  },
-  {
-   "data": "2026-12-25T16:22:42+00:00",
-   "fonte": "ANSA",
-   "titolo": "Re Carlo III: 'Le nuove tecnologie non devono eclissare la nostra umanità'",
-   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/25/re-carlo-iii-le-nuove-tecnologie-non-devono-eclissare-la-nostra-umanita_5e22eaaa-9622-4f23-95b3-ebe80f1560ed.html"
-  },
-  {
-   "data": "2026-12-25T15:46:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Taranto, autista del bus aggredito: \"Colpito con inaudita violenza\"",
-   "url": "https://www.adnkronos.com/cronaca/taranto-autista-bus-aggressione-24-dicembre_1AvM4uWb3lNimqjK856Zgh"
-  },
-  {
-   "data": "2026-12-25T15:24:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Nexi, attacco informatico il 10 dicembre: \"Rubati dati ma non c'è allarme per operazioni con carte\"",
-   "url": "https://www.adnkronos.com/economia/nexi-furto-carte-codice-cvv_6QhpKEBBg0yDTGssCtBQyh"
-  },
-  {
-   "data": "2026-12-25T15:16:53+00:00",
-   "fonte": "ANSA",
-   "titolo": "Neve, vento e piogge torrenziali: il maltempo si abbatte sugli Usa a Natale",
-   "url": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/25/neve-vento-e-piogge-torrenziali-il-maltempo-si-abbatte-sugli-usa-a-natale_8a5428f0-c98d-47ec-8d66-a3671da35c19.html"
-  },
-  {
-   "data": "2026-12-25T15:04:51+00:00",
-   "fonte": "ANSA",
-   "titolo": "Il Papa: 'Bambini in Ucraina e Gaza ancora avvolti da buio e freddo'",
-   "url": "https://www.ansa.it/vaticano/notizie/2026/12/25/il-papa-guerre-ingiustizie-e-tecnologie-disprezzano-il-volto-umano-_58e2e95f-65c4-4d2a-962b-619938cca9a3.html"
-  },
-  {
-   "data": "2026-12-25T14:53:34+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Bianca Guaccero e Giovanni Pernice si sposano, da Ballando al matrimonio: l'annuncio",
-   "url": "https://www.adnkronos.com/spettacoli/guaccero-pernice-matrimonio-sposi-ballando-annuncio_6DXXM0Cvfow91q9pFhkvXw"
+   "titolo": "Tre morti nel Cagliaritano, sindaca 'perdita immensa, dolore straziante'",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/tre-morti-nel-cagliaritano-sindaca-perdita-immensa-dolore-straziante_95300087-8454-4fd8-b47a-25cfa372189c.html"
   }
  ]
 }
