@@ -61,4 +61,5 @@ Il tema delle alberature a Genzano non è nuovo: a novembre la Giunta ha stanzia
 
 **Cronache locali:**
 
-- Castelli Notizie, 25 e 26 dicembre 2026.
+- [«Notte di paura a Genzano, Olmata chiusa e auto danneggiate dal forte vento: danni in tutti i Castelli Romani», Castelli Notizie, 26 dicembre 2026](https://www.castellinotizie.it/2026/12/26/notte-di-paura-a-genzano-olmata-chiusa-e-auto-danneggiate-dal-forte-vento-danni-in-tutti-i-castelli-romani/)
+- [«Maltempo, Santo Stefano con forti venti di burrasca ai Castelli Romani: Protezioni Civili mobilitate», Castelli Notizie, 25 dicembre 2026](https://www.castellinotizie.it/2026/12/25/maltempo-santo-stefano-con-forti-venti-di-burrasca-ai-castelli-romani-protezioni-civili-mobilitate/)
