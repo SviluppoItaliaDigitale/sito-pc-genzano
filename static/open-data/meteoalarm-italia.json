@@ -1,11 +1,11 @@
 {
  "_snapshot": {
-  "generato": "2026-12-26T13:46:55+00:00",
+  "generato": "2026-12-26T18:28:11+00:00",
   "fonte": "MeteoAlarm — EUMETNET, feed ufficiale per l'Italia",
   "fonte_url": "https://meteoalarm.org/",
   "avvisi": 20,
   "scaduti_scartati": 4,
-  "in_corso": 6,
+  "in_corso": 7,
   "avvertenza": "Quadro nazionale, non sostituisce il bollettino di criticità del Dipartimento della Protezione Civile: per Genzano di Roma fa fede la Zona F del bollettino DPC."
  },
  "avvisi": [
@@ -127,7 +127,7 @@
    "identificativo": "2.49.0.0.380.3.IT.261226101001.030"
   },
   {
-   "in_corso": false,
+   "in_corso": true,
    "regione": "Lombardia",
    "fenomeno": "Nebbia",
    "livello": "gialla",
