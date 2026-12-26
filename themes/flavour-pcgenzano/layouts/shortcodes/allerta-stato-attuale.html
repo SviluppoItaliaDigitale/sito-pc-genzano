@@ -65,7 +65,7 @@
        Si mostra se non è già scaduto al momento della build; il browser lo
        nasconde alla scadenza (data-fine) anche su HTML non ricostruito. */ -}}
 {{- $avvTipo := "" -}}{{- $avvLiv := "" -}}{{- $avvUrl := "" -}}{{- $avvFine := "" -}}
-{{- $avvDal := "" -}}{{- $avvAl := "" -}}{{- $avvInVigore := false -}}
+{{- $avvPeriodo := "" -}}{{- $avvInizio := "" -}}{{- $avvInVigore := false -}}
 {{- with $allerta.avviso_meteo -}}
   {{- $al := index $norm (lower (string (.livello | default ""))) | default (lower (string (.livello | default ""))) -}}
   {{- if and .tipo (in (slice "gialla" "arancione" "rossa") $al) -}}
@@ -76,13 +76,34 @@
         {{- $avvTipo = .tipo -}}{{- $avvLiv = $al -}}{{- $avvUrl = .url | default "" -}}
         {{- $avvFine = $rf.Value.Format "2006-01-02T15:04:05-07:00" -}}
         {{- $giorni := slice "domenica" "lunedì" "martedì" "mercoledì" "giovedì" "venerdì" "sabato" -}}
-        {{- /* Le date del data file portano già lo scarto italiano (+01:00/+02:00). */ -}}{{- $ti := $ri.Value -}}{{- $tf := $rf.Value -}}
-        {{- $avvDal = printf "%s %d %s" (index $giorni (int $ti.Weekday)) $ti.Day (index $mesi (int $ti.Month)) -}}
-        {{- $avvAl = printf "%s %d %s alle %02d:%02d" (index $giorni (int $tf.Weekday)) $tf.Day (index $mesi (int $tf.Month)) $tf.Hour $tf.Minute -}}
+        {{- /* Le date del data file portano già lo scarto italiano (+01:00/+02:00).
+               Le ore di inizio e fine sono stime larghe fatte dallo script
+               (check-avvisi-meteo.py): al cittadino vanno le parole del
+               bollettino («dalla serata», «24-36 ore»), mai quelle ore. */ -}}
+        {{- $ti := $ri.Value -}}{{- $tf := $rf.Value -}}
+        {{- $gi := printf "%s %d %s" (index $giorni (int $ti.Weekday)) $ti.Day (index $mesi (int $ti.Month)) -}}
+        {{- if .validita_dal -}}
+          {{- $avvPeriodo = printf "%s di %s" .validita_dal $gi -}}
+          {{- with .validita_durata }}{{ $avvPeriodo = printf "%s, per %s" $avvPeriodo . }}{{ end -}}
+        {{- else -}}
+          {{- $avvPeriodo = printf "da %s a %s %d %s" $gi (index $giorni (int $tf.Weekday)) $tf.Day (index $mesi (int $tf.Month)) -}}
+        {{- end -}}
+        {{- $avvInizio = $ti.Format "2006-01-02T15:04:05-07:00" -}}
         {{- $avvInVigore = le $ri.Value.Unix now.Unix -}}
       {{- end -}}
     {{- end -}}
   {{- end -}}
+{{- end -}}
+
+{{- /* Oggi verde con un avviso meteo mostrato: «Nessuna allerta» e «Non sono
+       previsti fenomeni significativi» da soli contraddicono il riquadro
+       dell'avviso (segnalazione del 25/12/2026). Stesse parole della barra in
+       homepage; lo script in fondo le aggiorna quando l'avviso comincia o scade. */ -}}
+{{- $titoloStato := $allerta.titolo -}}
+{{- $descStato := $allerta.descrizione -}}
+{{- if and $avvTipo (eq $liv "verde") -}}
+  {{- $titoloStato = "NESSUNA ALLERTA PER RISCHIO IDROGEOLOGICO E IDRAULICO" -}}
+  {{- $descStato = printf "%s l'avviso meteo per %s qui sotto." (cond $avvInVigore "È in vigore" "È previsto") $avvTipo -}}
 {{- end -}}
 
 <div class="card mb-4 allerta-stato allerta-stato-{{ $liv }}" role="region" aria-label="Stato allerta meteo attuale">
@@ -90,13 +111,13 @@
     <div class="d-flex flex-wrap align-items-center mb-2">
       <i class="bi {{ $icon }} fs-3 me-3 allerta-stato-icona" aria-hidden="true"></i>
       <div>
-        <h2 class="h5 mb-0 allerta-stato-titolo">Stato attuale: {{ $allerta.titolo }}</h2>
+        <h2 class="h5 mb-0 allerta-stato-titolo">Stato attuale: <span class="allerta-stato-nome" data-base="{{ $allerta.titolo }}">{{ $titoloStato }}</span></h2>
         {{- $etich := dict "verde" "Codice verde" "gialla" "Allerta gialla" "arancione" "Allerta arancione" "rossa" "Allerta rossa" }}
         <p class="mb-0 small allerta-stato-sotto">{{ index $etich $liv }} · Comune di Genzano di Roma</p>
       </div>
     </div>
-    {{- with $allerta.descrizione }}
-    <p class="mb-2">{{ . }}</p>
+    {{- with $descStato }}
+    <p class="mb-2 allerta-stato-desc" data-base="{{ $allerta.descrizione }}">{{ . }}</p>
     {{- end }}
     {{- if $domaniVisibile }}
     <div class="allerta-stato-domani allerta-stato-domani-{{ $domaniLiv }} mb-3" role="status" aria-label="Pre-allerta meteo per domani">
@@ -106,10 +127,10 @@
     </div>
     {{- end }}
     {{- if $avvTipo }}
-    <div class="allerta-stato-domani allerta-stato-domani-{{ $avvLiv }} mb-3 allerta-stato-avviso" role="status" aria-label="Avviso meteo avverso" data-fine="{{ $avvFine }}">
+    <div class="allerta-stato-domani allerta-stato-domani-{{ $avvLiv }} mb-3 allerta-stato-avviso" role="status" aria-label="Avviso meteo avverso" data-inizio="{{ $avvInizio }}" data-fine="{{ $avvFine }}" data-tipo="{{ $avvTipo }}" data-verde="{{ eq $liv "verde" }}">
       <i class="bi bi-wind me-2" aria-hidden="true"></i>
-      <strong>Avviso meteo {{ if $avvInVigore }}in vigore{{ else }}previsto{{ end }} per {{ $avvTipo }}:</strong>
-      allerta {{ $avvLiv }}, da {{ $avvDal }} fino a {{ $avvAl }}.
+      <strong>Avviso meteo <span class="allerta-stato-avviso-stato">{{ if $avvInVigore }}in vigore{{ else }}previsto{{ end }}</span> per {{ $avvTipo }}:</strong>
+      allerta {{ $avvLiv }}, {{ $avvPeriodo }}.
       {{ if eq $liv "verde" }}Riguarda un rischio diverso da quello idrogeologico, che oggi è verde.{{ end }}
       {{ with $avvUrl }}<a href="{{ . }}" target="_blank" rel="noopener noreferrer">Avviso ufficiale (PDF)<span class="visually-hidden"> (si apre in una nuova finestra)</span></a>{{ end }}
     </div>
@@ -140,10 +161,28 @@
 /* Rivela l'avviso "dato stantio" anche su HTML congelato (deploy fermo),
    valutando sull'orologio del visitatore. Idempotente, no dipendenze. */
 (function () {
-  document.querySelectorAll('.allerta-stato-avviso[data-fine]').forEach(function (el) {
-    var fine = Date.parse(el.getAttribute('data-fine'));
-    if (fine && Date.now() >= fine) el.hidden = true;
-  });
+  /* Previsto, in vigore o scaduto si decide sull'orologio del visitatore, al
+     caricamento e ogni minuto: l'HTML porta lo stato dell'ora della build. */
+  function aggiornaAvvisi() {
+    document.querySelectorAll('.allerta-stato-avviso[data-fine]').forEach(function (el) {
+      var inizio = Date.parse(el.getAttribute('data-inizio'));
+      var fine = Date.parse(el.getAttribute('data-fine'));
+      if (!inizio || !fine) return;
+      var scaduto = Date.now() >= fine;
+      var inVigore = !scaduto && Date.now() >= inizio;
+      el.hidden = scaduto;
+      var stato = el.querySelector('.allerta-stato-avviso-stato');
+      if (stato) stato.textContent = inVigore ? 'in vigore' : 'previsto';
+      if (el.getAttribute('data-verde') !== 'true') return;
+      var card = el.closest('.allerta-stato');
+      var nome = card.querySelector('.allerta-stato-nome');
+      var desc = card.querySelector('.allerta-stato-desc');
+      if (nome) nome.textContent = scaduto ? nome.getAttribute('data-base') : 'NESSUNA ALLERTA PER RISCHIO IDROGEOLOGICO E IDRAULICO';
+      if (desc) desc.textContent = scaduto ? desc.getAttribute('data-base') : (inVigore ? 'È in vigore' : 'È previsto') + ' l\u2019avviso meteo per ' + el.getAttribute('data-tipo') + ' qui sotto.';
+    });
+  }
+  aggiornaAvvisi();
+  setInterval(aggiornaAvvisi, 60000);
   document.querySelectorAll('.allerta-stantia[hidden]').forEach(function (el) {
     var unix = parseInt(el.getAttribute('data-controllo-unix'), 10);
     var soglia = parseInt(el.getAttribute('data-soglia-sec'), 10) || 43200;
