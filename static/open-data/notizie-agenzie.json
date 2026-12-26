@@ -5,22 +5,34 @@
    "https://www.ansa.it/sito/notizie/cronaca/cronaca_rss.xml",
    "https://www.adnkronos.com/RSS_PrimaPagina.xml"
   ],
-  "generato": "2026-12-26T00:41:19+00:00",
+  "generato": "2026-12-26T06:45:04+00:00",
   "nota": "Titoli e link dai feed RSS pubblici delle agenzie, con attribuzione. Copia locale per lettura same-origin dalla Sala situazioni."
  },
  "count": 30,
  "notizie": [
   {
-   "data": "2026-12-26T00:12:04+00:00",
+   "data": "2026-12-26T06:38:51+00:00",
    "fonte": "ANSA",
-   "titolo": "Helsinki, 'Aereo militare russo sospettato di aver violato il nostro spazio aereo\"",
-   "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/25/stubb-il-drone-abbattuto-la-notte-del-23-dicembre-era-un-missile-russo_ea1dbc12-445c-4a59-8fcf-7fe7288209f2.html"
+   "titolo": "'Nave da guerra degli Usa al largo delle coste di Cuba'",
+   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/26/reuters-nave-da-guerra-usa-al-largo-delle-coste-di-cuba_3b3bd11b-d9d8-4731-85eb-3b2ccbcb1ec6.html"
   },
   {
-   "data": "2026-12-26T00:05:31+00:00",
+   "data": "2026-12-26T06:37:12+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Cuba, sirene e timori a Guantanamo per l'attacco degli Stati Uniti",
+   "url": "https://www.adnkronos.com/internazionale/esteri/cuba-usa-attacco-trump-guantanamo_4y2FYOKDkG6A96kOIyDNGJ"
+  },
+  {
+   "data": "2026-12-26T06:35:08+00:00",
    "fonte": "ANSA",
-   "titolo": "Conclusa la tregua in Ucraina, Kiev sotto attacco",
-   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/25/kiev-raid-russo-in-zaporizhzhia-nonostante-le-tregua-una-donna-uccisa_12ec7d40-7b00-41e9-8cfd-852f03b403bf.html"
+   "titolo": "Nave da guerra Usa avvistata a 12 km da Cuba",
+   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/25/pechino-agli-usa-cessi-le-minacce-di-ricorso-alla-forza-contro-cuba_d446ca55-bd2a-48a6-87df-1375163d8fa2.html"
+  },
+  {
+   "data": "2026-12-26T06:28:42+00:00",
+   "fonte": "ANSA",
+   "titolo": "Conclusa la tregua di Natale tra la Russia e l'Ucraina, bombardata Kiev",
+   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/26/conclusa-la-tregua-di-natale-tra-la-russia-e-lucraina-bombardata-kiev_d9c22943-32d4-4e66-8aa3-a6e06fd9b38d.html"
   },
   {
    "data": "2026-12-26T00:01:21+00:00",
@@ -63,12 +75,6 @@
    "fonte": "ANSA",
    "titolo": "Nexi: 'Rilevato un accesso non autorizzato a uno dei nostri sistemi'",
    "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/25/nexi-rilevato-un-accesso-non-autorizzato-a-uno-dei-nostri-sistemi_3db81a23-5e27-455f-a1ac-50130164f292.html"
-  },
-  {
-   "data": "2026-12-25T19:04:18+00:00",
-   "fonte": "ANSA",
-   "titolo": "Pechino agli Usa: 'Cessino le minacce di ricorso alla forza contro Cuba'",
-   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/25/pechino-agli-usa-cessi-le-minacce-di-ricorso-alla-forza-contro-cuba_d446ca55-bd2a-48a6-87df-1375163d8fa2.html"
   },
   {
    "data": "2026-12-25T18:45:38+00:00",
@@ -183,12 +189,6 @@
    "fonte": "ADNKRONOS",
    "titolo": "Bianca Guaccero e Giovanni Pernice si sposano, da Ballando al matrimonio: l'annuncio",
    "url": "https://www.adnkronos.com/spettacoli/guaccero-pernice-matrimonio-sposi-ballando-annuncio_6DXXM0Cvfow91q9pFhkvXw"
-  },
-  {
-   "data": "2026-12-25T14:32:44+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "\"Copilota sta male\": l'allarme del comandante, hostess prende i comandi",
-   "url": "https://www.adnkronos.com/internazionale/esteri/copilota-volo-hostess-denver-boston_4OYIzOxiypLu23r0CROsx8"
   }
  ]
 }
