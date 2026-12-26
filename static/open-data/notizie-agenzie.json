@@ -5,11 +5,53 @@
    "https://www.ansa.it/sito/notizie/cronaca/cronaca_rss.xml",
    "https://www.adnkronos.com/RSS_PrimaPagina.xml"
   ],
-  "generato": "2026-12-25T20:49:45+00:00",
+  "generato": "2026-12-26T00:41:19+00:00",
   "nota": "Titoli e link dai feed RSS pubblici delle agenzie, con attribuzione. Copia locale per lettura same-origin dalla Sala situazioni."
  },
  "count": 30,
  "notizie": [
+  {
+   "data": "2026-12-26T00:12:04+00:00",
+   "fonte": "ANSA",
+   "titolo": "Helsinki, 'Aereo militare russo sospettato di aver violato il nostro spazio aereo\"",
+   "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/25/stubb-il-drone-abbattuto-la-notte-del-23-dicembre-era-un-missile-russo_ea1dbc12-445c-4a59-8fcf-7fe7288209f2.html"
+  },
+  {
+   "data": "2026-12-26T00:05:31+00:00",
+   "fonte": "ANSA",
+   "titolo": "Conclusa la tregua in Ucraina, Kiev sotto attacco",
+   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/25/kiev-raid-russo-in-zaporizhzhia-nonostante-le-tregua-una-donna-uccisa_12ec7d40-7b00-41e9-8cfd-852f03b403bf.html"
+  },
+  {
+   "data": "2026-12-26T00:01:21+00:00",
+   "fonte": "ANSA",
+   "titolo": "Si rompe il ghiaccio, turisti italiani finiscono nel lago di St. Moritz",
+   "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/26/si-rompe-il-ghiaccio-turisti-italiani-finiscono-nel-lago-di-st.-moritz_b3f2d89b-730f-473c-9cb2-28d016c45e3d.html"
+  },
+  {
+   "data": "2026-12-25T23:14:37+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "Si rompe il ghiaccio, turisti italiani finiscono nel lago di St. Moritz",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/si-rompe-il-ghiaccio-turisti-italiani-finiscono-nel-lago-di-st.-moritz_4d140a73-8288-4232-a521-780f530bf094.html"
+  },
+  {
+   "data": "2026-12-25T23:03:10+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "St. Moritz, il ghiaccio del lago cede: turisti italiani feriti",
+   "url": "https://www.adnkronos.com/internazionale/esteri/st-moritz-lago-turisti-italiani_6zg3tXP3eSmkPr2woDBmm2"
+  },
+  {
+   "data": "2026-12-25T22:08:49+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "Incidente stradale nell'Astigiano, gravissimo un bimbo di 4 anni",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/25/incidente-stradale-nellastigiano-gravissimo-un-bimbo-di-4-anni_bd5a767c-f417-4b10-a975-3d2833df2e42.html"
+  },
+  {
+   "data": "2026-12-25T21:01:00+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Ucraina, tregua di Natale scade e Russia colpisce Kiev: subito attacco con missili",
+   "url": "https://www.adnkronos.com/internazionale/esteri/ucraina-russia-tregua-natale-guerra-news_6wjnbGB3FTwxj4KJ8pmSoK"
+  },
   {
    "data": "2026-12-25T20:25:48+00:00",
    "fonte": "ANSA",
@@ -17,22 +59,10 @@
    "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/25/israele-ha-fissato-al-15-aprile-la-scadenza-per-smantellare-hamas_cb51a1e9-6199-422b-9d08-0bcd998a0e6f.html"
   },
   {
-   "data": "2026-12-25T20:23:28+00:00",
-   "fonte": "ANSA",
-   "titolo": "Kiev: raid russo in Zaporizhzhia nonostante le tregua, una donna uccisa",
-   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/25/kiev-raid-russo-in-zaporizhzhia-nonostante-le-tregua-una-donna-uccisa_12ec7d40-7b00-41e9-8cfd-852f03b403bf.html"
-  },
-  {
    "data": "2026-12-25T19:26:17+00:00",
    "fonte": "ANSA",
    "titolo": "Nexi: 'Rilevato un accesso non autorizzato a uno dei nostri sistemi'",
    "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/25/nexi-rilevato-un-accesso-non-autorizzato-a-uno-dei-nostri-sistemi_3db81a23-5e27-455f-a1ac-50130164f292.html"
-  },
-  {
-   "data": "2026-12-25T19:25:27+00:00",
-   "fonte": "ANSA",
-   "titolo": "Stubb: 'Era un missile russo l'oggetto abbattuto la notte del 23 dicembre'",
-   "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/25/stubb-il-drone-abbattuto-la-notte-del-23-dicembre-era-un-missile-russo_ea1dbc12-445c-4a59-8fcf-7fe7288209f2.html"
   },
   {
    "data": "2026-12-25T19:04:18+00:00",
@@ -159,36 +189,6 @@
    "fonte": "ADNKRONOS",
    "titolo": "\"Copilota sta male\": l'allarme del comandante, hostess prende i comandi",
    "url": "https://www.adnkronos.com/internazionale/esteri/copilota-volo-hostess-denver-boston_4OYIzOxiypLu23r0CROsx8"
-  },
-  {
-   "data": "2026-12-25T13:11:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Morto Riccardo Pizzuti, il 'cattivo' dei film di Bud Spencer e Terence Hill aveva 91 anni",
-   "url": "https://www.adnkronos.com/spettacoli/riccardo-pizzuti-terecnde-hill-bud-spencer_5pEQyRHiehlEeORiTn66XQ"
-  },
-  {
-   "data": "2026-12-25T13:08:18+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Venezia, a Natale Venturini visita anziani e Control Room Polizia locale",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/25/venezia-a-natale-venturini-visita-anziani-e-control-room-polizia-locale_3851001a-7303-4d22-90b4-64697a03b87b.html"
-  },
-  {
-   "data": "2026-12-25T13:05:01+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Sinner, l'anno dei record e dello stop: il 2026 tra trionfi e infortunio",
-   "url": "https://www.adnkronos.com/sport/il-2026-di-sinner-tra-trionfi-e-infortunio_5ciScqWQxgA9QCay9uNTL0"
-  },
-  {
-   "data": "2026-12-25T12:34:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Ragusa, 49enne muore soffocato da boccone durante cena vigilia Natale",
-   "url": "https://www.adnkronos.com/cronaca/ragusa-morto-boocone-natale_3VtDnSrKj0vr6C9XM9MemF"
-  },
-  {
-   "data": "2026-12-25T10:41:28+00:00",
-   "fonte": "ANSA",
-   "titolo": "Si spara ancora a Napoli, nella notte colpi d'arma da fuoco anche a Posillipo",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/25/si-spara-ancora-a-napoli-nella-notte-colpi-darma-da-fuoco-anche-a-posillipo_ee03ccd3-1c81-40eb-a90e-fddfe94452f8.html"
   }
  ]
 }

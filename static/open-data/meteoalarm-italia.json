@@ -1,16 +1,16 @@
 {
  "_snapshot": {
-  "generato": "2026-12-25T20:49:55+00:00",
+  "generato": "2026-12-26T00:41:26+00:00",
   "fonte": "MeteoAlarm — EUMETNET, feed ufficiale per l'Italia",
   "fonte_url": "https://meteoalarm.org/",
-  "avvisi": 17,
-  "scaduti_scartati": 10,
-  "in_corso": 12,
+  "avvisi": 20,
+  "scaduti_scartati": 9,
+  "in_corso": 13,
   "avvertenza": "Quadro nazionale, non sostituisce il bollettino di criticità del Dipartimento della Protezione Civile: per Genzano di Roma fa fede la Zona F del bollettino DPC."
  },
  "avvisi": [
   {
-   "in_corso": false,
+   "in_corso": true,
    "regione": "Abruzzo",
    "fenomeno": "Vento",
    "livello": "gialla",
@@ -21,19 +21,6 @@
    "fine": "2026-12-26T11:59:00+00:00",
    "emesso": "2026-12-25T08:35:15+00:00",
    "identificativo": "2.49.0.0.380.3.IT.261225093515.024"
-  },
-  {
-   "in_corso": true,
-   "regione": "Abruzzo",
-   "fenomeno": "Vento",
-   "livello": "gialla",
-   "evento_originale": "Yellow Wind Warning",
-   "severita": "Moderate",
-   "certezza": "Likely",
-   "inizio": "2026-12-25T18:00:00+00:00",
-   "fine": "2026-12-25T23:59:00+00:00",
-   "emesso": "2026-12-25T08:35:15+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.261225093515.023"
   },
   {
    "in_corso": true,
@@ -101,6 +88,45 @@
    "identificativo": "2.49.0.0.380.3.IT.261225093515.037"
   },
   {
+   "in_corso": false,
+   "regione": "Liguria",
+   "fenomeno": "Vento",
+   "livello": "gialla",
+   "evento_originale": "Yellow Wind Warning",
+   "severita": "Moderate",
+   "certezza": "Likely",
+   "inizio": "2026-12-27T12:00:00+00:00",
+   "fine": "2026-12-27T22:59:00+00:00",
+   "emesso": "2026-12-25T08:35:16+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.261225093515.042"
+  },
+  {
+   "in_corso": false,
+   "regione": "Liguria",
+   "fenomeno": "Pioggia",
+   "livello": "gialla",
+   "evento_originale": "Yellow Rain Warning",
+   "severita": "Moderate",
+   "certezza": "Likely",
+   "inizio": "2026-12-27T12:00:00+00:00",
+   "fine": "2026-12-27T17:59:00+00:00",
+   "emesso": "2026-12-25T08:35:16+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.261225093515.041"
+  },
+  {
+   "in_corso": false,
+   "regione": "Liguria",
+   "fenomeno": "Temporali",
+   "livello": "gialla",
+   "evento_originale": "Yellow Thunderstorm Warning",
+   "severita": "Moderate",
+   "certezza": "Likely",
+   "inizio": "2026-12-27T12:00:00+00:00",
+   "fine": "2026-12-27T17:59:00+00:00",
+   "emesso": "2026-12-25T08:35:16+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.261225093515.040"
+  },
+  {
    "in_corso": true,
    "regione": "Lombardia",
    "fenomeno": "Nebbia",
@@ -140,7 +166,7 @@
    "identificativo": "2.49.0.0.380.3.IT.261225093515.044"
   },
   {
-   "in_corso": false,
+   "in_corso": true,
    "regione": "Molise",
    "fenomeno": "Vento",
    "livello": "gialla",
@@ -151,19 +177,6 @@
    "fine": "2026-12-26T17:59:00+00:00",
    "emesso": "2026-12-25T08:35:15+00:00",
    "identificativo": "2.49.0.0.380.3.IT.261225093515.026"
-  },
-  {
-   "in_corso": true,
-   "regione": "Molise",
-   "fenomeno": "Vento",
-   "livello": "gialla",
-   "evento_originale": "Yellow Wind Warning",
-   "severita": "Moderate",
-   "certezza": "Likely",
-   "inizio": "2026-12-25T18:00:00+00:00",
-   "fine": "2026-12-25T23:59:00+00:00",
-   "emesso": "2026-12-25T08:35:15+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.261225093515.025"
   },
   {
    "in_corso": true,
@@ -192,6 +205,32 @@
    "identificativo": "2.49.0.0.380.3.IT.261225093515.029"
   },
   {
+   "in_corso": false,
+   "regione": "Sardegna",
+   "fenomeno": "Pioggia",
+   "livello": "gialla",
+   "evento_originale": "Yellow Rain Warning",
+   "severita": "Moderate",
+   "certezza": "Likely",
+   "inizio": "2026-12-27T18:00:00+00:00",
+   "fine": "2026-12-27T22:59:00+00:00",
+   "emesso": "2026-12-25T08:35:15+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.261225093515.032"
+  },
+  {
+   "in_corso": false,
+   "regione": "Sardegna",
+   "fenomeno": "Temporali",
+   "livello": "gialla",
+   "evento_originale": "Yellow Thunderstorm Warning",
+   "severita": "Moderate",
+   "certezza": "Likely",
+   "inizio": "2026-12-27T18:00:00+00:00",
+   "fine": "2026-12-27T22:59:00+00:00",
+   "emesso": "2026-12-25T08:35:15+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.261225093515.033"
+  },
+  {
    "in_corso": true,
    "regione": "Sardegna",
    "fenomeno": "Vento",
@@ -205,7 +244,7 @@
    "identificativo": "2.49.0.0.380.3.IT.261225093515.034"
   },
   {
-   "in_corso": false,
+   "in_corso": true,
    "regione": "Sicilia",
    "fenomeno": "Vento",
    "livello": "gialla",
