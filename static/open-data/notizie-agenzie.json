@@ -5,28 +5,112 @@
    "https://www.ansa.it/sito/notizie/cronaca/cronaca_rss.xml",
    "https://www.adnkronos.com/RSS_PrimaPagina.xml"
   ],
-  "generato": "2026-12-26T18:28:00+00:00",
+  "generato": "2026-12-26T22:18:10+00:00",
   "nota": "Titoli e link dai feed RSS pubblici delle agenzie, con attribuzione. Copia locale per lettura same-origin dalla Sala situazioni."
  },
  "count": 30,
  "notizie": [
   {
-   "data": "2026-12-26T18:24:31+00:00",
+   "data": "2026-12-26T22:02:33+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Ucraina, Zelensky: \"Russia prepara un massiccio attacco\". Drone sospetto nello spazio aereo polacco",
+   "url": "https://www.adnkronos.com/internazionale/esteri/ucraina-russia-attacco-droni-polonia_4nfHRKNSYs1Btp2em8McJL"
+  },
+  {
+   "data": "2026-12-26T21:51:32+00:00",
    "fonte": "ANSA CRONACA",
+   "titolo": "Incidente nautico in laguna Venezia, muore un trentenne",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/incidente-nautico-in-laguna-venezia-muore-un-trentenne_8e99a7dd-f755-4c5f-a7ef-813f77de7e5d.html"
+  },
+  {
+   "data": "2026-12-26T21:41:00+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Simone Inzaghi operato d'urgenza, il comunicato dell'Al-Hilal: le condizioni e quando tornerà",
+   "url": "https://www.adnkronos.com/sport/simone-inzaghi-operato-come-sta_5DFR23qTvsVVCWbZi3WqQm"
+  },
+  {
+   "data": "2026-12-26T20:30:48+00:00",
+   "fonte": "ANSA",
+   "titolo": "Il Natale com'era e come è, le nuove abitudini di festeggiarlo",
+   "url": "https://www.ansa.it/canale_lifestyle/notizie/societa_diritti/2026/12/24/il-natale-comera-e-come-e-le-nuove-abitudini-di-festeggiarlo_0f339d3e-ed3c-4981-a322-5917fdcde51f.html"
+  },
+  {
+   "data": "2026-12-26T20:25:40+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Pietracatella, il racconto di Alice Di Vita:\"Il 23 dicembre ho cucinato io, il 24 io con zia e mamma\"",
+   "url": "https://www.adnkronos.com/cronaca/giallo-pietracatella-alice-di-vita-racconto-pranzo-vigilia-natale_2qMqDT8pH7ZnVkkeINgHrM"
+  },
+  {
+   "data": "2026-12-26T20:24:07+00:00",
+   "fonte": "ANSA",
    "titolo": "Studente 19enne accoltellato dal branco alla stazione Termini, fermate due persone dai carabinieri",
    "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/studente-19enne-accoltellato-dal-branco-alla-stazione-termini-fermate-due_766687a2-cc42-4194-9115-2901e1d70590.html"
   },
   {
-   "data": "2026-12-26T18:16:45+00:00",
+   "data": "2026-12-26T20:09:12+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "Morte avvelenate, la sorella al Tg1: 'Il 23 ho cucinato io, alla vigilia da zio'",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/morte-avvelenate-la-sorella-al-tg1-il-23-ho-cucinato-io-alla-vigilia-da-zio_018d5e03-b434-49df-b754-e3381d2bf365.html"
+  },
+  {
+   "data": "2026-12-26T19:49:28+00:00",
    "fonte": "ANSA",
    "titolo": "Ultimatum di Israele ad Hamas, 'disarmi per il 15 aprile o sarà guerra'",
    "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/25/israele-ha-fissato-al-15-aprile-la-scadenza-per-smantellare-hamas_cb51a1e9-6199-422b-9d08-0bcd998a0e6f.html"
   },
   {
-   "data": "2026-12-26T18:11:03+00:00",
+   "data": "2026-12-26T19:23:09+00:00",
    "fonte": "ANSA",
    "titolo": "Duplice femminicidio, il medico legale: 'Fatiha è stata colpita con accanimento', resta in carcere il femminicida",
    "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/duplice-femminicidio-i-medici-fatiha-e-stata-colpita-con-accanimento_ba3dcd0e-6363-415c-8cb8-34ac821cea99.html"
+  },
+  {
+   "data": "2026-12-26T19:19:40+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "Nexi denuncia: 'Rubati dati di 42 mila operazioni'. Subito le contromosse",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/25/nexi-rilevato-un-accesso-non-autorizzato-a-uno-dei-nostri-sistemi_3db81a23-5e27-455f-a1ac-50130164f292.html"
+  },
+  {
+   "data": "2026-12-26T19:10:43+00:00",
+   "fonte": "ANSA",
+   "titolo": "Sinner a Sesto senza stampelle per i 50 anni del Palatennis",
+   "url": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/26/sinner-a-sesto-senza-stampelle-per-i-50-anni-del-palatennis_4668b74f-b517-4f9a-bf52-b2a6e6ec820a.html"
+  },
+  {
+   "data": "2026-12-26T19:08:45+00:00",
+   "fonte": "ANSA",
+   "titolo": "Otto appuntamenti a Greccio, dove nacque il primo presepe del mondo",
+   "url": "https://www.ansa.it/canale_viaggi/regione/umbria/2026/12/23/otto-appuntamenti-a-greccio-dove-nacque-il-primo-presepe-del-mondo_090104e0-5dd2-4e76-923d-23c79ddd7e24.html"
+  },
+  {
+   "data": "2026-12-26T18:49:57+00:00",
+   "fonte": "ANSA",
+   "titolo": "Tregua finita, Kiev torna sotto attacco. Mosca: 'La guerra va avanti'",
+   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/26/-mosca-loperazione-speciale-militare-continua-dopo-la-tregua.-bombardata-kiev-_d9c22943-32d4-4e66-8aa3-a6e06fd9b38d.html"
+  },
+  {
+   "data": "2026-12-26T18:46:35+00:00",
+   "fonte": "ANSA",
+   "titolo": "Lo spettro del blitz su Cuba, nave Usa avvistata al largo dell'isola",
+   "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/26/diaz-canel-se-qualcuno-fa-un-passo-falso-con-cuba-trovera-linferno_86946c23-2558-4265-93bf-5d09b39f887d.html"
+  },
+  {
+   "data": "2026-12-26T18:31:06+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Precipita dal parapendio durante il volo tandem, Camilla Leoni muore a 24 anni: illeso il pilota",
+   "url": "https://www.adnkronos.com/cronaca/camilla-leoni-morta-parapendio-cittiglio-varese_4JJP3Njxz301Ni27yE6HXM"
+  },
+  {
+   "data": "2026-12-26T18:29:09+00:00",
+   "fonte": "ANSA",
+   "titolo": "Morto Scompiglio, il fantino 5 volte vincitore del Palio di Siena",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/trovato-morto-jonatan-bartoletti-detto-scompiglio-fantino-del-palio-di-siena_1e578a2e-a2c7-4c2c-aa9f-db5809b5b9c9.html"
+  },
+  {
+   "data": "2026-12-26T18:21:31+00:00",
+   "fonte": "ANSA",
+   "titolo": "Incendio in casa, morti intossicati genitori e bambino di 8 anni",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/padre-madre-e-figlio-di-8-anni-morti-intossicati-nel-cagliaritano_8839a765-3e80-47c6-a22e-9856f0753d61.html"
   },
   {
    "data": "2026-12-26T17:46:29+00:00",
@@ -71,12 +155,6 @@
    "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/26/si-rompe-il-ghiaccio-turisti-italiani-finiscono-nel-lago-di-st.-moritz_b3f2d89b-730f-473c-9cb2-28d016c45e3d.html"
   },
   {
-   "data": "2026-12-26T17:15:52+00:00",
-   "fonte": "ANSA",
-   "titolo": "Studente 19enne accoltellato dal branco alla stazione Termini",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/studente-19enne-rapinato-e-accoltellato-da-una-banda-di-ragazzi-a-termini_766687a2-cc42-4194-9115-2901e1d70590.html"
-  },
-  {
    "data": "2026-12-26T17:09:43+00:00",
    "fonte": "ANSA CRONACA",
    "titolo": "La piccola Concetta morta a Natale, la famiglia accusa i medici",
@@ -101,94 +179,16 @@
    "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/cybersicurezza-nel-2027-inizieremo-a-perdere-fiducia-nel-digitale_91429724-5bbb-4d7c-99d1-37580ce38c5a.html"
   },
   {
-   "data": "2026-12-26T16:54:57+00:00",
-   "fonte": "ANSA",
-   "titolo": "Ucraina: finita la tregua, Kiev di nuovo sotto attacco e senz'acqua",
-   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/26/-mosca-loperazione-speciale-militare-continua-dopo-la-tregua.-bombardata-kiev-_d9c22943-32d4-4e66-8aa3-a6e06fd9b38d.html"
-  },
-  {
    "data": "2026-12-26T16:50:54+00:00",
    "fonte": "ANSA CRONACA",
    "titolo": "Una mandibola al titanio su misura, 18enne può riaprire la bocca",
    "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/una-mandibola-al-titanio-su-misura-18enne-puo-riaprire-la-bocca_c4f10bbd-ffc3-4a63-8508-ad1f0a4099f4.html"
   },
   {
-   "data": "2026-12-26T16:28:24+00:00",
-   "fonte": "ANSA",
-   "titolo": "Trump valuta l'offensiva, nave da guerra Usa al largo di Cuba",
-   "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/26/diaz-canel-se-qualcuno-fa-un-passo-falso-con-cuba-trovera-linferno_86946c23-2558-4265-93bf-5d09b39f887d.html"
-  },
-  {
    "data": "2026-12-26T16:13:40+00:00",
    "fonte": "ANSA CRONACA",
    "titolo": "Duplice femminicidio, 'Fatiha colpita con accanimento'",
    "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/duplice-femminicidio-fatiha-colpita-con-accanimento_d3e1d2ae-328c-4e88-9147-e1e32b76cd92.html"
-  },
-  {
-   "data": "2026-12-26T16:11:47+00:00",
-   "fonte": "ANSA",
-   "titolo": "Il Papa: 'Ipocrita chi chiede la pace ma vuole la guerra'",
-   "url": "https://www.ansa.it/vaticano/notizie/2026/12/26/il-papa-troppe-volte-si-chiede-la-pace-ma-si-vuole-la-guerra_d0815523-aad8-4f8b-88c7-8f36b6a725a9.html"
-  },
-  {
-   "data": "2026-12-26T16:06:05+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Jonatan Bartoletti detto Scompiglio: chi era il fantino del Palio Siena trovato morto a 45 anni",
-   "url": "https://www.adnkronos.com/cronaca/jonatan-bartoletti-detto-scompiglio-fantino-palio-chi-era_7exRHjjKrAxsYE4p1UT87Y"
-  },
-  {
-   "data": "2026-12-26T15:59:40+00:00",
-   "fonte": "ANSA",
-   "titolo": "Aumentano i casi di Covid, i ricoveri ospedalieri in crescita del 10%",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/ricoveri-ospedalieri-per-il-covid-in-aumento-toccano-il-10_92d4b01a-47f3-4f23-ab03-25be0cc437ab.html"
-  },
-  {
-   "data": "2026-12-26T15:36:36+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Gualtieri istituisce una commissione su sicurezza monopattini",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/gualtieri-istituisce-una-commissione-su-sicurezza-monopattini_4515750c-557e-463d-a79e-4e651833c536.html"
-  },
-  {
-   "data": "2026-12-26T15:26:04+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Missile degli Houthi su Riad: 2 donne morte e 24 feriti dopo l'intercettazione",
-   "url": "https://www.adnkronos.com/internazionale/esteri/arabia-saudita-missile-houthi-riad-morti-feriti_5wmXFYAXFU3NMeqFmmzXlX"
-  },
-  {
-   "data": "2026-12-26T15:06:06+00:00",
-   "fonte": "ANSA",
-   "titolo": "L'esercito yemenita: '7 morti e 60 feriti in un raid Houthi su una scuola con sfollati a Taiz'",
-   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/26/lesercito-yemenita-7-morti-e-60-feriti-in-raid-houthi-su-scuola-con-sfollati-a-taiz_e67d5adf-c1f2-4af8-ab33-65c0a72872af.html"
-  },
-  {
-   "data": "2026-12-26T15:00:48+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Rissa in centro storico a Crotone a Natale, lo sdegno del Comune",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/rissa-in-centro-storico-a-crotone-a-natale-lo-sdegno-del-comune_40dc829b-203b-4cb4-8b7f-8d7a074ee6bd.html"
-  },
-  {
-   "data": "2026-12-26T14:55:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Ucraina, Zelensky: \"Russia prepara grande offensiva per fine anno\". Morti e feriti in raid dopo tregua di Natale",
-   "url": "https://www.adnkronos.com/internazionale/esteri/ucraina-russia-newsoggi-26-dicembre_1wcRxKR2DbLYHBA7lQlDUx"
-  },
-  {
-   "data": "2026-12-26T14:23:29+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Muore investito da uno spazzaneve in manovra a Campo Felice",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/muore-investito-da-uno-spazzaneve-in-manovra-a-campo-felice_8113ac1c-fb6d-4bfd-811f-74f49bbe75d5.html"
-  },
-  {
-   "data": "2026-12-26T14:10:12+00:00",
-   "fonte": "ANSA",
-   "titolo": "Addio a Luciana Arrighi, regina della scenografia storica",
-   "url": "https://www.ansa.it/sito/notizie/cultura/2026/12/26/addio-a-luciana-arrighi-regina-della-scenografia-storica_4d7c565a-e202-4ffc-8217-28c9ff38244f.html"
-  },
-  {
-   "data": "2026-12-26T14:07:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Duplice femminicidio, scena muta di El Haouzi davanti ai giudici: convalidato l'arresto",
-   "url": "https://www.adnkronos.com/cronaca/duplice-femminicidiola-spezia_2WHv0GpS1vxJp4aRPBgzMP"
   }
  ]
 }
