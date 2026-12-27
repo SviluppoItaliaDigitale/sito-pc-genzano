@@ -1,17 +1,17 @@
 {
-  "aggiornato": "2026-12-27T00:05",
+  "aggiornato": "2026-12-27T01:05",
   "data_lunga": "domenica 27 dicembre 2026",
-  "aggiornato_label": "domenica 27 dicembre 2026, ore 00:05",
+  "aggiornato_label": "domenica 27 dicembre 2026, ore 01:05",
   "alba": "07:35",
   "tramonto": "16:45",
   "corrente": {
-    "temp": 6.5,
-    "percepita": 3.2,
+    "temp": 6.8,
+    "percepita": 3.6,
     "cielo": "Sereno",
     "icona": "<g><line x1=\"44.8\" y1=\"28.0\" x2=\"52.8\" y2=\"28.0\" stroke=\"#f6a800\" stroke-width=\"5.1\" stroke-linecap=\"round\"/><line x1=\"39.9\" y1=\"39.9\" x2=\"45.5\" y2=\"45.5\" stroke=\"#f6a800\" stroke-width=\"5.1\" stroke-linecap=\"round\"/><line x1=\"28.0\" y1=\"44.8\" x2=\"28.0\" y2=\"52.8\" stroke=\"#f6a800\" stroke-width=\"5.1\" stroke-linecap=\"round\"/><line x1=\"16.1\" y1=\"39.9\" x2=\"10.5\" y2=\"45.5\" stroke=\"#f6a800\" stroke-width=\"5.1\" stroke-linecap=\"round\"/><line x1=\"11.2\" y1=\"28.0\" x2=\"3.2\" y2=\"28.0\" stroke=\"#f6a800\" stroke-width=\"5.1\" stroke-linecap=\"round\"/><line x1=\"16.1\" y1=\"16.1\" x2=\"10.5\" y2=\"10.5\" stroke=\"#f6a800\" stroke-width=\"5.1\" stroke-linecap=\"round\"/><line x1=\"28.0\" y1=\"11.2\" x2=\"28.0\" y2=\"3.2\" stroke=\"#f6a800\" stroke-width=\"5.1\" stroke-linecap=\"round\"/><line x1=\"39.9\" y1=\"16.1\" x2=\"45.5\" y2=\"10.5\" stroke=\"#f6a800\" stroke-width=\"5.1\" stroke-linecap=\"round\"/><circle cx=\"28.0\" cy=\"28.0\" r=\"16.0\" fill=\"#f6a800\"/></g>",
-    "umidita": 58,
-    "vento": 7,
-    "raffiche": 14
+    "umidita": 52,
+    "vento": 5,
+    "raffiche": 12
   },
   "giorni": [
     {
@@ -22,7 +22,7 @@
       "tmin": 6,
       "pioggia": 25,
       "pioggia_mm": 0,
-      "raffiche": 35,
+      "raffiche": 28,
       "uv": 2,
       "uv_label": "basso"
     },
@@ -34,7 +34,7 @@
       "tmin": 6,
       "pioggia": 23,
       "pioggia_mm": 0,
-      "raffiche": 31,
+      "raffiche": 27,
       "uv": 2,
       "uv_label": "basso"
     },
@@ -59,7 +59,7 @@
       "pioggia": 8,
       "pioggia_mm": 0,
       "raffiche": 69,
-      "uv": 1,
+      "uv": 2,
       "uv_label": "basso"
     }
   ],
@@ -86,7 +86,7 @@
     {
       "nome": "Latina",
       "tmax": 14,
-      "tmin": 3,
+      "tmin": 4,
       "cielo": "Coperto"
     },
     {
