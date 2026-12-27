@@ -14,19 +14,19 @@ allegati: []
 draft: false
 ---
 
-Sono passati **ventidue anni** da quel 26 dicembre 2004. La **mattina di Santo Stefano** resta una delle date scolpite nella memoria mondiale dei disastri naturali. Alle **7:58 ora locale** (le **2:58** del mattino in Italia), al largo della costa nord-occidentale di **Sumatra**, in Indonesia, una scossa sismica di **magnitudo 9.1** — fra le più potenti mai registrate — agitò il fondo dell'**Oceano Indiano** per **oltre otto minuti**.
+Sono passati **ventidue anni** da quel 26 dicembre 2004. La **mattina di Santo Stefano** resta una delle date scolpite nella memoria mondiale dei disastri naturali. Alle **7:58 ora locale** (le **1:58** di notte in Italia), al largo della costa nord-occidentale di **Sumatra**, in Indonesia, una scossa sismica di **magnitudo 9.1** — fra le più potenti mai registrate — agitò il fondo dell'**Oceano Indiano** per **oltre otto minuti**.
 
 {{< foto src="/images/2026-evento-tsunami-2004-onda.webp"
          alt="L'onda di tsunami che colpisce le coste dell'Oceano Indiano il 26 dicembre 2004"
          caption="Oceano Indiano, 26 dicembre 2004. Un terremoto di magnitudo 9,1 al largo di Sumatra genera un maremoto: oltre 230.000 morti in 14 paesi. Da quell'evento nasce il sistema globale di allerta tsunami." >}}
 
-Il sisma sollevò un tratto di fondale lungo **1.200 chilometri** generando uno **tsunami** che si propagò in tutte le direzioni alla velocità di un aereo di linea, **800 chilometri orari**. Le onde raggiunsero le coste in tempi diversi: **15 minuti** ad Aceh (Sumatra), **2 ore** in Sri Lanka e Thailandia, **4 ore** in India e Maldive, **7 ore** in Africa orientale.
+Il sisma sollevò un tratto di fondale lungo **1.200 chilometri** generando uno **tsunami** che si propagò in tutte le direzioni alla velocità di un aereo di linea, **800 chilometri orari**. Le onde raggiunsero le coste in tempi diversi: **15 minuti** ad Aceh (Sumatra), circa **2 ore** in Sri Lanka, Thailandia e India, **7 ore** in Africa orientale.
 
-In totale, **14 Paesi** affacciati sull'Oceano Indiano furono colpiti. Il bilancio finale fu spaventoso: **oltre 230.000 vittime**, di cui **170.000 nella sola Indonesia** (la provincia di Aceh fu devastata fino a 5 chilometri dall'acqua), **35.000 in Sri Lanka**, **18.000 in India**, **8.000 in Thailandia**. Più di **1.700.000 sfollati**. **Centinaia di migliaia di turisti europei** in vacanza nelle località costiere asiatiche furono colpiti: morirono **543 italiani**, **552 svedesi**, **544 tedeschi**, oltre 100 cittadini di numerosi altri Paesi.
+In totale, **14 Paesi** affacciati sull'Oceano Indiano furono colpiti. Il bilancio finale fu spaventoso: **oltre 230.000 vittime**, di cui **170.000 nella sola Indonesia** (la provincia di Aceh fu devastata fino a 5 chilometri dall'acqua), **35.000 in Sri Lanka**, **18.000 in India**, **8.000 in Thailandia**. Più di **1.700.000 sfollati**. Morirono anche molti **turisti stranieri** in vacanza nelle località di mare, fra cui centinaia di svedesi e di tedeschi e decine di italiani.
 
-L'**Oceano Indiano**, prima del 26 dicembre 2004, **non aveva un sistema di allerta tsunami**. Per il **Pacifico** esisteva il PTWS (Pacific Tsunami Warning System), creato dopo lo tsunami del 1960 in Cile. Ma sull'Oceano Indiano gli tsunami "non erano un rischio statisticamente rilevante" e nessuno aveva costruito un sistema di rilevamento e allertamento. La conseguenza fu che, anche dopo la registrazione sismica del sisma, **non c'era nessuna catena operativa** per avvisare le coste della Thailandia, dello Sri Lanka e dell'India in tempo utile.
+L'**Oceano Indiano**, prima del 26 dicembre 2004, **non aveva un sistema di allerta tsunami**. Per il **Pacifico** esisteva il PTWS (Pacific Tsunami Warning System), creato dopo lo tsunami del 1960 in Cile. Ma sull'Oceano Indiano gli tsunami erano considerati un rischio remoto e nessuno aveva costruito un sistema di rilevamento e allertamento. La conseguenza fu che, anche dopo la registrazione sismica del sisma, **non c'era nessuna catena operativa** per avvisare le coste della Thailandia, dello Sri Lanka e dell'India in tempo utile.
 
-Ventidue anni dopo, l'Oceano Indiano ha un sistema di allerta tsunami funzionante, e la lezione del 2004 ha **trasformato** la cultura mondiale del rischio costiero. Il sistema italiano di allertamento tsunami — **SiAM** dell'INGV — è un erede tecnico-operativo di quel cambiamento globale.
+Ventidue anni dopo, l'Oceano Indiano ha un sistema di allerta tsunami funzionante, e la lezione del 2004 ha **trasformato** la cultura mondiale del rischio costiero. Il sistema italiano di allertamento maremoti, il **SiAM**, in cui lavorano Dipartimento della Protezione Civile, INGV e ISPRA, è figlio anche di quel cambiamento.
 
 ## Cosa è successo davvero
 
@@ -40,7 +40,7 @@ L'evento ebbe anche **impatti diplomatici e umanitari** straordinari: la più gr
 
 ## La lezione: il sistema globale di allerta tsunami
 
-Il 2004 dimostrò che **gli oceani non hanno confini**: un terremoto in Indonesia uccide turisti svedesi in Thailandia e bambini somali in Africa orientale. Le **agenzie ONU** — in particolare la **Commissione Oceanografica Intergovernativa (IOC)** dell'**UNESCO** — riunirono decine di Paesi e nel 2005 lanciarono il programma di **Indian Ocean Tsunami Warning System (IOTWMS)**, oggi pienamente operativo.
+Il 2004 dimostrò che **gli oceani non hanno confini**: un terremoto in Indonesia uccide turisti svedesi in Thailandia e bambini somali in Africa orientale. Le **agenzie ONU** — in particolare la **Commissione Oceanografica Intergovernativa (IOC)** dell'**UNESCO** — riunirono decine di Paesi e nel 2005 lanciarono il programma di **Indian Ocean Tsunami Warning and Mitigation System (IOTWMS)**, oggi pienamente operativo.
 
 Il sistema poggia su:
 
@@ -60,19 +60,22 @@ Dopo il 2004, l'Italia ha costruito progressivamente:
 - Il **Sistema di Allertamento Maremoti — SiAM**, parte del Servizio Nazionale di Protezione Civile.
 - I **Piani di emergenza tsunami** per i Comuni costieri più esposti (Sicilia orientale, Calabria, Puglia ionica, Eolie, basso Tirreno).
 - La sperimentazione di **IT-alert** per il maremoto, prorogata fino al 31 dicembre 2026: per ora sui telefoni arrivano solo messaggi di prova.
-- **Esercitazioni periodiche** — fra cui la grande esercitazione **TwiST** (Tsunami Wave In Sicily Test) e altre — che testano la catena operativa completa.
+- **Esercitazioni periodiche** — fra cui la grande esercitazione **TwiST** (Tidal Wave In Southern Tyrrhenian Sea) e altre — che testano la catena operativa completa.
 
-A livello internazionale, il NEAMTWS organizza ogni due anni l'esercitazione **NEAMWave**, a cui partecipano tutti i Paesi membri (oltre 30) per testare l'allerta e la risposta.
+A livello internazionale, il NEAMTWS organizza periodicamente l'esercitazione **NEAMWave**, a cui i Paesi membri possono partecipare per provare l'allerta e la risposta.
 
 ## Cosa deve sapere il cittadino oggi
 
-Per chi vive o visita le coste italiane (e di altri Paesi affacciati sul Mediterraneo o oltre):
+Per chi vive o visita le coste, in Italia e all'estero, valgono le regole della campagna **Io non rischio**:
 
-1. **Conoscere i segnali naturali di tsunami**: scossa sismica forte, mare che si ritira improvvisamente lasciando il fondale scoperto (spesso prima dell'arrivo dell'onda principale), boato anomalo dal mare, comportamento insolito di animali (uccelli che fuggono verso l'interno).
-2. **Se uno di questi segnali si verifica**: NON aspettare l'allerta ufficiale. **Sali subito in alto** (colline, edifici di almeno tre piani, terrazzi). **Allontanati dalla costa di almeno 1 chilometro**.
-3. **Non scendere mai a osservare**: lo tsunami arriva in pochi minuti, e le onde possono essere precedute o seguite da onde più grandi.
-4. **Resta in alto per almeno due ore** dopo l'arrivo delle prime onde: il treno d'onda continua, e le onde successive possono essere maggiori.
-5. **Ascolta i canali ufficiali** (radio, Comune, Prefettura) per sapere quando si può tornare verso la costa.
+1. **Riconosci i segnali**: un forte terremoto, sentito di persona o di cui hai notizia; il mare che si ritira all'improvviso oppure sale rapidamente, o una grande onda lungo tutto l'orizzonte; un rumore cupo e crescente dal mare, come di un treno o di un aereo a bassa quota.
+2. **Allontanati subito** se ricevi un messaggio di allerta o se riconosci anche uno solo di questi segnali, senza aspettare altre conferme: raggiungi a piedi l'area elevata più vicina (una collina o i piani alti di un edificio) per la via di fuga più rapida e avvisa chi ti sta vicino. **Non usare l'automobile**.
+3. **Non scendere mai a guardare** il mare.
+4. **Resta al sicuro**: la prima onda può non essere la più grande. Torna verso la costa solo quando le autorità lo consentono.
+5. **In barca**: ascolta i comunicati radio; se hai notizia di un terremoto sulla costa o in mare, portati al largo; se sei in porto, lascia la barca e raggiungi un posto elevato.
+6. **Informati prima**: chiedi al Comune il Piano di protezione civile, con le zone pericolose, le vie di evacuazione e le aree di attesa.
+
+Altre indicazioni sono nella nostra pagina [Maremoto: cosa fare al mare](/rischi-prevenzione/maremoto/).
 
 Per chi viaggia all'estero in aree a rischio (Asia sud-orientale, Pacifico, Caraibi), le **schede di sicurezza** dei Comuni costieri internazionali e le **app turistiche** delle agenzie locali sono riferimenti utili. Anche la **Farnesina** (sito Viaggiare Sicuri) include informazioni di rischio per Paese.
 
@@ -84,7 +87,7 @@ Per il rischio sismico locale del nostro territorio, vedi [Rischio sismico](/ris
 
 ## In ricordo
 
-Le **oltre 230.000 vittime** dello tsunami del 26 dicembre 2004 sono ricordate ogni anno nei 14 Paesi colpiti, con cerimonie nazionali e internazionali. Ad **Aceh**, in Indonesia, è stato costruito un **museo della memoria** con la grande nave da pesca "Apung 1" trasportata per chilometri dalla forza dell'onda e oggi conservata nel punto in cui si fermò.
+Le **oltre 230.000 vittime** dello tsunami del 26 dicembre 2004 sono ricordate ogni anno nei 14 Paesi colpiti, con cerimonie nazionali e internazionali. Ad **Aceh**, in Indonesia, la **PLTD Apung 1**, una grande nave che faceva da centrale elettrica galleggiante, fu trascinata dall'onda per chilometri nella città di Banda Aceh: oggi è un luogo della memoria, nel punto in cui si fermò.
 
 Tra le vittime ci furono anche **decine di cittadini italiani**, per la maggior parte turisti in vacanza in Thailandia, alle Maldive e in Sri Lanka; l'Unità di Crisi del Ministero degli Affari Esteri coordinò le ricerche e il rientro dei connazionali.
 
@@ -106,6 +109,7 @@ Fonti istituzionali:
 
 - [INGV — Centro Allerta Tsunami (CAT)](https://cat.ingv.it/it/).
 - [Dipartimento Protezione Civile — Rischio maremoto e SiAM](https://rischi.protezionecivile.gov.it/it/maremoto-0/).
+- [Io non rischio — Maremoto: cosa fare](https://iononrischio.protezionecivile.gov.it/it/preparati/maremoto/cosa-fare/) (verificato il 27/12/2026).
 - [UNESCO-IOC — Tsunami Programme](https://www.ioc-tsunami.org/).
 - [NEAMTWS — Tsunami Warning System Mediterraneo e Atlantico](https://www.ioc-tsunami.org/).
 - [Farnesina — Viaggiare Sicuri](https://www.viaggiaresicuri.it/).
