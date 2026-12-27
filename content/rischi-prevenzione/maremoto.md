@@ -1,6 +1,6 @@
 ---
 title: "Maremoto: Cosa Fare al Mare"
-dataUltimaRevisione: "2026-06-10"
+dataUltimaRevisione: "2026-12-27"
 description: "Genzano non è sul mare, ma il litorale laziale sì: i segnali di un maremoto, le regole di autoprotezione e il sistema di allertamento SiAM."
 tts: true
 lis_section: "maremoto"
@@ -8,7 +8,7 @@ weight: 11
 toc: true
 # Schema.org HowTo — 3 step PRIMA/DURANTE/DOPO per rich result Google.
 howto_prima: "Quando vai al mare, individua subito i percorsi per allontanarti dalla spiaggia e i punti alti raggiungibili a piedi (edifici solidi a più piani, colline). Tieni il telefono carico. Osserva la segnaletica sul rischio maremoto, presente in molti comuni costieri. Spiega ai bambini la regola di base: se la terra trema o il mare si ritira, ci si allontana subito dall'acqua."
-howto_durante: "Se avverti un terremoto forte o lungo mentre sei sulla costa, o vedi il mare ritirarsi all'improvviso, non aspettare un avviso ufficiale: allontanati subito dalla spiaggia a piedi e raggiungi un punto alto. Non scendere in spiaggia a guardare. Non usare l'auto se non indispensabile: le strade si bloccano. Ricorda che la prima onda può non essere la più grande e che tra un'onda e l'altra possono passare diversi minuti."
+howto_durante: "Se avverti un terremoto forte o lungo mentre sei sulla costa, o vedi il mare ritirarsi all'improvviso, non aspettare un avviso ufficiale: allontanati subito dalla spiaggia a piedi e raggiungi un punto alto. Non scendere in spiaggia a guardare. Non usare l'auto: può diventare una trappola. Ricorda che la prima onda può non essere la più grande e che tra un'onda e l'altra possono passare diversi minuti."
 howto_dopo: "Resta nel punto alto finché le autorità non comunicano il cessato allarme: il pericolo può durare ore. Non tornare sulla spiaggia per recuperare oggetti. Segui solo i canali ufficiali (Protezione Civile, Capitaneria di Porto, Comune). Se qualcuno è ferito o disperso chiama il 112. Non toccare cavi elettrici o detriti instabili portati dall'acqua."
 ---
 
@@ -51,7 +51,8 @@ A questi si aggiunge l'allerta **ufficiale**: il **SiAM** (Sistema di Allertamen
 - **Allontanati subito dalla spiaggia a piedi** e raggiungi un punto alto: non aspettare un messaggio ufficiale, i minuti contano.
 - Se non puoi allontanarti, sali ai **piani alti di un edificio solido** in cemento armato.
 - **Non scendere verso il mare** per guardare l'onda o fotografarla.
-- Evita l'auto se non indispensabile: le strade costiere si bloccano rapidamente.
+- **Non usare l'auto**: può diventare una trappola, perché le strade costiere si bloccano rapidamente.
+- **Se sei in barca**: ascolta i comunicati radio; se hai notizia di un terremoto sulla costa o in mare, portati al largo; se sei in porto, lascia la barca e raggiungi un posto elevato.
 - Aiuta chi è in difficoltà (bambini, anziani, persone con disabilità) solo se puoi farlo senza fermarti nella zona pericolosa.
 
 ## <i class="bi bi-arrow-counterclockwise text-primary me-2" aria-hidden="true"></i>Cosa fare DOPO {#cosa-fare-dopo}
