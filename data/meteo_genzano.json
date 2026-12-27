@@ -1,17 +1,17 @@
 {
-  "aggiornato": "2026-12-27T16:05",
+  "aggiornato": "2026-12-27T17:05",
   "data_lunga": "domenica 27 dicembre 2026",
-  "aggiornato_label": "domenica 27 dicembre 2026, ore 16:05",
+  "aggiornato_label": "domenica 27 dicembre 2026, ore 17:05",
   "alba": "07:35",
   "tramonto": "16:45",
   "corrente": {
-    "temp": 9.1,
-    "percepita": 7.2,
+    "temp": 7.9,
+    "percepita": 6.1,
     "cielo": "Coperto",
     "icona": "<g><g><ellipse cx=\"28.0\" cy=\"33.6\" rx=\"25.8\" ry=\"12.5\" fill=\"#cfd8e0\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><circle cx=\"16.8\" cy=\"28.0\" r=\"11.5\" fill=\"#cfd8e0\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><circle cx=\"36.8\" cy=\"25.6\" r=\"9.9\" fill=\"#cfd8e0\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><circle cx=\"28.0\" cy=\"20.8\" r=\"11.5\" fill=\"#cfd8e0\" stroke=\"#9aa7b4\" stroke-width=\"1\"/></g></g>",
-    "umidita": 81,
-    "vento": 6,
-    "raffiche": 18
+    "umidita": 88,
+    "vento": 5,
+    "raffiche": 14
   },
   "giorni": [
     {
@@ -20,7 +20,7 @@
       "cielo": "Coperto",
       "tmax": 10,
       "tmin": 5,
-      "pioggia": 18,
+      "pioggia": 15,
       "pioggia_mm": 0,
       "raffiche": 31,
       "uv": 2,
@@ -32,7 +32,7 @@
       "cielo": "Coperto",
       "tmax": 12,
       "tmin": 5,
-      "pioggia": 8,
+      "pioggia": 10,
       "pioggia_mm": 0,
       "raffiche": 30,
       "uv": 2,
@@ -56,7 +56,7 @@
       "cielo": "Coperto",
       "tmax": 11,
       "tmin": 6,
-      "pioggia": 21,
+      "pioggia": 14,
       "pioggia_mm": 0.1,
       "raffiche": 68,
       "uv": 1,
