@@ -841,8 +841,8 @@ documenti:
   verdict: ACCESSIBILE
 - path: /manuali/manuale-protezione-civile.pdf
   file: manuale-protezione-civile.pdf
-  size_kb: 906.2
-  sha256: 62bc79fd8b222a2cb941a88fd848b23aa9cfed03e023cb2f2693376cf276ae36
+  size_kb: 906.6
+  sha256: 04394185023c276405162919d0a1e6072d04ce022c82d2aecdb49521775cb427
   searchable: true
   tagged: true
   language: it
