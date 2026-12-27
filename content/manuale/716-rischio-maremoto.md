@@ -15,7 +15,7 @@ Il maremoto — o *tsunami*, termine giapponese ormai universale — è una seri
 La causa più frequente è un **forte terremoto sottomarino** che solleva o abbassa di colpo il fondale, mettendo in movimento l'intera colonna d'acqua sovrastante. Altre cause possibili sono le **frane** sottomarine o costiere e le **eruzioni vulcaniche**. Al largo l'onda è bassa e velocissima; avvicinandosi alla costa rallenta, si accorcia e cresce in altezza, fino a inondare la fascia litoranea. Nel Mediterraneo, dove le sorgenti sismiche sono vicine alle coste, i **tempi di arrivo** possono essere di pochi minuti: è la ragione per cui i segnali naturali contano quanto l'allerta ufficiale.
 
 {{< box tipo="attenzione" titolo="I segnali naturali sono un allarme da non ignorare" >}}
-Sulla costa, tre segnali impongono di **allontanarsi subito** verso l'interno o in alto, senza aspettare comunicazioni: un **terremoto forte** o lungo avvertito vicino al mare; un **ritiro improvviso e anomalo** dell'acqua che scopre il fondale; un **rombo** o un muro d'acqua all'orizzonte. Nel Mediterraneo il tempo per reagire può essere brevissimo: il primo allarme è la natura stessa.
+Sulla costa, anche uno solo di questi segnali impone di **allontanarsi subito** verso l'interno o in alto, senza aspettare comunicazioni: un **terremoto forte**, avvertito vicino al mare o di cui si ha notizia; un **ritiro improvviso e anomalo** dell'acqua che scopre il fondale, o un **rapido innalzamento** del livello del mare; una **grande onda** estesa sull'orizzonte; un **rombo** cupo e crescente dal mare. Nel Mediterraneo il tempo per reagire può essere brevissimo: il primo allarme è la natura stessa.
 {{< /box >}}
 
 ## 7.6.2 Il Sistema di Allertamento nazionale per i Maremoti (SiAM)
