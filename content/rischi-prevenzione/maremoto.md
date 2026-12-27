@@ -8,7 +8,7 @@ weight: 11
 toc: true
 # Schema.org HowTo — 3 step PRIMA/DURANTE/DOPO per rich result Google.
 howto_prima: "Quando vai al mare, individua subito i percorsi per allontanarti dalla spiaggia e i punti alti raggiungibili a piedi (edifici solidi a più piani, colline). Tieni il telefono carico. Osserva la segnaletica sul rischio maremoto, presente in molti comuni costieri. Spiega ai bambini la regola di base: se la terra trema o il mare si ritira, ci si allontana subito dall'acqua."
-howto_durante: "Se avverti un terremoto forte o lungo mentre sei sulla costa, o vedi il mare ritirarsi all'improvviso, non aspettare un avviso ufficiale: allontanati subito dalla spiaggia a piedi e raggiungi un punto alto. Non scendere in spiaggia a guardare. Non usare l'auto: può diventare una trappola. Ricorda che la prima onda può non essere la più grande e che tra un'onda e l'altra possono passare diversi minuti."
+howto_durante: "Se sei sulla costa e avverti un terremoto forte o ne hai notizia, vedi il mare ritirarsi o salire all'improvviso, vedi una grande onda all'orizzonte o senti un rumore cupo e crescente dal mare, basta uno solo di questi segnali: non aspettare un avviso ufficiale, allontanati subito dalla spiaggia a piedi e raggiungi un punto alto. Non scendere in spiaggia a guardare. Non usare l'auto: può diventare una trappola. Ricorda che la prima onda può non essere la più grande e che tra un'onda e l'altra possono passare diversi minuti."
 howto_dopo: "Resta nel punto alto finché le autorità non comunicano il cessato allarme: il pericolo può durare ore. Non tornare sulla spiaggia per recuperare oggetti. Segui solo i canali ufficiali (Protezione Civile, Capitaneria di Porto, Comune). Se qualcuno è ferito o disperso chiama il 112. Non toccare cavi elettrici o detriti instabili portati dall'acqua."
 ---
 
@@ -33,9 +33,12 @@ Per chi vive ai Castelli Romani il rischio non riguarda la casa, ma le abitudini
 
 L'allerta più rapida è quella **naturale**, che percepisci tu stesso:
 
-- **Terremoto forte o lungo** mentre sei sulla costa: è il segnale principale.
-- **Ritiro improvviso del mare**, che lascia in secco un tratto insolitamente ampio di spiaggia o porto.
-- **Rumore anomalo e crescente** proveniente dal mare, simile a un treno.
+- **Terremoto forte**, percepito direttamente o di cui hai avuto notizia.
+- **Ritiro improvviso e insolito del mare**, che lascia in secco un tratto di spiaggia o di porto.
+- **Rapido innalzamento del livello del mare** o **grande onda** estesa su tutto l'orizzonte.
+- **Rumore cupo e crescente** proveniente dal mare, come quello di un treno o di un aereo a bassa quota.
+
+**Ne basta uno solo** per allontanarsi subito. Il mare può anche non ritirarsi prima dell'arrivo dell'onda: non aspettare di vederlo.
 
 A questi si aggiunge l'allerta **ufficiale**: il **SiAM** (Sistema di Allertamento nazionale per i Maremoti, gestito da INGV, ISPRA e Dipartimento della Protezione Civile) dirama i messaggi di allerta alle strutture del Servizio nazionale di protezione civile, che avvisano la popolazione. Per il maremoto [IT-alert](/comunicazioni/2026-05-15-iso-22322-public-warning-it-alert/), il sistema di allarme pubblico sui telefoni, è ancora in sperimentazione fino al 31 dicembre 2026: per ora arrivano solo messaggi di prova.
 
@@ -48,7 +51,7 @@ A questi si aggiunge l'allerta **ufficiale**: il **SiAM** (Sistema di Allertamen
 
 ## <i class="bi bi-exclamation-triangle-fill text-primary me-2" aria-hidden="true"></i>Cosa fare DURANTE {#cosa-fare-durante}
 
-- **Allontanati subito dalla spiaggia a piedi** e raggiungi un punto alto: non aspettare un messaggio ufficiale, i minuti contano.
+- **Allontanati subito dalla spiaggia a piedi** e raggiungi il punto alto che puoi raggiungere più in fretta: non aspettare un messaggio ufficiale, i minuti contano. **Avvisa le persone vicine**.
 - Se non puoi allontanarti, sali ai **piani alti di un edificio solido** in cemento armato.
 - **Non scendere verso il mare** per guardare l'onda o fotografarla.
 - **Non usare l'auto**: può diventare una trappola, perché le strade costiere si bloccano rapidamente.

@@ -5,7 +5,7 @@ layout: "single"
 toc: true
 image: ""
 date: 2026-05-29
-dataUltimaRevisione: "2026-05-29"
+dataUltimaRevisione: "2026-12-27"
 ---
 
 Quando si parla di maremoti si pensa all'oceano Pacifico, ma **anche il Mediterraneo è esposto** e l'Italia, con le sue coste lunghe e abitate, lo è in modo particolare. Questa è la pagina **«materia»**: spiega che cos'è un maremoto, perché si genera e come funziona il sistema che avverte la popolazione. Genzano di Roma non è un comune costiero, ma il maremoto fa parte del catalogo nazionale dei rischi e capirlo aiuta chiunque si trovi al mare.
@@ -60,7 +60,7 @@ Su questo principio si basa il **SiAM, il Sistema di Allertamento nazionale per 
 - l'**ISPRA**, che contribuisce con il monitoraggio del livello del mare;
 - il **Dipartimento della Protezione Civile**, che diffonde i messaggi di allerta al sistema di protezione civile e alla popolazione.
 
-Accanto all'allerta tecnologica resta fondamentale l'**allerta naturale**: se ti trovi sulla costa e avverti un terremoto forte o lungo, oppure vedi il mare ritirarsi improvvisamente, **non aspettare un messaggio ufficiale**. Allontanati subito dalla spiaggia e raggiungi un punto elevato o l'interno. È la regola d'oro insegnata dalla campagna nazionale *Io non rischio — maremoto*.
+Accanto all'allerta tecnologica resta fondamentale l'**allerta naturale**: se ti trovi sulla costa e avverti un terremoto forte o ne hai notizia, vedi il mare ritirarsi o salire all'improvviso, vedi una grande onda all'orizzonte o senti un rumore cupo dal mare, **non aspettare un messaggio ufficiale**. Allontanati subito dalla spiaggia e raggiungi un punto elevato o l'interno. È la regola d'oro insegnata dalla campagna nazionale *Io non rischio — maremoto*.
 
 Fonte: INGV — Centro Allerta Tsunami; ISPRA; DPC.
 
