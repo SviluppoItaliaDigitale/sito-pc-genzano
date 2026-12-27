@@ -1,7 +1,7 @@
 {
  "_snapshot": {
   "fonte": "https://rapidmapping.emergency.copernicus.eu/backend/dashboard-api/public-activations-info/",
-  "generato": "2026-12-27T14:52:35+00:00",
+  "generato": "2026-12-27T23:09:59+00:00",
   "licenza": "Copernicus Emergency Management Service — dati pubblici",
   "nota": "Copia locale: l'API non espone CORS, il browser non può leggerla direttamente."
  },
@@ -18,7 +18,7 @@
    ],
    "eventTime": "2026-12-23T23:00:00",
    "gdacsId": null,
-   "lastUpdate": "2026-12-27T08:29:56.576231",
+   "lastUpdate": "2026-12-27T22:14:08.357396",
    "n_aois": 1,
    "n_products": 0,
    "name": "Flood in Esmeraldas, Ecuador"

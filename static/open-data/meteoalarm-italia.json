@@ -1,10 +1,10 @@
 {
  "_snapshot": {
-  "generato": "2026-12-27T19:29:46+00:00",
+  "generato": "2026-12-27T23:10:07+00:00",
   "fonte": "MeteoAlarm — EUMETNET, feed ufficiale per l'Italia",
   "fonte_url": "https://meteoalarm.org/",
-  "avvisi": 11,
-  "scaduti_scartati": 10,
+  "avvisi": 17,
+  "scaduti_scartati": 4,
   "in_corso": 6,
   "avvertenza": "Quadro nazionale, non sostituisce il bollettino di criticità del Dipartimento della Protezione Civile: per Genzano di Roma fa fede la Zona F del bollettino DPC."
  },
@@ -21,6 +21,19 @@
    "fine": "2026-12-27T23:59:00+00:00",
    "emesso": "2026-12-27T08:54:59+00:00",
    "identificativo": "2.49.0.0.380.3.IT.261227095459.038"
+  },
+  {
+   "in_corso": false,
+   "regione": "Emilia e Romagna",
+   "fenomeno": "Nebbia",
+   "livello": "gialla",
+   "evento_originale": "Yellow Fog Warning",
+   "severita": "Moderate",
+   "certezza": "Likely",
+   "inizio": "2026-12-29T18:00:00+00:00",
+   "fine": "2026-12-29T22:59:00+00:00",
+   "emesso": "2026-12-27T08:54:59+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.261227095459.045"
   },
   {
    "in_corso": false,
@@ -69,6 +82,19 @@
    "evento_originale": "Yellow Fog Warning",
    "severita": "Moderate",
    "certezza": "Likely",
+   "inizio": "2026-12-29T18:00:00+00:00",
+   "fine": "2026-12-29T22:59:00+00:00",
+   "emesso": "2026-12-27T08:54:59+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.261227095459.051"
+  },
+  {
+   "in_corso": false,
+   "regione": "Lombardia",
+   "fenomeno": "Nebbia",
+   "livello": "gialla",
+   "evento_originale": "Yellow Fog Warning",
+   "severita": "Moderate",
+   "certezza": "Likely",
    "inizio": "2026-12-28T18:00:00+00:00",
    "fine": "2026-12-29T09:59:00+00:00",
    "emesso": "2026-12-27T08:54:59+00:00",
@@ -86,6 +112,45 @@
    "fine": "2026-12-28T09:59:00+00:00",
    "emesso": "2026-12-27T08:54:59+00:00",
    "identificativo": "2.49.0.0.380.3.IT.261227095459.049"
+  },
+  {
+   "in_corso": false,
+   "regione": "Marche",
+   "fenomeno": "Nebbia",
+   "livello": "gialla",
+   "evento_originale": "Yellow Fog Warning",
+   "severita": "Moderate",
+   "certezza": "Likely",
+   "inizio": "2026-12-29T18:00:00+00:00",
+   "fine": "2026-12-29T22:59:00+00:00",
+   "emesso": "2026-12-27T08:54:59+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.261227095459.041"
+  },
+  {
+   "in_corso": false,
+   "regione": "Marche",
+   "fenomeno": "Nebbia",
+   "livello": "gialla",
+   "evento_originale": "Yellow Fog Warning",
+   "severita": "Moderate",
+   "certezza": "Likely",
+   "inizio": "2026-12-29T00:00:00+00:00",
+   "fine": "2026-12-29T09:59:00+00:00",
+   "emesso": "2026-12-27T08:54:59+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.261227095459.040"
+  },
+  {
+   "in_corso": false,
+   "regione": "Piemonte",
+   "fenomeno": "Nebbia",
+   "livello": "gialla",
+   "evento_originale": "Yellow Fog Warning",
+   "severita": "Moderate",
+   "certezza": "Likely",
+   "inizio": "2026-12-29T18:00:00+00:00",
+   "fine": "2026-12-29T22:59:00+00:00",
+   "emesso": "2026-12-27T08:54:59+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.261227095459.054"
   },
   {
    "in_corso": false,
@@ -125,6 +190,19 @@
    "fine": "2026-12-28T11:59:00+00:00",
    "emesso": "2026-12-27T08:54:59+00:00",
    "identificativo": "2.49.0.0.380.3.IT.261227095459.039"
+  },
+  {
+   "in_corso": false,
+   "regione": "Veneto",
+   "fenomeno": "Nebbia",
+   "livello": "gialla",
+   "evento_originale": "Yellow Fog Warning",
+   "severita": "Moderate",
+   "certezza": "Likely",
+   "inizio": "2026-12-29T18:00:00+00:00",
+   "fine": "2026-12-29T22:59:00+00:00",
+   "emesso": "2026-12-27T08:54:59+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.261227095459.048"
   },
   {
    "in_corso": false,
