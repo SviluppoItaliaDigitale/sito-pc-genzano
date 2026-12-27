@@ -4,8 +4,8 @@
   "licenza": "CC BY 4.0",
   "periodo": {
     "dal": "2026-04-04",
-    "al": "2026-12-26",
-    "ultimo_numero": "263/2026"
+    "al": "2026-12-27",
+    "ultimo_numero": "264/2026"
   },
   "nota": "Dati PROVVISORI: censiti solo dall'adozione del nuovo gestionale, non coprono l'intero anno (mancano i mesi precedenti). Aggregati e anonimi, senza dati personali.",
   "generato_il": "2026-12-27",
@@ -16,7 +16,7 @@
     },
     {
       "tipologia": "Alberi/Rami su suolo pubblico",
-      "numero_interventi": 84
+      "numero_interventi": 85
     },
     {
       "tipologia": "Evento Locale",
