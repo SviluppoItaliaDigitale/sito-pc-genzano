@@ -373,12 +373,14 @@ def chk_gibs_tematici():
     # (8 giorni di periodo + fino a 16 di latenza NASA). Il limite era 16, ma il
     # 18/12/2026 il dominio di DescribeDomains finiva ancora al 01/12 (17 giorni:
     # il composito del 09/12 non era uscito) con la fonte regolare e leggibile:
-    # falso guasto, limite portato a 24)
+    # falso guasto, limite portato a 24). Il 27/12/2026 il dominio di MODIS_Terra_NDVI_8Day
+    # era fermo al 01/12 (26 giorni, Terra non produce piu' il composito) mentre
+    # VIIRS_NOAA20_NDVI_8Day arrivava al 26/12 con la stessa legenda: livello sostituito)
     livelli = (("VIIRS_Combined_Flood_3-Day", "GoogleMapsCompatible_Level9", 7),
                ("VIIRS_NOAA20_NDSI_Snow_Cover", "GoogleMapsCompatible_Level8", 7),
                ("SMAP_L4_Analyzed_Surface_Soil_Moisture", "GoogleMapsCompatible_Level6", 7),
                ("VIIRS_NOAA21_Land_Surface_Temp_Day", "GoogleMapsCompatible_Level7", 7),
-               ("MODIS_Terra_NDVI_8Day", "GoogleMapsCompatible_Level9", 24),
+               ("VIIRS_NOAA20_NDVI_8Day", "GoogleMapsCompatible_Level8", 24),
                ("MODIS_Combined_Value_Added_AOD", "GoogleMapsCompatible_Level6", 7))
     guasti = []
     for layer, tms, max_giorni in livelli:
