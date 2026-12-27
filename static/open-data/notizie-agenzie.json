@@ -5,190 +5,190 @@
    "https://www.ansa.it/sito/notizie/cronaca/cronaca_rss.xml",
    "https://www.adnkronos.com/RSS_PrimaPagina.xml"
   ],
-  "generato": "2026-12-27T14:52:32+00:00",
+  "generato": "2026-12-27T19:29:38+00:00",
   "nota": "Titoli e link dai feed RSS pubblici delle agenzie, con attribuzione. Copia locale per lettura same-origin dalla Sala situazioni."
  },
  "count": 30,
  "notizie": [
   {
-   "data": "2026-12-27T14:46:06+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Cremona, rissa nella notte di Santo Stefano: 23enne accoltellato, è grave",
-   "url": "https://www.adnkronos.com/cronaca/il-giovane-e-stato-trasportato-in-codice-rosso-allospedale-maggiore-la-lite-scoppiata-poco-prima-della-mezzanotte-avrebbe-coinvolto-tre-ragazzi_3BooSWI1dqL02eJEnXUVzn"
+   "data": "2026-12-27T19:10:25+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "Corteo a Milano a un anno dall'arresto di Hannoun, c'è anche Siher",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/27/corteo-a-milano-a-un-anno-dallarresto-di-hannoun-ce-anche-siher_b33b75b0-4f51-4f72-a909-2c1c887b0797.html"
   },
   {
-   "data": "2026-12-27T14:45:24+00:00",
+   "data": "2026-12-27T19:07:19+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Musetti batte Medvedev e vola in semifinale al Six Kings Slam",
+   "url": "https://www.adnkronos.com/sport/six-kings-slam-musetti-batte-medvedev_24cRQ3VOiZzIY7aiNljFdk"
+  },
+  {
+   "data": "2026-12-27T19:02:23+00:00",
    "fonte": "ANSA",
-   "titolo": "Polizia di Israele, 100 arrestati e 31 poliziotti feriti nelle rivolte antigovernative",
-   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/27/polizia-israele-100-arrestati-e-31-poliziotti-feriti-nelle-rivolte-antigovernative_c24d74a9-c90b-48c3-bd76-483ca3b30b23.html"
+   "titolo": "La Russa lancia l'ipotesi di Meloni al Quirinale, ira del campo largo",
+   "url": "https://www.ansa.it/sito/notizie/politica/2026/12/27/la-russa-per-litalia-vedrei-bene-in-futuro-meloni-presidente-della-repubblica_79d31b65-79b0-4874-a3f6-83a039152a4e.html"
   },
   {
-   "data": "2026-12-27T14:36:19+00:00",
+   "data": "2026-12-27T19:01:04+00:00",
    "fonte": "ADNKRONOS",
-   "titolo": "Pregliasco: \"Serve la vittoria del centrosinistra, pronto a fare il ministro della Salute nel governo Schlein\"",
-   "url": "https://www.adnkronos.com/politica/pregliasco-centrosinistra-governo-schlein-ministro_mo8sgPsziJ5EZmOfrynid"
+   "titolo": "\"Babbo Natale non esiste, Gesù sì\", le parole del parroco a messa e la protesta dei genitori",
+   "url": "https://www.adnkronos.com/cronaca/babbo-natale-messa-parroco-milano_4N4NiBoIYX4kIbB1alY20d"
+  },
+  {
+   "data": "2026-12-27T18:55:00+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Iran, Axios: \"Messaggio di Vance e Bessent a Teheran con proposta di colloqui diretti\"",
+   "url": "https://www.adnkronos.com/internazionale/esteri/iran-usa-negoziati-il-punto-ultime-news-oggi-27-dicembre_5XrGFzlYbnxp2uFHaNU1Ui"
+  },
+  {
+   "data": "2026-12-27T18:38:17+00:00",
+   "fonte": "ANSA",
+   "titolo": "Eisenkot colpisce in Libano, ucciso il comandante militare di Hezbollah",
+   "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/eisenkot-colpisce-in-libano-ucciso-il-comandante-militare-di-hezbollah_df327c64-240b-4f9b-95a0-a5ee4fc8652f.html"
+  },
+  {
+   "data": "2026-12-27T18:36:00+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Manovra arriva in Senato per ok finale, opposizioni ripropongono i 18 emendamenti unitari",
+   "url": "https://www.adnkronos.com/politica/manovra-arriva-in-senato-per-ok-finale_6DUd1jEzPpYGm18iQsPAhL"
+  },
+  {
+   "data": "2026-12-27T18:32:12+00:00",
+   "fonte": "ANSA",
+   "titolo": "Il Congresso mette in guardia Trump, 'Cuba non è una minaccia imminente'",
+   "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/27/il-congresso-mette-in-guardia-trump-cuba-non-e-una-minaccia-imminente_86946c23-2558-4265-93bf-5d09b39f887d.html"
+  },
+  {
+   "data": "2026-12-27T18:17:38+00:00",
+   "fonte": "ANSA",
+   "titolo": "Ucraina: Putin non ferma i raid ma evoca la pace, 'mi fido di Trump'",
+   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/27/ucraina-putin-prima-arriva-la-pace-meglio-e-mi-fido-di-trump_bd8c5df4-4942-40fd-b553-31abfd2c42e3.html"
+  },
+  {
+   "data": "2026-12-27T18:16:44+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Pattinaggio, morta Tatiana Tarasova: la leggendaria allenatrice e coreografa russa aveva 79 anni",
+   "url": "https://www.adnkronos.com/sport/pattinaggio-morta-tatiana-tarasova_6Itd3ar31s3iGo4Ia86crX"
+  },
+  {
+   "data": "2026-12-27T17:52:00+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Anche il Papa ha un cane, si chiama Max ed è un cucciolo di chow chow",
+   "url": "https://www.adnkronos.com/cronaca/papa-ha-un-cane-si-chiama-max_1TswKNC66aFJjDx27vsoe2"
+  },
+  {
+   "data": "2026-12-27T17:36:33+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "13enne perde una mano per un petardo, spunta la pista della baby gang",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/27/13enne-perde-una-mano-per-un-petardo-spunta-la-pista-della-baby_ba40cebc-9d10-4736-a2b0-f7e7cbb074e6.html"
+  },
+  {
+   "data": "2026-12-27T17:36:28+00:00",
+   "fonte": "ANSA",
+   "titolo": "Lite in piazza fra giovani per la droga, gravissimo un 23enne",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/27/lite-tra-giovani-in-piazza-23enne-accoltellato-e-gravissimo_49d4ded5-6fce-4883-8af9-f7425f97c8e1.html"
+  },
+  {
+   "data": "2026-12-27T17:16:56+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "A Milano il lavoro non sfama, dalla Caritas aiuti alimentari a 23 mila persone",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/27/a-milano-il-lavoro-non-sfama-dalla-caritas-aiuti-alimentari-a-23-mila-persone_26629c6f-76de-4a64-8c39-df15a1fa1a21.html"
+  },
+  {
+   "data": "2026-12-27T16:56:00+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Francesco Vairano ricoverato a Napoli per emorragia cerebrale, è la voce di Piton in 'Harry Potter' e Gollum ne 'Il Signore degli Anelli'",
+   "url": "https://www.adnkronos.com/spettacoli/francesco-vairano-ricoverato-a-napoli-per-emorragia-cerebrale_34QGgFXs9SxLYcOP6RnaxU"
+  },
+  {
+   "data": "2026-12-27T16:55:27+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "Precipita per 20 metri su sentiero nel Bellunese, morta un'escursionista",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/27/precipita-per-20-metri-su-sentiero-nel-bellunese-morta-unescursionista_a5b3d196-490f-45d9-8425-da8f3e5f27c7.html"
+  },
+  {
+   "data": "2026-12-27T16:50:00+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Finché c'è vita, c'è speranza... a 105 anni riceve Viagra con il servizio sanitario: record nel Regno Unito",
+   "url": "https://www.adnkronos.com/internazionale/esteri/viagra-a-105-anni-con-servizio-sanitario_4Ammu4y8Ib1lPnEJ3vfrls"
+  },
+  {
+   "data": "2026-12-27T16:45:42+00:00",
+   "fonte": "ANSA",
+   "titolo": "Un anno dal giallo della ricina, il paese ricorda Sara e Antonella",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/27/morte-avvelenate-pietracatella-ricorda-le-vittime-a-un-anno-dalla-scomparsa_d8ef85a2-2dde-46d0-9c58-3c0573dc9a52.html"
+  },
+  {
+   "data": "2026-12-27T16:24:54+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Morte del fantino Jonatan Bartoletti detto Scompiglio, attesa per gli esami medico-legali",
+   "url": "https://www.adnkronos.com/cronaca/morte-fantino-jonatan-bartoletti-scompiglio-accertamenti-procura_5d6ZIH8i8fylNSNE98cBkp"
+  },
+  {
+   "data": "2026-12-27T16:15:00+00:00",
+   "fonte": "ANSA",
+   "titolo": "Malore sul motoscafo, 30enne muore in laguna a Venezia",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/27/incidente-mortale-nella-laguna-di-venezia-barca-sequestrata_6585c6ab-e333-4d3b-bf4c-e37e443532d5.html"
+  },
+  {
+   "data": "2026-12-27T16:10:48+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "Calciatore assolto dall'accusa di violenza sessuale su 14enne",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/27/calciatore-assolto-in-cassazione-da-una-violenza-sessuale-su-una-minorenne_bbd968e6-c106-4b65-9969-842d2a2bf27f.html"
+  },
+  {
+   "data": "2026-12-27T16:05:59+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "Incidente col parapendio, l'istruttore indagato per omicidio colposo",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/27/incidente-col-parapendio-listruttore-indagato-per-omicidio-colposo_878f70a1-cc1f-466a-8b69-4d19563c51cd.html"
+  },
+  {
+   "data": "2026-12-27T15:54:56+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Mangia pizza e panino con il prosciutto senza pagarli, dipendente licenziato",
+   "url": "https://www.adnkronos.com/cronaca/mangia-pizza-e-panino-senza-pagarli-dipendente-licenziato_6XkFIbsjYCmXX0NlkFMxxA"
+  },
+  {
+   "data": "2026-12-27T15:40:45+00:00",
+   "fonte": "ANSA",
+   "titolo": "Scialpinista muore travolto dalla valanga in val d'Ultimo",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/27/morto-uno-scialpinista-travolto-da-una-valanga-in-val-dultimo_01060c9c-dd7b-48b4-965b-65e8ed5ed259.html"
+  },
+  {
+   "data": "2026-12-27T15:36:58+00:00",
+   "fonte": "ANSA",
+   "titolo": "In Serbia alle 12 crolla l'affluenza alle presidenziali rispetto alle politiche",
+   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/26/la-serbia-elegge-il-nuovo-presidente-verso-una-nuova-vittoria-degli-studenti_efc03cf3-a479-485f-94a2-f02ca0d136f9.html"
+  },
+  {
+   "data": "2026-12-27T15:34:48+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "Rapinano un 19enne, quattro ragazzini arrestati per rapina nel Comasco",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/27/rapinano-un-19enne-quattro-ragazzini-arrestati-per-rapina-nel-comasco_d1e02970-5b68-458a-a03b-afecc3162e02.html"
+  },
+  {
+   "data": "2026-12-27T15:23:29+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "Incidente mortale in laguna Venezia, barca sequestrata",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/27/incidente-mortale-in-laguna-venezia-barca-sequestrata_89d4f9d5-3c3a-457e-ada2-8847c80cb2a0.html"
+  },
+  {
+   "data": "2026-12-27T15:21:00+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Slovacchia, orsa lo aggredisce e lui fa fuoco: abbattuta",
+   "url": "https://www.adnkronos.com/internazionale/esteri/slovacchia-orsa-aggredisce-uomo-abbattuta_KdR6yr1K3xuR49XTtSDg9"
+  },
+  {
+   "data": "2026-12-27T15:20:00+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Donnarumma, un'altra papera e ora rischia il posto al City",
+   "url": "https://www.adnkronos.com/sport/donnarumma-city-papera-errore-video_VPI7OZxLgkbr0c0TyyNkV"
   },
   {
    "data": "2026-12-27T14:35:00+00:00",
    "fonte": "ANSA CRONACA",
    "titolo": "Dopo quattro anni e mezzo lo yacht A lascia il golfo di Trieste",
    "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/27/dopo-quattro-anni-e-mezzo-lo-yacht-a-lascia-il-golfo-di-trieste_7da86092-b507-4b39-9c5c-3e583d9af638.html"
-  },
-  {
-   "data": "2026-12-27T14:31:15+00:00",
-   "fonte": "ANSA",
-   "titolo": "Atletica: muore al fronte campione ostacoli ucraino Viktor Solianov",
-   "url": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/27/atletica-muore-al-fronte-campione-ostacoli-ucraino-viktor-solianov_0d9f493a-c294-4cc2-9815-392732f6ba1d.html"
-  },
-  {
-   "data": "2026-12-27T14:27:32+00:00",
-   "fonte": "ANSA",
-   "titolo": "Ecco i video più visti nel 2026 di ANSA.it",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/22/ecco-i-video-piu-visti-nel-2026-di-ansa.it_2217d110-0d8a-4bdf-aa8e-8aafe6712b9d.html"
-  },
-  {
-   "data": "2026-12-27T14:24:37+00:00",
-   "fonte": "ANSA",
-   "titolo": "Ucraina, Putin: 'Prima arriva la pace meglio è, mi fido di Trump'",
-   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/27/zelensky-in-7-giorni-oltre-2.800-droni-bombe-e-missili-sullucraina-nonostante-tregua_bd8c5df4-4942-40fd-b553-31abfd2c42e3.html"
-  },
-  {
-   "data": "2026-12-27T14:23:46+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Palermo, cadavere riaffiora dal mare: ancora sconosciuta identità",
-   "url": "https://www.adnkronos.com/cronaca/palermo-cadavere-riaffiora-dal-mare_6pIdQlk486px8vs0Qa0vyJ"
-  },
-  {
-   "data": "2026-12-27T14:14:15+00:00",
-   "fonte": "ANSA",
-   "titolo": "Lite tra giovani in piazza, 23enne accoltellato è gravissimo",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/27/lite-tra-giovani-in-piazza-23enne-accoltellato-e-gravissimo_49d4ded5-6fce-4883-8af9-f7425f97c8e1.html"
-  },
-  {
-   "data": "2026-12-27T14:13:54+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Roma, detenuto si impicca nel carcere di Regina Coeli nel giorno del suo compleanno",
-   "url": "https://www.adnkronos.com/cronaca/suicidio-carcere-regina-coeli_3Y1wkuhzRT2ZE02TmkVCom"
-  },
-  {
-   "data": "2026-12-27T14:12:06+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Mentana presenta sui social il cucciolo Miele: regalo della redazione del TgLa7",
-   "url": "https://www.adnkronos.com/spettacoli/mentana-cucciolo-cane-miele_1miS5Gn2jOnrdZeX5ky96e"
-  },
-  {
-   "data": "2026-12-27T14:09:08+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Lite finisce a coltellate a Forlì, 15enne ferito, non è grave",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/27/lite-finisce-a-coltellate-a-forli-15enne-ferito-non-e-grave_e39ed91f-fcc0-4f5f-9cfa-26deae74a353.html"
-  },
-  {
-   "data": "2026-12-27T14:07:07+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Maxirissa in un locale a Roma, undici studenti denunciati",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/27/maxirissa-in-un-locale-a-roma-undici-studenti-denunciati_18e79621-c19c-4068-b6f4-0b6c13b5b6e9.html"
-  },
-  {
-   "data": "2026-12-27T13:26:22+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Calca a un concerto rap in Camerun: oltre 20 i morti",
-   "url": "https://www.adnkronos.com/internazionale/esteri/calca-concerto-rap-camerun-morti_2Tzo9Isz2HPODiprI0xufP"
-  },
-  {
-   "data": "2026-12-27T12:57:59+00:00",
-   "fonte": "ANSA",
-   "titolo": "Morto uno scialpinista travolto da una valanga in val d'Ultimo",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/27/morto-uno-scialpinista-travolto-da-una-valanga-in-val-dultimo_01060c9c-dd7b-48b4-965b-65e8ed5ed259.html"
-  },
-  {
-   "data": "2026-12-27T12:53:21+00:00",
-   "fonte": "ANSA",
-   "titolo": "Voto fuorisede, in arrivo finestra per la revoca se ci sarà l'election day",
-   "url": "https://www.ansa.it/sito/notizie/politica/2026/12/27/voto-fuorisede-in-arrivo-finestra-per-la-revoca-se-ci-sara-lelection-day_a6552c2d-f1a5-44ef-9260-6452d90830b8.html"
-  },
-  {
-   "data": "2026-12-27T12:41:42+00:00",
-   "fonte": "ANSA",
-   "titolo": "Codacons: \"I saldi invernali rischiano il flop, pesano inflazione e vendite online\"",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/27/codacons-i-saldi-invernali-rischiano-il-flop-pesano-inflazione-e-vendite-online_5efe6b5a-d666-493b-b60c-c1df5aa7119e.html"
-  },
-  {
-   "data": "2026-12-27T12:36:17+00:00",
-   "fonte": "ANSA",
-   "titolo": "Urne aperte in Serbia per eleggere  il nuovo presidente, verso una nuova vittoria degli studenti",
-   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/26/la-serbia-elegge-il-nuovo-presidente-verso-una-nuova-vittoria-degli-studenti_efc03cf3-a479-485f-94a2-f02ca0d136f9.html"
-  },
-  {
-   "data": "2026-12-27T12:30:28+00:00",
-   "fonte": "ANSA",
-   "titolo": "Incidente mortale nella laguna di Venezia, barca sequestrata",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/27/incidente-mortale-nella-laguna-di-venezia-barca-sequestrata_6585c6ab-e333-4d3b-bf4c-e37e443532d5.html"
-  },
-  {
-   "data": "2026-12-27T12:15:58+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Camminare 'come i giapponesi' per smaltire le abbuffate di Natale, la regola dei 3 minuti funziona",
-   "url": "https://www.adnkronos.com/salute/camminare-giapponesi-studio-3-minuti_7twwV9SBzfb3EwyuPdYzyu"
-  },
-  {
-   "data": "2026-12-27T11:32:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Ucraina, nuovi attacchi russi: ancora morti e blackout. Putin: \"Spero che la pace arrivi presto, mi fido di Trump\"",
-   "url": "https://www.adnkronos.com/internazionale/esteri/ucraina-russia-ultime-notizie-27-dicembre-2026_7LCB9KNeCYlj1KQztKS9vf"
-  },
-  {
-   "data": "2026-12-27T11:14:20+00:00",
-   "fonte": "ANSA",
-   "titolo": "Progetto dedicato ad Andrea Pazienza, nuovo ciclo di videomapping a Bologna",
-   "url": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/27/progetto-dedicato-ad-andrea-pazienza-nuovo-ciclo-di-videomapping-a-bologna_0e79cd9e-b8eb-45b5-a5bc-20ed6bbfe6e5.html"
-  },
-  {
-   "data": "2026-12-27T11:11:29+00:00",
-   "fonte": "ANSA",
-   "titolo": "A Parigi chiudono gli storici grandi magazzini Bhv",
-   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/27/a-parigi-chiudono-gli-storici-grandi-magazzini-bhv_9678e253-670d-47a0-a317-f764ac113c2b.html"
-  },
-  {
-   "data": "2026-12-27T11:11:05+00:00",
-   "fonte": "ANSA",
-   "titolo": "Il parroco in crociera da Natale a Pasqua, viaggio per i suoi 70 anni",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/27/il-parroco-in-crociera-da-natale-a-pasqua-viaggio-per-i-suoi-70-anni_dbecaa37-bb44-4459-92af-5268b238147b.html"
-  },
-  {
-   "data": "2026-12-27T10:58:38+00:00",
-   "fonte": "ANSA",
-   "titolo": "Roger Waters all'insediamento di Lula, ong fa causa al governo",
-   "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/27/roger-waters-allinsediamento-di-lula-ong-fa-causa-al-governo_b2bb4b33-b10b-4fbf-8ff4-8d67396aa915.html"
-  },
-  {
-   "data": "2026-12-27T10:54:45+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Roma, terzo fermo per rapina a studente in piazza dei Cinquecento: è un 21enne",
-   "url": "https://www.adnkronos.com/cronaca/roma-rapina-studente-termini-terzo-fermo_1ZIoBlJXZuassWLaVpWIQt"
-  },
-  {
-   "data": "2026-12-27T10:52:10+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Lunedì il funerale di Riccardo Argint, ucciso con una coltellata",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/27/lunedi-il-funerale-di-riccardo-argint-ucciso-con-una-coltellata_cc5614a1-a72c-4876-9131-1b7b7a45cc4d.html"
-  },
-  {
-   "data": "2026-12-27T10:49:14+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "La fede viaggia in smart working: il caso di don Enrico Petrucci, parroco in crociera per 141 giorni",
-   "url": "https://www.adnkronos.com/cronaca/parroco-crociera-loiano-don-enrico-petrucci_3znjM67yLcFkhxqtOh3iUR"
-  },
-  {
-   "data": "2026-12-27T10:47:57+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Studente 19enne accoltellato a Termini, fermato anche un 21enne",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/27/studente-19enne-accoltellato-a-termini-fermato-anche-un-21enne_c181321e-9de5-4837-90dc-55482e2a8ef0.html"
-  },
-  {
-   "data": "2026-12-27T10:44:24+00:00",
-   "fonte": "ANSA",
-   "titolo": "Morte avvelenate: Pietracatella ricorda le vittime ad un anno dalla scomparsa",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/27/morte-avvelenate-pietracatella-ricorda-le-vittime-a-un-anno-dalla-scomparsa_d8ef85a2-2dde-46d0-9c58-3c0573dc9a52.html"
   }
  ]
 }

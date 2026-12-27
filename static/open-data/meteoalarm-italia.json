@@ -1,11 +1,11 @@
 {
  "_snapshot": {
-  "generato": "2026-12-27T14:52:42+00:00",
+  "generato": "2026-12-27T19:29:46+00:00",
   "fonte": "MeteoAlarm — EUMETNET, feed ufficiale per l'Italia",
   "fonte_url": "https://meteoalarm.org/",
-  "avvisi": 14,
-  "scaduti_scartati": 7,
-  "in_corso": 5,
+  "avvisi": 11,
+  "scaduti_scartati": 10,
+  "in_corso": 6,
   "avvertenza": "Quadro nazionale, non sostituisce il bollettino di criticità del Dipartimento della Protezione Civile: per Genzano di Roma fa fede la Zona F del bollettino DPC."
  },
  "avvisi": [
@@ -36,7 +36,7 @@
    "identificativo": "2.49.0.0.380.3.IT.261227095459.044"
   },
   {
-   "in_corso": false,
+   "in_corso": true,
    "regione": "Emilia e Romagna",
    "fenomeno": "Nebbia",
    "livello": "gialla",
@@ -62,19 +62,6 @@
    "identificativo": "2.49.0.0.380.3.IT.261227095459.042"
   },
   {
-   "in_corso": true,
-   "regione": "Lombardia",
-   "fenomeno": "Vento",
-   "livello": "gialla",
-   "evento_originale": "Yellow Wind Warning",
-   "severita": "Moderate",
-   "certezza": "Likely",
-   "inizio": "2026-12-27T08:00:00+00:00",
-   "fine": "2026-12-27T17:59:00+00:00",
-   "emesso": "2026-12-27T08:54:59+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.261227095459.055"
-  },
-  {
    "in_corso": false,
    "regione": "Lombardia",
    "fenomeno": "Nebbia",
@@ -88,7 +75,7 @@
    "identificativo": "2.49.0.0.380.3.IT.261227095459.050"
   },
   {
-   "in_corso": false,
+   "in_corso": true,
    "regione": "Lombardia",
    "fenomeno": "Nebbia",
    "livello": "gialla",
@@ -114,7 +101,7 @@
    "identificativo": "2.49.0.0.380.3.IT.261227095459.053"
   },
   {
-   "in_corso": false,
+   "in_corso": true,
    "regione": "Piemonte",
    "fenomeno": "Nebbia",
    "livello": "gialla",
@@ -125,19 +112,6 @@
    "fine": "2026-12-28T09:59:00+00:00",
    "emesso": "2026-12-27T08:54:59+00:00",
    "identificativo": "2.49.0.0.380.3.IT.261227095459.052"
-  },
-  {
-   "in_corso": true,
-   "regione": "Piemonte",
-   "fenomeno": "Vento",
-   "livello": "gialla",
-   "evento_originale": "Yellow Wind Warning",
-   "severita": "Moderate",
-   "certezza": "Likely",
-   "inizio": "2026-12-27T08:00:00+00:00",
-   "fine": "2026-12-27T17:59:00+00:00",
-   "emesso": "2026-12-27T08:54:59+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.261227095459.056"
   },
   {
    "in_corso": false,
@@ -153,19 +127,6 @@
    "identificativo": "2.49.0.0.380.3.IT.261227095459.039"
   },
   {
-   "in_corso": true,
-   "regione": "Valle d'Aosta",
-   "fenomeno": "Vento",
-   "livello": "gialla",
-   "evento_originale": "Yellow Wind Warning",
-   "severita": "Moderate",
-   "certezza": "Likely",
-   "inizio": "2026-12-27T08:00:00+00:00",
-   "fine": "2026-12-27T17:59:00+00:00",
-   "emesso": "2026-12-27T08:54:59+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.261227095459.057"
-  },
-  {
    "in_corso": false,
    "regione": "Veneto",
    "fenomeno": "Nebbia",
@@ -179,7 +140,7 @@
    "identificativo": "2.49.0.0.380.3.IT.261227095459.047"
   },
   {
-   "in_corso": false,
+   "in_corso": true,
    "regione": "Veneto",
    "fenomeno": "Nebbia",
    "livello": "gialla",
