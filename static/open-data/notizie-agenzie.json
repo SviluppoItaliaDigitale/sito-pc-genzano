@@ -5,22 +5,52 @@
    "https://www.ansa.it/sito/notizie/cronaca/cronaca_rss.xml",
    "https://www.adnkronos.com/RSS_PrimaPagina.xml"
   ],
-  "generato": "2026-12-27T01:39:28+00:00",
+  "generato": "2026-12-27T07:50:15+00:00",
   "nota": "Titoli e link dai feed RSS pubblici delle agenzie, con attribuzione. Copia locale per lettura same-origin dalla Sala situazioni."
  },
  "count": 30,
  "notizie": [
   {
-   "data": "2026-12-27T01:34:19+00:00",
+   "data": "2026-12-27T07:47:22+00:00",
+   "fonte": "ANSA",
+   "titolo": "'Imminente attacco in Libano', l'Idf ordina l'evacuazione di un villaggio",
+   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/27/-imminente-attacco-in-libano-lidf-ordina-levacuazione-di-un-villaggio-_266a494b-8069-4be1-922c-fb72a27750b9.html"
+  },
+  {
+   "data": "2026-12-27T07:36:47+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Israele, scontri e violenze alle proteste contro il governo: Netanyahu attacca Eisenkot e parla di dittatura",
+   "url": "https://www.adnkronos.com/internazionale/esteri/israele-news-governo-eisenkot-scontri-proteste_3LwyhxVIcxGrm696J3YoRg"
+  },
+  {
+   "data": "2026-12-27T07:14:22+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "#AccadeOggi",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/27/accadeoggi_dd38a7d3-309c-4e12-a6b9-d7b1590e0cf6.html"
+  },
+  {
+   "data": "2026-12-27T07:09:06+00:00",
+   "fonte": "ANSA",
+   "titolo": "Uccide a coltellate tre bambini e una donna in Florida, poi chiama la polizia",
+   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/27/uccide-a-coltellate-tre-bambini-e-una-donna-in-florida-poi-chiama-la-polizia_24258a66-c9f4-4318-ba8e-0f6cf9f33b64.html"
+  },
+  {
+   "data": "2026-12-27T07:08:12+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Morte Scompiglio, investigatori al lavoro: faro sugli ultimi mesi difficili di Jonatan Bartoletti",
+   "url": "https://www.adnkronos.com/cronaca/jonatan-bartoletti-morto-ultimi-mesi-difficili-fantino-palio-siena_24FuX642Br34cQ7y8IYinY"
+  },
+  {
+   "data": "2026-12-27T06:50:58+00:00",
+   "fonte": "ANSA",
+   "titolo": "Tregua finita, Kiev torna sotto attacco. Mosca: 'La guerra va avanti'",
+   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/26/-mosca-loperazione-speciale-militare-continua-dopo-la-tregua.-bombardata-kiev-_d9c22943-32d4-4e66-8aa3-a6e06fd9b38d.html"
+  },
+  {
+   "data": "2026-12-27T06:42:51+00:00",
    "fonte": "ANSA",
    "titolo": "Lo spettro del blitz su Cuba, nave Usa avvistata al largo dell'isola",
    "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/26/diaz-canel-se-qualcuno-fa-un-passo-falso-con-cuba-trovera-linferno_86946c23-2558-4265-93bf-5d09b39f887d.html"
-  },
-  {
-   "data": "2026-12-26T23:27:31+00:00",
-   "fonte": "ANSA",
-   "titolo": "Ultimatum di Israele ad Hamas, manifestazioni a Tel Aviv",
-   "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/ultimatum-di-israele-ad-hamas-manifestazioni-a-tel-aviv_cb51a1e9-6199-422b-9d08-0bcd998a0e6f.html"
   },
   {
    "data": "2026-12-26T22:02:33+00:00",
@@ -89,12 +119,6 @@
    "url": "https://www.ansa.it/canale_viaggi/regione/umbria/2026/12/23/otto-appuntamenti-a-greccio-dove-nacque-il-primo-presepe-del-mondo_090104e0-5dd2-4e76-923d-23c79ddd7e24.html"
   },
   {
-   "data": "2026-12-26T18:49:57+00:00",
-   "fonte": "ANSA",
-   "titolo": "Tregua finita, Kiev torna sotto attacco. Mosca: 'La guerra va avanti'",
-   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/26/-mosca-loperazione-speciale-militare-continua-dopo-la-tregua.-bombardata-kiev-_d9c22943-32d4-4e66-8aa3-a6e06fd9b38d.html"
-  },
-  {
    "data": "2026-12-26T18:31:06+00:00",
    "fonte": "ADNKRONOS",
    "titolo": "Precipita dal parapendio durante il volo tandem, Camilla Leoni muore a 24 anni: illeso il pilota",
@@ -143,12 +167,6 @@
    "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/precipita-durante-il-volo-in-parapendio-nel-varesotto-morta-24enne_a66e3b88-dc34-4071-9774-8ba3b4c63cc2.html"
   },
   {
-   "data": "2026-12-26T17:19:21+00:00",
-   "fonte": "ANSA",
-   "titolo": "Pranzi di Natale una trappola per i colossi Nfl, multa per ogni chilo di troppo",
-   "url": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/26/pranzi-di-natale-una-trappola-per-i-colossi-nfl-multa-per-ogni_80055097-454b-4e75-83e5-1ca6ad58e9bc.html"
-  },
-  {
    "data": "2026-12-26T17:17:58+00:00",
    "fonte": "ANSA CRONACA",
    "titolo": "Si rompe il ghiaccio, turisti italiani finiscono nel lago di St. Moritz",
@@ -171,24 +189,6 @@
    "fonte": "ANSA",
    "titolo": "Italiani sempre più proprietari di casa, ai massimi dal 2004",
    "url": "https://www.ansa.it/sito/notizie/economia/2026/12/26/in-italia-771-cittadini-vive-in-casa-di-proprieta-quasi-5-punti-in-piu-dal_63e9de15-d19e-4ab9-bca0-be2543591033.html"
-  },
-  {
-   "data": "2026-12-26T16:57:26+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Cybersicurezza: 'Nel 2027 inizieremo a perdere fiducia nel digitale'",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/cybersicurezza-nel-2027-inizieremo-a-perdere-fiducia-nel-digitale_91429724-5bbb-4d7c-99d1-37580ce38c5a.html"
-  },
-  {
-   "data": "2026-12-26T16:50:54+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Una mandibola al titanio su misura, 18enne può riaprire la bocca",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/una-mandibola-al-titanio-su-misura-18enne-puo-riaprire-la-bocca_c4f10bbd-ffc3-4a63-8508-ad1f0a4099f4.html"
-  },
-  {
-   "data": "2026-12-26T16:13:40+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Duplice femminicidio, 'Fatiha colpita con accanimento'",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/duplice-femminicidio-fatiha-colpita-con-accanimento_d3e1d2ae-328c-4e88-9147-e1e32b76cd92.html"
   }
  ]
 }
