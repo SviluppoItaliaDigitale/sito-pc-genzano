@@ -1,7 +1,7 @@
-ultimo_audit: '2026-12-18'
-totale: 156
+ultimo_audit: '2026-12-27'
+totale: 157
 riepilogo:
-  ACCESSIBILE: 98
+  ACCESSIBILE: 99
   PARZIALE: 0
   NON_ACCESSIBILE: 0
   TERZO: 58
@@ -587,6 +587,21 @@ documenti:
   pages: 2
   errors: []
   text_chars_sample: 3530
+  origine: GRUPPO
+  origine_descrizione: Comunicato stampa del Gruppo (scripts/genera-comunicati-pdf.py)
+  verdict: ACCESSIBILE
+- path: /comunicati/2026/2026-12-27-vento-natale-santo-stefano-interventi.pdf
+  file: 2026-12-27-vento-natale-santo-stefano-interventi.pdf
+  size_kb: 321.6
+  sha256: 0661d673e1e227ed629cd259947e60ecf866e71fa392670a06a3b3c790045541
+  searchable: true
+  tagged: true
+  language: it-IT
+  title: 'Vento forte a Natale e Santo Stefano: sette interventi dei volontari di
+    Protezione Civile a Genzano'
+  pages: 2
+  errors: []
+  text_chars_sample: 2938
   origine: GRUPPO
   origine_descrizione: Comunicato stampa del Gruppo (scripts/genera-comunicati-pdf.py)
   verdict: ACCESSIBILE
