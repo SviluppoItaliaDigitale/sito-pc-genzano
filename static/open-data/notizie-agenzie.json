@@ -5,11 +5,23 @@
    "https://www.ansa.it/sito/notizie/cronaca/cronaca_rss.xml",
    "https://www.adnkronos.com/RSS_PrimaPagina.xml"
   ],
-  "generato": "2026-12-26T22:18:10+00:00",
+  "generato": "2026-12-27T01:39:28+00:00",
   "nota": "Titoli e link dai feed RSS pubblici delle agenzie, con attribuzione. Copia locale per lettura same-origin dalla Sala situazioni."
  },
  "count": 30,
  "notizie": [
+  {
+   "data": "2026-12-27T01:34:19+00:00",
+   "fonte": "ANSA",
+   "titolo": "Lo spettro del blitz su Cuba, nave Usa avvistata al largo dell'isola",
+   "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/26/diaz-canel-se-qualcuno-fa-un-passo-falso-con-cuba-trovera-linferno_86946c23-2558-4265-93bf-5d09b39f887d.html"
+  },
+  {
+   "data": "2026-12-26T23:27:31+00:00",
+   "fonte": "ANSA",
+   "titolo": "Ultimatum di Israele ad Hamas, manifestazioni a Tel Aviv",
+   "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/ultimatum-di-israele-ad-hamas-manifestazioni-a-tel-aviv_cb51a1e9-6199-422b-9d08-0bcd998a0e6f.html"
+  },
   {
    "data": "2026-12-26T22:02:33+00:00",
    "fonte": "ADNKRONOS",
@@ -53,12 +65,6 @@
    "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/morte-avvelenate-la-sorella-al-tg1-il-23-ho-cucinato-io-alla-vigilia-da-zio_018d5e03-b434-49df-b754-e3381d2bf365.html"
   },
   {
-   "data": "2026-12-26T19:49:28+00:00",
-   "fonte": "ANSA",
-   "titolo": "Ultimatum di Israele ad Hamas, 'disarmi per il 15 aprile o sarà guerra'",
-   "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/25/israele-ha-fissato-al-15-aprile-la-scadenza-per-smantellare-hamas_cb51a1e9-6199-422b-9d08-0bcd998a0e6f.html"
-  },
-  {
    "data": "2026-12-26T19:23:09+00:00",
    "fonte": "ANSA",
    "titolo": "Duplice femminicidio, il medico legale: 'Fatiha è stata colpita con accanimento', resta in carcere il femminicida",
@@ -87,12 +93,6 @@
    "fonte": "ANSA",
    "titolo": "Tregua finita, Kiev torna sotto attacco. Mosca: 'La guerra va avanti'",
    "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/26/-mosca-loperazione-speciale-militare-continua-dopo-la-tregua.-bombardata-kiev-_d9c22943-32d4-4e66-8aa3-a6e06fd9b38d.html"
-  },
-  {
-   "data": "2026-12-26T18:46:35+00:00",
-   "fonte": "ANSA",
-   "titolo": "Lo spettro del blitz su Cuba, nave Usa avvistata al largo dell'isola",
-   "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/26/diaz-canel-se-qualcuno-fa-un-passo-falso-con-cuba-trovera-linferno_86946c23-2558-4265-93bf-5d09b39f887d.html"
   },
   {
    "data": "2026-12-26T18:31:06+00:00",
