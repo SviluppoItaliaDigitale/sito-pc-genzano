@@ -2,7 +2,7 @@
 title: "Vento forte a Natale e Santo Stefano: sette interventi dei volontari di Protezione Civile a Genzano"
 sottotitolo: "Sei interventi per alberi caduti o pericolanti e una verifica per odore di gas, tra la sera del 25 e quella del 26 dicembre."
 date: 2026-12-27
-description: "Tra il 25 e il 26 dicembre sette interventi del Gruppo di Protezione Civile di Genzano per il vento forte: alberi caduti anche sulle auto. Il comunicato stampa."
+description: "Tra il 25 e il 26 dicembre sette interventi del Gruppo a Genzano: sei per alberi caduti o pericolanti e una verifica per odore di gas. Il comunicato stampa."
 luogo: "Genzano di Roma"
 pdf: "/comunicati/2026/2026-12-27-vento-natale-santo-stefano-interventi.pdf"
 articolo: "/comunicazioni/2026-12-26-alberi-caduti-natale-santo-stefano-interventi/"
