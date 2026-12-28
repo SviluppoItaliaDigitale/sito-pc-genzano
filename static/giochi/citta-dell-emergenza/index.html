@@ -983,7 +983,7 @@ body.avvio #spilli {
   background: var(--blu) !important;
   color: #fff !important;
 }
-@media (max-width: 760px) {
+@media (max-width: 760px) and (min-height: 521px), (max-width: 599px) {
   #scheda {
     left: 0;
     right: 0;
@@ -1396,7 +1396,7 @@ body.gioca #spilli {
 body.gioca header {
   clip-path: inset(50%);
 }
-@media (max-width: 760px) {
+@media (max-width: 760px) and (min-height: 521px), (max-width: 599px) {
   #gioco {
     left: 0;
     right: 0;
@@ -1627,6 +1627,6 @@ dialog {
 document.getElementById('sotto').textContent='Il modello 3D non parte su questo dispositivo. Qui trovi tutte le indicazioni scritte.'}
 window.addEventListener('error',function(){setTimeout(testo,0)});window.addEventListener('load',function(){setTimeout(testo,45000)})})();
 </script>
-<script src="citta.js?v=8ca06eaa66"></script>
+<script src="citta.js?v=19d6b133d4"></script>
 </body>
 </html>

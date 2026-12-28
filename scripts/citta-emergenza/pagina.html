@@ -147,7 +147,7 @@ body.avvio #barra,body.avvio #filtri,body.avvio #mossa,body.avvio #spilli{displa
 #piede{display:flex;gap:8px;align-items:center;padding:10px 14px 14px;border-top:1px solid var(--linea)}
 #piede button{min-height:46px;border:0;border-radius:12px;background:#e3ecf7;color:var(--blu);font-weight:700;padding:0 14px;min-width:46px;flex:none}
 #ascolta{flex:1!important;background:var(--blu)!important;color:#fff!important}
-@media(max-width:760px){#scheda{left:0;right:0;bottom:0;top:auto;width:auto;max-height:50%;border-radius:18px 18px 0 0}#scheda h2{font-size:22px}#scheda .testa{padding-top:12px}#piede{padding:8px 12px 12px}}
+@media(max-width:760px) and (min-height:521px),(max-width:599px){#scheda{left:0;right:0;bottom:0;top:auto;width:auto;max-height:50%;border-radius:18px 18px 0 0}#scheda h2{font-size:22px}#scheda .testa{padding-top:12px}#piede{padding:8px 12px 12px}}
 dialog{border:0;border-radius:18px;padding:0;width:min(680px,calc(100% - 24px));max-height:calc(100% - 32px);color:var(--ink);background:#fff}
 dialog::backdrop{background:#08264d99}
 dialog .in{padding:20px}dialog h2{margin:0 0 4px;color:var(--blu);font-size:26px}
@@ -187,7 +187,7 @@ summary{min-height:44px;font-weight:700;padding:10px 0;cursor:pointer}
 .clas{list-style:none;margin:0 0 14px;padding:0}.clas li{display:grid;grid-template-columns:78px minmax(0,1fr) 72px;gap:10px;align-items:center;margin:8px 0}.clas .sq{text-align:center}.clas i{height:22px;background:#e8eef6;border-radius:6px;overflow:hidden}.clas u{display:block;height:100%}.clas b{text-align:right;white-space:nowrap}
 #gStop{min-height:46px;border:0;border-radius:12px;background:#e3ecf7;color:var(--blu);font-weight:700;padding:0 16px}.chiede{width:100%;margin:0 0 4px;font-weight:700}
 body.gioca #barra,body.gioca #filtri,body.gioca #spilli{display:none}body.gioca header{clip-path:inset(50%)}
-@media(max-width:760px){#gioco{left:0;right:0;bottom:0;top:auto;width:auto;max-height:66%;border-radius:18px 18px 0 0}#gTab b{font-size:22px}.sit{font-size:18px}#gPiede{padding-bottom:12px}#bCasa span{display:none}#bCasa::first-letter{text-transform:uppercase}}
+@media(max-width:760px) and (min-height:521px),(max-width:599px){#gioco{left:0;right:0;bottom:0;top:auto;width:auto;max-height:66%;border-radius:18px 18px 0 0}#gTab b{font-size:22px}.sit{font-size:18px}#gPiede{padding-bottom:12px}#bCasa span{display:none}#bCasa::first-letter{text-transform:uppercase}}
 </style>
 <section id="gioco" hidden aria-labelledby="gTit"><div class="testa"><h2 id="gTit" tabindex="-1"></h2><span id="gPunti"></span><button id="gChiudi" type="button" aria-label="Esci dal gioco">×</button></div><div id="gCorpo"></div><div id="gPiede"></div></section>
 <dialog id="elenco" aria-labelledby="eTit"><div class="in"><h2 id="eTit">I 31 luoghi</h2><p style="margin:0">Scegli dove andare, oppure leggi tutte le indicazioni in versione testuale.</p>
