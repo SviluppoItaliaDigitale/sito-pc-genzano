@@ -2,7 +2,7 @@
 
 Esito di scripts/controlla-voce-video.py, rifatto sul file: coincide con controllo-voce.txt (testi.txt: una riga per sottotitolo, numeri come li legge la voce).
 
-sha256 2da7e36d3cfe8edacc3080583512973bb6eac51bed871ccf336e1b4fd472cd76 2026-12-28-citta-dell-emergenza-video-3d.mp4
+sha256 1ea4310b594552ed3e2fecb95c39ef1e385f94c70c07aa4a1c19fbbf3c663261 2026-12-28-citta-dell-emergenza-video-3d.mp4
 
 Dopo la verifica sono cambiate solo le immagini (scena della rianimazione, apostrofi e margini): la traccia audio è identica, byte per byte, a quella controllata nel file 6943da4a8ee4… (MD5 della traccia 39cf275e515c954ed03ea9f2e5733f5e in entrambi).
 
