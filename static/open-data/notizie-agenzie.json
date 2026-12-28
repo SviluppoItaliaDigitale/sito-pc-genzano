@@ -5,190 +5,190 @@
    "https://www.ansa.it/sito/notizie/cronaca/cronaca_rss.xml",
    "https://www.adnkronos.com/RSS_PrimaPagina.xml"
   ],
-  "generato": "2026-12-28T10:58:42+00:00",
+  "generato": "2026-12-28T21:27:07+00:00",
   "nota": "Titoli e link dai feed RSS pubblici delle agenzie, con attribuzione. Copia locale per lettura same-origin dalla Sala situazioni."
  },
  "count": 30,
  "notizie": [
   {
-   "data": "2026-12-28T10:54:23+00:00",
+   "data": "2026-12-28T20:55:00+00:00",
    "fonte": "ADNKRONOS",
-   "titolo": "Alessandro Di Battista contro l'attacco Usa a Cuba: \"Usano la balla dei droni per prendere possesso dell'Isola, va spiccato mandato d’arresto per Trump\"",
-   "url": "https://www.adnkronos.com/cronaca/di-battista-post-attacco-cuba-contro-usa-trump_464bCvz4vRv2wDRT6FjRFK"
+   "titolo": "E' morto Antonio Starita, Napoli perde uno dei patriarchi della pizza",
+   "url": "https://www.adnkronos.com/cronaca/e-morto-antonio-starita-napoli-perde-uno-dei-patriarchi-della-pizza_7q4ovHpY0yROSYTMG9FsnU"
   },
   {
-   "data": "2026-12-28T10:50:36+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Strage di cristiani in Mozambico: \"34 decapitati in attacco jihadista\"",
-   "url": "https://www.adnkronos.com/internazionale/esteri/strage-cristiani-mozambico-decapitati_s9DTz9a2st1kEMaD8AOwW"
-  },
-  {
-   "data": "2026-12-28T10:42:05+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Ascolti tv: vince Canale5 con 'Far away'al 15,7%, il concerto di Ultimo si ferma al 10,9%",
-   "url": "https://www.adnkronos.com/spettacoli/ascolti-chi-ha-vinto-ieri-ultimo-rai1_72yKR3YLvEGWqPHFodYrrs"
-  },
-  {
-   "data": "2026-12-28T10:39:18+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Attacco Usa a Cuba, Tajani: \"Trump si fermi, serve il dialogo e non un’altra guerra\"",
-   "url": "https://www.adnkronos.com/politica/attacco-usa-cuba-tajani-appello-trump-no-guerra_2oqMvaPGv37HNSZYwEpCYg"
-  },
-  {
-   "data": "2026-12-28T10:32:26+00:00",
+   "data": "2026-12-28T20:51:47+00:00",
    "fonte": "ANSA",
-   "titolo": "Tajani: 'Non abbiamo bisogno di un'altra guerra, gli Usa fermino gli attacchi'",
-   "url": "https://www.ansa.it/sito/notizie/politica/2026/12/28/tajani-convoca-una-riunione-su-cuba-schlein-il-governo-condanni-lattacco-usa_c7652dba-7837-4c32-802e-f72513026926.html"
+   "titolo": "Ultima battaglia in Aula sulla manovra. Il governo pone la fiducia, le opposizioni all'attacco",
+   "url": "https://www.ansa.it/sito/notizie/politica/2026/12/28/ultima-battaglia-in-aula-sulla-manovra.-le-opposizioni-allattacco_51b4b396-9a09-46cf-86ae-0467a1fd9dee.html"
   },
   {
-   "data": "2026-12-28T10:30:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Gli attacchi ai cantieri navali e lo stop ai raid, cosa sappiamo finora sul blitz americano a Cuba",
-   "url": "https://www.adnkronos.com/internazionale/esteri/stati-uniti-cuba-attacchi-cosa-sappiamo-finora_5cIg5SgWZic3bUpHF0h436"
-  },
-  {
-   "data": "2026-12-28T10:28:48+00:00",
+   "data": "2026-12-28T20:51:09+00:00",
    "fonte": "ANSA",
-   "titolo": "Donna trovata morta in un b&b a Milano, un fermo per omicidio",
+   "titolo": "La tela di Putin. Vede Fico e parla con Stubb, 'nostro il missile abbattuto'",
+   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/28/bombardato-un-ponte-autostradale-nella-regione-ucraina-di-kharkiv_3b1b0bdf-fefa-49bc-a6c5-68df66f0e7be.html"
+  },
+  {
+   "data": "2026-12-28T20:33:58+00:00",
+   "fonte": "ANSA",
+   "titolo": "Tennis: Musetti superlativo al Six Kings Slam, batte Alcaraz e vola in finale contro Djokovic",
+   "url": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/28/tennis-impresa-di-musetti-al-six-kings-slam-batte-alcaraz-ed-e-in-finale_160daab4-73d8-443d-8607-385b828ba633.html"
+  },
+  {
+   "data": "2026-12-28T20:32:41+00:00",
+   "fonte": "ANSA",
+   "titolo": "L'attacco Usa a Cuba, i danni a L'Avana e le reazioni",
+   "url": "https://www.ansa.it/sito/photogallery/primopiano/2026/12/28/lattacco-usa-a-cuba-i-danni-a-lavana-e-le-reazioni_c9d22534-3bf9-41e0-b627-23e9b687eb9a.html"
+  },
+  {
+   "data": "2026-12-28T20:31:03+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "Un'anziana e la badante morte in casa, la 90enne aveva cuscino sul volto",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/28/unanziana-e-la-badante-trovate-morte-in-casa-tra-le-ipotesi-lomicidio-suicidio_d95ae3cb-c193-4dce-ab3e-6490cfa4a5b3.html"
+  },
+  {
+   "data": "2026-12-28T20:27:27+00:00",
+   "fonte": "ANSA",
+   "titolo": "Palazzo Chigi: 'Evitare l'escalation a Cuba'. Seicento gli italiani sull'isola, 'la loro sicurezza priorità assoluta'",
+   "url": "https://www.ansa.it/sito/notizie/politica/2026/12/28/palazzo-chigi-evitare-lescalation-a-cuba.-seicento-gli-italiani-sullisola-la-loro_c7652dba-7837-4c32-802e-f72513026926.html"
+  },
+  {
+   "data": "2026-12-28T20:05:51+00:00",
+   "fonte": "ANSA",
+   "titolo": "Attacco Usa a Cuba, L'Avana piomba nel silenzio: 'Non sappiamo cosa ci accadrà'",
+   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/28/attacco-usa-a-cuba-lavana-piomba-nel-silenzio-non-sappiamo-cosa_5909262f-4c3c-4a9b-a1fe-307ef6ecf005.html"
+  },
+  {
+   "data": "2026-12-28T19:58:48+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "SuperEnalotto, estrazione oggi 28 dicembre: numeri vincenti",
+   "url": "https://www.adnkronos.com/cronaca/superenalotto-estrazione-oggi-28-dicembre-numeri-vincenti_3YptTpNgpu1kg0iE30vfza"
+  },
+  {
+   "data": "2026-12-28T19:55:02+00:00",
+   "fonte": "ANSA",
+   "titolo": "Donna uccisa in un b&b a Milano, fermato un amico",
    "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/28/donna-trovata-morta-in-un-b-a-milano-un-fermo-per-omicidio_0af15cd6-8a85-4978-a515-c343b54de7f4.html"
   },
   {
-   "data": "2026-12-28T10:28:44+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Chiara Ferragni saluta il 2026: \"Grazie per avermi fatta sentire vista e amata\"",
-   "url": "https://www.adnkronos.com/spettacoli/chiara-ferragni-2026-messaggio-social-fedez-jose-hernandez_7KmuxDF22SEeKWS2P39xsk"
-  },
-  {
-   "data": "2026-12-28T10:21:10+00:00",
+   "data": "2026-12-28T19:53:37+00:00",
    "fonte": "ANSA CRONACA",
-   "titolo": "Oltre 171mila fuochi d'artificio sequestrati nel Foggiano, più di 50 kg di esplosivo",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/28/oltre-171mila-fuochi-dartificio-sequestrati-nel-foggiano-piu-di-50-kg-di-esplosivo_b7c172d8-0e04-4269-bf45-715c4f5b1e60.html"
+   "titolo": "Uccide la moglie e il pm lo ferma per omicidio: 'Non ci sono elementi per il femminicidio'",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/27/donna-trovata-morta-in-casa-a-torino-indagine-per-sospetto-femminicidio_d25a4b1c-1da4-4f63-8961-b4d211d7aab3.html"
   },
   {
-   "data": "2026-12-28T10:13:48+00:00",
+   "data": "2026-12-28T19:50:37+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "Mobilitazioni in tutta Italia per Cuba. 'Yankee go home'",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/28/le-piazze-italiane-si-mobilitano-per-cuba.-tensioni-a-firenze-contestata-la-delegazione-pd_21be016d-9556-4165-a012-729748968bf2.html"
+  },
+  {
+   "data": "2026-12-28T19:46:48+00:00",
    "fonte": "ANSA",
-   "titolo": "Attentato a Ranucci, giudizio immediato per la banda",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/28/attentato-a-ranucci-giudizio-immediato-per-la-banda_64d61370-cfa3-45bb-964b-32b63bca5c94.html"
+   "titolo": "Ecco chi comanda all'Avana: i pilastri del potere a Cuba",
+   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/28/ecco-chi-comanda-allavana-i-pilastri-del-potere-a-cuba_5660465d-0113-44ab-8a89-b6fd40b0555f.html"
   },
   {
-   "data": "2026-12-28T10:02:27+00:00",
+   "data": "2026-12-28T19:40:00+00:00",
    "fonte": "ANSA CRONACA",
-   "titolo": "Tempo stabile fino metà settimana, poi fine anno con la pioggia",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/28/tempo-stabile-fino-meta-settimana-poi-fine-anno-con-la-pioggia_eb57ac24-c6ab-4d38-b057-39ab02f24023.html"
+   "titolo": "Anziana morta con badante, aveva cuscino sul volto",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/28/anziana-morta-con-badante-aveva-cuscino-sul-volto_53fe0f75-9467-43b4-9244-8a8ec7910e68.html"
   },
   {
-   "data": "2026-12-28T10:01:40+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Luce e gas, quanto spenderanno gli italiani nel 2027? Bollette fino a 3mila euro",
-   "url": "https://www.adnkronos.com/economia/bollette-luce-gas-quanto-costeranno-2027_6gNZdGmXh7U5Tygp5UAIcG"
-  },
-  {
-   "data": "2026-12-28T09:57:48+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Antigone, a Regina Coeli il 75/o suicidio in carcere del 2026",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/28/antigone-a-regina-coeli-il-75o-suicidio-in-carcere-del-2026_18a4ec66-532f-4d51-ab04-fe851e117719.html"
-  },
-  {
-   "data": "2026-12-28T09:55:14+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Morto Giampiero Giron, fu anestesista nel primo trapianto di cuore in Italia",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/28/morto-giampiero-giron-fu-anestesista-nel-primo-trapianto-di-cuore-in-italia_947d9c49-fe1b-469d-9c39-72e02dd36a06.html"
-  },
-  {
-   "data": "2026-12-28T09:55:02+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Salvati i 5 escursionisti dispersi sul monte Ventasso: i 3 minorenni stanno bene, un ragazzo ricoverato per ipotermia",
-   "url": "https://www.adnkronos.com/cronaca/salvati-escursionisti-reggio-emilia-turisti_1T7IiMSfZJTjjRlLXkp1gp"
-  },
-  {
-   "data": "2026-12-28T09:53:10+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Famiglia morta nel Cagliaritano, uccisi dal monossido di carbonio",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/28/famiglia-morta-nel-cagliaritano-uccisi-dal-monossido-di-carbonio_69c17986-cfbd-4a7c-b0ba-a215eb1c6ea3.html"
-  },
-  {
-   "data": "2026-12-28T09:50:39+00:00",
+   "data": "2026-12-28T19:31:41+00:00",
    "fonte": "ANSA",
-   "titolo": "Le famiglie dei sopravvissuti al rogo di Crans Montana: 'Anniversario insieme ma lontani dai riflettori'",
+   "titolo": "Il turismo a Cuba crollato del 90%, 20mila l'anno dall'Italia",
+   "url": "https://www.ansa.it/canale_viaggi/notizie/mondo/2026/12/28/il-turismo-a-cuba-crollato-del-90-20mila-lanno-dallitalia_adf836f7-b095-4b74-bb23-c502bd28cc4d.html"
+  },
+  {
+   "data": "2026-12-28T19:12:00+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Raoul Bova lascia Don Matteo: \"Non è stata una mia scelta\"",
+   "url": "https://www.adnkronos.com/spettacoli/raoul-bova-lascia-don-matteo-annuncio_4fOZ4T1wyKsFehNlwvcT56"
+  },
+  {
+   "data": "2026-12-28T19:04:01+00:00",
+   "fonte": "ANSA",
+   "titolo": "Quasi 80 le donne uccise in Italia nel 2026",
+   "url": "https://www.ansa.it/donne/notizie/2026/12/28/quasi-80-le-donne-uccise-in-italia-nel-2026-_a896c0df-5db3-4544-bba2-d3f301d33acb.html"
+  },
+  {
+   "data": "2026-12-28T18:56:21+00:00",
+   "fonte": "ANSA",
+   "titolo": "Un italiano a Cuba: 'Gli attacchi hanno rotto una finta normalità'",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/28/un-italiano-a-cuba-totale-incertezza-da-mesi-ora-piu-preoccupati_565901d1-9443-4f39-9192-d8ef48f6a217.html"
+  },
+  {
+   "data": "2026-12-28T18:55:37+00:00",
+   "fonte": "ANSA",
+   "titolo": "L'attacco a Cuba non spaventa i mercati, sale il gas con il rischio droni",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/28/lattacco-a-cuba-non-spaventa-i-mercati-sale-il-gas-con-il-rischio-droni_73b0bfa8-aeaf-47b4-b0ba-db847fb41c92.html"
+  },
+  {
+   "data": "2026-12-28T18:55:10+00:00",
+   "fonte": "ANSA",
+   "titolo": "Il Ciao compie 60 anni nel 2027, motorino simbolo della Generazione X",
+   "url": "https://www.ansa.it/canale_motori/notizie/due_ruote/2026/12/28/il-ciao-compie-60-anni-nel-2027-motorino-simbolo-della-generazione-x_6fb81d9b-d2bb-4037-a969-8978ff16f8b5.html"
+  },
+  {
+   "data": "2026-12-28T18:50:36+00:00",
+   "fonte": "ANSA",
+   "titolo": "L'addio commosso a Riccardo Argint, il padre: 'Perdonami, dovevo dirti dei no'",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/28/i-funerali-di-riccardo-argint-il-padre-perdonami-nellultimo-anno-non-sono-stato_0388090b-ef6b-468d-b27c-585d1b6999d3.html"
+  },
+  {
+   "data": "2026-12-28T18:37:59+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "In Calabria 320 medici cubani: 'Non vogliamo la guerra'",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/28/medico-cubano-in-calabria-non-vogliamo-guerra-ma-cambiamento-politico_4f82d194-8795-4adf-9c11-f1163ffad14f.html"
+  },
+  {
+   "data": "2026-12-28T18:33:39+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Musetti batte Alcaraz e vola in finale nel Six Kings Slam",
+   "url": "https://www.adnkronos.com/sport/musetti-alcaraz-risultato-six-kings-slam_5s9LJleWeJPNuo5E1uVFhK"
+  },
+  {
+   "data": "2026-12-28T18:32:40+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "Un anno fa la strage di Crans, dalla maxi-perizia attesi nuovi dettagli",
    "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/28/le-famiglie-dei-sopravvissuti-al-rogo-di-crans-montana-anniversario-insieme-ma-lontani-dai_4e60372a-51d2-4895-8894-8be4392af1f3.html"
   },
   {
-   "data": "2026-12-28T09:46:44+00:00",
+   "data": "2026-12-28T18:32:02+00:00",
    "fonte": "ADNKRONOS",
-   "titolo": "Morto Godfrey Bitok Stephen, malore in campo per il difensore: aveva 26 anni, si era sposato da due settimane",
-   "url": "https://www.adnkronos.com/sport/morto-godfrey-bitok-stephen-malore-campo-sposato_6utDD0YbTFGpQqbb0pRTqo"
+   "titolo": "Six Kings Slam, Musetti supera Alcaraz in due set e vola in finale",
+   "url": "https://www.adnkronos.com/sport/si-x-kings-slam-musetti-alcaraz_78kJPa4erQD6jYldBzI9yo"
   },
   {
-   "data": "2026-12-28T09:35:28+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Uccide la moglie a Torino, fermato per omicidio",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/28/uccide-la-moglie-a-torino-fermato-per-omicidio_c9ddb673-65e2-4a7f-81f5-71c2db7981aa.html"
-  },
-  {
-   "data": "2026-12-28T09:34:06+00:00",
+   "data": "2026-12-28T18:26:00+00:00",
    "fonte": "ADNKRONOS",
-   "titolo": "Martin e il ritiro di Marquez: \"Ho pianto quando è finita, lascerà un vuoto\"",
-   "url": "https://www.adnkronos.com/sport/martin-marquez-ritiro-pianto-parole_7aSvnPus7caxuxMC9LB1lC"
+   "titolo": "Perugia, anziana e badante trovate morte in casa a Castiglione del Lago",
+   "url": "https://www.adnkronos.com/cronaca/perugia-anziana-e-badante-trovate-morte-castiglione-del-lago_12sE93zl81OJ3qaxl6dIuS"
   },
   {
-   "data": "2026-12-28T09:33:29+00:00",
+   "data": "2026-12-28T18:25:23+00:00",
+   "fonte": "ANSA",
+   "titolo": "Arriva la decima rata del Pnrr, ecco gli ultimi 28 miliardi",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/28/allitalia-lultima-rata-del-pnnr.-fitto-un-percorso-importante-per-il-paese_e8689017-6011-4f3e-9fc3-4b68074dec0c.html"
+  },
+  {
+   "data": "2026-12-28T18:19:18+00:00",
    "fonte": "ADNKRONOS",
-   "titolo": "Caso Ranucci, giudizio immediato per la banda degli esecutori dell'attentato: il processo a febbraio",
-   "url": "https://www.adnkronos.com/cronaca/caso-ranucci-giudizio-immediato-banda-attentato-processo_psAH7Tf2pUbqyJDUKJDZX"
+   "titolo": "Cuba, dai droni iraniani e russi ai missili sovietici: cosa si sa sulle armi nel mirino di Trump",
+   "url": "https://www.adnkronos.com/internazionale/esteri/cuba-dai-droni-iraniani-e-russi-ai-missili-sovietici-cosa-si-sa-sulle-armi-nel-mirino-di-trump_7g9CBLNEvFqhhbGD3LNEx2"
   },
   {
-   "data": "2026-12-28T09:22:28+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "I sopravvissuti di Crans, 'Capodanno insieme col pensiero a chi non c'è più'",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/28/i-sopravvissuti-di-crans-capodanno-insieme-col-pensiero-a-chi-non-ce-piu_d1130913-637a-485a-8c61-8bd9959cdd6e.html"
+   "data": "2026-12-28T18:18:21+00:00",
+   "fonte": "ANSA",
+   "titolo": "Spagna: il re apre le consultazioni per la Moncloa, incognita sui tempi",
+   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/28/spagna-via-alle-consultazioni-del-re-per-formazione-governo-feijoo-verso_dcf08aa9-9b81-4784-946b-5a3ebb0b073f.html"
   },
   {
-   "data": "2026-12-28T09:19:01+00:00",
+   "data": "2026-12-28T18:15:14+00:00",
    "fonte": "ADNKRONOS",
-   "titolo": "\"In NFL ci sono molti omosessuali\", due giocatori svelano tabù, incontri e relazioni segrete",
-   "url": "https://www.adnkronos.com/sport/nfl-omosessuali-tabu-incontri-relazioni-segrete_1Nlulslw7pMPD1lRythW76"
-  },
-  {
-   "data": "2026-12-28T08:10:21+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Incendio in una nave in costruzione alla Fincantieri di Porto Marghera",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/28/incendio-in-una-nave-in-costruzione-alla-fincantieri-di-porto-marghera_16454393-4f4e-4b8e-b75a-7546c8da0bd6.html"
-  },
-  {
-   "data": "2026-12-28T07:57:58+00:00",
-   "fonte": "ANSA",
-   "titolo": "PRIME PAGINE | Putin non ferma i raid ma evoca la pace, 'mi fido di Trump'",
-   "url": "https://www.ansa.it/sito/podcast/ansa_voice_daily/2026/12/28/prime-pagine-putin-non-ferma-i-raid-ma-evoca-la-pace-mi-fido-di-trump_cfa20ff8-ceda-4be5-b270-2a78517597e5.html"
-  },
-  {
-   "data": "2026-12-28T07:45:37+00:00",
-   "fonte": "ANSA",
-   "titolo": "Il cervello sa adattarsi all'istante a un dito robotico extra",
-   "url": "https://www.ansa.it/canale_scienza/notizie/nel_cuore_dell_innovazione/2026/12/27/il-cervello-sa-adattarsi-allistante-a-un-dito-robotico-extra_d6deaf2d-1688-4781-b2e7-0b524294ebf7.html"
-  },
-  {
-   "data": "2026-12-28T07:27:25+00:00",
-   "fonte": "ANSA",
-   "titolo": "Ecco i video più visti nel 2026 di ANSA.it",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/22/ecco-i-video-piu-visti-nel-2026-di-ansa.it_2217d110-0d8a-4bdf-aa8e-8aafe6712b9d.html"
-  },
-  {
-   "data": "2026-12-28T07:26:42+00:00",
-   "fonte": "ANSA",
-   "titolo": "E' morto Alessandro Falciai, l'ex presidente di Mps si è tolto la vita a Roma",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/27/e-morto-alessandro-falciai-lex-presidente-di-mps-si-e-tolto-la-vita-a-roma_e487069a-0392-48e0-af11-ed324b1d5847.html"
-  },
-  {
-   "data": "2026-12-28T07:25:53+00:00",
-   "fonte": "ANSA",
-   "titolo": "Un anno fa ci lasciava Brigitte Bardot, icona intramontabile che ha segnato un'epoca",
-   "url": "https://www.ansa.it/sito/notizie/cultura/2026/12/28/un-anno-fa-moriva-brigitte-bardot-icona-di-unepoca_59d1bd6e-aeb4-4005-b35c-7a3250f33138.html"
-  },
-  {
-   "data": "2026-12-28T07:13:42+00:00",
-   "fonte": "ANSA",
-   "titolo": "Ecco le 10 notizie più lette del 2026 su ANSA.it",
-   "url": "https://www.ansa.it/sito/notizie/speciali/2026/12/26/ecco-le-10-notizie-piu-lette-del-2026-su-ansa.it_1d68896f-7130-4392-ac23-865a9d00f791.html"
+   "titolo": "Francesco Vairano in condizioni stabili, è la voce di Piton in 'Harry Potter' e di Gollum ne 'Il Signore degli Anelli'",
+   "url": "https://www.adnkronos.com/spettacoli/francesco-vairano-condizioni-stabili_3VCCNHkgg4pHT7nBb2CQhn"
   }
  ]
 }
