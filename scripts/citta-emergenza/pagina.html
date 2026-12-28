@@ -71,9 +71,9 @@ header,#barra,#filtri,#scheda,#gioco,#mossa,dialog{zoom:var(--z,1)}
 #spilli span{left:calc(41px*var(--z,1));top:calc(9px*var(--z,1));font-size:calc(14px*var(--z,1));line-height:calc(26px*var(--z,1))}
 #targhe b{font-size:calc(14px*var(--z,1));line-height:calc(24px*var(--z,1))}
 body.tutti #spilli span{display:none}body.tutti #spilli button:hover span,body.tutti #spilli button:focus-visible span{display:block}
-@media(max-width:1000px){#bLim,#bPieno{display:none}#mossa{flex-direction:column;bottom:84px}body.aperta #mossa,body.gioca #mossa{display:none}}
-@media(max-width:760px){#mossa{display:none}#targhe b{font-size:13px;line-height:21px}}
-@media(max-height:520px) and (min-width:600px){header p{display:none}h1{font-size:24px}#filtri{top:46px}#filtri button{min-height:44px;padding:0 11px;font-size:14px}#barra{bottom:10px}#mossa{display:none}
+@media(max-width:1000px){#bLim,#bPieno{display:none}#mossa{flex-direction:column;bottom:84px}body.aperta #mossa,body.gioca #mossa{bottom:16px}}
+@media(max-width:760px){#mossa{flex-direction:row}#mossa button{width:46px;height:46px}body.aperta #mossa,body.gioca #mossa{top:12px;bottom:auto}#targhe b{font-size:13px;line-height:21px}}
+@media(max-height:520px) and (min-width:600px){header p{display:none}h1{font-size:24px}#filtri{top:46px}#filtri button{min-height:44px;padding:0 11px;font-size:14px}#barra{bottom:10px}#mossa,body.aperta #mossa,body.gioca #mossa{flex-direction:column;top:auto;bottom:12px;left:12px;gap:4px}#mossa button{width:44px;height:44px}
 #scheda,#gioco{left:auto;right:10px;top:10px;bottom:10px;width:360px;max-height:calc(100% - 20px);border-radius:16px}#scheda h2{font-size:21px}#scheda .testa,#gioco .testa{padding-top:8px}#piede,#gPiede{padding:6px 12px 8px}}
 /* LIM: comandi in basso, scritte grandi */
 body.lim #barra{top:auto;bottom:16px;right:16px;left:auto;transform:none}

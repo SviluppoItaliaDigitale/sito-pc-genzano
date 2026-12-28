@@ -25,8 +25,8 @@ $('bElenco').onclick=apriElenco;$('eChiudi').onclick=()=>dlg.close?dlg.close():d
 
 /* ---------- motore ---------- */
 let ren;
-try{ren=new T.WebGLRenderer({canvas:$('scena'),antialias:true,powerPreference:'high-performance'})}
-catch(e){window.cittaPronta=1;$('attesa').hidden=true;$('sotto').textContent='Il tuo browser non mostra il modello 3D. Puoi leggere tutte le indicazioni qui.';$('dett').open=true;$('spilli').hidden=$('filtri').hidden=$('mossa').hidden=$('barra').hidden=true;$('gruppi').hidden=true;apriElenco();throw e}
+/* se il 3D non parte, l'errore arriva allo script in fondo alla pagina, che mostra stabilmente la versione testuale */
+ren=new T.WebGLRenderer({canvas:$('scena'),antialias:true,powerPreference:'high-performance'});
 const leg=tel||(navigator.deviceMemory||8)<=4;let tetto1=1;const prMax=()=>tetto1*min(devicePixelRatio||1,tel?1.75:2,Math.sqrt((leg?1.9e6:3.7e6)/(innerWidth*innerHeight)));let pr=prMax();ren.setPixelRatio(pr);
 ren.shadowMap.enabled=true;ren.shadowMap.type=T.PCFSoftShadowMap;ren.shadowMap.autoUpdate=false;
 ren.toneMapping=T.ACESFilmicToneMapping;ren.toneMappingExposure=1.08;
