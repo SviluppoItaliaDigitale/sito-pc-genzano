@@ -21,7 +21,7 @@ const GL = ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swifts
     ok(await p.isVisible('#aEsplora'), n + 'manca il pulsante aEsplora'); await p.evaluate(() => document.getElementById('aEsplora').click()); ok(await p.evaluate(() => document.getElementById('avvio').hidden && document.querySelectorAll('.guida').length === 1), n + 'dopo «Esplora» manca l’invito a toccare un numero');
     ok(await p.evaluate(() => { document.querySelector('.guida').click(); P.avanza(.1); const c = document.getElementById('scheda'); if (innerWidth <= 599 && (!c.classList.contains('compatta') || c.offsetHeight > innerHeight * .5)) return false; const r = !document.getElementById('scheda').hidden && !document.querySelector('.guida'); document.getElementById('chiudi').click(); return r; }), n + 'il numero indicato non si apre');
     const luoghi = await p.evaluate(() => { const r = []; for (const q of document.querySelectorAll('#gruppi button')) { q.click(); const t = (i) => document.getElementById(i); r.push([t('tit').textContent, t('si').children.length, t('no').children.length, t('casi').children.length, t('fonti').children.length, location.hash.slice(1)]); } return r; });
-    ok(luoghi.length === 25, n + 'luoghi ' + luoghi.length);
+    ok(luoghi.length === 31, n + 'luoghi ' + luoghi.length);
     for (const l of luoghi) { ok(l.slice(1, 5).every((x) => x > 0), n + 'scheda incompleta: ' + l); ok(fs.existsSync(path.join(__dirname, '..', 'voci', l[5] + '.mp3')), 'manca la voce ' + l[5]); }
     await p.evaluate(() => document.getElementById('chiudi').click());
     for (const modo of ['gSolo', 'gSquadre']) {
