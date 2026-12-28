@@ -14,17 +14,21 @@ const GL = ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swifts
     p.on('pageerror', (e) => errori.push(e.message)); p.on('response', (r) => { if (r.status() > 399) errori.push(r.status() + ' ' + r.url()); });
     p.on('request', (r) => { if (!r.url().startsWith(new (require('url').URL)(URL).origin) && !r.url().startsWith('blob:') && !r.url().startsWith('data:')) errori.push('servizio esterno: ' + r.url()); });
     await p.addInitScript('self.__prova=1'); // ferma il ciclo di disegno: la prova dura poco anche senza scheda grafica
-    await p.goto(URL); await p.waitForFunction('window.cittaPronta');
     const n = w + ' px: ';
+    await p.goto(URL); await p.waitForFunction('window.cittaPronta');
+    ok(await p.isVisible('#aGioca'), n + 'manca il pulsante aGioca'); await p.evaluate(() => document.getElementById('aGioca').click()); ok(await p.evaluate(() => !!document.querySelector('.risp button') && !!document.querySelector('.come')), n + 'dalla schermata d’inizio il gioco non parte');
+    await p.evaluate(() => { location.reload(); }); await p.waitForTimeout(500); await p.waitForFunction('window.cittaPronta');
+    ok(await p.isVisible('#aEsplora'), n + 'manca il pulsante aEsplora'); await p.evaluate(() => document.getElementById('aEsplora').click()); ok(await p.evaluate(() => document.getElementById('avvio').hidden && document.querySelectorAll('.guida').length === 1), n + 'dopo «Esplora» manca l’invito a toccare un numero');
+    ok(await p.evaluate(() => { document.querySelector('.guida').click(); P.avanza(.1); const c = document.getElementById('scheda'); if (innerWidth <= 599 && (!c.classList.contains('compatta') || c.offsetHeight > innerHeight * .5)) return false; const r = !document.getElementById('scheda').hidden && !document.querySelector('.guida'); document.getElementById('chiudi').click(); return r; }), n + 'il numero indicato non si apre');
     const luoghi = await p.evaluate(() => { const r = []; for (const q of document.querySelectorAll('#gruppi button')) { q.click(); const t = (i) => document.getElementById(i); r.push([t('tit').textContent, t('si').children.length, t('no').children.length, t('casi').children.length, t('fonti').children.length, location.hash.slice(1)]); } return r; });
-    ok(luoghi.length === 24, n + 'luoghi ' + luoghi.length);
+    ok(luoghi.length === 31, n + 'luoghi ' + luoghi.length);
     for (const l of luoghi) { ok(l.slice(1, 5).every((x) => x > 0), n + 'scheda incompleta: ' + l); ok(fs.existsSync(path.join(__dirname, '..', 'voci', l[5] + '.mp3')), 'manca la voce ' + l[5]); }
     await p.evaluate(() => document.getElementById('chiudi').click());
     for (const modo of ['gSolo', 'gSquadre']) {
       await p.evaluate(() => document.getElementById('bGioca').click());
       const fine = await p.evaluate((m) => { document.getElementById(m).click(); for (let i = 0; i < 80; i++) { const a = document.getElementById('gAvanti'); if (a) { a.click(); continue; } if (document.getElementById('gAncora')) return document.getElementById('gCorpo').textContent; const r = document.querySelector('#gCorpo .risp button:not(:disabled)'); if (!r) return ''; r.click(); } return ''; }, modo);
       ok(fine.length > 5, n + 'partita non finita: ' + modo);
-      await p.evaluate(() => document.getElementById('gFine').click());
+      await p.evaluate(() => { document.getElementById('gFine').click(); const m = !document.getElementById('avvio').hidden; document.getElementById('aEsplora').click(); return m; }) || ok(false, n + 'a fine partita non si torna al menu');
     }
     // girare e avvicinarsi senza trascinare: i pulsanti restano visibili e liberi con la scheda aperta e nel gioco
     for (const stato of ['insieme', 'scheda', 'gioco']) {
@@ -32,6 +36,13 @@ const GL = ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swifts
       ok(!coperti, n + 'pulsanti per girare nascosti o coperti: ' + stato);
       await p.evaluate((st) => { if (st === 'scheda') document.getElementById('chiudi').click(); if (st === 'gioco') { const c = document.querySelector('#gioco .testa button'); if (c) c.click(); } }, stato);
     }
+    // scene con più passaggi: gas che esce, valanga con il soccorso alpino, giro del campo; mezzi mai a retromarcia
+    const scene = await p.evaluate(() => { const g = (i) => document.getElementById(i), n = (id) => P.Z.findIndex((z) => z.id === id), e = [], av = () => document.querySelector('#targhe .avviso').textContent;
+      P.vai(n('gas')); P.avanza(1); if (!/pericolo/.test(av())) e.push('gas: ' + av()); P.attiva(n('gas'), 1); P.avanza(9); if (!/pulita/.test(av())) e.push('gas alla fine: ' + av());
+      P.vai(n('ricovero')); const zone = new Set(); for (let i = 0; i < 7; i++) { g('due').click(); P.avanza(.2); zone.add(g('faseV').textContent); } if (zone.size !== 7) e.push('zone del campo: ' + zone.size); g('due').click(); if (g('faseV').textContent) e.push('il giro del campo non torna all\'inizio');
+      P.vai(n('neve')); g('due').click(); P.avanza(29); if (!/^Salvo/.test(g('faseV').textContent)) e.push('valanga: ' + g('faseV').textContent); g('due').click();
+      P.vai(n('112')); P.attiva(n('112'), 1); P.avanza(8); P.attiva(n('112'), 0); P.avanza(12); if (P.Z[n('112')].q !== 0) e.push('i mezzi del 112 non tornano'); P.vai(null); return e; });
+    ok(!scene.length, n + scene.join('; '));
     // suoni: nessuno prima del primo tocco, poi si spengono dal pannello e la scelta resta
     ok(await p.evaluate(() => !P.suoni().c), n + 'i suoni partono prima di un tocco');
     await p.click('#bSuoni'); ok(await p.evaluate(() => { const s = P.suoni(); return s.c && [...document.querySelectorAll('#pSuoni [aria-checked=true]')].length === 2; }), n + 'suoni non avviati');

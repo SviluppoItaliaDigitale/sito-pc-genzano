@@ -1,6 +1,6 @@
 ---
 title: "Gioco: La città dell'emergenza"
-description: "Scheda della città in 3D da girare col dito: 24 luoghi con che cosa fare e che cosa evitare in ogni emergenza, visita guidata e gioco da soli o a squadre."
+description: "Scheda della città in 3D da girare col dito: 31 luoghi con che cosa fare e che cosa evitare in ogni emergenza, visita guidata e gioco da soli o a squadre."
 image: ""
 image_alt: ""
 date: 2026-12-28
@@ -35,17 +35,19 @@ sitemap:
 
 ## Che cosa trovi
 
-I luoghi sono 24, in tre gruppi:
+I luoghi sono 31, in tre gruppi:
 
 - **Natura:** allerta meteo, temporali e vento, alluvione, frana, terremoto, incendio di bosco, neve e ghiaccio, ondata di calore, siccità.
-- **Casa e città:** kit di emergenza, incendio in casa, gas e monossido, blackout, scuola, sostanze pericolose, animali, IT-alert.
-- **Soccorsi:** chiamata al 112, arresto cardiaco, persona dispersa, area di attesa, Centro operativo comunale, area di ricovero, volontari e sala radio.
+- **Casa e città:** kit di emergenza, incendio in casa, gas e monossido, blackout, treno e binari, ordigno bellico, scuola, sostanze pericolose, animali, IT-alert.
+- **Soccorsi:** chiamata al 112, arresto cardiaco, persona dispersa, area di attesa, Centro operativo comunale, area di ricovero, ospedale, maxi-incidente stradale, elisoccorso in montagna, soccorso in grotta, volontari e sala radio, sedi del soccorso.
+
+In molti luoghi vedi partire i soccorsi dalla loro sede: i mezzi fanno la strada, arrivano e cominciano a lavorare. Se vuoi, puoi saltare il tragitto.
 
 Ogni scheda ha il pulsante «Ascolta», che legge i consigli principali, il collegamento alla pagina del sito e l'elenco delle fonti. La «Visita guidata» passa da un luogo all'altro da sola. Ogni luogo ha i suoi suoni e in sottofondo c'è una musica leggera.
 
 ## Come si gioca
 
-1. **Tocca «Gioca»** e scegli se giocare da solo, con 10 missioni, o a squadre.
+1. **Tocca «Gioca da solo»**: partono 10 missioni. In classe puoi scegliere «Gioca a squadre».
 2. **Leggi la situazione** e scegli una delle tre risposte.
 3. **Guarda la scena:** la città si sposta sul luogo della missione e leggi perché la risposta è giusta o sbagliata.
 4. **Alla fine** trovi l'elenco dei luoghi da ripassare.

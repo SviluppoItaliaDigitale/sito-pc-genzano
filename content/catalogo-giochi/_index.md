@@ -38,7 +38,7 @@ Una simulazione sulla mappa vera di Genzano, con quattro scenari (temporale, ter
 
 ### [La città dell'emergenza](/catalogo-giochi/citta-dell-emergenza/)
 
-Una città in 3D da girare col dito: 24 luoghi con che cosa fare in ogni emergenza, dal terremoto al defibrillatore, e un gioco da soli o a squadre (dagli 8 anni; più piccoli con un adulto). **[Apri la scheda →](/catalogo-giochi/citta-dell-emergenza/)** · [Gioca subito →](/giochi/citta-dell-emergenza/)
+Una città in 3D da girare col dito: 31 luoghi con che cosa fare in ogni emergenza, dal terremoto al defibrillatore, e un gioco da soli o a squadre (dagli 8 anni; più piccoli con un adulto). **[Apri la scheda →](/catalogo-giochi/citta-dell-emergenza/)** · [Gioca subito →](/giochi/citta-dell-emergenza/)
 
 ### [Pronto intervento](/catalogo-giochi/pronto-intervento/)
 
