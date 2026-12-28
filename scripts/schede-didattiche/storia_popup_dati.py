@@ -152,8 +152,8 @@ CAPITOLI = [
             "papà spense il fornello, ma il fumo era tanto e stava in alto, vicino al "
             "soffitto.",
             "«Giù, a carponi!»",
-            "Flavio si mise a quattro zampe: in basso l'aria si respira. Arrivò alla "
-            "porta di casa e toccò la maniglia: era fredda, si poteva aprire.",
+            "Flavio si mise a quattro zampe, accanto al papà. La strada verso l'uscita "
+            "era libera. Arrivò alla porta di casa e toccò la maniglia: era fredda, si poteva aprire.",
             "Uscirono per le scale, senza ascensore, fino in strada. Da fuori il papà "
             "chiamò il 112.",
             "Una volta fuori non si rientra: si aspetta che qualcuno dica che si può.",
