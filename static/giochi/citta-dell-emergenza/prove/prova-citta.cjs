@@ -14,8 +14,12 @@ const GL = ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swifts
     p.on('pageerror', (e) => errori.push(e.message)); p.on('response', (r) => { if (r.status() > 399) errori.push(r.status() + ' ' + r.url()); });
     p.on('request', (r) => { if (!r.url().startsWith(new (require('url').URL)(URL).origin) && !r.url().startsWith('blob:') && !r.url().startsWith('data:')) errori.push('servizio esterno: ' + r.url()); });
     await p.addInitScript('self.__prova=1'); // ferma il ciclo di disegno: la prova dura poco anche senza scheda grafica
-    await p.goto(URL); await p.waitForFunction('window.cittaPronta');
     const n = w + ' px: ';
+    await p.goto(URL); await p.waitForFunction('window.cittaPronta');
+    ok(await p.isVisible('#aGioca'), n + 'manca il pulsante aGioca'); await p.evaluate(() => document.getElementById('aGioca').click()); ok(await p.evaluate(() => !!document.querySelector('.risp button') && !!document.querySelector('.come')), n + 'dalla schermata d’inizio il gioco non parte');
+    await p.evaluate(() => { location.reload(); }); await p.waitForTimeout(500); await p.waitForFunction('window.cittaPronta');
+    ok(await p.isVisible('#aEsplora'), n + 'manca il pulsante aEsplora'); await p.evaluate(() => document.getElementById('aEsplora').click()); ok(await p.evaluate(() => document.getElementById('avvio').hidden && document.querySelectorAll('.guida').length === 1), n + 'dopo «Esplora» manca l’invito a toccare un numero');
+    ok(await p.evaluate(() => { document.querySelector('.guida').click(); P.avanza(.1); const c = document.getElementById('scheda'); if (innerWidth <= 599 && (!c.classList.contains('compatta') || c.offsetHeight > innerHeight * .5)) return false; const r = !document.getElementById('scheda').hidden && !document.querySelector('.guida'); document.getElementById('chiudi').click(); return r; }), n + 'il numero indicato non si apre');
     const luoghi = await p.evaluate(() => { const r = []; for (const q of document.querySelectorAll('#gruppi button')) { q.click(); const t = (i) => document.getElementById(i); r.push([t('tit').textContent, t('si').children.length, t('no').children.length, t('casi').children.length, t('fonti').children.length, location.hash.slice(1)]); } return r; });
     ok(luoghi.length === 24, n + 'luoghi ' + luoghi.length);
     for (const l of luoghi) { ok(l.slice(1, 5).every((x) => x > 0), n + 'scheda incompleta: ' + l); ok(fs.existsSync(path.join(__dirname, '..', 'voci', l[5] + '.mp3')), 'manca la voce ' + l[5]); }

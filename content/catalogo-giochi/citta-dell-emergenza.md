@@ -45,7 +45,7 @@ Ogni scheda ha il pulsante «Ascolta», che legge i consigli principali, il coll
 
 ## Come si gioca
 
-1. **Tocca «Gioca»** e scegli se giocare da solo, con 10 missioni, o a squadre.
+1. **Tocca «Gioca»** nella schermata iniziale: partono 10 missioni. Per la classe scegli «Sfida a squadre».
 2. **Leggi la situazione** e scegli una delle tre risposte.
 3. **Guarda la scena:** la città si sposta sul luogo della missione e leggi perché la risposta è giusta o sbagliata.
 4. **Alla fine** trovi l'elenco dei luoghi da ripassare.

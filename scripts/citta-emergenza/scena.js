@@ -425,12 +425,19 @@ function mLim(){document.body.classList.toggle('lim',!!lim&&innerWidth>1000);$('
 function ridim(){W=innerWidth;HH=innerHeight;zz=W<=1000||HH<=520?1:cl(min(W/1440,HH/800),1,3)*(lim?1.16:1);document.documentElement.style.setProperty('--z',zz.toFixed(3));mLim();pr=prMax();ren.setPixelRatio(pr);ren.setSize(W,HH,false);cam.aspect=W/HH;cam.updateProjectionMatrix();uS.value=HH*pr/(2*Math.tan(cam.fov*PI/360));if(!sel)D.r=intera()*(partita&&!lato()?1.28:1)}
 addEventListener('resize',ridim);
 const cop=n=>/^(https|\/)/.test(n)?n:PC+n;
-function vai(z,fuoco=1){
+/* schermata d'inizio: si chiude con una scelta; dopo «Esplora» un numero vicino al centro invita a toccarlo */
+/* quanto allontanarsi perché la scena stia tutta nello spazio lasciato libero dalla scheda */
+function quanto(z){const e=$('scheda').getBoundingClientRect(),sotto=lato(),l=sotto?1:max(.35,1-(W-e.left)/W),h=sotto?max(.3,1-e.height/HH):1;return min(2.6,max(1,.98/(W/HH*l),.8/h)*(z.id==='casa'?1.12:1))}
+function compatta(v){$('scheda').classList.toggle('compatta',v);$('leggi').setAttribute('aria-expanded',!v);$('leggi').textContent=v?'Cosa fare e cosa evitare':'Torna alla scena'}
+$('leggi').onclick=()=>{compatta($('leggi').getAttribute('aria-expanded')==='true');if(sel)D.r=sel.cam[0]*quanto(sel);$('corpo').scrollTop=0};
+const viaAvvio=()=>{$('avvio').hidden=true;document.body.classList.remove('avvio')},noGuida=()=>{const g=document.querySelector('.guida');g&&g.classList.remove('guida')};
+function esplora(){viaAvvio();let m=1e9,b=null;etichette();for(const e of sp){if(e.hidden)continue;const c=e.getBoundingClientRect(),d=hypot(c.left+22-W/2,c.top+22-HH/2);if(d<m){m=d;b=e}}b&&(b.classList.add('guida'),b.focus({preventScroll:true}))}
+function vai(z,fuoco=1){if(z){viaAvvio();noGuida()}
  zitto();if(z!==sel)SU.volo();sel=z;SU.ambiente(z&&z.id);document.body.classList.toggle('aperta',!!z);$('scheda').hidden=!z||!!partita;$('spilli').hidden=!!z;KIT.forEach(k=>k.e.hidden=true);
  if(!z){Object.assign(D,{x:0,y:1,z:0,r:intera()*(partita&&!lato()?1.28:1),t:.35,p:1.07});try{history.replaceState(0,'',location.pathname+location.search)}catch(e){}if(fuoco)$('scena').focus({preventScroll:true});return}
- const[x,q]=z.p,[r,t,p]=z.cam,st=W/HH<.8?(z.id==='casa'?1.72:1.48):W/HH<1.2?1.3:W/HH<1.45?1.16:1;D.x=x;D.z=q;D.y=H(x,q)+1.7;if(z.tg)[D.x,D.y,D.z]=z.tg;if(z.id==='coc'){D.y=8.2;D.z=-2.4}if(z.id==='allerta')D.y=8;if(z.id==='terremoto'){D.y=7.8;D.z=-9}if(z.id==='temporale')D.y=7.6;if(z.id==='incendio')D.y=10;if(z.id==='frana')D.y=7.5;if(z.id==='casa'){D.x=9.4;D.z=22;D.y=6.3}if(z.id==='alluvione'){D.x=29.5;D.z=10;D.y=3.4}D.r=r*st;D.t=t;D.p=p;
+ const[x,q]=z.p,[r,t,p]=z.cam;D.x=x;D.z=q;D.y=H(x,q)+1.7;if(z.tg)[D.x,D.y,D.z]=z.tg;if(z.id==='coc'){D.y=8.2;D.z=-2.4}if(z.id==='allerta')D.y=8;if(z.id==='terremoto'){D.y=7.8;D.z=-9}if(z.id==='temporale')D.y=7.6;if(z.id==='incendio')D.y=10;if(z.id==='frana')D.y=7.5;if(z.id==='casa'){D.x=9.4;D.z=22;D.y=6.3}if(z.id==='alluvione'){D.x=29.5;D.z=10;D.y=3.4}D.t=t;D.p=p;compatta(true);
  while(C.t-D.t>PI)C.t-=TAU;while(D.t-C.t>PI)C.t+=TAU;
- $('tit').textContent=z.t;$('intro').textContent=z.i;$('si').innerHTML=li(z.si);$('no').innerHTML=li(z.no);$('casi').innerHTML=z.c.map(c=>`<details><summary>${c[0]}</summary><ul>${li(c[1])}</ul></details>`).join('');$('link').innerHTML=`<a href="${cop(z.l[0])}">${z.l[1]}</a>`;$('fonti').innerHTML=(FON[z.id]||[]).map(f=>`<li><a href="${/^https/.test(f[1])?f[1]:PC+f[1]}">${f[0]}</a></li>`).join('');$('conta').textContent=`${z.k} di ${Z.length}`;$('corpo').scrollTop=0;azione(z);
+ $('tit').textContent=z.t;$('intro').textContent=z.i;$('si').innerHTML=li(z.si);$('no').innerHTML=li(z.no);$('casi').innerHTML=z.c.map(c=>`<details><summary>${c[0]}</summary><ul>${li(c[1])}</ul></details>`).join('');$('link').innerHTML=`<a href="${cop(z.l[0])}">${z.l[1]}</a>`;$('fonti').innerHTML=(FON[z.id]||[]).map(f=>`<li><a href="${/^https/.test(f[1])?f[1]:PC+f[1]}">${f[0]}</a></li>`).join('');$('conta').textContent=`${z.k} di ${Z.length}`;$('corpo').scrollTop=0;azione(z);D.r=r*quanto(z);
  z.q=0;z.go=0;if(z.range){z.go=.75;$('acqua').value=75}else if(z.on&&z.id!=='incendio')setTimeout(()=>{if(sel===z&&!z.toc)attiva(z,1)},calmo?0:1500);z.toc=0;
  try{history.replaceState(0,'','#'+z.h)}catch(e){}if(fuoco)$('tit').focus({preventScroll:true})}
 const COL=['Verde','Gialla','Arancione','Rossa'],DICO=['Verde: nessuna allerta. Non sono previsti fenomeni significativi, ma un temporale improvviso è possibile.','Gialla: criticità ordinaria. Sono possibili fenomeni localizzati, anche intensi.','Arancione: criticità moderata. I fenomeni possono essere diffusi e pericolosi.','Rossa: criticità elevata. Sono previsti fenomeni molto intensi, che possono causare gravi danni.'];
@@ -475,7 +482,7 @@ const etq=i=>`<span class="sq" style="background:${SQ[i][1]};color:${SQ[i][2]}">
 let orol=0;const fermaT=()=>{clearInterval(orol);orol=0};
 function apri(t,p){$('gTit').textContent=t;$('gPunti').textContent=p||'';$('gCorpo').scrollTop=0;$('gTit').focus({preventScroll:true})}
 /* scelta: da soli o a squadre */
-function gioca(){fermaT();ferma();partita={menu:1};vai(null,0);document.body.classList.add('gioca');$('gioco').hidden=false;menu();apri('Come vuoi giocare?')}
+function gioca(){viaAvvio();noGuida();fermaT();ferma();partita={menu:1};vai(null,0);document.body.classList.add('gioca');$('gioco').hidden=false;menu();apri('Come vuoi giocare?')}
 function menu(){const gr=(n,k,v)=>`<div class="scelta" role="group" aria-label="${n}"><b>${n}</b><div>${v.map(([x,t])=>`<button type="button" data-c="${k}" data-v="${x}" aria-pressed="${conf[k]===x}">${t}</button>`).join('')}</div></div>`;
  $('gCorpo').innerHTML=`<button type="button" class="via largo" id="gSolo">Gioca da solo: 10 missioni</button><h3 class="tsq">Sfida a squadre</h3>${gr('Squadre','s',[[2,'2'],[3,'3'],[4,'4']])}${gr('Domande per squadra','d',[[3,'3'],[4,'4'],[6,'6']])}${gr('Tempo per rispondere','t',[[0,'Libero'],[30,'30 s'],[60,'60 s']])}<p class="reg">Risposta giusta: 2 punti. Se una squadra sbaglia, la successiva può rubare 1 punto.</p>`;
  $('gPiede').innerHTML='<button type="button" class="via" id="gSquadre">Inizia la sfida</button>'}
@@ -486,7 +493,7 @@ function chiudiGioco(){const g=partita;if(!g||!g.sq||g.finita)return esciGioco()
 function resta(){const g=partita;const q=$('gPiede');q.textContent='';g.chiede.forEach(n=>q.appendChild(n));g.chiede=null;g.sosp=0}
 const tab=()=>{const g=partita;$('gTab').innerHTML=g.sq.map((p,i)=>`<li class="${!g.finita&&i===g.chi?'ora':''}" style="--c:${SQ[i][1]};--k:${SQ[i][2]}"><span>${SQ[i][0]}</span><b>${p}</b></li>`).join('')};
 function domanda(){const g=partita,m=g.l[g.i];g.ruba=0;g.fatta=0;g.no=0;g.chi=g.sq?g.i%g.sq.length:0;vai(null,0);
- $('gCorpo').innerHTML=`${g.sq?`<ul id="gTab" aria-label="Punteggi"></ul><p id="gTurno" role="status">Tocca alla squadra ${etq(g.chi)}</p>`:''}<p class="sit">${m[1]}</p><div class="risp">${misc([2,3,4]).map(k=>`<button type="button" data-k="${k}">${m[k]}</button>`).join('')}</div><div id="gEsito" role="status"></div>`;
+ $('gCorpo').innerHTML=`${g.sq?`<ul id="gTab" aria-label="Punteggi"></ul><p id="gTurno" role="status">Tocca alla squadra ${etq(g.chi)}</p>`:''}${g.i?'':'<p class="come">Leggi e tocca la risposta giusta.</p>'}<p class="sit">${m[1]}</p><div class="risp">${misc([2,3,4]).map(k=>`<button type="button" data-k="${k}">${m[k]}</button>`).join('')}</div><div id="gEsito" role="status"></div>`;
  $('gPiede').innerHTML='';if(g.sq)tab();apri(`Missione ${g.i+1} di ${g.l.length}`,g.sq?'':`Punti: ${g.p}`);if(g.t)tempo30()}
 function tempo30(){const g=partita;fermaT();let s=g.ruba?Math.ceil(g.t/2):g.t;$('gPunti').textContent=s+' s';$('gPiede').innerHTML='<button type="button" id="gStop">Ferma il tempo</button>';
  orol=setInterval(()=>{if(partita!==g||g.sosp||document.hidden)return;s--;$('gPunti').textContent=s+' s';if(s>0&&s<=5)SU.tempo();if(s<=0){fermaT();rispondi(0)}},1000)}
@@ -505,7 +512,7 @@ function fine(){const g=partita,n=g.l.length;g.finita=1;vai(null,0);SU.fine();le
   h=`<p class="vince">${M===0?'Nessun punto: ripassate e riprovate':w.length>1?`Parità fra ${w.map(x=>etq(x[1])).join(' ')}`:`Vince la squadra ${etq(w[0][1])}`}</p><ol class="clas">${v.map(([p,i])=>`<li>${etq(i)}<i><u style="width:${M?p/M*100:0}%;background:${SQ[i][1]}"></u></i><b>${punti(p)}</b></li>`).join('')}</ol>`}
  else h=`<p class="tot"><b>${g.p}</b> su ${n}</p><p>${g.p===n?'Tutte giuste. Ora spiega queste regole a chi vive con te.':g.p>=7?'Bene: conosci già molte regole importanti.':'Riguarda le schede e riprova: serve a essere pronti davvero.'}</p>`;
  $('gCorpo').innerHTML=h+ripasso(g.e);$('gPiede').innerHTML=`<button type="button" class="via" id="gAncora">${g.sq?'Rivincita':'Gioca ancora'}</button><button type="button" id="gFine">Torna alla città</button>`;apri(g.sq?'Sfida finita':'Partita finita')}
-$('bGioca').onclick=gioca;$('gChiudi').onclick=chiudiGioco;
+$('bGioca').onclick=$('aSquadre').onclick=gioca;$('aGioca').onclick=()=>{gioca();inizia(0)};$('aEsplora').onclick=esplora;$('gChiudi').onclick=chiudiGioco;
 $('gioco').onclick=e=>{const b=e.target.closest('button'),g=partita;if(!b||!g)return;const d=b.dataset;if(d.k)rispondi(+d.k);
  else if(d.c){conf[d.c]=+d.v;for(const x of b.parentNode.children)x.setAttribute('aria-pressed',x===b)}
  else if(d.n){const z=Z[d.n];esciGioco();vai(z)}
@@ -567,7 +574,7 @@ let pt=0,ombre=1;
 function ciclo(n){requestAnimationFrame(ciclo);const dt=min(.05,(n-pt)/1000||.016);const vero=n-pt;pt=n;stato(pausa?0:dt);telecamera(dt);if(fr0++%(tel?3:2)===0)ren.shadowMap.needsUpdate=true;disegna();etichette();
  if(fr0>8&&vero<8000&&!document.hidden){lento=mix(lento,vero>40?1:0,1-exp(-min(vero,900)/2200));if(lento>.7){lento=0;if(tetto1>.45){tetto1*=.78;ridim()}else if(ombre){ombre=0;sole.castShadow=false}}}}
 ridim();Object.assign(C,{r:D.r*(calmo?1:1.35),t:calmo?D.t:D.t-.7});if(!calmo)for(let i=0;i<60;i++)stato(.05);else for(let i=0;i<60;i++)stato(.05);
-$('attesa').hidden=true;window.cittaPronta=1;daHash();
+$('attesa').hidden=true;window.cittaPronta=1;daHash();if(!sel){document.body.classList.add('avvio');$('avvio').hidden=false;$('aTit').focus({preventScroll:true})}
 if(self.__prova)self.P={Z,C,D,vai:n=>vai(n===null?null:Z[n]),avanza:(s)=>{for(let i=0;i<s*20;i++){stato(.05);telecamera(.05)}ren.shadowMap.needsUpdate=true;disegna();etichette()},attiva:(n,v)=>attiva(Z[n],v),info:()=>ren.info.render,suoni:SU.prova};
 else requestAnimationFrame(ciclo);
 }
