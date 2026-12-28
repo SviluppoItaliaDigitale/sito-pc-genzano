@@ -7,7 +7,8 @@ const leggi=k=>{try{return localStorage.getItem(k)!=='0'}catch(e){return true}},
 const on={musica:leggi('citta-musica'),effetti:leggi('citta-effetti')},VOL={musica:.34,effetti:.8};
 let c=null,gM,gE,uscita,eco,rumB,parla=0,fermo=0,amb=null,ambId='',ora=0,passoM=0,prossimo=0,prove=0;
 const livelli=()=>{if(!c)return;const t=c.currentTime,d=parla?.3:1;gM.gain.setTargetAtTime(on.musica?VOL.musica*d:0,t,.35);gE.gain.setTargetAtTime(on.effetti?VOL.effetti*(parla?.25:1):0,t,.15)};
-function avvia(){if(!AC||c)return;try{c=new AC}catch(e){return}
+/* senza modello 3D i comandi non ci sono: nella versione testuale non parte nessun suono */
+function avvia(){if(!AC||c||!self.cittaPronta)return;try{c=new AC}catch(e){return}
  uscita=c.createDynamicsCompressor();uscita.threshold.value=-16;uscita.ratio.value=6;uscita.connect(c.destination);
  gM=c.createGain();gE=c.createGain();gM.gain.value=gE.gain.value=0;gM.connect(uscita);gE.connect(uscita);
  eco=c.createDelay(1);eco.delayTime.value=.42;const r=c.createGain(),f=c.createBiquadFilter();r.gain.value=.38;f.type='lowpass';f.frequency.value=1800;eco.connect(f);f.connect(r);r.connect(eco);f.connect(gM);

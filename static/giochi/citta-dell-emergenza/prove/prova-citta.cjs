@@ -47,9 +47,10 @@ const GL = ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swifts
   // senza WebGL e senza JavaScript restano le indicazioni scritte
   const s = await chromium.launch({ args: ['--disable-gpu', '--disable-3d-apis'] });
   for (const js of [true, false]) {
-    const c = await s.newContext({ javaScriptEnabled: js, viewport: { width: 1024, height: 768 } }), p = await c.newPage(); await p.goto(URL); await p.waitForTimeout(2500);
+    const c = await s.newContext({ javaScriptEnabled: js, viewport: { width: 1024, height: 768 } }), p = await c.newPage(); if (js) await p.addInitScript("self.audioCreati=0;const A=self.AudioContext;self.AudioContext=function(){self.audioCreati++;return new A()}"); await p.goto(URL); await p.waitForTimeout(2500);
     ok(await p.locator('#dett').isVisible(), 'versione testuale non visibile, JavaScript ' + js);
     if (js) ok(await p.locator('#tutto h3').first().isVisible(), 'versione testuale chiusa senza 3D');
+    if (js) await p.mouse.click(500, 300); if (js) ok(await p.evaluate('audioCreati') === 0, 'senza 3D partono suoni che non si possono spegnere');
     await p.keyboard.press('Escape'); ok(await p.locator('#dett').isVisible(), 'senza 3D la versione testuale si può chiudere'); ok(!(await p.locator('#eChiudi').isVisible()), 'senza 3D resta il pulsante Chiudi'); await c.close();
   }
   await s.close();
