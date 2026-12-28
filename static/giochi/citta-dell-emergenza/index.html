@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="it">
+<html lang="it" data-base="/">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -314,6 +314,7 @@ dialog {
   white-space: nowrap;
 }
 #mossa {
+  z-index: 6;
   position: fixed;
   left: 16px;
   bottom: 16px;
@@ -339,6 +340,65 @@ dialog {
 #mossa svg {
   display: block;
   margin: auto;
+}
+#bSuoni .cro {
+  display: none;
+}
+#bSuoni.muto .cro {
+  display: inline;
+}
+#bSuoni.muto .ond {
+  display: none;
+}
+#pSuoni {
+  position: absolute;
+  left: 0;
+  bottom: calc(100% + 8px);
+  background: #fff;
+  border-radius: 14px;
+  padding: 6px;
+  box-shadow: 0 6px 22px #08264d55;
+  width: 176px;
+}
+#pSuoni[hidden] {
+  display: none;
+}
+#mossa #pSuoni button {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  height: 48px;
+  padding: 0 10px;
+  font-size: 17px;
+  font-weight: 600;
+  box-shadow: none;
+  border-radius: 10px;
+  margin: 0;
+  background: none;
+}
+#pSuoni i {
+  width: 46px;
+  height: 26px;
+  border-radius: 13px;
+  background: #5d6b7d;
+  position: relative;
+}
+#pSuoni i::after {
+  content: "";
+  position: absolute;
+  left: 3px;
+  top: 3px;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #fff;
+}
+#pSuoni [aria-checked=true] i {
+  background: #11733a;
+}
+#pSuoni [aria-checked=true] i::after {
+  left: 23px;
 }
 .senza-gap #filtri button,
 .senza-gap #mossa button,
@@ -390,6 +450,10 @@ body.tutti #spilli button:focus-visible span {
     flex-direction: column;
     bottom: 84px;
   }
+  #pSuoni {
+    left: calc(100% + 8px);
+    bottom: 0;
+  }
   body.aperta #mossa,
   body.gioca #mossa {
     bottom: 16px;
@@ -399,6 +463,10 @@ body.tutti #spilli button:focus-visible span {
   #mossa {
     flex-direction: row;
   }
+  #pSuoni {
+    left: 0;
+    bottom: calc(100% + 8px);
+  }
   #mossa button {
     width: 46px;
     height: 46px;
@@ -407,6 +475,11 @@ body.tutti #spilli button:focus-visible span {
   body.gioca #mossa {
     top: 12px;
     bottom: auto;
+  }
+  body.aperta #pSuoni,
+  body.gioca #pSuoni {
+    bottom: auto;
+    top: calc(100% + 8px);
   }
   #targhe b {
     font-size: 13px;
@@ -443,6 +516,13 @@ body.tutti #spilli button:focus-visible span {
   #mossa button {
     width: 44px;
     height: 44px;
+  }
+  #mossa #pSuoni,
+  body.aperta #pSuoni,
+  body.gioca #pSuoni {
+    left: calc(100% + 8px);
+    top: auto;
+    bottom: 0;
   }
   #scheda,
   #gioco {
@@ -516,7 +596,7 @@ body.lim #mossa button {
 <div id="filtri" role="group" aria-label="Scegli quali luoghi mostrare"></div>
 <nav id="spilli" aria-label="Luoghi sul modello"></nav>
 <div id="targhe" aria-hidden="true"></div>
-<div id="mossa" role="group" aria-label="Muovi il modello"><button type="button" data-m="sx" aria-label="Gira a sinistra"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.6-5.9"/><path d="M4 3.5V8.5H9"/></svg></button><button type="button" data-m="dx" aria-label="Gira a destra"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="transform:scaleX(-1)"><path d="M4 12a8 8 0 1 0 2.6-5.9"/><path d="M4 3.5V8.5H9"/></svg></button><button type="button" data-m="piu" aria-label="Avvicina">+</button><button type="button" data-m="meno" aria-label="Allontana">−</button></div>
+<div id="mossa" role="group" aria-label="Muovi il modello"><button type="button" data-m="sx" aria-label="Gira a sinistra"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.6-5.9"/><path d="M4 3.5V8.5H9"/></svg></button><button type="button" data-m="dx" aria-label="Gira a destra"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="transform:scaleX(-1)"><path d="M4 12a8 8 0 1 0 2.6-5.9"/><path d="M4 3.5V8.5H9"/></svg></button><button type="button" data-m="piu" aria-label="Avvicina">+</button><button type="button" data-m="meno" aria-label="Allontana">−</button><button type="button" id="bSuoni" aria-expanded="false" aria-controls="pSuoni" aria-label="Suoni"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z" fill="currentColor"/><path class="ond" d="M15.5 9a4.2 4.2 0 0 1 0 6M18.2 6.5a8 8 0 0 1 0 11"/><path class="cro" d="M16 9.5l5 5M21 9.5l-5 5"/></svg></button><div id="pSuoni" role="group" aria-label="Suoni" hidden><button type="button" role="switch" data-s="musica">Musica<i aria-hidden="true"></i></button><button type="button" role="switch" data-s="effetti">Effetti<i aria-hidden="true"></i></button></div></div>
 <div id="barra" role="group" aria-label="Comandi">
 <button id="bElenco" type="button">Luoghi</button><button id="bGioca" type="button">Gioca</button><button id="bTour" type="button" aria-pressed="false">Visita guidata</button><button id="bPausa" type="button" aria-pressed="false">Pausa</button><button id="bCasa" type="button" aria-label="Vista intera"><span>Vista </span>intera</button><button id="bLim" type="button" aria-pressed="false">LIM</button><button id="bPieno" type="button">Schermo intero</button>
 </div>
@@ -1090,7 +1170,7 @@ body.gioca header {
 <h3>22. Centro operativo comunale</h3><p>Nelle emergenze il Comune apre il Centro operativo comunale (COC). Da qui il sindaco coordina soccorsi e assistenza.</p><h4>Cosa fare</h4><ul><li>Segui le comunicazioni ufficiali del Comune.</li><li>Segnala al Comune chi ha bisogno di assistenza, come persone sole o con disabilità.</li><li>Leggi il piano di protezione civile del tuo Comune prima che serva.</li></ul><h4>Cosa evitare</h4><ul><li>Non diffondere notizie che non arrivano da fonti ufficiali.</li><li>Non chiamare il 112 per avere informazioni: serve a chi è in pericolo.</li></ul><h4>Se assisti una persona fragile</h4><ul><li>Segnala oggi la sua situazione al Comune o ai servizi sociali.</li></ul><h4>Se leggi una notizia allarmante</h4><ul><li>Controllala sui canali del Comune prima di condividerla.</li></ul><p><a href="/piano-emergenza/">Leggi il piano di emergenza comunale</a></p><h4>Fonti</h4><ul><li><a href="/piano-emergenza/">Piano di emergenza comunale</a></li><li><a href="/conoscere/le-quattro-fasi/modello-di-intervento/">Il modello di intervento</a></li></ul>
 <h3>23. Area di ricovero</h3><p>Qui trova un alloggio temporaneo chi non può tornare a casa. I volontari montano tende e servizi e assistono le persone.</p><h4>Cosa fare</h4><ul><li>Fatti registrare all’arrivo.</li><li>Mostra la scheda con medicine, allergie e altri bisogni a chi ti accoglie.</li><li>Porta con te lo zaino di emergenza.</li><li>Se vuoi aiutare, diventa volontario: la formazione si fa prima dell’emergenza.</li></ul><h4>Cosa evitare</h4><ul><li>Non andare nelle zone colpite di tua iniziativa: puoi intralciare i soccorsi.</li><li>Non confonderla con l’area di attesa, dove si va subito dopo l’evento.</li></ul><h4>Se hai una terapia salvavita</h4><ul><li>Porta le medicine per alcuni giorni e la lista delle terapie.</li><li>Dillo subito a chi ti accoglie.</li></ul><h4>Se hai animali</h4><ul><li>Porta guinzaglio, trasportino e libretto sanitario.</li><li>Chiedi prima al Comune come è prevista l’accoglienza degli animali.</li></ul><p><a href="/diventa-volontario/">Diventa volontario</a></p><h4>Fonti</h4><ul><li><a href="/cartografia/">Cartografia: le aree di ricovero</a></li><li><a href="/piano-familiare/">Piano familiare</a></li></ul>
 <h3>24. Volontari e sala radio</h3><p>Dalla sede partono squadre e mezzi. La sala radio tiene i contatti anche quando i telefoni non funzionano.</p><h4>Cosa fare</h4><ul><li>In emergenza chiama il 112: sono le autorità ad attivare i volontari.</li><li>Per segnalazioni non urgenti nel Lazio chiama l’803 555.</li><li>Se vuoi aiutare, iscriviti e segui il corso: i volontari si formano prima dell’emergenza.</li></ul><h4>Cosa evitare</h4><ul><li>Non chiamare la sede per chiedere un soccorso urgente.</li><li>Non partire da solo verso le zone colpite.</li><li>Non intralciare i mezzi di soccorso.</li></ul><h4>Se vuoi diventare volontario</h4><ul><li>Leggi i requisiti e compila la domanda sul sito.</li></ul><h4>Se incontri una squadra al lavoro</h4><ul><li>Resta fuori dall’area e segui le indicazioni.</li></ul><p><a href="/diventa-volontario/">Diventa volontario</a></p><h4>Fonti</h4><ul><li><a href="/diventa-volontario/">Diventa volontario</a></li><li><a href="/numeri-utili/">Numeri utili</a></li></ul></div></details>
-<p style="font-size:15px">In caso di pericolo chiama il 112. Le indicazioni riprendono quelle della campagna «Io non rischio», del Dipartimento della Protezione civile e del sito del Gruppo comunale di Genzano di Roma.<br>Indicazioni ricontrollate il 28 dicembre 2026: le fonti sono in fondo a ogni scheda.<br>Grafica 3D: three.js (licenza MIT). Testi e scene: licenza CC BY-NC-SA 4.0.</p>
+<p style="font-size:15px">In caso di pericolo chiama il 112. Le indicazioni riprendono quelle della campagna «Io non rischio», del Dipartimento della Protezione civile e del sito del Gruppo comunale di Genzano di Roma.<br>Indicazioni ricontrollate il 28 dicembre 2026: le fonti sono in fondo a ogni scheda.<br>Grafica 3D: three.js (licenza MIT). Musica ed effetti sono generati dalla pagina. Testi e scene: licenza CC BY-NC-SA 4.0.</p>
 <p><a class="tasto" href="/giochi/">Torna ai giochi</a> <a class="tasto" href="/lim/">Pronto per la LIM</a> <a class="tasto" href="/catalogo-giochi/citta-dell-emergenza/">Scheda per i docenti</a></p>
 <button class="via" id="eChiudi" type="button">Chiudi</button></div></dialog>
 <div id="attesa" role="status">Costruisco la città…</div>
@@ -1261,6 +1341,6 @@ dialog {
 document.getElementById('sotto').textContent='Il modello 3D non parte su questo dispositivo. Qui trovi tutte le indicazioni scritte.'}
 window.addEventListener('error',function(){setTimeout(testo,0)});window.addEventListener('load',function(){setTimeout(testo,45000)})})();
 </script>
-<script src="citta.js?v=b9f891ea0b"></script>
+<script src="citta.js?v=db5022a060"></script>
 </body>
 </html>

@@ -5,6 +5,7 @@ Pagina pubblica: `/giochi/citta-dell-emergenza/` · scheda: `/catalogo-giochi/ci
 - `dati.js`: i 24 luoghi (`Z`), i casi particolari (`CASI`), le missioni del gioco (`MIS`), i gruppi (`GRU`).
 - `fonti.js`: le fonti di ogni luogo. Una frase nuova senza riscontro in una fonte non si scrive.
 - `scena.js`: modello 3D, schede, visita guidata, gioco. `pagina.html`: struttura e stile.
+- `suoni.js`: effetti dei luoghi e musica di sottofondo, generati dal browser senza file audio. Volumi misurati il 28/12/2026: voce -16 LUFS, effetti fra -27 e -41, musica -31 (circa 10 dB in meno mentre parla la voce). Il segnale vero di IT-alert non si riproduce.
 - `costruisci.mjs`: costruisce `static/giochi/citta-dell-emergenza/index.html` e `citta.js`, che **non si modificano a mano**.
 
 ```bash
@@ -13,3 +14,5 @@ node scripts/citta-emergenza/costruisci.mjs
 ```
 
 La voce di ogni luogo è in `static/giochi/citta-dell-emergenza/voci/` e legge il campo `v`: se cambia il testo, si registra di nuovo il file (voce Serena, gratuita; «112» si scrive «uno uno due»). Prova: `static/giochi/citta-dell-emergenza/prove/prova-citta.cjs`.
+
+Il gioco arriva anche sul sito della Misericordia di Ariccia, con la sua veste: lo importa `scripts/gemello-pc/importa.py` di quel repository. L'attributo `data-base` di `<html>` dice a quale sito portano i collegamenti delle schede.
