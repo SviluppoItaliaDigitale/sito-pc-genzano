@@ -392,12 +392,21 @@ body.tutti #spilli button:focus-visible span {
   }
   body.aperta #mossa,
   body.gioca #mossa {
-    display: none;
+    bottom: 16px;
   }
 }
 @media (max-width: 760px) {
   #mossa {
-    display: none;
+    flex-direction: row;
+  }
+  #mossa button {
+    width: 46px;
+    height: 46px;
+  }
+  body.aperta #mossa,
+  body.gioca #mossa {
+    top: 12px;
+    bottom: auto;
   }
   #targhe b {
     font-size: 13px;
@@ -422,8 +431,18 @@ body.tutti #spilli button:focus-visible span {
   #barra {
     bottom: 10px;
   }
-  #mossa {
-    display: none;
+  #mossa,
+  body.aperta #mossa,
+  body.gioca #mossa {
+    flex-direction: column;
+    top: auto;
+    bottom: 12px;
+    left: 12px;
+    gap: 4px;
+  }
+  #mossa button {
+    width: 44px;
+    height: 44px;
   }
   #scheda,
   #gioco {
@@ -1242,6 +1261,6 @@ dialog {
 document.getElementById('sotto').textContent='Il modello 3D non parte su questo dispositivo. Qui trovi tutte le indicazioni scritte.'}
 window.addEventListener('error',function(){setTimeout(testo,0)});window.addEventListener('load',function(){setTimeout(testo,45000)})})();
 </script>
-<script src="citta.js?v=74e62a455f"></script>
+<script src="citta.js?v=b9f891ea0b"></script>
 </body>
 </html>

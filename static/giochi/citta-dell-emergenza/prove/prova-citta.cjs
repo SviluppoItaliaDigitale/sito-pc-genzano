@@ -8,7 +8,7 @@ let falliti = 0; const ok = (c, m) => { if (!c) { console.log('NO  ' + m); falli
 const GL = ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'];
 (async () => {
   const b = await chromium.launch({ args: GL });
-  for (const [w, h] of [[1024, 768], [375, 740]]) {
+  for (const [w, h] of [[1024, 768], [900, 700], [375, 740], [844, 390]]) {
     const c = await b.newContext({ viewport: { width: w, height: h }, hasTouch: true }), p = await c.newPage(), errori = [];
     p.setDefaultTimeout(120000);
     p.on('pageerror', (e) => errori.push(e.message)); p.on('response', (r) => { if (r.status() > 399) errori.push(r.status() + ' ' + r.url()); });
@@ -26,6 +26,12 @@ const GL = ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swifts
       ok(fine.length > 5, n + 'partita non finita: ' + modo);
       await p.evaluate(() => document.getElementById('gFine').click());
     }
+    // girare e avvicinarsi senza trascinare: i pulsanti restano visibili e liberi con la scheda aperta e nel gioco
+    for (const stato of ['insieme', 'scheda', 'gioco']) {
+      const coperti = await p.evaluate((st) => { if (st === 'scheda') document.querySelector('#gruppi button').click(); if (st === 'gioco') document.getElementById('bGioca').click(); return [...document.querySelectorAll('#mossa button')].filter((e) => { const r = e.getBoundingClientRect(), t = document.elementFromPoint(r.x + r.width / 2, r.y + r.height / 2); return !r.width || !e.contains(t); }).length; }, stato);
+      ok(!coperti, n + 'pulsanti per girare nascosti o coperti: ' + stato);
+      await p.evaluate((st) => { if (st === 'scheda') document.getElementById('chiudi').click(); if (st === 'gioco') { const c = document.querySelector('#gioco .testa button'); if (c) c.click(); } }, stato);
+    }
     const piccoli = await p.evaluate(() => [...document.querySelectorAll('button')].filter((e) => e.offsetParent !== null || getComputedStyle(e).position === 'fixed').map((e) => [e.id || e.textContent, e.getBoundingClientRect()]).filter((x) => x[1].width && (x[1].width < 43.5 || x[1].height < 43.5)).map((x) => x[0] + ' ' + Math.round(x[1].width) + '×' + Math.round(x[1].height)));
     ok(!piccoli.length, n + 'comandi piccoli: ' + piccoli.join(', '));
     ok(await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth), n + 'pagina più larga dello schermo');
@@ -37,7 +43,8 @@ const GL = ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swifts
   for (const js of [true, false]) {
     const c = await s.newContext({ javaScriptEnabled: js, viewport: { width: 1024, height: 768 } }), p = await c.newPage(); await p.goto(URL); await p.waitForTimeout(2500);
     ok(await p.locator('#dett').isVisible(), 'versione testuale non visibile, JavaScript ' + js);
-    if (js) ok(await p.locator('#tutto h3').first().isVisible(), 'versione testuale chiusa senza 3D'); await c.close();
+    if (js) ok(await p.locator('#tutto h3').first().isVisible(), 'versione testuale chiusa senza 3D');
+    await p.keyboard.press('Escape'); ok(await p.locator('#dett').isVisible(), 'senza 3D la versione testuale si può chiudere'); ok(!(await p.locator('#eChiudi').isVisible()), 'senza 3D resta il pulsante Chiudi'); await c.close();
   }
   await s.close();
   console.log(falliti ? falliti + ' problemi' : 'Città dell\'emergenza: tutto a posto'); process.exit(falliti ? 1 : 0);
