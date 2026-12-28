@@ -1,4 +1,4 @@
-/* Costruisce static/giochi/citta-dell-emergenza/ (index.html e citta.js) da pagina.html, dati.js, fonti.js e scena.js.
+/* Costruisce static/giochi/citta-dell-emergenza/ (index.html e citta.js) da pagina.html, dati.js, fonti.js, suoni.js e scena.js.
    Uso, dalla radice del repository: npm install --no-save three@0.181.2 esbuild && node scripts/citta-emergenza/costruisci.mjs
    Il codice esce in ECMAScript 2018 (Chrome 64), come chiede la regola LIM. --base e --uscita servono solo per copie di prova. */
 import { build, transform } from 'esbuild';
@@ -10,12 +10,12 @@ const QUI = import.meta.dirname, RADICE = path.resolve(QUI, '../..');
 const arg = (n, d) => { const i = process.argv.indexOf(n); return i > 0 ? process.argv[i + 1] : d; };
 const BASE = arg('--base', '/'), USCITA = arg('--uscita', path.join(RADICE, 'static/giochi/citta-dell-emergenza'));
 const leggi = f => readFileSync(path.join(QUI, f), 'utf8');
-const dati = leggi('dati.js').replace(/^const PC='[^']*';/m, `const PC=${JSON.stringify(BASE)};`) + '\n' + leggi('fonti.js');
-const scena = leggi('scena.js'), imp = "import * as T from 'three';";
+const dati = leggi('dati.js').replace(/^const PC='[^']*';/m, `const PC=typeof document==='undefined'?${JSON.stringify(BASE)}:document.documentElement.getAttribute('data-base')||'/';`) + '\n' + leggi('fonti.js');
+const suoni = leggi('suoni.js'), scena = leggi('scena.js'), imp = "import * as T from 'three';";
 if (!scena.includes(imp)) throw new Error('manca la riga di importazione di three.js');
 mkdirSync(USCITA, { recursive: true });
 const e = await build({
-  stdin: { contents: imp + '\n' + dati + '\n' + scena.replace(imp, ''), resolveDir: RADICE, loader: 'js' },
+  stdin: { contents: imp + '\n' + dati + '\n' + suoni + '\n' + scena.replace(imp, ''), resolveDir: RADICE, loader: 'js' },
   bundle: true, minify: true, format: 'iife', target: 'es2018', write: false, legalComments: 'inline', charset: 'utf8',
   /* .at() (three.js) e roundRect() (cartelli) mancano ai browser delle LIM non aggiornate (Chromium 69) e ai telefoni vecchi: si aggiungono qui, prima di tutto il resto */
   banner: { js: '/* La città dell\'emergenza, Protezione Civile Genzano di Roma, CC BY-NC-SA 4.0. Contiene three.js 0.181.2, licenza MIT, (c) 2010-2025 three.js authors. Sorgenti in scripts/citta-emergenza/ */\n'
@@ -27,7 +27,7 @@ const js = e.outputFiles[0].text;
 /* versione testuale: la stessa scritta nelle schede */
 const o = vm.runInNewContext(dati + ';({Z,CASI,GRU,FON})');
 const li = a => a.map(x => `<li>${x}</li>`).join('');
-const url = u => /^https/.test(u) ? u : BASE + u;
+const url = u => /^(https|\/)/.test(u) ? u : BASE + u;
 let k = 0;
 const testi = o.GRU.map(g => g[1].map(id => {
   const z = o.Z.find(q => q.id === id), f = o.FON[id];

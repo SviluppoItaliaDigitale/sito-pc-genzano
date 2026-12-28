@@ -41,7 +41,7 @@ I luoghi sono 24, in tre gruppi:
 - **Casa e città:** kit di emergenza, incendio in casa, gas e monossido, blackout, scuola, sostanze pericolose, animali, IT-alert.
 - **Soccorsi:** chiamata al 112, arresto cardiaco, persona dispersa, area di attesa, Centro operativo comunale, area di ricovero, volontari e sala radio.
 
-Ogni scheda ha il pulsante «Ascolta», che legge i consigli principali, il collegamento alla pagina del sito e l'elenco delle fonti. La «Visita guidata» passa da un luogo all'altro da sola.
+Ogni scheda ha il pulsante «Ascolta», che legge i consigli principali, il collegamento alla pagina del sito e l'elenco delle fonti. La «Visita guidata» passa da un luogo all'altro da sola. Ogni luogo ha i suoi suoni e in sottofondo c'è una musica leggera.
 
 ## Come si gioca
 
@@ -57,7 +57,7 @@ Nella **sfida a squadre** giocano da 2 a 4 squadre, a turno. La risposta giusta 
 - **Versione testuale completa:** in «Luoghi» trovi tutte le indicazioni scritte. Se il dispositivo non regge il 3D, la pagina mostra direttamente quelle.
 - **Senza trascinare:** per girare e avvicinarsi ci sono i pulsanti sullo schermo; da tastiera le frecce, più e meno.
 - **Movimento:** «Pausa» ferma le scene. Se sul dispositivo hai scelto di ridurre il movimento, la pagina lo rispetta.
-- **Audio facoltativo:** quello che la voce legge è scritto nella scheda.
+- **Audio facoltativo:** quello che la voce legge è scritto nella scheda. Con il pulsante dell'altoparlante spegni la musica, gli effetti o tutti e due; quando la voce legge, si abbassano da soli.
 - **Nessun dato raccolto:** punti e risposte restano sullo schermo e si perdono quando chiudi la pagina.
 
 ## Per i docenti

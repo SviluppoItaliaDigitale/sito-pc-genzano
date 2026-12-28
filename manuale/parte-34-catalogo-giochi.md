@@ -335,4 +335,6 @@ Città in miniatura inventata (`static/giochi/citta-dell-emergenza/`), con 24 lu
 - **Sorgenti** in `scripts/citta-emergenza/` (`dati.js` testi e missioni, `fonti.js` fonti per luogo, `scena.js`, `pagina.html`). `index.html` e `citta.js` li genera `costruisci.mjs`: non si modificano a mano.
 - **Testi**: ogni luogo ha le sue fonti, visibili in fondo alla scheda. Se cambia un'indicazione in una pagina del sito, si cerca anche in `dati.js` e, se il testo è nella voce, si registra di nuovo il file in `voci/`.
 - **LIM**: codice in ECMAScript 2018 con three.js dentro, pulsanti per girare e avvicinarsi al posto del trascinamento, modo «LIM» con scritte grandi, schermo intero. Senza 3D o senza JavaScript la pagina mostra le indicazioni scritte.
+- **Suoni**: effetti e musica generati dal browser (`suoni.js`), attivi dopo il primo tocco, con un pannello per spegnerli; si abbassano mentre parla la voce.
+- **Gemello**: il gioco è anche sul sito della Misericordia di Ariccia e si aggiorna da qui.
 - **Prova**: `prove/prova-citta.cjs`, bloccante sulle PR (job `mezzi-simulatori`).

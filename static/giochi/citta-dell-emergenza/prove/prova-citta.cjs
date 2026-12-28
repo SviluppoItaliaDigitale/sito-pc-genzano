@@ -1,5 +1,5 @@
 // Prova della «Città dell'emergenza»: la pagina parte senza errori, ogni luogo si apre con testi, fonti e voce,
-// la partita da soli e quella a squadre arrivano alla fine, i comandi misurano almeno 44 px e, senza 3D, restano le indicazioni scritte.
+// la partita da soli e quella a squadre arrivano alla fine, i comandi misurano almeno 44 px, i suoni si spengono e, senza 3D, restano le indicazioni scritte.
 // Uso: servire static/ (python3 -m http.server 8882 -d static) e lanciare node static/giochi/citta-dell-emergenza/prove/prova-citta.cjs
 const fs = require('fs'), path = require('path');
 const { chromium } = require(process.env.PLAYWRIGHT || 'playwright');
@@ -28,10 +28,16 @@ const GL = ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swifts
     }
     // girare e avvicinarsi senza trascinare: i pulsanti restano visibili e liberi con la scheda aperta e nel gioco
     for (const stato of ['insieme', 'scheda', 'gioco']) {
-      const coperti = await p.evaluate((st) => { if (st === 'scheda') document.querySelector('#gruppi button').click(); if (st === 'gioco') document.getElementById('bGioca').click(); return [...document.querySelectorAll('#mossa button')].filter((e) => { const r = e.getBoundingClientRect(), t = document.elementFromPoint(r.x + r.width / 2, r.y + r.height / 2); return !r.width || !e.contains(t); }).length; }, stato);
+      const coperti = await p.evaluate((st) => { if (st === 'scheda') document.querySelector('#gruppi button').click(); if (st === 'gioco') document.getElementById('bGioca').click(); return [...document.querySelectorAll('#mossa > button')].filter((e) => { const r = e.getBoundingClientRect(), t = document.elementFromPoint(r.x + r.width / 2, r.y + r.height / 2); return !r.width || !e.contains(t); }).length; }, stato);
       ok(!coperti, n + 'pulsanti per girare nascosti o coperti: ' + stato);
       await p.evaluate((st) => { if (st === 'scheda') document.getElementById('chiudi').click(); if (st === 'gioco') { const c = document.querySelector('#gioco .testa button'); if (c) c.click(); } }, stato);
     }
+    // suoni: nessuno prima del primo tocco, poi si spengono dal pannello e la scelta resta
+    ok(await p.evaluate(() => !P.suoni().c), n + 'i suoni partono prima di un tocco');
+    await p.click('#bSuoni'); ok(await p.evaluate(() => { const s = P.suoni(); return s.c && [...document.querySelectorAll('#pSuoni [aria-checked=true]')].length === 2; }), n + 'suoni non avviati');
+    const pannello = await p.evaluate(() => [...document.querySelectorAll('#pSuoni button')].every((e) => { const r = e.getBoundingClientRect(); return r.height > 43.5 && [0.1, 0.9].every((x) => e.contains(document.elementFromPoint(r.x + r.width * x, r.y + r.height / 2))); })); ok(pannello, n + 'pannello dei suoni coperto o piccolo');
+    await p.click('[data-s=musica]'); await p.click('[data-s=effetti]'); ok(await p.evaluate(() => localStorage.getItem('citta-musica') === '0' && localStorage.getItem('citta-effetti') === '0' && document.getElementById('bSuoni').classList.contains('muto')), n + 'i suoni non si spengono');
+    await p.keyboard.press('Escape'); ok(await p.isHidden('#pSuoni'), n + 'il pannello dei suoni non si chiude');
     const piccoli = await p.evaluate(() => [...document.querySelectorAll('button')].filter((e) => e.offsetParent !== null || getComputedStyle(e).position === 'fixed').map((e) => [e.id || e.textContent, e.getBoundingClientRect()]).filter((x) => x[1].width && (x[1].width < 43.5 || x[1].height < 43.5)).map((x) => x[0] + ' ' + Math.round(x[1].width) + '×' + Math.round(x[1].height)));
     ok(!piccoli.length, n + 'comandi piccoli: ' + piccoli.join(', '));
     ok(await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth), n + 'pagina più larga dello schermo');
@@ -41,9 +47,10 @@ const GL = ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swifts
   // senza WebGL e senza JavaScript restano le indicazioni scritte
   const s = await chromium.launch({ args: ['--disable-gpu', '--disable-3d-apis'] });
   for (const js of [true, false]) {
-    const c = await s.newContext({ javaScriptEnabled: js, viewport: { width: 1024, height: 768 } }), p = await c.newPage(); await p.goto(URL); await p.waitForTimeout(2500);
+    const c = await s.newContext({ javaScriptEnabled: js, viewport: { width: 1024, height: 768 } }), p = await c.newPage(); if (js) await p.addInitScript("self.audioCreati=0;const A=self.AudioContext;self.AudioContext=function(){self.audioCreati++;return new A()}"); await p.goto(URL); await p.waitForTimeout(2500);
     ok(await p.locator('#dett').isVisible(), 'versione testuale non visibile, JavaScript ' + js);
     if (js) ok(await p.locator('#tutto h3').first().isVisible(), 'versione testuale chiusa senza 3D');
+    if (js) await p.mouse.click(500, 300); if (js) ok(await p.evaluate('audioCreati') === 0, 'senza 3D partono suoni che non si possono spegnere');
     await p.keyboard.press('Escape'); ok(await p.locator('#dett').isVisible(), 'senza 3D la versione testuale si può chiudere'); ok(!(await p.locator('#eChiudi').isVisible()), 'senza 3D resta il pulsante Chiudi'); await c.close();
   }
   await s.close();
