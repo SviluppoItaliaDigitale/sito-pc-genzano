@@ -8,7 +8,7 @@ let falliti = 0; const ok = (c, m) => { if (!c) { console.log('NO  ' + m); falli
 const GL = ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'];
 (async () => {
   const b = await chromium.launch({ args: GL });
-  for (const [w, h] of [[1024, 768], [900, 700], [375, 740], [844, 390]]) {
+  for (const [w, h] of [[1024, 768], [900, 700], [375, 740], [844, 390], [667, 375]]) {
     const c = await b.newContext({ viewport: { width: w, height: h }, hasTouch: true }), p = await c.newPage(), errori = [];
     p.setDefaultTimeout(120000);
     p.on('pageerror', (e) => errori.push(e.message)); p.on('response', (r) => { if (r.status() > 399) errori.push(r.status() + ' ' + r.url()); });
@@ -43,6 +43,10 @@ const GL = ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swifts
       P.vai(n('neve')); g('due').click(); P.avanza(29); if (!/^Salvo/.test(g('faseV').textContent)) e.push('valanga: ' + g('faseV').textContent); g('due').click();
       P.vai(n('112')); P.attiva(n('112'), 1); P.avanza(8); P.attiva(n('112'), 0); P.avanza(12); if (P.Z[n('112')].q !== 0) e.push('i mezzi del 112 non tornano'); P.vai(null); return e; });
     ok(!scene.length, n + scene.join('; '));
+    // i mezzi di soccorso viaggiano sulle strade: né prati, né lago, né fiamme (28/12/2026, quelli dell'elisoccorso tagliavano per il bosco in fiamme)
+    if (w === 1024) { const t = await p.evaluate(() => P.tragitti()), fuori = t.filter(([id, punti, strada, inizio, fine, fuoco]) => punti < 10 || strada > 2 || inizio > 3 || fine > (/^coc/.test(id) ? 11 : 4) || (fuoco < 9 && !/^(incendio|dispersi) /.test(id))); ok(t.length > 50 && !fuori.length, n + 'mezzi fuori strada: ' + fuori.map((x) => x[0]).join(', ')); }
+    // la scheda non copre i comandi, neanche sul telefono in orizzontale
+    ok(await p.evaluate(() => { P.vai(3); const a = document.getElementById('scheda').getBoundingClientRect(), m = document.getElementById('mossa').getBoundingClientRect(); P.vai(null); return m.right <= a.left + 1 || a.right <= m.left + 1 || m.bottom <= a.top + 1 || a.bottom <= m.top + 1; }), n + 'la scheda copre i comandi');
     // suoni: nessuno prima del primo tocco, poi si spengono dal pannello e la scelta resta
     ok(await p.evaluate(() => !P.suoni().c), n + 'i suoni partono prima di un tocco');
     await p.click('#bSuoni'); ok(await p.evaluate(() => { const s = P.suoni(); return s.c && [...document.querySelectorAll('#pSuoni [aria-checked=true]')].length === 2; }), n + 'suoni non avviati');

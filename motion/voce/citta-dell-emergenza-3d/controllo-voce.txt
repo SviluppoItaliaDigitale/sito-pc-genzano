@@ -1,0 +1,14 @@
+== 2026-12-28-citta-dell-emergenza-video-3d.mp4
+DA RIASCOLTARE   0.45 parole 1.00 fonemi 0.99 | Questa città non esiste. Ma quello che succede qui può succedere davvero.
+      fonemi: può: U→∅
+DA RIASCOLTARE   5.29 parole 1.00 fonemi 0.98 | Girala con il dito: ci sono 31 luoghi da aprire.
+      fonemi: luoghi: l→N
+OK    9.74 parole 1.00 fonemi 0.96 | Il terremoto. L’alluvione. L’incendio nel bosco.
+OK   13.94 parole 1.00 fonemi 1.00 | In ogni luogo vedi che cosa succede, che cosa fare e che cosa evitare.
+OK   19.06 parole 1.00 fonemi 0.95 | Qualcuno non risponde? Chiama subito il 112.
+DA RIASCOLTARE  23.09 parole 0.97 fonemi 1.00 | Poi mettiti alla prova: 10 missioni da solo, oppure una sfida a squadre in classe.
+      sentito: Poi mettiti alla prova, dieci missioni da solo, oppure una sfida squadre in classe.
+      differenze: [(['a'], [])]
+OK   29.05 parole 1.00 fonemi 1.00 | Funziona su telefono, computer e lavagna interattiva. È gratis e non devi registrarti.
+DA RIASCOLTARE  35.41 parole 1.00 fonemi 0.99 | La città dell’emergenza: la trovi sul sito della Protezione Civile di Genzano di Roma.
+      fonemi: sul: ∅→I
