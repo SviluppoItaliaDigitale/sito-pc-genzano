@@ -261,8 +261,8 @@ const PN=tel?420:700,pio=new T.LineSegments(new T.BufferGeometry,new T.LineBasic
 /* ---------- scene animate ---------- */
 const nb=(p,f,m)=>{const b=new B;f(b);return b.mesh(p,m)};
 // 1 allerta
-const LUCI=['#1fa34a','#ffd21f','#ff8a00','#e0202a'];let livello=1;
-const luci=LUCI.map((c,i)=>{const m=new T.Mesh(new T.CylinderGeometry(.5,.5,.16,28),new T.MeshStandardMaterial({color:c,emissive:c,emissiveIntensity:0,roughness:.35}));m.rotation.x=PI/2;m.position.set(-13,10.2-i*1.22,15.86);S.add(m);return m});
+const LUCI=['#00b84a','#ffe500','#ff7a00','#f0001c'];let livello=1;
+const luci=LUCI.map((c,i)=>{const m=new T.Mesh(new T.CylinderGeometry(.5,.5,.16,28),new T.MeshBasicMaterial({color:c,toneMapped:false,fog:false}));m.rotation.x=PI/2;m.position.set(-13,10.2-i*1.22,15.86);S.add(m);return m});
 // 2 casa e zaino
 const interno=(b,w,d,h,mu,pav,arr)=>{b.box(pav,0,-.12,0,w,.12,d);b.box(mu,0,0,-d/2+.06,w,h,.12);for(const q of[-1,1])b.box(mu,q*(w/2-.06),0,0,.12,h,d);arr(b)};
 nb(S,b=>{b.in(3.4,4.6,18.6,.12);b.box('#b9aa92',0,-1,0,5,1,3.6);interno(b,5,3.6,1.7,'#f3e2c0','#b98a5b',b=>{b.box('#fff',-1.8,0,-1.4,1,.75,.6);b.box('#c9ced3',-.9,0,-1.4,.7,1.3,.6);b.box('#8a5a36',.6,.62,-.2,1.3,.08,.8);for(const x of[.05,1.15])for(const z of[-.5,.1])b.box('#8a5a36',x,0,z,.07,.62,.07);persona(b,.6,0,-.95,0,{c:'#2e86ab',k:'av'});persona(b,1.6,0,.1,-1.3,{c:'#6a4c93',lu:1,k:'av'});persona(b,-.3,0,.3,.9,{c:'#f2b134',s:.7});b.box('#fff',.5,.7,-.15,.5,.02,.35);b.box('#5a3825',2.38,0,.9,.1,1.3,.7);b.box('#33506b',-1.4,.8,-1.7,.7,.6,.05)});
@@ -532,7 +532,7 @@ function stato(dt){
  tempo+=dt;const t=tempo;uv.t.value=t;
  for(const z of Z){const k=z===sel?1:0;z.a=mix(z.a,k,1-exp(-dt*2.2));if(calmo)z.a=k;const v={casa:.9,alluvione:.6,frana:.42,terremoto:4,neve:.17,'112':.3,attesa:.16,coc:.7,ricovero:.5,temporale:.7,incendio:2,calore:.35,siccita:.3,'incendio-casa':.8,gas:.6,blackout:.5,scuola:.13,sostanze:.5,animali:.25,'it-alert':.5,defibrillatore:.3,dispersi:.2,sede:.3}[z.id]||1;z.q+=cl(z.go-z.q,-dt*v*(z.go<z.q?2:1),dt*v)}
  const Q=i=>Z[i].q,A=i=>Z[i].a,E=x=>x*x*x*(x*(6*x-15)+10);
- luci.forEach((m,i)=>m.material.emissiveIntensity=mix(m.material.emissiveIntensity,i===livello?1.5+.25*sin(t*3):.02,.2)),luci.forEach((m,i)=>m.material.color.set(LUCI[i]).multiplyScalar(i===livello?1:.28));
+ luci.forEach((m,i)=>{const s=i===livello;m.material.color.set(LUCI[i]).multiplyScalar(s?1:.45);m.scale.x=m.scale.z=s?1.12+.04*sin(t*3):.94});
  {const q=E(Q(1));KIT.forEach(({g,i})=>{const a=mix(-1.45,1.45,i/6),r=q*1.5;g.position.set(sin(a)*r,.5+q*(.35+cos(a)*1.45)+sin(t*1.4+i)*.04*q,.12*q);g.scale.setScalar(.2+q*.8);g.rotation.y=t*.4*q*0+.15*sin(t*.8+i);g.visible=q>.01})}
  {const q=max(Q(2),.0),b=.3+.7*q;uv.tp.value=sel===Z[2]?q:.25;matN.opacity=cl(q*1.2)*.94;nub.visible=q>.01;pio.material.opacity=q*.55;pio.visible=q>.01;nub.position.x=-34+(1-q)*-10+sin(t*.2);if(pio.visible&&dt){const a=pio.geometry.attributes.position.array;for(let i=0;i<PN;i++){const o=i*6;let y=a[o+1]-dt*15,x=a[o]+dt*4;if(y<2.4){y=14;x=-47+((x+47+13*ha(i,3))%26)}a[o]=x;a[o+1]=y;a[o+3]=x-.26;a[o+4]=y+.95}pio.geometry.attributes.position.needsUpdate=true}
   const f=t%5.2,l=!calmo&&!pausa&&q>.7&&f<.5?ss(.5,.05,f):0;ful.visible=l>.12||calmo&&q>.7;lampo.intensity=l*420;barca.rotation.z=sin(t*(1+q))*(.03+.12*q);barca.rotation.x=sin(t*.9)*(.02+.08*q)}
