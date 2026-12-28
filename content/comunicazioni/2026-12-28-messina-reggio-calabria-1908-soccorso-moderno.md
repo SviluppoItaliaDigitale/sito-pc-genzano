@@ -1,6 +1,6 @@
 ---
 title: "Messina e Reggio Calabria, 28 dicembre 1908: il terremoto che fece circa 80.000 vittime e fondò l'idea moderna di soccorso"
-date: 2026-12-28
+date: 2026-12-28T00:01:00+01:00
 description: "Alle 5:20 del 28 dicembre 1908 una scossa di magnitudo 7.1 distrusse Messina e Reggio Calabria."
 badge: "Informazione"
 canale: "approfondimenti"
