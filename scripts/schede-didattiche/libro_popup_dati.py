@@ -128,11 +128,11 @@ TAVOLE = [
         "id": "tav7", "tema": "INCENDIO DENTRO CASA",
         "titolo": "Il fumo sta in alto, tu sta' in basso",
         "sottotitolo": "Dentro un edificio la regola si capovolge: si esce rasoterra",
-        "intro": "Il fumo è caldo, quindi <strong>sale verso il soffitto</strong>. L'aria che si "
-                 "respira resta in basso, a circa <strong>30-40 centimetri da terra</strong>. "
-                 "Per questo, se c'è molto fumo, si esce procedendo a carponi.",
+        "intro": "Il fumo è caldo, quindi <strong>sale verso il soffitto</strong>. In basso di solito "
+                 "ce n'è meno, ma <strong>non è detto che si respiri</strong>. "
+                 "Si esce solo se la strada è libera, restando bassi.",
         "regole": [
-            "Se c'è molto fumo, va' a carponi verso l'uscita: in basso si respira.",
+            "Segui l'adulto verso l'uscita restando basso. Non entrare in una stanza o in una scala piena di fumo.",
             "Non usare l'ascensore.",
             "Non aprire una porta se al tocco è calda: dietro c'è il fuoco.",
             "Chiama il 112 quando sei fuori, in un posto sicuro.",
@@ -195,7 +195,7 @@ TAVOLE = [
             "Chiama subito un adulto e il 112, e di' che c'è qualcuno dentro un posto chiuso.",
             "Tieni lontani gli altri e aspetta i vigili del fuoco: hanno le bombole per respirare.",
             "Il gas per cucinare ha un odore aggiunto apposta, diverso da quello delle buche: se lo senti "
-            "in casa, non accendere niente, apri le finestre, esci e chiama un adulto.",
+            "in casa, non accendere niente, avvisa subito un adulto ed esci con lui. Da fuori si chiama il 112.",
         ],
         "pitto": ("alf-a-allerta.png", "Segnale di allerta"),
         "scena": ("alf-a-allerta.png", "Cartello di pericolo"),
