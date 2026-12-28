@@ -94,7 +94,7 @@ Z.push(
  v:'In casa, il fumo è più pericoloso delle fiamme. Esci, chiudi le porte dietro di te e usa le scale. Se non puoi uscire, chiudi la porta e metti panni bagnati nelle fessure.'},
 {id:'gas',h:'fuga-di-gas',t:'Gas e monossido',p:[51,19],y:9,cam:[11.5,.05,1.4],tg:[50.8,5,18],on:'Apri porta e finestra',off:'Richiudi tutto',
  i:'Il gas di casa ha un odore forte. Il monossido di carbonio invece non si vede e non si sente: per questo è più insidioso.',
- si:['Se senti odore di gas apri porte e finestre. Chiudi il rubinetto solo se lo raggiungi subito.','Esci e chiama il 112 da fuori.','Fai controllare ogni anno caldaia, stufe e canna fumaria da un tecnico.','Se più persone in casa hanno mal di testa, nausea o vertigini, aprite le finestre, uscite tutti e chiamate il 112 da fuori.'],
+ si:['Se senti odore di gas apri porte e finestre. Chiudi il rubinetto solo se lo raggiungi subito.','Esci e chiama il 112 da fuori.','Fai controllare ogni anno caldaia, stufe e canna fumaria da un tecnico.','Se più persone in casa hanno mal di testa, nausea o vertigini, uscite subito tutti e chiamate il 112 da fuori. Aprite le finestre solo senza rischi. Non rientrate.'],
  no:['Non accendere luci, fiamme o apparecchi elettrici e non usare il telefono in casa.','Non usare bracieri, barbecue o generatori al chiuso.','Non tappare le prese d’aria.'],
  l:['comunicazioni/2026-10-02-monossido-carbonio-intossicazioni/','Approfondisci il monossido di carbonio'],
  v:'Se senti odore di gas, apri porte e finestre, esci e chiama l’uno uno due da fuori. Non accendere luci o fiamme. Attenzione anche al monossido: non ha odore. Fai controllare la caldaia da un tecnico.'},

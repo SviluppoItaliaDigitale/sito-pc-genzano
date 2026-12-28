@@ -50,7 +50,7 @@ Se questo accade, è una emergenza.
 
 ## Cosa fare subito
 
-1. Apri le finestre ed esci di casa subito, con tutti.
+1. Esci di casa subito, con tutti. Apri le finestre solo se puoi farlo subito e senza pericolo.
 2. Non accendere luci o apparecchi elettrici.
 3. Da fuori chiama il 112, il numero unico di emergenza.
 4. Vai dal medico anche se fuori stai meglio.

@@ -45,7 +45,7 @@ Può essere **monossido di carbonio**. Si forma quando legna, pellet, gas o altr
 ## Che cosa fare subito
 
 {{< passi titolo="Se pensi al monossido di carbonio" >}}
-1. Apri le finestre ed esci subito, con tutte le persone e gli animali di casa.
+1. Esci subito, con tutte le persone e gli animali di casa. Apri le finestre solo se non ti fa perdere tempo né correre rischi.
 2. Da fuori chiama il **112**.
 3. Fatti visitare anche se all'aria aperta stai meglio.
 4. Non rientrare finché i soccorritori non dicono che è sicuro.
