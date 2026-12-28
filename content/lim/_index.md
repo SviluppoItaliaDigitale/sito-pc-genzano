@@ -3,7 +3,7 @@ title: "Protezione civile sulla LIM: giochi, schede e lezioni per la lavagna int
 description: "Giochi, storie, schede, quiz e lezioni di protezione civile pronti per la LIM: si usano col dito, a schermo intero, anche sulle lavagne con browser non aggiornato."
 layout: "list"
 faq_schema: true
-dataUltimaRevisione: "2026-11-20"
+dataUltimaRevisione: "2026-12-28"
 ---
 
 I materiali del sito per le scuole sono pensati per essere usati **sulla lavagna interattiva multimediale (LIM)** della classe: giochi, storie, schede, quiz, il libro che si esplora, gli esperimenti e lo strumento che compone una lezione. Le pagine che lo sono portano il riquadro **«Pronto per la LIM»**.
@@ -32,7 +32,7 @@ Se un controllo non va a buon fine, il problema viene segnalato e corretto prima
 
 ## Che cosa trovi
 
-- [Giochi della sicurezza](/giochi/), divisi per infanzia, primaria e ragazzi, compreso [«Genzano si prepara»](/giochi/genzano-si-prepara/), la simulazione sulla mappa vera di Genzano.
+- [Giochi della sicurezza](/giochi/), divisi per infanzia, primaria e ragazzi, compreso [«Genzano si prepara»](/giochi/genzano-si-prepara/), la simulazione sulla mappa vera di Genzano, e [«La città dell'emergenza»](/giochi/citta-dell-emergenza/), la città in 3D con la sfida a squadre.
 - [Crea la mia lezione](/formazione/crea-la-mia-lezione/): scegli classe, tempo e argomento e il sito compone la lezione con i materiali pubblicati.
 - [Il libro che si esplora](/formazione/libro-che-si-esplora/), con la [versione in italiano semplice](/formazione/libro-che-si-esplora-facile/) e le [schede da stampare](/formazione/libro-che-si-esplora-schede/).
 - [Storie e racconti](/formazione/storie-e-racconti/) da leggere insieme o ascoltare.
