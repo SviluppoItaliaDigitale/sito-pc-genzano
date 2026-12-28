@@ -5,11 +5,29 @@
    "https://www.ansa.it/sito/notizie/cronaca/cronaca_rss.xml",
    "https://www.adnkronos.com/RSS_PrimaPagina.xml"
   ],
-  "generato": "2026-12-27T23:09:57+00:00",
+  "generato": "2026-12-28T02:53:11+00:00",
   "nota": "Titoli e link dai feed RSS pubblici delle agenzie, con attribuzione. Copia locale per lettura same-origin dalla Sala situazioni."
  },
  "count": 30,
  "notizie": [
+  {
+   "data": "2026-12-27T23:28:00+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Forte terremoto in Grecia, scossa di magnitudo 5.1 al largo di Creta",
+   "url": "https://www.adnkronos.com/internazionale/esteri/forte-terremoto-grecia-creta-ultime-notizie_75iy9m7k8p1liX7BTAXie2"
+  },
+  {
+   "data": "2026-12-27T23:23:45+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "Femminicidio a Torino, il marito si consegna alla polizia",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/28/femminicidio-a-torino-il-marito-si-consegna-alla-polizia_c9ca5743-69f0-4832-85fc-2fbcfa2349d5.html"
+  },
+  {
+   "data": "2026-12-27T23:15:00+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Centrosinistra, unità indispensabile alle urne: da Occhetto e Letta lo 'storico' delle divisioni (e delle sconfitte)",
+   "url": "https://www.adnkronos.com/politica/centrosinistra-urne-unita-indispensabile-storico-divisioni-sconfitte_2WhdQtJQWV5IPvPJ5FvOmN"
+  },
   {
    "data": "2026-12-27T23:05:06+00:00",
    "fonte": "ADNKRONOS",
@@ -143,18 +161,6 @@
    "url": "https://www.adnkronos.com/sport/six-kings-slam-musetti-batte-medvedev_24cRQ3VOiZzIY7aiNljFdk"
   },
   {
-   "data": "2026-12-27T19:01:04+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "\"Babbo Natale non esiste, Gesù sì\", le parole del parroco a messa e la protesta dei genitori",
-   "url": "https://www.adnkronos.com/cronaca/babbo-natale-messa-parroco-milano_4N4NiBoIYX4kIbB1alY20d"
-  },
-  {
-   "data": "2026-12-27T18:55:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Iran, Axios: \"Messaggio di Vance e Bessent a Teheran con proposta di colloqui diretti\"",
-   "url": "https://www.adnkronos.com/internazionale/esteri/iran-usa-negoziati-il-punto-ultime-news-oggi-27-dicembre_5XrGFzlYbnxp2uFHaNU1Ui"
-  },
-  {
    "data": "2026-12-27T17:36:33+00:00",
    "fonte": "ANSA CRONACA",
    "titolo": "13enne perde una mano per un petardo, spunta la pista della baby gang",
@@ -183,12 +189,6 @@
    "fonte": "ANSA",
    "titolo": "Un anno dal giallo della ricina, il paese ricorda Sara e Antonella",
    "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/27/morte-avvelenate-pietracatella-ricorda-le-vittime-a-un-anno-dalla-scomparsa_d8ef85a2-2dde-46d0-9c58-3c0573dc9a52.html"
-  },
-  {
-   "data": "2026-12-27T16:15:00+00:00",
-   "fonte": "ANSA",
-   "titolo": "Malore sul motoscafo, 30enne muore in laguna a Venezia",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/27/incidente-mortale-nella-laguna-di-venezia-barca-sequestrata_6585c6ab-e333-4d3b-bf4c-e37e443532d5.html"
   }
  ]
 }
