@@ -33,7 +33,7 @@ capitoli:
     giusta: true
   - testo: To the garage, to move the car
     perche: Cellars and garages flood first, and the pressure of the water can jam the door. A car can be replaced, a person cannot.
-  risposta: Go up to the upper floors of the house, without using the lift. During the flood do not go down into cellars, garages or basements. If you can do it safely, turn off the gas and the electricity, but do not touch the electrical system with wet hands or feet.
+  risposta: 'Go up to the upper floors of the house, without using the lift. During the flood do not go down into cellars, garages or basements. If you can do it safely, turn off the gas and the electricity, but do not touch the electrical system with wet hands or feet.'
   breve: B · To the top floor, without the lift. Do not go down to cellars, garages or basements. Gas and power only if you can switch them off safely.
   fonti:
   - titolo: 'Flood and landslide risk: what to do during the event (in Italian)'
@@ -222,8 +222,8 @@ capitoli:
     giusta: true
   - testo: I rush to pick up the children from school
     perche: 'The school follows its own emergency plan: taking children out would expose them to the cloud.'
-  risposta: Go into the nearest closed building, close doors and windows, switch off ventilation, air conditioners and boilers, seal any gaps with damp cloths and go up to the upper floors. Listen to the official channels and go out only if the authorities order an evacuation.
-  breve: 'B · Shelter indoors: doors and windows closed, ventilation off, upper floors. Follow the official channels.'
+  risposta: 'Go into the nearest closed building, close doors and windows, switch off ventilation, air conditioners and boilers, seal any gaps with damp cloths. If the building has more than one floor, go up to the upper floors: many hazardous gases are heavier than air and stay low. If there is a fire with smoke, follow the rescuers’ instructions. Listen to the official channels and go out only if the authorities order an evacuation.'
+  breve: 'B · Shelter indoors: doors and windows closed, ventilation off, upper floors; with fire and smoke follow the rescuers.'
   fonti:
   - titolo: 'Industrial risk: what to do during an incident (in Italian)'
     url: /rischi-prevenzione/rischio-industriale/#cosa-fare-durante
