@@ -116,7 +116,7 @@ Questo apparecchio suona un allarme se c'è monossido di carbonio in casa. Ma se
 
 ### Hai mal di testa, nausea, sonno forte (forse è il CO)
 
-1. Apri le finestre ed esci subito all'aria aperta, con tutti.
+1. Esci subito all'aria aperta, con tutti. Apri le finestre solo se puoi farlo senza pericolo.
 2. Da fuori chiama il 112.
 3. Vai dal medico anche se stai meglio.
 4. Non tornare in casa. Aspetta i soccorritori: ti dicono loro quando è sicuro.

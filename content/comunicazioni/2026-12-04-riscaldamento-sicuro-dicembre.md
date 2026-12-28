@@ -188,7 +188,7 @@ Il Sindaco può modificare orari e periodi con ordinanza: fai riferimento al [si
 5. **uscire** e, da fuori, chiamare il **112** e il numero di pronto intervento gas scritto in bolletta.
 
 ### Sintomi da CO
-1. **aprire** le finestre e **uscire** subito all'aria aperta, tutti;
+1. **uscire** subito all'aria aperta, tutti; **aprire** le finestre solo se non fa perdere tempo né correre rischi;
 2. **chiamare il 112** da fuori;
 3. **farsi visitare** anche se all'aria aperta si sta meglio;
 4. **non tornare** in casa finché i soccorritori non dicono che è sicuro;

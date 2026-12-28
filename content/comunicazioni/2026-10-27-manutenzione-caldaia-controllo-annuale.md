@@ -98,7 +98,7 @@ Fermarsi e chiamare subito un tecnico se:
 In questi due casi, invece, non serve il tecnico ma il **112**:
 
 - **puzza** di gas: non toccare interruttori né telefoni nel locale, apri le finestre, esci e chiama da fuori il **112** e il numero di pronto intervento del distributore scritto in bolletta;
-- **mal di testa**, nausea, debolezza o sonnolenza in più persone della casa: può essere **monossido di carbonio**. Apri le finestre, esci subito con tutti e chiama il **112** da fuori. Fatti visitare anche se all'aria aperta stai meglio. La caldaia si riaccende solo dopo il controllo di un tecnico abilitato.
+- **mal di testa**, nausea, debolezza o sonnolenza in più persone della casa: può essere **monossido di carbonio**. Esci subito con tutti e chiama il **112** da fuori. Apri le finestre solo se non ti fa perdere tempo né correre rischi. Non rientrare finché i soccorritori non dicono che è sicuro. Fatti visitare anche se all'aria aperta stai meglio. La caldaia si riaccende solo dopo il controllo di un tecnico abilitato.
 
 ## Il catasto degli impianti nel Lazio
 
