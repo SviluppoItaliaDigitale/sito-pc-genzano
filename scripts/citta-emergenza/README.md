@@ -2,7 +2,7 @@
 
 Pagina pubblica: `/giochi/citta-dell-emergenza/` · scheda: `/catalogo-giochi/citta-dell-emergenza/`.
 
-- `dati.js`: i 24 luoghi (`Z`), i casi particolari (`CASI`), le missioni del gioco (`MIS`), i gruppi (`GRU`).
+- `dati.js`: i 25 luoghi (`Z`), i casi particolari (`CASI`), le missioni del gioco (`MIS`), i gruppi (`GRU`).
 - `fonti.js`: le fonti di ogni luogo. Una frase nuova senza riscontro in una fonte non si scrive.
 - `scena.js`: modello 3D, schede, visita guidata, gioco. `pagina.html`: struttura e stile.
 - `suoni.js`: effetti dei luoghi e musica di sottofondo, generati dal browser senza file audio. Volumi misurati il 28/12/2026: voce -16 LUFS, effetti fra -27 e -41, musica -31 (circa 10 dB in meno mentre parla la voce). Il segnale vero di IT-alert non si riproduce.

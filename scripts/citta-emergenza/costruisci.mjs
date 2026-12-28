@@ -1,4 +1,4 @@
-/* Costruisce static/giochi/citta-dell-emergenza/ (index.html e citta.js) da pagina.html, dati.js, fonti.js, suoni.js e scena.js.
+/* Costruisce static/giochi/citta-dell-emergenza/ (index.html e citta.js) da pagina.html, dati.js, fonti.js, loghi.js, suoni.js e scena.js.
    Uso, dalla radice del repository: npm install --no-save three@0.181.2 esbuild && node scripts/citta-emergenza/costruisci.mjs
    Il codice esce in ECMAScript 2018 (Chrome 64), come chiede la regola LIM. --base e --uscita servono solo per copie di prova. */
 import { build, transform } from 'esbuild';
@@ -11,7 +11,7 @@ const arg = (n, d) => { const i = process.argv.indexOf(n); return i > 0 ? proces
 const BASE = arg('--base', '/'), USCITA = arg('--uscita', path.join(RADICE, 'static/giochi/citta-dell-emergenza'));
 const leggi = f => readFileSync(path.join(QUI, f), 'utf8');
 const dati = leggi('dati.js').replace(/^const PC='[^']*';/m, `const PC=typeof document==='undefined'?${JSON.stringify(BASE)}:document.documentElement.getAttribute('data-base')||'/';`) + '\n' + leggi('fonti.js');
-const suoni = leggi('suoni.js'), scena = leggi('scena.js'), imp = "import * as T from 'three';";
+const suoni = leggi('loghi.js') + '\n' + leggi('suoni.js'), scena = leggi('scena.js'), imp = "import * as T from 'three';";
 if (!scena.includes(imp)) throw new Error('manca la riga di importazione di three.js');
 mkdirSync(USCITA, { recursive: true });
 const e = await build({

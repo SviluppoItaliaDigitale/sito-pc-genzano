@@ -53,6 +53,7 @@ const LUOGHI={
  'it-alert':[null,0,0,v=>{if(!v)return;const t=c.currentTime+.35;for(let i=0;i<3;i++){soffio(t+i*.5,.9,.02,.32,'bandpass',210,{q:3});nota(180,t+i*.5,.12,.02,.3,{tipo:'square'})}}],
  defibrillatore:[null],
  dispersi:[b=>fondo(b,.02,'bandpass',4300,{q:12,l:7,lv:.95}),0,0,v=>{if(v)for(let i=0;i<3;i++)nota(2350,c.currentTime+.1+i*.7,.03,.03,.4,{a:2500,tipo:'triangle'})}],
+ treno:[vento(.05),5,uccello,v=>{if(!v)return;const t=c.currentTime+.05;if(v===2)for(let i=0;i<12;i++)nota(1180,t+.6+i*.32,.06,.003,.16,{tipo:'triangle'});else if(v===3){soffio(t,.3,.3,1.6,'bandpass',420,{a:800});soffio(t+1.7,.6,.01,.35,'lowpass',240)}else soffio(t,.22,.2,1.8,'bandpass',2300,{q:5,a:1200})}],
  sede:[null,6,()=>soffio(c.currentTime,.05,.02,.3,'bandpass',1700,{q:1.2}),()=>{const t=c.currentTime;soffio(t,.24,.01,.35,'bandpass',1700,{q:1.2});nota(1200,t+.4,.05,.005,.12);nota(1600,t+.55,.05,.005,.14)}]};
 function ambiente(id,subito){ambId=id||'';if(!c)return;if(amb){const a=amb;a.b.gain.setTargetAtTime(0,c.currentTime,.25);setTimeout(()=>a.n.forEach(n=>{try{n.stop()}catch(e){}}),1400);amb=null}
  const b=c.createGain();b.gain.value=0;b.gain.setTargetAtTime(fermo?0:1,c.currentTime+(subito?0:.5),.5);b.connect(gE);const l=LUOGHI[ambId],x=l&&l[0]?l[0](b):{n:[]};amb={b,n:x.n,x,v0:x.g?x.g.gain.value:0,on:0,poi:c.currentTime+1}}
