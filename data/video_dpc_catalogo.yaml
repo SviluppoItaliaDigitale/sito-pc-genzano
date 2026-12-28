@@ -3,7 +3,7 @@
 # Aggiornato periodicamente; usato da scripts/genera-video-correlati.py
 # per il cross-match con i contenuti del sito.
 #
-# Totale: 9355 video (18 canali).
+# Totale: 9390 video (18 canali).
 
 canali:
   abili-a-proteggere:
@@ -35,7 +35,7 @@ canali:
     nome: Dario Bressanini — chimica e scienza dell'alimentazione
     tematico_pc: false
     url: https://www.youtube.com/@dariobressanini/videos
-    video_count: 147
+    video_count: 148
   dpc-gov:
     nome: Dipartimento della Protezione Civile (PCM)
     tematico_pc: true
@@ -45,12 +45,12 @@ canali:
     nome: Geopop — divulgazione scientifica
     tematico_pc: false
     url: https://www.youtube.com/@geopop/videos
-    video_count: 1388
+    video_count: 1395
   ingv-terremoti:
     nome: INGV — Istituto Nazionale di Geofisica e Vulcanologia
     tematico_pc: true
     url: https://www.youtube.com/@INGVterremoti/videos
-    video_count: 168
+    video_count: 170
   ingv-vulcani:
     nome: INGVvulcani — Osservatorio Vesuviano e Vulcani INGV
     tematico_pc: true
@@ -70,12 +70,12 @@ canali:
     nome: Link4Universe — Adrian Fartade
     tematico_pc: false
     url: https://www.youtube.com/@link4universe/videos
-    video_count: 1234
+    video_count: 1239
   natgeo-italia:
     nome: National Geographic Italia
     tematico_pc: false
     url: https://www.youtube.com/@natgeoit/videos
-    video_count: 651
+    video_count: 652
   rai-cultura:
     nome: Rai Cultura (documentari)
     tematico_pc: false
@@ -85,12 +85,12 @@ canali:
     nome: Rai News
     tematico_pc: false
     url: https://www.youtube.com/@RaiNews/videos
-    video_count: 2186
+    video_count: 2201
   solarino-sismologo:
     nome: Stefano Solarino — sismologo INGV (divulgazione sismica)
     tematico_pc: true
     url: https://www.youtube.com/@solarinosismologo/videos
-    video_count: 136
+    video_count: 140
   wired-italia:
     nome: Wired Italia
     tematico_pc: false
@@ -9967,6 +9967,11 @@ video:
     id: LZ5kYu4pYVA
     titolo: Is ASPARTAME in COKE ZERO carcinogenic?
     url: https://youtu.be/LZ5kYu4pYVA
+  dario-bressanini-LaoWEX6v1eQ:
+    canale: dario-bressanini
+    id: LaoWEX6v1eQ
+    titolo: Il MITO del mito del mito del ferro negli spinaci (con Popeye)
+    url: https://youtu.be/LaoWEX6v1eQ
   dario-bressanini-MLZiLV3XXCU:
     canale: dario-bressanini
     id: MLZiLV3XXCU
@@ -12902,6 +12907,11 @@ video:
     id: 3r2ENwNTYgw
     titolo: Come si sono formate le cascate del Niagara e cosa c’entrano con Nikola Tesla
     url: https://youtu.be/3r2ENwNTYgw
+  geopop-4-K2f2nm6WY:
+    canale: geopop
+    id: 4-K2f2nm6WY
+    titolo: I vecchi dispositivi elettronici contengono materiali che possono essere recuperati. Come?
+    url: https://youtu.be/4-K2f2nm6WY
   geopop-40lCd4nLA0M:
     canale: geopop
     id: 40lCd4nLA0M
@@ -13802,6 +13812,11 @@ video:
     id: CLYrTF8pSso
     titolo: How do potholes form and why do they always reappear?
     url: https://youtu.be/CLYrTF8pSso
+  geopop-CNhu6xtMgdQ:
+    canale: geopop
+    id: CNhu6xtMgdQ
+    titolo: Quando chiami il 112, le domande dell’operatore sono una forma di soccorso.
+    url: https://youtu.be/CNhu6xtMgdQ
   geopop-COdMI_nqndM:
     canale: geopop
     id: COdMI_nqndM
@@ -14817,6 +14832,11 @@ video:
     id: MBFCXoVsrjI
     titolo: How IMAX technology works and what sets it apart from regular movies
     url: https://youtu.be/MBFCXoVsrjI
+  geopop-MEsm6wv-aY0:
+    canale: geopop
+    id: MEsm6wv-aY0
+    titolo: 22 mila regali al secondo, come farebbe Babbo Natale a consegnare tutti i regali in una notte?
+    url: https://youtu.be/MEsm6wv-aY0
   geopop-MFSwkFK7_ws:
     canale: geopop
     id: MFSwkFK7_ws
@@ -15057,6 +15077,11 @@ video:
     id: OEMBaR9dqJM
     titolo: GeoPOP ROCKS!  Don't cry - Guns N'Roses - Guitar solo cover
     url: https://youtu.be/OEMBaR9dqJM
+  geopop-OIGdQtZN31s:
+    canale: geopop
+    id: OIGdQtZN31s
+    titolo: Perché abbiamo paura di investire? Ci manca l'educazione finanziaria, e ci costa cara
+    url: https://youtu.be/OIGdQtZN31s
   geopop-OLfVIu3hsZ8:
     canale: geopop
     id: OLfVIu3hsZ8
@@ -17687,6 +17712,11 @@ video:
     id: lO7cGC_emNc
     titolo: 'How all the gold on Earth was formed: from its origin in space to its arrival on our planet'
     url: https://youtu.be/lO7cGC_emNc
+  geopop-lP3dSjSYj2c:
+    canale: geopop
+    id: lP3dSjSYj2c
+    titolo: La “tosse con urlo” può durare mesi. Ecco perché la pertosse è detta anche “tosse dei cento giorni”
+    url: https://youtu.be/lP3dSjSYj2c
   geopop-lRgMD75m3FY:
     canale: geopop
     id: lRgMD75m3FY
@@ -17977,6 +18007,11 @@ video:
     id: nvC48_N81Q0
     titolo: A cosa serve l’elicottero della Polizia? Siamo stati in volo per mostrarvelo
     url: https://youtu.be/nvC48_N81Q0
+  geopop-nxXu4Ry1JI4:
+    canale: geopop
+    id: nxXu4Ry1JI4
+    titolo: Pausa Libro 2 ha cambiato copertina, e no, non è un errore! 💛
+    url: https://youtu.be/nxXu4Ry1JI4
   geopop-o0pokoiDquY:
     canale: geopop
     id: o0pokoiDquY
@@ -18552,6 +18587,11 @@ video:
     id: tTwzyF9HvQg
     titolo: 'Se hai avuto la varicella, il virus può riattivarsi come fuoco di Sant’Antonio: sintomi e contagio'
     url: https://youtu.be/tTwzyF9HvQg
+  geopop-tU_-KEY8cmE:
+    canale: geopop
+    id: tU_-KEY8cmE
+    titolo: Gli elfi come sono passati da spiritelli malvagi ad aiutanti di Babbo Natale?
+    url: https://youtu.be/tU_-KEY8cmE
   geopop-tVQW9ac-DU8:
     canale: geopop
     id: tVQW9ac-DU8
@@ -19432,6 +19472,11 @@ video:
     id: 4pnYrSOyOOk
     titolo: Cosa è uno sciame sismico? What is a seismic swarm?
     url: https://youtu.be/4pnYrSOyOOk
+  ingv-terremoti-4wCqZNRY08k:
+    canale: ingv-terremoti
+    id: 4wCqZNRY08k
+    titolo: Sumatra 2004 | Lo tsunami nell'Oceano Indiano del 26 dicembre
+    url: https://youtu.be/4wCqZNRY08k
   ingv-terremoti-4wOryb91Zvs:
     canale: ingv-terremoti
     id: 4wOryb91Zvs
@@ -19657,6 +19702,11 @@ video:
     id: O4uY8Nple2g
     titolo: Il GPS in Geofisica
     url: https://youtu.be/O4uY8Nple2g
+  ingv-terremoti-OWfRh25vfe8:
+    canale: ingv-terremoti
+    id: OWfRh25vfe8
+    titolo: 28 dicembre 1908, l'alba di dolore sullo Stretto
+    url: https://youtu.be/OWfRh25vfe8
   ingv-terremoti-QCX5u3oj5-U:
     canale: ingv-terremoti
     id: QCX5u3oj5-U
@@ -25207,6 +25257,11 @@ video:
     id: XjVNwJ4p05Y
     titolo: MOON 69 - Ep.15 - Conclusion of the first part
     url: https://youtu.be/XjVNwJ4p05Y
+  link4universe-Xjmcli8Hx1o:
+    canale: link4universe
+    id: Xjmcli8Hx1o
+    titolo: LIVE - Rientro e cattura della Starship 43 - SpaceX
+    url: https://youtu.be/Xjmcli8Hx1o
   link4universe-XkXfbtt6cRU:
     canale: link4universe
     id: XkXfbtt6cRU
@@ -26772,6 +26827,16 @@ video:
     id: nVGOrJExPEM
     titolo: FLYBY - History of Robotic Exploration of the Solar System - 03 - Earth and Moon
     url: https://youtu.be/nVGOrJExPEM
+  link4universe-nbc65cx9hc0:
+    canale: link4universe
+    id: nbc65cx9hc0
+    titolo: LIVE - 2° RIPARAZIONE DI URGENZA sulla ISS - Camminata Spaziale (EVA)
+    url: https://youtu.be/nbc65cx9hc0
+  link4universe-ne_QIGpMDXU:
+    canale: link4universe
+    id: ne_QIGpMDXU
+    titolo: Starship - Reazioni, piani futuri di SpaceX e migliori foto del recupero
+    url: https://youtu.be/ne_QIGpMDXU
   link4universe-ni-0vr0DEJk:
     canale: link4universe
     id: ni-0vr0DEJk
@@ -27697,6 +27762,11 @@ video:
     id: xayROhitwxo
     titolo: 'Il nostro vicinato cosmico : cosa è il vuoto locale?'
     url: https://youtu.be/xayROhitwxo
+  link4universe-xbdXeSlA2JQ:
+    canale: link4universe
+    id: xbdXeSlA2JQ
+    titolo: ARTEMIS III - Uscita SLS (versione corta) per primi test - LIVE NASA
+    url: https://youtu.be/xbdXeSlA2JQ
   link4universe-xdr6aLQYGtg:
     canale: link4universe
     id: xdr6aLQYGtg
@@ -27857,6 +27927,11 @@ video:
     id: yfODcSSZR98
     titolo: Panorama dell'Esplorazione Spaziale nel 2014
     url: https://youtu.be/yfODcSSZR98
+  link4universe-ynmNgDzwTh4:
+    canale: link4universe
+    id: ynmNgDzwTh4
+    titolo: LIVE - RIPARAZIONE DI URGENZA FUORI DALLA ISS - Camminata Spaziale (EVA)
+    url: https://youtu.be/ynmNgDzwTh4
   link4universe-yrXY1eSGWQg:
     canale: link4universe
     id: yrXY1eSGWQg
@@ -29882,6 +29957,11 @@ video:
     id: bcTqTbeJqE8
     titolo: Due donne in carriera
     url: https://youtu.be/bcTqTbeJqE8
+  natgeo-italia-bmUPBpF0svU:
+    canale: natgeo-italia
+    id: bmUPBpF0svU
+    titolo: 5 fatti sorprendenti sul Taj Mahal
+    url: https://youtu.be/bmUPBpF0svU
   natgeo-italia-bma9TGt_cvE:
     canale: natgeo-italia
     id: bma9TGt_cvE
@@ -32327,6 +32407,11 @@ video:
     id: 5Ra6eZZmABg
     titolo: 'Beyond the curbs, the city of Ultimo: fans arrive at the mega-concert in Tor Vergata'
     url: https://youtu.be/5Ra6eZZmABg
+  rai-news-5TTzNx0Bhkk:
+    canale: rai-news
+    id: 5TTzNx0Bhkk
+    titolo: Pericolo valanghe in tutto l'arco alpino, nel resto del Paese temperature miti
+    url: https://youtu.be/5TTzNx0Bhkk
   rai-news-5TYvJxYRPnE:
     canale: rai-news
     id: 5TYvJxYRPnE
@@ -32902,6 +32987,11 @@ video:
     id: 95D8UKGkw5Q
     titolo: 'Mappamondi: tregua, ma per quanto?'
     url: https://youtu.be/95D8UKGkw5Q
+  rai-news-96-4kCPrRAU:
+    canale: rai-news
+    id: 96-4kCPrRAU
+    titolo: 'Trump rivendica l''attacco a Cuba e minaccia il regime: "Non provate a reagire"'
+    url: https://youtu.be/96-4kCPrRAU
   rai-news-9CS74Xk5i64:
     canale: rai-news
     id: 9CS74Xk5i64
@@ -33062,6 +33152,11 @@ video:
     id: A9sZRfI44N4
     titolo: 'The still-unknown DNA in Chiara Poggi''s mouth. Family counselor: "There''s no unknown 3."'
     url: https://youtu.be/A9sZRfI44N4
+  rai-news-ACeDus6ogwo:
+    canale: rai-news
+    id: ACeDus6ogwo
+    titolo: Cuba, la vita tra rincari e paura
+    url: https://youtu.be/ACeDus6ogwo
   rai-news-AFdexucoeKk:
     canale: rai-news
     id: AFdexucoeKk
@@ -34112,6 +34207,11 @@ video:
     id: FeHDbNYcg0s
     titolo: 'The derailed tram in Milan: a chronicle of a tragedy'
     url: https://youtu.be/FeHDbNYcg0s
+  rai-news-FgB1571J9bI:
+    canale: rai-news
+    id: FgB1571J9bI
+    titolo: 'Il cielo si illumina alle 2 di notte: Usa sgancia 32 bombe su Cuba'
+    url: https://youtu.be/FgB1571J9bI
   rai-news-Fie-RVAFAP4:
     canale: rai-news
     id: Fie-RVAFAP4
@@ -34507,6 +34607,11 @@ video:
     id: Hvj3Vwrcv6I
     titolo: '"The copilot tried to crash the plane": What happened on board the FlyDubai flight'
     url: https://youtu.be/Hvj3Vwrcv6I
+  rai-news-HxbdCH_JTgs:
+    canale: rai-news
+    id: HxbdCH_JTgs
+    titolo: Alessandro Errico, il successo e poi la scelta di sparire. Trent’anni dopo, il ritorno sul palco
+    url: https://youtu.be/HxbdCH_JTgs
   rai-news-HxjmFJ2uwtE:
     canale: rai-news
     id: HxjmFJ2uwtE
@@ -34902,6 +35007,11 @@ video:
     id: KLwfIdpP0b4
     titolo: '"My only goal is to contribute to the search for the truth," says the geneticist'
     url: https://youtu.be/KLwfIdpP0b4
+  rai-news-KMAzY0OD1Uw:
+    canale: rai-news
+    id: KMAzY0OD1Uw
+    titolo: Festeggiamenti nella Little Havana di Miami dopo gli attacchi statunitensi a Cuba
+    url: https://youtu.be/KMAzY0OD1Uw
   rai-news-KPz00vutP1g:
     canale: rai-news
     id: KPz00vutP1g
@@ -35702,6 +35812,11 @@ video:
     id: OoAgB_kF49E
     titolo: 'Crisi energetica, il modello Malaga: abbattere la CO2 e ridurre i consumi'
     url: https://youtu.be/OoAgB_kF49E
+  rai-news-Oqs1Mq4f0pU:
+    canale: rai-news
+    id: Oqs1Mq4f0pU
+    titolo: Max Gazzè si racconta, un viaggio in musica fino alla fine dell'anno
+    url: https://youtu.be/Oqs1Mq4f0pU
   rai-news-Or4r8wm-7KU:
     canale: rai-news
     id: Or4r8wm-7KU
@@ -37332,6 +37447,11 @@ video:
     id: YdRqRl1IJgE
     titolo: Shocking Trawling Images in Attenborough's Film
     url: https://youtu.be/YdRqRl1IJgE
+  rai-news-Yex78EZbtdA:
+    canale: rai-news
+    id: Yex78EZbtdA
+    titolo: Alla scoperta del "gemello digitale" della Basilica di San Pietro
+    url: https://youtu.be/Yex78EZbtdA
   rai-news-YfqmwrBS-RE:
     canale: rai-news
     id: YfqmwrBS-RE
@@ -37762,6 +37882,11 @@ video:
     id: _uzPgBUjYo8
     titolo: 'Attempt on Ranucci''s life, the host: "No Report investigation was influenced by Lavitola"'
     url: https://youtu.be/_uzPgBUjYo8
+  rai-news-_xfFuQ1M86o:
+    canale: rai-news
+    id: _xfFuQ1M86o
+    titolo: 'La tragedia di Crans-Montana: Charlotte, la battaglia per la vita continua'
+    url: https://youtu.be/_xfFuQ1M86o
   rai-news-_zJMQ_7gie0:
     canale: rai-news
     id: _zJMQ_7gie0
@@ -37822,6 +37947,11 @@ video:
     id: aRFBbbPzyLs
     titolo: Addio a Umberto Pizzi,  il fotografo della Dolce Vita
     url: https://youtu.be/aRFBbbPzyLs
+  rai-news-aU4vkQ_vt9s:
+    canale: rai-news
+    id: aU4vkQ_vt9s
+    titolo: 'Trump : "Distrutti missili e droni cubani"'
+    url: https://youtu.be/aU4vkQ_vt9s
   rai-news-aXifRseOaKE:
     canale: rai-news
     id: aXifRseOaKE
@@ -38467,6 +38597,11 @@ video:
     id: eLotjHcY6qQ
     titolo: L'autostrada dei dinosauri
     url: https://youtu.be/eLotjHcY6qQ
+  rai-news-eNly3d7OU7Y:
+    canale: rai-news
+    id: eNly3d7OU7Y
+    titolo: Crans-Montana, Charlotte ancora in terapia intensiva dopo 100 interventi
+    url: https://youtu.be/eNly3d7OU7Y
   rai-news-eQjgZEsAc-E:
     canale: rai-news
     id: eQjgZEsAc-E
@@ -38747,6 +38882,11 @@ video:
     id: fxZVGZorm20
     titolo: 'Jensen Huang returns to lead Nvidia: the board''s unexpected decision'
     url: https://youtu.be/fxZVGZorm20
+  rai-news-fyJTKWvsTTY:
+    canale: rai-news
+    id: fyJTKWvsTTY
+    titolo: Il giallo di Pietracatella, parla il padre e il nonno delle vittime
+    url: https://youtu.be/fyJTKWvsTTY
   rai-news-fyQlyQcadmw:
     canale: rai-news
     id: fyQlyQcadmw
@@ -39047,6 +39187,11 @@ video:
     id: hjK_MVfHJuA
     titolo: Inside the village of Castel del Monte, among the streets buried by snow
     url: https://youtu.be/hjK_MVfHJuA
+  rai-news-hlCbaLInSPA:
+    canale: rai-news
+    id: hlCbaLInSPA
+    titolo: Colpito un deposito militare a L'Avana
+    url: https://youtu.be/hlCbaLInSPA
   rai-news-hqfMBlovFRI:
     canale: rai-news
     id: hqfMBlovFRI
@@ -39397,6 +39542,11 @@ video:
     id: k6-f_Gltq-Y
     titolo: Incendi fuori controllo a Los Angeles.  Le fiamme minacciano le ville delle star di Hollywood
     url: https://youtu.be/k6-f_Gltq-Y
+  rai-news-k65xA5ovFYM:
+    canale: rai-news
+    id: k65xA5ovFYM
+    titolo: Cuba e Stati Uniti, perché lo scontro non è mai finito
+    url: https://youtu.be/k65xA5ovFYM
   rai-news-kB1AheNHXDA:
     canale: rai-news
     id: kB1AheNHXDA
@@ -40092,6 +40242,11 @@ video:
     id: ny5jBbVa0pI
     titolo: 'Cristina D''Avena: "I was the first cosplayer, it all started with Love Me Licia"'
     url: https://youtu.be/ny5jBbVa0pI
+  rai-news-o1ppXiAGscU:
+    canale: rai-news
+    id: o1ppXiAGscU
+    titolo: Marlene Dietrich, 125 anni fa nasceva la diva che disse di no a Hitler
+    url: https://youtu.be/o1ppXiAGscU
   rai-news-o4UoVm14394:
     canale: rai-news
     id: o4UoVm14394
@@ -42317,6 +42472,11 @@ video:
     id: 95nUCcgU84I
     titolo: Terremoti in pillole 21. Notte o giorno?
     url: https://youtu.be/95nUCcgU84I
+  solarino-sismologo-9IM6HNSqwL4:
+    canale: solarino-sismologo
+    id: 9IM6HNSqwL4
+    titolo: Il maremoto in una vasca
+    url: https://youtu.be/9IM6HNSqwL4
   solarino-sismologo-9QAT33dQeVc:
     canale: solarino-sismologo
     id: 9QAT33dQeVc
@@ -42342,6 +42502,11 @@ video:
     id: Bmv-4kjPWZ8
     titolo: Il messaggio segreto dei terremoti
     url: https://youtu.be/Bmv-4kjPWZ8
+  solarino-sismologo-BzZCyCLWEyY:
+    canale: solarino-sismologo
+    id: BzZCyCLWEyY
+    titolo: Giappone batte Italia
+    url: https://youtu.be/BzZCyCLWEyY
   solarino-sismologo-Ckh22ULpsMw:
     canale: solarino-sismologo
     id: Ckh22ULpsMw
@@ -42687,6 +42852,11 @@ video:
     id: fer6FOYTfbo
     titolo: 'Un terremoto al giorno: presentazione'
     url: https://youtu.be/fer6FOYTfbo
+  solarino-sismologo-flNsUnquCis:
+    canale: solarino-sismologo
+    id: flNsUnquCis
+    titolo: Quanta energia in una magnitudo (bomba più, bomba meno...)
+    url: https://youtu.be/flNsUnquCis
   solarino-sismologo-fqYnCEVrzmc:
     canale: solarino-sismologo
     id: fqYnCEVrzmc
@@ -42852,6 +43022,11 @@ video:
     id: yIzbUXF0ePs
     titolo: I terremoti liguri tra 1800 e 1900
     url: https://youtu.be/yIzbUXF0ePs
+  solarino-sismologo-yuL6xvkDuT0:
+    canale: solarino-sismologo
+    id: yuL6xvkDuT0
+    titolo: I miei follower sono differenti
+    url: https://youtu.be/yuL6xvkDuT0
   solarino-sismologo-yyz3b5itsEE:
     canale: solarino-sismologo
     id: yyz3b5itsEE

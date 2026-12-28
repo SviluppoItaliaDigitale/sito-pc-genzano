@@ -6,7 +6,7 @@
 # sezione 'Approfondimenti video' in fondo agli articoli pertinenti.
 #
 # Pagine coperte: 433 / Video unici usati: 327 /
-# Link totali: 1543 (max 5 per pagina,
+# Link totali: 1542 (max 5 per pagina,
 # soglia score >= 2.0).
 
 canali:
@@ -39,7 +39,7 @@ canali:
     nome: Dario Bressanini — chimica e scienza dell'alimentazione
     tematico_pc: false
     url: https://www.youtube.com/@dariobressanini/videos
-    video_count: 147
+    video_count: 148
   dpc-gov:
     nome: Dipartimento della Protezione Civile (PCM)
     tematico_pc: true
@@ -49,12 +49,12 @@ canali:
     nome: Geopop — divulgazione scientifica
     tematico_pc: false
     url: https://www.youtube.com/@geopop/videos
-    video_count: 1388
+    video_count: 1395
   ingv-terremoti:
     nome: INGV — Istituto Nazionale di Geofisica e Vulcanologia
     tematico_pc: true
     url: https://www.youtube.com/@INGVterremoti/videos
-    video_count: 168
+    video_count: 170
   ingv-vulcani:
     nome: INGVvulcani — Osservatorio Vesuviano e Vulcani INGV
     tematico_pc: true
@@ -74,12 +74,12 @@ canali:
     nome: Link4Universe — Adrian Fartade
     tematico_pc: false
     url: https://www.youtube.com/@link4universe/videos
-    video_count: 1234
+    video_count: 1239
   natgeo-italia:
     nome: National Geographic Italia
     tematico_pc: false
     url: https://www.youtube.com/@natgeoit/videos
-    video_count: 651
+    video_count: 652
   rai-cultura:
     nome: Rai Cultura (documentari)
     tematico_pc: false
@@ -89,12 +89,12 @@ canali:
     nome: Rai News
     tematico_pc: false
     url: https://www.youtube.com/@RaiNews/videos
-    video_count: 2186
+    video_count: 2201
   solarino-sismologo:
     nome: Stefano Solarino — sismologo INGV (divulgazione sismica)
     tematico_pc: true
     url: https://www.youtube.com/@solarinosismologo/videos
-    video_count: 136
+    video_count: 140
   wired-italia:
     nome: Wired Italia
     tematico_pc: false
@@ -5726,6 +5726,18 @@ pagine:
     - anchored:
       - magnitudo
       canale: solarino-sismologo
+      id: flNsUnquCis
+      is_lis: false
+      overlap:
+      - energia
+      - magnitudo
+      - meno
+      score: 7.6
+      titolo: Quanta energia in una magnitudo (bomba più, bomba meno...)
+      url: https://youtu.be/flNsUnquCis
+    - anchored:
+      - magnitudo
+      canale: solarino-sismologo
       id: nNyb1ch50Ms
       is_lis: false
       overlap:
@@ -5758,17 +5770,6 @@ pagine:
       score: 7.0
       titolo: La differenza tra magnitudo ed intensità...spiegata con una radio
       url: https://youtu.be/KXzZ5LJvsX8
-    - anchored:
-      - magnitudo
-      canale: ingv-terremoti
-      id: 2ZVvY4ufdYM
-      is_lis: false
-      overlap:
-      - magnitudo
-      - terremoto
-      score: 6.4
-      titolo: 'Sequenza sismica in Pianura Padana 2012: il terremoto di magnitudo 5.8 del 29 maggio'
-      url: https://youtu.be/2ZVvY4ufdYM
   comunicazioni/2026-08-13-campo-fondi-gemellaggio-aib:
     title: Quattro giorni al campo base di Fondi, nel cuore del gemellaggio antincendio
     url: /comunicazioni/2026-08-13-campo-fondi-gemellaggio-aib/
@@ -10937,20 +10938,6 @@ pagine:
       titolo: Frana a Niscemi, il video di un nuovo cedimento in diretta
       url: https://youtu.be/i5Yj1DQExuo
     - anchored:
-      - cause
-      - frana
-      canale: geopop
-      id: fpeEmFI5G8s
-      is_lis: false
-      overlap:
-      - alluvione
-      - cause
-      - frana
-      - ricostruzione
-      score: 5.4
-      titolo: Alluvione di Sarno del 5 maggio 1998, le cause della frana e la ricostruzione della tragedia
-      url: https://youtu.be/fpeEmFI5G8s
-    - anchored:
       - frana
       canale: dpc-gov
       id: 6eeYoCoFn5M
@@ -10977,6 +10964,35 @@ pagine:
       tsunami'
     url: /comunicazioni/2026-12-26-tsunami-indiano-2004-allerta-globale/
     video:
+    - anchored:
+      - indiano
+      - oceano
+      - sumatra
+      - tsunami
+      canale: ingv-terremoti
+      id: 4wCqZNRY08k
+      is_lis: false
+      overlap:
+      - indiano
+      - oceano
+      - sumatra
+      - tsunami
+      score: 20.0
+      titolo: Sumatra 2004 | Lo tsunami nell'Oceano Indiano del 26 dicembre
+      url: https://youtu.be/4wCqZNRY08k
+    - anchored:
+      - tsunami
+      canale: ingv-terremoti
+      id: k7R6ei2sGqQ
+      is_lis: false
+      overlap:
+      - ingv
+      - maremoto
+      - rischio
+      - tsunami
+      score: 8.2
+      titolo: Il rischio maremoto - Io Non Rischio 2023 | Tsunami risk (Italian Civil Protection and INGV)
+      url: https://youtu.be/k7R6ei2sGqQ
     - anchored:
       - tsunami
       canale: ingv-terremoti
@@ -11015,31 +11031,6 @@ pagine:
       score: 7.6
       titolo: Il Centro Allerta Tsunami - Alessandro Amato (responsabile del Centro Allerta Tsunami - Ingv)
       url: https://youtu.be/yhCLcmFNZaI
-    - anchored:
-      - tsunami
-      canale: ingv-terremoti
-      id: YM6hha4n5W4
-      is_lis: false
-      overlap:
-      - dell
-      - località
-      - tsunami
-      score: 7.6
-      titolo: Lo tsunami del 30.10.2020 nel Mar Egeo. Video dell'impatto in località Karlovasi, isola di Samos(GR)
-      url: https://youtu.be/YM6hha4n5W4
-    - anchored:
-      - tsunami
-      canale: ingv-terremoti
-      id: qKfP_mrgJdc
-      is_lis: false
-      overlap:
-      - area
-      - ingv
-      - rischio
-      - tsunami
-      score: 7.4
-      titolo: NEAMWave 2023 - Esercitazione per rischio tsunami nell'area Euro-Mediterranea. INGV-Alessandro Amato
-      url: https://youtu.be/qKfP_mrgJdc
   comunicazioni/2026-12-28-messina-reggio-calabria-1908-soccorso-moderno:
     title: 'Messina e Reggio Calabria, 28 dicembre 1908: il terremoto che fece circa 80.000 vittime e fondò l''idea moderna
       di soccorso'
@@ -14218,6 +14209,21 @@ pagine:
     url: /comunicazioni/2027-12-26-tsunami-indiano-2004-in-viaggio-informati/
     video:
     - anchored:
+      - indiano
+      - oceano
+      - tsunami
+      canale: ingv-terremoti
+      id: 4wCqZNRY08k
+      is_lis: false
+      overlap:
+      - indiano
+      - oceano
+      - sumatra
+      - tsunami
+      score: 19.0
+      titolo: Sumatra 2004 | Lo tsunami nell'Oceano Indiano del 26 dicembre
+      url: https://youtu.be/4wCqZNRY08k
+    - anchored:
       - maremoto
       - tsunami
       canale: ingv-terremoti
@@ -14266,18 +14272,6 @@ pagine:
       score: 8.0
       titolo: 1908 Messina and Reggio Calabria Tsunami propagation- Simulazione propagazione del maremoto del 1908
       url: https://youtu.be/UgAcbTC4rbA
-    - anchored:
-      - tsunami
-      canale: ingv-terremoti
-      id: YM6hha4n5W4
-      is_lis: false
-      overlap:
-      - dell
-      - località
-      - tsunami
-      score: 7.6
-      titolo: Lo tsunami del 30.10.2020 nel Mar Egeo. Video dell'impatto in località Karlovasi, isola di Samos(GR)
-      url: https://youtu.be/YM6hha4n5W4
   comunicazioni/2027-12-28-messina-reggio-calabria-1908-norme-1909-dove-ricostruire:
     title: 'Messina e Reggio Calabria, 1908: dopo il terremoto, le prime regole su dove e come ricostruire'
     url: /comunicazioni/2027-12-28-messina-reggio-calabria-1908-norme-1909-dove-ricostruire/
@@ -15653,6 +15647,20 @@ pagine:
       titolo: Le prime boe di mare profondo per il monitoraggio degli tsunami nel Mar Mediterraneo
       url: https://youtu.be/1gKy6q4g_M8
     - anchored:
+      - tsunami
+      canale: ingv-terremoti
+      id: 4wCqZNRY08k
+      is_lis: false
+      overlap:
+      - indiano
+      - nell
+      - oceano
+      - sumatra
+      - tsunami
+      score: 5.2
+      titolo: Sumatra 2004 | Lo tsunami nell'Oceano Indiano del 26 dicembre
+      url: https://youtu.be/4wCqZNRY08k
+    - anchored:
       - maremoto
       - tsunami
       canale: ingv-terremoti
@@ -15689,19 +15697,6 @@ pagine:
       score: 4.0
       titolo: 1908 Messina and Reggio Calabria Tsunami propagation- Simulazione propagazione del maremoto del 1908
       url: https://youtu.be/UgAcbTC4rbA
-    - anchored:
-      - tsunami
-      canale: ingv-terremoti
-      id: veYWnbCLxAY
-      is_lis: false
-      overlap:
-      - allerta
-      - centro
-      - tsunami
-      - unesco
-      score: 3.6
-      titolo: Il Centro Allerta Tsunami per il programma Tsunami Ready dell'UNESCO
-      url: https://youtu.be/veYWnbCLxAY
   dossier/quando-il-mondo-si-ferma:
     title: Quando il mondo si ferma
     url: /dossier/quando-il-mondo-si-ferma/
@@ -15785,6 +15780,18 @@ pagine:
     video:
     - anchored:
       - magnitudo
+      canale: solarino-sismologo
+      id: flNsUnquCis
+      is_lis: false
+      overlap:
+      - energia
+      - magnitudo
+      - meno
+      score: 3.6
+      titolo: Quanta energia in una magnitudo (bomba più, bomba meno...)
+      url: https://youtu.be/flNsUnquCis
+    - anchored:
+      - magnitudo
       canale: ingv-terremoti
       id: 2ZVvY4ufdYM
       is_lis: false
@@ -15831,18 +15838,6 @@ pagine:
       score: 3.4
       titolo: Terremoti in pillole 28. Chi ha cambiato la magnitudo?
       url: https://youtu.be/TCALB5mhddU
-    - anchored:
-      - magnitudo
-      canale: solarino-sismologo
-      id: nNyb1ch50Ms
-      is_lis: false
-      overlap:
-      - magnitudo
-      - sola
-      - terremoto
-      score: 3.4
-      titolo: Terremoti in pillole 16. Una sola magnitudo non basta!
-      url: https://youtu.be/nNyb1ch50Ms
   dossier/quando-manca-l-acqua:
     title: Quando manca l'acqua
     url: /dossier/quando-manca-l-acqua/
