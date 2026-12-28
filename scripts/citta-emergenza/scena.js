@@ -424,7 +424,7 @@ const lato=()=>W<=760&&!(HH<=520&&W>=600);
 function mLim(){document.body.classList.toggle('lim',!!lim&&innerWidth>1000);$('bLim').setAttribute('aria-pressed',!!lim)}
 function ridim(){W=innerWidth;HH=innerHeight;zz=W<=1000||HH<=520?1:cl(min(W/1440,HH/800),1,3)*(lim?1.16:1);document.documentElement.style.setProperty('--z',zz.toFixed(3));mLim();pr=prMax();ren.setPixelRatio(pr);ren.setSize(W,HH,false);cam.aspect=W/HH;cam.updateProjectionMatrix();uS.value=HH*pr/(2*Math.tan(cam.fov*PI/360));if(!sel)D.r=intera()*(partita&&!lato()?1.28:1)}
 addEventListener('resize',ridim);
-const cop=n=>PC+n;
+const cop=n=>/^(https|\/)/.test(n)?n:PC+n;
 function vai(z,fuoco=1){
  zitto();if(z!==sel)SU.volo();sel=z;SU.ambiente(z&&z.id);document.body.classList.toggle('aperta',!!z);$('scheda').hidden=!z||!!partita;$('spilli').hidden=!!z;KIT.forEach(k=>k.e.hidden=true);
  if(!z){Object.assign(D,{x:0,y:1,z:0,r:intera()*(partita&&!lato()?1.28:1),t:.35,p:1.07});try{history.replaceState(0,'',location.pathname+location.search)}catch(e){}if(fuoco)$('scena').focus({preventScroll:true});return}

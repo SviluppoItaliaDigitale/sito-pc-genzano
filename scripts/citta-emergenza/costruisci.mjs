@@ -27,7 +27,7 @@ const js = e.outputFiles[0].text;
 /* versione testuale: la stessa scritta nelle schede */
 const o = vm.runInNewContext(dati + ';({Z,CASI,GRU,FON})');
 const li = a => a.map(x => `<li>${x}</li>`).join('');
-const url = u => /^https/.test(u) ? u : BASE + u;
+const url = u => /^(https|\/)/.test(u) ? u : BASE + u;
 let k = 0;
 const testi = o.GRU.map(g => g[1].map(id => {
   const z = o.Z.find(q => q.id === id), f = o.FON[id];
