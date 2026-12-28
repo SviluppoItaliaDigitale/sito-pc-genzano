@@ -83,7 +83,7 @@ Può piovere in una zona e alluvionare in un'altra se il bacino è impermeabile.
 1. **Non entrare** in guadi allagati: cerca un percorso alternativo.
 2. Se rimani **bloccato nell'acqua**:
    - **Esci** e spostati verso una zona non sommersa se l'acqua è ferma o lenta e puoi farlo senza entrare nella corrente.
-   - **Resta nell'auto** e chiama il **112** se intorno l'acqua corre forte.
+   - **Resta nell'auto** e chiama il **112** se intorno l'acqua corre forte. Se l'acqua sale nell'abitacolo, sali sul tetto e aspetta lì i soccorsi.
    - Se l'auto resta bloccata nell'acqua, chiama subito il **112** e segui le indicazioni dell'operatore.
 3. **Ricorda**: anche pochi centimetri d'acqua possono far perdere il controllo dell'auto o spegnerne il motore.
 
