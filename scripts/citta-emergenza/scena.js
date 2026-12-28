@@ -484,8 +484,8 @@ function apri(t,p){$('gTit').textContent=t;$('gPunti').textContent=p||'';$('gCor
 /* scelta: da soli o a squadre */
 function gioca(){viaAvvio();noGuida();fermaT();ferma();partita={menu:1};vai(null,0);document.body.classList.add('gioca');$('gioco').hidden=false;menu();apri('Come vuoi giocare?')}
 function menu(){const gr=(n,k,v)=>`<div class="scelta" role="group" aria-label="${n}"><b>${n}</b><div>${v.map(([x,t])=>`<button type="button" data-c="${k}" data-v="${x}" aria-pressed="${conf[k]===x}">${t}</button>`).join('')}</div></div>`;
- $('gCorpo').innerHTML=`<button type="button" class="via largo" id="gSolo">Gioca da solo: 10 missioni</button><h3 class="tsq">Sfida a squadre</h3>${gr('Squadre','s',[[2,'2'],[3,'3'],[4,'4']])}${gr('Domande per squadra','d',[[3,'3'],[4,'4'],[6,'6']])}${gr('Tempo per rispondere','t',[[0,'Libero'],[30,'30 s'],[60,'60 s']])}<p class="reg">Risposta giusta: 2 punti. Se una squadra sbaglia, la successiva può rubare 1 punto.</p>`;
- $('gPiede').innerHTML='<button type="button" class="via" id="gSquadre">Inizia la sfida</button>'}
+ $('gCorpo').innerHTML=`<button type="button" class="via largo" id="gSolo">Gioca da solo: 10 missioni</button><button type="button" class="largo" id="gApri">Gioca a squadre</button><div id="gOpz" hidden>${gr('Squadre','s',[[2,'2'],[3,'3'],[4,'4']])}${gr('Domande per squadra','d',[[3,'3'],[4,'4'],[6,'6']])}${gr('Tempo per rispondere','t',[[0,'Libero'],[30,'30 s'],[60,'60 s']])}<p class="reg">Risposta giusta: 2 punti. Se una squadra sbaglia, la successiva può rubare 1 punto.</p></div>`;
+ $('gPiede').innerHTML='<button type="button" class="via" id="gSquadre" hidden>Inizia la sfida</button>'}
 const inizia=sq=>{const n=sq?conf.s*conf.d:10;partita={l:misc(MIS).slice(0,n),i:0,p:0,e:[],sq:sq?Array(conf.s).fill(0):null,t:sq?conf.t:0};domanda()};
 function esciGioco(){fermaT();partita=null;document.body.classList.remove('gioca');$('gioco').hidden=true;vai(null)}
 /* chiudere per sbaglio non deve cancellare la sfida */
@@ -512,11 +512,11 @@ function fine(){const g=partita,n=g.l.length;g.finita=1;vai(null,0);SU.fine();le
   h=`<p class="vince">${M===0?'Nessun punto: ripassate e riprovate':w.length>1?`Parità fra ${w.map(x=>etq(x[1])).join(' ')}`:`Vince la squadra ${etq(w[0][1])}`}</p><ol class="clas">${v.map(([p,i])=>`<li>${etq(i)}<i><u style="width:${M?p/M*100:0}%;background:${SQ[i][1]}"></u></i><b>${punti(p)}</b></li>`).join('')}</ol>`}
  else h=`<p class="tot"><b>${g.p}</b> su ${n}</p><p>${g.p===n?'Tutte giuste. Ora spiega queste regole a chi vive con te.':g.p>=7?'Bene: conosci già molte regole importanti.':'Riguarda le schede e riprova: serve a essere pronti davvero.'}</p>`;
  $('gCorpo').innerHTML=h+ripasso(g.e);$('gPiede').innerHTML=`<button type="button" class="via" id="gAncora">${g.sq?'Rivincita':'Gioca ancora'}</button><button type="button" id="gFine">Torna alla città</button>`;apri(g.sq?'Sfida finita':'Partita finita')}
-$('bGioca').onclick=$('aSquadre').onclick=gioca;$('aGioca').onclick=()=>{gioca();inizia(0)};$('aEsplora').onclick=esplora;$('gChiudi').onclick=chiudiGioco;
+const apriSq=()=>{$('gOpz').hidden=$('gSquadre').hidden=false;$('gSolo').hidden=$('gApri').hidden=true;$('gTit').textContent='Sfida a squadre'};$('bGioca').onclick=gioca;$('aSquadre').onclick=()=>{gioca();apriSq()};$('aGioca').onclick=()=>{gioca();inizia(0)};$('aEsplora').onclick=esplora;$('gChiudi').onclick=chiudiGioco;
 $('gioco').onclick=e=>{const b=e.target.closest('button'),g=partita;if(!b||!g)return;const d=b.dataset;if(d.k)rispondi(+d.k);
  else if(d.c){conf[d.c]=+d.v;for(const x of b.parentNode.children)x.setAttribute('aria-pressed',x===b)}
  else if(d.n){const z=Z[d.n];esciGioco();vai(z)}
- else({gSolo:()=>inizia(0),gSquadre:()=>inizia(1),gAvanti:()=>{if(g.i<g.l.length-1){g.i++;domanda()}else fine()},gAncora:()=>inizia(g.sq?1:0),gFine:esciGioco,gResta:resta,gStop:()=>{fermaT();$('gPunti').textContent='';b.remove();$('gTit').focus({preventScroll:true})}})[b.id]?.()};
+ else({gApri:apriSq,gSolo:()=>inizia(0),gSquadre:()=>inizia(1),gAvanti:()=>{if(g.i<g.l.length-1){g.i++;domanda()}else fine()},gAncora:()=>inizia(g.sq?1:0),gFine:esciGioco,gResta:resta,gStop:()=>{fermaT();$('gPunti').textContent='';b.remove();$('gTit').focus({preventScroll:true})}})[b.id]?.()};
 /* ---------- gesti ---------- */
 const cv=$('scena'),dita=new Map;let dp=0,ult=0,mosso=0;
 cv.onpointerdown=e=>{cv.setPointerCapture(e.pointerId);dita.set(e.pointerId,[e.clientX,e.clientY]);mosso=0;dp=0};
