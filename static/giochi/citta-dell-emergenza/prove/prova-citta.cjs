@@ -28,7 +28,7 @@ const GL = ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swifts
       await p.evaluate(() => document.getElementById('bGioca').click());
       const fine = await p.evaluate((m) => { document.getElementById(m).click(); for (let i = 0; i < 80; i++) { const a = document.getElementById('gAvanti'); if (a) { a.click(); continue; } if (document.getElementById('gAncora')) return document.getElementById('gCorpo').textContent; const r = document.querySelector('#gCorpo .risp button:not(:disabled)'); if (!r) return ''; r.click(); } return ''; }, modo);
       ok(fine.length > 5, n + 'partita non finita: ' + modo);
-      await p.evaluate(() => document.getElementById('gFine').click());
+      await p.evaluate(() => { document.getElementById('gFine').click(); const m = !document.getElementById('avvio').hidden; document.getElementById('aEsplora').click(); return m; }) || ok(false, n + 'a fine partita non si torna al menu');
     }
     // girare e avvicinarsi senza trascinare: i pulsanti restano visibili e liberi con la scheda aperta e nel gioco
     for (const stato of ['insieme', 'scheda', 'gioco']) {

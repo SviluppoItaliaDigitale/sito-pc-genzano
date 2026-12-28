@@ -430,6 +430,9 @@ const cop=n=>/^(https|\/)/.test(n)?n:PC+n;
 function quanto(z){const e=$('scheda').getBoundingClientRect(),sotto=lato(),l=sotto?1:max(.35,1-(W-e.left)/W),h=sotto?max(.3,1-e.height/HH):1;return min(2.6,max(1,.98/(W/HH*l),.8/h)*(z.id==='casa'?1.12:1))}
 function compatta(v){$('scheda').classList.toggle('compatta',v);$('leggi').setAttribute('aria-expanded',!v);$('leggi').textContent=v?'Cosa fare e cosa evitare':'Torna alla scena'}
 $('leggi').onclick=()=>{compatta($('leggi').getAttribute('aria-expanded')==='true');if(sel)D.r=sel.cam[0]*quanto(sel);$('corpo').scrollTop=0};
+const mostraAvvio=()=>{noGuida();document.body.classList.add('avvio');$('avvio').hidden=false;$('aTit').focus({preventScroll:true})};
+/* pulsante «Menu», sempre presente: una sfida in corso chiede conferma prima di perdere i punti */
+$('bMenu').onclick=()=>{const g=partita;if(g&&g.sq&&!g.finita)return chiudiGioco();if(g)esciGioco();ferma();vai(null,0);mostraAvvio()};
 const viaAvvio=()=>{$('avvio').hidden=true;document.body.classList.remove('avvio')},noGuida=()=>{const g=document.querySelector('.guida');g&&g.classList.remove('guida')};
 function esplora(){viaAvvio();let m=1e9,b=null;etichette();for(const e of sp){if(e.hidden)continue;const c=e.getBoundingClientRect(),d=hypot(c.left+22-W/2,c.top+22-HH/2);if(d<m){m=d;b=e}}b&&(b.classList.add('guida'),b.focus({preventScroll:true}))}
 function vai(z,fuoco=1){if(z){viaAvvio();noGuida()}
@@ -511,12 +514,12 @@ function fine(){const g=partita,n=g.l.length;g.finita=1;vai(null,0);SU.fine();le
  if(g.sq){const M=max(...g.sq),v=g.sq.map((p,i)=>[p,i]).sort((a,b)=>b[0]-a[0]),w=v.filter(x=>x[0]===M);
   h=`<p class="vince">${M===0?'Nessun punto: ripassate e riprovate':w.length>1?`Parità fra ${w.map(x=>etq(x[1])).join(' ')}`:`Vince la squadra ${etq(w[0][1])}`}</p><ol class="clas">${v.map(([p,i])=>`<li>${etq(i)}<i><u style="width:${M?p/M*100:0}%;background:${SQ[i][1]}"></u></i><b>${punti(p)}</b></li>`).join('')}</ol>`}
  else h=`<p class="tot"><b>${g.p}</b> su ${n}</p><p>${g.p===n?'Tutte giuste. Ora spiega queste regole a chi vive con te.':g.p>=7?'Bene: conosci già molte regole importanti.':'Riguarda le schede e riprova: serve a essere pronti davvero.'}</p>`;
- $('gCorpo').innerHTML=h+ripasso(g.e);$('gPiede').innerHTML=`<button type="button" class="via" id="gAncora">${g.sq?'Rivincita':'Gioca ancora'}</button><button type="button" id="gFine">Torna alla città</button>`;apri(g.sq?'Sfida finita':'Partita finita')}
+ $('gCorpo').innerHTML=h+ripasso(g.e);$('gPiede').innerHTML=`<button type="button" class="via" id="gAncora">${g.sq?'Rivincita':'Gioca ancora'}</button><button type="button" id="gFine">Torna al menu</button>`;apri(g.sq?'Sfida finita':'Partita finita')}
 const apriSq=()=>{$('gOpz').hidden=$('gSquadre').hidden=false;$('gSolo').hidden=$('gApri').hidden=true;$('gTit').textContent='Sfida a squadre'};$('bGioca').onclick=gioca;$('aSquadre').onclick=()=>{gioca();apriSq()};$('aGioca').onclick=()=>{gioca();inizia(0)};$('aEsplora').onclick=esplora;$('gChiudi').onclick=chiudiGioco;
 $('gioco').onclick=e=>{const b=e.target.closest('button'),g=partita;if(!b||!g)return;const d=b.dataset;if(d.k)rispondi(+d.k);
  else if(d.c){conf[d.c]=+d.v;for(const x of b.parentNode.children)x.setAttribute('aria-pressed',x===b)}
  else if(d.n){const z=Z[d.n];esciGioco();vai(z)}
- else({gApri:apriSq,gSolo:()=>inizia(0),gSquadre:()=>inizia(1),gAvanti:()=>{if(g.i<g.l.length-1){g.i++;domanda()}else fine()},gAncora:()=>inizia(g.sq?1:0),gFine:esciGioco,gResta:resta,gStop:()=>{fermaT();$('gPunti').textContent='';b.remove();$('gTit').focus({preventScroll:true})}})[b.id]?.()};
+ else({gApri:apriSq,gSolo:()=>inizia(0),gSquadre:()=>inizia(1),gAvanti:()=>{if(g.i<g.l.length-1){g.i++;domanda()}else fine()},gAncora:()=>inizia(g.sq?1:0),gFine:()=>{esciGioco();mostraAvvio()},gResta:resta,gStop:()=>{fermaT();$('gPunti').textContent='';b.remove();$('gTit').focus({preventScroll:true})}})[b.id]?.()};
 /* ---------- gesti ---------- */
 const cv=$('scena'),dita=new Map;let dp=0,ult=0,mosso=0;
 cv.onpointerdown=e=>{cv.setPointerCapture(e.pointerId);dita.set(e.pointerId,[e.clientX,e.clientY]);mosso=0;dp=0};
@@ -574,7 +577,7 @@ let pt=0,ombre=1;
 function ciclo(n){requestAnimationFrame(ciclo);const dt=min(.05,(n-pt)/1000||.016);const vero=n-pt;pt=n;stato(pausa?0:dt);telecamera(dt);if(fr0++%(tel?3:2)===0)ren.shadowMap.needsUpdate=true;disegna();etichette();
  if(fr0>8&&vero<8000&&!document.hidden){lento=mix(lento,vero>40?1:0,1-exp(-min(vero,900)/2200));if(lento>.7){lento=0;if(tetto1>.45){tetto1*=.78;ridim()}else if(ombre){ombre=0;sole.castShadow=false}}}}
 ridim();Object.assign(C,{r:D.r*(calmo?1:1.35),t:calmo?D.t:D.t-.7});if(!calmo)for(let i=0;i<60;i++)stato(.05);else for(let i=0;i<60;i++)stato(.05);
-$('attesa').hidden=true;window.cittaPronta=1;daHash();if(!sel){document.body.classList.add('avvio');$('avvio').hidden=false;$('aTit').focus({preventScroll:true})}
+$('attesa').hidden=true;window.cittaPronta=1;daHash();if(!sel)mostraAvvio();
 if(self.__prova)self.P={Z,C,D,vai:n=>vai(n===null?null:Z[n]),avanza:(s)=>{for(let i=0;i<s*20;i++){stato(.05);telecamera(.05)}ren.shadowMap.needsUpdate=true;disegna();etichette()},attiva:(n,v)=>attiva(Z[n],v),info:()=>ren.info.render,suoni:SU.prova};
 else requestAnimationFrame(ciclo);
 }
