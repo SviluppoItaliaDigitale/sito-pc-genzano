@@ -327,3 +327,12 @@ Gioco a scenari sulla mappa vera di Genzano (`static/giochi/genzano-si-prepara/`
 - **Fascia «tutti»**: in `progressione.js` il gioco ha `fascia: 'tutti'`; l'Arena (`arena.js`) lo mostra con ogni filtro e lo apre da `/giochi/genzano-si-prepara/`, non da una cartella di fascia.
 - **Accessibilità**: scelte come pulsanti, esito scritto oltre al colore, focus sul titolo a ogni passo, lettura ad alta voce, nessun tempo limite; pioggia, alone e movimenti della mappa si fermano con `prefers-reduced-motion` e «Pausa animazioni» anche a pagina aperta. 
 - **LIM** (01/11/2026): pulsante «Schermo intero» dentro il gioco (si esce senza tastiera), bersagli di almeno 56 px con dita e penne (`pointer: coarse`), testo che cresce con la larghezza dello schermo fino ai pannelli 4K, carta che copre sempre il riquadro, codice in ES5 per i browser vecchi dei pannelli Android. Provato a solo tocco su proiettore 1024×768, LIM 1280×800 e 1366×768, pannelli 1920×1080, 4K al 100% e al 200%, pannello Android con scala 150%: partita completa, nessuno scorrimento orizzontale, axe senza violazioni, schermo intero che entra ed esce.
+
+## La città dell'emergenza: il modello 3D con 24 luoghi (28/12/2026)
+
+Città in miniatura inventata (`static/giochi/citta-dell-emergenza/`), con 24 luoghi che si aprono, versione testuale completa, voce, visita guidata e gioco da soli o a squadre.
+
+- **Sorgenti** in `scripts/citta-emergenza/` (`dati.js` testi e missioni, `fonti.js` fonti per luogo, `scena.js`, `pagina.html`). `index.html` e `citta.js` li genera `costruisci.mjs`: non si modificano a mano.
+- **Testi**: ogni luogo ha le sue fonti, visibili in fondo alla scheda. Se cambia un'indicazione in una pagina del sito, si cerca anche in `dati.js` e, se il testo è nella voce, si registra di nuovo il file in `voci/`.
+- **LIM**: codice in ECMAScript 2018 con three.js dentro, pulsanti per girare e avvicinarsi al posto del trascinamento, modo «LIM» con scritte grandi, schermo intero. Senza 3D o senza JavaScript la pagina mostra le indicazioni scritte.
+- **Prova**: `prove/prova-citta.cjs`, bloccante sulle PR (job `mezzi-simulatori`).

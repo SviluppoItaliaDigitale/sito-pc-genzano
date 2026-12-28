@@ -10,7 +10,7 @@ toc: true
 sitemap:
   priority: 0.7
   changefreq: monthly
-dataUltimaRevisione: "2026-12-17"
+dataUltimaRevisione: "2026-12-28"
 ---
 
 Il **Gruppo Comunale Volontari di Protezione Civile di Genzano di Roma** mette a disposizione una raccolta di **giochi educativi gratuiti** sulla sicurezza e sulla protezione civile, divisi in tre fasce d'età: **infanzia (3-6 anni)**, **scuola primaria (6-11 anni)** e **ragazzi e adulti (11-19 anni e oltre)**.
@@ -35,6 +35,10 @@ Questa pagina è il **catalogo informativo** dei giochi: per ognuno trovi una sc
 ### [Genzano si prepara](/catalogo-giochi/genzano-si-prepara/)
 
 Una simulazione sulla mappa vera di Genzano, con quattro scenari (temporale, terremoto, incendio boschivo, ondata di calore): ti prepari, affronti l'evento e scopri che cosa la prevenzione ha evitato. **[Apri la scheda →](/catalogo-giochi/genzano-si-prepara/)** · [Gioca subito →](/giochi/genzano-si-prepara/)
+
+### [La città dell'emergenza](/catalogo-giochi/citta-dell-emergenza/)
+
+Una città in 3D da girare col dito: 24 luoghi con che cosa fare in ogni emergenza, dal terremoto al defibrillatore, e un gioco da soli o a squadre (dagli 8 anni; più piccoli con un adulto). **[Apri la scheda →](/catalogo-giochi/citta-dell-emergenza/)** · [Gioca subito →](/giochi/citta-dell-emergenza/)
 
 ### [Pronto intervento](/catalogo-giochi/pronto-intervento/)
 
