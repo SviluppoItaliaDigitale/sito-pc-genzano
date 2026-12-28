@@ -214,7 +214,7 @@ corsi:
           - "Prima: tieni liberi tombini e caditoie vicino a casa, non lasciare cose di valore in cantine e garage a rischio, sappi che i piani alti sono la zona sicura."
           - "Durante, in casa: sali ai piani alti e non scendere mai in cantine, garage o locali interrati. Se l'acqua raggiunge gli impianti, chiudi gas ed elettricità solo se puoi farlo senza rischi e senza toccarli con mani o piedi bagnati."
           - "Fuori e in auto: non attraversare mai strade allagate o sottopassaggi. Pochi centimetri d'acqua bastano a far perdere aderenza o spegnere il motore."
-          - "Se l'acqua blocca l'auto e puoi uscire senza entrare nella corrente, lasciala e raggiungi a piedi un punto più alto; se non puoi uscire, chiama il 112."
+          - "Se l'acqua blocca l'auto e puoi uscire senza entrare nella corrente, lasciala e raggiungi a piedi un punto più alto; se non puoi uscire, chiama il 112. Se l'acqua sale nell'abitacolo, sali sul tetto e aspetta lì i soccorsi."
           - "Dopo: non mangiare cibi rimasti a contatto con l'acqua dell'alluvione e fotografa i danni prima di pulire."
         fonte: { pagina: "/rischi-prevenzione/rischio-idrogeologico/", ancora: "cosa-fare-durante", etichetta: "Rischio idrogeologico" }
       - id: incendio
