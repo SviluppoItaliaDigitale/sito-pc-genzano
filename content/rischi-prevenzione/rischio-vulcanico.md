@@ -85,7 +85,8 @@ Se entrando in uno spazio confinato senti **mancanza d'aria, capogiro, nausea, m
 - **Non soccorrere** una persona priva di sensi entrando nello spazio confinato: diventeresti la seconda vittima, come avverte il [manuale di INAIL e Ministero del Lavoro sugli ambienti confinati](https://www.lavoro.gov.it/temi-e-priorita/salute-e-sicurezza/focus-on/commissione-consultiva-permanente/Documents/manuale-ambienti-confinati.pdf) per chi soccorre senza addestramento. Chiama il 112: arrivano i Vigili del Fuoco con gli autorespiratori.
 - Chiama il **112** specificando "sospetto di gas in spazio confinato": arriveranno i Vigili del Fuoco con autorespiratori.
 - Mantieni l'area **isolata** e allontana le persone curiose. Nessuno deve entrare.
-- Se sei in casa e senti odore strano: apri tutte le finestre, esci, chiama il 112. Potrebbe essere monossido di carbonio (CO) da caldaia, anch'esso pericoloso.
+- Se sei in casa e senti un odore strano: esci subito e chiama il 112 da fuori. Apri le finestre solo se non ti fa perdere tempo e non ti espone.
+- Il monossido di carbonio (CO) di una caldaia non ha odore: sospettalo se hai mal di testa o nausea, soprattutto se li hanno più persone insieme. Esci e chiama il 112.
 
 ## <i class="bi bi-activity text-primary me-2" aria-hidden="true"></i>Cosa fare DURANTE — sospetto di scossa sismica {#durante-sismico}
 Le scosse del Vulcano Laziale sono in genere di **magnitudo bassa**: nel catalogo INGV, dal 1985 a oggi, le scosse più forti entro 30 km da Genzano hanno magnitudo 3.9 (aprile 1987, ottobre 1989 e aprile 2008). I comportamenti corretti sono quelli del rischio sismico:
