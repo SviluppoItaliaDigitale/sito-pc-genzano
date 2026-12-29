@@ -1,0 +1,43 @@
+== 2027-01-03-flavio-terra-trema-video.mp4
+DA RIASCOLTARE   4.00 parole 1.00 fonemi 0.97 | Flavio sta disegnando in soggiorno con mamma Silvia.
+      fonemi: in: I→E
+DA RIASCOLTARE   7.49 parole 0.89 fonemi 0.99 | All'improvviso la lampada oscilla e la terra trema.
+      sentito: All 'improvviso la lampada uscilla e la terra trema.
+      differenze: [(['oscilla'], ['uscilla'])]
+OK   11.14 parole 1.00 fonemi 1.00 | Flavio sente il cuore battere forte.
+DA RIASCOLTARE  13.79 parole 1.00 fonemi 0.96 | La mamma gli indica il tavolo robusto,
+      fonemi: il: I→E
+DA RIASCOLTARE  16.08 parole 1.00 fonemi 0.98 | lontano dai vetri e dai mobili alti.
+      fonemi: lontano: ∅→O
+DA RIASCOLTARE  18.69 parole 0.89 fonemi 1.00 | Si riparano sotto, proteggono la testa e aspettano
+      sentito: si riparano sotto, proteggono la testa e aspettano in giro.
+      differenze: [([], ['in', 'giro'])]
+DA RIASCOLTARE  21.84 parole 1.00 fonemi 0.85 | insieme la fine della scossa.
+      fonemi: insieme: ∅→aNU; insieme: N→∅; insieme: ∅→R; della: d→ð
+DA RIASCOLTARE  23.79 parole 1.00 fonemi 0.93 | Non corrono fuori e non usano le scale o l'ascensore
+      fonemi: fuori: U→∅; non: O→U
+DA RIASCOLTARE  26.99 parole 1.00 fonemi 0.89 | durante il terremoto.
+      fonemi: durante: ∅→ORE
+DA RIASCOLTARE  28.40 parole 1.00 fonemi 0.96 | Quando il movimento finisce, la mamma verifica che
+      fonemi: il: I→E
+DA RIASCOLTARE  31.10 parole 0.89 fonemi 0.83 | il percorso sia sicuro.
+      sentito: che il percorso sia sicuro.
+      differenze: [([], ['che'])]
+      fonemi: il: I→kakE; percorso: O→U
+DA RIASCOLTARE  32.84 parole 0.93 fonemi 0.98 | Indossano le scarpe e, se devono uscire,
+      sentito: indossano le scarpe e, se devono uscire, fanno.
+      differenze: [([], ['fanno'])]
+DA RIASCOLTARE  35.74 parole 1.00 fonemi 0.95 | fanno attenzione alle scale danneggiate:
+      fonemi: attenzione: ʦ→θ; danneggiate: ∅→N
+OK   38.19 parole 1.00 fonemi 0.92 | mai l'ascensore.
+OK   39.60 parole 1.00 fonemi 0.98 | All'aperto restano lontani dagli edifici, raggiungono
+DA RIASCOLTARE  42.92 parole 0.95 fonemi 0.88 | l'area di attesa prevista e seguono le autorità.
+      sentito: seguono l 'area di attesa prevista e seguono le autorità.
+      differenze: [([], ['seguono'])]
+      fonemi: l: E→NGONO; area: E→I
+OK   46.08 parole 1.00 fonemi 1.00 | Prima respiro.
+OK   47.70 parole 1.00 fonemi 1.00 | Poi guardo.
+DA RIASCOLTARE  49.19 parole 1.00 fonemi 0.88 | Poi so cosa fare.
+      fonemi: Poi: p→b
+DA RIASCOLTARE  51.06 parole 1.00 fonemi 0.92 | In una vera emergenza si chiama il 112.
+      fonemi: una: a→ɐ; vera: a→ɐ; due: ∅→b
