@@ -378,7 +378,7 @@ Cercheremo di rispondere entro 30 giorni.
 
 Ai sensi dell'art. 3-quinquies della Legge 9 gennaio 2004 n. 4, in caso di risposta assente o insoddisfacente entro 30 giorni dalla segnalazione, puoi rivolgerti al **Difensore civico per il digitale** dell'Agenzia per l'Italia Digitale (AGID), che è l'autorità di vigilanza preposta al monitoraggio della conformità all'accessibilità delle pubbliche amministrazioni italiane.
 
-- **Sito ufficiale**: [agid.gov.it — Difensore civico per il digitale](https://www.agid.gov.it/it/agenzia/difensore-civico-per-il-digitale)
+- **Sito ufficiale**: [agid.gov.it — Difensore civico per il digitale](https://www.agid.gov.it/en/agenzia/difensore-civico-per-il-digitale)
 - **Modulo di reclamo**: disponibile sul portale AGID con istruzioni per il deposito.
 
 ## Risorse utili
