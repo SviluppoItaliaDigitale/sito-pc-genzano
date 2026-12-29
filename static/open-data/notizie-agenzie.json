@@ -5,11 +5,35 @@
    "https://www.ansa.it/sito/notizie/cronaca/cronaca_rss.xml",
    "https://www.adnkronos.com/RSS_PrimaPagina.xml"
   ],
-  "generato": "2026-12-28T21:27:07+00:00",
+  "generato": "2026-12-29T03:56:24+00:00",
   "nota": "Titoli e link dai feed RSS pubblici delle agenzie, con attribuzione. Copia locale per lettura same-origin dalla Sala situazioni."
  },
  "count": 30,
  "notizie": [
+  {
+   "data": "2026-12-28T23:05:01+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Manovra, governo pone la fiducia al Senato: oggi voto finale",
+   "url": "https://www.adnkronos.com/politica/manovra-fiducia-senato-oggi-voto-finale_26yDGZ4ba66SEo3uk2FbSG"
+  },
+  {
+   "data": "2026-12-28T23:05:00+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Usa attaccano Cuba, Trump: \"Eliminati droni e missili\". Diaz-Canel: \"Vogliono sterminarci\"",
+   "url": "https://www.adnkronos.com/internazionale/esteri/usa-attacco-cuba-il-punto-ultime-news_4qoSACm4FtNwqddOvD9Yr0"
+  },
+  {
+   "data": "2026-12-28T21:36:00+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "'Harry Potter', debutto da record su HBO con 46,8 milioni di spettatori in tre giorni",
+   "url": "https://www.adnkronos.com/spettacoli/harry-potter-debutto-record-hbo_UveH1iJKwetkkphBdGWOu"
+  },
+  {
+   "data": "2026-12-28T21:11:43+00:00",
+   "fonte": "ANSA",
+   "titolo": "L'attacco Usa a Cuba, i danni a L'Avana e le reazioni",
+   "url": "https://www.ansa.it/sito/photogallery/primopiano/2026/12/28/lattacco-usa-a-cuba-i-danni-a-lavana-e-le-reazioni_c9d22534-3bf9-41e0-b627-23e9b687eb9a.html"
+  },
   {
    "data": "2026-12-28T20:55:00+00:00",
    "fonte": "ADNKRONOS",
@@ -33,12 +57,6 @@
    "fonte": "ANSA",
    "titolo": "Tennis: Musetti superlativo al Six Kings Slam, batte Alcaraz e vola in finale contro Djokovic",
    "url": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/28/tennis-impresa-di-musetti-al-six-kings-slam-batte-alcaraz-ed-e-in-finale_160daab4-73d8-443d-8607-385b828ba633.html"
-  },
-  {
-   "data": "2026-12-28T20:32:41+00:00",
-   "fonte": "ANSA",
-   "titolo": "L'attacco Usa a Cuba, i danni a L'Avana e le reazioni",
-   "url": "https://www.ansa.it/sito/photogallery/primopiano/2026/12/28/lattacco-usa-a-cuba-i-danni-a-lavana-e-le-reazioni_c9d22534-3bf9-41e0-b627-23e9b687eb9a.html"
   },
   {
    "data": "2026-12-28T20:31:03+00:00",
@@ -171,24 +189,6 @@
    "fonte": "ANSA",
    "titolo": "Arriva la decima rata del Pnrr, ecco gli ultimi 28 miliardi",
    "url": "https://www.ansa.it/sito/notizie/economia/2026/12/28/allitalia-lultima-rata-del-pnnr.-fitto-un-percorso-importante-per-il-paese_e8689017-6011-4f3e-9fc3-4b68074dec0c.html"
-  },
-  {
-   "data": "2026-12-28T18:19:18+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Cuba, dai droni iraniani e russi ai missili sovietici: cosa si sa sulle armi nel mirino di Trump",
-   "url": "https://www.adnkronos.com/internazionale/esteri/cuba-dai-droni-iraniani-e-russi-ai-missili-sovietici-cosa-si-sa-sulle-armi-nel-mirino-di-trump_7g9CBLNEvFqhhbGD3LNEx2"
-  },
-  {
-   "data": "2026-12-28T18:18:21+00:00",
-   "fonte": "ANSA",
-   "titolo": "Spagna: il re apre le consultazioni per la Moncloa, incognita sui tempi",
-   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/28/spagna-via-alle-consultazioni-del-re-per-formazione-governo-feijoo-verso_dcf08aa9-9b81-4784-946b-5a3ebb0b073f.html"
-  },
-  {
-   "data": "2026-12-28T18:15:14+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Francesco Vairano in condizioni stabili, è la voce di Piton in 'Harry Potter' e di Gollum ne 'Il Signore degli Anelli'",
-   "url": "https://www.adnkronos.com/spettacoli/francesco-vairano-condizioni-stabili_3VCCNHkgg4pHT7nBb2CQhn"
   }
  ]
 }
