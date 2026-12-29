@@ -69,5 +69,11 @@ const GL = ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swifts
     await p.keyboard.press('Escape'); ok(await p.locator('#dett').isVisible(), 'senza 3D la versione testuale si può chiudere'); ok(!(await p.locator('#eChiudi').isVisible()), 'senza 3D resta il pulsante Chiudi'); await c.close();
   }
   await s.close();
+  { // persona dispersa: il recupero arriva in fondo anche se si preme il pulsante prima che partano i mezzi
+    const c = await b.newContext({ viewport: { width: 700, height: 500 } }), p = await c.newPage(); p.setDefaultTimeout(120000);
+    await p.addInitScript('self.__prova=1'); await p.goto(URL); await p.waitForFunction('window.cittaPronta');
+    const k = await p.evaluate(() => { document.getElementById('aEsplora').click(); P.vai(P.Z.findIndex((z) => z.id === 'dispersi')); P.avanza(1); document.querySelector('#azione button').click(); P.avanza(40); return P.disperso(); });
+    ok(k >= 1, 'persona dispersa: il recupero non arriva in fondo (' + k + ')'); await c.close();
+  }
   console.log(falliti ? falliti + ' problemi' : 'Città dell\'emergenza: tutto a posto'); process.exit(falliti ? 1 : 0);
 })();
