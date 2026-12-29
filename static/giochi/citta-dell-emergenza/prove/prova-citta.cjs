@@ -22,6 +22,8 @@ const GL = ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swifts
     ok(await p.evaluate(() => { document.querySelector('.guida').click(); P.avanza(.1); const c = document.getElementById('scheda'); if (innerWidth <= 599 && (!c.classList.contains('compatta') || c.offsetHeight > innerHeight * .5)) return false; const r = !document.getElementById('scheda').hidden && !document.querySelector('.guida'); document.getElementById('chiudi').click(); return r; }), n + 'il numero indicato non si apre');
     const luoghi = await p.evaluate(() => { const r = []; for (const q of document.querySelectorAll('#gruppi button')) { q.click(); const t = (i) => document.getElementById(i); r.push([t('tit').textContent, t('si').children.length, t('no').children.length, t('casi').children.length, t('fonti').children.length, location.hash.slice(1)]); } return r; });
     ok(luoghi.length === 31, n + 'luoghi ' + luoghi.length);
+    // three.js nasconde un oggetto solo con visible === false: un valore come 0 lo lascia visibile in tutta la città (29/12/2026)
+    ok(await p.evaluate(() => { P.vai(null); P.avanza(.2); return P.visibiliStrani().length === 0; }), n + 'oggetti con visible non booleano: lasciati visibili fuori dal loro luogo');
     for (const l of luoghi) { ok(l.slice(1, 5).every((x) => x > 0), n + 'scheda incompleta: ' + l); ok(fs.existsSync(path.join(__dirname, '..', 'voci', l[5] + '.mp3')), 'manca la voce ' + l[5]); }
     await p.evaluate(() => document.getElementById('chiudi').click());
     for (const modo of ['gSolo', 'gSquadre']) {
@@ -64,6 +66,25 @@ const GL = ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swifts
     await p.addInitScript('self.__prova=1'); await p.goto(URL); await p.waitForFunction('window.cittaPronta');
     const k = await p.evaluate(() => { document.getElementById('aEsplora').click(); P.vai(P.Z.findIndex((z) => z.id === 'dispersi')); P.avanza(1); document.querySelector('#azione button').click(); P.avanza(40); return P.disperso(); });
     ok(k >= 1, 'persona dispersa: il recupero non arriva in fondo (' + k + ')'); await c.close();
+  }
+  { // «riduci movimento»: arresto cardiaco e persona dispersa mostrano una scena ferma con le persone, non un luogo vuoto (29/12/2026)
+    const c = await b.newContext({ viewport: { width: 900, height: 700 }, reducedMotion: 'reduce' }), p = await c.newPage(); p.setDefaultTimeout(120000);
+    await p.addInitScript('self.__prova=1'); await p.goto(URL); await p.waitForFunction('window.cittaPronta');
+    const r = await p.evaluate(async () => { document.getElementById('aEsplora').click(); const v = (id) => P.vai(P.Z.findIndex((z) => z.id === id)), o = {};
+      v('defibrillatore'); await new Promise((f) => setTimeout(f, 300)); P.avanza(1); o.a = P.figure(); v('dispersi'); await new Promise((f) => setTimeout(f, 300)); P.avanza(1); o.d = P.figure(); return o; });
+    ok(r.a.vittima && r.a.massaggio && r.a.dae && r.a.placche, 'riduci movimento: arresto cardiaco senza persone o senza DAE collegato ' + JSON.stringify(r.a));
+    ok(r.d.disperso && r.d.squadra, 'riduci movimento: persona dispersa senza la persona o la squadra ' + JSON.stringify(r.d)); await c.close();
+  }
+  { // «Ricomincia» riporta il paziente e la persona dispersa all'inizio, anche a scena finita (29/12/2026)
+    const c = await b.newContext({ viewport: { width: 900, height: 700 } }), p = await c.newPage(); p.setDefaultTimeout(120000);
+    await p.addInitScript('self.__prova=1'); await p.goto(URL); await p.waitForFunction('window.cittaPronta');
+    const r = await p.evaluate(async () => { document.getElementById('aEsplora').click(); const o = {}, salta = () => { const b = document.querySelector('#viag:not([hidden]) button'); if (b) b.click(); };
+      for (const id of ['defibrillatore', 'dispersi']) { P.vai(P.Z.findIndex((z) => z.id === id)); await new Promise((f) => setTimeout(f, 5000)); if (!P.Z.find((z) => z.id === id).go) document.querySelector('#azione button').click();
+        for (let i = 0; i < 60; i++) { salta(); P.avanza(1); } const fine = P.stato(); document.querySelector('#azione button').click(); P.avanza(.5); o[id] = [fine, P.stato(), P.figure()]; }
+      return o; });
+    const [fa, ia, fga] = r.defibrillatore, [fd, id2, fgd] = r.dispersi;
+    ok(fa.rcpT >= .995 && ia.rcpT < .05 && fga.vittima && fga.massaggio, 'arresto cardiaco: «Ricomincia» non riporta il paziente ' + JSON.stringify(r.defibrillatore));
+    ok(fd.dispT >= .995 && id2.dispT < .05 && fgd.disperso, 'persona dispersa: «Ricomincia» non riporta la scena all\'inizio ' + JSON.stringify(r.dispersi)); await c.close();
   }
   await b.close();
   // senza WebGL e senza JavaScript restano le indicazioni scritte

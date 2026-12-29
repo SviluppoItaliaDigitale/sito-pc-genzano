@@ -130,7 +130,7 @@ Z.push(
  v:'IT-alert è il sistema nazionale di allarme pubblico. Il messaggio arriva sui telefoni accesi nella zona in pericolo, senza installare nulla. Leggilo tutto, segui le indicazioni e avvisa chi ti sta vicino.'},
 {id:'defibrillatore',t:'Arresto cardiaco',p:[-20,52],y:9,cam:[10.5,.25,1.05],tg:[-19.7,4.4,51.9],on:'Porta il defibrillatore',off:'Ricomincia',
  i:'Se una persona non risponde e non respira normalmente, il cuore può essersi fermato. I primi minuti sono decisivi e tutti possono aiutare.',
- si:['Se non risponde, chiama subito il 112 e metti il vivavoce. Intanto controlla se respira.','Se non respira normalmente comincia il massaggio cardiaco: mani al centro del torace, da 100 a 120 compressioni al minuto, profonde 5-6 centimetri in un adulto.','Manda qualcuno a prendere il defibrillatore (DAE), accendilo e segui la voce.','Continua fino all’arrivo dei soccorsi.'],
+ si:['Se non risponde, chiama subito il 112 e metti il vivavoce. Intanto controlla se respira.','Se non respira normalmente comincia il massaggio cardiaco: mani al centro del torace, da 100 a 120 compressioni al minuto, profonde 5-6 centimetri in un adulto.','Manda qualcuno a prendere il defibrillatore (DAE), accendilo e segui la voce.','Continua finché i soccorritori arrivano e prendono il tuo posto.'],
  no:['Non perdere tempo aspettando l’ambulanza senza fare nulla.','Non toccare la persona quando il defibrillatore analizza il ritmo o dà la scarica.'],
  l:['formazione/primo-soccorso/','Impara il primo soccorso'],
  v:'Se una persona non risponde, chiama subito l’uno uno due. Se non respira normalmente, comincia il massaggio cardiaco, forte e veloce al centro del torace. E manda qualcuno a prendere il defibrillatore.'},
