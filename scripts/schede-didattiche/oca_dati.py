@@ -115,7 +115,7 @@ EMERGENZE = [
   "Ti ripari sotto il banco, ti proteggi la testa con le braccia e aspetti che la scossa finisca. Poi esci in fila con l'insegnante.",
   "/rischi-prevenzione/rischio-sismico/"),
  ("Senti odore di gas in cucina. Che cosa fai?",
-  "Non accendi e non spegni niente, nemmeno la luce. Avvisi subito un adulto ed esci con lui. Aprire e chiudere il gas spetta solo all'adulto, se non corre rischi. Da fuori si chiama il 112.",
+  "Non accendi e non spegni niente, nemmeno la luce. Avvisi subito un adulto ed esci con lui. Solo l'adulto, se non corre rischi, apre le finestre e chiude il gas. Da fuori si chiama il 112.",
   "/formazione/schede-stampabili/odore-gas-infanzia/"),
  ("Suona l'allarme della scuola. Che cosa fai?",
   "Lasci tutto dov'è, ti metti in fila senza spingere e segui l'insegnante fino al punto di raccolta. Non torni indietro per nessun motivo.",

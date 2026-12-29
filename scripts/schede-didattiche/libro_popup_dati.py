@@ -132,7 +132,7 @@ TAVOLE = [
                  "ce n'è meno, ma <strong>non è detto che si respiri</strong>. "
                  "Si esce solo se la strada è libera, restando bassi.",
         "regole": [
-            "Segui l'adulto verso l'uscita restando basso. Non entrare in una stanza o in una scala piena di fumo.",
+            "Segui l'adulto verso l'uscita restando basso. Non entrare in una stanza o in una scala piena di fumo. Se il fumo blocca l'uscita, resta in una stanza, chiudi la porta, chiudi le fessure con panni (meglio bagnati), fatti vedere dalla finestra senza sporgerti e chiama il 112.",
             "Non usare l'ascensore.",
             "Non aprire una porta se al tocco è calda: dietro c'è il fuoco.",
             "Chiama il 112 quando sei fuori, in un posto sicuro.",

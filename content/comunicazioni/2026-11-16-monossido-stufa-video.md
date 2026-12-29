@@ -15,10 +15,10 @@ draft: false
 tts: true
 versione_facile: "2026-11-16-monossido-stufa-video-facile"
 social_video: "/video/2026-11-16-monossido-stufa-video.mp4"
-social_citazione: "Se in casa state male in più persone, aprite le finestre e uscite subito. Tutti."
+social_citazione: "Se in casa state male in più persone, uscite subito. Tutti."
 social_punti:
   - "Il monossido di carbonio non ha colore né odore: non te ne accorgi."
-  - "Se in casa state male in più persone, aprite le finestre e uscite tutti. Da fuori chiama il 112."
+  - "State male in più persone? Uscite subito tutti e da fuori chiamate il 112. Finestre aperte solo senza rischi."
   - "Fatti visitare anche se all'aria aperta stai meglio."
   - "Ogni anno fai controllare stufa, camino, caldaia e canna fumaria."
 social_crediti: "Musica: «Snowfall» di Scott Buckley (scottbuckley.com.au), licenza CC BY 4.0. Voce sintetica: modello distribuito con licenza Coqui Public Model License (huggingface.co/coqui/XTTS-v2/blob/main/LICENSE.txt)."
