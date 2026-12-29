@@ -12,6 +12,9 @@ name: "🗓️ Pubblicazione programmata articoli"
 on:
   schedule:
     - cron: "7 6 * * *"
+    # Articoli delle 16 (ora italiana): il sito si ricostruisce già ogni ora, ma solo se i dati meteo cambiano.
+    # Questo giro non dipende da altri: 16:23 con l'ora solare, 17:23 con l'ora legale.
+    - cron: "23 15 * * *"
   workflow_dispatch:
 
 permissions:
