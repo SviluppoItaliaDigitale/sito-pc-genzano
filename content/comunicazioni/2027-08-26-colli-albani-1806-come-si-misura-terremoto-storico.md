@@ -29,7 +29,7 @@ Il **26 agosto 1806** un terremoto colpì i **Colli Albani**. Lo scorso anno, pe
 Prima di tutto, un terremoto si descrive con due numeri diversi:
 
 - l'**intensità** dice **che effetti ha avuto la scossa in un certo luogo**: se la gente l'ha sentita, se sono caduti oggetti, se le case si sono lesionate o sono crollate. Si indica con i numeri romani, per esempio con la scala Mercalli-Cancani-Sieberg (MCS);
-- la **magnitudo** misura **l'energia liberata** dal terremoto. È una sola per ogni terremoto, mentre l'intensità cambia da paese a paese.
+- la **magnitudo** misura **l'energia liberata** dal terremoto. Non cambia da un luogo all'altro, mentre l'intensità cambia da paese a paese; le stime possono però differire un po' secondo la scala usata (per esempio ML o Mw).
 
 Oggi la magnitudo si calcola dalle registrazioni dei sismografi. Per i terremoti antichi si parte dall'intensità.
 
