@@ -856,9 +856,9 @@ function mostraRuolo(indice){
  $('ruoliPrima').disabled=ruoliIndice===0;$('ruoliDopo').disabled=ruoliIndice===l.length-1;
  const f=RUOLI_FONTI[r[2]]||(z.id==='112'?'https://prefettura.interno.gov.it/it/prefetture/rieti/112-nue-numero-unico-emergenza':r[0].includes('Elisoccorso')?'https://www.ares118.it/elisoccorso.html':'https://servizio-nazionale.protezionecivile.gov.it/it/strutture-operative/');$('ruoliFonte').href=f;
  /* Non saltare a un luogo estraneo: il ruolo senza un mezzo visibile resta nella panoramica. */
- let obiettivo=null;
- if(r[2]&&z.id==='caserme'){const sede=SEDI.find(x=>x[0]===r[2]);if(sede)obiettivo=[sede[2],sede[3]]}
- else if(r[2]&&SPED[z.id]){const m=SPED[z.id].m.find(x=>x[0]===r[2]);if(m)obiettivo=[m[1],m[2]]}
+ let obiettivo=r[3]||null;
+ if(!obiettivo&&r[2]&&z.id==='caserme'){const sede=SEDI.find(x=>x[0]===r[2]);if(sede)obiettivo=[sede[2],sede[3]]}
+ else if(!obiettivo&&r[2]&&SPED[z.id]){const m=SPED[z.id].m.find(x=>x[0]===r[2]);if(m)obiettivo=[m[1],m[2]]}
  if(PA.s===1){$('ruoliNota').textContent='I mezzi stanno arrivando: scegli il compito dopo il tragitto per vedere la squadra.';return}
  $('ruoliNota').textContent=obiettivo?'Inquadratura della zona assegnata alla squadra.':'Questo compito può svolgersi anche fuori dalla scena inquadrata.';
  if(obiettivo){const[x,z1]=obiettivo;Object.assign(D,{x,y:H(x,z1)+1.4,z:z1,r:Math.max(11,14*quanto(z)),t:z.cam[1],p:1.04})}else inquadra(z);
