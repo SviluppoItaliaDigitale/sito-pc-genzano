@@ -51,7 +51,7 @@ SEDI.forEach(([k,t,x,z,m,c],i)=>{const y=3.72;nb(S,b=>{edificio(b,x,y,z,0,3.3,2.
  const g=gr(x+.3,y,z+2.5);MEZZI[k](g);UFF.push({k,g,x,z,w:viv(b=>persona(b,0,0,0,0,{...DIV[k],div:0,k:'cam'})),w2:viv(b=>persona(b,0,0,0,0,{...DIV[k],div:0,k:'cam',lu:i%2}))})});
 /* ---- partenze: chi va dove. prima = l'azione del luogo comincia quando i mezzi arrivano ---- */
 const SPED={alluvione:{m:[['vvf',23,-5.7,0,'tel'],['pl',27.8,-4.8,0,'av'],['jeep',20.2,-4.9,0]]},frana:{m:[['vvf',22.6,-17.2,0,'ind'],['cc',30.4,-17.2,PI,'av'],['pc',19.4,-17.4,0,'tel']]},terremoto:{m:[['vvf',8.2,-7.8,PI/2,'tel'],['mis',12.8,-2.5,0,'man'],['ingv',22.8,-2.6,2.8],['cc',8.2,-3.8,0,'av']]},incendio:{m:[['pc',-22.4,-9.6,1.2],['jeep',-20.6,-5.4,2.2],['vvf',-20.2,-11.8,PI/2],['cc',-20.6,-1.8,1.6,'tel']]},neve:{prima:1,m:[['ps',9.4,-21.4,2.6,'av']]},112:{prima:1,m:[['pl',8.6,42.6,PI,'av'],['cc',-4.6,40.6,.1,'tel']]},attesa:{m:[['cri',30.2,37.4,PI/2,'man'],['jeep',29.8,40.4,2.7,'ind']]},coc:{da:[0,10.4],m:[['jeep',-4.7,5.1,-2.2],['mis',4.9,5.6,-1.1],['cc',7.2,2.9,-.9,'tel'],['pl',-6.8,2.6,-2.2,'av']]},ricovero:{prima:1,m:[['pc',-14.7,39.7,PI/2],['ei',-25.6,42.2,.4,'por'],['cri',-22.6,44.8,.1,'man']]},calore:{m:[['mis',-42.2,29.4,PI-.2,'man']]},siccita:{m:[['acqua',-51.5,-1,.35]]},'incendio-casa':{m:[['vvf',21.5,53.6,2.75],['mis',15.6,46.9,0,'man'],['ps',17.6,44.6,.2,'av']]},gas:{prima:1,m:[['vvf',46.8,14.6,1.6,'tel']]},scuola:{m:[['vvf',2.6,46.9,.3,'ind'],['pl',-2.4,44.9,.1,'av'],['jeep',-6.7,46.5,0,'ind'],['mis',5.9,45.2,0,'man'],['cc',-8.4,43.6,0,'tel'],['ps',8.2,45,0,'av']]},sostanze:{m:[['vvf',47.6,-15.6,.7],['cc',44.6,-20.6,2.6,'av'],['mis',43.6,-17.6,1.2]]},animali:{prima:1,m:[['jeep',-31.5,39.65,-.2]]},defibrillatore:{m:[['mis',-16.4,46.6,PI/2]]},dispersi:{prima:1,m:[['sa',-41.6,-28.4,PI],['vvf',-39.4,-30.6,PI,'tel'],['cc',-37.4,-29.8,PI,'av']]},
- elicottero:{m:[['sa',-26.6,-58.6,2.4,'tel'],['mis',-32.4,-59.4,1.2],['gdf',-24.6,-56.2,1.2,'ind']]},ospedale:{m:[['vvf',66.6,-1.6,0],['cc',63.6,-5.4,1.5,'av'],['pc',70.4,-1.7,0,'ind']]},incidente:{m:[['vvf',5.6,75.9,0],['mis',2,72.9,0],['ps',21.8,77.1,PI],['cri',-1.2,73,0],['pc',28,71.9,PI,'ind'],['pl',24.2,71.9,PI]]},ordigno:{m:[['cc',-68.4,14.2,2.8,'av'],['pl',-66,18.9,0,'ind'],['ei',-77.4,14.2,0],['jeep',-70.8,17.6,0]]},grotta:{m:[['sa',55.2,-45.7,.3],['mis',51.9,-43.2,.3],['cc',48,-39.7,1,'tel']]},treno:{m:[['vvf',46.1,16.8,PI/2],['ps',44.3,14.4,PI,'av']]}};
+ elicottero:{m:[['sa',-26.6,-58.6,2.4,'tel'],['mis',-32.4,-59.4,1.2],['gdf',-24.6,-56.2,1.2,'ind']]},ospedale:{m:[['vvf',66.6,-1.6,0],['cc',63.6,-5.4,1.5,'av'],['pc',70.4,-1.7,0,'ind']]},incidente:{m:[['vvf',5.6,75.9,0],['mis',1.54,74.07,0],['ps',21.8,77.1,PI],['cri',-1.2,73,0],['pc',28,71.9,PI,'ind'],['pl',24.2,71.9,PI]]},ordigno:{m:[['cc',-68.4,14.2,2.8,'av'],['pl',-66,18.9,0,'ind'],['ei',-77.4,14.2,0],['jeep',-70.8,17.6,0]]},grotta:{m:[['sa',55.2,-45.7,.3],['mis',51.9,-43.2,.3],['cc',48,-39.7,1,'tel']]},treno:{m:[['vvf',46.1,16.8,PI/2],['ps',44.3,14.4,PI,'av']]}};
 /* squadre già in scena, nascoste finché i mezzi non arrivano */
 for(const id in SQD){const o=SQD[id].mesh(S);(PRES[id]||(PRES[id]=[])).push(o)}
 /* niente alberi dove si fermano i mezzi */
@@ -143,7 +143,7 @@ const sedR=o=>{const g=gr(0,-60,0);nb(g,b=>{persona(b,0,.06,0,0,{...o,k:'sed'});
 const EV={},scena=(id,dur,S1,T1,f,o={})=>EV[id]={id,n:0,q:0,dur,S:S1,T:T1,f,k:-1,sporco:1,...o};
 const avviaEV=id=>{const e=EV[id];e.n=1;e.q=0;e.k=-1;e.viaggio=0};
 function eventi(t,dt){for(const id in EV){const e=EV[id],v=!!sel&&sel.id===id;if(!v){e.n=e.q=0;e.k=-1;if(!e.sporco)continue;e.sporco=0;e.f(0,t,0,0,0);continue}e.sporco=1;
- if(e.n){const fermo=PA.s===1&&PA.id===id;if(calmo)e.q=1;else if(!fermo){e.q=cl(e.q+dt/e.dur);if(!e.viaggio&&e.arr&&e.q>=e.arr){e.viaggio=1;if(PA.id===id&&!PA.s)parti()}}const k=e.S.filter(s=>e.q>=s).length;if(k!==e.k){e.k=k;const p=$('faseV');if(p)p.textContent=e.T[k]||'';const c=e.cam&&e.cam[k];if(c&&regiaAutomatica()&&PA.s!==1)Object.assign(D,c,{r:c.r*quanto(sel),t:GIR(D.t,c.t,1)})}if(e.q>=1&&!e.fatto){e.fatto=1;const b=$('azione').querySelector('button');if(b)b.textContent=sel.off;if(regiaAutomatica()&&SPED[id]){const p=cameraPanoramica(sel);Object.assign(D,p,{t:GIR(D.t,p.t,1)})}}}
+ if(e.n){const fermo=PA.s===1&&PA.id===id;if(calmo)e.q=1;else if(!fermo){e.q=cl(e.q+dt/e.dur);if(!e.viaggio&&e.arr&&e.q>=e.arr){e.viaggio=1;if(PA.id===id&&!PA.s)parti()}}const k=e.S.filter(s=>e.q>=s).length;if(k!==e.k){e.k=k;const p=$('faseV');if(p)p.textContent=e.T[k]||'';const c=e.cam&&e.cam[k];if(c&&regiaAutomatica()&&PA.s!==1)Object.assign(D,c,{r:c.r*quanto(sel),t:GIR(D.t,c.t,1)})}if(e.q>=1&&!e.fatto){e.fatto=1;const b=$('azione').querySelector('button');if(b)b.textContent=sel.off;if(regiaAutomatica()&&SPED[id]){/* maxi-incidente: a fine scena resta l'ultima inquadratura della regia, sulla strada riaperta */const c=id==='incidente'&&e.cam[8],p=c?{...c,r:c.r*quanto(sel)}:cameraPanoramica(sel);Object.assign(D,p,{t:GIR(D.t,p.t,1)})}}}
  e.f(e.q,t,dt,1,e.n)}}
 const E3=x=>{x=cl(x);return x*x*(3-2*x)},F3=(q,a,b)=>cl((q-a)/(b-a));
 
@@ -195,14 +195,16 @@ scena('ospedale',36,[.12,.3,.52,.78],['Suona l’allarme: c’è del fumo in un 
  vo2(capO[0],[[OX+4.4,OZ+4.4],[OX+2.6,OZ+7.2]],n?F3(q,.3,.4):0,dt,.4);vo2(capO[1],[[OX+.6,OZ+4.4],[OX+.5,OZ+7.4]],n?F3(q,.08,.16):0,dt,.2,OY);vfO.forEach((w,i)=>vo2(w,[[67.2+i*.6,-2.6],[OX-3.6,OZ+4.4],[OX-3.4,OZ+.8+i*.5],[OX-4.4+i*.6,OZ+.2]],F3(q,.2+i*.02,.34+i*.02),dt,0,3.75,v&&n&&q>.17&&q<.9))},{arr:.16,cam:{1:{x:OX,y:OY+3.2,z:OZ+2,r:17.5,t:.02,p:1.16},3:{x:OX+1.5,y:OY+1.8,z:OZ+5,r:21,t:.15,p:1.0}}});
 
 /* ===== 28 Maxi-incidente ===== */
-nb(S,b=>{const y=3.74;for(const z of[72.75,78])for(let x=-14;x<34;x+=2){if(z<74&&x>21&&x<27)continue;const o=x<-6?(-6-x)*.42:x>26?0:0;b.cyl('#9aa3ab',x,H(x,z-o)-.1,z-o,.05,.62);b.box('#c9ced3',x+1,H(x,z-o)+.32,z-o,2.05,.2,.06,x<-6?.4:0)}
+/* nella curva ovest il guardrail nord segue la strada (stessa distanza dal centro della curva disegnata), quello sud resta sul prato; ogni tratto unisce i suoi due paletti */
+const zcI=x=>{const t=(38-Math.sqrt(1444-12*(x+25)))/6;return 71.7+7.4*t-4.1*t*t},gzI=(z,x)=>x>=-6?z:z>74?zcI(x)+78-zcI(-6):z-(-6-x)*.42;
+nb(S,b=>{const y=3.74;for(const z of[72.75,78])for(let x=-14;x<34;x+=2){if(z<74&&x>21&&x<27)continue;const a=gzI(z,x),c=gzI(z,x+2),m=(a+c)/2;b.cyl('#9aa3ab',x,H(x,a)-.1,a,.05,.62);b.box('#c9ced3',x+1,H(x+1,m)+.32,m,hypot(2,c-a)+.05,.2,.06,-Math.atan2(c-a,2))}
  /* posto medico avanzato */for(let i=0;i<2;i++){const x=3.2+i*3.3;b.box('#f4f6f8',x,y,68.3,3,.06,2.8);b.box('#1f5fbf',x,y,66.95,3,1.5,.08);b.box('#1f5fbf',x-1.5,y,68.3,.08,1.5,2.8);b.a('tet','#2b6fd1',x,y+1.5,68.3,3.2,.9,3);b.box('#f4f6f8',x,y+.3,67.9,.6,.06,1.4)}});
 /* Veicoli incidentati separati dalla strada: possono essere rimossi a fine intervento. */
 const RELITTI=gr(0,0,0);nb(RELITTI,b=>{const y=3.74; b.in(9.1,y,75.6,.55);auto(b,0,0,0,0,'#c0392b');b.box('#8a1f18',.86,.2,0,.3,.3,.7,.3);b.out();b.in(11,y,74.6,2.5);auto(b,0,0,0,0,'#3b6ea5');b.box('#274c74',.86,.2,.1,.3,.28,.6,-.3);b.out();b.in(13.6,y,76,.16);furgone(b,'#e8e6df','#8b949c');b.box('#e8e6df',.45,1.33,0,.24,.15,.86);b.out();auto(b,16.2,y,74.2,PI,'#d9d4c7');for(let i=0;i<26;i++)b.a('ico','#dfeaf2',8.4+ha(i,1)*4.6,y+.03,74+ha(i,4)*2.6,.07,.04,.07,0,i);
  b.a('tet','#ff2020',18.9,y+.02,73.6,.5,.5,.12);
 });
 /* Segnalazioni mobili, coda arrestata a monte e pattuglie dedicate. */
-const BLOCCOI=gr(0,0,0);nb(BLOCCOI,b=>{for(const[x,z]of[[20,73.8],[20,75],[20,76.5],[20,77.4],[-3,73.8],[-3,75.2],[-3,76.6]]){b.box('#f4f6f8',x,3.75,z,.34,.05,.34);b.a('con','#ff7a1a',x,3.96,z,.15,.4,.15);b.cyl('#fff',x,3.98,z,.09,.07)}});
+const BLOCCOI=gr(0,0,0);nb(BLOCCOI,b=>{for(const[x,z]of[[20,73.8],[20,75],[20,76.5],[20,77.4],[-3,73.8],[-3,74.72],[-3,76.6]]){b.box('#f4f6f8',x,3.75,z,.34,.05,.34);b.a('con','#ff7a1a',x,3.96,z,.15,.4,.15);b.cyl('#fff',x,3.98,z,.09,.07)}});
 const CODO=Array.from({length:3},(_,i)=>{const g=gr(0,-60,0);nb(g,b=>auto(b,0,0,0,0,['#315a91','#d7d9de','#a75b32'][i]));return g});
 const AGI=[fg(DPS,'av'),fg(DPL,'av')];
 /* Il decollo sanitario avviene soltanto dopo la presa in carico; elicottero distinto da quello di montagna. */
@@ -215,8 +217,9 @@ cassa('POSTO MEDICO AVANZATO',4.6,.42,4.85,5.42,69.86,0,'#d3202a');
 const FER=[[10.3,78.9,'v','sed'],[11.6,79,'v','tel'],[8,73.7,'g','sed'],[12.4,73.6,'r','']].map(([x,z,c,k],i)=>{const g=gr(x,3.76,z);nb(g,b=>{if(!k){b.in(0,.16,.5,0,1,-PI/2);persona(b,0,0,0,0,{...cit(i+2),fermo:1,k:''});b.out();b.box('#f2c94c',0,.12,.1,.5,.16,.8)}else persona(b,0,0,0,i<2?2.8:.3,{...cit(i+2),k})});const m=new T.Mesh(G.sph,new T.MeshBasicMaterial({color:{v:'#1fd05a',g:'#ffd21f',r:'#ff2038'}[c],toneMapped:false}));m.position.set(x,k?5.15:4.8,z);m.scale.setScalar(.17);S.add(m);return{g,m,i}});
 const INC=gr(9.15,4,75.62);nb(INC,b=>persona(b,0,0,0,PI/2+.55,{...cit(9),k:'sed',s:.7}));const cesoie=(b,x,y,z)=>{b.box('#e8a317',x-.1,y-.08,z+.12,.14,.14,.42);b.a('con','#c9ced3',x-.1,y,z+.5,.07,.34,.07,PI/2)};
 const VFI=[[8.2,76.6,2.2],[9.9,76.7,-2.6]].map(([x,z,r],i)=>({...fg(VVF,'spa',{ma:cesoie}),x,z,r,i})),TRI=fg(MISE,'gin'),MED=[fg({...DCR},'man'),fg({...MISE,lu:1},'man')],BAI=barella(cit(9)),BAS=fg(MISE),BAR2=barella(cit(5),'#f2c94c'),BAS2=fg(DCR),amI=gr(0,-60,0);MEZZI.mis(amI);
-/* uscita dell'ambulanza verso l'ospedale: mezzo giro stretto (raggio 1,25) poi corsia libera a z 75,9, centro del varco fra i coni a x -3, e nella curva resta fra i due guardrail */
-const USCAMB=[[2,72.9],[2.32,72.94],[2.62,73.07],[2.88,73.27],[3.08,73.53],[3.21,73.83],[3.25,74.15],[3.21,74.47],[3.08,74.78],[2.88,75.03],[2.62,75.23],[2.32,75.36],[2,75.4],[1.4,75.5],[.8,75.75],[.2,75.9],[-5.4,75.9],[-8.2,74.9],[-10.4,73.9],[-12.4,72.9],[-14.6,72.3],[-20.3,71.8],[-28,70.7],[-34,69.5]];
+/* uscita dell'ambulanza verso l'ospedale: parcheggio sulla banchina lontano dal guardrail sud, mezzo giro (raggio 1,15) che lascia almeno 20 cm da guardrail, Croce Rossa e Vigili del fuoco,
+   poi corsia libera a z 75,66, centro del varco fra i coni a x -3 (largo 1,5 m: 22 cm per lato), e nella curva resta fra i due guardrail */
+const USCAMB=[[1.54,74.066],[1.764,74.088],[1.98,74.154],[2.179,74.26],[2.353,74.403],[2.496,74.577],[2.602,74.776],[2.668,74.992],[2.69,75.216],[2.668,75.44],[2.602,75.656],[2.496,75.855],[2.353,76.029],[2.179,76.172],[1.98,76.278],[1.764,76.344],[1.54,76.366],[1.04,76.316],[.44,76.116],[-.06,75.886],[-.4,75.69],[-.9,75.66],[-5.4,75.66],[-8.2,74.9],[-10.4,73.9],[-12.4,72.9],[-14.6,72.3],[-20.3,71.8],[-28,70.7],[-34,69.5]];
 const scin=new Pt(tel?30:50,1,p=>{p.x=9+R(-.2,.2);p.y=4.45;p.z=76.1;p.vx=R(-1.6,1.6);p.vy=R(.6,2.4);p.vz=R(0,1.8);p.m=p.l=R(.2,.5);p.s=.1;p.r=1;p.g=.75;p.b=.3;p.a=1},(p,d)=>{p.vy-=d*7;p.x+=p.vx*d;p.y+=p.vy*d;p.z+=p.vz*d});
 scena('incidente',64,[.08,.22,.38,.48,.60,.71,.83,.94],['Tamponamento fra più mezzi. Chi può uscire senza rischi si mette al sicuro e chiama il 112.','Arrivano i soccorsi: sulle strade di competenza la Polizia regola la viabilità, protegge la scena e ferma il traffico.','I Vigili del Fuoco mettono in sicurezza i mezzi e liberano la persona incastrata.','Il personale sanitario valuta ogni ferito e, in questo esempio, identifica priorità rosso, giallo e verde.','Al posto medico avanzato i sanitari assistono i feriti e preparano i trasferimenti. La Centrale sanitaria dispone l’elisoccorso per un ferito critico.','L’elicottero sanitario atterra in una zona autorizzata, protetta e libera da persone e ostacoli.','Il ferito viene trasferito a bordo dopo la valutazione sanitaria. Gli altri proseguono in ambulanza o ricevono le cure necessarie.','L’elisoccorso raggiunge l’ospedale indicato dalla Centrale e consegna il paziente al personale sanitario.','Quando soccorsi e rilievi sono conclusi e la strada è stata liberata, gli agenti autorizzano gradualmente la ripresa del traffico.'],(q,t,dt,v,n)=>{
  const s=!!(n&&v);INC.visible=!s||q<.38;RELITTI.visible=!s||q<.94;BLOCCOI.visible=s&&q>.08&&q<.96;
@@ -227,7 +230,8 @@ scena('incidente',64,[.08,.22,.38,.48,.60,.71,.83,.94],['Tamponamento fra più m
  {const P=[[2.6,73.8],[9.4,73.4],[9.9,76.6],[11.8,76.7],[8.2,73.2],[11.8,73.3]];vo2(TRI,P,F3(q,.32,.49),dt,.4,3.76,s&&q>.22&&q<.72)}
  const P1=[[8.4,76.9],[6.6,74.2],[4.4,71.4],[3.4,69.3],[2.5,70.2],[.4,72.8]];
  spinge(BAI,BAS,P1,q<.60?F3(q,.38,.49)*.6:.6+.4*F3(q,.60,.71),dt,s&&q>.38&&q<.72);
- spinge(BAR2,BAS2,[[12.2,73.3],[9.6,72],[7.6,70.6],[6.6,69.3]],F3(q,.48,.57),dt,s&&q>.48&&q<.71);
+ spinge(BAR2,BAS2,[[12.2,73.3],[9.6,72],[7.6,70.6],[6.6,69.3]],F3(q,.48,.57),dt,s&&q>.48&&q<.72);
+ /* affidato il ferito all'equipe dell'elisoccorso, il sanitario della Croce Rossa si sposta di lato */if(s&&q>=.72)vo2(BAS2,[[7.18,70.05],[6.1,71.1],[4.7,71.5]],F3(q,.72,.75),dt,PI,3.76,q<.82);
  MED.forEach((w,i)=>vo2(w,[[1.4+i,72],[2.8+i*3.3,69]],F3(q,.12,.19),dt,.6,3.76,s&&q>.08&&q<.82));
  VERDI.forEach((w,i)=>vo2(w,[[[10.3,78.9],[11.6,79]][i],[7.4-i*.5,79.7],[.4-i*.45,78.8],[-1-i*.4,77.4]],F3(q,.56+i*.006,.74+i*.01),dt,.6,3.76,s&&q>.56&&q<.88));vo2(ACCOGLI,[[-.7,74.3],[-1.2,77.3]],F3(q,.51,.62),dt,.35,3.76,s&&q>.48&&q<.89);
  /* il ferito in codice giallo va in barella, con due sanitari, all'ambulanza della Croce Rossa */
@@ -236,21 +240,24 @@ scena('incidente',64,[.08,.22,.38,.48,.60,.71,.83,.94],['Tamponamento fra più m
     passa a nord della Croce Rossa, lontana dai feriti verdi, e attraversa la chiusura nel varco centrale fra i coni */
  {const k=E3(F3(q,.72,.91));amI.visible=s&&q>.72&&q<.91;guida2(amI,USCAMB,k,undefined,dt);if(k<=0)amI.rotation.y=0}
  if(PA.id==='incidente'&&PA.s===2){const f=PA.f&&PA.f[1];if(f)f.g.visible=s?q<.72:true}
- const P0=[9,20,43],A=[9.5,EIY,60.6],B=[OX+7,OY+1.08,OZ+10.6],up=E3(F3(q,.765,.835)),down=E3(F3(q,.835,.94)),in1=E3(F3(q,.60,.70));
+ const P0=[9,20,43],A=[9.5,EIY,60.6],B=[OX+7,OY+1.08,OZ+10.6],up=E3(F3(q,.775,.84)),down=E3(F3(q,.84,.94)),in1=E3(F3(q,.60,.68));
  let p=[mix(P0[0],A[0],in1),mix(P0[1],A[1],in1),mix(P0[2],A[2],in1)];
- if(q>=.765&&q<.835){p=[mix(A[0],B[0],up),mix(A[1],28,sin(up*PI/2)),mix(A[2],B[2],up)]}
- else if(q>=.835){p=[B[0],mix(28,B[1],down),B[2]]}
- ELIINC.visible=s&&q>.60;ELIINC.position.set(...p);/* nel decollo la camera segue l'elicottero, agganciata al suo centro */if(s&&q>.765&&q<.835&&dt>0&&regiaAutomatica()){D.x=C.x=p[0];D.y=C.y=p[1];D.z=C.z=p[2];D.r=max(D.r,22)}ELIINC.rotation.y=q>.765&&q<.835?Math.atan2(-(B[2]-A[2]),B[0]-A[0]):-.2;if(rotINC)rotINC.rotation.y=t*(q>.60&&q<.94?22:0);
+ if(q>=.775&&q<.84){p=[mix(A[0],B[0],up),mix(A[1],28,sin(up*PI/2)),mix(A[2],B[2],up)]}
+ else if(q>=.84){p=[B[0],mix(28,B[1],down),B[2]]}
+ ELIINC.visible=s&&q>.60;ELIINC.position.set(...p);/* nel decollo la camera segue l'elicottero, agganciata al suo centro */if(s&&q>.775&&q<.84&&dt>0&&regiaAutomatica()){D.x=C.x=p[0];D.y=C.y=p[1];D.z=C.z=p[2];D.r=max(D.r,22)}ELIINC.rotation.y=q>.775&&q<.84?Math.atan2(-(B[2]-A[2]),B[0]-A[0]):-.2;if(rotINC)rotINC.rotation.y=t*(q>.60&&q<.94?22:0);
  LANDI.visible=s&&q>.58&&q<.94;
- vo2(HMED,[[9.4,63],[8,65.6],[6.5,68.3]],F3(q,.70,.725),dt,.2,H,s&&q>.70&&q<.745);
- /* Il paziente rimane sulla stessa barella nel passaggio dalla PMA all'elicottero. */
- SPH.g.visible=false;
+ /* a elicottero fermo l'equipe raggiunge il posto medico avanzato dal lato aperto della tenda: uno davanti e uno dietro la barella */
+ vo2(HMED,[[9.4,63],[9,65.5],[8.4,67.6],[7.31,68.67]],F3(q,.68,.715),dt,-2.3,H,s&&q>.68&&q<=.72);
+ vo2(SPH,[[9.9,63.1],[9.7,66],[9.1,70.4],[6.6,70.6],[5.89,69.93]],F3(q,.68,.72),dt,.85,H,s&&q>.68&&q<=.72);
  /* Consegna al personale ospedaliero dopo l'atterraggio. */
- const ph=F3(q,.94,1);spinge(BARH,SP2H,[[OX+7,OZ+10.6],[OX+5.9,OZ+7.7],[OX+2.6,OZ+5.6]],ph,dt,s&&q>.94);vo2(RICEVI,[[OX+1.6,OZ+5.7],[OX+2.2,OZ+5.7]],F3(q,.92,.97),dt,.2,OY,s&&q>.92);
- if(q<=.94)SP2H.g.visible=false;
+ /* all'ospedale due sanitari aspettano l'elicottero e portano la barella dentro, uno davanti e uno dietro */
+ const ph=F3(q,.94,1),PO=[[OX+7,OZ+10.6],[OX+5.9,OZ+7.7],[OX+2.6,OZ+5.6]];
+ if(q<=.94){vo2(RICEVI,[[OX+1.6,OZ+5.7],[OX+2.6,OZ+5.6],[OX+5.9,OZ+7.7],[OX+6.66,OZ+9.71]],F3(q,.89,.935),dt,.36,OY,s&&q>.89);vo2(SP2H,[[OX+1,OZ+6],[OX+3,OZ+6],[OX+6.2,OZ+8],[OX+7.6,OZ+10],[OX+7.34,OZ+11.49]],F3(q,.885,.935),dt,PI+.36,OY,s&&q>.885)}
+ else{spinge(BARH,SP2H,PO,ph,dt,s);spinge(BARH,RICEVI,PO,ph,dt,s,-.95)}
  /* spinge applicato alla consegna riutilizza la stessa barella; prima dell'atterraggio mantiene la posizione al punto di carico */
- if(s&&q>.71&&q<.765)spinge(BARH,SPH,[[6.6,69.3],[7.8,66.3],[9.2,63.4],[9.6,60.9]],F3(q,.71,.765),dt,true);
- if(!s||q>=.765&&q<=.94)BARH.visible=false;
+ /* la barella esce dal lato aperto della tenda, non attraverso la parete */
+ if(s&&q>.72&&q<.775){const P=[[6.6,69.3],[7.4,68.6],[8.5,67.4],[9.2,64.2],[9.6,60.9]];if(!BARH.visible)BARH.rotation.y=BAR2.rotation.y;spinge(BARH,SPH,P,F3(q,.72,.775),dt,true);spinge(BARH,HMED,P,F3(q,.72,.775),dt,true,-.95)}
+ if(!s||q<=.72||q>=.775&&q<=.94)BARH.visible=false;
  },{arr:.08,cam:{2:{x:10,y:4.7,z:75.2,r:22,t:.12,p:.93},3:{x:10,y:4.6,z:75.2,r:16,t:.15,p:.95},4:{x:4,y:4.8,z:70,r:18,t:.1,p:1.02},5:{x:8.5,y:5.7,z:63.4,r:20,t:.1,p:.91},6:{x:9,y:5,z:62,r:20,t:.15,p:.95},7:{x:OX+3,y:7,z:OZ+4,r:25,t:.3,p:.93},8:{x:10,y:4.9,z:75,r:26,t:.1,p:.9}}});
 
 /* ===== 29 Ordigno bellico ===== */
