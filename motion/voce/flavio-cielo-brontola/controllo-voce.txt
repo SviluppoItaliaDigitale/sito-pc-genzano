@@ -1,0 +1,31 @@
+== 2027-01-04-flavio-cielo-brontola-video.mp4
+OK    4.00 parole 1.00 fonemi 1.00 | Flavio era al campo con papà Alessandro
+e mamma Silvia.
+OK    8.32 parole 1.00 fonemi 1.00 | Il cielo si fece scuro.
+DA RIASCOLTARE  10.54 parole 1.00 fonemi 0.93 | Un tuono rimbombò,
+      fonemi: tuono: O→a
+DA RIASCOLTARE  12.27 parole 1.00 fonemi 0.90 | anche se non pioveva ancora.
+      fonemi: non: O→U; pioveva: E→I
+OK   14.27 parole 1.00 fonemi 1.00 | Flavio si ricordò quello che aveva imparato.
+OK   17.27 parole 1.00 fonemi 1.00 | Non ci si ripara sotto un albero isolato
+DA RIASCOLTARE  19.91 parole 1.00 fonemi 0.94 | e non si resta in mezzo al prato.
+      fonemi: e: ∅→tO
+OK   22.41 parole 1.00 fonemi 0.97 | Si va subito al riparo,
+DA RIASCOLTARE  24.09 parole 1.00 fonemi 0.90 | in un edificio chiuso o, se non c'è,
+      fonemi: edificio: O→əl; chiuso: ∅→ə
+OK   26.82 parole 1.00 fonemi 1.00 | in un'automobile con il tetto rigido
+DA RIASCOLTARE  29.00 parole 1.00 fonemi 0.89 | e i finestrini chiusi.
+      fonemi: e: ∅→IdO
+OK   30.82 parole 1.00 fonemi 1.00 | Papà Alessandro accompagnò Flavio e
+mamma Silvia alla macchina.
+DA RIASCOLTARE  35.14 parole 1.00 fonemi 0.94 | Dentro, aspettarono al sicuro,
+      fonemi: Dentro: d→ð
+OK   37.50 parole 1.00 fonemi 1.00 | senza toccare le parti metalliche.
+OK   39.82 parole 1.00 fonemi 0.96 | Nessuno uscì a recuperare il pallone.
+OK   42.50 parole 1.00 fonemi 1.00 | Il temporale passò e il cielo tornò limpido.
+OK   46.18 parole 1.00 fonemi 1.00 | Prima respiro.
+OK   47.73 parole 1.00 fonemi 0.94 | Poi guardo.
+DA RIASCOLTARE  49.27 parole 1.00 fonemi 0.88 | Poi so cosa fare.
+      fonemi: Poi: p→b
+DA RIASCOLTARE  51.23 parole 1.00 fonemi 0.97 | E in emergenza si chiama il 112.
+      fonemi: due: ∅→b

@@ -1,0 +1,50 @@
+== 2027-01-12-flavio-diploma-video.mp4
+DA RIASCOLTARE   4.00 parole 0.96 fonemi 0.94 | Nonna Lina sta meglio ed è tornata a casa dopo le
+      sentito: Nonna Lina sta meglio ed è tornata a casa dopo le ore
+      differenze: [([], ['ore'])]
+      fonemi: tornata: O→U; le: E→I
+DA RIASCOLTARE   7.39 parole 0.67 fonemi 0.67 | cure.
+      sentito: poli cure.
+      differenze: [([], ['poli'])]
+      fonemi: cure: ∅→pOlE
+DA RIASCOLTARE   8.33 parole 1.00 fonemi 0.95 | A settembre, Anna, la volontaria, viene a trovarli.
+      fonemi: volontaria: O→U; trovarli: O→U
+DA RIASCOLTARE  12.75 parole 0.74 fonemi 0.97 | Con mamma Silvia e papà Alessandro, ripensa a tutte
+      sentito: Con mamma Silvia e papà Alessandro ripensa tutti i suoi
+      differenze: [(['a', 'tutte'], ['tutti', 'i', 'suoi'])]
+DA RIASCOLTARE  16.23 parole 0.89 fonemi 0.84 | le avventure di Flavio.
+      sentito: tutte le avventure di Flavio.
+      differenze: [([], ['tutte'])]
+      fonemi: le: ∅→UtE; avventure: E→a
+DA RIASCOLTARE  18.02 parole 1.00 fonemi 0.97 | «Hai saputo riconoscere i pericoli, chiedere aiuto
+      fonemi: chiedere: I→∅
+DA RIASCOLTARE  21.45 parole 1.00 fonemi 0.90 | e spiegare dove eri.
+      fonemi: e: ∅→O; spiegare: E→I
+DA RIASCOLTARE  23.28 parole 1.00 fonemi 0.96 | Sei stato prudente.» Gli consegna un diploma simbolico
+      fonemi: Sei: E→a
+DA RIASCOLTARE  27.18 parole 1.00 fonemi 0.88 | di piccola protezione civile.
+      fonemi: di: ∅→lIkO; protezione: ʦ→S
+DA RIASCOLTARE  29.68 parole 1.00 fonemi 0.96 | Flavio lo appende sopra il letto, vicino allo zaino
+      fonemi: il: I→E
+DA RIASCOLTARE  32.97 parole 0.67 fonemi 0.67 | rosso.
+      sentito: in rosso.
+      differenze: [([], ['in'])]
+      fonemi: rosso: ∅→aINO
+DA RIASCOLTARE  33.86 parole 0.80 fonemi 0.93 | «Non sono un soccorritore!» ride.
+      sentito: Non solo un soccorritore, ride.
+      differenze: [(['sono'], ['solo'])]
+      fonemi: Non: ∅→h; un: UN→∅
+DA RIASCOLTARE  37.01 parole 1.00 fonemi 0.97 | «No, ma sai come proteggerti e chiedere aiuto.
+      fonemi: chiedere: I→∅
+DA RIASCOLTARE  40.87 parole 0.95 fonemi 0.86 | Il 112 si usa solo per vere emergenze,
+      sentito: L '1 -1 -2 si usa solo per vere emergenze. MAI!
+      differenze: [([], ['mai'])]
+      fonemi: due: ∅→I; vere: ∅→I; emergenze: E→INaIp
+DA RIASCOLTARE  44.59 parole 0.89 fonemi 0.91 | mai per gioco.» Prima respiro.
+      sentito: per gioco. Prima respiro.
+      differenze: [(['mai'], [])]
+      fonemi: per: ∅→RIð
+OK   47.61 parole 1.00 fonemi 0.94 | Poi guardo.
+OK   48.91 parole 1.00 fonemi 1.00 | Poi so cosa fare.
+DA RIASCOLTARE  50.89 parole 1.00 fonemi 0.89 | E in emergenza si chiama il 112.
+      fonemi: due: ∅→əb; due: ∅→bEb
