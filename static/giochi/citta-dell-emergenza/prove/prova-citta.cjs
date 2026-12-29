@@ -40,7 +40,7 @@ const GL = ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swifts
     const scene = await p.evaluate(() => { const g = (i) => document.getElementById(i), n = (id) => P.Z.findIndex((z) => z.id === id), e = [], av = () => document.querySelector('#targhe .avviso').textContent;
       P.vai(n('gas')); P.avanza(1); if (!/pericolo/.test(av())) e.push('gas: ' + av()); P.attiva(n('gas'), 1); P.avanza(9); if (!/pulita/.test(av())) e.push('gas alla fine: ' + av());
       P.vai(n('ricovero')); const zone = new Set(); for (let i = 0; i < 7; i++) { g('due').click(); P.avanza(.2); zone.add(g('faseV').textContent); } if (zone.size !== 7) e.push('zone del campo: ' + zone.size); g('due').click(); if (g('faseV').textContent) e.push('il giro del campo non torna all\'inizio');
-      P.vai(n('neve')); g('due').click(); P.avanza(29); if (!/^Salvo/.test(g('faseV').textContent)) e.push('valanga: ' + g('faseV').textContent); g('due').click();
+      P.vai(n('neve')); g('due').click(); P.avanza(29); if (!/^Ritrovato!/.test(g('faseV').textContent) || !/consegna all’ambulanza in zona accessibile/.test(g('faseV').textContent)) e.push('valanga: ' + g('faseV').textContent); g('due').click();
       P.vai(n('112')); P.attiva(n('112'), 1); P.avanza(8); P.attiva(n('112'), 0); P.avanza(12); if (P.Z[n('112')].q !== 0) e.push('i mezzi del 112 non tornano'); P.vai(null); return e; });
     ok(!scene.length, n + scene.join('; '));
     // i mezzi di soccorso viaggiano sulle strade: né prati, né lago, né fiamme (28/12/2026, quelli dell'elisoccorso tagliavano per il bosco in fiamme)
