@@ -203,8 +203,12 @@ CAPITOLI = [
             "Prese il telefono e fece il 112. «Sono Flavio. Sono a Genzano.» Disse la "
             "via, il numero di casa e il nome del negozio all'angolo. «Mia nonna sta "
             "male: è rossa e parla piano. Siamo in due.»",
-            "Rispose a tutte le domande e non chiuse finché non glielo dissero.",
-            "Poi portò alla nonna un bicchiere d'acqua e tirò giù la tapparella.",
+            "Rispose a tutte le domande e non chiuse finché non glielo dissero. La voce "
+            "al telefono gli disse di rinfrescare la nonna subito, senza aspettare "
+            "l'ambulanza.",
+            "Flavio tirò giù la tapparella, bagnò due asciugamani con acqua fresca, li "
+            "mise sulle braccia e sulle gambe della nonna e le fece aria con un giornale. "
+            "Niente bicchiere: se una persona non è ben sveglia, bere è pericoloso.",
         ],
         "regole": [("tav13", [0, 2, 3])],
         "scena": "telefono",
@@ -217,7 +221,8 @@ CAPITOLI = [
             "una gran voglia di gelato.",
             "Il giorno dopo Anna venne a trovarlo. «Hai detto dove eri, che cosa era "
             "successo, chi stava male, e non hai chiuso», disse a Flavio. «Poi hai "
-            "portato l'acqua e fatto ombra. È tutto quello che serve.»",
+            "fatto ombra, hai rinfrescato la nonna con gli asciugamani bagnati e con "
+            "l'aria, come ti dicevano al telefono. Al resto hanno pensato i soccorritori.»",
             "Gli diede un foglio con il bordo blu: il diploma di piccola protezione "
             "civile.",
             "Flavio lo attaccò sopra il letto, accanto allo zaino rosso.",
