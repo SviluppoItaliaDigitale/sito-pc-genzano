@@ -10,7 +10,10 @@ image: "/images/2026-12-30-capodanno-petardi-sicurezza.webp"
 image_alt: "Cover dell'articolo: Capodanno: petardi e sicurezza"
 scadenza: "2027-01-02"
 area: "Genzano di Roma"
-allegati: []
+allegati:
+  - titolo: "Ordinanza sindacale n. 30 del 29 dicembre 2026 sugli articoli pirotecnici (copia pubblicata all'albo pretorio)"
+    url: "/allegati/2026/ordinanza-sindacale-30-2026-articoli-pirotecnici-fine-anno.pdf"
+    dimensione: "143 KB"
 tts: true
 versione_facile_di: "2026-12-30-capodanno-petardi-sicurezza"
 build:
@@ -30,11 +33,24 @@ Ogni anno in Italia i petardi causano problemi:
 - balconi e auto prendono fuoco
 - gli animali domestici hanno molta paura
 
-## Le regole del Comune
+## L'ordinanza del Sindaco
 
-Il Comune può fare un'ordinanza. L'ordinanza è una regola ufficiale. Può dire quando e dove non puoi usare i petardi.
+Il 29 dicembre 2026 il Sindaco ha firmato una ordinanza. L'ordinanza è una regola ufficiale. Vale il 31 dicembre 2026 e il 1 gennaio 2027.
 
-Controlla se c'è sul sito del Comune: www.comune.genzanodiroma.roma.it. Chi non rispetta l'ordinanza paga una multa. La multa può essere da 25 a 500 euro.
+L'ordinanza vieta:
+
+- usare fuochi d'artificio in strada, in piazza e nei luoghi pubblici
+- usare fuochi d'artificio anche in un luogo privato, se le scintille o i pezzi cadono su luoghi pubblici o sulle cose degli altri
+- vendere i petardi più forti, i razzi e le candele romane
+- dare fuochi F1 a chi ha meno di 14 anni
+- dare fuochi F2 a chi non ha 18 anni
+
+L'ordinanza consiglia di:
+
+- non toccare i botti che non sono scoppiati
+- controllare che i bambini non usino i botti
+
+Chi non rispetta l'ordinanza paga una multa da 25 a 500 euro.
 
 ## Quali petardi puoi usare
 
@@ -129,6 +145,7 @@ Sul nostro sito:
 Fonti istituzionali:
 
 - [Vigili del Fuoco](https://www.vigilfuoco.it/)
+- [Ordinanza n. 30/2026, albo pretorio del Comune](https://genzanodiroma.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/10761518)
 - [Comune di Genzano di Roma](https://www.comune.genzanodiroma.roma.it/)
 
 In emergenza: chiama il **112**.
