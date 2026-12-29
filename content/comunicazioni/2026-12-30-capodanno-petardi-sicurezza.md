@@ -1,7 +1,7 @@
 ---
 title: "Capodanno e petardi: sicurezza e rispetto"
 date: 2026-12-30T00:01:00+01:00
-description: "Capodanno si avvicina: regole, rischi e buone pratiche per petardi e fuochi d'artificio. Ordinanze comunali e 112."
+description: "Capodanno e botti a Genzano: che cosa vieta l'ordinanza del Sindaco del 29 dicembre 2026, le sanzioni, le regole d'uso e che cosa fare in caso di ferite."
 badge: "Prevenzione"
 canale: "approfondimenti"
 priorita: "normale"
@@ -10,7 +10,10 @@ image: "/images/2026-12-30-capodanno-petardi-sicurezza.webp"
 image_alt: "Cover dell'articolo: Capodanno e petardi: sicurezza e rispetto"
 scadenza: "2027-01-02"
 area: "Genzano di Roma"
-allegati: []
+allegati:
+  - titolo: "Ordinanza sindacale n. 30 del 29 dicembre 2026 sugli articoli pirotecnici nelle festività di fine anno (copia pubblicata all'albo pretorio)"
+    url: "/allegati/2026/ordinanza-sindacale-30-2026-articoli-pirotecnici-fine-anno.pdf"
+    dimensione: "143 KB"
 versione_facile: "2026-12-30-capodanno-petardi-sicurezza-facile"
 draft: false
 ---
@@ -30,19 +33,28 @@ Ogni Capodanno in Italia:
 ### A Genzano di Roma
 Nessun territorio è esente: anche qui la notte di Capodanno porta con sé il rischio di ustioni, principi d'incendio su balconi e terrazzi, animali spaventati che scappano, vetri infranti e danni ai veicoli.
 
-## Ordinanze comunali
+## L'ordinanza del Sindaco
 
-### Possibili limitazioni
-Molti Comuni limitano o vietano i fuochi d'artificio con un'**ordinanza** del Sindaco. Controlla sul sito del Comune di Genzano di Roma se per questo Capodanno ne è stata pubblicata una e che cosa prevede (orari, zone, divieti).
+Il 29 dicembre 2026 il Sindaco ha firmato l'**ordinanza n. 30** sugli articoli pirotecnici. I divieti d'uso valgono dal 31 dicembre 2026 al 1 gennaio 2027. Il divieto di vendita vale già dalla pubblicazione, fino al 1 gennaio. Il testo è all'albo pretorio del Comune e in fondo a questa pagina.
 
-### Verifica
-- **consulta** il [sito del Comune](https://www.comune.genzanodiroma.roma.it/);
-- **leggi** l'ordinanza completa;
-- **rispetta** i limiti: sanzioni previste;
-- **informa** familiari e vicini.
+### Che cosa vieta
+- **vendere**, in negozio e in forma ambulante, fuochi diversi da quelli consentiti: restano in vendita i fuochi di categoria F1, quelli di categoria F2 (esclusi petardi, petardi flash, doppi petardi, petardi saltellanti, sbruffi, mini razzetti, razzi e candele romane a tubi di lancio), i prodotti da gioco della categoria P1 e alcuni articoli della categoria T1 (bengala, fontane, fumogeni e coriandoli, nei limiti di carica indicati);
+- **tenere** o vendere più di 50 chilogrammi netti di fuochi F1, F2 e P1 da gioco, per gli esercenti;
+- **usare** qualsiasi fuoco d'artificio in luogo pubblico, e anche in luogo privato se gli effetti possono ricadere su luoghi pubblici o su proprietà di terzi che non sono d'accordo;
+- **usare** in luoghi privati fuochi non in libera vendita senza la licenza dell'autorità di pubblica sicurezza (art. 57 del TULPS);
+- **cedere** fuochi F1 ai minori di 14 anni e fuochi F2 a chi non è maggiorenne.
+
+### Che cosa raccomanda
+- **non raccogliere** né riaccendere botti inesplosi;
+- **vigilare** sui minori, perché non usino né tengano materiali esplodenti;
+- **scegliere**, per chi è autorizzato, articoli e impianti a basso impatto sonoro.
+
+La Polizia Locale e le altre forze di polizia controllano il rispetto dell'ordinanza. La sanzione va da 25 a 500 euro, salvo i casi in cui il fatto è un reato.
+
+*Fonte: ordinanza sindacale n. 30 del 29/12/2026, albo pretorio del Comune di Genzano di Roma, letta il 29/12/2026.*
 
 ### Sanzioni
-- chi non rispetta un'ordinanza del Sindaco rischia una **sanzione amministrativa** da 25 a 500 euro, salvo che la legge preveda altro (art. 7-bis del D.Lgs. 267/2000);
+- chi non rispetta l'ordinanza del Sindaco rischia una **sanzione amministrativa** da 25 a 500 euro, salvo che la legge preveda altro (art. 7-bis del D.Lgs. 267/2000);
 - **sequestro** del materiale;
 - vendere o fabbricare fuochi non riconosciuti o senza marcatura CE è un **reato**.
 
@@ -94,7 +106,7 @@ Le età minime le fissa il D.Lgs. 123/2015 (art. 5):
 - **mai** verso persone o animali.
 
 ### Quando
-- **rispetta** orari e divieti dell'eventuale ordinanza del Comune;
+- **rispetta** i divieti dell'ordinanza del Comune: il 31 dicembre e il 1 gennaio i fuochi non si usano in luogo pubblico né dove le ricadute arrivano su strade, piazze o proprietà altrui;
 - **non** accendere i fuochi quando c'è vento.
 
 ### Come
@@ -279,6 +291,7 @@ Fonti istituzionali:
 - [Vigili del Fuoco](https://www.vigilfuoco.it/).
 - [Polizia di Stato — Festeggia in sicurezza con i consigli degli artificieri](https://www.poliziadistato.it/articolo/15658bf4f035daa354248427).
 - [D.Lgs. 123/2015 sugli articoli pirotecnici — Normattiva](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2015-07-29;123).
+- [Ordinanza n. 30/2026, albo pretorio del Comune](https://genzanodiroma.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/10761518)
 - [Comune di Genzano di Roma](https://www.comune.genzanodiroma.roma.it/).
 
 In emergenza: **112**.
