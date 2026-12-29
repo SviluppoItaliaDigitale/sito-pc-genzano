@@ -51,7 +51,7 @@ SEDI.forEach(([k,t,x,z,m,c],i)=>{const y=3.72;nb(S,b=>{edificio(b,x,y,z,0,3.3,2.
  const g=gr(x+.3,y,z+2.5);MEZZI[k](g);UFF.push({k,g,x,z,w:viv(b=>persona(b,0,0,0,0,{...DIV[k],div:0,k:'cam'})),w2:viv(b=>persona(b,0,0,0,0,{...DIV[k],div:0,k:'cam',lu:i%2}))})});
 /* ---- partenze: chi va dove. prima = l'azione del luogo comincia quando i mezzi arrivano ---- */
 const SPED={alluvione:{m:[['vvf',23,-5.7,0,'tel'],['pl',27.8,-4.8,0,'av'],['jeep',20.2,-4.9,0]]},frana:{m:[['vvf',22.6,-17.2,0,'ind'],['cc',30.4,-17.2,PI,'av'],['pc',19.4,-17.4,0,'tel']]},terremoto:{m:[['vvf',8.2,-7.8,PI/2,'tel'],['mis',12.8,-2.5,0,'man'],['ingv',22.8,-2.6,2.8],['cc',8.2,-3.8,0,'av']]},incendio:{m:[['pc',-22.4,-9.6,1.2],['jeep',-20.6,-5.4,2.2],['vvf',-20.2,-11.8,PI/2],['cc',-20.6,-1.8,1.6,'tel']]},neve:{prima:1,m:[['ps',9.4,-21.4,2.6,'av']]},112:{prima:1,m:[['pl',8.6,42.6,PI,'av'],['cc',-4.6,40.6,.1,'tel']]},attesa:{m:[['cri',30.2,37.4,PI/2,'man'],['jeep',29.8,40.4,2.7,'ind']]},coc:{da:[0,10.4],m:[['jeep',-4.7,5.1,-2.2],['mis',4.9,5.6,-1.1],['cc',7.2,2.9,-.9,'tel'],['pl',-6.8,2.6,-2.2,'av']]},ricovero:{prima:1,m:[['pc',-14.7,39.7,PI/2],['ei',-25.6,42.2,.4,'por'],['cri',-22.6,44.8,.1,'man']]},calore:{m:[['mis',-42.2,29.4,PI-.2,'man']]},siccita:{m:[['acqua',-51.5,-1,.35]]},'incendio-casa':{m:[['vvf',21.5,53.6,2.75],['mis',15.6,46.9,0,'man'],['ps',17.6,44.6,.2,'av']]},gas:{prima:1,m:[['vvf',46.8,14.6,1.6,'tel']]},scuola:{m:[['vvf',2.6,46.9,.3,'ind'],['pl',-2.4,44.9,.1,'av'],['jeep',-6.7,46.5,0,'ind'],['mis',5.9,45.2,0,'man'],['cc',-8.4,43.6,0,'tel'],['ps',8.2,45,0,'av']]},sostanze:{m:[['vvf',47.6,-15.6,.7],['cc',44.6,-20.6,2.6,'av'],['mis',43.6,-17.6,1.2]]},animali:{prima:1,m:[['jeep',-31.5,39.65,-.2]]},defibrillatore:{m:[['mis',-16.4,46.6,PI/2]]},dispersi:{prima:1,m:[['sa',-41.6,-28.4,PI],['vvf',-39.4,-30.6,PI,'tel'],['cc',-37.4,-29.8,PI,'av']]},
- elicottero:{m:[['sa',-26.6,-58.6,2.4,'tel'],['mis',-32.4,-59.4,1.2],['gdf',-24.6,-56.2,1.2,'ind']]},ospedale:{m:[['vvf',66.6,-1.6,0],['cc',63.6,-5.4,1.5,'av'],['pc',70.4,-1.7,0,'ind']]},incidente:{m:[['vvf',5.6,75.9,0],['mis',1.54,74.07,0],['ps',21.8,77.1,PI],['cri',-1.2,73,0],['pc',28,71.9,PI,'ind'],['pl',24.2,71.9,PI]]},ordigno:{m:[['cc',-68.4,14.2,2.8,'av'],['pl',-66,18.9,0,'ind'],['ei',-77.4,14.2,0],['jeep',-70.8,17.6,0]]},grotta:{m:[['sa',55.2,-45.7,.3],['mis',51.9,-43.2,.3],['cc',48,-39.7,1,'tel']]},treno:{m:[['vvf',46.1,16.8,PI/2],['ps',44.3,14.4,PI,'av']]}};
+ elicottero:{m:[['sa',-26.6,-58.6,2.4,'tel'],['mis',-32.4,-59.4,1.2],['gdf',-24.6,-56.2,1.2,'ind']]},ospedale:{m:[['vvf',66.6,-1.6,0],['cc',63.6,-5.4,1.5,'av'],['pc',70.4,-1.7,0,'ind']]},incidente:{m:[['vvf',5.6,75.9,0],['mis',1.54,74.07,0],['ps',21.8,77.1,PI],['cri',-1.75,73.6,0],['pc',28,71.9,PI,'ind'],['pl',24.2,71.9,PI]]},ordigno:{m:[['cc',-68.4,14.2,2.8,'av'],['pl',-66,18.9,0,'ind'],['ei',-77.4,14.2,0],['jeep',-70.8,17.6,0]]},grotta:{m:[['sa',55.2,-45.7,.3],['mis',51.9,-43.2,.3],['cc',48,-39.7,1,'tel']]},treno:{m:[['vvf',46.1,16.8,PI/2],['ps',44.3,14.4,PI,'av']]}};
 /* squadre già in scena, nascoste finché i mezzi non arrivano */
 for(const id in SQD){const o=SQD[id].mesh(S);(PRES[id]||(PRES[id]=[])).push(o)}
 /* niente alberi dove si fermano i mezzi */
@@ -195,8 +195,9 @@ scena('ospedale',36,[.12,.3,.52,.78],['Suona l’allarme: c’è del fumo in un 
  vo2(capO[0],[[OX+4.4,OZ+4.4],[OX+2.6,OZ+7.2]],n?F3(q,.3,.4):0,dt,.4);vo2(capO[1],[[OX+.6,OZ+4.4],[OX+.5,OZ+7.4]],n?F3(q,.08,.16):0,dt,.2,OY);vfO.forEach((w,i)=>vo2(w,[[67.2+i*.6,-2.6],[OX-3.6,OZ+4.4],[OX-3.4,OZ+.8+i*.5],[OX-4.4+i*.6,OZ+.2]],F3(q,.2+i*.02,.34+i*.02),dt,0,3.75,v&&n&&q>.17&&q<.9))},{arr:.16,cam:{1:{x:OX,y:OY+3.2,z:OZ+2,r:17.5,t:.02,p:1.16},3:{x:OX+1.5,y:OY+1.8,z:OZ+5,r:21,t:.15,p:1.0}}});
 
 /* ===== 28 Maxi-incidente ===== */
-/* nella curva ovest il guardrail nord segue la strada (stessa distanza dal centro della curva disegnata), quello sud resta sul prato; ogni tratto unisce i suoi due paletti */
-const zcI=x=>{const t=(38-Math.sqrt(1444-12*(x+25)))/6;return 71.7+7.4*t-4.1*t*t},gzI=(z,x)=>x>=-6?z:z>74?zcI(x)+78-zcI(-6):z-(-6-x)*.42;
+/* nella curva ovest il guardrail nord segue la strada (stessa distanza dal centro della curva disegnata), quello sud resta sul prato; fra x -6 e x -2 il guardrail sud sta a 2 m dal centro
+   della curva, fuori dall'asfalto largo 3,6 m, e a x -2 si raccorda con il tratto dritto; ogni tratto unisce i suoi due paletti */
+const zcI=x=>{const t=(38-Math.sqrt(1444-12*(x+25)))/6;return 71.7+7.4*t-4.1*t*t},gzI=(z,x)=>x>=-2?z:z>74?(x>=-6?z:zcI(x)+78-zcI(-6)):x>=-6?zcI(x)-2:z-(-6-x)*.42;
 nb(S,b=>{const y=3.74;for(const z of[72.75,78])for(let x=-14;x<34;x+=2){if(z<74&&x>21&&x<27)continue;const a=gzI(z,x),c=gzI(z,x+2),m=(a+c)/2;b.cyl('#9aa3ab',x,H(x,a)-.1,a,.05,.62);b.box('#c9ced3',x+1,H(x+1,m)+.32,m,hypot(2,c-a)+.05,.2,.06,-Math.atan2(c-a,2))}
  /* posto medico avanzato */for(let i=0;i<2;i++){const x=3.2+i*3.3;b.box('#f4f6f8',x,y,68.3,3,.06,2.8);b.box('#1f5fbf',x,y,66.95,3,1.5,.08);b.box('#1f5fbf',x-1.5,y,68.3,.08,1.5,2.8);b.a('tet','#2b6fd1',x,y+1.5,68.3,3.2,.9,3);b.box('#f4f6f8',x,y+.3,67.9,.6,.06,1.4)}});
 /* Veicoli incidentati separati dalla strada: possono essere rimossi a fine intervento. */
@@ -204,7 +205,7 @@ const RELITTI=gr(0,0,0);nb(RELITTI,b=>{const y=3.74; b.in(9.1,y,75.6,.55);auto(b
  b.a('tet','#ff2020',18.9,y+.02,73.6,.5,.5,.12);
 });
 /* Segnalazioni mobili, coda arrestata a monte e pattuglie dedicate. */
-const BLOCCOI=gr(0,0,0);nb(BLOCCOI,b=>{for(const[x,z]of[[20,73.8],[20,75],[20,76.5],[20,77.4],[-3,73.8],[-3,74.72],[-3,76.6]]){b.box('#f4f6f8',x,3.75,z,.34,.05,.34);b.a('con','#ff7a1a',x,3.96,z,.15,.4,.15);b.cyl('#fff',x,3.98,z,.09,.07)}});
+const BLOCCOI=gr(0,0,0);nb(BLOCCOI,b=>{for(const[x,z]of[[20,73.8],[20,75],[20,76.5],[20,77.4],[-6.2,73.2],[-3,74.72],[-3,76.6]]){b.box('#f4f6f8',x,3.75,z,.34,.05,.34);b.a('con','#ff7a1a',x,3.96,z,.15,.4,.15);b.cyl('#fff',x,3.98,z,.09,.07)}});
 const CODO=Array.from({length:3},(_,i)=>{const g=gr(0,-60,0);nb(g,b=>auto(b,0,0,0,0,['#315a91','#d7d9de','#a75b32'][i]));return g});
 const AGI=[fg(DPS,'av'),fg(DPL,'av')];
 /* Il decollo sanitario avviene soltanto dopo la presa in carico; elicottero distinto da quello di montagna. */
@@ -233,9 +234,10 @@ scena('incidente',64,[.08,.22,.38,.48,.60,.71,.83,.94],['Tamponamento fra più m
  spinge(BAR2,BAS2,[[12.2,73.3],[9.6,72],[7.6,70.6],[6.6,69.3]],F3(q,.48,.57),dt,s&&q>.48&&q<.72);
  /* affidato il ferito all'equipe dell'elisoccorso, il sanitario della Croce Rossa si sposta di lato */if(s&&q>=.72)vo2(BAS2,[[7.18,70.05],[6.1,71.1],[4.7,71.5]],F3(q,.72,.75),dt,PI,3.76,q<.82);
  MED.forEach((w,i)=>vo2(w,[[1.4+i,72],[2.8+i*3.3,69]],F3(q,.12,.19),dt,.6,3.76,s&&q>.08&&q<.82));
- VERDI.forEach((w,i)=>vo2(w,[[[10.3,78.9],[11.6,79]][i],[7.4-i*.5,79.7],[.4-i*.45,78.8],[-1-i*.4,77.4]],F3(q,.56+i*.006,.74+i*.01),dt,.6,3.76,s&&q>.56&&q<.88));vo2(ACCOGLI,[[-.7,74.3],[-1.2,77.3]],F3(q,.51,.62),dt,.35,3.76,s&&q>.48&&q<.89);
- /* il ferito in codice giallo va in barella, con due sanitari, all'ambulanza della Croce Rossa */
- {const P=[[8,73.7],[6.4,74.5],[3,74.6],[-.2,74.4],[-2.9,73.2]],k=F3(q,.60,.72),v2=s&&q>.60&&q<.72;spinge(BARG,SG1,P,k,dt,v2);spinge(BARG,SG2,P,k,dt,v2,-.95);if(!v2)BARG.visible=false}
+ VERDI.forEach((w,i)=>vo2(w,[[[10.3,78.9],[11.6,79]][i],[7.4-i*.5,79.7],[.4-i*.45,78.8],[-1-i*.4,77.4]],F3(q,.56+i*.006,.74+i*.01),dt,.6,3.76,s&&q>.56&&q<.88));vo2(ACCOGLI,[[-.7,74.65],[-1.2,77.3]],F3(q,.51,.62),dt,.35,3.76,s&&q>.48&&q<.89);
+ /* il ferito in codice giallo va in barella, con due sanitari, all'ambulanza della Croce Rossa: passa in diagonale fra Misericordia e Vigili del fuoco, attraversa il varco
+    fra i coni e gira fino al portellone posteriore; la Croce Rossa sta a 25 cm dal guardrail e il cono sud della chiusura è a monte (x -6,2), fuori dallo spazio di carico */
+ {const P=[[8,73.7],[4.42,73.72],[2.5,76.3],[.5,76.15],[-2.4,75.66],[-4.5,75.4],[-4.95,74.8],[-4.3,74]],k=F3(q,.60,.72),v2=s&&q>.60&&q<.72;spinge(BARG,SG1,P,k,dt,v2);spinge(BARG,SG2,P,k,dt,v2,-.95);if(!v2)BARG.visible=false}
  /* l'ambulanza della Misericordia riparte rivolta come era parcheggiata (verso est), inverte la marcia davanti al suo posto senza toccare i Vigili del fuoco,
     passa a nord della Croce Rossa, lontana dai feriti verdi, e attraversa la chiusura nel varco centrale fra i coni */
  {const k=E3(F3(q,.72,.91));amI.visible=s&&q>.72&&q<.91;guida2(amI,USCAMB,k,undefined,dt);if(k<=0)amI.rotation.y=0}
