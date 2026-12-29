@@ -15,6 +15,9 @@ allegati:
   - titolo: "Determinazione regionale G16101 del 17 novembre 2026 con il Bando 2026 per i contributi al volontariato di PC (BURL n. 93, supplemento 1, del 19 novembre 2026)"
     url: "/allegati/2026/bando-regione-lazio-2026-contributi-volontariato-pc-g16101.pdf"
     dimensione: "453 KB"
+  - titolo: "Determinazione regionale G18188 del 18 dicembre 2026 con gli elenchi dei beneficiari (BURL n. 104 del 29 dicembre 2026)"
+    url: "/allegati/2026/regione-lazio-2026-contributi-volontariato-pc-elenchi-beneficiari-g18188.pdf"
+    dimensione: "431 KB"
 social_citazione: "La Regione Lazio mette a bando 1.323.180 euro per il volontariato di protezione civile. Le domande scadono il 26 novembre 2026 alle 18:00."
 social_punti:
   - "Bando regionale da 1.323.180 euro per il volontariato di protezione civile"
@@ -49,7 +52,7 @@ Lo stanziamento è di **1.323.180 euro** per il 2026:
 | Associazioni di volontariato | 987.000 € |
 | Gruppi comunali di protezione civile | 336.180 € |
 
-L'atto approva la prenotazione della spesa. Gli importi per ogni organizzazione si conosceranno solo dopo l'istruttoria, con una determinazione successiva che pubblicherà gli elenchi dei beneficiari sul BURL.
+L'atto del 17 novembre approva la prenotazione della spesa. Gli importi per ogni organizzazione sono stati pubblicati il 29 dicembre: li trovi nella sezione «L'esito del bando».
 
 ## Chi può presentare domanda
 
@@ -77,12 +80,24 @@ Una commissione valuta i progetti. Tra i criteri ci sono la coerenza del progett
 
 Il contributo viene pagato in due volte: **50% di acconto** e **50% di saldo**, entro 30 giorni dall'approvazione della rendicontazione. Le spese ammesse sono quelle fatte entro 90 giorni dal ricevimento della somma per le associazioni e entro 180 giorni dalla liquidazione per i Gruppi comunali. Chi non rendiconta decade dal contributo, restituisce le somme con gli interessi e rischia la cancellazione dall'Elenco.
 
+## L'esito del bando
+
+Il **29 dicembre 2026** il [Bollettino Ufficiale della Regione Lazio](https://www.regione.lazio.it/bur) n. 104 ha pubblicato la **determinazione n. G18188 del 18 dicembre 2026**, con gli elenchi dei beneficiari e delle domande non ammissibili.
+
+- Le istanze ricevibili sono state **259**: **199** ammesse a contributo e **13** non ammesse.
+- Il contributo complessivo riconosciuto è di **1.303.185,11 euro**: 986.951,83 euro per le associazioni di volontariato (Allegato A) e 316.233,28 euro per i Gruppi comunali (Allegato B).
+- La Regione ha fissato un tetto per ogni progetto, in base alla classe di iscrizione all'Elenco territoriale: **8.000 euro** per la classe A, **7.500 euro** per la classe B, **12.000 euro** per la classe C.
+- Alcuni progetti sono stati ammessi solo dopo una rimodulazione, perché non coerenti con le tre misure del bando.
+
+Nell'Allegato B compare il **Comune di Genzano di Roma**, classe A, con un contributo di **8.000 euro**, pari al tetto previsto per la sua classe. La determinazione elenca gli importi e non descrive i progetti finanziati. Per il pagamento e la rendicontazione valgono le regole del bando riportate sopra.
+
 ## Che cosa cambia per Genzano
 
-Il Gruppo di Genzano è iscritto in classe A, come risulta dall'[elenco dei beneficiari delle convenzioni 2026](/comunicazioni/2026-11-17-regione-lazio-integrazione-contributo-gruppi-comunali/). In base al testo del bando, per questa classe è prevista la sola Misura 3, cioè le abilitazioni per la guida dei mezzi dell'organizzazione o dei coordinamenti a cui aderisce, se disponibili su MGO alla pubblicazione del bando. Ogni altra decisione sulla partecipazione spetta al Gruppo e al Comune.
+Il Gruppo di Genzano è iscritto in classe A, come risulta dall'[elenco dei beneficiari delle convenzioni 2026](/comunicazioni/2026-11-17-regione-lazio-integrazione-contributo-gruppi-comunali/). In base al testo del bando, per questa classe è prevista la sola Misura 3, cioè le abilitazioni per la guida dei mezzi dell'organizzazione o dei coordinamenti a cui aderisce, se disponibili su MGO alla pubblicazione del bando. Ogni altra decisione sulla partecipazione spetta al Gruppo e al Comune. L'esito per Genzano è riportato nella sezione precedente.
 
 ## Per approfondire
 
 - [Bollettino Ufficiale della Regione Lazio](https://www.regione.lazio.it/bur), n. 93, supplemento 1, del 19 novembre 2026: determinazione G16101 del 17 novembre 2026
 - [Il volontariato di protezione civile e il Gruppo di Genzano](/diventa-volontario/)
-- Allegato: testo della determinazione con il Bando 2026
+- [Bollettino Ufficiale della Regione Lazio](https://www.regione.lazio.it/bur), n. 104 del 29 dicembre 2026: determinazione G18188 del 18 dicembre 2026, elenchi dei beneficiari
+- Allegati: testo della determinazione con il Bando 2026 e determinazione con gli elenchi dei beneficiari
