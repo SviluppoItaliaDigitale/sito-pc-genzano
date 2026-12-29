@@ -1,5 +1,4 @@
 ---
-# In attesa del video: i due MP4 dell'episodio 7 vanno ancora guardati e compressi. Poi si sposta in content/comunicazioni/.
 title: "Flavio e il fumo sulla collina: allontanarsi e chiamare il 112"
 date: 2027-01-07T16:00:00+01:00
 description: "Un cartone animato di un minuto per i bambini: Flavio vede del fumo sulla collina. Il papà chiama il 112 da un punto sicuro e insieme si allontanano."
@@ -67,7 +66,7 @@ Non bisogna pensare che qualcun altro abbia già chiamato: nel dubbio si telefon
 
 - Chiedete al bambino perché Flavio e il papà non sono andati a vedere da vicino.
 - Durante una passeggiata fate caso ai nomi dei luoghi: servono per spiegare dove si è.
-- Fate la prova della telefonata: «Siamo a…, vediamo del fumo verso…».
+- Fate per finta la telefonata, senza comporre davvero il numero: «Siamo a…, vediamo del fumo verso…».
 - Leggete il capitolo 7 del libro pop-up e costruite la scena.
 
 ## Per approfondire

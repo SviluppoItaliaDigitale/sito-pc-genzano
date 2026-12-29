@@ -1,4 +1,5 @@
 ---
+# Esce solo dopo l'episodio 11, che ha due scene da rifare: la storia finale lo richiama. Poi si sposta in content/comunicazioni/ con la data nuova.
 title: "Flavio e il diploma: so proteggermi e so chiedere aiuto"
 date: 2027-01-12T16:00:00+01:00
 description: "L'ultimo cartone animato della storia di Flavio: la volontaria Anna gli consegna un diploma simbolico e ricorda che il 112 serve solo per vere emergenze."

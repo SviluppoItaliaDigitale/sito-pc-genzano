@@ -1,0 +1,16 @@
+== 2027-01-07-flavio-fumo-sulla-collina-video.mp4
+OK    4.00 parole 1.00 fonemi 1.00 | Era agosto.
+DA RIASCOLTARE   5.56 parole 0.80 fonemi 1.00 | Flavio era in passeggiata con papà Alessandro quando
+      sentito: Flavio era impasseggiata con papà Alessandro quando...
+      differenze: [(['in', 'passeggiata'], ['impasseggiata'])]
+DA RIASCOLTARE   9.11 parole 0.92 fonemi 0.93 | vide del fumo salire dalla collina.
+      sentito: quando vide del fumo salire dalla collina.
+      differenze: [([], ['quando'])]
+      fonemi: vide: ∅→aNdO
+OK   11.79 parole 1.00 fonemi 1.00 | Papà, guarda!
+DA RIASCOLTARE  13.44 parole 1.00 fonemi 0.90 | Non si avvicinarono.
+      fonemi: si: I→E
+OK   15.29 parole 1.00 fonemi 0.98 | Da un punto sicuro Alessandro chiamò subito il 112,
+DA RIASCOLTARE  19.57 parole 1.00 fonemi 0.97 | spiegando dove avevano visto il fumo.
+      fonemi: il: I→E
+OK   22.40 parole 1.00 fonemi 1.00 | Prendiamo una strada libera, lontano dalle fiamme,
