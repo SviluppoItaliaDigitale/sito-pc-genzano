@@ -36,7 +36,7 @@ slide:
     punti:
       - "La magnitudo misura l'energia liberata dal terremoto."
       - "L'intensità misura gli effetti su persone ed edifici."
-      - "Ogni terremoto ha una sola magnitudo, ma tante intensità."
+      - "La magnitudo non cambia da un luogo all'altro, le intensità sì."
     nota: "L'intensità si misura con la scala Mercalli-Cancani-Sieberg, di dodici gradi, ed è più alta vicino all'epicentro. Chi sente una scossa può rispondere al questionario «Hai sentito il terremoto?» dell'INGV."
     fonte: "/rischi-prevenzione/rischio-sismico/"
   - titolo: "Prima: una casa più sicura"

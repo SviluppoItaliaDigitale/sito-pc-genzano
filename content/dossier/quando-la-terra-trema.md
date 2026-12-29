@@ -33,9 +33,9 @@ Nessuna area è "fuori rischio". Anche dove i terremoti sono rari, conoscere la 
 {{< /dossier-scena >}}
 
 {{< dossier-scena id="energia-effetti" image="/images/dossier/sisma-sismogramma.webp" alt="Un sismografo a tamburo registra le onde di un terremoto su un rullo di carta bianca: il tracciato a inchiostro disegna oscillazioni fitte" align="top" kicker="Due parole diverse" title="Magnitudo<br>non è intensità" credito="foto Z22 · CC BY-SA 3.0" >}}
-La **magnitudo** misura l'energia liberata dal terremoto alla sorgente: è un solo numero per ogni evento. L'**intensità** misura invece gli effetti in un luogo preciso — sulle persone, sugli edifici, sull'ambiente — e cambia da paese a paese.
+La **magnitudo** misura l'energia liberata dal terremoto alla sorgente: non cambia da un luogo all'altro, anche se le stime possono differire un po' secondo la scala usata. L'**intensità** misura invece gli effetti in un luogo preciso — sulle persone, sugli edifici, sull'ambiente — e cambia da paese a paese.
 
-Lo stesso terremoto può avere una sola magnitudo ma molte intensità: forte vicino all'epicentro, lieve a distanza. Per questo si usano scale diverse.
+In un terremoto la magnitudo non cambia da un luogo all'altro, ma le intensità sono molte: forte vicino all'epicentro, lieve a distanza. Per questo si usano scale diverse.
 {{< /dossier-scena >}}
 
 {{< dossier-scena id="memoria" image="/images/dossier/sisma-laquila.webp" alt="Vigili del Fuoco e tecnici osservano una via del centro storico dell'Aquila dopo il terremoto del 2009, tra edifici sventrati e cumuli di macerie" align="top" kicker="La memoria" title="Quattro date<br>che ci hanno cambiato" credito="L'Aquila 2009 · foto UCL Mathematical and Physical Sciences · CC BY 2.0" >}}
