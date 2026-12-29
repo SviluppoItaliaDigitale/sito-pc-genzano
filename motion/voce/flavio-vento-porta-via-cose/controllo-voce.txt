@@ -1,0 +1,55 @@
+== 2027-01-05-flavio-vento-porta-via-cose-video.mp4
+DA RIASCOLTARE   4.00 parole 0.88 fonemi 0.99 | Un pomeriggio Flavio preparava un aquilone con nonna
+      sentito: Un pomeriggio Flavio preparava un acquilone con nonna
+      differenze: [(['aquilone'], ['acquilone'])]
+      fonemi: nonna: ∅→d
+DA RIASCOLTARE   7.65 parole 0.67 fonemi 0.73 | Lina.
+      sentito: Nonna Lina.
+      differenze: [([], ['nonna'])]
+      fonemi: Lina: ∅→aNa
+OK    8.62 parole 1.00 fonemi 1.00 | Il vento diventò forte.
+DA RIASCOLTARE  11.01 parole 0.91 fonemi 0.96 | Le raffiche piegarono i rami e un vaso cadde sul
+      sentito: Le raffiche piegarono i rami, e un vaso cadde sul b***o.
+      differenze: [([], ['b', 'o'])]
+      fonemi: cadde: ∅→b; sul: ∅→b
+DA RIASCOLTARE  14.61 parole 0.67 fonemi 0.88 | balcone.
+      sentito: sul balcone.
+      differenze: [([], ['sul'])]
+      fonemi: balcone: ∅→UR
+DA RIASCOLTARE  15.68 parole 1.00 fonemi 0.94 | Flavio voleva uscire.
+      fonemi: voleva: E→I
+DA RIASCOLTARE  17.68 parole 0.95 fonemi 0.87 | Ma la nonna gli spiegò che anche un oggetto piccolo,
+      sentito: Ma la nonna gli spiegò che è anche un oggetto piccolo.
+      differenze: [([], ['e'])]
+      fonemi: nonna: ∅→N; spiegò: E→∅; oggetto: E→a; oggetto: O→U; piccolo: O→U
+DA RIASCOLTARE  21.04 parole 1.00 fonemi 0.88 | spinto dal vento, può far male.
+      fonemi: spinto: ∅→OlO; può: U→∅; far: a→E
+DA RIASCOLTARE  23.76 parole 1.00 fonemi 0.85 | Restarono in casa, con porte e finestre chiuse,
+      fonemi: Restarono: O→U; casa: a→ɐ; porte: ∅→ə; finestre: ∅→ə; finestre: E→I; chiuse: E→ə
+OK   27.61 parole 1.00 fonemi 1.00 | lontani dai vetri.
+DA RIASCOLTARE  29.26 parole 0.75 fonemi 0.93 | L'aquilone poteva aspettare!
+      sentito: L 'acquilone poteva aspettare!
+      differenze: [(['aquilone'], ['acquilone'])]
+      fonemi: aquilone: U→∅
+DA RIASCOLTARE  31.94 parole 1.00 fonemi 0.97 | Il giorno dopo, quando il vento era passato,
+      fonemi: giorno: O→U
+DA RIASCOLTARE  35.15 parole 0.82 fonemi 0.97 | videro da lontano un cavo elettrico caduto sulla
+      sentito: Videro da lontano un cavo elettrico caduto sull 'elettrico.
+      differenze: [(['sulla'], ['sull', 'elettrico'])]
+      fonemi: sulla: la→∅
+DA RIASCOLTARE  38.27 parole 0.67 fonemi 0.75 | strada.
+      sentito: sulla strada.
+      differenze: [([], ['sulla'])]
+      fonemi: strada: ∅→SUla
+DA RIASCOLTARE  39.34 parole 1.00 fonemi 0.93 | Non lo toccarono e non si avvicinarono.
+      fonemi: si: I→E
+DA RIASCOLTARE  42.65 parole 1.00 fonemi 0.90 | Nonna Lina chiamò i soccorsi.
+      fonemi: chiamò: I→E; soccorsi: I→E
+OK   45.27 parole 1.00 fonemi 1.00 | Prima respiro.
+OK   47.12 parole 1.00 fonemi 0.94 | Poi guardo.
+DA RIASCOLTARE  48.78 parole 1.00 fonemi 0.85 | Poi so cosa fare.
+      fonemi: Poi: p→b; cosa: a→E
+DA RIASCOLTARE  50.87 parole 0.89 fonemi 0.90 | E in emergenza si chiama il 112.
+      sentito: e in emergenza si chiama il 112.
+      differenze: [(['l'], ['il'])]
+      fonemi: emergenza: E→ə; chiama: a→E; due: ∅→b

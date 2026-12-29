@@ -1,0 +1,38 @@
+== 2027-01-07-flavio-fumo-sulla-collina-video.mp4
+OK    4.00 parole 1.00 fonemi 1.00 | Era agosto.
+DA RIASCOLTARE   5.56 parole 0.80 fonemi 1.00 | Flavio era in passeggiata con papà Alessandro quando
+      sentito: Flavio era impasseggiata con papà Alessandro quando...
+      differenze: [(['in', 'passeggiata'], ['impasseggiata'])]
+DA RIASCOLTARE   9.11 parole 0.92 fonemi 0.93 | vide del fumo salire dalla collina.
+      sentito: quando vide del fumo salire dalla collina.
+      differenze: [([], ['quando'])]
+      fonemi: vide: ∅→aNdO
+OK   11.79 parole 1.00 fonemi 1.00 | Papà, guarda!
+DA RIASCOLTARE  13.44 parole 1.00 fonemi 0.90 | Non si avvicinarono.
+      fonemi: si: I→E
+OK   15.29 parole 1.00 fonemi 0.98 | Da un punto sicuro Alessandro chiamò subito il 112,
+DA RIASCOLTARE  19.57 parole 1.00 fonemi 0.97 | spiegando dove avevano visto il fumo.
+      fonemi: il: I→E
+OK   22.40 parole 1.00 fonemi 1.00 | Prendiamo una strada libera, lontano dalle fiamme,
+DA RIASCOLTARE  25.80 parole 1.00 fonemi 0.94 | evitando i luoghi dove il vento porta il fumo,
+      fonemi: porta: aI→E
+DA RIASCOLTARE  28.82 parole 1.00 fonemi 0.50 | disse.
+      fonemi: disse: d→ð; disse: E→ɨ
+DA RIASCOLTARE  29.89 parole 1.00 fonemi 0.91 | Flavio rimase con lui.
+      fonemi: rimase: E→I
+DA RIASCOLTARE  32.13 parole 1.00 fonemi 0.89 | Non provarono a spegnere l’incendio e non si fermarono
+      fonemi: spegnere: ɲ→N; fermarono: E→I
+DA RIASCOLTARE  35.69 parole 1.00 fonemi 0.76 | a guardare.
+      fonemi: a: ∅→RON; guardare: a→E
+DA RIASCOLTARE  36.95 parole 1.00 fonemi 0.95 | Raggiunsero un luogo sicuro lontano dal bosco,
+      fonemi: un: ∅→G; luogo: U→∅; dal: a→E
+DA RIASCOLTARE  40.18 parole 1.00 fonemi 0.92 | lasciando libero il passaggio dei soccorsi e seguendo
+      fonemi: il: I→E; soccorsi: O→U
+DA RIASCOLTARE  43.57 parole 1.00 fonemi 0.84 | le loro indicazioni.
+      fonemi: le: ∅→ENdO; indicazioni: ∅→S; indicazioni: O→∅
+OK   45.37 parole 1.00 fonemi 1.00 | Prima respiro.
+OK   47.17 parole 1.00 fonemi 1.00 | Poi guardo.
+DA RIASCOLTARE  48.92 parole 1.00 fonemi 0.88 | Poi so cosa fare.
+      fonemi: Poi: p→b
+DA RIASCOLTARE  50.97 parole 1.00 fonemi 0.95 | E in emergenza si chiama il 112.
+      fonemi: due: ∅→b

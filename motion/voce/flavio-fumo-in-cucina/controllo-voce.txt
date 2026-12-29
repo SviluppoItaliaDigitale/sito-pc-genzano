@@ -1,0 +1,52 @@
+== 2027-01-08-flavio-fumo-in-cucina-video.mp4
+DA RIASCOLTARE   4.00 parole 0.89 fonemi 0.91 | Una domenica di gennaio, una padella cominciò a fumare
+      sentito: Una domenica di gennaio, una padella cominciò a fare.
+      differenze: [(['fumare'], ['fare'])]
+      fonemi: domenica: E→I; fumare: UNaRE→∅
+DA RIASCOLTARE   7.36 parole 0.67 fonemi 0.56 | in cucina.
+      sentito: a fumare in cucina.
+      differenze: [([], ['a', 'fumare'])]
+      fonemi: in: ∅→fUNaR; cucina: INa→∅
+DA RIASCOLTARE   7.99 parole 0.93 fonemi 0.92 | Flavio chiamò papà Alessandro e mamma Silvia.
+      sentito: Cucina. Flavio chiamò papà Alessandro e mamma Silvia.
+      differenze: [([], ['cucina'])]
+      fonemi: Flavio: ∅→kUʧINa
+DA RIASCOLTARE  12.18 parole 1.00 fonemi 0.97 | «Lasciamo tutto e usciamo, se il passaggio è sicuro!»
+      fonemi: sicuro: k→G
+DA RIASCOLTARE  15.54 parole 1.00 fonemi 0.84 | disse il papà.
+      fonemi: disse: d→v
+DA RIASCOLTARE  16.83 parole 0.92 fonemi 0.96 | La cucina era fumosa, ma l’uscita e le scale erano
+      sentito: La cucina era fumosa, ma l 'uscita e le scale erano l 'ultima.
+      differenze: [([], ['l', 'ultima'])]
+DA RIASCOLTARE  20.41 parole 0.67 fonemi 0.80 | libere.
+      sentito: erano libere.
+      differenze: [([], ['erano'])]
+      fonemi: libere: ∅→aNO
+DA RIASCOLTARE  21.14 parole 0.88 fonemi 0.96 | Chiusero la porta della cucina, senza avvicinarsi
+      sentito: Chiusero la porta della cucina, senza avvicinarsi a me.
+      differenze: [([], ['a', 'me'])]
+      fonemi: della: d→ð
+DA RIASCOLTARE  24.07 parole 1.00 fonemi 0.89 | alle fiamme, e uscirono senza prendere l’ascensore.
+      fonemi: alle: ∅→RSI; senza: ʦ→S; prendere: E→∅
+DA RIASCOLTARE  27.86 parole 1.00 fonemi 0.92 | Da fuori chiamarono il 112.
+      fonemi: fuori: U→∅; due: E→R
+DA RIASCOLTARE  30.61 parole 1.00 fonemi 0.93 | Se il fumo o il fuoco bloccano l’uscita,
+      fonemi: fuoco: O→∅; uscita: ∅→N
+OK   33.54 parole 1.00 fonemi 1.00 | non attraversarli:
+OK   35.09 parole 1.00 fonemi 1.00 | riparati in una stanza sicura, chiudi la porta,
+DA RIASCOLTARE  38.19 parole 1.00 fonemi 0.96 | chiama il 112 e segnala la tua presenza dalla finestra.
+      fonemi: chiama: I→∅; presenza: ʦ→S
+DA RIASCOLTARE  42.50 parole 0.94 fonemi 0.90 | Nessuno rientrò prima del permesso dei vigili del
+      sentito: nessuno rientrò prima del permesso dei vigili del fuoco.
+      differenze: [([], ['fuoco'])]
+      fonemi: Nessuno: ∅→ʃ; del: d→ð; permesso: E→I; del: d→ð; del: ∅→f
+DA RIASCOLTARE  45.42 parole 0.67 fonemi 0.62 | fuoco.
+      sentito: del fuoco.
+      differenze: [([], ['del'])]
+      fonemi: fuoco: ∅→dEl; fuoco: U→∅; fuoco: ∅→R
+OK   46.37 parole 1.00 fonemi 1.00 | Prima respiro.
+OK   47.75 parole 1.00 fonemi 1.00 | Poi guardo.
+DA RIASCOLTARE  49.21 parole 1.00 fonemi 0.88 | Poi so cosa fare.
+      fonemi: Poi: p→b
+DA RIASCOLTARE  51.11 parole 1.00 fonemi 0.97 | E in emergenza si chiama il 112.
+      fonemi: due: ∅→b

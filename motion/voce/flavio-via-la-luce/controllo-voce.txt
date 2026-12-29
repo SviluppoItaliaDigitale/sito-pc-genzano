@@ -1,0 +1,36 @@
+== 2027-01-10-flavio-via-la-luce-video.mp4
+DA RIASCOLTARE   4.00 parole 1.00 fonemi 0.99 | A casa di nonna Lina, all'improvviso la luce si spegne.
+      fonemi: nonna: ∅→d
+DA RIASCOLTARE   8.66 parole 1.00 fonemi 0.94 | Flavio rimane calmo.
+      fonemi: calmo: a→E
+DA RIASCOLTARE  10.74 parole 1.00 fonemi 0.93 | Nonna apre lo zaino rosso e prende una torcia a pile:
+      fonemi: apre: p→b; zaino: ʣ→S; torcia: ∅→E
+DA RIASCOLTARE  15.20 parole 1.00 fonemi 0.96 | niente candele, perché possono provocare incendi.
+      fonemi: niente: NI→ɲ
+OK   18.97 parole 1.00 fonemi 1.00 | Papà Alessandro lascia accesa una sola lampada per
+DA RIASCOLTARE  22.83 parole 0.91 fonemi 0.87 | capire quando torna la corrente.
+      sentito: per capire quando torna la corrente.
+      differenze: [([], ['per'])]
+      fonemi: capire: ∅→pER; capire: E→a; torna: O→U
+OK   25.21 parole 1.00 fonemi 0.99 | Il frigorifero e il congelatore restano chiusi.
+DA RIASCOLTARE  28.98 parole 1.00 fonemi 0.98 | Flavio ascolta le notizie alla radio a pile con mamma
+      fonemi: mamma: ∅→b
+DA RIASCOLTARE  32.45 parole 0.67 fonemi 0.57 | Silvia.
+      sentito: MAMMA SILVIA
+      differenze: [([], ['mamma'])]
+      fonemi: Silvia: ∅→aNa; Silvia: Ia→E
+DA RIASCOLTARE  33.53 parole 1.00 fonemi 0.88 | Durante un blackout non si usa l'ascensore.
+      fonemi: blackout: U→∅; non: ON→U; ascensore: O→U
+DA RIASCOLTARE  37.00 parole 1.00 fonemi 0.95 | Si chiede aiuto in caso di vera emergenza,
+      fonemi: in: I→E
+DA RIASCOLTARE  40.03 parole 1.00 fonemi 0.86 | senza intasare le linee.
+      fonemi: senza: ʦaI→SE
+DA RIASCOLTARE  42.06 parole 1.00 fonemi 0.98 | La corrente torna e tutti sorridono.
+      fonemi: e: ∅→S
+OK   45.33 parole 1.00 fonemi 1.00 | Prima respiro.
+OK   47.21 parole 1.00 fonemi 0.94 | Poi guardo.
+OK   48.80 parole 1.00 fonemi 1.00 | Poi so cosa fare.
+DA RIASCOLTARE  50.73 parole 0.89 fonemi 0.88 | E in emergenza si chiama il 112.
+      sentito: e in emergenza si chiama il 112.
+      differenze: [(['l'], ['il'])]
+      fonemi: emergenza: E→ə; chiama: I→∅; due: E→əb

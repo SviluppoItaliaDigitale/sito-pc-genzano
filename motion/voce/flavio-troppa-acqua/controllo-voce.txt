@@ -1,0 +1,43 @@
+== 2027-01-06-flavio-troppa-acqua-video.mp4
+DA RIASCOLTARE   4.00 parole 1.00 fonemi 0.92 | A dicembre pioveva da due giorni.
+      fonemi: pioveva: O→U; giorni: O→U
+DA RIASCOLTARE   6.70 parole 1.00 fonemi 0.93 | Dietro casa, il fosso si era gonfiato e l’acqua entrava
+      fonemi: Dietro: I→∅; Dietro: ∅→a; casa: ∅→I; acqua: a→O
+DA RIASCOLTARE  10.37 parole 0.80 fonemi 0.70 | nel garage.
+      sentito: entrava nel garage.
+      differenze: [([], ['entrava'])]
+      fonemi: nel: ∅→Rava; garage: a→E
+DA RIASCOLTARE  11.41 parole 1.00 fonemi 0.98 | «Il mio libro è là sotto!» esclamò Flavio.
+      fonemi: è: ∅→N
+DA RIASCOLTARE  14.64 parole 1.00 fonemi 0.97 | Papà Alessandro gli fece segno di fermarsi.
+      fonemi: fermarsi: I→E
+DA RIASCOLTARE  17.60 parole 1.00 fonemi 0.86 | «Gli oggetti aspettano.
+      fonemi: oggetti: ʤ→S
+DA RIASCOLTARE  19.17 parole 0.90 fonemi 0.97 | Noi saliamo.» Mamma Silvia aiutò nonna Lina a raggiungere
+      sentito: Noi saliamo. Mamma Silvia aiutò Nonna Lina a raggiungere il salto.
+      differenze: [([], ['il', 'salto'])]
+      fonemi: raggiungere: RE→∅
+DA RIASCOLTARE  23.40 parole 1.00 fonemi 0.90 | il piano superiore, usando le scale, non l’ascensore.
+      fonemi: il: I→NʤERE; non: NE→∅
+OK   27.28 parole 1.00 fonemi 1.00 | Dalla finestra videro la strada allagata:
+DA RIASCOLTARE  30.34 parole 1.00 fonemi 0.90 | anche poca acqua può essere pericolosa.
+      fonemi: poca: ∅→E; pericolosa: E→I; pericolosa: O→U
+DA RIASCOLTARE  33.04 parole 1.00 fonemi 0.97 | Niente passeggiate nell’acqua, niente automobile.
+      fonemi: Niente: I→ɲ
+DA RIASCOLTARE  36.57 parole 1.00 fonemi 0.94 | Se siete bloccati o qualcuno è in pericolo,
+      fonemi: è: E→a; pericolo: O→U
+DA RIASCOLTARE  39.32 parole 0.89 fonemi 0.91 | chiamate il 112.
+      sentito: chiamate 1 -1 -2
+      differenze: [(['l'], [])]
+      fonemi: chiamate: I→∅
+DA RIASCOLTARE  41.41 parole 1.00 fonemi 0.91 | La famiglia attese al sicuro, seguendo le indicazioni
+      fonemi: le: E→a; indicazioni: ʦ→θ; indicazioni: I→E
+DA RIASCOLTARE  44.78 parole 1.00 fonemi 0.79 | delle autorità.
+      fonemi: delle: ∅→IONI; autorità: O→U
+OK   46.03 parole 1.00 fonemi 1.00 | Prima respiro.
+OK   47.56 parole 1.00 fonemi 0.94 | Poi guardo.
+OK   49.13 parole 1.00 fonemi 0.96 | Poi so cosa fare.
+DA RIASCOLTARE  50.96 parole 0.89 fonemi 0.95 | E in emergenza si chiama il 112.
+      sentito: e in emergenza si chiama il 112.
+      differenze: [(['l'], ['il'])]
+      fonemi: emergenza: E→∅; due: ∅→b
