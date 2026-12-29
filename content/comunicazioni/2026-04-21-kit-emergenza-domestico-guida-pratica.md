@@ -44,7 +44,7 @@ Le prime 72 ore dopo un evento grave sono le più critiche. In quella finestra i
 
 - **Farmaci personali**: una scorta per almeno 7 giorni, ricette incluse.
 - **Kit di primo soccorso**: cerotti, disinfettante, garze sterili, forbici, termometro, guanti monouso.
-- **Mascherine FFP2**: utili in caso di polveri, fumo o aria contaminata.
+- **Mascherine FFP2**: filtrano polveri e particelle; non proteggono da gas come il monossido di carbonio.
 - **Prodotti igienici**: sapone neutro, salviette umide, carta igienica, assorbenti, pannolini se hai bambini piccoli.
 
 Per terapie salvavita, ossigenoterapia, insulina, anticoagulanti, dispositivi elettromedicali o farmaci che devono stare al freddo, prepara una scheda dedicata e concorda in anticipo le soluzioni con medico, farmacia, ASL o centro specialistico. Non modificare mai terapia, dosaggio o orario senza indicazione sanitaria.

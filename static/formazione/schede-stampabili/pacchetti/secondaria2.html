@@ -301,7 +301,7 @@
 }
 
 @media print {
-:where([id="scheda-it-alert-comunicazioni-secondaria"]) { zoom: 0.95; }
+:where([id="scheda-it-alert-comunicazioni-secondaria"]) { zoom: 0.93; }
 }
 
 :where([id="scheda-siccita-dati-clima-secondaria2"]) .sez-titolo { display: flex; align-items: baseline; gap: 0.6rem; margin: 0.9rem 0 0.4rem 0; }
@@ -4213,7 +4213,7 @@
     <h2 class="scheda-h2">🔬 Come funziona la tecnologia cell-broadcast</h2>
     <div style="background: #eaf2fb; border-left: 4px solid var(--scheda-blu); padding: 0.55rem 0.85rem; border-radius: 0 8px 8px 0; margin: 0.4rem 0; font-size: 0.88rem; line-height: 1.55;">
       <div style="font-weight: 700; color: var(--scheda-blu); margin-bottom: 0.2rem; font-size: 0.93rem;">Differenza tra SMS, app e cell-broadcast</div>
-      Un normale SMS o messaggio app (Telegram, WhatsApp) arriva a una <strong>singola persona</strong> identificata dal numero o dall'account. Il <strong>cell-broadcast</strong> è diverso: il DPC invia il messaggio direttamente alle <strong>celle radio</strong> della rete che coprono una zona geografica. I telefoni accesi che si "agganciano" a quelle celle ricevono il messaggio, indipendentemente da contratto, gestore, presenza in rubrica. È <strong>anonimo</strong> (nessuno raccoglie il tuo numero), <strong>gratuito</strong> e funziona <strong>anche quando la rete è congestionata</strong>. Il messaggio è in italiano e in inglese. La base europea è la <strong>Direttiva (UE) 2018/1972</strong>, il Codice europeo delle comunicazioni elettroniche (art. 110).
+      Un normale SMS o messaggio app (Telegram, WhatsApp) arriva a una <strong>singola persona</strong> identificata dal numero o dall'account. Il <strong>cell-broadcast</strong> è diverso: il DPC invia il messaggio direttamente alle <strong>celle radio</strong> della rete che coprono una zona geografica. Il messaggio può arrivare ai telefoni accesi e con campo agganciati a quelle celle, qualunque sia il contratto o il gestore. La ricezione su ogni singolo telefono non è garantita: segui anche radio, Comune e Protezione Civile. È <strong>anonimo</strong> (nessuno raccoglie il tuo numero), <strong>gratuito</strong> e funziona <strong>anche quando la rete è congestionata</strong>. Il messaggio è in italiano e in inglese. La base europea è la <strong>Direttiva (UE) 2018/1972</strong>, il Codice europeo delle comunicazioni elettroniche (art. 110).
       <div style="font-style: italic; color: #495057; font-size: 0.76rem; margin-top: 0.3rem;">Fonte: DPC — it-alert.gov.it; ETSI — Cell Broadcast Service standard.</div>
     </div>
 
@@ -4319,7 +4319,7 @@ e canali ufficiali del Comune.</div>
     <h2 class="scheda-h2">📋 Mini verifica</h2>
 
     <div class="scheda-quiz">
-      <h3>1. IT-alert raggiunge i telefoni presenti in una determinata area:</h3>
+      <h3>1. IT-alert può raggiungere i telefoni accesi e con campo presenti in una determinata area:</h3>
       <ul>
         <li>A) Vero</li>
         <li>B) Falso</li>
@@ -7657,7 +7657,7 @@ e canali ufficiali del Comune.</div>
       <dt style="font-weight: 700; color: var(--scheda-blu); white-space: nowrap;">Strutture operative (art. 13)</dt><dd style="margin: 0;">VVF, FFAA, FFOO, Capitanerie, Croce Rossa, Soccorso Alpino (CNSAS), strutture sanitarie (118), organizzazioni di volontariato.</dd>
       <dt style="font-weight: 700; color: var(--scheda-blu); white-space: nowrap;">Sindaco autorità di PC (art. 12)</dt><dd style="margin: 0;">"prima linea": riceve allerte, attiva COC, redige Piano comunale, coordina i soccorsi locali.</dd>
       <dt style="font-weight: 700; color: var(--scheda-blu); white-space: nowrap;">Volontariato organizzato (artt. 32-36)</dt><dd style="margin: 0;">cittadini in gruppi riconosciuti dall'Albo (Statale/Regionale). Diritti: rimborso datore lavoro, copertura assicurativa, formazione.</dd>
-      <dt style="font-weight: 700; color: var(--scheda-blu); white-space: nowrap;">Piano nazionale (art. 19)</dt><dd style="margin: 0;">Piano nazionale per uno specifico rischio (es. Vesuvio, Campi Flegrei, eventi NaTech). Approvato con DPCM.</dd>
+      <dt style="font-weight: 700; color: var(--scheda-blu); white-space: nowrap;">Piani nazionali (art. 8, comma 1, lettera d)</dt><dd style="margin: 0;">piani per specifici scenari di rischio di rilevanza nazionale.</dd>
       <dt style="font-weight: 700; color: var(--scheda-blu); white-space: nowrap;">Sussidiarietà (art. 118 Cost.)</dt><dd style="margin: 0;">principio fondante: l'intervento parte dal livello più vicino al cittadino. Lo Stato interviene solo se l'evento supera la capacità locale.</dd>
     </dl>
 
@@ -7671,7 +7671,7 @@ e canali ufficiali del Comune.</div>
       <div class="corpo">
         Il Servizio è "il <strong>sistema</strong> che esercita la funzione di protezione civile costituita
         dall'insieme delle <strong>competenze</strong> e delle <strong>attività</strong> volte a tutelare la
-        vita, l'integrità fisica, i beni, gli insediamenti, gli animali e l'ambiente dai danni derivanti
+        vita, l'integrità fisica, i beni, gli insediamenti, gli animali e l'ambiente dai danni o dal pericolo di danni derivanti
         da eventi calamitosi". Sottolinea che la PC è un <em>sistema</em>, non un singolo ente.
       </div>
     </div>
@@ -7682,9 +7682,7 @@ e canali ufficiali del Comune.</div>
         <span class="titolo">Le quattro attività della PC</span>
       </div>
       <div class="corpo">
-        <strong>Previsione</strong>, <strong>prevenzione</strong>, <strong>gestione dell'emergenza</strong>,
-        <strong>superamento dell'emergenza</strong>. Definisce le tipologie di evento (a, b, c) in funzione
-        della loro estensione e gravità.
+        <strong>Previsione</strong>, <strong>prevenzione</strong> e mitigazione dei rischi, <strong>gestione dell'emergenza</strong> e suo <strong>superamento</strong>. Comprende la diffusione della cultura di protezione civile, anche con le scuole (comma 4, lettera e). Le tipologie di emergenza (a, b, c) sono nell'art. 7.
       </div>
     </div>
 
@@ -7694,10 +7692,7 @@ e canali ufficiali del Comune.</div>
         <span class="titolo">Autorità nazionale di Protezione Civile</span>
       </div>
       <div class="corpo">
-        Il <strong>Presidente del Consiglio dei Ministri</strong> è l'autorità nazionale di PC ed esercita i
-        relativi poteri di ordinanza. Si avvale del <strong>Capo del Dipartimento della PC</strong>, che
-        presiede il sistema in nome e per conto del Presidente. Le specifiche attribuzioni del PCM sono
-        disciplinate dall'<strong>art. 6</strong>.
+        Il <strong>Presidente del Consiglio dei Ministri</strong> ha i poteri di ordinanza e determina le politiche di protezione civile; li può esercitare tramite il <strong>Capo del Dipartimento</strong>, salvo che la delibera di stato di emergenza disponga diversamente.
       </div>
     </div>
 
@@ -7718,9 +7713,7 @@ e canali ufficiali del Comune.</div>
         <span class="titolo">Diffusione della conoscenza e della cultura di PC</span>
       </div>
       <div class="corpo">
-        Disciplina le iniziative di <strong>informazione, formazione e sensibilizzazione</strong> dirette al
-        cittadino. La promozione della cultura del rischio nelle scuole rientra tra le funzioni delle Regioni
-        (art. 11, lett. n) e tra le iniziative del Servizio nazionale.
+        Riguarda la <strong>partecipazione dei cittadini</strong> e la diffusione della cultura di protezione civile. Il coinvolgimento delle scuole è previsto dall'art. 2, comma 4, lettera e.
       </div>
     </div>
 
@@ -7767,7 +7760,7 @@ e canali ufficiali del Comune.</div>
     </div>
 
     <div class="domanda-card">
-      <div class="header"><span class="num-q">4</span><span class="testo">L'art. 31 e l'art. 11 lett. n del Codice prevedono la diffusione della cultura di PC, anche nei programmi scolastici. Perché secondo te il legislatore ha voluto questa scelta? Cita anche l'art. 32 Cost.</span></div>
+      <div class="header"><span class="num-q">4</span><span class="testo">L'art. 2 (comma 4, lettera e) e l'art. 31 del Codice prevedono la diffusione della cultura di protezione civile, anche con il coinvolgimento delle scuole. Perché secondo te il legislatore ha voluto questa scelta? Cita anche l'art. 32 Cost.</span></div>
       <div class="righe"><span class="r"></span><span class="r"></span><span class="r"></span></div>
     </div>
 
@@ -7955,7 +7948,7 @@ e canali ufficiali del Comune.</div>
 
     <p class="scheda-intro">
       Il <strong>cambiamento climatico</strong> non è un tema astratto: si traduce in eventi meteo
-      sempre più estremi (alluvioni, siccità, ondate di calore, medicane) che la Protezione Civile
+      sempre più estremi (alluvioni, siccità, ondate di calore) che la Protezione Civile
       deve fronteggiare. Il bacino del <strong>Mediterraneo</strong> è uno degli <em>hotspot</em>
       individuati dall'IPCC: si scalda più velocemente della media globale.
     </p>
@@ -7979,7 +7972,7 @@ e canali ufficiali del Comune.</div>
       <p>• <strong>+1,1 °C</strong> globale medio rispetto al periodo pre-industriale (1850-1900).<br>
       • <strong>+1,5-2 °C</strong> nel bacino del Mediterraneo (l'Italia si scalda di più della media).<br>
       • <strong>Eventi meteo estremi</strong> più frequenti e intensi: ondate di calore, piogge violente, siccità.<br>
-      • <strong>Medicane</strong> (cicloni mediterranei): pochi eventi storici, oggi più frequenti.</p>
+      • <strong>Medicane</strong> (cicloni mediterranei): il monitoraggio è insufficiente per riconoscere una tendenza osservata; per il futuro le proiezioni indicano che saranno meno frequenti ma probabilmente più intensi (IPCC AR6, WGII, Cross-Chapter Paper 4).</p>
       <p>Dato chiave: l'Osservatorio CittàClima di <strong>Legambiente</strong> registra un aumento marcato
       degli eventi meteorologici estremi in Italia nell'ultimo decennio: da <strong>60 eventi nel 2015</strong> a
       <strong>351 nel 2024</strong>, un aumento del <strong>+485%</strong> (fonte: Legambiente, Osservatorio
@@ -10269,7 +10262,7 @@ e canali ufficiali del Comune.</div>
       <div class="scheda-pc-card scheda-pc-lezione">
         <h3>📘 Lezioni apprese</h3>
         <ul>
-          <li>Il rischio idrogeologico <strong>non è raro</strong>: in Italia 7,5 milioni di persone vivono in aree a pericolosità.</li>
+          <li>Il rischio idrogeologico <strong>non è raro</strong>: in Italia 1,28 milioni di persone vivono in aree a pericolosità da frana elevata o molto elevata e 6,8 milioni in aree a pericolosità idraulica media (ISPRA, 2024).</li>
           <li>L'urbanistica <strong>è prevenzione</strong>: il PRG è uno strumento di sicurezza pubblica.</li>
           <li>La <strong>pioggia "normale"</strong> diventa pericolosa se il suolo è già saturo o degradato.</li>
           <li><strong>Pioggia + ceneri piroclastiche</strong> = miscela esplosiva di velocità e portata.</li>
@@ -11199,8 +11192,9 @@ e canali ufficiali del Comune.</div>
     </div>
 
     <h2 class="scheda-h2">5. Persone con mobilità ridotta — piano dedicato</h2>
+    <p style="font-size: 0.85rem; margin: 0 0 0.3rem;">Usa solo dati di fantasia: non scrivere nomi, appartamenti, disabilità o problemi di salute di persone vere. Nel vademecum da affiggere non mettere dati personali.</p>
     <div class="scheda-tabella-scorrevole"><table class="pe-tabella">
-      <tr><th style="width: 25%;">Persona / appartamento</th><th>Tipo difficoltà</th><th>Modalità di evacuazione prevista</th><th>Chi la assiste</th></tr>
+      <tr><th style="width: 25%;">Profilo di fantasia (es. Persona A)</th><th>Tipo difficoltà</th><th>Modalità di evacuazione prevista</th><th>Chi la assiste</th></tr>
       <tr><td></td><td></td><td></td><td></td></tr>
       <tr><td></td><td></td><td></td><td></td></tr>
       <tr><td></td><td></td><td></td><td></td></tr>
@@ -11530,7 +11524,7 @@ e canali ufficiali del Comune.</div>
       </ol>
     </div>
 
-    <h2 class="scheda-h2">🔍 Analisi di 3 chiamate reali (semplificate)</h2>
+    <h2 class="scheda-h2">🔍 Analisi di 3 chiamate di esempio</h2>
 
     <div class="frame-box">
       <span class="frame-tag">CASO 1</span>
@@ -11560,7 +11554,7 @@ e canali ufficiali del Comune.</div>
     </div>
 
     <div class="domanda-card">
-      <span class="num-q">3</span><strong>Riformula i casi 1 e 3</strong> rendendoli efficaci secondo il modello a 6 elementi. Inventa dettagli plausibili per riempire le lacune.
+      <span class="num-q">3</span><strong>Riformula i casi 1 e 3</strong> rendendoli efficaci secondo il modello a 6 elementi. Per l'esercizio puoi aggiungere dettagli immaginari; in un'emergenza vera non inventare mai: di' solo ciò che vedi o sai.
       <div class="righe"><span class="r"></span><span class="r"></span><span class="r"></span><span class="r"></span><span class="r"></span></div>
     </div>
 
