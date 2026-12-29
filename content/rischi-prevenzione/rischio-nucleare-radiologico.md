@@ -32,7 +32,7 @@ Per la spiegazione del fenomeno e delle autorità competenti leggi la pagina mat
 
 - **Non comprare né assumere iodio di tua iniziativa**: la iodoprofilassi protegge solo la tiroide, solo per alcuni scenari, e ha senso solo se disposta dalle autorità sanitarie, per le categorie indicate (soprattutto bambini e giovani). Assunta a caso può fare male.
 - Tieni in casa una **radio a pile** e le scorte del [kit di emergenza](/rischi-prevenzione/kit-emergenza/): le regole del riparo al chiuso sono le stesse di altri rischi.
-- **Conosci IT-alert**: è il canale con cui le autorità raggiungono in pochi secondi i telefoni dell'area interessata. Non serve attivarlo: il messaggio arriva da solo.
+- **Conosci IT-alert**: è il canale con cui le autorità possono avvisare i telefoni accesi e con campo nell'area interessata. Non serve attivarlo: il messaggio arriva da solo, ma la ricezione non è garantita, quindi segui anche radio, Comune e Protezione Civile.
 - Ricorda i tre principi della radioprotezione: **distanza** dalla sorgente, **tempo** di esposizione ridotto, **schermatura** (i muri di casa schermano).
 
 ## <i class="bi bi-exclamation-triangle-fill text-primary me-2" aria-hidden="true"></i>Cosa fare DURANTE {#cosa-fare-durante}

@@ -20,7 +20,7 @@ Ogni estate in Italia si registrano **decessi** per complicazioni da caldo estre
 ## Il problema in numeri
 
 Secondo dati **Istituto Superiore di Sanità** (ISS):
-- **Nell'estate 2022** si stimarono oltre **18.000 decessi in eccesso** in Italia associati al caldo.
+- **Nell'estate 2022** si stimarono circa **18.000 decessi attribuibili al caldo** in Italia.
 - **Gran parte** sopra i 75 anni.
 - **Principali cause mediche**: scompenso cardiaco, insufficienza renale, colpi di calore diretti.
 - **Fattori di rischio**: patologie croniche, solitudine, condizioni abitative difficili, farmaci particolari.

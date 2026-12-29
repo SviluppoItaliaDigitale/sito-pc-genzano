@@ -219,8 +219,8 @@ Accedete al sito dell'INGV ([terremoti.ingv.it](https://terremoti.ingv.it/)) e s
 ### Il dissesto idrogeologico in Italia
 
 L'Italia è uno dei Paesi europei più esposti al rischio idrogeologico. Secondo i dati ISPRA:
-- Il **94% dei comuni italiani** è a rischio per frane, alluvioni o erosione costiera
-- Oltre **8 milioni di persone** vivono in aree a rischio elevato o molto elevato
+- Il **94,5% dei comuni italiani** è a rischio per frane, alluvioni, valanghe o erosione costiera
+- **1,28 milioni di persone** vivono in aree a pericolosità da frana elevata o molto elevata e **6,8 milioni** in aree a pericolosità idraulica media (ISPRA, edizione 2024)
 
 Le cause sono sia naturali (geologia, morfologia, clima) sia antropiche (urbanizzazione, consumo di suolo, abbandono delle aree montane, mancata manutenzione).
 
