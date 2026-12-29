@@ -63,10 +63,12 @@ fact-checker e da `pc-didattica-reviewer` prima di animarli.
 | 11 | Il giorno più caldo | da solo, con la nonna che sta male | **da rifare** le scene 0:25-0:29 (la nonna sorride) e 0:30-0:45 (panno solo sul polso), poi `medico-emergenza`; articolo in `bozze/`, posto dell'11/01/2027 libero |
 | 12 | Il diploma | con Anna e la famiglia | video finito, articolo programmato per il 12/01/2027 alle 16 |
 
-Verifica del 29/12/2026. Negli episodi 1, 2, 4, 5, 11 e 12 la voce legge il 112
-«centododici»; nei 6, 8, 9 e 10 «uno, uno, due», come vuole la regola
-(`comunicazione-social.md`). Prima dell'unione serve la revisione della voce in
-`motion/voce/NOME/verifica-voce.md` (agente `controllo-pronuncia`).
+Voce, 29/12/2026. Nei nove episodi programmati (1, 2, 4, 5, 6, 8, 9, 10 e 12)
+il 112 è stato rimontato in «l'uno, uno, due», con la stessa voce e senza nuove
+registrazioni; la revisione è approvata in `motion/voce/flavio-*/verifica-voce.md`
+con le impronte dei file. I video su Drive sono quelli di prima, non corretti.
+Manca ancora l'ascolto di Alessandro. L'episodio 11 dice ancora «centododici» (circa
+0:15 e 0:51) e non è revisionato; il 7 non è stato controllato.
 
 Dal 28/12/2026 la mamma si chiama Silvia e il papà Alessandro (indicazione di
 Alessandro); Silvia l'amica di classe resta un altro personaggio.
