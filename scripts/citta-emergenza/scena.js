@@ -964,7 +964,7 @@ cv.addEventListener('wheel',e=>{e.preventDefault();zoom(exp(cl(e.deltaY,-90,90)*
 const zoom=k=>D.r=cl(D.r*k,8,370);
 function sposta(dx,dy){const k=C.r*.0011;D.x=cl(D.x-(cos(C.t)*dx+sin(C.t)*dy)*k,-88,88);D.z=cl(D.z-(-sin(C.t)*dx+cos(C.t)*dy)*k,-88,88)}
 function tocca(e){if(partita)return;let m=130,q=null;for(const z of vis()){V.set(z.p[0],H(...z.p)+1.5,z.p[1]).project(cam);const d=hypot((V.x+1)*W/2-e.clientX,(1-V.y)*HH/2-e.clientY);if(d<m){m=d;q=z}}if(q){ferma();vai(q,0)}}
-addEventListener('keydown',e=>{if($('elenco').open||e.ctrlKey||e.metaKey||e.altKey||e.target.tagName==='INPUT')return;const k=e.key;
+addEventListener('keydown',e=>{if($('elenco').open||e.ctrlKey||e.metaKey||e.altKey||(e.target instanceof Element&&(e.target.closest('input,select,textarea,[contenteditable=true]')||e.target.isContentEditable)))return;const k=e.key;
  if(partita){if(k==='Escape')chiudiGioco();else if(k==='PageDown'&&$('gAvanti')){e.preventDefault();$('gAvanti').click()}return}if(k==='PageDown'||k==='PageUp'){e.preventDefault();ferma();passo(k==='PageDown'?1:-1);return}if(k==='Escape'&&sel){ferma();vai(null)}else if(k==='n'||k==='N'){ferma();passo(1)}else if(k==='p'||k==='P'){ferma();passo(-1)}
  else if(document.activeElement===cv){if(k==='ArrowLeft')D.t-=.18;else if(k==='ArrowRight')D.t+=.18;else if(k==='ArrowUp')D.p=cl(D.p-.1,.25,1.5);else if(k==='ArrowDown')D.p=cl(D.p+.1,.25,1.5);else if(k==='+'||k==='=')zoom(.86);else if(k==='-')zoom(1.16);else return;e.preventDefault()}});
 const daHash=()=>{const z=Z.find(z=>'#'+z.h===location.hash);if(z&&z!==sel)vai(z,0)};addEventListener('hashchange',daHash);
