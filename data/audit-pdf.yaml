@@ -1156,7 +1156,7 @@ documenti:
 - path: /presentazioni/2026-04-08-rischio-idrogeologico-presentazione-pdf-16x10.pdf
   file: 2026-04-08-rischio-idrogeologico-presentazione-pdf-16x10.pdf
   size_kb: 1048.4
-  sha256: 8250682994f299daf790671f3e0817e9a6b5dd60b7e45d842154fde24c5b08d7
+  sha256: 6fc93cc1573ea1db516a8c3c0b9e348f5f2c887f531bb2823544af86019f7b64
   searchable: true
   tagged: true
   language: it-IT
@@ -1170,7 +1170,7 @@ documenti:
 - path: /presentazioni/2026-04-08-rischio-idrogeologico-presentazione-pdf-4x3.pdf
   file: 2026-04-08-rischio-idrogeologico-presentazione-pdf-4x3.pdf
   size_kb: 853.1
-  sha256: 9c0aa38317ff2d0462eff3ce3bce056d50653db216addb2085753a1469c45681
+  sha256: 079c3bef5ad1f31f4f1a293b04895f04efd16edfb8734648452b7ff79ffcaffb
   searchable: true
   tagged: true
   language: it-IT
@@ -1184,7 +1184,7 @@ documenti:
 - path: /presentazioni/2026-04-08-rischio-idrogeologico-presentazione-pdf.pdf
   file: 2026-04-08-rischio-idrogeologico-presentazione-pdf.pdf
   size_kb: 995.3
-  sha256: cb24ea354b847cd1927d6836979e55ca490a7a477aea8d5e9609dcbee411a75f
+  sha256: 8c51c2149be9ba28c17524b2d4922d840c4099e1624a0686c264b7cfde304c54
   searchable: true
   tagged: true
   language: it-IT
@@ -1324,7 +1324,7 @@ documenti:
 - path: /presentazioni/2026-05-23-rischio-vulcanico-presentazione-pdf-16x10.pdf
   file: 2026-05-23-rischio-vulcanico-presentazione-pdf-16x10.pdf
   size_kb: 977.6
-  sha256: b6037213d7e2cf4138a81c51af96c08de4a791fbcfb120d2b2657a28e6ba6c6b
+  sha256: 6740631282fe72ebff7076e1c1a086c67aaea05dc6b2711773e2002920fbbf87
   searchable: true
   tagged: true
   language: it-IT
@@ -1338,7 +1338,7 @@ documenti:
 - path: /presentazioni/2026-05-23-rischio-vulcanico-presentazione-pdf-4x3.pdf
   file: 2026-05-23-rischio-vulcanico-presentazione-pdf-4x3.pdf
   size_kb: 950.7
-  sha256: b6ca8409350de80b17931f74a84e3ba461373288e25cc4b54f0dcb7bd283adf9
+  sha256: 8b8108c63e13ad7a59eddb3c9091dd9aadaccb47a82f8fa17f1274efcb11b7af
   searchable: true
   tagged: true
   language: it-IT
@@ -1352,7 +1352,7 @@ documenti:
 - path: /presentazioni/2026-05-23-rischio-vulcanico-presentazione-pdf.pdf
   file: 2026-05-23-rischio-vulcanico-presentazione-pdf.pdf
   size_kb: 976.6
-  sha256: 4e22e00a88c9b01cb900ffd980aa4119823a8bf9cdf40212a7c365a4d98d88b8
+  sha256: 8a964f77a24876ff0b6d119b5b007144c622a468b3543dc345555f931a8c4bbe
   searchable: true
   tagged: true
   language: it-IT
