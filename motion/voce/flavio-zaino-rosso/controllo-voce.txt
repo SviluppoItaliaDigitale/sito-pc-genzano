@@ -1,0 +1,41 @@
+== 2027-01-02-flavio-zaino-rosso-video.mp4
+OK    4.00 parole 1.00 fonemi 1.00 | Flavio vede uno zaino rosso sul tavolo della scuola.
+DA RIASCOLTARE   7.37 parole 1.00 fonemi 0.94 | Non è uno zaino per i compiti!
+      fonemi: è: E→aI
+DA RIASCOLTARE   9.33 parole 1.00 fonemi 0.95 | La volontaria Anna spiega:
+      fonemi: volontaria: O→U
+DA RIASCOLTARE  11.28 parole 1.00 fonemi 0.88 | si prepara prima che succeda un'emergenza.
+      fonemi: prepara: a→ɐ; prima: a→ɐ; succeda: a→ɐ; emergenza: E→ɐ
+OK   13.93 parole 1.00 fonemi 1.00 | Insieme scoprono che cosa metterci:
+OK   16.38 parole 1.00 fonemi 1.00 | acqua, qualcosa da mangiare che duri a lungo,
+OK   19.02 parole 1.00 fonemi 0.99 | una torcia, una radio a pile, una coperta e un piccolo
+DA RIASCOLTARE  22.62 parole 1.00 fonemi 0.82 | kit di primo soccorso.
+      fonemi: kit: ∅→kOlO; kit: ∅→E; soccorso: O→U
+OK   24.31 parole 1.00 fonemi 0.99 | A casa, mamma Silvia e papà Alessandro aggiungono
+DA RIASCOLTARE  27.34 parole 0.93 fonemi 0.90 | le copie dei documenti, i numeri importanti,
+      sentito: Prendono le copie dei documenti, i numeri importanti
+      differenze: [([], ['prendono'])]
+      fonemi: le: ∅→NGONO; numeri: ∅→O
+DA RIASCOLTARE  30.06 parole 0.82 fonemi 1.00 | un caricabatterie e quello che serve alla famiglia.
+      sentito: un carica batterie e quello che serve alla famiglia.
+      differenze: [(['caricabatterie'], ['carica', 'batterie'])]
+DA RIASCOLTARE  33.05 parole 1.00 fonemi 0.96 | Lo zaino resta vicino alla porta, in un posto facile
+      fonemi: posto: O→U
+DA RIASCOLTARE  36.07 parole 0.80 fonemi 0.69 | da raggiungere.
+      sentito: facile da raggiungere.
+      differenze: [([], ['facile'])]
+      fonemi: da: da→ʧIlEbE
+DA RIASCOLTARE  37.11 parole 1.00 fonemi 0.97 | Ogni sei mesi, insieme, controllano che tutto funzioni
+      fonemi: funzioni: ʦ→θ
+DA RIASCOLTARE  40.63 parole 1.00 fonemi 0.87 | e non sia scaduto.
+      fonemi: e: ∅→ONI
+DA RIASCOLTARE  42.01 parole 1.00 fonemi 0.95 | Prepararsi non significa avere paura:
+      fonemi: Prepararsi: I→E
+OK   44.58 parole 1.00 fonemi 1.00 | significa sapere cosa fare.
+OK   46.53 parole 1.00 fonemi 1.00 | Prima respiro.
+DA RIASCOLTARE  48.03 parole 1.00 fonemi 0.89 | Poi guardo.
+      fonemi: Poi: p→v
+DA RIASCOLTARE  49.41 parole 1.00 fonemi 0.88 | Poi so cosa fare.
+      fonemi: Poi: p→b
+DA RIASCOLTARE  51.13 parole 1.00 fonemi 0.89 | In una vera emergenza si chiama il 112.
+      fonemi: una: a→ɐ; vera: a→ɐ; due: ∅→bEb

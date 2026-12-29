@@ -1,0 +1,40 @@
+== 2027-01-09-flavio-buca-nel-prato-video.mp4
+OK    4.00 parole 1.00 fonemi 1.00 | Flavio passeggia sui Colli Albani con papà Alessandro,
+DA RIASCOLTARE   7.88 parole 1.00 fonemi 0.96 | mamma Silvia e Anna, volontaria di protezione civile.
+      fonemi: mamma: ∅→O; volontaria: O→U
+DA RIASCOLTARE  12.32 parole 1.00 fonemi 0.98 | Vedono una buca nel prato.
+      fonemi: buca: ∅→E
+DA RIASCOLTARE  14.57 parole 1.00 fonemi 0.89 | Anna li ferma a distanza.
+      fonemi: ferma: E→I; ferma: a→ɐ
+DA RIASCOLTARE  16.91 parole 1.00 fonemi 0.96 | In alcune zone, dal terreno può uscire anidride carbonica,
+      fonemi: zone: ʣ→S; può: U→∅
+DA RIASCOLTARE  21.30 parole 0.90 fonemi 0.96 | un gas invisibile e senza odore, che può accumularsi
+      sentito: un gas invisibile e senza odore, che può accumularsi in più.
+      differenze: [([], ['in', 'piu'])]
+      fonemi: odore: O→U
+DA RIASCOLTARE  25.09 parole 1.00 fonemi 0.89 | nelle buche.
+      fonemi: nelle: ∅→SI
+DA RIASCOLTARE  26.36 parole 0.95 fonemi 0.92 | Flavio non si avvicina e rimane con gli adulti sul
+      sentito: Flavio non si avvicina e rimane con gli adulti sul centro.
+      differenze: [([], ['centro'])]
+      fonemi: non: ON→U; sul: l→S
+DA RIASCOLTARE  29.58 parole 0.67 fonemi 0.94 | sentiero.
+      sentito: sul sentiero.
+      differenze: [([], ['sul'])]
+      fonemi: sentiero: ∅→U
+DA RIASCOLTARE  30.66 parole 1.00 fonemi 0.96 | Se qualcuno si sente male dentro una buca,
+      fonemi: dentro: d→ð; buca: ∅→N
+DA RIASCOLTARE  33.56 parole 1.00 fonemi 0.97 | nessuno deve entrarci per soccorrerlo.
+      fonemi: entrarci: I→E
+DA RIASCOLTARE  36.46 parole 1.00 fonemi 0.95 | Si chiama il 112 da un posto sicuro.
+      fonemi: sicuro: I→E
+DA RIASCOLTARE  40.48 parole 1.00 fonemi 0.84 | Anna sorride:
+      fonemi: Anna: ∅→d; sorride: E→ə
+DA RIASCOLTARE  41.93 parole 1.00 fonemi 0.99 | anche un pericolo che non si vede si può evitare.
+      fonemi: può: U→∅
+OK   45.06 parole 1.00 fonemi 1.00 | Prima respiro.
+OK   46.94 parole 1.00 fonemi 0.94 | Poi guardo.
+DA RIASCOLTARE  48.62 parole 1.00 fonemi 0.88 | Poi so cosa fare.
+      fonemi: Poi: p→b
+DA RIASCOLTARE  50.58 parole 1.00 fonemi 0.94 | E in emergenza si chiama il 112.
+      fonemi: due: ∅→bEb
