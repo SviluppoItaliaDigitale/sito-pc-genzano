@@ -74,7 +74,7 @@ In Italia ci sono centinaia di stazioni con questi strumenti. Mandano i dati a R
 
 Ci sono due misure:
 
-- la **magnitudo** dice quanta energia libera il terremoto. È un numero solo, per esempio 6.5;
+- la **magnitudo** dice quanta energia libera il terremoto. Non cambia da un paese all'altro. Per esempio 6.5;
 - l'**intensità** dice gli effetti del terremoto sulle persone e sulle case. Cambia da un paese all'altro.
 
 Un punto in più di magnitudo vuol dire molta più energia. È circa 32 volte di più.
