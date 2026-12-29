@@ -1,17 +1,17 @@
 {
-  "aggiornato": "2026-12-29T03:06",
+  "aggiornato": "2026-12-29T05:05",
   "data_lunga": "martedì 29 dicembre 2026",
-  "aggiornato_label": "martedì 29 dicembre 2026, ore 03:06",
+  "aggiornato_label": "martedì 29 dicembre 2026, ore 05:05",
   "alba": "07:35",
   "tramonto": "16:46",
   "corrente": {
-    "temp": 4.9,
-    "percepita": 2.2,
+    "temp": 5.5,
+    "percepita": 2.8,
     "cielo": "Sereno",
     "icona": "<g><line x1=\"44.8\" y1=\"28.0\" x2=\"52.8\" y2=\"28.0\" stroke=\"#f6a800\" stroke-width=\"5.1\" stroke-linecap=\"round\"/><line x1=\"39.9\" y1=\"39.9\" x2=\"45.5\" y2=\"45.5\" stroke=\"#f6a800\" stroke-width=\"5.1\" stroke-linecap=\"round\"/><line x1=\"28.0\" y1=\"44.8\" x2=\"28.0\" y2=\"52.8\" stroke=\"#f6a800\" stroke-width=\"5.1\" stroke-linecap=\"round\"/><line x1=\"16.1\" y1=\"39.9\" x2=\"10.5\" y2=\"45.5\" stroke=\"#f6a800\" stroke-width=\"5.1\" stroke-linecap=\"round\"/><line x1=\"11.2\" y1=\"28.0\" x2=\"3.2\" y2=\"28.0\" stroke=\"#f6a800\" stroke-width=\"5.1\" stroke-linecap=\"round\"/><line x1=\"16.1\" y1=\"16.1\" x2=\"10.5\" y2=\"10.5\" stroke=\"#f6a800\" stroke-width=\"5.1\" stroke-linecap=\"round\"/><line x1=\"28.0\" y1=\"11.2\" x2=\"28.0\" y2=\"3.2\" stroke=\"#f6a800\" stroke-width=\"5.1\" stroke-linecap=\"round\"/><line x1=\"39.9\" y1=\"16.1\" x2=\"45.5\" y2=\"10.5\" stroke=\"#f6a800\" stroke-width=\"5.1\" stroke-linecap=\"round\"/><circle cx=\"28.0\" cy=\"28.0\" r=\"16.0\" fill=\"#f6a800\"/></g>",
-    "umidita": 80,
-    "vento": 6,
-    "raffiche": 14
+    "umidita": 72,
+    "vento": 5,
+    "raffiche": 12
   },
   "giorni": [
     {
@@ -32,7 +32,7 @@
       "cielo": "Rovesci",
       "tmax": 11,
       "tmin": 6,
-      "pioggia": 12,
+      "pioggia": 15,
       "pioggia_mm": 0.8,
       "raffiche": 64,
       "uv": 2,
@@ -44,7 +44,7 @@
       "cielo": "Rovesci",
       "tmax": 12,
       "tmin": 9,
-      "pioggia": 90,
+      "pioggia": 93,
       "pioggia_mm": 9.4,
       "raffiche": 73,
       "uv": 2,
@@ -56,7 +56,7 @@
       "cielo": "Rovesci",
       "tmax": 12,
       "tmin": 7,
-      "pioggia": 87,
+      "pioggia": 33,
       "pioggia_mm": 0.9,
       "raffiche": 49,
       "uv": 2,
