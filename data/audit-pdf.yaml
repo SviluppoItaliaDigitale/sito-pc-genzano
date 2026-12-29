@@ -1,10 +1,10 @@
 ultimo_audit: '2026-12-29'
-totale: 158
+totale: 159
 riepilogo:
   ACCESSIBILE: 99
   PARZIALE: 0
   NON_ACCESSIBILE: 0
-  TERZO: 59
+  TERZO: 60
   ERRORE: 0
 documenti:
 - path: /allegati/2026/2026-05-08-dpc-art-39-rimborsi-volontari-lavoratori-autonomi.pdf
@@ -416,6 +416,20 @@ documenti:
   pages: 4
   errors: []
   text_chars_sample: 5518
+  origine: TERZO
+  origine_descrizione: Comune di Genzano di Roma (ordinanze, delibere)
+  verdict: TERZO
+- path: /allegati/2026/ordinanza-sindacale-30-2026-articoli-pirotecnici-fine-anno.pdf
+  file: ordinanza-sindacale-30-2026-articoli-pirotecnici-fine-anno.pdf
+  size_kb: 144.0
+  sha256: 4866e3c7f5c1f2349543fee9b97b2d7ea5abd66b57e12bb0506dfeaa2d810caa
+  searchable: true
+  tagged: true
+  language: it-IT
+  title: null
+  pages: 6
+  errors: []
+  text_chars_sample: 5447
   origine: TERZO
   origine_descrizione: Comune di Genzano di Roma (ordinanze, delibere)
   verdict: TERZO
