@@ -1,7 +1,7 @@
 ---
 title: "Reggio Emilia, 15 ottobre 1996: magnitudo e intensità, due misure diverse dello stesso terremoto"
 date: 2027-10-15T00:01:00+02:00
-description: "Il terremoto di Correggio ebbe una sola magnitudo, ma effetti diversi da un paese all'altro. La differenza fra magnitudo e intensità, e come puoi aiutare l'INGV a misurarla."
+description: "Il terremoto di Correggio ebbe effetti diversi da un paese all'altro, con la stessa magnitudo. La differenza fra magnitudo e intensità, e come puoi aiutare l'INGV a misurarla."
 badge: "Informazione"
 canale: "approfondimenti"
 priorita: "normale"
@@ -14,10 +14,10 @@ allegati: []
 draft: false
 tts: true
 lis_section: "rischio-sismico"
-social_citazione: "Un terremoto ha una sola magnitudo, ma la sua intensità cambia da luogo a luogo."
+social_citazione: "La magnitudo di un terremoto non cambia da un luogo all'altro, l'intensità sì."
 social_punti:
   - "Il 15 ottobre 1996 un terremoto di magnitudo momento 5,4 colpì la pianura fra Correggio e Bagnolo in Piano."
-  - "La magnitudo misura l'energia liberata: è una sola per ogni terremoto."
+  - "La magnitudo misura l'energia liberata: non cambia da un luogo all'altro."
   - "L'intensità misura gli effetti su persone, cose ed edifici: cambia da luogo a luogo."
   - "Se senti una scossa, puoi compilare il questionario «Hai sentito il terremoto?» dell'INGV."
 ---
@@ -28,7 +28,7 @@ Lo scorso anno abbiamo raccontato perché quel terremoto riportò l'attenzione s
 
 ## La magnitudo: quanta energia
 
-La **magnitudo** si calcola dai sismometri e serve a stimare **quanta energia** ha liberato un terremoto. Per ogni terremoto ce n'è **una sola**, ovunque ci si trovi.
+La **magnitudo** si calcola dai sismometri e serve a stimare **quanta energia** ha liberato un terremoto. **Non cambia** da un luogo all'altro. Le stime possono differire un po' secondo la scala usata (per esempio ML o Mw).
 
 L'INGV spiega che la scala non cresce in modo lineare: ogni volta che la magnitudo sale di un'unità, l'energia aumenta di circa **30 volte**. Un terremoto di magnitudo 6 libera quindi circa 30 volte l'energia di uno di magnitudo 5, e circa 900 volte quella di uno di magnitudo 4.
 

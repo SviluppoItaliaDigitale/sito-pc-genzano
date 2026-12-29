@@ -26,7 +26,7 @@ Esiste anche una sismicità di origine **vulcanica**, tipica delle aree con vulc
 
 Due parole vengono spesso confuse, ma misurano cose diverse.
 
-- La **magnitudo** misura l'**energia liberata alla sorgente**. È un valore unico per ogni terremoto e si calcola dai sismogrammi. Oggi si usa la **magnitudo momento (Mw)**, che descrive bene anche i terremoti più forti. Cresce in modo esponenziale: un'unità in più corrisponde a un'energia molte volte maggiore.
+- La **magnitudo** misura l'**energia liberata alla sorgente**. Non cambia da un luogo all'altro e si calcola dai sismogrammi; le stime possono differire un po' secondo la scala usata (per esempio ML o Mw). Oggi si usa la **magnitudo momento (Mw)**, che descrive bene anche i terremoti più forti. Cresce in modo esponenziale: un'unità in più corrisponde a un'energia molte volte maggiore.
 - L'**intensità** misura gli **effetti in un luogo specifico** (sulle persone, sugli edifici, sull'ambiente) e si esprime con scale macrosismiche come la **Mercalli-Cancani-Sieberg (MCS)** o la **European Macroseismic Scale (EMS-98)**. Lo stesso terremoto ha quindi intensità diverse da paese a paese: alta vicino all'epicentro, decrescente allontanandosi.
 
 Per questo due terremoti di pari magnitudo possono produrre danni molto diversi: dipende da quanto sono profondi, da com'è fatto il terreno e da quanto sono vulnerabili gli edifici. È la stessa logica del modello del rischio **R = Pericolosità × Vulnerabilità × Esposizione**, spiegato nella pagina [Le quattro fasi](/conoscere/le-quattro-fasi/).

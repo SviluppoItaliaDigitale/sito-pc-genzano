@@ -14,7 +14,7 @@ allegati: []
 draft: false
 ---
 
-Sono passati **centodiciotto anni** dall'evento più devastante della storia naturale italiana. Erano le **5:20 del mattino del 28 dicembre 1908**. Le città di **Messina** e **Reggio Calabria**, sulle due sponde dello Stretto, dormivano. In **trentasette secondi** una scossa sismica di **magnitudo 7.1** della scala Richter — con epicentro nello Stretto, a circa 10 chilometri di profondità — rase al suolo entrambe le città. **Pochi minuti dopo**, uno **tsunami** generato dal sisma colpì le coste con onde che a Pellaro raggiunsero i **13 metri**, completando ciò che il terremoto aveva iniziato.
+Sono passati **centodiciotto anni** dall'evento più devastante della storia naturale italiana. Erano le **5:20 del mattino del 28 dicembre 1908**. Le città di **Messina** e **Reggio Calabria**, sulle due sponde dello Stretto, dormivano. In **trentasette secondi** una scossa sismica di **magnitudo momento (Mw) stimata 7.1** ([catalogo INGV CPTI15](https://emidius.mi.ingv.it/CPTI15-DBMI15/query_eq/eq_info/19081228_0420_000_info.htm)) — con epicentro nello Stretto, a circa 10 chilometri di profondità — rase al suolo entrambe le città. **Pochi minuti dopo**, uno **tsunami** generato dal sisma colpì le coste con onde che a Pellaro raggiunsero i **13 metri**, completando ciò che il terremoto aveva iniziato.
 
 {{< foto src="/images/2026-evento-messina-1908-rovine.webp"
          alt="Illustrazione d'epoca in seppia: veduta dall'alto dello Stretto di Messina con le città di Messina e Reggio Calabria disegnate sulle due sponde opposte, cartiglio con la scritta \"Le terre colpite dalla catastrofe sismica del 28 dicembre 1908\""

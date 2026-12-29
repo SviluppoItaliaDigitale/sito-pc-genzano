@@ -16,11 +16,11 @@ Un terremoto è il rilascio improvviso dell'energia elastica accumulata nelle ro
 
 Si misurano due grandezze distinte, che è essenziale non confondere:
 
-- la **magnitudo** misura l'**energia** rilasciata alla sorgente: è un valore unico per ogni evento. La scala oggi usata dagli enti scientifici è la **magnitudo momento (M<sub>w</sub>)**, più affidabile della storica scala Richter (M<sub>L</sub>) per i terremoti forti. È una scala logaritmica: un'unità in più corrisponde a circa 32 volte più energia;
+- la **magnitudo** misura l'**energia** rilasciata alla sorgente: non cambia da un luogo all'altro, anche se le stime possono differire un po' secondo la scala usata. La scala oggi usata dagli enti scientifici è la **magnitudo momento (M<sub>w</sub>)**, più affidabile della storica scala Richter (M<sub>L</sub>) per i terremoti forti. È una scala logaritmica: un'unità in più corrisponde a circa 32 volte più energia;
 - l'**intensità** misura gli **effetti** dello scuotimento in un luogo: danni agli edifici, percezione delle persone. In Italia si usa la scala **MCS** (Mercalli-Cancani-Sieberg), a dodici gradi. L'intensità diminuisce allontanandosi dall'epicentro, quindi un solo terremoto produce intensità diverse in luoghi diversi.
 
 {{< box tipo="chiave" titolo="Magnitudo ≠ intensità" >}}
-Un terremoto ha **una sola magnitudo** ma **tante intensità**. Lo stesso evento può essere distruttivo vicino all'epicentro e appena avvertito a cento chilometri. Per questo la magnitudo da sola non basta a dire quanto è grave un terremoto: contano la profondità, la distanza dai centri abitati e, soprattutto, la qualità del costruito.
+In un terremoto la **magnitudo** non cambia da un luogo all'altro, mentre le **intensità** sono tante. Lo stesso evento può essere distruttivo vicino all'epicentro e appena avvertito a cento chilometri. Per questo la magnitudo da sola non basta a dire quanto è grave un terremoto: contano la profondità, la distanza dai centri abitati e, soprattutto, la qualità del costruito.
 {{< /box >}}
 
 ## 7.1.2 Come si misura la pericolosità in Italia
