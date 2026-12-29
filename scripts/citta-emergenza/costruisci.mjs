@@ -25,14 +25,14 @@ const e = await build({
 });
 const js = e.outputFiles[0].text;
 /* versione testuale: la stessa scritta nelle schede */
-const o = vm.runInNewContext(dati + ';({Z,CASI,GRU,FON})');
+const o = vm.runInNewContext(dati + ';({Z,CASI,GRU,FON,RUOLI})');
 const li = a => a.map(x => `<li>${x}</li>`).join('');
 const url = u => /^(https|\/)/.test(u) ? u : BASE + u;
 let k = 0;
 const testi = o.GRU.map(g => g[1].map(id => {
   const z = o.Z.find(q => q.id === id), f = o.FON[id];
   if (!z || !f) throw new Error('luogo senza testi o senza fonti: ' + id);
-  return `<h3>${++k}. ${z.t}</h3><p>${z.i}</p><h4>Cosa fare</h4><ul>${li(z.si)}</ul><h4>Cosa evitare</h4><ul>${li(z.no)}</ul>${(o.CASI[id] || []).map(c => `<h4>${c[0]}</h4><ul>${li(c[1])}</ul>`).join('')}<p><a href="${url(z.l[0])}">${z.l[1]}</a></p><h4>Fonti</h4><ul>${f.map(x => `<li><a href="${url(x[1])}">${x[0]}</a></li>`).join('')}</ul>`;
+  return `<h3>${++k}. ${z.t}</h3><p>${z.i}</p><h4>Cosa fare</h4><ul>${li(z.si)}</ul><h4>Cosa evitare</h4><ul>${li(z.no)}</ul>${(o.CASI[id] || []).map(c => `<h4>${c[0]}</h4><ul>${li(c[1])}</ul>`).join('')}<p><a href="${url(z.l[0])}">${z.l[1]}</a></p><h4>Chi fa cosa?</h4>${(o.RUOLI[id]||[]).map(r=>`<p><strong>${r[0]}</strong>: ${r[1]}</p>`).join('')}<h4>Fonti</h4><ul>${f.map(x => `<li><a href="${url(x[1])}">${x[0]}</a></li>`).join('')}</ul>`;
 }).join('\n')).join('\n');
 if (k !== o.Z.length) throw new Error('luoghi nei gruppi e nei dati diversi');
 let h = leggi('pagina.html');
