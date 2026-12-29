@@ -1,5 +1,4 @@
 ---
-# Esce solo dopo l'episodio 11, che ha due scene da rifare: la storia finale lo richiama. Poi si sposta in content/comunicazioni/ con la data nuova.
 title: "Flavio e il diploma: so proteggermi e so chiedere aiuto"
 date: 2027-01-12T16:00:00+01:00
 description: "L'ultimo cartone animato della storia di Flavio: la volontaria Anna gli consegna un diploma simbolico e ricorda che il 112 serve solo per vere emergenze."
@@ -25,7 +24,7 @@ social_punti:
 
 È settembre. Nonna Lina, che in estate si era sentita male, è tornata a casa dopo le cure, e Anna viene a trovare la famiglia con un diploma. Flavio ride: «Non sono un soccorritore!» Ha ragione, e il finale della storia parla proprio di questo. È un **cartone animato di un minuto** per i bambini della scuola dell'infanzia e della primaria.
 
-Con il capitolo 12 si chiude il racconto del nostro [libro pop-up «Flavio e lo zaino rosso»](/formazione/schede-stampabili/flavio-libro-popup/). Anche questo video ha la voce che legge e i sottotitoli sempre visibili. Prima del diploma Flavio aveva affrontato [un blackout a casa della nonna](/comunicazioni/2027-01-10-flavio-via-la-luce-video/).
+Con il capitolo 12 si chiude il racconto del nostro [libro pop-up «Flavio e lo zaino rosso»](/formazione/schede-stampabili/flavio-libro-popup/). Anche questo video ha la voce che legge e i sottotitoli sempre visibili. Prima del diploma Flavio aveva affrontato [il giorno più caldo, quando ha chiamato il 112 per la nonna](/comunicazioni/2027-01-11-flavio-giorno-piu-caldo-video/).
 
 {{< video src="/video/2027-01-12-flavio-diploma-video.mp4"
           poster="/video/2027-01-12-flavio-diploma-video-poster.webp"
@@ -76,7 +75,7 @@ Il 112 è gratuito e funziona in tutta l'Unione europea, anche da un telefono bl
 - [Flavio e lo zaino rosso, il libro pop-up con la storia](/formazione/schede-stampabili/flavio-libro-popup/).
 - [Chiamare il 112: come fare bene una segnalazione di emergenza](/comunicazioni/2026-10-08-segnalare-emergenze-112-come-fare/).
 - [Chiamo il 112: scheda da stampare](/formazione/schede-stampabili/chiamo-112/) e [scheda per la scuola primaria](/formazione/schede-stampabili/chiamo-112-primaria/).
-- Gli altri episodi: [Lo zaino rosso](/comunicazioni/2027-01-02-flavio-zaino-rosso-video/), [La terra trema](/comunicazioni/2027-01-03-flavio-terra-trema-video/), [Il cielo brontola](/comunicazioni/2027-01-04-flavio-cielo-brontola-video/), [Il vento porta via le cose](/comunicazioni/2027-01-05-flavio-vento-porta-via-cose-video/), [Troppa acqua](/comunicazioni/2027-01-06-flavio-troppa-acqua-video/), [Fumo in cucina](/comunicazioni/2027-01-08-flavio-fumo-in-cucina-video/), [La buca nel prato](/comunicazioni/2027-01-09-flavio-buca-nel-prato-video/), [Via la luce](/comunicazioni/2027-01-10-flavio-via-la-luce-video/), [La campanella strana](/comunicazioni/2026-12-02-flavio-campanella-strana-video/).
+- Gli altri episodi: [Lo zaino rosso](/comunicazioni/2027-01-02-flavio-zaino-rosso-video/), [La terra trema](/comunicazioni/2027-01-03-flavio-terra-trema-video/), [Il cielo brontola](/comunicazioni/2027-01-04-flavio-cielo-brontola-video/), [Il vento porta via le cose](/comunicazioni/2027-01-05-flavio-vento-porta-via-cose-video/), [Troppa acqua](/comunicazioni/2027-01-06-flavio-troppa-acqua-video/), [Fumo sulla collina](/comunicazioni/2027-01-07-flavio-fumo-sulla-collina-video/), [Fumo in cucina](/comunicazioni/2027-01-08-flavio-fumo-in-cucina-video/), [La buca nel prato](/comunicazioni/2027-01-09-flavio-buca-nel-prato-video/), [Via la luce](/comunicazioni/2027-01-10-flavio-via-la-luce-video/), [Il giorno più caldo](/comunicazioni/2027-01-11-flavio-giorno-piu-caldo-video/), [La campanella strana](/comunicazioni/2026-12-02-flavio-campanella-strana-video/).
 - [Il kit per la scuola dell'infanzia](/formazione/kit-scuola-infanzia/) e [il kit per la scuola primaria](/formazione/kit-scuola-primaria/).
 - [Numeri utili](/numeri-utili/).
 

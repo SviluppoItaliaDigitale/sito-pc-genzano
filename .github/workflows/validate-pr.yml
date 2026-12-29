@@ -795,7 +795,8 @@ jobs:
   # non ridotta sotto il 70%. Ubuntu 24.04 perché Playwright 1.56 non installa Chromium su Ubuntu 26.04.
   mezzi-simulatori:
     runs-on: ubuntu-24.04
-    timeout-minutes: 15
+    # Di norma dura 8-12 minuti: con 15 il 29/12/2026 è stato interrotto due volte per l'installazione lenta del browser.
+    timeout-minutes: 25
     permissions:
       contents: read
     steps:
