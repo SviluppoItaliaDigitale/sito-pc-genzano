@@ -89,7 +89,7 @@ Chiama subito un tecnico se vedi o senti:
 
 Se senti odore di gas, non accendere luci e non usare telefoni dentro casa. Apri le finestre. Chiudi il gas solo se lo raggiungi subito e senza rischi. Esci di casa. Da fuori chiama il 112, il numero unico di emergenza. Chiama anche il numero di pronto intervento gas scritto nella bolletta.
 
-Se in casa avete mal di testa, nausea o sonno strano, può essere monossido di carbonio. Qui non serve il tecnico. Apri le finestre. Esci subito di casa con tutti. Da fuori chiama il **112**. Vai dal medico anche se fuori stai meglio.
+Se in casa avete mal di testa, nausea o sonno strano, può essere monossido di carbonio. Qui non serve il tecnico. Esci subito di casa con tutti. Apri le finestre solo se puoi farlo senza pericolo. Da fuori chiama il **112**. Non rientrare: aspetta i soccorritori. Vai dal medico anche se fuori stai meglio.
 
 ## Prima accensione dell'inverno
 

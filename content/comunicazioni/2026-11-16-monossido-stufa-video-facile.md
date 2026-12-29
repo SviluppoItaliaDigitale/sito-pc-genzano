@@ -39,8 +39,8 @@ Fa venire mal di testa, nausea, debolezza e sonno. Se in casa **state male in ta
 
 ## Cosa fare subito
 
-1. Apri le finestre.
-2. **Esci subito** di casa. Escono tutti, anche gli animali.
+1. **Esci subito** di casa. Escono tutti, anche gli animali.
+2. Apri le finestre solo se puoi farlo senza pericolo.
 3. Da fuori chiama il **112**.
 4. Vai dal medico anche se fuori stai meglio.
 5. Non tornare in casa. Aspetta i soccorritori: ti dicono loro quando è sicuro.

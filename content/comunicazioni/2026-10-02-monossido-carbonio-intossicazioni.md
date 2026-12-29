@@ -50,7 +50,7 @@ I primi sintomi si confondono facilmente con l'influenza o la stanchezza:
 - dolore al petto e confusione, poi sonnolenza e stanchezza;
 - **più persone** nello stesso ambiente con sintomi insieme, a volte anche gli animali di casa (**campanello d'allarme forte**).
 
-**Se più persone stanno male nello stesso ambiente**: aprite le finestre, uscite subito tutti e chiamate il 112 da fuori. Fatevi visitare anche se all'aria aperta state meglio.
+**Se più persone stanno male nello stesso ambiente**: uscite subito tutti e chiamate il 112 da fuori. Aprite porte e finestre solo se potete farlo senza rischi e senza ritardare l'uscita. Non rientrate finché i soccorritori non dicono che è sicuro. Fatevi visitare anche se all'aria aperta state meglio.
 
 ## Prevenzione
 
@@ -72,7 +72,7 @@ I **rilevatori di monossido** suonano quando il CO raggiunge livelli pericolosi.
 
 ## Se scatta il rilevatore
 
-1. **Aprire le finestre e uscire subito** di casa, tutti.
+1. **Uscire subito** di casa, tutti. Aprire le finestre solo se non fa perdere tempo né correre rischi.
 2. **Non accendere** luci, fiammiferi, elettrodomestici.
 3. **Chiamare il 112** da fuori.
 4. **Non rientrare** finché i Vigili del Fuoco non autorizzano.
