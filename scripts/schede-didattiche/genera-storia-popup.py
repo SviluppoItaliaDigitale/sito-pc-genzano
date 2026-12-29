@@ -319,10 +319,10 @@ def scena_blackout():
 def scena_telefono():
     d = [pitto("dis-al-telefono", FLX, FLY, FL),
          pitto("dis-sole", 150, 4, 50), tapparella(236, 10, 40, 30),
-         pitto("dis-acqua", 186, 136, 40), pitto("dis-cuore", 236, 132, 40),
+         pitto("dis-cuore", 236, 132, 40),
          terra()]
-    return "".join(d), ("Un pomeriggio caldissimo: il sole batte sulla finestra con la tapparella; una bottiglia "
-                        "d'acqua con il bicchiere e un cuore. Il pop-up è un bambino che parla al telefono.")
+    return "".join(d), ("Un pomeriggio caldissimo: il sole batte sulla finestra con la tapparella; "
+                        "un cuore. Il pop-up è un bambino che parla al telefono.")
 
 
 def scena_diploma():
