@@ -1,10 +1,10 @@
-ultimo_audit: '2026-12-27'
-totale: 157
+ultimo_audit: '2026-12-29'
+totale: 158
 riepilogo:
   ACCESSIBILE: 99
   PARZIALE: 0
   NON_ACCESSIBILE: 0
-  TERZO: 58
+  TERZO: 59
   ERRORE: 0
 documenti:
 - path: /allegati/2026/2026-05-08-dpc-art-39-rimborsi-volontari-lavoratori-autonomi.pdf
@@ -461,6 +461,20 @@ documenti:
   origine: TERZO
   origine_descrizione: DPC / Dipartimento Protezione Civile (raccomandazioni AIB in
     Gazzetta Ufficiale)
+  verdict: TERZO
+- path: /allegati/2026/regione-lazio-2026-contributi-volontariato-pc-elenchi-beneficiari-g18188.pdf
+  file: regione-lazio-2026-contributi-volontariato-pc-elenchi-beneficiari-g18188.pdf
+  size_kb: 430.6
+  sha256: 9e0773e90880a1f4d444dea4dc502658358eb561324c10303379134e3ff7825b
+  searchable: true
+  tagged: false
+  language: null
+  title: null
+  pages: 21
+  errors: []
+  text_chars_sample: 7536
+  origine: TERZO
+  origine_descrizione: Regione Lazio (BURL, DGR, determine, regolamenti regionali)
   verdict: TERZO
 - path: /allegati/2026/regione-lazio-adempimenti-aib-2026.pdf
   file: regione-lazio-adempimenti-aib-2026.pdf
