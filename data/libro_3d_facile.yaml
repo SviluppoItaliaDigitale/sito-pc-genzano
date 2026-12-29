@@ -50,7 +50,7 @@ capitoli:
     perche: 'Non sai cosa c’è sotto l’acqua. L’auto può perdere il controllo o spegnersi.'
   - testo: 'Torno indietro e cerco un’altra strada'
     giusta: true
-  risposta: 'Non attraversare mai un sottopassaggio o una strada allagata. Bastano pochi centimetri d’acqua per perdere la presa sulla strada o spegnere il motore. Sotto l’acqua possono esserci buche o tombini aperti. Se l’auto si ferma e puoi uscire senza entrare nella corrente, lasciala. Vai a piedi in un punto più alto. Se la corrente è forte, resta nell’auto. Chiama il 112, il numero unico per le emergenze.'
+  risposta: 'Non attraversare mai un sottopassaggio o una strada allagata. Bastano pochi centimetri d’acqua per perdere la presa sulla strada o spegnere il motore. Sotto l’acqua possono esserci buche o tombini aperti. Se l’auto si ferma e puoi uscire senza entrare nella corrente, lasciala. Vai a piedi in un punto più alto. Se la corrente è forte, resta nell’auto. Chiama il 112, il numero unico per le emergenze. Se l’acqua entra nell’auto e sale, vai sul tetto. Aspetta lì i soccorsi.'
   breve: 'C · Torna indietro. Non attraversare mai un sottopassaggio allagato: sotto l’acqua possono esserci buche o tombini aperti.'
   fonti:
   - titolo: 'Rischio idrogeologico: se sei in auto'

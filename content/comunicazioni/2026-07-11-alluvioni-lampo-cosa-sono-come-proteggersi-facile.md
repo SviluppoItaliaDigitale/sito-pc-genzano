@@ -72,7 +72,7 @@ Non entrare in una strada allagata con l'auto.
 Se l'auto resta ferma nell'acqua:
 
 - Se l'acqua è ferma, esci dall'auto. Vai verso un posto asciutto.
-- Se l'acqua corre forte, resta nell'auto. Chiama il 112.
+- Se l'acqua corre forte, resta nell'auto. Chiama il 112. Se l'acqua entra nell'auto e sale, vai sul tetto. Aspetta lì i soccorsi.
 - Se l'auto resta bloccata nell'acqua, chiama il 112.
 
 Ricorda: bastano 30 centimetri d'acqua per muovere un'auto.
