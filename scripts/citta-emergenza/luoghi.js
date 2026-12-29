@@ -198,7 +198,7 @@ scena('ospedale',36,[.12,.3,.52,.78],['Suona l’allarme: c’è del fumo in un 
 /* nella curva ovest il guardrail nord segue la strada (stessa distanza dal centro della curva disegnata), quello sud resta sul prato; fra x -6 e x -2 il guardrail sud sta a 2 m dal centro
    della curva, fuori dall'asfalto largo 3,6 m, e a x -2 si raccorda con il tratto dritto; ogni tratto unisce i suoi due paletti */
 const zcI=x=>{const t=(38-Math.sqrt(1444-12*(x+25)))/6;return 71.7+7.4*t-4.1*t*t},gzI=(z,x)=>x>=-2?z:z>74?(x>=-6?z:zcI(x)+78-zcI(-6)):x>=-6?zcI(x)-2:z-(-6-x)*.42;
-nb(S,b=>{const y=3.74;for(const z of[72.75,78])for(let x=-14;x<34;x+=2){if(z<74&&x>21&&x<27)continue;const a=gzI(z,x),c=gzI(z,x+2),m=(a+c)/2;b.cyl('#9aa3ab',x,H(x,a)-.1,a,.05,.62);b.box('#c9ced3',x+1,H(x+1,m)+.32,m,hypot(2,c-a)+.05,.2,.06,-Math.atan2(c-a,2))}
+nb(S,b=>{const y=3.74;for(const z of[72.75,78])for(let x=-14;x<34;x+=2){if(z<74&&x>21&&x<27)continue;const a=gzI(z,x),c=gzI(z,x+2),m=(a+c)/2;b.cyl('#9aa3ab',x,H(x,a)-.1,a,.05,.62);/* varco nel guardrail sud davanti al posto medico avanzato (x da 4 a 6): le barelle passano di qui, mai sopra la barriera */if(z<74&&x===4)continue;b.box('#c9ced3',x+1,H(x+1,m)+.32,m,hypot(2,c-a)+.05,.2,.06,-Math.atan2(c-a,2))}
  /* posto medico avanzato */for(let i=0;i<2;i++){const x=3.2+i*3.3;b.box('#f4f6f8',x,y,68.3,3,.06,2.8);b.box('#1f5fbf',x,y,66.95,3,1.5,.08);b.box('#1f5fbf',x-1.5,y,68.3,.08,1.5,2.8);b.a('tet','#2b6fd1',x,y+1.5,68.3,3.2,.9,3);b.box('#f4f6f8',x,y+.3,67.9,.6,.06,1.4)}});
 /* Veicoli incidentati separati dalla strada: possono essere rimossi a fine intervento. */
 const RELITTI=gr(0,0,0);nb(RELITTI,b=>{const y=3.74; b.in(9.1,y,75.6,.55);auto(b,0,0,0,0,'#c0392b');b.box('#8a1f18',.86,.2,0,.3,.3,.7,.3);b.out();b.in(11,y,74.6,2.5);auto(b,0,0,0,0,'#3b6ea5');b.box('#274c74',.86,.2,.1,.3,.28,.6,-.3);b.out();b.in(13.6,y,76,.16);furgone(b,'#e8e6df','#8b949c');b.box('#e8e6df',.45,1.33,0,.24,.15,.86);b.out();auto(b,16.2,y,74.2,PI,'#d9d4c7');for(let i=0;i<26;i++)b.a('ico','#dfeaf2',8.4+ha(i,1)*4.6,y+.03,74+ha(i,4)*2.6,.07,.04,.07,0,i);
@@ -228,13 +228,15 @@ scena('incidente',64,[.08,.22,.38,.48,.60,.71,.83,.94],['Tamponamento fra più m
  CODO.forEach((g,i)=>{const x=24.2+i*2.7,stop=21.5+i*2.7,k=F3(q,.02,.08),open=F3(q,.96+i*.008,1);guida2(g,[[x+3,75.9],[stop,75.25]],k,undefined,dt,PI);if(open>0)guida2(g,[[stop,75.25],[stop-3,75.25],[stop-6,75.25]],open,undefined,dt);g.visible=s&&q>.02});
  VFI.forEach(w=>vo2(w,[[6.4+w.i*.5,75],[7.4,76.9+w.i*.2],[w.x,w.z]],F3(q,.08+w.i*.02,.19+w.i*.02),dt,w.r,3.76,s&&q>.08&&q<.6));scin.o.visible=s&&q>.22&&q<.37;if(scin.o.visible)scin.step(dt,sin(t*3)>-.2?1:0);
  FER.forEach(f=>{const via=f.i===3?q>.48:f.i===2?q>.60:q>.56;f.m.visible=s&&q>.38+f.i*.028&&!via;f.g.visible=!s||!via});
- {const P=[[2.6,73.8],[9.4,73.4],[9.9,76.6],[11.8,76.7],[8.2,73.2],[11.8,73.3]];vo2(TRI,P,F3(q,.32,.49),dt,.4,3.76,s&&q>.22&&q<.72)}
- const P1=[[8.4,76.9],[6.6,74.2],[4.4,71.4],[3.4,69.3],[2.5,70.2],[.4,72.8]];
+ /* il sanitario del triage parte accanto al muso della Misericordia, fuori dal mezzo */{const P=[[3.4,73.95],[9.4,73.4],[9.9,76.6],[11.8,76.7],[8.2,73.2],[11.8,73.3]];vo2(TRI,P,F3(q,.32,.49),dt,.4,3.76,s&&q>.22&&q<.72)}
+ /* la barella del ferito incastrato: corsia nord fra i Vigili del fuoco e il guardrail, a ovest del mezzo dei Vigili del fuoco, varco nel guardrail sud, sosta davanti alla tenda
+    del posto medico avanzato (60% del percorso), giro sul prato, di nuovo il varco e arrivo accanto alla Misericordia, sull'asfalto: almeno 20 cm da mezzi, persone e guardrail */
+ const P1=[[8.4,77.35],[5.1,77.33],[4.15,77.12],[3.45,76.72],[3.2,76.15],[3.2,75.2],[4.99,73.5],[4.99,71.45],[4.35,70.55],[3.3,70.3],[2.25,70.5],[1.85,71.05],[2.3,71.72],[3.95,71.78],[4.99,72.65],[4.99,73.4],[3.7,74.6],[2.9,75.15],[1.2,75.17]];
  spinge(BAI,BAS,P1,q<.60?F3(q,.38,.49)*.6:.6+.4*F3(q,.60,.71),dt,s&&q>.38&&q<.72);
  spinge(BAR2,BAS2,[[12.2,73.3],[9.6,72],[7.6,70.6],[6.6,69.3]],F3(q,.48,.57),dt,s&&q>.48&&q<.72);
  /* affidato il ferito all'equipe dell'elisoccorso, il sanitario della Croce Rossa si sposta di lato */if(s&&q>=.72)vo2(BAS2,[[7.18,70.05],[6.1,71.1],[4.7,71.5]],F3(q,.72,.75),dt,PI,3.76,q<.82);
  MED.forEach((w,i)=>vo2(w,[[1.4+i,72],[2.8+i*3.3,69]],F3(q,.12,.19),dt,.6,3.76,s&&q>.08&&q<.82));
- VERDI.forEach((w,i)=>vo2(w,[[[10.3,78.9],[11.6,79]][i],[7.4-i*.5,79.7],[.4-i*.45,78.8],[-1-i*.4,77.4]],F3(q,.56+i*.006,.74+i*.01),dt,.6,3.76,s&&q>.56&&q<.88));vo2(ACCOGLI,[[-.7,74.65],[-1.2,77.3]],F3(q,.51,.62),dt,.35,3.76,s&&q>.48&&q<.89);
+ VERDI.forEach((w,i)=>vo2(w,[[[10.3,78.9],[11.6,79]][i],[7.4-i*.5,79.7],[.4-i*.45,78.8],[-.85-i*.7,77.42]],F3(q,.56+i*.006,.74+i*.01),dt,.6,3.76,s&&q>.56&&q<.88));/* chi accoglie i verdi aspetta un passo davanti a loro, non nello stesso punto */vo2(ACCOGLI,[[-.7,74.65],[-1.2,76.6]],F3(q,.51,.62),dt,.35,3.76,s&&q>.48&&q<.89);
  /* il ferito in codice giallo va in barella, con due sanitari, all'ambulanza della Croce Rossa: passa in diagonale fra Misericordia e Vigili del fuoco, attraversa il varco
     fra i coni e gira fino al portellone posteriore; la Croce Rossa sta a 25 cm dal guardrail e il cono sud della chiusura è a monte (x -6,2), fuori dallo spazio di carico */
  {const P=[[8,73.7],[4.42,73.72],[2.5,76.3],[.5,76.15],[-2.4,75.66],[-4.5,75.4],[-4.95,74.8],[-4.3,74]],k=F3(q,.60,.72),v2=s&&q>.60&&q<.72;spinge(BARG,SG1,P,k,dt,v2);spinge(BARG,SG2,P,k,dt,v2,-.95);if(!v2)BARG.visible=false}
