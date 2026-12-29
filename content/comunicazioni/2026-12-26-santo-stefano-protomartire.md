@@ -9,6 +9,7 @@ autore: "Gruppo Comunale Volontari PC Genzano"
 image: "/images/2026-12-26-santo-stefano-protomartire.webp"
 image_alt: "Famiglia italiana fa una passeggiata invernale tranquilla in un bosco dei Castelli Romani nel giorno di Santo Stefano"
 scadenza: "2026-12-27"
+archiviato: true
 area: "Lazio"
 allegati: []
 draft: false

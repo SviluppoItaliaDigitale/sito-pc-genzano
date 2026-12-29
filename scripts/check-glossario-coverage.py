@@ -47,6 +47,7 @@ SIGLE_BLACKLIST = {
     # nomi propri di paese/licenza/fonte che non sono sigle PC da spiegare
     "USA",  # nome di paese, non una sigla da glossario PC
     "ARE",  # parola inglese ("Where ARE U", app 112 nelle pagine tradotte), non una sigla
+    "ALFA",  # nome proprio dell'associazione di Aprilia (FEPIVOL) e nominativo degli oggetti stampati in 3D, non una sigla da spiegare
     "REAS",  # nome di un salone fieristico (REAS, Montichiari), citato solo negli articoli sull'evento
     "FAO",  # agenzia ONU nominata per esteso nei testi (Giornata dell'alimentazione), non sigla di PC
     "FAQ",  # link a /faq/ nel testo, pagina già linkata e autoesplicativa

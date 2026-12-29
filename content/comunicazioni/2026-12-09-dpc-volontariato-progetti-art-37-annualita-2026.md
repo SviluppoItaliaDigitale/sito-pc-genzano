@@ -43,5 +43,5 @@ L'articolo sarà aggiornato quando il Dipartimento pubblicherà il decreto.
 
 ## Per approfondire
 
-- [Dipartimento della Protezione Civile — Volontariato: modalità di presentazione dei progetti previsti dall'art. 37 per l'annualità 2026](https://www.protezionecivile.gov.it/it/notizia/volontariato-modalita-di-presentazione-dei-progetti-previsti-dallart-37-del-codice-della-protezione-civile-lannualita-2026/), notizia del 9 dicembre 2026.
+- [Dipartimento della Protezione Civile — Volontariato: presentazione dei progetti ex art. 37 del Codice per il 2026](https://www.protezionecivile.gov.it/it/notizia/volontariato-presentazione-dei-progetti-ex-art-37-del-codice-il-2026/), notizia del 9 dicembre 2026.
 - [Codice della protezione civile — D.Lgs. 1/2018](https://www.protezionecivile.gov.it/it/normativa/decreto-legislativo-n-1-del-2-gennaio-2018--codice-della-protezione-civile/).
