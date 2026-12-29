@@ -55,7 +55,7 @@ const SPED={alluvione:{m:[['vvf',23,-5.7,0,'tel'],['pl',27.8,-4.8,0,'av'],['jeep
 /* squadre già in scena, nascoste finché i mezzi non arrivano */
 for(const id in SQD){const o=SQD[id].mesh(S);(PRES[id]||(PRES[id]=[])).push(o)}
 /* niente alberi dove si fermano i mezzi */
-for(const k in AL){const a=AL[k];let c=0;a.l.forEach(([x,,z],i)=>{if(Object.values(SPED).some(e=>e.m.some(m=>hypot(m[1]-x,m[2]-z)<2.4))||RACC.some(v=>dl(x,z,v)<1.9)||Math.hypot(x-5,z-62.9)<5){OB.position.set(0,-90,0);OB.scale.setScalar(.001);OB.updateMatrix();a.m.setMatrixAt(i,OB.matrix);c=1}});if(c)a.m.instanceMatrix.needsUpdate=true}
+for(const k in AL){const a=AL[k];let c=0;a.l.forEach(([x,,z],i)=>{if(Object.values(SPED).some(e=>e.m.some(m=>hypot(m[1]-x,m[2]-z)<2.4))||RACC.some(v=>dl(x,z,v)<1.9)||Math.hypot(x-9.5,z-60.6)<5.6){OB.position.set(0,-90,0);OB.scale.setScalar(.001);OB.updateMatrix();a.m.setMatrixAt(i,OB.matrix);c=1}});if(c)a.m.instanceMatrix.needsUpdate=true}
 const FERM=[];{const m={};for(const id in SPED)SPED[id].m.forEach(a=>{const f=(PRES[id]||[]).find(o=>o.mezzo&&hypot(o.position.x-a[1],o.position.z-a[2])<1.6);a.fisso=f});void m}
 /* Le squadre specialistiche modellate direttamente nella scena non sono duplicate.
    Per gli altri equipaggi indichiamo tragitti pedonali e due postazioni di lavoro,
@@ -207,7 +207,7 @@ const CODO=Array.from({length:3},(_,i)=>{const g=gr(0,-60,0);nb(g,b=>auto(b,0,0,
 const AGI=[fg(DPS,'av'),fg(DPL,'av')];
 /* Il decollo sanitario avviene soltanto dopo la presa in carico; elicottero distinto da quello di montagna. */
 const ELIINC=elis.clone(true);S.add(ELIINC);const rotINC=ELIINC.children[elis.children.indexOf(palE)];
-const EIY=H(5,62.9)+1.08,LANDI=gr(5,H(5,62.9)+.06,62.9);
+/* piazzola lontana dalla tenda del posto medico avanzato */const EIY=H(9.5,60.6)+1.08,LANDI=gr(9.5,H(9.5,60.6)+.06,60.6);
 nb(LANDI,b=>{b.cyl('#dfe3e8',0,0,0,2.7,.035);b.cyl('#45505c',0,.035,0,2.5,.04);for(const x of[-.48,.48])b.box('#fff',x,.08,0,.2,.04,1.4);b.box('#fff',0,.08,0,1.1,.04,.2)});
 const HMED=fg({...medO,c:'#d3202a',g:'#d3202a',v:'#f4f6f8'},'man'),RICEVI=fg(infO,'man'),BARH=barella(cit(5),'#f2c94c'),SPH=fg({...medO,c:'#d3202a',g:'#d3202a'}),SP2H=fg(infO);
 const VERDI=[fg(cit(2)),fg(cit(3))],BARG=barella(cit(4),'#f2c94c'),SG1=fg(MISE),SG2=fg({...MISE,lu:1}),ACCOGLI=fg({...DCR},'ind');
@@ -232,22 +232,22 @@ scena('incidente',64,[.08,.22,.38,.48,.60,.71,.83,.94],['Tamponamento fra più m
  {const P=[[8,73.7],[6.4,74.5],[3,74.6],[-.2,74.4],[-2.9,73.2]],k=F3(q,.60,.72),v2=s&&q>.60&&q<.72;spinge(BARG,SG1,P,k,dt,v2);spinge(BARG,SG2,P,k,dt,v2,-.95);if(!v2)BARG.visible=false}
  amI.visible=s&&q>.72&&q<.91;guida2(amI,[[2,72.9],[-2,72.8],[-14,72.4],[-34,66.5]],E3(F3(q,.72,.91)),undefined,dt);
  if(PA.id==='incidente'&&PA.s===2){const f=PA.f&&PA.f[1];if(f)f.g.visible=s?q<.72:true}
- const P0=[9,20,43],A=[5,EIY,62.9],B=[OX+7,OY+1.08,OZ+10.6],up=E3(F3(q,.765,.835)),down=E3(F3(q,.835,.94)),in1=E3(F3(q,.60,.70));
+ const P0=[9,20,43],A=[9.5,EIY,60.6],B=[OX+7,OY+1.08,OZ+10.6],up=E3(F3(q,.765,.835)),down=E3(F3(q,.835,.94)),in1=E3(F3(q,.60,.70));
  let p=[mix(P0[0],A[0],in1),mix(P0[1],A[1],in1),mix(P0[2],A[2],in1)];
  if(q>=.765&&q<.835){p=[mix(A[0],B[0],up),mix(A[1],28,sin(up*PI/2)),mix(A[2],B[2],up)]}
  else if(q>=.835){p=[B[0],mix(28,B[1],down),B[2]]}
  ELIINC.visible=s&&q>.60;ELIINC.position.set(...p);/* nel decollo la camera segue l'elicottero, agganciata al suo centro */if(s&&q>.765&&q<.835&&dt>0&&regiaAutomatica()){D.x=C.x=p[0];D.y=C.y=p[1];D.z=C.z=p[2];D.r=max(D.r,22)}ELIINC.rotation.y=q>.765&&q<.835?Math.atan2(-(B[2]-A[2]),B[0]-A[0]):-.2;if(rotINC)rotINC.rotation.y=t*(q>.60&&q<.94?22:0);
  LANDI.visible=s&&q>.58&&q<.94;
- vo2(HMED,[[5.9,65],[6.7,66.4],[6.5,68.3]],F3(q,.70,.725),dt,.2,H,s&&q>.70&&q<.745);
+ vo2(HMED,[[9.4,63],[8,65.6],[6.5,68.3]],F3(q,.70,.725),dt,.2,H,s&&q>.70&&q<.745);
  /* Il paziente rimane sulla stessa barella nel passaggio dalla PMA all'elicottero. */
  SPH.g.visible=false;
  /* Consegna al personale ospedaliero dopo l'atterraggio. */
  const ph=F3(q,.94,1);spinge(BARH,SP2H,[[OX+7,OZ+10.6],[OX+5.9,OZ+7.7],[OX+2.6,OZ+5.6]],ph,dt,s&&q>.94);vo2(RICEVI,[[OX+1.6,OZ+5.7],[OX+2.2,OZ+5.7]],F3(q,.92,.97),dt,.2,OY,s&&q>.92);
  if(q<=.94)SP2H.g.visible=false;
  /* spinge applicato alla consegna riutilizza la stessa barella; prima dell'atterraggio mantiene la posizione al punto di carico */
- if(s&&q>.71&&q<.765)spinge(BARH,SPH,[[6.6,69.3],[7.5,66.3],[6.1,64],[5.3,63]],F3(q,.71,.765),dt,true);
+ if(s&&q>.71&&q<.765)spinge(BARH,SPH,[[6.6,69.3],[7.8,66.3],[9.2,63.4],[9.6,60.9]],F3(q,.71,.765),dt,true);
  if(!s||q>=.765&&q<=.94)BARH.visible=false;
- },{arr:.08,cam:{2:{x:10,y:4.7,z:75.2,r:22,t:.12,p:.93},3:{x:10,y:4.6,z:75.2,r:16,t:.15,p:.95},4:{x:4,y:4.8,z:70,r:18,t:.1,p:1.02},5:{x:5,y:5.7,z:65.7,r:20,t:.1,p:.91},6:{x:5.2,y:5,z:64.2,r:20,t:.15,p:.95},7:{x:OX+3,y:7,z:OZ+4,r:25,t:.3,p:.93},8:{x:10,y:4.9,z:75,r:26,t:.1,p:.9}}});
+ },{arr:.08,cam:{2:{x:10,y:4.7,z:75.2,r:22,t:.12,p:.93},3:{x:10,y:4.6,z:75.2,r:16,t:.15,p:.95},4:{x:4,y:4.8,z:70,r:18,t:.1,p:1.02},5:{x:8.5,y:5.7,z:63.4,r:20,t:.1,p:.91},6:{x:9,y:5,z:62,r:20,t:.15,p:.95},7:{x:OX+3,y:7,z:OZ+4,r:25,t:.3,p:.93},8:{x:10,y:4.9,z:75,r:26,t:.1,p:.9}}});
 
 /* ===== 29 Ordigno bellico ===== */
 nb(S,b=>{const y=3.72;b.cyl('#6b4a2c',-74,y-.04,10,2.1,.08);b.cyl('#4f3620',-74,y-.02,10,1.5,.08);for(let i=0;i<16;i++){const a=i/16*TAU;if(a>1&&a<2.2)continue;b.a('ico','#8a6238',-74+cos(a)*2,y+.1,10+sin(a)*2,.42,.32,.42,0,i,0,.4)}

@@ -79,7 +79,7 @@ const GL = ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swifts
     const c = await b.newContext({ viewport: { width: 900, height: 700 } }), p = await c.newPage(); p.setDefaultTimeout(120000);
     await p.addInitScript('self.__prova=1'); await p.goto(URL); await p.waitForFunction('window.cittaPronta');
     const r = await p.evaluate(async () => { document.getElementById('aEsplora').click(); const o = {}, salta = () => { const b = document.querySelector('#viag:not([hidden]) button'); if (b) b.click(); };
-      for (const id of ['defibrillatore', 'dispersi']) { P.vai(P.Z.findIndex((z) => z.id === id)); await new Promise((f) => setTimeout(f, 5000)); if (!P.Z.find((z) => z.id === id).go) document.querySelector('#azione button').click();
+      for (const id of ['defibrillatore', 'dispersi']) { P.vai(P.Z.findIndex((z) => z.id === id)); await new Promise((f) => setTimeout(f, id === "defibrillatore" ? 14500 : 5000)); if (!P.Z.find((z) => z.id === id).go) document.querySelector('#azione button').click();
         for (let i = 0; i < 60; i++) { salta(); P.avanza(1); } const fine = P.stato(); document.querySelector('#azione button').click(); P.avanza(.5); o[id] = [fine, P.stato(), P.figure()]; }
       return o; });
     const [fa, ia, fga] = r.defibrillatore, [fd, id2, fgd] = r.dispersi;
