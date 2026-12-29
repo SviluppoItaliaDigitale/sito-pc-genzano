@@ -142,7 +142,7 @@ EMERGENZE = [
   "Non lo tocchi e non lo sposti. Ti allontani e lo dici subito a un adulto.",
   "/formazione/schede-stampabili/oggetti-prima-di-raccogliere-primaria/"),
  ("Fa molto caldo e ti gira la testa. Che cosa fai?",
-  "Ti metti all'ombra o al fresco, bevi acqua e lo dici a un adulto: se non ti passa, l'adulto chiama il 112.",
+  "Vai all'ombra e lo dici a un adulto. Se sei ben sveglio, bevi a piccoli sorsi. Se non ti passa, l'adulto chiama il 112. Se uno è confuso o sviene: l'adulto chiama il 112 e lo rinfresca subito con teli bagnati e aria, senza dargli da bere.",
   "/rischi-prevenzione/ondate-di-calore/"),
  ("Squilla il telefono di casa e non c'è nessun adulto. Che cosa fai?",
   "Non rispondi se non sai chi chiama. Chiami un familiare al numero che sai a memoria, quello scritto nel piano della tua famiglia.",
