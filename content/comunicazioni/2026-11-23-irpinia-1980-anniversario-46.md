@@ -19,7 +19,7 @@ Il **23 novembre 1980**, alle **19:34**, un terremoto di **magnitudo 6.9** colp√
 ## Il sisma
 
 ### I dati tecnici
-- **magnitudo**: 6.9 (scala Richter);
+- **magnitudo**: momento (Mw) 6.9;
 - **epicentro**: Conza della Campania;
 - **profondit√†**: 18 km;
 - **durata**: circa 90 secondi;
