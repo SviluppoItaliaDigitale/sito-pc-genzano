@@ -2234,3 +2234,7 @@ short
 ondametrica
 global
 road
+focaccina
+focaccine
+tangram
+statues
