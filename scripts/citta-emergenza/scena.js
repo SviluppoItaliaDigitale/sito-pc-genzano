@@ -27,7 +27,10 @@ $('bElenco').onclick=apriElenco;$('eChiudi').onclick=()=>dlg.close?dlg.close():d
 let ren;
 /* se il 3D non parte, l'errore arriva allo script in fondo alla pagina, che mostra stabilmente la versione testuale */
 ren=new T.WebGLRenderer({canvas:$('scena'),antialias:true,powerPreference:'high-performance'});
-const leg=tel||(navigator.deviceMemory||8)<=4;let tetto1=1;const prMax=()=>tetto1*min(devicePixelRatio||1,tel?1.75:2,Math.sqrt((leg?1.9e6:3.7e6)/(innerWidth*innerHeight)));let pr=prMax();ren.setPixelRatio(pr);
+const leg=tel||(navigator.deviceMemory||8)<=4;let tetto1=1;
+const prBase=()=>min(devicePixelRatio||1,tel?1.75:2,Math.sqrt((leg?1.9e6:3.7e6)/(innerWidth*innerHeight)));
+/* Su PC/LIM un pixel della scena per ogni pixel CSS come minimo: niente ingrandimento di un canvas sfocato. */
+const prMax=()=>tel?tetto1*prBase():max(1,tetto1*prBase());let pr=prMax();ren.setPixelRatio(pr);
 ren.shadowMap.enabled=true;ren.shadowMap.type=T.PCFSoftShadowMap;ren.shadowMap.autoUpdate=false;
 ren.toneMapping=T.ACESFilmicToneMapping;ren.toneMappingExposure=1.08;
 const S=new T.Scene(),cam=new T.PerspectiveCamera(32,1,1,900);
@@ -720,8 +723,8 @@ const griglia=gr(.29,.05,-.19,trasp);nb(griglia,b=>{for(let i=0;i<5;i++)b.box('#
 const bimbaO={c:'#3b8f5a',g:'#34435e',pe:'#f0c9a4',h:'#6b4426',lu:1,s:.85},bimba=viv(b=>persona(b,0,0,0,0,{...bimbaO,k:'por'})),bimbaF=gr(0,-60,0);nb(bimbaF,b=>persona(b,0,0,0,0,{...bimbaO,k:'gin'}));
 /* 21 IT-alert */
 const tele=gr(48,3.8,-2.4);nb(tele,b=>{b.box('#1a1d22',0,.2,0,3.1,6,.34);b.box('#3a3f46',0,.14,0,3.22,.14,.42);b.box('#3a3f46',0,6.12,0,3.22,.14,.42)});
-const sch=cassa('12:00',2.8,5.6,0,3.2,.18,0,'#16324f','#9fc3e6',tele,1),msg=(()=>{const c=document.createElement('canvas');c.width=560;c.height=700;const g=c.getContext('2d');g.fillStyle='#fff';g.beginPath();g.roundRect(0,0,560,700,40);g.fill();g.fillStyle='#c44a00';g.beginPath();g.roundRect(0,0,560,130,[40,40,0,0]);g.fill();g.fillStyle='#fff';g.font='700 66px "Titillium Web",Arial';g.textAlign='center';g.fillText('IT-alert',280,88);g.fillStyle='#14253d';g.font='700 52px "Titillium Web",Arial';g.fillText('MESSAGGIO',280,225);g.fillText('DI ESEMPIO',280,285);g.font='400 42px "Titillium Web",Arial';['Leggi tutto il testo','e segui le indicazioni','delle autorità.','Avvisa chi ti è vicino.'].forEach((t,i)=>g.fillText(t,280,380+i*62));
- const t=new T.CanvasTexture(c);t.colorSpace=T.SRGBColorSpace;t.anisotropy=8;const m=new T.Mesh(new T.PlaneGeometry(2.6,3.25),new T.MeshBasicMaterial({map:t,transparent:true}));m.position.set(0,3.1,.21);tele.add(m);return m})();
+const sch=cassa('12:00',2.8,5.6,0,3.2,.18,0,'#16324f','#9fc3e6',tele,1),msg=(()=>{const c=document.createElement('canvas'),scala=tel?1:2;c.width=560*scala;c.height=700*scala;const g=c.getContext('2d');g.scale(scala,scala);g.fillStyle='#fff';g.beginPath();g.roundRect(0,0,560,700,40);g.fill();g.fillStyle='#c44a00';g.beginPath();g.roundRect(0,0,560,130,[40,40,0,0]);g.fill();g.fillStyle='#fff';g.font='700 66px "Titillium Web",Arial';g.textAlign='center';g.fillText('IT-alert',280,88);g.fillStyle='#14253d';g.font='700 52px "Titillium Web",Arial';g.fillText('MESSAGGIO',280,225);g.fillText('DI ESEMPIO',280,285);g.font='400 42px "Titillium Web",Arial';['Leggi tutto il testo','e segui le indicazioni','delle autorità.','Avvisa chi ti è vicino.'].forEach((t,i)=>g.fillText(t,280,380+i*62));
+ const t=new T.CanvasTexture(c);t.colorSpace=T.SRGBColorSpace;t.anisotropy=8;const m=new T.Mesh(new T.PlaneGeometry(2.6,3.25),new T.MeshBasicMaterial({map:t,transparent:true,toneMapped:false}));m.position.set(0,3.1,.21);tele.add(m);return m})();
 nb(S,b=>{const y=3.72;b.cyl('#d5d9dd',48,3.5,-1,4.3,.26);[[46,.4,2.6,1],[47.2,1.3,3,0],[49.3,1.1,-2.8,1],[50.3,.1,-2.5,0]].forEach(([x,z,r,l],i)=>{persona(b,x,y,z,r,{k:'av',lu:l,s:i===1?.8:1});b.box('#111',x+sin(r)*.36,y+.62,z+cos(r)*.36,.1,.18,.03,r)});persona(b,48.2,y,1.9,.4,{c:'#d9d4c7',h:'#d8d8d8'})});
 const cerc=[0,1,2].map(()=>{const m=new T.Mesh(new T.TorusGeometry(1,.02,8,48),new T.MeshBasicMaterial({color:'#ffffff',transparent:true}));m.position.set(48,7,-2.5);S.add(m);return m});
 /* 22 defibrillatore */
@@ -1039,11 +1042,31 @@ function etichette(){if(!sel)ORD.forEach((z,i)=>{V.set(z.p[0],z.y,z.p[1]).projec
  else if(sel===Z[1])KIT.forEach(({g,e,i})=>{const q=Z[1].q>.8;e.hidden=!q;if(q){g.getWorldPosition(V);V.y+=i===3?1.15:-.22;V.project(cam);e.style.transform=`translate(-50%,0) translate(${(V.x+1)*W/2}px,${(1-V.y)*HH/2}px)`}})}
 function targaGas(){const v=sel===Z[15]&&!partita;tarG.hidden=!v;if(!v)return;const q=Z[15].q,k=q<.2?0:q<.93?1:2;tarG.textContent=['Gas in casa: pericolo','Il gas sta uscendo','Aria pulita'][k];tarG.style.background=['#b3121d','#9a4300','#0b6b34'][k];V.set(GX,GY+3.35,GZ-.2).project(cam);tarG.style.transform=`translate(-50%,-100%) translate(${(V.x+1)*W/2}px,${(1-V.y)*HH/2}px)`}
 function disegna(){ren.render(S,cam)}
-let pt=0,ombre=1;
-function ciclo(n){requestAnimationFrame(ciclo);const dt=min(.05,(n-pt)/1000||.016);const vero=n-pt;pt=n;stato(pausa?0:dt);telecamera(dt);if(fr0++%(tel?3:2)===0)ren.shadowMap.needsUpdate=true;disegna();etichette();targaGas();
- if(fr0>8&&vero<8000&&!document.hidden){lento=mix(lento,vero>40?1:0,1-exp(-min(vero,900)/2200));if(lento>.7){lento=0;if(tetto1>.45){tetto1*=.78;ridim()}else if(ombre){ombre=0;sole.castShadow=false}}}}
+let pt=0,ombre=1,veloce=0;
+function adattaQualita(vero){
+ if(vero<=0||vero>=8000||document.hidden)return;
+ lento=mix(lento,vero>40?1:0,1-exp(-min(vero,900)/2200));
+ if(lento>.7){lento=0;veloce=0;
+  /* Su PC ridurre prima la frequenza delle ombre, poi solo il sovracampionamento. */
+  if(!tel&&ombre===1){ombre=2;return}
+  if(tetto1>.45&&(tel||pr>1.01)){tetto1*=.78;ridim()}
+  else if(ombre){ombre=0;sole.castShadow=false;ren.shadowMap.needsUpdate=true}
+  return
+ }
+ if(!tel){
+  /* I cali transitori non diventano permanenti: recupero graduale dopo circa 13 s fluidi. */
+  veloce=mix(veloce,vero<25?1:0,1-exp(-min(vero,900)/8000));
+  if(veloce>.8){veloce=0;const obiettivo=max(1,prBase());
+   if(pr<obiettivo-.01){tetto1=min(1,max(tetto1*1.18,1.08/prBase()));ridim()}
+   else if(ombre===0){ombre=2;sole.castShadow=true;ren.shadowMap.needsUpdate=true}
+   else if(ombre===2)ombre=1
+  }
+ }
+}
+function ciclo(n){requestAnimationFrame(ciclo);const dt=min(.05,(n-pt)/1000||.016);const vero=n-pt;pt=n;stato(pausa?0:dt);telecamera(dt);if(fr0++%(tel?3:ombre===2?6:2)===0&&ombre)ren.shadowMap.needsUpdate=true;disegna();etichette();targaGas();
+ if(fr0>8)adattaQualita(vero)}
 ridim();Object.assign(C,{r:D.r*(calmo?1:1.35),t:calmo?D.t:D.t-.7});if(!calmo)for(let i=0;i<60;i++)stato(.05);else for(let i=0;i<60;i++)stato(.05);
 $('attesa').hidden=true;window.cittaPronta=1;daHash();if(!sel)mostraAvvio();
-if(self.__prova)self.P={Z,C,D,tragitti:()=>Object.keys(SPED).flatMap(id=>SPED[id].m.map((a,i)=>{const P=flotta(id,i,a).P,f=P.map(([x,z])=>min(...STRADE.map(v=>dl(x,z,v))));return[id+' '+a[0],P.length,max(...f.slice(2,-2)),f[0],f[f.length-1],min(...P.map(([x,z])=>hypot(x-Z.find(q=>q.id==='incendio').p[0],z-Z.find(q=>q.id==='incendio').p[1]))),!!a.fisso]})),vai:n=>vai(n===null?null:Z[n]),avanza:(s)=>{for(let i=0;i<s*20;i++){stato(.05);telecamera(.05)}ren.shadowMap.needsUpdate=true;disegna();etichette();targaGas()},attiva:(n,v)=>attiva(Z[n],v),info:()=>ren.info.render,suoni:SU.prova,disperso:()=>dispT};
+if(self.__prova)self.P={Z,C,D,tragitti:()=>Object.keys(SPED).flatMap(id=>SPED[id].m.map((a,i)=>{const P=flotta(id,i,a).P,f=P.map(([x,z])=>min(...STRADE.map(v=>dl(x,z,v))));return[id+' '+a[0],P.length,max(...f.slice(2,-2)),f[0],f[f.length-1],min(...P.map(([x,z])=>hypot(x-Z.find(q=>q.id==='incendio').p[0],z-Z.find(q=>q.id==='incendio').p[1]))),!!a.fisso]})),vai:n=>vai(n===null?null:Z[n]),avanza:(s)=>{for(let i=0;i<s*20;i++){stato(.05);telecamera(.05)}ren.shadowMap.needsUpdate=true;disegna();etichette();targaGas()},attiva:(n,v)=>attiva(Z[n],v),info:()=>ren.info.render,suoni:SU.prova,disperso:()=>dispT,nitidezza:(ms,passi=1)=>{if(ms)for(let i=0;i<passi;i++)adattaQualita(ms);return{pr,ombre,larghezza:ren.domElement.width,altezza:ren.domElement.height,texture:[msg.material.map.image.width,msg.material.map.image.height],tel}}};
 else requestAnimationFrame(ciclo);
 }
