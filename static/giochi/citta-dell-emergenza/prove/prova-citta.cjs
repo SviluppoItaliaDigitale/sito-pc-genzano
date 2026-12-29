@@ -16,10 +16,9 @@ const GL = ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swifts
     await p.addInitScript('self.__prova=1'); // ferma il ciclo di disegno: la prova dura poco anche senza scheda grafica
     const n = w + ' px: ';
     await p.goto(URL); await p.waitForFunction('window.cittaPronta');
-    // Un calo di frame non deve mai rendere sfocato l'intero modello su PC/LIM.
-    const nitido = await p.evaluate(() => { const iniziale=P.nitidezza(), lenta=iniziale.tel?iniziale:P.nitidezza(70,600), fluida=iniziale.tel?iniziale:P.nitidezza(16,8000); return {iniziale,lenta,fluida,w:innerWidth,h:innerHeight}; });
-    if (!nitido.iniziale.tel) { ok(nitido.lenta.larghezza >= nitido.w && nitido.lenta.altezza >= nitido.h, n + 'canvas 3D sotto la risoluzione CSS'); ok(nitido.fluida.pr >= nitido.iniziale.pr - .02, n + 'nitidezza non recuperata'); ok(nitido.fluida.ombre===1, n + 'ombre non recuperate'); ok(nitido.iniziale.texture.join('x')==='1120x1400', n + 'texture IT-alert non nitida'); }
-    else ok(nitido.iniziale.texture.join('x')==='560x700', n + 'texture mobile imprevista');
+    // Un calo di frame non deve mai rendere sfocato l'intero modello, su PC, LIM e telefono.
+    const nitido = await p.evaluate(() => { const iniziale=P.nitidezza(), lenta=P.nitidezza(70,600), fluida=P.nitidezza(16,8000); return {iniziale,lenta,fluida,w:innerWidth,h:innerHeight}; });
+    ok(nitido.lenta.larghezza >= nitido.w && nitido.lenta.altezza >= nitido.h, n + 'canvas 3D sotto la risoluzione CSS'); ok(nitido.fluida.pr >= nitido.iniziale.pr - .02, n + 'nitidezza non recuperata'); ok(nitido.fluida.ombre===1, n + 'ombre non recuperate'); ok(nitido.iniziale.texture.join('x')===(nitido.iniziale.tel?'560x700':'1120x1400'), n + 'texture IT-alert imprevista');
     ok(await p.isVisible('#aGioca'), n + 'manca il pulsante aGioca'); await p.evaluate(() => document.getElementById('aGioca').click()); ok(await p.evaluate(() => !!document.querySelector('.risp button') && !!document.querySelector('.come')), n + 'dalla schermata d’inizio il gioco non parte');
     await p.evaluate(() => { location.reload(); }); await p.waitForTimeout(500); await p.waitForFunction('window.cittaPronta');
     ok(await p.isVisible('#aEsplora'), n + 'manca il pulsante aEsplora'); await p.evaluate(() => document.getElementById('aEsplora').click()); ok(await p.evaluate(() => document.getElementById('avvio').hidden && document.querySelectorAll('.guida').length === 1), n + 'dopo «Esplora» manca l’invito a toccare un numero');

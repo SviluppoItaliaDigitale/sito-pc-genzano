@@ -29,8 +29,9 @@ let ren;
 ren=new T.WebGLRenderer({canvas:$('scena'),antialias:true,powerPreference:'high-performance'});
 const leg=tel||(navigator.deviceMemory||8)<=4;let tetto1=1;
 const prBase=()=>min(devicePixelRatio||1,tel?1.75:2,Math.sqrt((leg?1.9e6:3.7e6)/(innerWidth*innerHeight)));
-/* Su PC/LIM un pixel della scena per ogni pixel CSS come minimo: niente ingrandimento di un canvas sfocato. */
-const prMax=()=>tel?tetto1*prBase():max(1,tetto1*prBase());let pr=prMax();ren.setPixelRatio(pr);
+/* Ovunque un pixel della scena per ogni pixel CSS come minimo: niente ingrandimento di un canvas sfocato. Vale anche per i telefoni
+   e per le finestre basse dei PC (meno di 600 px), che la pagina impagina come un telefono. */
+const prMax=()=>max(1,tetto1*prBase());let pr=prMax();ren.setPixelRatio(pr);
 ren.shadowMap.enabled=true;ren.shadowMap.type=T.PCFSoftShadowMap;ren.shadowMap.autoUpdate=false;
 ren.toneMapping=T.ACESFilmicToneMapping;ren.toneMappingExposure=1.08;
 const S=new T.Scene(),cam=new T.PerspectiveCamera(32,1,1,900);
@@ -1061,23 +1062,21 @@ function adattaQualita(vero){
  if(vero<=0||vero>=8000||document.hidden)return;
  lento=mix(lento,vero>40?1:0,1-exp(-min(vero,900)/2200));
  if(lento>.7){lento=0;veloce=0;
-  /* Su PC ridurre prima la frequenza delle ombre, poi solo il sovracampionamento. */
-  if(!tel&&ombre===1){ombre=2;return}
-  if(tetto1>.45&&(tel||pr>1.01)){tetto1*=.78;ridim()}
+  /* Ridurre prima la frequenza delle ombre, poi solo il sovracampionamento. */
+  if(ombre===1){ombre=2;return}
+  if(tetto1>.45&&pr>1.01){tetto1*=.78;ridim()}
   else if(ombre){ombre=0;sole.castShadow=false;ren.shadowMap.needsUpdate=true}
   return
  }
- if(!tel){
-  /* I cali transitori non diventano permanenti: recupero graduale dopo circa 13 s fluidi. */
-  veloce=mix(veloce,vero<25?1:0,1-exp(-min(vero,900)/8000));
-  if(veloce>.8){veloce=0;const obiettivo=max(1,prBase());
-   if(pr<obiettivo-.01){tetto1=min(1,max(tetto1*1.18,1.08/prBase()));ridim()}
-   else if(ombre===0){ombre=2;sole.castShadow=true;ren.shadowMap.needsUpdate=true}
-   else if(ombre===2)ombre=1
-  }
+ /* I cali transitori non diventano permanenti: recupero graduale dopo circa 13 s fluidi. */
+ veloce=mix(veloce,vero<25?1:0,1-exp(-min(vero,900)/8000));
+ if(veloce>.8){veloce=0;const obiettivo=max(1,prBase());
+  if(pr<obiettivo-.01){tetto1=min(1,max(tetto1*1.18,1.08/prBase()));ridim()}
+  else if(ombre===0){ombre=2;sole.castShadow=true;ren.shadowMap.needsUpdate=true}
+  else if(ombre===2)ombre=1
  }
 }
-function ciclo(n){requestAnimationFrame(ciclo);const dt=min(.05,(n-pt)/1000||.016);const vero=n-pt;pt=n;stato(pausa?0:dt);telecamera(dt);if(fr0++%(tel?3:ombre===2?6:2)===0&&ombre)ren.shadowMap.needsUpdate=true;disegna();etichette();targaGas();
+function ciclo(n){requestAnimationFrame(ciclo);const dt=min(.05,(n-pt)/1000||.016);const vero=n-pt;pt=n;stato(pausa?0:dt);telecamera(dt);if(fr0++%(ombre===2?6:tel?3:2)===0&&ombre)ren.shadowMap.needsUpdate=true;disegna();etichette();targaGas();
  if(fr0>8)adattaQualita(vero)}
 ridim();Object.assign(C,{r:D.r*(calmo?1:1.35),t:calmo?D.t:D.t-.7});if(!calmo)for(let i=0;i<60;i++)stato(.05);else for(let i=0;i<60;i++)stato(.05);
 $('attesa').hidden=true;window.cittaPronta=1;daHash();if(!sel)mostraAvvio();
