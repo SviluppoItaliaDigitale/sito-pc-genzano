@@ -58,6 +58,13 @@ const GL = ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swifts
     ok(await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth), n + 'pagina più larga dello schermo');
     ok(!errori.length, n + errori.join(' | ')); await c.close();
   }
+  
+  { // persona dispersa: il recupero arriva in fondo anche se si preme il pulsante prima che partano i mezzi
+    const c = await b.newContext({ viewport: { width: 700, height: 500 } }), p = await c.newPage(); p.setDefaultTimeout(120000);
+    await p.addInitScript('self.__prova=1'); await p.goto(URL); await p.waitForFunction('window.cittaPronta');
+    const k = await p.evaluate(() => { document.getElementById('aEsplora').click(); P.vai(P.Z.findIndex((z) => z.id === 'dispersi')); P.avanza(1); document.querySelector('#azione button').click(); P.avanza(40); return P.disperso(); });
+    ok(k >= 1, 'persona dispersa: il recupero non arriva in fondo (' + k + ')'); await c.close();
+  }
   await b.close();
   // senza WebGL e senza JavaScript restano le indicazioni scritte
   const s = await chromium.launch({ args: ['--disable-gpu', '--disable-3d-apis'] });
