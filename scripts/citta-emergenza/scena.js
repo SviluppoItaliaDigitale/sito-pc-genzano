@@ -847,7 +847,7 @@ function inquadra(z){const[x,q]=z.p,[r,t,p]=z.cam;Object.assign(D,{x,z:q,y:H(x,q
 /* Il tour dei compiti è indipendente dai comandi della simulazione. */
 let ruoliAttivi=false,ruoliIndice=0;
 function cameraRuoliAttiva(){return ruoliAttivi&&PA.s!==1}
-function chiudiRuoli(rientra=true){ruoliAttivi=false;ruoliIndice=0;$('ruoliPannello').hidden=true;$('ruoliApri').textContent='Chi fa cosa?';$('ruoliApri').setAttribute('aria-expanded','false');if(rientra&&sel&&PA.s!==1)inquadra(sel)}
+function chiudiRuoli(rientra=true){ruoliAttivi=false;ruoliIndice=0;$('scheda').classList.remove('ruoli-aperti');$('ruoliPannello').hidden=true;$('ruoliApri').textContent='Chi fa cosa?';$('ruoliApri').setAttribute('aria-expanded','false');if(rientra&&sel&&PA.s!==1)inquadra(sel)}
 function riempiRuoli(z){const a=$('ruoliScelta');a.textContent='';(RUOLI[z.id]||[]).forEach((r,i)=>{const o=document.createElement('option');o.value=String(i);o.textContent=r[0];a.append(o)});$('ruoli').hidden=!a.options.length}
 const RUOLI_FONTI={ingv:'https://www.ingv.it/monitoraggio-e-infrastrutture/emergenze/emergenze-sismiche',mis:'https://www.ares118.it/carta-dei-servizi/il-servizio-118.html',cri:'https://www.ares118.it/carta-dei-servizi/il-servizio-118.html',sa:'https://www.cnsas.it/',ps:'https://poliziadistato.it/articolo/46-Stradale',pc:'https://volontariato.protezionecivile.gov.it/it/volontariato-di-protezione-civile/',jeep:'https://volontariato.protezionecivile.gov.it/it/volontariato-di-protezione-civile/',acqua:'https://volontariato.protezionecivile.gov.it/it/volontariato-di-protezione-civile/'};
 function mostraRuolo(indice){
@@ -863,7 +863,7 @@ function mostraRuolo(indice){
  $('ruoliNota').textContent=obiettivo?'Inquadratura della zona assegnata alla squadra.':'Questo compito può svolgersi anche fuori dalla scena inquadrata.';
  if(obiettivo){const[x,z1]=obiettivo;Object.assign(D,{x,y:H(x,z1)+1.4,z:z1,r:Math.max(11,14*quanto(z)),t:z.cam[1],p:1.04})}else inquadra(z);
 }
-$('ruoliApri').onclick=()=>{if(ruoliAttivi){chiudiRuoli();return}if(!sel)return;ruoliAttivi=true;$('ruoliPannello').hidden=false;$('ruoliApri').setAttribute('aria-expanded','true');$('ruoliApri').textContent='Chiudi i compiti';mostraRuolo(0)};
+$('ruoliApri').onclick=()=>{if(ruoliAttivi){chiudiRuoli();return}if(!sel)return;ruoliAttivi=true;$('scheda').classList.add('ruoli-aperti');$('ruoliPannello').hidden=false;$('ruoliApri').setAttribute('aria-expanded','true');$('ruoliApri').textContent='Chiudi i compiti';mostraRuolo(0)};
 $('ruoliScelta').onchange=e=>mostraRuolo(Number(e.target.value));
 $('ruoliPrima').onclick=()=>mostraRuolo(ruoliIndice-1);
 $('ruoliDopo').onclick=()=>mostraRuolo(ruoliIndice+1);
