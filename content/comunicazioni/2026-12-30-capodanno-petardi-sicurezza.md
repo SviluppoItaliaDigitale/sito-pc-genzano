@@ -35,10 +35,10 @@ Nessun territorio è esente: anche qui la notte di Capodanno porta con sé il ri
 
 ## L'ordinanza del Sindaco
 
-Il 29 dicembre 2026 il Sindaco ha firmato l'**ordinanza n. 30** sugli articoli pirotecnici. I divieti d'uso valgono dal 31 dicembre 2026 al 1 gennaio 2027. Il divieto di vendita vale già dalla pubblicazione, fino al 1 gennaio. Il testo è all'albo pretorio del Comune e in fondo a questa pagina.
+Il 29 dicembre 2026 il Sindaco ha firmato l'**ordinanza n. 30** sugli articoli pirotecnici. I divieti, di vendita e d'uso, valgono dal 31 dicembre 2026 al 1 gennaio 2027. Il testo è all'albo pretorio del Comune e in fondo a questa pagina.
 
 ### Che cosa vieta
-- **vendere**, in negozio e in forma ambulante, fuochi diversi da quelli consentiti: restano in vendita i fuochi di categoria F1, quelli di categoria F2 (esclusi petardi, petardi flash, doppi petardi, petardi saltellanti, sbruffi, mini razzetti, razzi e candele romane a tubi di lancio), i prodotti da gioco della categoria P1 e alcuni articoli della categoria T1 (bengala, fontane, fumogeni e coriandoli, nei limiti di carica indicati);
+- **vendere**, in negozio e in forma ambulante, fuochi diversi da quelli consentiti: restano in vendita i fuochi di categoria F1, quelli di categoria F2 (esclusi i petardi, i petardi flash, i doppi petardi e i petardi saltellanti con più di 150 milligrammi di massa attiva, e tutti gli sbruffi, i mini razzetti, i razzi e le candele romane a tubi di lancio), i prodotti da gioco della categoria P1 e alcuni articoli della categoria T1 (bengala, fontane, fumogeni e coriandoli, nei limiti di carica indicati);
 - **tenere** o vendere più di 50 chilogrammi netti di fuochi F1, F2 e P1 da gioco, per gli esercenti;
 - **usare** qualsiasi fuoco d'artificio in luogo pubblico, e anche in luogo privato se gli effetti possono ricadere su luoghi pubblici o su proprietà di terzi che non sono d'accordo;
 - **usare** in luoghi privati fuochi non in libera vendita senza la licenza dell'autorità di pubblica sicurezza (art. 57 del TULPS);

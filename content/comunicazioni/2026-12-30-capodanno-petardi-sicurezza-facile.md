@@ -41,7 +41,7 @@ L'ordinanza vieta:
 
 - usare fuochi d'artificio in strada, in piazza e nei luoghi pubblici
 - usare fuochi d'artificio anche in un luogo privato, se le scintille o i pezzi cadono su luoghi pubblici o sulle cose degli altri
-- vendere i petardi più forti, i razzi e le candele romane
+- vendere i petardi più forti, i razzi e le candele romane, dal 31 dicembre
 - dare fuochi F1 a chi ha meno di 14 anni
 - dare fuochi F2 a chi non ha 18 anni
 
