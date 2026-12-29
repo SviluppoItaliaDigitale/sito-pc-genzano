@@ -87,7 +87,7 @@ Il **29 dicembre 2026** il [Bollettino Ufficiale della Regione Lazio](https://ww
 - Le istanze ricevibili sono state **259**: **199** ammesse a contributo e **13** non ammesse.
 - Il contributo complessivo riconosciuto è di **1.303.185,11 euro**: 986.951,83 euro per le associazioni di volontariato (Allegato A) e 316.233,28 euro per i Gruppi comunali (Allegato B).
 - La Regione ha fissato un tetto per ogni progetto, in base alla classe di iscrizione all'Elenco territoriale: **8.000 euro** per la classe A, **7.500 euro** per la classe B, **12.000 euro** per la classe C.
-- Alcuni progetti sono stati ammessi solo dopo una rimodulazione, perché non coerenti con le tre misure del bando.
+- Secondo l'atto, alcuni progetti richiedevano una rimodulazione perché non coerenti con le tre misure del bando: per le classi A, B e C la Regione ha previsto di chiederla dove opportuno.
 
 Nell'Allegato B compare il **Comune di Genzano di Roma**, classe A, con un contributo di **8.000 euro**, pari al tetto previsto per la sua classe. La determinazione elenca gli importi e non descrive i progetti finanziati. Per il pagamento e la rendicontazione valgono le regole del bando riportate sopra.
 
