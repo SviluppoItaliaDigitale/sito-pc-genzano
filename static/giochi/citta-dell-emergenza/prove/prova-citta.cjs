@@ -11,7 +11,7 @@ const GL = ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swifts
   for (const [w, h] of [[1024, 768], [900, 700], [375, 740], [844, 390], [667, 375]]) {
     const c = await b.newContext({ viewport: { width: w, height: h }, hasTouch: true }), p = await c.newPage(), errori = [];
     p.setDefaultTimeout(120000);
-    p.on('pageerror', (e) => errori.push(e.message)); p.on('response', (r) => { if (r.status() > 399) errori.push(r.status() + ' ' + r.url()); });
+    p.on('pageerror', (e) => errori.push(e.message)); p.on('console', (m) => m.type() === 'error' && errori.push(m.text().slice(0, 200))); p.on('response', (r) => { if (r.status() > 399) errori.push(r.status() + ' ' + r.url()); });
     p.on('request', (r) => { if (!r.url().startsWith(new (require('url').URL)(URL).origin) && !r.url().startsWith('blob:') && !r.url().startsWith('data:')) errori.push('servizio esterno: ' + r.url()); });
     await p.addInitScript('self.__prova=1'); // ferma il ciclo di disegno: la prova dura poco anche senza scheda grafica
     const n = w + ' px: ';
@@ -57,6 +57,13 @@ const GL = ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swifts
     ok(!piccoli.length, n + 'comandi piccoli: ' + piccoli.join(', '));
     ok(await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth), n + 'pagina più larga dello schermo');
     ok(!errori.length, n + errori.join(' | ')); await c.close();
+  }
+  
+  { // persona dispersa: il recupero arriva in fondo anche se si preme il pulsante prima che partano i mezzi
+    const c = await b.newContext({ viewport: { width: 700, height: 500 } }), p = await c.newPage(); p.setDefaultTimeout(120000);
+    await p.addInitScript('self.__prova=1'); await p.goto(URL); await p.waitForFunction('window.cittaPronta');
+    const k = await p.evaluate(() => { document.getElementById('aEsplora').click(); P.vai(P.Z.findIndex((z) => z.id === 'dispersi')); P.avanza(1); document.querySelector('#azione button').click(); P.avanza(40); return P.disperso(); });
+    ok(k >= 1, 'persona dispersa: il recupero non arriva in fondo (' + k + ')'); await c.close();
   }
   await b.close();
   // senza WebGL e senza JavaScript restano le indicazioni scritte
