@@ -1,5 +1,4 @@
 ---
-# NON PUBBLICARE con il video attuale: a 0:25-0:29 la nonna, che dovrebbe essere confusa, sorride; a 0:30-0:45 si vede solo un panno sul polso. Serve anche il parere di medico-emergenza.
 title: "Flavio e il giorno più caldo: chiamare il 112 per la nonna"
 date: 2027-01-11T16:00:00+01:00
 description: "Un cartone animato di un minuto per i bambini: fa molto caldo, nonna Lina è confusa e Flavio chiama subito il 112, dice dove si trova e resta con lei."
@@ -19,7 +18,7 @@ social_citazione: "Prima respiro. Poi guardo. Poi so cosa fare."
 social_punti:
   - "Se con il caldo forte una persona è confusa si chiama subito il 112."
   - "Si dice che cosa succede, l'indirizzo e quante persone ci sono in casa."
-  - "La persona sta al fresco e si bagna la pelle con acqua fresca, mentre arrivano i soccorsi."
+  - "Al fresco, senza vestiti di troppo: si bagna la pelle con acqua fresca e si fa aria, fino all'arrivo dei soccorsi."
   - "Non si dà da bere a chi non è ben sveglio."
 ---
 
@@ -59,17 +58,18 @@ Il compito più importante del bambino è chiamare. Il resto lo fa seguendo la v
 2. Si dice il proprio nome, che cosa succede e l'indirizzo.
 3. Si risponde alle domande e si seguono le istruzioni.
 4. La persona sta al fresco, lontano dal sole.
-5. Le si bagna la pelle con acqua fresca, su tutto il corpo.
-6. Non le si dà da bere se non è ben sveglia.
-7. Si resta con lei e si chiude la telefonata solo quando lo dice l'operatore.
+5. Le si tolgono i vestiti di troppo, come il cardigan della nonna.
+6. Le si bagna la pelle con acqua fresca, su tutto il corpo, e le si fa aria.
+7. Non le si dà da bere se non è ben sveglia.
+8. Si resta con lei e si chiude la telefonata solo quando lo dice l'operatore.
 {{< /passi >}}
 
-**Per gli adulti:** con il caldo forte, confusione, agitazione, convulsioni o una persona sempre meno sveglia possono essere segni di un colpo di calore. È un'emergenza. Mentre arrivano i soccorsi si tolgono i vestiti in eccesso e si raffredda **tutto il corpo**, non solo i polsi o la fronte, con acqua fresca e aria.
+**Per gli adulti:** con il caldo forte, confusione, agitazione, convulsioni o una persona sempre meno sveglia possono essere segni di un colpo di calore. È un'emergenza. Mentre arrivano i soccorsi si tolgono i vestiti in eccesso e si raffredda **tutto il corpo**, non solo i polsi o la fronte, con acqua fresca e aria. Il raffreddamento continua fino all'arrivo dei soccorsi. Se la persona si addormenta o non risponde, ditelo subito all'operatore del 112 e seguite le sue istruzioni.
 
 ## Come usarlo in classe o a casa
 
 - Dite al bambino, prima del video, che la nonna della storia sarà curata.
-- Provate la telefonata con un telefono giocattolo, compreso l'indirizzo di casa.
+- Fate per finta la telefonata, senza comporre davvero il numero: il bambino dice il suo nome, che cosa succede e l'indirizzo di casa.
 - Scrivete insieme l'indirizzo e il 112 su un foglio e appendetelo vicino al telefono.
 - Fate insieme la lista delle cose fresche per l'estate: ombra, acqua, tapparelle abbassate.
 
@@ -86,7 +86,7 @@ Il compito più importante del bambino è chiamare. Il resto lo fa seguendo la v
 **Fonti istituzionali:**
 
 - [Linee guida 2025, capitolo 12, primo soccorso](https://www.ircouncil.it/wp-content/uploads/2026/04/CAPITOLO_12-PRIMO-SOCCORSO_15.04.2026.pdf#page=19) (PDF), Italian Resuscitation Council: il colpo di calore.
-- [Colpo di calore](https://cri.it/cosa-facciamo/salute/primo-soccorso/pillole-di-primo-soccorso/colpo-di-calore/), Croce Rossa Italiana.
+- [Linee di indirizzo per la prevenzione degli effetti del caldo e dell'inquinamento, luglio 2026, p. 14](https://www.salute.gov.it/new/sites/default/files/2026-07/LG%20CALDO%20INQUINAMENTO%20AGG%202026_0.pdf) (PDF, documento verificato il 21 dicembre 2026), Ministero della Salute.
 - [Numero unico europeo per le emergenze 112](https://www.salute.gov.it/new/it/tema/112-118-e-pronto-soccorso/numero-unico-europeo-le-emergenze-nue-112/), Ministero della Salute.
 
 Fonti verificate il 29 dicembre 2026.

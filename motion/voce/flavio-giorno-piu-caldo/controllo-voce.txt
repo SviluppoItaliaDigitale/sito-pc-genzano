@@ -1,0 +1,44 @@
+== 2027-01-11-flavio-giorno-piu-caldo-video.mp4
+OK    4.00 parole 1.00 fonemi 1.00 | È luglio.
+DA RIASCOLTARE   5.38 parole 1.00 fonemi 0.90 | Nonna Lina è accaldata, si siede all’improvviso e
+      fonemi: Nonna: ∅→d; Lina: aE→∅; siede: SI→ɕ
+DA RIASCOLTARE   9.33 parole 0.80 fonemi 0.74 | sembra confusa.
+      sentito: e sembra confusa.
+      differenze: [([], ['e'])]
+      fonemi: sembra: ∅→E; sembra: a→ɐ; confusa: O→U; confusa: a→ɐ
+DA RIASCOLTARE  11.11 parole 1.00 fonemi 0.94 | Flavio le parla, ma lei risponde con fatica.
+      fonemi: lei: E→a; fatica: a→E
+DA RIASCOLTARE  14.96 parole 1.00 fonemi 0.94 | Prende il telefono e chiama subito il 112.
+      fonemi: chiama: Ia→E
+DA RIASCOLTARE  18.91 parole 0.75 fonemi 1.00 | Sono Flavio, a Genzano.
+      sentito: Sono Flavio, a Gensano.
+      differenze: [(['genzano'], ['gensano'])]
+DA RIASCOLTARE  21.28 parole 1.00 fonemi 0.93 | Mia nonna sta male, è confusa.
+      fonemi: Mia: NI→ɲ
+DA RIASCOLTARE  24.04 parole 1.00 fonemi 0.78 | Siamo in due.
+      fonemi: Siamo: I→∅; Siamo: OI→U
+DA RIASCOLTARE  25.42 parole 0.95 fonemi 0.95 | Dice l’indirizzo, risponde alle domande e segue le
+      sentito: Dice l 'indirizzo, risponde alle domande e segue le domande.
+      differenze: [([], ['domande'])]
+      fonemi: le: E→I
+DA RIASCOLTARE  29.08 parole 0.67 fonemi 0.83 | istruzioni.
+      sentito: le istruzioni.
+      differenze: [([], ['le'])]
+      fonemi: istruzioni: ∅→UIlE
+OK   30.36 parole 1.00 fonemi 1.00 | Con nonna Lina al fresco, abbassa la tapparella e
+DA RIASCOLTARE  33.81 parole 0.94 fonemi 0.97 | le bagna delicatamente la pelle con acqua fresca,
+      sentito: e le bagna delicatamente la pelle con acqua fresca.
+      differenze: [([], ['e'])]
+      fonemi: le: ∅→E; fresca: ∅→S
+OK   37.42 parole 1.00 fonemi 1.00 | senza lasciarla sola.
+OK   39.24 parole 1.00 fonemi 0.96 | Non le dà da bere:
+DA RIASCOLTARE  40.73 parole 1.00 fonemi 0.98 | non è pienamente vigile.
+      fonemi: vigile: ∅→N
+DA RIASCOLTARE  42.85 parole 1.00 fonemi 0.93 | Non chiude finché non glielo dice l’operatore.
+      fonemi: non: Nʎ→I
+OK   46.06 parole 1.00 fonemi 1.00 | Prima respiro.
+OK   47.59 parole 1.00 fonemi 0.94 | Poi guardo.
+DA RIASCOLTARE  48.99 parole 1.00 fonemi 0.80 | Poi so cosa fare.
+      fonemi: Poi: p→b; fare: E→ɨ
+DA RIASCOLTARE  50.95 parole 1.00 fonemi 0.95 | E in emergenza si chiama il 112.
+      fonemi: due: ∅→b

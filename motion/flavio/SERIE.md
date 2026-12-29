@@ -60,15 +60,14 @@ fact-checker e da `pc-didattica-reviewer` prima di animarli.
 | 8 | Fumo in cucina | a casa, con papà e mamma | video finito, articolo programmato per il 08/01/2027 alle 16 |
 | 9 | La buca nel prato | in gita, con papà, mamma e Anna | video finito, articolo programmato per il 09/01/2027 alle 16 |
 | 10 | Via la luce | a casa, con la nonna, papà e mamma | video finito, articolo programmato per il 10/01/2027 alle 16 |
-| 11 | Il giorno più caldo | da solo, con la nonna che sta male | **da rifare** le scene 0:25-0:29 (la nonna sorride) e 0:30-0:45 (panno solo sul polso), poi `medico-emergenza`; articolo in `bozze/`, posto dell'11/01/2027 libero |
-| 12 | Il diploma | con Anna e la famiglia | video finito, **fermo**: esce solo dopo l'episodio 11; articolo in `bozze/` |
+| 11 | Il giorno più caldo | da solo, con la nonna che sta male | video finito, articolo programmato per l'11/01/2027 alle 16; scene da 0:25 a 0:52 rifatte il 29/12/2026 con due tavole nuove, approvate da `medico-emergenza` |
+| 12 | Il diploma | con Anna e la famiglia | video finito, articolo programmato per il 12/01/2027 alle 16 |
 
-Voce, 29/12/2026. Negli episodi programmati (1, 2, 4, 5, 6, 7, 8, 9 e 10) e nel 12
+Voce, 29/12/2026. Negli episodi programmati (1, 2 e dal 4 al 12)
 il 112 è stato rimontato in «l'uno, uno, due», con la stessa voce e senza nuove
 registrazioni; la revisione è approvata in `motion/voce/flavio-*/verifica-voce.md`
 con le impronte dei file. I video su Drive sono quelli di prima, non corretti.
-Alessandro ha dato il via alla pubblicazione il 29/12/2026. L'episodio 11 dice
-ancora «centododici» (circa 0:15 e 0:51) e non è revisionato.
+Alessandro ha dato il via alla pubblicazione il 29/12/2026.
 
 Dal 28/12/2026 la mamma si chiama Silvia e il papà Alessandro (indicazione di
 Alessandro); Silvia l'amica di classe resta un altro personaggio.
