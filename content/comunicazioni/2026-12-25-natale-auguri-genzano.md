@@ -9,6 +9,7 @@ autore: "Gruppo Comunale Volontari PC Genzano"
 image: "/images/2026-12-25-natale-auguri-genzano.webp"
 image_alt: "Cover dell'articolo: 25 dicembre: buon Natale a Genzano di Roma"
 scadenza: "2026-12-27"
+archiviato: true
 area: "Genzano di Roma"
 allegati: []
 draft: false

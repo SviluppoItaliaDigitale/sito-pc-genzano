@@ -9,6 +9,7 @@ autore: "Gruppo Comunale Volontari PC Genzano"
 image: "/images/2026-12-16-pacchi-natalizi-logistica-corriere.webp"
 image_alt: "Corriere che consegna pacchi natalizi a destinatario italiano davanti a portone con firma digitale e identificazione"
 scadenza: "2026-12-25"
+archiviato: true
 area: "Lazio"
 allegati: []
 versione_facile: "2026-12-16-pacchi-natalizi-logistica-corriere-facile"

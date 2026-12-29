@@ -8,6 +8,7 @@ autore: "Gruppo Comunale Volontari PC Genzano"
 image: "/images/2026-12-23-vigilia-vigilia-ultimi-preparativi.webp"
 image_alt: "Famiglia italiana fa spesa finale in supermercato affollato il 23 dicembre in preparazione del cenone di Natale"
 scadenza: "2026-12-25"
+archiviato: true
 area: "Lazio"
 allegati: []
 draft: false

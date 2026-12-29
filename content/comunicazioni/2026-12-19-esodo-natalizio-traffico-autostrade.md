@@ -9,6 +9,7 @@ autore: "Gruppo Comunale Volontari PC Genzano"
 image: "/images/2026-12-19-esodo-natalizio-traffico-autostrade.webp"
 image_alt: "Cover dell'articolo: Esodo natalizio: traffico e sicurezza sulle autostrade"
 scadenza: "2026-12-23"
+archiviato: true
 area: "Lazio"
 allegati: []
 draft: false

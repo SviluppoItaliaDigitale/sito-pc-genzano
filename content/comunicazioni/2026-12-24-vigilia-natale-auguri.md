@@ -10,6 +10,7 @@ autore: "Gruppo Comunale Volontari PC Genzano"
 image: "/images/2026-12-24-buone-feste-genzano.webp"
 image_alt: "Buone Feste dal Gruppo Comunale Volontari di Protezione Civile di Genzano di Roma: Piazza San Sebastiano con la fontana addobbata, due alberi di Natale, sei automezzi e due droni"
 scadenza: "2026-12-26"
+archiviato: true
 area: "Genzano di Roma"
 allegati: []
 draft: false
