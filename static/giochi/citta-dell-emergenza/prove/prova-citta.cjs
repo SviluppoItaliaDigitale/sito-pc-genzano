@@ -11,7 +11,7 @@ const GL = ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swifts
   for (const [w, h] of [[1024, 768], [900, 700], [375, 740], [844, 390], [667, 375]]) {
     const c = await b.newContext({ viewport: { width: w, height: h }, hasTouch: true }), p = await c.newPage(), errori = [];
     p.setDefaultTimeout(120000);
-    p.on('pageerror', (e) => errori.push(e.message)); p.on('response', (r) => { if (r.status() > 399) errori.push(r.status() + ' ' + r.url()); });
+    p.on('pageerror', (e) => errori.push(e.message)); p.on('console', (m) => m.type() === 'error' && errori.push(m.text().slice(0, 200))); p.on('response', (r) => { if (r.status() > 399) errori.push(r.status() + ' ' + r.url()); });
     p.on('request', (r) => { if (!r.url().startsWith(new (require('url').URL)(URL).origin) && !r.url().startsWith('blob:') && !r.url().startsWith('data:')) errori.push('servizio esterno: ' + r.url()); });
     await p.addInitScript('self.__prova=1'); // ferma il ciclo di disegno: la prova dura poco anche senza scheda grafica
     const n = w + ' px: ';
@@ -40,7 +40,7 @@ const GL = ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swifts
     const scene = await p.evaluate(() => { const g = (i) => document.getElementById(i), n = (id) => P.Z.findIndex((z) => z.id === id), e = [], av = () => document.querySelector('#targhe .avviso').textContent;
       P.vai(n('gas')); P.avanza(1); if (!/pericolo/.test(av())) e.push('gas: ' + av()); P.attiva(n('gas'), 1); P.avanza(9); if (!/pulita/.test(av())) e.push('gas alla fine: ' + av());
       P.vai(n('ricovero')); const zone = new Set(); for (let i = 0; i < 7; i++) { g('due').click(); P.avanza(.2); zone.add(g('faseV').textContent); } if (zone.size !== 7) e.push('zone del campo: ' + zone.size); g('due').click(); if (g('faseV').textContent) e.push('il giro del campo non torna all\'inizio');
-      P.vai(n('neve')); g('due').click(); P.avanza(29); if (!/^Salvo/.test(g('faseV').textContent)) e.push('valanga: ' + g('faseV').textContent); g('due').click();
+      P.vai(n('neve')); g('due').click(); P.avanza(29); if (!/^Ritrovato!/.test(g('faseV').textContent) || !/consegna all’ambulanza in zona accessibile/.test(g('faseV').textContent)) e.push('valanga: ' + g('faseV').textContent); g('due').click();
       P.vai(n('112')); P.attiva(n('112'), 1); P.avanza(8); P.attiva(n('112'), 0); P.avanza(12); if (P.Z[n('112')].q !== 0) e.push('i mezzi del 112 non tornano'); P.vai(null); return e; });
     ok(!scene.length, n + scene.join('; '));
     // i mezzi di soccorso viaggiano sulle strade: né prati, né lago, né fiamme (28/12/2026, quelli dell'elisoccorso tagliavano per il bosco in fiamme)
@@ -57,6 +57,13 @@ const GL = ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swifts
     ok(!piccoli.length, n + 'comandi piccoli: ' + piccoli.join(', '));
     ok(await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth), n + 'pagina più larga dello schermo');
     ok(!errori.length, n + errori.join(' | ')); await c.close();
+  }
+  
+  { // persona dispersa: il recupero arriva in fondo anche se si preme il pulsante prima che partano i mezzi
+    const c = await b.newContext({ viewport: { width: 700, height: 500 } }), p = await c.newPage(); p.setDefaultTimeout(120000);
+    await p.addInitScript('self.__prova=1'); await p.goto(URL); await p.waitForFunction('window.cittaPronta');
+    const k = await p.evaluate(() => { document.getElementById('aEsplora').click(); P.vai(P.Z.findIndex((z) => z.id === 'dispersi')); P.avanza(1); document.querySelector('#azione button').click(); P.avanza(40); return P.disperso(); });
+    ok(k >= 1, 'persona dispersa: il recupero non arriva in fondo (' + k + ')'); await c.close();
   }
   await b.close();
   // senza WebGL e senza JavaScript restano le indicazioni scritte
