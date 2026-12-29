@@ -15,10 +15,10 @@ draft: false
 tts: true
 versione_facile: "2026-11-16-monossido-stufa-video-facile"
 social_video: "/video/2026-11-16-monossido-stufa-video.mp4"
-social_citazione: "Se in casa state male in più persone, aprite le finestre e uscite subito. Tutti."
+social_citazione: "Se in casa state male in più persone, uscite subito. Tutti."
 social_punti:
   - "Il monossido di carbonio non ha colore né odore: non te ne accorgi."
-  - "Se in casa state male in più persone, aprite le finestre e uscite tutti. Da fuori chiama il 112."
+  - "State male in più persone? Uscite subito tutti e da fuori chiamate il 112. Finestre aperte solo senza rischi."
   - "Fatti visitare anche se all'aria aperta stai meglio."
   - "Ogni anno fai controllare stufa, camino, caldaia e canna fumaria."
 social_crediti: "Musica: «Snowfall» di Scott Buckley (scottbuckley.com.au), licenza CC BY 4.0. Voce sintetica: modello distribuito con licenza Coqui Public Model License (huggingface.co/coqui/XTTS-v2/blob/main/LICENSE.txt)."
@@ -45,7 +45,7 @@ Può essere **monossido di carbonio**. Si forma quando legna, pellet, gas o altr
 ## Che cosa fare subito
 
 {{< passi titolo="Se pensi al monossido di carbonio" >}}
-1. Apri le finestre ed esci subito, con tutte le persone e gli animali di casa.
+1. Esci subito, con tutte le persone e gli animali di casa. Apri le finestre solo se non ti fa perdere tempo né correre rischi.
 2. Da fuori chiama il **112**.
 3. Fatti visitare anche se all'aria aperta stai meglio.
 4. Non rientrare finché i soccorritori non dicono che è sicuro.

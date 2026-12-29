@@ -343,7 +343,7 @@ Gli album servono a **dare un nome alle cose** e a far raccontare il bambino: le
 *Cosa faccio se… (emergenze specifiche)*:
 
 - 👉 [**Cosa faccio se mi perdo?**](/formazione/schede-stampabili/se-mi-perdo-infanzia/) — fermarsi, cercare un adulto in divisa, dire nome e cognome, restare in un posto sicuro, chiamare aiuto, aspettare i soccorsi.
-- 👉 [**Cosa faccio se sento odore di gas?**](/formazione/schede-stampabili/odore-gas-infanzia/) — non accendere luci, aprire le finestre con un adulto, uscire all'aperto, niente fiamme, chiamare il 112.
+- 👉 [**Cosa faccio se sento odore di gas?**](/formazione/schede-stampabili/odore-gas-infanzia/) — non accendere luci, avvisare subito un adulto, uscire con lui, niente fiamme, finestre e gas solo all'adulto se non corre rischi, chiamare il 112 da fuori.
 - 👉 [**Cosa faccio se fa molto caldo?**](/formazione/schede-stampabili/ondata-calore-infanzia/) — bere acqua, stare all'ombra, cappellino, non correre sotto il sole, aiutare i nonni, cercare un posto fresco.
 
 *A scuola*:

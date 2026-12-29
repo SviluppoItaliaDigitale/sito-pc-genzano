@@ -319,10 +319,10 @@ def scena_blackout():
 def scena_telefono():
     d = [pitto("dis-al-telefono", FLX, FLY, FL),
          pitto("dis-sole", 150, 4, 50), tapparella(236, 10, 40, 30),
-         pitto("dis-acqua", 186, 136, 40), pitto("dis-cuore", 236, 132, 40),
+         pitto("dis-cuore", 236, 132, 40),
          terra()]
-    return "".join(d), ("Un pomeriggio caldissimo: il sole batte sulla finestra con la tapparella; una bottiglia "
-                        "d'acqua con il bicchiere e un cuore. Il pop-up è un bambino che parla al telefono.")
+    return "".join(d), ("Un pomeriggio caldissimo: il sole batte sulla finestra con la tapparella; "
+                        "un cuore. Il pop-up è un bambino che parla al telefono.")
 
 
 def scena_diploma():
@@ -354,6 +354,8 @@ def foglio_capitolo(n, c, totale):
     disegno, descrizione = SCENE[c["scena"]]()
     paragrafi = "".join(f"<p>{html.escape(p)}</p>" for p in c["testo"])
     regole = "".join(f"<li>{r}</li>" for r in _regole_capitolo(c))
+    # un riquadro di regole lungo parte più in alto, per non coprire i crediti
+    alto = " st-regole-lunghe" if len("".join(_regole_capitolo(c))) > 380 else ""
     icona, icona_desc = c["icona"]
     crediti = CREDITI_ARASAAC + (CREDITI_ISO if ISO in disegno else "")
     return f'''
@@ -369,7 +371,7 @@ def foglio_capitolo(n, c, totale):
         <h2 class="st-titolo">{html.escape(c["titolo"])}</h2>
         {paragrafi}
       </div>
-      <aside class="st-regole" aria-label="Le regole di questo capitolo">
+      <aside class="st-regole{alto}" aria-label="Le regole di questo capitolo">
         <h3>Che cosa si fa</h3>
         <ul>{regole}</ul>
       </aside>
@@ -538,6 +540,7 @@ CSS = """
     .st-testo p { font-size: 13px; line-height: 1.45; margin: 0 0 2.2mm; }
     .st-regole { position: absolute; left: 10mm; top: 141mm; width: 94mm; border: 1px solid #cbd5e1;
       border-radius: 3px; padding: 2mm 3mm; background: #fff; }
+    .st-regole-lunghe { top: 134mm; }
     .st-regole h3 { font-size: 9px; text-transform: uppercase; letter-spacing: 0.07em;
       color: var(--scheda-blu); margin: 0 0 1mm; }
     .st-regole ul { margin: 0 0 0 4mm; padding: 0; }
