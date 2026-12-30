@@ -28,7 +28,7 @@
 
 <h4 id="mese-per-mese-e-giorno-per-giorno">Mese per mese e giorno per giorno</h4>
 <p>I grafici di questa sezione sono collegati. Scegli un mese nel primo: il calendario e i grafici di tipologie, ore di inizio e mezzi mostreranno solo quel mese. Nel calendario ogni casella è un giorno: sceglilo per sapere quanti interventi ci sono stati e, quando c'è, leggere l'articolo che li racconta. Ogni grafico ha il pulsante per scaricarne i dati in CSV.</p>
-<p>Per non rendere riconoscibile il singolo intervento, il calendario dice solo quanti interventi ci sono stati ogni giorno e quante ore sono durati. Tipologie, ore di inizio e mezzi sono contati mese per mese.</p>
+<p>Per non rendere riconoscibile il singolo intervento, il calendario dice solo quanti interventi ci sono stati ogni giorno e quante ore sono durati. Tipologie, ore di inizio e mezzi sono contati mese per mese. Le voci con meno di 3 interventi, e le altre che servono perché quelle non si ricavino per differenza, sono riunite in «Altre tipologie», «Altri mezzi» e «Altre fasce orarie».</p>
 {{ $grafici := slice
   (dict "g" "mesi" "t" "Interventi mese per mese" "n" "Le ore di servizio sommano il tempo di ogni volontario presente.")
   (dict "g" "calendario" "t" "Gli interventi giorno per giorno")

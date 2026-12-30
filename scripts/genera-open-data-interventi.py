@@ -534,7 +534,8 @@ def nota(anno, soglia):
               if anno == PRIMO_ANNO else
               f"Dati PROVVISORI del {anno}: si aggiornano a ogni export del gestionale.")
     if soglia:
-        inizio += (f" Tipologie e mezzi con meno di {SOGLIA} interventi sono riuniti in "
+        inizio += (f" Tipologie e mezzi con meno di {SOGLIA} interventi, e le altre voci che "
+                   "servono perché quelli non si ricavino per differenza, sono riuniti in "
                    "«Altre tipologie» e «Altri mezzi».")
     return inizio + " Aggregati e anonimi, senza dati personali."
 
@@ -661,7 +662,7 @@ NON_PUBBLICATO_MEZZI = f"non pubblicato (meno di {SOGLIA} interventi con automez
 SUI_MEZZI = ("Interventi con automezzo", "Automezzi impiegati (distinti)", "Chilometri percorsi totali")
 
 
-def scrivi_dataset(anno, nome, intestazione, righe, dati, periodo, soglia):
+def scrivi_dataset(anno, nome, intestazione, righe, dati, periodo, soglia, export_del=None):
     """Scrive CSV e JSON di un anno (e, per il 2026, anche agli indirizzi senza
     anno). Se cambierebbe solo la data di generazione non tocca niente."""
     base = f"{nome}-{anno}"
@@ -672,7 +673,7 @@ def scrivi_dataset(anno, nome, intestazione, righe, dati, periodo, soglia):
         "licenza": "CC BY 4.0",
         "periodo": periodo,
         "nota": nota(anno, soglia),
-        "generato_il": oggi().isoformat(),
+        "generato_il": export_del or oggi().isoformat(),     # la pagina lo dice come data dell'export
         "dati": dati,
     }
     nomi = [base] + ([nome] if anno == PRIMO_ANNO else [])
@@ -702,16 +703,17 @@ def leggi_dataset(nome, anno):
 
 
 def scrivi_anno(x):
-    """Scrive tutti i file di un anno: `x` viene da componi_anno()."""
-    anno, periodo = x["anno"], x["periodo"]
+    """Scrive tutti i file di un anno: `x` viene da componi_anno(). Senza un export
+    nuovo x["export_del"] conserva la data di quello vecchio."""
+    anno, periodo, export_del = x["anno"], x["periodo"], x.get("export_del")
     for nome, voci in (("statistiche-interventi", x["interventi"]), ("statistiche-volontari", x["volontari"])):
-        scrivi_dataset(anno, nome, ["indicatore", "valore"], voci, dict(voci), periodo, "soglia" in x["grafici"])
+        scrivi_dataset(anno, nome, ["indicatore", "valore"], voci, dict(voci), periodo, "soglia" in x["grafici"], export_del)
     for nome, testata, conti in (("interventi-per-tipologia", ["tipologia", "numero_interventi"], x["tip"]),
                                  ("automezzi-impiegati", ["automezzo", "interventi"], x["mez"])):
         righe = sorted(([k, v] for k, v in conti.items() if v),
                        key=lambda r: (r[0] in ALTRE.values(), -r[1]))
         scrivi_dataset(anno, nome, testata, righe, [dict(zip(testata, r)) for r in righe], periodo,
-                       "soglia" in x["grafici"])
+                       "soglia" in x["grafici"], export_del)
     scrivi_grafici(anno, x["grafici"])
 
 
@@ -1074,6 +1076,7 @@ def proteggi_pubblicato(anno):
         "km": v["Chilometri percorsi totali"], "con_mezzo": v["Interventi con automezzo"],
         "distinti": v["Automezzi impiegati (distinti)"]},
         vv["Volontari con almeno un intervento"], vv["Presenze dei volontari agli interventi"], agg, soglia=True)
+    x["export_del"] = stat["generato_il"]
     scrivi_registro(contati, annullati, {anno})     # per primo: da qui la soglia non si perde più
     scrivi_anno(x)
 
