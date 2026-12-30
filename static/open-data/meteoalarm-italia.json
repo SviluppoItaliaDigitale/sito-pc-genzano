@@ -1,10 +1,10 @@
 {
  "_snapshot": {
-  "generato": "2026-12-29T20:01:45+00:00",
+  "generato": "2026-12-30T01:15:51+00:00",
   "fonte": "MeteoAlarm — EUMETNET, feed ufficiale per l'Italia",
   "fonte_url": "https://meteoalarm.org/",
-  "avvisi": 11,
-  "scaduti_scartati": 1,
+  "avvisi": 19,
+  "scaduti_scartati": 0,
   "in_corso": 5,
   "avvertenza": "Quadro nazionale, non sostituisce il bollettino di criticità del Dipartimento della Protezione Civile: per Genzano di Roma fa fede la Zona F del bollettino DPC."
  },
@@ -24,6 +24,32 @@
   },
   {
    "in_corso": false,
+   "regione": "Basilicata",
+   "fenomeno": "Vento",
+   "livello": "gialla",
+   "evento_originale": "Yellow Wind Warning",
+   "severita": "Moderate",
+   "certezza": "Likely",
+   "inizio": "2026-12-31T12:00:00+00:00",
+   "fine": "2026-12-31T22:59:00+00:00",
+   "emesso": "2026-12-29T09:54:20+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.261229105420.038"
+  },
+  {
+   "in_corso": false,
+   "regione": "Campania",
+   "fenomeno": "Vento",
+   "livello": "gialla",
+   "evento_originale": "Yellow Wind Warning",
+   "severita": "Moderate",
+   "certezza": "Likely",
+   "inizio": "2026-12-31T12:00:00+00:00",
+   "fine": "2026-12-31T22:59:00+00:00",
+   "emesso": "2026-12-29T09:54:20+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.261229105420.037"
+  },
+  {
+   "in_corso": false,
    "regione": "Emilia e Romagna",
    "fenomeno": "Vento",
    "livello": "gialla",
@@ -34,6 +60,19 @@
    "fine": "2026-12-31T22:59:00+00:00",
    "emesso": "2026-12-29T09:54:20+00:00",
    "identificativo": "2.49.0.0.380.3.IT.261229105420.028"
+  },
+  {
+   "in_corso": false,
+   "regione": "Emilia e Romagna",
+   "fenomeno": "Nebbia",
+   "livello": "gialla",
+   "evento_originale": "Yellow Fog Warning",
+   "severita": "Moderate",
+   "certezza": "Likely",
+   "inizio": "2026-12-31T18:00:00+00:00",
+   "fine": "2026-12-31T22:59:00+00:00",
+   "emesso": "2026-12-29T09:54:20+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.261229105420.027"
   },
   {
    "in_corso": true,
@@ -60,6 +99,32 @@
    "fine": "2026-12-31T22:59:00+00:00",
    "emesso": "2026-12-29T09:54:20+00:00",
    "identificativo": "2.49.0.0.380.3.IT.261229105420.032"
+  },
+  {
+   "in_corso": false,
+   "regione": "Liguria",
+   "fenomeno": "Pioggia",
+   "livello": "gialla",
+   "evento_originale": "Yellow Rain Warning",
+   "severita": "Moderate",
+   "certezza": "Likely",
+   "inizio": "2026-12-31T00:00:00+00:00",
+   "fine": "2026-12-31T11:59:00+00:00",
+   "emesso": "2026-12-29T09:54:20+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.261229105420.035"
+  },
+  {
+   "in_corso": false,
+   "regione": "Liguria",
+   "fenomeno": "Vento",
+   "livello": "gialla",
+   "evento_originale": "Yellow Wind Warning",
+   "severita": "Moderate",
+   "certezza": "Likely",
+   "inizio": "2026-12-31T06:00:00+00:00",
+   "fine": "2026-12-31T22:59:00+00:00",
+   "emesso": "2026-12-29T09:54:20+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.261229105420.034"
   },
   {
    "in_corso": true,
@@ -101,6 +166,32 @@
    "identificativo": "2.49.0.0.380.3.IT.261229105420.025"
   },
   {
+   "in_corso": false,
+   "regione": "Molise",
+   "fenomeno": "Vento",
+   "livello": "gialla",
+   "evento_originale": "Yellow Wind Warning",
+   "severita": "Moderate",
+   "certezza": "Likely",
+   "inizio": "2026-12-31T12:00:00+00:00",
+   "fine": "2026-12-31T22:59:00+00:00",
+   "emesso": "2026-12-29T09:54:20+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.261229105420.036"
+  },
+  {
+   "in_corso": false,
+   "regione": "Piemonte",
+   "fenomeno": "Nebbia",
+   "livello": "gialla",
+   "evento_originale": "Yellow Fog Warning",
+   "severita": "Moderate",
+   "certezza": "Likely",
+   "inizio": "2026-12-31T06:00:00+00:00",
+   "fine": "2026-12-31T11:59:00+00:00",
+   "emesso": "2026-12-29T09:54:20+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.261229105420.026"
+  },
+  {
    "in_corso": true,
    "regione": "Piemonte",
    "fenomeno": "Nebbia",
@@ -112,6 +203,19 @@
    "fine": "2026-12-31T22:59:00+00:00",
    "emesso": "2026-12-29T09:54:20+00:00",
    "identificativo": "2.49.0.0.380.3.IT.261229105420.021"
+  },
+  {
+   "in_corso": false,
+   "regione": "Toscana",
+   "fenomeno": "Pioggia",
+   "livello": "gialla",
+   "evento_originale": "Yellow Rain Warning",
+   "severita": "Moderate",
+   "certezza": "Likely",
+   "inizio": "2026-12-31T00:00:00+00:00",
+   "fine": "2026-12-31T11:59:00+00:00",
+   "emesso": "2026-12-29T09:54:20+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.261229105420.039"
   },
   {
    "in_corso": false,

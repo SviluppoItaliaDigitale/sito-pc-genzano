@@ -5,11 +5,125 @@
    "https://www.ansa.it/sito/notizie/cronaca/cronaca_rss.xml",
    "https://www.adnkronos.com/RSS_PrimaPagina.xml"
   ],
-  "generato": "2026-12-29T20:00:51+00:00",
+  "generato": "2026-12-30T01:15:43+00:00",
   "nota": "Titoli e link dai feed RSS pubblici delle agenzie, con attribuzione. Copia locale per lettura same-origin dalla Sala situazioni."
  },
  "count": 30,
  "notizie": [
+  {
+   "data": "2026-12-29T23:09:05+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Crans Montana, la mamma Achille Barosi: \"Non mi chieda un ricordo di mio figlio...\". Elsa Rubino: \"Quella notte ha rotto qualcosa in noi\"",
+   "url": "https://www.adnkronos.com/cronaca/crans-montana-achille-barosi-elsa-rubino_1KOEH2pWoN61v7pS7qIszu"
+  },
+  {
+   "data": "2026-12-29T23:06:33+00:00",
+   "fonte": "ANSA",
+   "titolo": "Gli Usa di Trump sotto attacco all'Onu: 'Violato il diritto internazionale'",
+   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/29/gli-usa-di-trump-sotto-attacco-allonu-violato-il-diritto-internazionale_1d9313da-f69f-4ae9-b8c8-4db7a6dc476e.html"
+  },
+  {
+   "data": "2026-12-29T23:06:17+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Cuba, Usa isolati all'Onu dopo i raid: Russia e Cina all'attacco, Trump si difende",
+   "url": "https://www.adnkronos.com/internazionale/esteri/cuba-attacco-usa-condanna-onu-rusia-cina_4h1ONUCr0yWLORyNnOwlLO"
+  },
+  {
+   "data": "2026-12-29T23:06:04+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Dalla Galizia alla Moncloa, la corsa di Feijóo per guidare la Spagna",
+   "url": "https://www.adnkronos.com/internazionale/esteri/spagna-chi-e-alberto-nunez-feijoo_3pvKerGVDb8DzsrwWaM200"
+  },
+  {
+   "data": "2026-12-29T23:05:49+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Ucraina, Zelensky: \"Russia prepara altro attacco massiccio prima di nuova tregua\"",
+   "url": "https://www.adnkronos.com/internazionale/esteri/ucraina-russia-tregua-allarme-zelensky_5aeSZ6Rgfk5l5uVC5SYD18"
+  },
+  {
+   "data": "2026-12-29T23:00:52+00:00",
+   "fonte": "ANSA",
+   "titolo": "Ucraina, Kiev sotto attacco missilistico: potenti esplosioni in città",
+   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/29/ucraina-kiev-sotto-attacco-missilistico-potenti-esplosioni-in-citta_293d6e4e-1bd8-4a75-8e56-d86298200398.html"
+  },
+  {
+   "data": "2026-12-29T22:56:11+00:00",
+   "fonte": "ANSA",
+   "titolo": "Ragazza uccisa a Bologna, si pensa sia una giovane scomparsa",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/29/ragazza-uccisa-a-bologna-si-vaglia-la-segnalazione-su-una-giovane-scomparsa_3a636a45-87ad-4597-8825-d85278fdbe6e.html"
+  },
+  {
+   "data": "2026-12-29T21:42:08+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Si lancia dalla Torre di Pisa con il paracadute: denunciato un 32enne",
+   "url": "https://www.adnkronos.com/cronaca/pisa-si-lancia-dalla-torre-denunciato-base-jumper_3n5NYtjPS1bgRECnUi4ZvO"
+  },
+  {
+   "data": "2026-12-29T21:33:43+00:00",
+   "fonte": "ANSA",
+   "titolo": "Sottratto a Google il codice di due modelli di IA durante un attacco hacker",
+   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/29/sottratto-a-google-il-codice-di-due-modelli-di-ia-durante-un-attacco-hacker_bc817363-a86f-4ce0-93af-95a2118f1206.html"
+  },
+  {
+   "data": "2026-12-29T21:30:44+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Identificati tre nuovi virus a Rna mai classificati al mondo: l'annuncio degli esperti",
+   "url": "https://www.adnkronos.com/internazionale/esteri/nuovi-virus-rna-scoperti-russia_6HabYJiOScyqMTgUZYByAM"
+  },
+  {
+   "data": "2026-12-29T21:17:05+00:00",
+   "fonte": "ANSA",
+   "titolo": "Un cucciolo a casa del Papa, il Vaticano diffonde le foto di Max",
+   "url": "https://www.ansa.it/vaticano/notizie/2026/12/29/il-vaticano-diffonde-le-foto-di-max_44de002d-0cf4-4b2c-b1cb-d2654202d8ef.html"
+  },
+  {
+   "data": "2026-12-29T20:51:45+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Scalata alla Lazio, il 18 febbraio udienza in Cassazione",
+   "url": "https://www.adnkronos.com/cronaca/scalata-alla-lazio-il-18-febbraio-udienza-in-cassazione_7EkxydAo3DDCdM8FyEdhuy"
+  },
+  {
+   "data": "2026-12-29T20:50:46+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "#AccadeOggi",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/28/accadeoggi_dd38a7d3-309c-4e12-a6b9-d7b1590e0cf6.html"
+  },
+  {
+   "data": "2026-12-29T20:47:56+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "Morta dopo la caduta dall'auto in corsa, indagato l'ex compagno",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/29/-morta-dopo-la-caduta-dallauto-in-corsa-indagato-lex-compagno-_80aa1689-0b60-4768-99a7-22c5211551a6.html"
+  },
+  {
+   "data": "2026-12-29T20:35:12+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Israele, Netanyahu non vuole lasciare residenza premier: Eisenkot deve stare in hotel",
+   "url": "https://www.adnkronos.com/internazionale/esteri/israele-netanyahu-residenza-premier_1L26JASlXkPjK857hzZ3Ru"
+  },
+  {
+   "data": "2026-12-29T20:27:32+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "Anziana e badante morte in casa, il sospetto di un duplice omicidio",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/29/anziana-e-badante-morte-si-fa-strada-lipotesi-del-duplice-omicidio_633d6497-c402-41c6-8f6a-00f4269c5827.html"
+  },
+  {
+   "data": "2026-12-29T20:14:06+00:00",
+   "fonte": "ANSA",
+   "titolo": "La figlia di Clint Eastwood posta una delle ultime foto del padre",
+   "url": "https://www.ansa.it/sito/notizie/cultura/2026/12/29/la-figlia-di-clint-eastwood-posta-una-delle-ultime-foto-del-padre_7ed59692-3a10-42f6-88a7-b5e905e0de94.html"
+  },
+  {
+   "data": "2026-12-29T20:13:57+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Landini: \"Cuba non ha occhi per piangere e produce armi? Trump come Putin\"",
+   "url": "https://www.adnkronos.com/politica/landini-in-onda-la7-cuba-trump_7mztonn0v9B6T9JzEmIsE8"
+  },
+  {
+   "data": "2026-12-29T20:09:17+00:00",
+   "fonte": "ANSA",
+   "titolo": "Capodanno, paura dei botti, come proteggere gli animali domestici",
+   "url": "https://www.ansa.it/canale_lifestyle/notizie/pets/2026/12/28/capodanno-paura-dei-botti-come-proteggere-gli-animali-domestici_ee1a897f-f951-46a1-bff9-d413da3c77c6.html"
+  },
   {
    "data": "2026-12-29T19:58:16+00:00",
    "fonte": "ADNKRONOS",
@@ -27,18 +141,6 @@
    "fonte": "ANSA CRONACA",
    "titolo": "Morti tre escursionisti, nel Bellunese, nel Bresciano e in Abruzzo",
    "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/29/morti-tre-escursionisti-nel-bellunese-nel-bresciano-e-in-abruzzo_d3ace40f-a0af-4856-aad8-323d93295e0a.html"
-  },
-  {
-   "data": "2026-12-29T19:49:28+00:00",
-   "fonte": "ANSA",
-   "titolo": "Ragazza uccisa a Bologna, si vaglia la segnalazione su una giovane scomparsa",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/29/ragazza-uccisa-a-bologna-si-vaglia-la-segnalazione-su-una-giovane-scomparsa_3a636a45-87ad-4597-8825-d85278fdbe6e.html"
-  },
-  {
-   "data": "2026-12-29T19:46:13+00:00",
-   "fonte": "ANSA",
-   "titolo": "Attacco Usa a Cuba, Guterres al Consiglio Onu: 'La forza del diritto prevalga sul diritto alla forza' - IL LIVEBLOG",
-   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/29/attacco-usa-a-cuba-pechino-a-rischio-la-pace-nei-caraibi-e-in-tutta-lamerica_7f63c098-bd66-4184-93f7-65ab48b68f13.html"
   },
   {
    "data": "2026-12-29T19:43:58+00:00",
@@ -65,22 +167,10 @@
    "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/29/ranucci-ai-pm-lavitola-mi-disse-che-salvini-mi-faceva-spiare_3b31e046-476c-4df6-b6f4-36cc3978e8ae.html"
   },
   {
-   "data": "2026-12-29T19:09:55+00:00",
+   "data": "2026-12-29T19:09:00+00:00",
    "fonte": "ADNKRONOS",
-   "titolo": "Hacker attacca Google e ruba i codici dei modelli di intelligenza artificiale Gemini: è la prima volta per un gigante Ai",
+   "titolo": "Google, rubati i codici di Gemini 4: hacker sfrutta le credenziali di un dipendente",
    "url": "https://www.adnkronos.com/economia/google-hacker-furto-codici-gemini_4LBXGSStJWcc3N8A4OfCoO"
-  },
-  {
-   "data": "2026-12-29T19:08:16+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Anziana e badante morte in casa, il sospetto di un duplice omicidio",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/29/anziana-e-badante-morte-si-fa-strada-lipotesi-del-duplice-omicidio_633d6497-c402-41c6-8f6a-00f4269c5827.html"
-  },
-  {
-   "data": "2026-12-29T19:02:39+00:00",
-   "fonte": "ANSA",
-   "titolo": "Un cucciolo a casa del Papa, il Vaticano diffonde le foto di Max",
-   "url": "https://www.ansa.it/vaticano/notizie/2026/12/29/il-vaticano-diffonde-le-foto-di-max_44de002d-0cf4-4b2c-b1cb-d2654202d8ef.html"
   },
   {
    "data": "2026-12-29T19:01:17+00:00",
@@ -99,96 +189,6 @@
    "fonte": "ANSA CRONACA",
    "titolo": "Ragazza morta in casa a Bologna, ipotesi omicidio",
    "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/29/ragazza-morta-in-casa-a-bologna-ipotesi-omicidio_5d53d73a-18b6-456e-9276-3ddaf70a6a3f.html"
-  },
-  {
-   "data": "2026-12-29T18:53:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Bologna, trovato il corpo carbonizzato di una 20enne: sospetto omicidio",
-   "url": "https://www.adnkronos.com/cronaca/bologna-corpo-carbonizzato-ventenne_1W9mFqC8zfmFtg1fkrYeV"
-  },
-  {
-   "data": "2026-12-29T18:48:57+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Cuba, scontro all'Onu sull'attacco Usa: Guterres condanna Washington, Putin al fianco di Díaz-Canel",
-   "url": "https://www.adnkronos.com/internazionale/esteri/cuba-attacco-usa-consiglio-onu_6qQo9TqQBQQ9hvIzjVnoFY"
-  },
-  {
-   "data": "2026-12-29T18:48:29+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Uova aiutano cuore, cervello e occhi: le qualità nascoste e la 'dose giusta', i consigli del medico",
-   "url": "https://www.adnkronos.com/salute/uova-cervello-cuore-occhi-consigli-medico_79SUD2eWaNlG3KdFv5PkHm"
-  },
-  {
-   "data": "2026-12-29T18:43:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Polo strategico nazionale: con Poste-Tim-Leonardo a sostegno della trasformazione digitale della Pa",
-   "url": "https://www.adnkronos.com/cronaca/polo-strategico-nazionale-con-poste-tim-leonardo-a-sostegno-della-trasformazione-digitale-della-pa_2E4P13i2wBOnaUSJXlCmqu"
-  },
-  {
-   "data": "2026-12-29T18:28:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Capodanno, Aisla: tutti a tavola con un solo menu per una festa inclusiva",
-   "url": "https://www.adnkronos.com/cronaca/capodanno-aisla-tutti-a-tavola-con-un-solo-menu-per-una-festa-inclusiva_6O71u6O8VyA5OfpMIttRnq"
-  },
-  {
-   "data": "2026-12-29T18:23:45+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Prefetto Roma 'omicidio molto grave, droga piaga per la città'",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/29/prefetto-roma-omicidio-molto-grave-droga-piaga-per-la-citta_b864f718-5176-4359-b35f-0a03a2803c9b.html"
-  },
-  {
-   "data": "2026-12-29T18:20:59+00:00",
-   "fonte": "ANSA",
-   "titolo": "Cicciobello contro Bimbobello, la guerra dei bambolotti finisce in tribunale",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/29/cicciobello-contro-bimbobello-la-guerra-dei-bambolotti-finidce-in-tribunale_1a364edf-9689-4586-8c2f-da17a9450688.html"
-  },
-  {
-   "data": "2026-12-29T18:19:33+00:00",
-   "fonte": "ANSA",
-   "titolo": "Un bambino di 11 anni è il nuovo capo spirituale del buddismo in Mongolia",
-   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/29/un-bambino-di-11-anni-e-il-nuovo-capo-spirituale-del-buddismo-in-mongolia_d9f014cd-5c03-4745-8e21-940d3aa1dcbe.html"
-  },
-  {
-   "data": "2026-12-29T18:19:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Roxana Horvath, 18enne trovata morta in un ex ospedale psichiatrico: ipotesi omicidio",
-   "url": "https://www.adnkronos.com/cronaca/roxana-horvath-18enne-morta-ex-ospedale-psichiatrico-ipotesi-omicidio_2VuJQsceOXWcmtu7y4pt7T"
-  },
-  {
-   "data": "2026-12-29T18:17:17+00:00",
-   "fonte": "ANSA",
-   "titolo": "Ecco le 10 notizie più lette del 2026 su ANSA.it",
-   "url": "https://www.ansa.it/sito/notizie/speciali/2026/12/26/ecco-le-10-notizie-piu-lette-del-2026-su-ansa.it_1d68896f-7130-4392-ac23-865a9d00f791.html"
-  },
-  {
-   "data": "2026-12-29T18:06:37+00:00",
-   "fonte": "ANSA",
-   "titolo": "Ucraina, la vigilia della nuova tregua non ferma i raid russi, 11 morti",
-   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/29/ucraina-e-russia-annunciano-uno-scambio-di-700-prigionieri-questa-settimana_fb4a7756-2f86-4c2e-bdc3-87de1b9b99d5.html"
-  },
-  {
-   "data": "2026-12-29T18:02:46+00:00",
-   "fonte": "ANSA",
-   "titolo": "Il governo non strappa con Trump, l'opposizione insorge. Tajani: 'Nessuna criticità per gli italiani a Cuba'",
-   "url": "https://www.ansa.it/sito/notizie/politica/2026/12/29/tajani-a-cuba-1.500-italiani-non-si-registrano-criticita-per-la-loro-sicurezza_c66a45e1-aa41-4fe6-8376-06f15c14a392.html"
-  },
-  {
-   "data": "2026-12-29T17:55:26+00:00",
-   "fonte": "ANSA",
-   "titolo": "La manovra è legge. Le opposizioni: 'Per fortuna è l'ultima'",
-   "url": "https://www.ansa.it/sito/notizie/politica/2026/12/29/la-manovra-e-legge.-le-opposizioni-per-fortuna-e-lultima_418c238c-3917-4226-b0f5-fa4326e0ffeb.html"
-  },
-  {
-   "data": "2026-12-29T17:54:57+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Esche avvelenate in un parco: è strage di animali selvatici a San Giuliano Milanese",
-   "url": "https://www.adnkronos.com/cronaca/strage-animali-san-giuliano-milanese_2Oxeo9GHCMloiVlgwoktvi"
-  },
-  {
-   "data": "2026-12-29T17:53:26+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Cicciobello contro Bimbobello, guerra dei bambolotti in tribunale",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/29/cicciobello-contro-bimbobello-guerra-dei-bambolotti-in-tribunale_cbee3c09-d6be-4503-a800-cf0afda786f1.html"
   }
  ]
 }
