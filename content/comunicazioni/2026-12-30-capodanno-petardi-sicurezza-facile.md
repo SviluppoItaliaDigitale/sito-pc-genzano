@@ -76,13 +76,13 @@ Non usare mai petardi:
 - verso le persone
 - con l'alcol
 
-Leggi sempre le istruzioni sulla confezione. Appoggia il petardo a terra. Accendilo e allontanati subito. Tieni un secchio d'acqua vicino.
+Leggi sempre le istruzioni sulla confezione. Appoggia il petardo a terra. Accendilo e allontanati subito. Tieni un secchio d'acqua vicino per bagnare i resti spenti. Non raccoglierli.
 
 Se un petardo non scoppia, non toccarlo. Non accenderlo di nuovo. Chiama il 112.
 
 ## I bambini e i petardi
 
-I bambini non comprano petardi. Non lasciarli mai soli vicino ai fuochi. Spiega ai bambini i rischi. Non fare gare di chi spara più forte.
+I bambini e i ragazzi non accendono i botti e non li tengono in mano. Tienili lontani da chi accende i fuochi. Spiega ai bambini i rischi. Insegna a non toccare un botto caduto a terra. Non fare gare di chi spara più forte.
 
 ## Gli animali domestici
 
@@ -102,7 +102,7 @@ Se il tuo cane o gatto scappa per paura, chiama subito il canile municipale. Con
 
 **Ustione da petardo**: metti subito acqua fresca corrente per almeno 20 minuti. Non usare burro, olio, ghiaccio o dentifricio. Copri con una garza pulita.
 
-**Mano o dito colpiti dall'esplosione**: non togliere nulla dalla ferita. Premi con un panno pulito. Chiama il 112, il numero unico di emergenza.
+**Mano o dito colpiti dall'esplosione**: chiama il 112, il numero unico di emergenza. Premi con un panno pulito sulla ferita. Non togliere nulla dalla ferita e non premere sopra l'oggetto: premi intorno. Non muovere la mano ferita.
 
 **Occhio colpito**: non strofinare l'occhio. Coprilo con una benda senza premere. Vai subito al pronto soccorso.
 
@@ -120,7 +120,9 @@ Non riagganciare finché l'operatore non te lo dice.
 
 I petardi possono causare incendi. Se vedi un incendio:
 
+- allontanati dal fuoco
 - chiama subito il 112
+- non buttare acqua sulle prese elettriche
 - esci dall'edificio
 - non tornare indietro
 - aspetta i vigili del fuoco

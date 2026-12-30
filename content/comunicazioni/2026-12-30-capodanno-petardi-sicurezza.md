@@ -115,7 +115,7 @@ Le età minime le fissa il D.Lgs. 123/2015 (art. 5):
 - **appoggia** il fuoco su una superficie piana, accendi e allontanati subito;
 - **se non si accende** o non esplode, non toccarlo e non riaccenderlo, neanche dopo ore: segnalalo al 112;
 - **usa** un accendino a distanza o una torcia;
-- **tieni** pronti secchio d'acqua o estintore;
+- **tieni** pronto un secchio d'acqua per bagnare i residui spenti, senza raccoglierli;
 - **niente** alcol (rallenta riflessi, toglie giudizio).
 
 ### Mai
@@ -124,7 +124,7 @@ Le età minime le fissa il D.Lgs. 123/2015 (art. 5):
 - **al chiuso**, se l'etichetta dice «da usarsi soltanto in spazi aperti»: segui sempre l'etichetta;
 - **sparati uno dietro l'altro velocemente**;
 - **verso** persone;
-- **bambini** senza supervisione adulta diretta;
+- **ai bambini e ai ragazzi**: non farli accendere né maneggiare, tienili a distanza;
 - **se il petardo** sembra difettoso.
 
 ## Sicurezza in casa
@@ -132,17 +132,17 @@ Le età minime le fissa il D.Lgs. 123/2015 (art. 5):
 ### Prepararsi
 - **finestre chiuse** durante lo sparo (fumi, polveri, schegge);
 - **tende** ignifughe o tenute lontane da balconi;
-- **estintore** in casa se possibile;
+- **estintore** in casa, se sai usarlo;
 - **secchio** d'acqua pronto su balcone;
 - **telefono** a portata per chiamare 112 in emergenza.
 
 ### Bambini e adolescenti
-- **MAI** da soli con petardi;
-- **sotto i 14 anni** nessun fuoco d'artificio si può comprare; i petardi solo dai 18 anni;
-- **mai lasciarli soli** vicino ai fuochi;
+- **vigila** perché non usino né tengano botti e fuochi d'artificio, come raccomanda l'ordinanza;
+- **sotto i 14 anni** nessun fuoco d'artificio si può comprare né ricevere; i fuochi F2 e i petardi solo dai 18 anni;
+- **tienili a distanza** da chi accende i fuochi;
 - **spiega** i rischi concreti;
-- **mostra** come si usano correttamente;
-- **niente accensioni** competitive.
+- **insegna** a non toccare mai un botto caduto a terra o inesploso: si avvisa un adulto;
+- **niente gare** di accensione.
 
 ### Anziani
 - **fragilità** sensoriali (orecchi, occhi);
@@ -203,10 +203,10 @@ Se il tuo cane/gatto **scappa** per paura:
 - **non** bucare eventuali bolle.
 
 **Trauma da esplosione** (soprattutto mani):
-- **non** rimuovere oggetti conficcati;
-- **comprimi** con un panno per fermare l'emorragia;
-- **solleva** la parte;
-- **chiama il 112 immediatamente**.
+- **chiama il 112 immediatamente** e segui le indicazioni dell'operatore;
+- **premi** con un panno pulito direttamente sulla ferita che sanguina;
+- **non** rimuovere oggetti conficcati e non premere sopra di loro: premi intorno;
+- **non** muovere né raddrizzare una mano o un arto gravemente feriti.
 
 **Occhio colpito**:
 - **non strofinare**;
@@ -226,18 +226,19 @@ Se il tuo cane/gatto **scappa** per paura:
 - **petardi** che finiscono su balconi vicini;
 - **scintille** su vegetazione secca;
 - **fuochi** illegali in terreni incolti;
-- **mozziconi** di petardi raccolti e buttati prima dello spegnimento completo.
+- **residui** di petardi buttati nei rifiuti prima dello spegnimento completo.
 
 ### Prevenzione
 - **balconi** sgombri da materiale infiammabile;
 - **vicini**: accordatevi per sorvegliarvi a vicenda;
-- **dopo** il Capodanno: raccogli tutti i residui;
+- **dopo** il Capodanno: non raccogliere botti inesplosi né residui sospetti; allontana le persone e segnalali al 112 da un luogo sicuro;
 - **lago** e **boschi**: nessun fuoco.
 
 ### Se scoppia un incendio
-- **112** subito;
-- **valuta** se puoi spegnere senza rischi (estintore, acqua);
-- **altrimenti** evacua e aspetta i vigili del fuoco;
+- **allontanati** dal fuoco e chiama subito il **112**;
+- **non** fare interventi improvvisati: un estintore lo usa solo chi è addestrato, con l'estintore adatto e una via di fuga alle spalle;
+- **mai acqua** su impianti elettrici in tensione o su liquidi infiammabili;
+- **esci** e aspetta i vigili del fuoco in un luogo sicuro;
 - **non salire** sul tetto o sul balcone a rischio.
 
 ## La nostra presenza
@@ -254,10 +255,11 @@ La notte di Capodanno il **112** smista le chiamate a Vigili del Fuoco, soccorso
 ## Un'alternativa
 
 ### Luci al posto dei botti
-- **luminarie** sicure;
-- **bengala** e fontane a scintille in regola (in luogo aperto, seguendo l'etichetta);
-- **lanterne volanti** (attenzione: vietate in molti comuni per rischio incendi);
+- **luminarie** e luci elettriche a norma;
+- **torce** e luci a batteria per i bambini;
 - **proiezioni** luminose sulla casa.
+
+Le lanterne volanti non sono un'alternativa sicura: portano fiamme libere dove non si controllano.
 
 ### Esperienze
 - **cena in piazza** (dove organizzata);
