@@ -222,8 +222,8 @@ capitoli:
     giusta: true
   - testo: I rush to pick up the children from school
     perche: 'The school follows its own emergency plan: taking children out would expose them to the cloud.'
-  risposta: 'Go into the nearest closed building, close doors and windows, switch off ventilation, air conditioners and boilers, seal any gaps with damp cloths. If the building has more than one floor, go up to the upper floors: many hazardous gases are heavier than air and stay low. If there is a fire with smoke, follow the rescuers’ instructions. Listen to the official channels and go out only if the authorities order an evacuation.'
-  breve: 'B · Shelter indoors: doors and windows closed, ventilation off, upper floors; with fire and smoke follow the rescuers.'
+  risposta: 'Go into the nearest closed building, close doors and windows, switch off ventilation, air conditioners and boilers, seal any gaps with damp cloths. The safest floor depends on the substance: follow the authorities’ instructions. If there is a fire with smoke, follow the rescuers’ instructions. Listen to the official channels and stay indoors until the all-clear, unless the authorities order an evacuation.'
+  breve: 'B · Shelter indoors: doors and windows closed, ventilation off. Follow the authorities and stay in until the all-clear.'
   fonti:
   - titolo: 'Industrial risk: what to do during an incident (in Italian)'
     url: /rischi-prevenzione/rischio-industriale/#cosa-fare-durante

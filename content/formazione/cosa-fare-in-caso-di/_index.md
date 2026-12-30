@@ -137,8 +137,8 @@ In emergenza chiama il numero 112, e segui solo le fonti ufficiali.
 - Esci rapidamente se la via di fuga è libera.
 - Chiudi le porte dietro di te per rallentare il fumo, senza chiuderti dentro.
 - Non usare ascensori.
-- Se c'è fumo, cammina basso e copri naso e bocca con un panno, possibilmente umido.
-- Se non puoi uscire, chiudi la porta della stanza, tappa le fessure con panni, vai alla finestra e segnala la tua presenza.
+- Se il fumo riempie le scale o il corridoio, non attraversarlo. Resta in casa, chiudi la porta, tappa le fessure con panni bagnati, chiama il 112 e fatti vedere dalla finestra senza sporgerti.
+- Se nella stanza entra fumo, resta basso e copri naso e bocca con un panno mentre raggiungi l'uscita libera o la finestra.
 - Non rientrare per prendere oggetti, documenti o animali se l'ambiente non è sicuro.
 
 ### Se prende fuoco un vestito

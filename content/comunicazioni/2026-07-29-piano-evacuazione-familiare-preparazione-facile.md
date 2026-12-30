@@ -66,7 +66,9 @@ Il resto si recupera dopo. Prima la vita.
 
 ## Cosa fare in caso di incendio
 
-Chiudi le porte mentre esci. Se c'è fumo, vai a gatto (vicino al pavimento). Tocca la porta prima di aprirla. Se è calda, non aprire. Esci in fretta. Chiama il 112 da fuori casa. Non tornare indietro.
+Tocca la porta prima di aprirla. Se è calda, non aprire. Se la via è libera, esci in fretta e chiudi le porte dietro di te. Chiama il 112 da fuori casa. Non tornare indietro.
+
+Se le scale sono piene di fumo, non entrare nel fumo. Resta in casa e chiudi la porta. Metti panni bagnati nelle fessure. Chiama il 112. Fatti vedere dalla finestra.
 
 ## Cosa fare in caso di terremoto
 

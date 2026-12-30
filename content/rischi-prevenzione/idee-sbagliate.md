@@ -216,7 +216,7 @@ No: la porta socchiusa non basta a disperdere il monossido. Il generatore si usa
 
 {{< pittogramma src="/pittogrammi/iso7010/uscita-emergenza-sinistra.svg" alt="Segnale ISO 7010: uscita di emergenza" caption="Con il fumo si esce, bassi, verso l'uscita: nascondersi rende difficile essere trovati" size="medium" >}}
 
-**Perché è sbagliata.** Un bambino che si nasconde sotto il letto o nell'armadio è difficile da trovare e respira fumo. Il fumo sale: si sta bassi, vicino al pavimento, e ci si muove verso l'uscita chiudendo le porte dietro di sé; poi si chiama il 112 da fuori. Va insegnato prima, con calma, come un gioco.
+**Perché è sbagliata.** Un bambino che si nasconde sotto il letto o nell'armadio è difficile da trovare e respira fumo. Se la via è libera si esce, bassi perché il fumo sale, chiudendo le porte dietro di sé; poi si chiama il 112 da fuori. Se il fumo riempie le scale non lo si attraversa: si chiude la porta, si chiama il 112 e ci si fa vedere dalla finestra. Va insegnato prima, con calma, come un gioco.
 
 **Fonte:** [Cosa fare in caso di incendio in casa](/formazione/cosa-fare-in-caso-di/) e le [filastrocche della sicurezza](/formazione/storie-e-racconti/filastrocche-sicurezza/) per i più piccoli.
 

@@ -113,7 +113,8 @@ This page gives you **essential information** in English. The full website is in
 <li>Call <strong>112</strong> immediately</li>
 <li>Leave the building using the stairs (never use elevators)</li>
 <li>Close doors behind you (slows the fire spread)</li>
-<li>Stay low if there is smoke (cleaner air near the floor)</li>
+<li>If smoke fills the stairs or corridor, do not go through it: stay in, close the door, call 112 and show yourself at the window</li>
+<li>If smoke enters the room, stay low</li>
 <li>Do <strong>not</strong> go back for belongings</li>
 </ul>
 <p>For wildfires (June-September is high risk in Lazio), report immediately by calling 112.</p>

@@ -97,7 +97,8 @@ Di notte non ti accorgi di un incendio. Il rilevatore ti sveglia in tempo. Può 
 - Chiudi le porte quando esci. Le porte chiuse rallentano il fuoco.
 - Non aprire una porta se è calda al tocco. Dietro c'è il fuoco.
 - Avvisa i vicini mentre scendi le scale.
-- Se c'è molto fumo, cammina a quattro zampe. L'aria pulita è a 30-40 centimetri da terra.
+- Se le scale sono piene di fumo, non entrare nel fumo. Resta in casa e chiudi la porta. Metti panni bagnati nelle fessure. Chiama il 112. Fatti vedere dalla finestra.
+- Se nella stanza entra fumo, resta basso. Il fumo va verso l'alto.
 - Se sei bloccato in una stanza: chiudi la porta. Tappa i buchi sotto la porta con un panno bagnato. Affacciati alla finestra e chiedi aiuto.
 - Chiama il 112 appena sei al sicuro.
 - Non tornare mai dentro.

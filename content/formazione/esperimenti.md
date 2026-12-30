@@ -349,7 +349,7 @@ Capire un rischio è il primo passo per affrontarlo senza paura. Questi **esperi
 **Materiali:** una benda per gli occhi, qualche ostacolo morbido.
 **Come si fa:** in una stanza **illuminata** e sicura si crea un piccolo percorso. Un bambino chiude gli occhi (o si benda, se se la sente) e un compagno o l'adulto lo guida verso l'uscita **usando solo la voce**, con indicazioni chiare e una alla volta: *"Due passi avanti, ora gira a destra"*. Poi si invertono i ruoli. Provate anche con **due persone che parlano insieme**: si capisce subito perché ne serve una sola.
 **Cosa si impara:** quanto contano l'**ascolto**, la calma e avere **una sola voce** che guida durante un'evacuazione. Non è una prova di come ci si muove nel fumo: qui si esercita la comunicazione, non l'autoprotezione dall'incendio.
-**In chiave protezione civile:** durante un'evacuazione si segue chi guida e la segnaletica, senza correre e senza parlare tutti insieme. Se invece c'è del **fumo** la regola cambia del tutto: si va **a carponi** verso l'uscita, perché l'aria respirabile resta in basso, vicino al pavimento. Vedi [Cosa fare in caso di blackout](/rischi-prevenzione/blackout/).
+**In chiave protezione civile:** durante un'evacuazione si segue chi guida e la segnaletica, senza correre e senza parlare tutti insieme. Se invece c'è del **fumo** la regola cambia: se l'uscita è vicina e praticabile ci si muove **bassi**, perché il fumo sale; se il fumo riempie il passaggio non lo si attraversa, si chiude la porta e ci si fa vedere dalla finestra. Vedi [Cosa fare in caso di blackout](/rischi-prevenzione/blackout/).
 **Sicurezza:** usa ostacoli morbidi e libera il pavimento; un adulto sorveglia sempre il percorso.
 
 ### 36. Un piccolo allarme di livello 🟠

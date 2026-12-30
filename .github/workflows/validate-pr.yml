@@ -674,6 +674,15 @@ jobs:
       - name: "🏛️ Fonti del livello di allerta"
         run: python3 scripts/test-check-allerta.py
 
+      # 30/12/2026: gli open data degli interventi contavano ogni riga con un
+      # numero, anche i rapporti in attesa di approvazione. Prove con export
+      # finti: solo approvati, approvazioni tardive, doppioni, cambio d'anno,
+      # e registro, dataset e grafici del sito che contano gli stessi interventi.
+      - name: "📊 Open data interventi: solo rapporti approvati"
+        run: |
+          pip install --quiet openpyxl==3.1.5
+          python3 scripts/test-open-data-interventi.py
+
       # 22/10/2026: la cornice di microtesto si mette anche sulle grafiche fatte in
       # altro modo (locandine, programmi di grafica esterni) con
       # `python3 scripts/microtesto_cornice.py GRAFICA.png`. Prove con grafiche

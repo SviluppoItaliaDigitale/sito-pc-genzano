@@ -13,7 +13,17 @@ Scrive anche data/open_data_interventi.json, i dati dei grafici interattivi
 della pagina /open-data/: per giorno quanti interventi e quante ore, per mese
 misure, tipologie, fasce orarie e automezzi (vedi la sezione GRAFICI sotto).
 
+Entrano nei dati SOLO i rapporti con Stato «Approvato» (dal 30/12/2026): quelli
+in attesa, in bozza o senza uno stato conosciuto restano fuori da ogni conteggio,
+presenze dei volontari comprese. Uno stato mai visto o la colonna mancante
+fermano lo script prima di scrivere.
+
+I numeri dei rapporti già conteggiati stanno in data/registro_interventi.json
+(solo numeri, es. "1-190, 192-266"): servono a riconoscere un rapporto approvato
+in ritardo e a rifiutare un export vecchio o filtrato.
+
 Uso:  python3 scripts/genera-open-data-interventi.py [percorso.xlsx]
+                                     [--rapporto-annullato N/AAAA ...]
 
 Senza argomento prende automaticamente l'export PIÙ RECENTE fra ~/Scaricati, ~/Scrivania e l'archivio
 ~/Documenti/Archivio-desktop/Protezione Civile Genzano
@@ -23,14 +33,16 @@ esportazione, quindi basta scaricare il nuovo file e rilanciare lo script.
 L'export del gestionale è CUMULATIVO ("global report"): contiene sempre tutto
 dall'adozione del sistema. Perciò NON serve scartare a mano i dati già usati:
 ogni nuovo export ricontiene i vecchi + i nuovi, e questo script ricalcola e
-SOVRASCRIVE i totali aggregati. I dati restano PROVVISORI (dal nuovo gestionale,
+SOVRASCRIVE i totali aggregati, correzioni comprese. I dati restano PROVVISORI (dal nuovo gestionale,
 non da inizio anno). Se l'export NON è cumulativo (filtrato a un periodo),
 NON usare questo script: sovrascriverebbe i totali con un sottoinsieme.
 Usa invece scripts/aggiorna-open-data-delta.py, che aggiunge ai dataset
 pubblicati le sole righe nuove dell'export parziale.
 """
+import argparse
 import csv
 import glob
+import itertools
 import json
 import re
 import sys
@@ -60,7 +72,7 @@ TIPOLOGIE_NORMALIZZATE = {"Allagamaneto": "Allagamento"}
 # «Interventi», da novembre 2026 «Rapporti di intervento» (con le intestazioni
 # «Data inizio», «Ora inizio» in minuscolo). Gli script cercano entrambi.
 FOGLI_INTERVENTI = ("Interventi", "Rapporti di intervento")
-COLONNE = ("Numero", "Data Inizio", "Data Fine", "Ora Inizio", "Durata",
+COLONNE = ("Numero", "Stato", "Data Inizio", "Data Fine", "Ora Inizio", "Durata",
            "Km iniziali", "Km finali", "Motivo", "Tipologia evento",
            "Utenti", "Veicoli")
 
@@ -90,6 +102,165 @@ def indice_colonne(hdr):
         sys.exit("Colonne mancanti nell'export: " + ", ".join(mancanti)
                  + ". Nessun file scritto.")
     return idx
+
+
+# Stati del rapporto nel gestionale. Si pubblica solo «Approvato»; gli altri
+# stati conosciuti si escludono. Uno stato non elencato ferma gli script: si
+# aggiunge qui solo dopo aver capito che cosa significa.
+STATO_APPROVATO = "approvato"
+STATI_ESCLUSI = ("attesa approvazione", "in attesa di approvazione", "bozza")
+
+
+def norm_stato(x):
+    return " ".join(str(x or "").split()).lower()
+
+
+def leggi_rapporti(wb):
+    """Righe del foglio interventi divise per stato, date già corrette.
+
+    Ritorna (approvate, escluse, col): `escluse` è un dizionario stato -> righe,
+    `col(r, nome)` legge una colonna. Si ferma senza scrivere se uno stato o un
+    numero non si riconosce, o se lo stesso numero compare con dati diversi."""
+    rows = list(foglio_interventi(wb).iter_rows(values_only=True))
+    if not rows:
+        sys.exit("Il foglio degli interventi è vuoto. Nessun file scritto.")
+    idx = indice_colonne(rows[0])
+
+    def col(r, name):
+        i = idx.get(name)
+        return r[i] if i is not None and i < len(r) else None
+
+    righe = [r for r in rows[1:] if col(r, "Numero") not in (None, "")]
+    illeggibili = [str(col(r, "Numero")) for r in righe if not chiave_numero(col(r, "Numero"))]
+    if illeggibili:
+        sys.exit("Numero di rapporto non leggibile: " + ", ".join(illeggibili)
+                 + ". Nessun file scritto.")
+    sconosciuti = {}
+    for r in righe:
+        stato = norm_stato(col(r, "Stato"))
+        if stato != STATO_APPROVATO and stato not in STATI_ESCLUSI:
+            sconosciuti.setdefault(stato or "(vuoto)", []).append(numero(r, col))
+    if sconosciuti:
+        sys.exit("Stato del rapporto mai visto: "
+                 + "; ".join(f"«{s}» in {', '.join(n)}" for s, n in sconosciuti.items())
+                 + ". Verifica nel gestionale che cosa significa. Nessun file scritto.")
+
+    # stesso numero due volte: riga identica = si conta una volta sola; dati
+    # diversi = non si può scegliere, ci si ferma.
+    uniche, diversi, ripetuti = {}, [], []
+    for r in applica_correzioni(righe, idx):
+        n = numero(r, col)
+        if n not in uniche:
+            uniche[n] = r
+        else:
+            (ripetuti if tuple(uniche[n]) == tuple(r) else diversi).append(n)
+    if diversi:
+        sys.exit("Stesso numero di rapporto con dati diversi: " + ", ".join(diversi)
+                 + ". Correggi il registro e riesporta. Nessun file scritto.")
+    if ripetuti:
+        print("  righe ripetute identiche, contate una volta sola: " + ", ".join(ripetuti))
+
+    approvate, escluse = [], {}
+    for r in uniche.values():
+        stato = norm_stato(col(r, "Stato"))
+        if stato == STATO_APPROVATO:
+            approvate.append(r)
+        else:
+            escluse.setdefault(stato, []).append(r)
+    print(f"  rapporti approvati: {len(approvate)}; esclusi perché non approvati: "
+          f"{sum(map(len, escluse.values()))}")
+    for stato, rr in escluse.items():
+        print(f"    {stato}: " + ", ".join(numero(r, col) for r in rr))
+    # L'anno di un intervento è quello della data di inizio, non del numero.
+    for r in approvate:
+        d = parse_data_it(col(r, "Data Inizio"))
+        if d and d.year != chiave_numero(col(r, "Numero"))[0]:
+            print(f"  ATTENZIONE: il rapporto {numero(r, col)} inizia il {d.isoformat()}: "
+                  f"vale per il {d.year} (data di inizio). Controlla numero e data nel gestionale.")
+    return approvate, escluse, col
+
+
+def persone(cella):
+    """Volontari distinti di una cella Utenti. SOLO in memoria, per contare."""
+    return {" ".join(n.split()).lower() for n in str(cella or "").split("|") if n.strip()}
+
+
+def conta_volontari(righe, col):
+    """(volontari con almeno un intervento, presenze) di un gruppo di righe."""
+    gruppi = [persone(col(r, "Utenti")) for r in righe]
+    return len(set().union(*gruppi)), sum(map(len, gruppi))
+
+
+def controlla_membri(wb, approvate, escluse, col):
+    """Volontari attivi e presenze dalle sole righe approvate.
+
+    Il foglio «Interventi membri» conta anche i rapporti non approvati, quindi
+    non si pubblica: serve da controprova. Deve coincidere con il ricalcolo
+    sulle righe approvate, da sole o con quelle di uno o più stati esclusi;
+    altrimenti la definizione del dato è cambiata e ci si ferma."""
+    if "Interventi membri" not in wb.sheetnames:
+        sys.exit("Foglio «Interventi membri» non trovato nell'export. Nessun file scritto.")
+    righe = [r for r in list(wb["Interventi membri"].iter_rows(values_only=True))[1:] if r and r[0]]
+    valori = [fnum(r[1]) if len(r) > 1 else 0 for r in righe]
+    foglio = (sum(1 for v in valori if v > 0), int(sum(valori)))
+    for n in range(len(escluse) + 1):
+        for stati in itertools.combinations(escluse, n):
+            insieme = approvate + [r for s in stati for r in escluse[s]]
+            if conta_volontari(insieme, col) == foglio:
+                if stati:
+                    print("  il foglio «Interventi membri» conta anche: " + ", ".join(stati)
+                          + " (qui esclusi)")
+                return conta_volontari(approvate, col)
+    att, pres = conta_volontari(approvate, col)
+    sys.exit(f"Il foglio «Interventi membri» ({foglio[0]} volontari attivi, {foglio[1]} presenze) non "
+             f"torna con i rapporti approvati ({att} e {pres}) e i rapporti esclusi non spiegano la "
+             "differenza: controlla l'export. Nessun file scritto.")
+
+
+# ---------- REGISTRO dei rapporti già conteggiati ----------
+# Solo numeri di rapporto, a intervalli per anno del numero: nessuna data,
+# tipologia o persona. Il delta riconosce così anche un rapporto approvato in
+# ritardo con un numero più basso dell'ultimo pubblicato.
+REGISTRO = "data/registro_interventi.json"
+
+
+def registro_da_file():
+    """Insieme delle chiavi (anno, numero) già conteggiate, o None se il file manca."""
+    if not os.path.exists(REGISTRO):
+        return None
+    try:
+        with open(REGISTRO, encoding="utf-8") as fp:
+            contati = json.load(fp)["conteggiati"]
+        out = set()
+        for anno, testo in contati.items():
+            for pezzo in filter(None, (p.strip() for p in testo.split(","))):
+                a, _, b = pezzo.partition("-")
+                out.update((int(anno), n) for n in range(int(a), int(b or a) + 1))
+        return out
+    except (OSError, ValueError, KeyError, AttributeError) as e:
+        sys.exit(f"{REGISTRO} non si legge ({e}). Nessun file scritto.")
+
+
+def scrivi_registro(chiavi):
+    contati = {}
+    for anno in sorted({a for a, _ in chiavi}):
+        intervalli = []
+        for n in sorted(n for a, n in chiavi if a == anno):
+            if intervalli and n == intervalli[-1][1] + 1:
+                intervalli[-1][1] = n
+            else:
+                intervalli.append([n, n])
+        contati[str(anno)] = ", ".join(str(a) if a == b else f"{a}-{b}" for a, b in intervalli)
+    with open(REGISTRO, "w", encoding="utf-8") as fp:
+        json.dump({"nota": "Numeri dei rapporti approvati già conteggiati negli open data. Lo scrivono "
+                           "gli script degli open data interventi: non modificare a mano.",
+                   "conteggiati": contati}, fp, ensure_ascii=False, indent=2)
+        fp.write("\n")
+    print(f"  scritto {REGISTRO} (solo numeri dei rapporti)")
+
+
+def elenco_numeri(chiavi):
+    return ", ".join(f"{n}/{a}" for a, n in sorted(chiavi))
 
 
 def trova_export():
@@ -192,6 +363,12 @@ def chiave_numero(n):
     return (int(m.group(2)), int(m.group(1))) if m else None
 
 
+def numero(r, col):
+    """Numero del rapporto in forma canonica: '130/2026'."""
+    a, n = chiave_numero(col(r, "Numero"))
+    return f"{n}/{a}"
+
+
 def ultimo_numero(righe, col):
     """Numero di intervento più alto presente nelle righe (es. '130/2026')."""
     nums = [(chiave_numero(col(r, "Numero")), col(r, "Numero")) for r in righe]
@@ -285,9 +462,8 @@ def record_grafico(r, col):
     for etichetta, _targa in automezzi(col(r, "Veicoli")):
         if etichetta not in mezzi:
             mezzi.append(etichetta)
-    persone = [n for n in str(col(r, "Utenti") or "").split("|") if n.strip()]
     return {"d": parse_data_it(col(r, "Data Inizio")), "fascia": fascia_oraria(col(r, "Ora Inizio")),
-            "min": minuti(col(r, "Durata")), "persone": len(persone), "mezzi": mezzi,
+            "min": minuti(col(r, "Durata")), "persone": len(persone(col(r, "Utenti"))), "mezzi": mezzi,
             "tipo": tipologia(r, col)}
 
 
@@ -454,7 +630,16 @@ def costruisci_grafici(agg, periodo):
 
 
 def main():
-    src = sys.argv[1] if len(sys.argv) > 1 else trova_export()
+    ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
+    ap.add_argument("xlsx", nargs="?", help="export CUMULATIVO del gestionale (.xlsx)")
+    ap.add_argument("--rapporto-annullato", action="append", default=[], metavar="N/AAAA",
+                    help="rapporto già conteggiato e poi annullato nel gestionale, che quindi "
+                         "manca dall'export (solo se confermato dal Gruppo; ripetibile)")
+    a = ap.parse_args()
+    annullati = {chiave_numero(n) for n in a.rapporto_annullato}
+    if None in annullati:
+        sys.exit("--rapporto-annullato vuole numeri come 191/2026.")
+    src = a.xlsx or trova_export()
     if not src or not os.path.exists(src):
         sys.exit("Export non trovato. Passa il percorso del .xlsx come argomento, "
                  "oppure mettilo in ~/Scaricati col nome gcpc-...global_reports_*.xlsx")
@@ -463,16 +648,26 @@ def main():
     wb = openpyxl.load_workbook(src, read_only=True, data_only=True)
 
     # ---------- INTERVENTI ----------
-    ws = foglio_interventi(wb)
-    rows = list(ws.iter_rows(values_only=True))
-    idx = indice_colonne(rows[0])
-
-    def col(r, name):
-        i = idx.get(name)
-        return r[i] if i is not None and i < len(r) else None
-
-    data = [r for r in rows[1:] if col(r, "Numero") not in (None, "")]
-    data = applica_correzioni(data, idx)
+    data, escluse, col = leggi_rapporti(wb)
+    if not data:
+        sys.exit("Nessun rapporto approvato nell'export. Nessun file scritto.")
+    # L'export cumulativo contiene tutti i rapporti già conteggiati: se ne manca
+    # uno è vecchio, filtrato o il rapporto è stato annullato.
+    contati = registro_da_file() or set()
+    approvati = {chiave_numero(col(r, "Numero")) for r in data}
+    non_approvati = {chiave_numero(col(r, "Numero")) for rr in escluse.values() for r in rr}
+    spariti = contati - approvati - non_approvati - annullati
+    if spariti:
+        sys.exit(f"Nell'export mancano {len(spariti)} rapporti già conteggiati ("
+                 + elenco_numeri(sorted(spariti)[:10]) + (", …" if len(spariti) > 10 else "")
+                 + "): è un export vecchio o filtrato. Se è parziale usa aggiorna-open-data-delta.py; "
+                 "se un rapporto è stato annullato, conferma con --rapporto-annullato. Nessun file scritto.")
+    ritirati = contati & non_approvati
+    if ritirati:
+        print("  ATTENZIONE: già conteggiati ma ora non approvati, quindi tolti: " + elenco_numeri(ritirati))
+    tardivi = {k for k in approvati - contati if contati and k < max(contati)}
+    if tardivi:
+        print("  approvati in ritardo, aggiunti ora: " + elenco_numeri(tardivi))
     n_tot = len(data)
     min_tot = sum(minuti(col(r, "Durata")) for r in data)
     ore = round(min_tot / 60, 1)
@@ -530,12 +725,7 @@ def main():
                 veic_interventi[etichetta] += 1
 
     # ---------- MEMBRI (solo aggregato, niente nomi) ----------
-    ws2 = wb["Interventi membri"]
-    d2 = [r for r in ws2.iter_rows(values_only=True)][1:]
-    d2 = [r for r in d2 if r and r[0]]
-    vol_elenco = len(d2)
-    vol_attivi = sum(1 for r in d2 if fnum(r[1]) > 0)
-    rap_tot = int(sum(fnum(r[1]) for r in d2))
+    vol_attivi, rap_tot = controlla_membri(wb, data, escluse, col)
     # "Volontari in organico" rimosso dall'output: il foglio "Interventi membri"
     # elenca i membri presenti nell'export del gestionale, non è la consistenza
     # ufficiale dell'organico. Si pubblicano solo gli aggregati legati agli
@@ -581,10 +771,11 @@ def main():
     ], periodo)
 
     scrivi_grafici(g)
+    scrivi_registro(approvati)
 
     print("\nRiepilogo (anonimo):")
     print(f"  interventi: {n_tot}, ore {ore}, km {int(km)}, {per_label}")
-    print(f"  volontari: {vol_elenco} in organico, {vol_attivi} attivi, {rap_tot} rapporti")
+    print(f"  volontari: {vol_attivi} attivi, {rap_tot} presenze")
     print("\nNessun dato personale scritto. Il file .xlsx NON va committato.")
 
 
