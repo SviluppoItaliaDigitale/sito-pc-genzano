@@ -74,6 +74,9 @@ const GL = ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swifts
     if (w === 1024) ok(await p.evaluate(() => { for (let i = 0; i < 300; i++) { const l = P.missioni(10).map((x) => x[0]); if (l.length !== 10 || new Set(l).size !== 10) return false; } return true; }), n + 'partita con lo stesso luogo due volte');
     // chi è a terra si vede solo nella sua scena, e il drone vola solo durante la ricerca
     if (w === 1024) { const fuori = await p.evaluate(() => { const no = []; let dr; P.S.traverse((o) => { if (o.name === 'drone') dr = o; }); for (const z of [null, ...P.Z]) { P.vai(z ? P.Z.indexOf(z) : null); P.avanza(.2); const f = P.figure(); if (f.vittima && (!z || z.id !== 'defibrillatore')) no.push('persona dell’arresto cardiaco in ' + (z ? z.id : 'vista intera')); if (dr.visible && (!z || z.id !== 'dispersi')) no.push('drone in ' + (z ? z.id : 'vista intera')); } P.vai(null); return no; }); ok(!fuori.length, n + fuori.join(', ')); }
+    // chi chiama il 112, i coinvolti, i cerchi e il fumo stanno solo in quella scena; il controllo deve accorgersi di un resto messo apposta
+    if (w === 1024) { const r = await p.evaluate(() => { const no = []; for (const z of P.Z) { P.vai(P.Z.indexOf(z)); P.avanza(.2, 0); no.push(...P.visibiliStrani()); } const solo = new Set(); P.S.traverse((o) => { if (o.userData.solo) solo.add(o); }); let trovati = 0; for (const o of solo) { const v = o.visible; o.visible = true; if (P.visibiliStrani().length) trovati++; o.visible = v; } P.vai(null); return { no: [...new Set(no)], solo: solo.size, trovati }; });
+      ok(!r.no.length, n + 'resti di un altro luogo: ' + r.no.join(', ')); ok(r.solo >= 5 && r.trovati === r.solo, n + 'il controllo dei resti non trova quelli messi apposta: ' + r.trovati + ' su ' + r.solo); }
     // la scheda non copre i comandi, neanche sul telefono in orizzontale
     /* regia: dopo un gesto la camera resta dove l'ha messa chi gioca; un'azione nuova la rimette al suo posto */
     { const r = await p.evaluate(async () => { const f = () => [P.D.r, P.D.t].map((x) => x.toFixed(2)).join(); P.vai(P.Z.findIndex((z) => z.id === 'incidente')); P.avanza(1); document.querySelector('#azione button').click(); P.parti(); P.avanza(4);
@@ -134,6 +137,23 @@ const GL = ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swifts
     const [fa, ia, fga] = r.defibrillatore, [fd, id2, fgd] = r.dispersi;
     ok(fa.rcpT >= .995 && ia.rcpT < .05 && fga.vittima && !fga.massaggio && r.preme, 'arresto cardiaco: «Ricomincia» non riporta all’inizio (prima si controlla la persona, poi si comincia a premere) ' + JSON.stringify(r.defibrillatore));
     ok(fd.dispT >= .995 && id2.dispT < .05 && fgd.disperso, 'persona dispersa: «Ricomincia» non riporta la scena all\'inizio ' + JSON.stringify(r.dispersi)); await c.close();
+  }
+  { // uscire a metà di una scena, anche mentre la barella sale in ambulanza: nella vista intera e in un altro luogo non resta niente. «Ricomincia» a metà riparte dalla prima fase
+    const c = await b.newContext({ viewport: { width: 500, height: 400 } }), p = await c.newPage(); p.setDefaultTimeout(900000);
+    await p.addInitScript('self.__prova=1'); await p.goto(URL); await p.waitForFunction('window.cittaPronta');
+    const r = await p.evaluate(() => { document.getElementById('aEsplora').click(); const no = [], N = (id) => P.Z.findIndex((z) => z.id === id), testo = () => document.getElementById('faseV').textContent;
+      const premi = () => (document.querySelector('#azione .tre button') || document.querySelector('#azione > button')).click();
+      /* chi cammina o gioca nei luoghi compare e scompare per conto suo: non fa parte delle scene */
+      const vis = () => { const m = new Map(); P.S.updateMatrixWorld(true); P.S.traverse((o) => { if (!(o.isMesh || o.isPoints) || o.isInstancedMesh) return; for (let v = o; v; v = v.parent) if (!v.visible) return; const e = o.matrixWorld.elements; if (e[13] < -20) return; let R = o; while (R.parent && R.parent !== P.S) R = R.parent; if (/^persona a /.test(R.name)) return; m.set(o.uuid, (R.name || o.name || 'oggetto') + ' ' + e[12].toFixed(1) + ',' + e[14].toFixed(1)); }); return m; };
+      const fondo = (id) => { const m = new Map(); P.vai(id ? N(id) : null); for (let i = 0; i < 24; i++) { P.avanza(id ? .1 : 1.7, 0); for (const [k, v] of vis()) m.set(k, v); } return m; };
+      const base = { vista: fondo(null), siccita: fondo('siccita') };
+      const T = { treno: [3, 15], frana: [5, 20], alluvione: [20, 30], incidente: [20, 33, 40, 55, 70, 85], 112: [18, 26, 36, 45], grotta: [30, 45, 54, 60], dispersi: [25, 55], scuola: [20, 40, 70], 'incendio-casa': [20, 30], ospedale: [30, 45, 55, 58, 62], calore: [15, 45, 57, 60, 63, 70], defibrillatore: [60, 100, 120, 135, 140, 145], neve: [35, 45], elicottero: [30], ordigno: [30, 45] };
+      const apri = (id) => { P.vai(null); P.avanza(.2, 0); P.vai(N(id)); P.avanza(.3, 0); if (id === 'neve') document.getElementById('due').click(); else if (id !== 'alluvione') premi(); if (P.pa.id) P.parti(); };
+      for (const id in T) for (const t of T[id]) for (const via of ['vista', 'siccita']) { apri(id); P.avanza(t, 0); P.vai(via === 'vista' ? null : N(via)); P.avanza(.3, 0); const resti = [...vis()].filter(([k]) => !base[via].has(k)).map((x) => x[1]), carichi = Object.keys(P.carichi); if (resti.length || carichi.length) no.push(id + ' dopo ' + t + ' s, in ' + via + ': ' + [...new Set(resti)].slice(0, 4).join('; ') + ' ' + carichi.join()); }
+      /* Ricomincia: stesso testo e niente di già avvenuto, un secondo e mezzo dopo averlo premuto */
+      for (const id of ['treno', 'incidente', 'grotta', 'dispersi', 'scuola', 'ospedale', 'calore', 'defibrillatore', 'elicottero', 'ordigno', 'caserme']) { const tempi = T[id] || [20]; for (const t of tempi) { apri(id); P.avanza(60, 0); P.vai(null); P.avanza(.2, 0); P.vai(N(id)); P.avanza(.3, 0); premi(); P.avanza(1.5, 0); const primo = testo(); if (P.pa.id) P.parti(); P.avanza(t, 0); if (P.pa.s === 1) P.avanza(20, 0); premi(); P.avanza(1.5, 0); const c = P.cal(); if (testo() !== primo || Object.keys(P.carichi).length || c[0] > 2 || c[1] > 0) no.push('«Ricomincia» ' + id + ' dopo ' + t + ' s: «' + testo().slice(0, 60) + '» invece di «' + primo.slice(0, 60) + '» ' + Object.keys(P.carichi) + ' ' + c); } }
+      P.vai(null); return no; });
+    ok(!r.length, r.length + ' scene che lasciano resti o non ripartono:\n   ' + r.slice(0, 30).join('\n   ')); await c.close();
   }
   await b.close();
   // senza WebGL e senza JavaScript restano le indicazioni scritte
