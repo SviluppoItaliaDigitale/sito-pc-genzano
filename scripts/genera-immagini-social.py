@@ -45,6 +45,7 @@ Uso:
 
 Ogni immagine porta lungo i bordi una cornice di microtesto con la provenienza
 (scripts/microtesto_cornice.py): invisibile da lontano, leggibile ingrandendo.
+L'anno è quello del campo `date:` dell'articolo, ora di Roma.
 
 Il testo non viene MAI tagliato (dal 13/10/2026): ogni blocco sceglie il corpo
 a cui entra intero, la sintesi si divide su più slide, e se il testo non entra
@@ -72,7 +73,7 @@ from PIL import Image, ImageChops, ImageDraw, ImageFont, ImageFilter, ImageOps
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import social_comune  # noqa: E402
-from microtesto_cornice import cornice_microtesto  # noqa: E402
+from microtesto_cornice import anno_uscita, cornice_microtesto  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 CONTENT_COMUNICAZIONI = ROOT / "content" / "comunicazioni"
@@ -665,12 +666,16 @@ def _barra_brand(base: Image.Image, W: int) -> None:
 # prima pubblicazione automatica. Non rimettere progressive=True.
 
 
+# Anno della cornice: genera_immagini() ci mette quello della data dell'articolo.
+_anno_cornice: int | None = None
+
+
 def _salva_jpeg(base: Image.Image, out_path: Path, quality: int = 92, **extra) -> None:
     """Applica la cornice di microtesto sui bordi dell'immagine composta (mai
     sopra le foto, che stanno sempre ad almeno 60 px dal bordo) e salva il
     JPEG baseline. Cornice decorativa: provenienza del Gruppo + dominio + anno."""
     out_path.parent.mkdir(parents=True, exist_ok=True)
-    img = cornice_microtesto(base.convert("RGB"), corpo=8)
+    img = cornice_microtesto(base.convert("RGB"), corpo=8, anno=_anno_cornice)
     img.save(out_path, "JPEG", quality=quality, optimize=True,
              progressive=False, **extra)
 
@@ -1512,6 +1517,7 @@ def estrai_articolo(path: Path, crea_cover: bool = True) -> dict | None:
         "description": fm.get("description", ""),
         "badge": fm.get("badge", ""),
         "date": m.group(1),
+        "data_uscita": social_comune.testo_campo(fm, "date"),
         "citazione": citazione.strip(),
         "punti": [str(p).strip() for p in punti if str(p).strip()],
         "cover": cover_path,
@@ -1673,6 +1679,8 @@ def genera_immagini(art: dict, slides: list[tuple], out_dir: Path) -> None:
     è riuscito, sostituisce le immagini precedenti. Un errore a metà non lascia
     mai un carosello incompleto né mescola immagini nuove e vecchie; se l'errore
     è un testo che non entra (TestoIncompleto), main() toglie anche le vecchie."""
+    global _anno_cornice
+    _anno_cornice = anno_uscita(art.get("data_uscita") or art.get("date"), art.get("slug", ""))
     provvisoria = Path(tempfile.mkdtemp(prefix="immagini-social-"))
     try:
         for idx, (kind, data) in enumerate(slides, 1):

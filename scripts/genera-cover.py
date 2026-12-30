@@ -19,6 +19,7 @@ Uso:
 
 Ogni cover porta lungo i bordi una cornice di microtesto con la provenienza
 (scripts/microtesto_cornice.py): invisibile da lontano, leggibile ingrandendo.
+L'anno è quello del campo `date:` dell'articolo, ora di Roma.
 """
 
 import argparse
@@ -29,7 +30,7 @@ from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from microtesto_cornice import cornice_microtesto  # noqa: E402
+from microtesto_cornice import anno_uscita, cornice_microtesto  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 CONTENT_DIR = ROOT / "content" / "comunicazioni"
@@ -258,7 +259,7 @@ def generate_cover(md_path: Path, force: bool = False,
 
     # Cornice di microtesto anti-appropriazione sui 4 bordi (decorativa,
     # fuori dall'area del titolo, della banda testuale e del logo).
-    img = cornice_microtesto(img, corpo=8)
+    img = cornice_microtesto(img, corpo=8, anno=anno_uscita(fm.get("date"), md_path))
 
     # Export WebP, ricomprimi progressivamente se supera 200 KB
     quality = 85

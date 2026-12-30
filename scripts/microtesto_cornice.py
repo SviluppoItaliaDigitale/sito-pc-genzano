@@ -19,7 +19,12 @@ in altro modo (Canva, Express, un altro programma), come gli strumenti degli
 altri enti (regola grafica.md, § «Nome dell'ente e cornice di microtesto»):
 
   python3 scripts/microtesto_cornice.py GRAFICA.png [ALTRA.jpg ...]
+  python3 scripts/microtesto_cornice.py --data-uscita 2027-01-03 GRAFICA.png
   python3 scripts/microtesto_cornice.py --prova
+
+L'anno inciso è quello della data di pubblicazione, ora di Roma (dal 30/12/2026,
+scripts/anno_grafica.py): --data-uscita, o la data AAAA-MM-GG nel nome del file,
+o in mancanza l'anno corrente.
 
 Scrive GRAFICA-cornice.png, o GRAFICA-cornice.jpg in JPEG qualità 88, accanto
 all'originale, che resta com'è, e non sovrascrive un file che esiste già. Una
@@ -38,13 +43,25 @@ Esce con 1 se una grafica non si è potuta fare.
 from __future__ import annotations
 
 import argparse
-import datetime
 import io
+import re
 import sys
 import tempfile
 from pathlib import Path
 
-from PIL import Image, ImageChops, ImageDraw, ImageFont, ImageOps, PngImagePlugin
+from PIL import Image, ImageChops, ImageDraw, ImageFilter, ImageFont, ImageOps, PngImagePlugin
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from anno_grafica import anno as anno_di  # noqa: E402
+
+
+def anno_uscita(data=None, nome: str | Path = "") -> int:
+    """Anno della cornice: dalla data di pubblicazione; se manca, dalla data nel
+    nome del file (AAAA-MM-GG); se manca anche quella, l'anno corrente a Roma."""
+    if not data:
+        m = re.search(r"(?<!\d)20\d{2}-\d{2}-\d{2}(?!\d)", Path(nome).name)
+        data = m.group() if m else None
+    return anno_di(data)
 
 TESTO_BASE = ("PROTEZIONE CIVILE GENZANO DI ROMA · www.protezionecivilegenzano.it · "
               "elaborazione grafica del Gruppo Comunale Volontari di Protezione Civile · "
@@ -109,8 +126,10 @@ def cornice_microtesto(img: Image.Image, corpo: int = 8, intensita: float = 0.26
     intensita: opacità dello scostamento di tono (0-1); bassa = poco visibile.
     La striscia occupa i primi corpo+4 pixel di ogni bordo; gli angoli restano
     liberi. Il modo dell'immagine (RGB/RGBA) è preservato.
+    anno: quello della data di pubblicazione (anno_grafica.anno); senza, l'anno
+    corrente a Roma.
     """
-    anno = anno or datetime.date.today().year
+    anno = anno or anno_di()
     testo = TESTO_BASE.format(anno=anno)
     font = _font(corpo)
     W, H = img.size
@@ -132,6 +151,79 @@ def cornice_microtesto(img: Image.Image, corpo: int = 8, intensita: float = 0.26
     elif img.mode != "RGB":
         lav = lav.convert(img.mode)
     return lav
+
+
+def _strisce(W: int, H: int, s: int) -> tuple:
+    """Riquadro e rotazione (per rimettere il testo in orizzontale) dei quattro bordi."""
+    return (((s, 0, W - s, s), 0), ((s, H - s, W - s, H), 0),
+            ((0, s, s, H - s), -90), ((W - s, s, W, H - s), 90))
+
+
+def anno_inciso(img: Image.Image, corpo: int = 8, anni=range(2025, 2033)) -> tuple:
+    """Legge l'anno della cornice già incisa: (anno, forza, distacco).
+
+    Pillow spazia le lettere in due modi, secondo le librerie della macchina che ha
+    fatto la grafica: se con quello di qui la cornice non si legge, si prova l'altro.
+    """
+    font = _font(corpo)
+    esito = _leggi_anno(img, corpo, list(anni), font)
+    if esito[0] is None and isinstance(font, ImageFont.FreeTypeFont):
+        semplice = font.font_variant(layout_engine=ImageFont.Layout.BASIC)
+        esito = max(esito, _leggi_anno(img, corpo, list(anni), semplice), key=lambda e: e[1])
+    return esito
+
+
+def _leggi_anno(img: Image.Image, corpo: int, anni: list, font) -> tuple:
+    """Una lettura con un carattere dato.
+
+    Il testo della cornice è sempre lo stesso, quindi non serve indovinarlo: si
+    confrontano i bordi dell'immagine con le strisce attese per ogni anno. La
+    forza (0-1) dice se la cornice c'è. Il distacco vale 1 se nei punti in cui le
+    cifre sono diverse c'è proprio l'anno trovato, 0 se è a metà strada con un
+    altro. L'anno è None se la cornice non c'è (forza sotto 0,4) o se non si
+    distingue (distacco sotto 0,3).
+    """
+    W, H = img.size
+    s = corpo + 4
+    if min(W, H) < 4 * s:
+        return None, 0.0, 0.0
+    lum = img.convert("RGB").convert("L")
+    segnale, maschere = [], {a: [] for a in anni}
+    sfoca = ImageFilter.GaussianBlur(4)
+    for box, giro in _strisce(W, H, s):
+        z = lum.crop(box)
+        z = z.rotate(giro, expand=True) if giro else z
+        fondo = z.filter(sfoca).tobytes()
+        # La cornice schiarisce i fondi scuri e scurisce i chiari (_incidi).
+        segnale += [(v - f) if f < 140 else (f - v) for v, f in zip(z.tobytes(), fondo)]
+        for a in anni:
+            m = _striscia(z.width, s, TESTO_BASE.format(anno=a), font)
+            maschere[a] += [v - f for v, f in zip(m.tobytes(), m.filter(sfoca).tobytes())]
+
+    # Quanto il testo comune spicca (scala) e quanto spiega dei bordi (forza).
+    m0 = maschere[anni[0]]
+    sxy = sum(x * y for x, y in zip(segnale, m0))
+    sxx, syy = sum(x * x for x in segnale), sum(y * y for y in m0)
+    forza = sxy / (sxx * syy) ** 0.5 if sxx and syy else 0.0
+    if forza < 0.4:
+        return None, forza, 0.0
+    scala = sxy / syy
+
+    def contro(a, b):
+        """1 se nei punti in cui a e b differiscono c'è scritto a, -1 se c'è b."""
+        num = den = 0.0
+        for x, ma, mb in zip(segnale, maschere[a], maschere[b]):
+            if ma != mb:
+                num += (x / scala - (ma + mb) / 2) * (ma - mb)
+                den += (ma - mb) ** 2 / 2
+        return num / den if den else 0.0
+
+    migliore = anni[0]
+    for a in anni[1:]:
+        if contro(a, migliore) > 0:
+            migliore = a
+    distacco = min(contro(migliore, a) for a in anni if a != migliore)
+    return (migliore if distacco >= 0.3 else None), forza, distacco
 
 
 # ---------------------------------------------------------------------------
@@ -162,10 +254,15 @@ def destinazione(f: Path) -> Path:
     return f.with_name(f"{f.stem}-cornice{f.suffix}")
 
 
-def cornice_su_file(f: Path) -> int:
+def cornice_su_file(f: Path, data_uscita: str | None = None) -> int:
     """Una grafica: 0 se è fatta (o lo era già), 1 se c'è un problema, e allora non scrive nulla."""
     if f.suffix.lower() not in (".jpg", ".jpeg", ".png") or not f.is_file():
         print(f"PROBLEMI in {f}: serve un file JPEG o PNG esistente")
+        return 1
+    try:
+        anno = anno_uscita(data_uscita, f)
+    except ValueError as e:
+        print(f"PROBLEMI in {f}: data di uscita scritta male ({e})")
         return 1
     dati = f.read_bytes()
     png, jpeg = dati[:8] == b"\x89PNG\r\n\x1a\n", dati[:2] == b"\xff\xd8"
@@ -221,7 +318,7 @@ def cornice_su_file(f: Path) -> int:
             print(f"PROBLEMI in {f}: i bordi sono trasparenti e la cornice lì non si vedrebbe: "
                   "esporta la grafica con lo sfondo pieno")
             return 1
-    nuova = cornice_microtesto(img, corpo=corpo)
+    nuova = cornice_microtesto(img, corpo=corpo, anno=anno)
     nuova.info = {}   # nessun metadato dell'originale nel file nuovo, se non il profilo colore
     uscita = io.BytesIO()
     if png:
@@ -237,7 +334,7 @@ def cornice_su_file(f: Path) -> int:
     except FileExistsError:
         print(f"PROBLEMI in {f}: {dest.name} è comparso nel frattempo e non lo sovrascrivo")
         return 1
-    print(f"ok: {dest} ({larghezza}×{altezza} px, cornice in corpo {corpo} px){nota}")
+    print(f"ok: {dest} ({larghezza}×{altezza} px, cornice in corpo {corpo} px, anno {anno}){nota}")
     print(f"  {PROMEMORIA_FIRMA}")
     return 0
 
@@ -361,6 +458,32 @@ def prova() -> int:
                 attesa(Image.open(destinazione(meta)).info.get("icc_profile") == srgb,
                        f"{meta.name}: profilo colore perso")
 
+        # 13. l'anno è quello della data di uscita (opzione, poi nome del file) e si rilegge dai
+        #     bordi, su fondo scuro e chiaro, in PNG, JPEG e WebP; una data sbagliata ferma tutto
+        for nome, data, atteso in (("2027-01-03-post.png", None, 2027), ("post.jpg", "2026-12-31T23:59+01:00", 2026),
+                                   ("post2.jpg", "2027-01-01T00:00+01:00", 2027), ("2027-05-01-x.jpg", "2028-02-01", 2028),
+                                   ("oggi.png", None, anno_di())):
+            g = t / nome
+            Image.new("RGB", (1080, 1350), (0, 51, 102) if "post" in nome else (244, 241, 230)).save(g)
+            attesa(cornice_su_file(g, data) == 0, f"{nome}: rifiutato")
+            attesa(anno_inciso(Image.open(destinazione(g)))[0] == atteso, f"{nome}: l'anno inciso non è {atteso}")
+        for a in (2026, 2027, 2028):
+            w = t / f"cover-{a}.webp"
+            cornice_microtesto(Image.new("RGB", (1200, 630), (0, 51, 102)), anno=a).save(w, quality=45)
+            attesa(anno_inciso(Image.open(w))[0] == a, f"WebP: l'anno {a} non si rilegge")
+        global _font
+        vero = _font   # una grafica fatta su una macchina che spazia le lettere nell'altro modo
+        _font = lambda c: vero(c).font_variant(layout_engine=ImageFont.Layout.BASIC)
+        try:
+            altra = cornice_microtesto(Image.new("RGB", (1200, 630), (0, 51, 102)), anno=2028)
+        finally:
+            _font = vero
+        attesa(anno_inciso(altra)[0] == 2028, "l'anno non si rilegge con l'altra spaziatura delle lettere")
+        attesa(anno_inciso(Image.new("RGB", (1200, 630), (0, 51, 102)))[0] is None, "letta una cornice che non c'è")
+        senza = t / "data-sbagliata.png"
+        Image.new("RGB", (1080, 1350), (0, 51, 102)).save(senza)
+        attesa(cornice_su_file(senza, "31/02/2027") == 1 and not destinazione(senza).exists(), "accettata una data sbagliata")
+
     if falliti:
         print("\nPROVA FALLITA:")
         for x in falliti:
@@ -368,7 +491,8 @@ def prova() -> int:
         return 1
     print("\nProva superata: PNG e JPEG, quattro lati, originale intatto, niente sovrascritture né doppie "
           "cornici, bordi trasparenti anche a colore chiave, trasparenza al centro, tavolozza, CMYK, "
-          "file con il nome sbagliato, grafica troppo piccola, nessun metadato dell'originale.")
+          "file con il nome sbagliato, grafica troppo piccola, nessun metadato dell'originale, "
+          "anno della data di uscita.")
     return 0
 
 
@@ -377,12 +501,13 @@ def main(argv: list[str] | None = None) -> int:
         description="Cornice di microtesto del Gruppo su una grafica fatta in altro modo (JPEG o PNG).")
     ap.add_argument("file", nargs="*", type=Path, help="grafiche JPEG o PNG")
     ap.add_argument("--prova", action="store_true", help="prova lo strumento su grafiche costruite apposta")
+    ap.add_argument("--data-uscita", metavar="AAAA-MM-GG", help="data di pubblicazione: ne prende l'anno")
     a = ap.parse_args(argv)
     if a.prova:
         return prova()
     if not a.file:
         ap.error("indica almeno una grafica, oppure --prova")
-    return 1 if sum(cornice_su_file(f) for f in a.file) else 0
+    return 1 if sum(cornice_su_file(f, a.data_uscita) for f in a.file) else 0
 
 
 if __name__ == "__main__":
