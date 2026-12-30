@@ -79,6 +79,22 @@ OUT = "static/open-data"
 # vocabolario del gestionale, appena possibile.
 TIPOLOGIE_NORMALIZZATE = {"Allagamaneto": "Allagamento"}
 
+# Le sole etichette che si possono pubblicare. «Motivo» è testo libero e può
+# contenere nomi o indirizzi: vale solo se coincide con una di queste voci. Tutto
+# il resto esce come «Non classificato» o «Altro mezzo», e lo script dice il
+# numero del rapporto (mai il testo). Una voce nuova si aggiunge qui a mano, dopo
+# aver verificato nel gestionale che è una categoria o un mezzo del Gruppo.
+NON_CLASSIFICATO, ALTRO_MEZZO = "Non classificato", "Altro mezzo"
+TIPOLOGIE_AMMESSE = (
+    "Alberi/Rami su suolo pubblico", "Antincendio", "Evento Locale", "Oggetti su sede stradale",
+    "Allagamento", "Taglio pianta", "Incendio sterpaglie", "Attività Coordinamento",
+    "Servizio tecnico", "Perlustrazione", "Manifestazione Giro d'italia",
+    "Incendio boschivo interfaccia", "Ricerca persona", "Evento Regionale", "Evento Nazionale")
+MEZZI_AMMESSI = (
+    "M04 Evo (Pickup)", "AB01 Atego (Mezzo speciale)", "M02 Defender 130 (Pickup)",
+    "M05 Doblò (Autovettura)", "PA01 Cestello (Mezzo speciale)", "AB02 Actros (Autobotte)",
+    "AG01 Stralis (Autocarro)", "M03 WM-90 (Fuoristrada)", "RM01 Idrovora (Carrello)")
+
 
 # Nomi del foglio interventi nelle versioni dell'export: fino a ottobre 2026
 # «Interventi», da novembre 2026 «Rapporti di intervento» (con le intestazioni
@@ -198,6 +214,7 @@ def leggi_rapporti(wb):
         if d and d.year != chiave_numero(col(r, "Numero"))[0]:
             print(f"  ATTENZIONE: il rapporto {numero(r, col)} inizia il {d.isoformat()}: "
                   f"vale per il {d.year} (data di inizio). Controlla numero e data nel gestionale.")
+    segnala_da_classificare(approvate, col)
     return approvate, escluse, col
 
 
@@ -552,7 +569,8 @@ def automezzi(cella):
     for nome, tipo, targa in RE_VEICOLO.findall(str(cella or "")):
         nome = nome.strip()
         if nome:
-            out.append((f"{nome} ({tipo.strip()})", targa))
+            e = f"{nome} ({tipo.strip()})"
+            out.append((e if e in MEZZI_AMMESSI else ALTRO_MEZZO, targa))
     return out
 
 
@@ -801,12 +819,24 @@ def fascia_oraria(ora):
 
 
 def tipologia(r, col):
-    """Tipologia pubblicata: menu del gestionale, altrimenti il Motivo."""
-    t = str(col(r, "Tipologia evento") or "").strip()
+    """Tipologia pubblicata: menu del gestionale, altrimenti il Motivo, ma solo
+    se è una voce di TIPOLOGIE_AMMESSE."""
+    t = " ".join(str(col(r, "Tipologia evento") or "").split())
     if t in ("", "-", "None"):
         t = " ".join(str(col(r, "Motivo") or "").split())
     t = TIPOLOGIE_NORMALIZZATE.get(t, t)
-    return t or "Non classificato"
+    return t if t in TIPOLOGIE_AMMESSE else NON_CLASSIFICATO
+
+
+def segnala_da_classificare(righe, col):
+    """Dice quali rapporti hanno una tipologia o un mezzo fuori elenco: solo i
+    numeri, perché il testo può contenere dati personali."""
+    for cosa, etichetta, fuori in (
+            ("tipologia", NON_CLASSIFICATO, [r for r in righe if tipologia(r, col) == NON_CLASSIFICATO]),
+            ("mezzo", ALTRO_MEZZO, [r for r in righe if ALTRO_MEZZO in [e for e, _ in automezzi(col(r, "Veicoli"))]])):
+        if fuori:
+            print(f"  DA CLASSIFICARE nel gestionale: {cosa} fuori elenco, pubblicata come «{etichetta}», nei rapporti "
+                  + ", ".join(numero(r, col) for r in fuori))
 
 
 def record_grafico(r, col):

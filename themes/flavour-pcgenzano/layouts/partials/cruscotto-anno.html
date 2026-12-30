@@ -66,7 +66,7 @@
 {{ partial "grafico-interattivo.html" (dict "page" $p.page "posizione" $p.posizione "dati" $chiave "grafico" "calendario" "titolo" (printf "Gli interventi giorno per giorno nel %d" $anno) "nota" "Le ore di ogni giorno sono arrotondate: la loro somma può scostarsi di qualche decimo dal totale.") }}
 
 {{ $viste := slice
-  (dict "h" "Interventi per tipologia" "b" "Tipologia" "id" "interventi-per-tipologia" "g" "tipologie" "t" (printf "Interventi per tipologia nel %d" $anno) "n" "Le voci sono quelle del registro: dove manca la tipologia si usa il motivo dell'uscita, per questo alcune voci si somigliano.")
+  (dict "h" "Interventi per tipologia" "b" "Tipologia" "id" "interventi-per-tipologia" "g" "tipologie" "t" (printf "Interventi per tipologia nel %d" $anno) "n" "Le voci sono quelle del registro: dove manca la tipologia si usa il motivo dell'uscita, se è fra le voci previste, altrimenti «Non classificato».")
   (dict "h" "Automezzi impiegati" "b" "Mezzi" "id" "automezzi-impiegati" "g" "mezzi" "t" (printf "Automezzi impiegati nel %d (numero di interventi per mezzo)" $anno) "n" "In un intervento possono uscire più mezzi insieme.")
   (dict "h" "Ora di inizio degli interventi" "b" "Ore di inizio" "id" "ora-di-inizio-degli-interventi" "g" "orari" "t" (printf "Interventi per ora di inizio nel %d" $anno))
 }}

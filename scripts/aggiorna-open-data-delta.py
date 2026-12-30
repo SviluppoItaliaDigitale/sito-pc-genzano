@@ -141,6 +141,18 @@ def main():
         sys.exit("L'export contiene per intero gli anni che tocca: è COMPLETO.\n"
                  "Usa scripts/genera-open-data-interventi.py, che ricalcola tutto. Nessun file scritto.")
 
+    # Un numero mai visto e assente dall'export può essere un intervento approvato:
+    # senza saperlo, i suoi giorni uscirebbero come giorni senza interventi. I
+    # numeri sotto l'ultimo conteggiato sono già stati controllati.
+    ignoti = set()
+    for anno in anni:
+        visto = max((n for a, n in contati.get(anno, ()) if a == anno), default=0)
+        ignoti |= {k for k in gen.mancanti(anno, presenti, contati, annullati)[1] if k[1] > visto}
+    if ignoti:
+        sys.exit("Rapporti di cui non si conosce lo stato, assenti dall'export: " + gen.elenco_numeri(ignoti)
+                 + ". Serve un export dal 1° gennaio di quell'anno (genera-open-data-interventi.py, con "
+                 "--rapporto-annullato se il Gruppo conferma che sono annullati). Nessun file scritto.")
+
     # ---------- un anno alla volta: si calcola tutto, poi si scrive ----------
     pronti, registro = [], {k: set(v) for k, v in contati.items()}
     for anno, righe in anni.items():

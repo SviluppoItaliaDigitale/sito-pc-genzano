@@ -266,6 +266,15 @@ jobs:
             echo "Minuto $MIN: il coalescer si avvia solo fra i minuti 10 e 14."
           fi
 
+      # Capodanno: la sezione dell'anno nuovo in /open-data/ compare alla prima
+      # build dopo la mezzanotte di Roma. Questo workflow parte ogni 5 minuti
+      # da fuori: il 1° gennaio, dalle 00:00 alle 05:59, avvia una pubblicazione
+      # se non ce n'è già una nata dopo mezzanotte (non fallita né annullata).
+      - name: "🎆 Capodanno: pubblica il sito con l'anno nuovo"
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: bash scripts/pubblica-capodanno.sh
+
       # Una fonte giù per un giro è rumore (CDN, rete del runner); giù per tre
       # giri di fila o da oltre 30 minuti è un guasto da riparare: si apre UNA
       # issue in-place, si commenta al massimo ogni 6 ore e si chiude da sola

@@ -32,7 +32,7 @@
 {{ $grafici := slice
   (dict "g" "mesi" "t" "Interventi mese per mese" "n" "Le ore di servizio sommano il tempo di ogni volontario presente.")
   (dict "g" "calendario" "t" "Gli interventi giorno per giorno")
-  (dict "h" "Interventi per tipologia" "id" "interventi-per-tipologia" "g" "tipologie" "t" "Interventi per tipologia" "n" "Le voci sono quelle del registro: dove manca la tipologia si usa il motivo dell'uscita, per questo alcune voci si somigliano.")
+  (dict "h" "Interventi per tipologia" "id" "interventi-per-tipologia" "g" "tipologie" "t" "Interventi per tipologia" "n" "Le voci sono quelle del registro: dove manca la tipologia si usa il motivo dell'uscita, se è fra le voci previste, altrimenti «Non classificato».")
   (dict "h" "Ora di inizio degli interventi" "id" "ora-di-inizio-degli-interventi" "g" "orari" "t" "Interventi per ora di inizio")
   (dict "h" "Automezzi impiegati" "id" "automezzi-impiegati" "g" "mezzi" "t" "Automezzi impiegati (numero di interventi per mezzo)" "n" "In un intervento possono uscire più mezzi insieme.")
 }}
