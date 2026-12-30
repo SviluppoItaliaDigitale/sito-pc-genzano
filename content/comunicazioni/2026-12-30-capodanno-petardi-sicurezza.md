@@ -1,7 +1,7 @@
 ---
 title: "Capodanno e petardi: sicurezza e rispetto"
 date: 2026-12-30T00:01:00+01:00
-description: "Capodanno e botti a Genzano: che cosa vieta l'ordinanza del Sindaco del 29 dicembre 2026, le sanzioni, le regole d'uso e che cosa fare in caso di ferite."
+description: "Capodanno e botti a Genzano: che cosa vieta l'ordinanza del Sindaco del 29 dicembre 2026, le sanzioni, come stare a distanza e che cosa fare in caso di ferite."
 badge: "Prevenzione"
 canale: "approfondimenti"
 priorita: "normale"
@@ -96,36 +96,27 @@ Le età minime le fissa il D.Lgs. 123/2015 (art. 5):
 
 **Non fidarti**: sono i più **pericolosi**.
 
-## Regole d'uso
+## Distanza e prevenzione
 
-### Dove
-- **all'aperto**, lontano da case, auto e persone, alla distanza minima di sicurezza scritta sull'etichetta;
-- **lontano** da alberi (incendi boschivi!);
-- **lontano** da auto, garage, finestre;
-- **mai** da balconi o terrazzi con altre costruzioni vicine;
-- **mai** verso persone o animali.
+**La scelta più sicura è non usare botti.** Per i prodotti consentiti valgono solo le istruzioni e le distanze che il produttore scrive sull'etichetta: questa pagina non le sostituisce.
 
-### Quando
-- **rispetta** i divieti dell'ordinanza del Comune: il 31 dicembre e il 1 gennaio i fuochi non si usano in luogo pubblico né dove le ricadute arrivano su strade, piazze o proprietà altrui;
-- **non** accendere i fuochi quando c'è vento.
+### Che cosa non fare
+- **non usare** fuochi dove l'ordinanza li vieta: il 31 dicembre e il 1 gennaio in luogo pubblico, e in luogo privato se le ricadute arrivano su strade, piazze o proprietà altrui;
+- **mai** da balconi, terrazzi o al chiuso, e mai vicino ad alberi, case, auto e garage;
+- **mai** con il vento;
+- **mai** in mano o in tasca, e mai verso persone o animali;
+- **mai** modificare un prodotto, unirne più di uno o usarne uno rovinato;
+- **mai** dopo aver bevuto alcolici: rallentano i riflessi e tolgono giudizio;
+- **mai** darli ai bambini e ai ragazzi: tienili a distanza.
 
-### Come
-- **leggi le istruzioni** sull'etichetta;
-- **non** modificare i petardi;
-- **appoggia** il fuoco su una superficie piana, accendi e allontanati subito;
-- **se non si accende** o non esplode, non toccarlo e non riaccenderlo, neanche dopo ore: segnalalo al 112;
-- **usa** un accendino a distanza o una torcia;
-- **tieni** pronto un secchio d'acqua per bagnare i residui spenti, senza raccoglierli;
-- **niente** alcol (rallenta riflessi, toglie giudizio).
+### Se altri usano i fuochi vicino a te
+- **resta lontano** e porta lontano bambini, anziani e animali;
+- **guarda** lo spettacolo da un luogo riparato, non da sotto o da vicino.
 
-### Mai
-- **in mano** (mai!);
-- **in tasca** (mai!);
-- **al chiuso**, se l'etichetta dice «da usarsi soltanto in spazi aperti»: segui sempre l'etichetta;
-- **sparati uno dietro l'altro velocemente**;
-- **verso** persone;
-- **ai bambini e ai ragazzi**: non farli accendere né maneggiare, tienili a distanza;
-- **se il petardo** sembra difettoso.
+### Botti a terra
+- **non avvicinarti** a un botto che non si è acceso o non è esploso, neanche dopo ore;
+- **non toccare**, non spostare e non raccogliere ciò che resta a terra, anche se sembra spento: da fuori non si riconosce un botto inesploso;
+- **tieni lontane** le altre persone e segnalalo al **112** da un luogo sicuro.
 
 ## Sicurezza in casa
 
@@ -133,13 +124,12 @@ Le età minime le fissa il D.Lgs. 123/2015 (art. 5):
 - **finestre chiuse** durante lo sparo (fumi, polveri, schegge);
 - **tende** ignifughe o tenute lontane da balconi;
 - **estintore** in casa, se sai usarlo;
-- **secchio** d'acqua pronto su balcone;
 - **telefono** a portata per chiamare 112 in emergenza.
 
 ### Bambini e adolescenti
 - **vigila** perché non usino né tengano botti e fuochi d'artificio, come raccomanda l'ordinanza;
 - **sotto i 14 anni** nessun fuoco d'artificio si può comprare né ricevere; i fuochi F2 e i petardi solo dai 18 anni;
-- **tienili a distanza** da chi accende i fuochi;
+- **tienili a distanza** da chi usa i fuochi;
 - **spiega** i rischi concreti;
 - **insegna** a non toccare mai un botto caduto a terra o inesploso: si avvisa un adulto;
 - **niente gare** di accensione.
@@ -226,12 +216,12 @@ Se il tuo cane/gatto **scappa** per paura:
 - **petardi** che finiscono su balconi vicini;
 - **scintille** su vegetazione secca;
 - **fuochi** illegali in terreni incolti;
-- **residui** di petardi buttati nei rifiuti prima dello spegnimento completo.
+- **residui** ancora caldi finiti fra i rifiuti o le foglie secche.
 
 ### Prevenzione
 - **balconi** sgombri da materiale infiammabile;
 - **vicini**: accordatevi per sorvegliarvi a vicenda;
-- **dopo** il Capodanno: non raccogliere botti inesplosi né residui sospetti; allontana le persone e segnalali al 112 da un luogo sicuro;
+- **dopo** il Capodanno: non toccare e non raccogliere i botti rimasti a terra; allontana le persone e segnala quelli inesplosi o sospetti al 112 da un luogo sicuro;
 - **lago** e **boschi**: nessun fuoco.
 
 ### Se scoppia un incendio

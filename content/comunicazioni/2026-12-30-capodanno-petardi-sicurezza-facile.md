@@ -64,25 +64,25 @@ I petardi si comprano solo dai 18 anni.
 
 Non comprare mai petardi senza etichetta CE. Non comprare mai petardi ai mercati abusivi. Sono i più pericolosi.
 
-## Dove e come usare i petardi
+## Stai lontano dai petardi
 
-Usa i petardi in spazio aperto. Stai lontano dalle case, dalle auto e dalle persone. Leggi sull'etichetta la distanza giusta. Stai lontano dagli alberi. Stai lontano dalle auto e dai garage.
+La cosa più sicura è **non usare i petardi**.
 
 Non usare mai petardi:
 
-- dai balconi
-- in casa, se l'etichetta dice solo spazi aperti
+- dove l'ordinanza li vieta
+- dai balconi o in casa
+- vicino a persone, animali, case, auto e alberi
 - tenendoli in mano
-- verso le persone
-- con l'alcol
+- dopo aver bevuto alcolici
 
-Leggi sempre le istruzioni sulla confezione. Appoggia il petardo a terra. Accendilo e allontanati subito. Tieni un secchio d'acqua vicino per bagnare i resti spenti. Non raccoglierli.
+Altre persone usano i fuochi? Resta lontano. Porta lontano anche i bambini e gli animali.
 
-Se un petardo non scoppia, non toccarlo. Non accenderlo di nuovo. Chiama il 112.
+Vedi un petardo a terra? Non avvicinarti. Non toccarlo. Non raccoglierlo, anche se sembra spento. Può ancora scoppiare. Vai in un posto sicuro e chiama il 112.
 
 ## I bambini e i petardi
 
-I bambini e i ragazzi non accendono i botti e non li tengono in mano. Tienili lontani da chi accende i fuochi. Spiega ai bambini i rischi. Insegna a non toccare un botto caduto a terra. Non fare gare di chi spara più forte.
+I bambini e i ragazzi non accendono i botti e non li tengono in mano. Tienili lontani da chi usa i fuochi. Spiega ai bambini i rischi. Insegna a non toccare un botto caduto a terra. Non fare gare di chi spara più forte.
 
 ## Gli animali domestici
 

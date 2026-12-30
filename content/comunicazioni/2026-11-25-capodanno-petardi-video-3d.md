@@ -1,7 +1,7 @@
 ---
 title: "Fuochi di Capodanno: come arrivare al primo gennaio senza farti male"
 date: 2026-11-25T00:03:00+01:00
-description: "Un video in 3D di poco più di un minuto sui fuochi di Capodanno: quali comprare, come leggere l'etichetta, dove accenderli e cosa fare se qualcuno si ferisce."
+description: "Un video in 3D di poco più di un minuto sui fuochi di Capodanno: quali non comprare, come leggere l'etichetta, come stare a distanza e cosa fare se qualcuno si ferisce."
 badge: "Prevenzione"
 canale: "approfondimenti"
 priorita: "normale"
@@ -19,7 +19,7 @@ social_citazione: "Se un fuoco non esplode, non toccarlo e non riaccenderlo: seg
 social_punti:
   - "Compra solo da rivenditori autorizzati, con il marchio CE e le istruzioni in italiano."
   - "I petardi non si vendono ai minori di 18 anni. Gli F1 si comprano dai 14."
-  - "Appoggia il fuoco a terra, mai in mano: accendi e allontanati subito."
+  - "Resta lontano dai fuochi e non raccogliere ciò che trovi a terra."
   - "Tieni gli animali in casa, con le finestre chiuse, e non lasciarli soli."
 social_crediti: "Musica: «Born Of The Sky» di Scott Buckley (scottbuckley.com.au), licenza CC BY 4.0. Voce sintetica: modello distribuito con licenza Coqui Public Model License (huggingface.co/coqui/XTTS-v2/blob/main/LICENSE.txt)."
 social: false
@@ -27,7 +27,9 @@ social: false
 
 Ultima sera dell'anno ai Castelli: in piazza si aspetta la mezzanotte e in molte case c'è una confezione di petardi pronta sul tavolo. È la scena di un **video in 3D di circa un minuto e venti secondi**: in poche mosse, come arrivare al primo gennaio senza farti male e senza far male agli altri, animali compresi.
 
-Il video ha una voce che legge e i sottotitoli sempre visibili, così si capisce anche senza audio. Le indicazioni che dà sono scritte anche in questa pagina.
+Il video ha una voce che legge e i sottotitoli sempre visibili, così si capisce anche senza audio. Le indicazioni di prevenzione sono scritte anche in questa pagina.
+
+**A Genzano, il 31 dicembre 2026 e il 1 gennaio 2027**, vale l'[ordinanza del Sindaco n. 30](/comunicazioni/2026-12-30-capodanno-petardi-sicurezza/): vieta i fuochi in luogo pubblico, e in luogo privato se le ricadute arrivano su luoghi pubblici o su proprietà altrui. Il video è generale e non autorizza ciò che l'ordinanza vieta.
 
 {{< video src="/video/2026-11-25-capodanno-petardi-video-3d.mp4"
           poster="/video/2026-11-25-capodanno-petardi-video-3d-poster.webp"
@@ -73,25 +75,23 @@ La legge mette quattro categorie di fuochi d'artificio, dalla meno alla più per
 
 I **petardi** non si vendono e non si cedono ai **minori di 18 anni**.
 
-## Prima di accendere
+## Che cosa decide il Comune
 
 Controlla se il **Comune** ha pubblicato un'**ordinanza** per il Capodanno: può limitare o vietare i fuochi, anche in certe zone o in certi orari. Per Genzano di Roma fa fede il [sito del Comune](https://www.comune.genzanodiroma.roma.it/).
 
-## Come accenderli
+## Distanza e prevenzione
 
-{{< passi titolo="Fuochi d'artificio in sicurezza" >}}
-1. Leggi le istruzioni sulla confezione e rispetta la distanza indicata.
-2. Accendi all'aperto, lontano da persone, case, auto e da ciò che può prendere fuoco. Non accendere con il vento.
-3. Appoggia il fuoco su una superficie piana, mai in mano. Non avvicinare viso e occhi alla miccia.
-4. Accendi e allontanati subito.
-5. Non lanciare mai i fuochi verso le persone.
-{{< /passi >}}
+**La scelta più sicura è non usare botti.** Per i prodotti consentiti valgono solo le istruzioni e le distanze che il produttore scrive sull'etichetta.
 
-**Se un fuoco non esplode**, non toccarlo e non provare a riaccenderlo, neanche dopo ore. Non raccogliere da terra petardi o fuochi: potrebbero essere inesplosi. Segnalalo al **112**.
+- Mai in mano, mai verso persone o animali.
+- Mai dai balconi, al chiuso, con il vento o vicino a case, auto e alberi.
+- Se altri usano i fuochi, resta lontano con bambini e animali.
+
+**Se un fuoco non esplode**, non avvicinarti, non toccarlo e non provare a riaccenderlo, neanche dopo ore. Non raccogliere ciò che resta a terra, anche se sembra spento: potrebbe essere inesploso. Segnalalo al **112** da un luogo sicuro.
 
 ## Bambini e animali
 
-- Non lasciare mai soli i bambini vicino ai fuochi, nemmeno con quelli che sembrano innocui.
+- Tieni i bambini e i ragazzi lontani dai fuochi, anche da quelli che sembrano innocui: non devono usarli né tenerli in mano.
 - Tieni cani e gatti in casa, non in giardino o sul balcone. Chiudi bene finestre e tapparelle e controlla che non possano scappare.
 - Non lasciarli soli: resta con loro e mostrati tranquillo.
 

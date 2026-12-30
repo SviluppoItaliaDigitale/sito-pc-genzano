@@ -88,7 +88,7 @@ Per chi organizza:
 - **cenone** con pesce o carne;
 - **lenticchie** e **zampone** o **cotechino**;
 - **brindisi** con spumante o prosecco;
-- **botti** a mezzanotte;
+- **botti** a mezzanotte: a Genzano, il 31 dicembre e il 1 gennaio, l'[ordinanza del Sindaco](/comunicazioni/2026-12-30-capodanno-petardi-sicurezza/) li vieta in luogo pubblico;
 - **canti** e **balli**;
 - **aperture** serali di locali.
 
@@ -167,7 +167,7 @@ Per ogni **emergenza**: **112**.
 - **non guidare** sotto effetto di alcol;
 - **strade** scivolose (freddo, ghiaccio);
 - **altri automobilisti** possono essere alticci;
-- **pedoni**: attenzione ai botti residui, vetri;
+- **pedoni**: attenzione ai vetri; non toccare i botti rimasti a terra, anche se sembrano spenti;
 - **cadute**: scarpe adeguate.
 
 ### Riposo
