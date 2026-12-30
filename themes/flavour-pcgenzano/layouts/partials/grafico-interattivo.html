@@ -115,7 +115,9 @@
   </ul>
   <p class="gi-annuncio visually-hidden" aria-live="polite"></p>
   {{ if .tabella }}
-  {{ $vuota := cond (gt (int ($d.soglia | default 0)) 0) (printf "0 o meno di %v" $d.soglia) "0" }}
+  {{/* con la soglia una casella vuota può valere zero, uno, due o anche di più: la
+        protezione nasconde altre voci perché quelle piccole non si ricavino */}}
+  {{ $vuota := cond (gt (int ($d.soglia | default 0)) 0) "0 o compreso in «Altre…»" "0" }}
   <details class="gi-tabella">
     <summary>Tabella: {{ lower (substr $titolo 0 1) }}{{ substr $titolo 1 }}</summary>
     <div class="table-responsive" tabindex="0" role="region" aria-label="Tabella: {{ $titolo }}"><table>

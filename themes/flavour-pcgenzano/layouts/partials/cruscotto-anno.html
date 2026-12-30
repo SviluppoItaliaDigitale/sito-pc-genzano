@@ -45,7 +45,7 @@
     (slice "g" "Giornate con interventi" $attive 0)
     (slice "ore" "Ore di intervento" (index $j.dati "Ore di intervento totali") 1)
     (slice "serv" "Ore di servizio dei volontari" (cond $servNoto $serv nil) 0) }}
-  <div class="cru-numero"><dt>{{ index . 1 }}</dt><dd data-cru="{{ index . 0 }}"{{ with index . 2 }} data-valore="{{ . }}"{{ end }}>{{ if eq (index . 2) nil }}<span class="cru-np">non pubblicate</span>{{ else }}{{ lang.FormatNumber (index . 3) (index . 2) }}{{ end }}</dd></div>
+  <div class="cru-numero"><dt>{{ index . 1 }}</dt><dd data-cru="{{ index . 0 }}"{{ if ne (index . 2) nil }} data-valore="{{ index . 2 }}"{{ end }}>{{ if eq (index . 2) nil }}<span class="cru-np">non pubblicate</span>{{ else }}{{ lang.FormatNumber (index . 3) (index . 2) }}{{ end }}</dd></div>
   {{ end }}
 </dl>
 <dl class="cru-numeri cru-fissi">
@@ -61,7 +61,7 @@
 <p class="cru-nota-fissi" hidden>Questi cinque numeri valgono per tutto il periodo, qualunque mese tu scelga.</p>
 
 <h5 id="mese-per-mese-e-giorno-per-giorno{{ $suf }}">Mese per mese e giorno per giorno</h5>
-<p>Scegli un mese, qui sotto o nel menu in alto: contatori, calendario e grafici mostreranno solo quello. Nel calendario ogni casella è un giorno, con il numero di interventi, le ore e, quando c'è, l'articolo che li racconta. Per non rendere riconoscibile il singolo intervento, tipologie, mezzi e ore di inizio sono contati mese per mese{{ with $d.soglia }}, e le voci con meno di {{ . }} interventi sono riunite in «Altre…». In un mese «Altre…» conta anche le voci che in quel mese sono sotto la soglia: per questo può superare il suo totale dell'anno{{ end }}.</p>
+<p>Scegli un mese, qui sotto o nel menu in alto: contatori, calendario e grafici mostreranno solo quello. Nel calendario ogni casella è un giorno, con il numero di interventi, le ore e, quando c'è, l'articolo che li racconta. Per non rendere riconoscibile il singolo intervento, tipologie, mezzi e ore di inizio sono contati mese per mese{{ with $d.soglia }}, e le voci con meno di {{ . }} interventi sono riunite in «Altre…». In un mese «Altre…» conta anche le voci che in quel mese sono sotto la soglia e, se servono, altre voci riunite perché quelle non si ricavino per differenza: per questo può superare il suo totale dell'anno{{ end }}.</p>
 {{ partial "grafico-interattivo.html" (dict "page" $p.page "posizione" $p.posizione "dati" $chiave "grafico" "mesi" "tabella" true "titolo" (printf "Interventi mese per mese nel %d" $anno) "nota" "Le ore di servizio sommano il tempo di ogni volontario presente.") }}
 {{ partial "grafico-interattivo.html" (dict "page" $p.page "posizione" $p.posizione "dati" $chiave "grafico" "calendario" "titolo" (printf "Gli interventi giorno per giorno nel %d" $anno) "nota" "Le ore di ogni giorno sono arrotondate: la loro somma può scostarsi di qualche decimo dal totale.") }}
 

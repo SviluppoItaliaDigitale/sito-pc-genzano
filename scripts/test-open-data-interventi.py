@@ -670,6 +670,14 @@ def dati_del_sito():
                     open(f"static/open-data/{nome}-2026.{est}", "rb") as b:
                 uguali = uguali and a.read() == b.read()
     prova("dati del sito: indirizzi senza anno uguali al 2026", uguali)
+    modelli = {}
+    for f in ("cruscotto-anno", "grafico-interattivo"):
+        with open(f"themes/flavour-pcgenzano/layouts/partials/{f}.html", encoding="utf-8") as fp:
+            modelli[f] = fp.read()
+    prova("cruscotto: un contatore a zero resta zero (con «with» sparirebbe)",
+          "{{ if ne (index . 2) nil }} data-valore=" in modelli["cruscotto-anno"])
+    prova("cruscotto: una casella nascosta non dice quanto vale (può essere anche più di 2)",
+          "0 o meno di" not in modelli["grafico-interattivo"])
 
 
 def prove_capodanno():
