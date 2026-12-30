@@ -91,8 +91,8 @@ Un rilevatore di fumo a pile costa 10-20 euro, si attacca al soffitto con una vi
 - **Chiudi le porte** alle tue spalle: rallentano la propagazione del fuoco.
 - **Non aprire una porta se la senti calda**: oltre c'è fuoco o fumo denso.
 - **Avvisa i vicini** battendo alle porte mentre scendi.
-- **Se c'è molto fumo**, procedi a carponi: l'aria respirabile è a 30-40 cm da terra.
-- **Se rimani bloccato in una stanza**: chiudi la porta, tappa gli spiragli con un panno bagnato, affacciati alla finestra e segnala la tua posizione.
+- **Se il fumo riempie le scale o il corridoio**, non attraversarlo: resta in una stanza, chiudi la porta, tappa gli spiragli con un panno bagnato, chiama il 112 e fatti vedere dalla finestra senza sporgerti.
+- **Se nella stanza entra fumo**, resta basso mentre raggiungi l'uscita libera o la finestra: il fumo sale.
 - **Chiama il 112** appena sei in luogo sicuro.
 - **Non rientrare per nessun motivo**.
 

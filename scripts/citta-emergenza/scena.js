@@ -921,7 +921,7 @@ const passo=k=>vai(ORD[((sel?sel.k-1:-1)+k+Z.length)%Z.length]);
 /* ---------- voce e visita guidata ---------- */
 const vo=$('voce');let giro=0,tm=0;const NT=innerWidth<=760?'Visita':'Visita guidata';$('bTour').textContent=NT;
 function zitto(){vo.pause();SU.voce(0);clearTimeout(tm);$('ascolta').textContent='Ascolta'}
-function parla(){const z=sel;if(!z)return;const u='voci/'+z.h+'.mp3';if(!vo.src.endsWith(u))vo.src=u;vo.currentTime=0;$('ascolta').textContent='Ferma';SU.voce(1);vo.play().catch(()=>{SU.voce(0);$('ascolta').textContent='Ascolta';if(giro)tm=setTimeout(avanti,11000)})}
+function parla(){const z=sel;if(!z)return;const u='voci/'+z.h+'.mp3?v=2';/* si alza quando si registra di nuovo una voce: il numero evita che il browser tenga la vecchia */if(!vo.src.endsWith(u))vo.src=u;vo.currentTime=0;$('ascolta').textContent='Ferma';SU.voce(1);vo.play().catch(()=>{SU.voce(0);$('ascolta').textContent='Ascolta';if(giro)tm=setTimeout(avanti,11000)})}
 function avanti(){if(!giro)return;const L=vis(),i=L.indexOf(sel);if(i===L.length-1){ferma();vai(null);return}vai(L[i+1]);tm=setTimeout(parla,1300)}
 function ferma(){giro=0;clearTimeout(tm);$('bTour').setAttribute('aria-pressed',false);$('bTour').textContent=NT}
 vo.onended=()=>{SU.voce(0);$('ascolta').textContent='Ascolta';if(giro)tm=setTimeout(avanti,2200)};

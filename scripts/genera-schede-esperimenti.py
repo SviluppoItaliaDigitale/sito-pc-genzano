@@ -547,7 +547,7 @@ ESPERIMENTI = [
             "Un compagno lo guida verso l'uscita usando solo la voce, con indicazioni chiare e una alla volta. Poi si invertono i ruoli.",
         ],
         "impara": "Quanto contano l'ascolto, la calma e avere una sola voce che guida: con due persone che parlano insieme il percorso diventa subito più difficile. Provatelo.",
-        "pc": "Durante un'evacuazione si segue chi guida e la segnaletica, senza correre e senza parlare tutti insieme. Se invece c'è del fumo la regola cambia: si va a carponi verso l'uscita, perché l'aria respirabile resta in basso — è un'altra cosa da questo esercizio. Sul sito: «Cosa fare in caso di blackout».",
+        "pc": "Durante un'evacuazione si segue chi guida e la segnaletica, senza correre e senza parlare tutti insieme. Se invece c'è del fumo la regola cambia: se l'uscita è vicina e praticabile ci si muove bassi, perché il fumo sale; se il fumo riempie il passaggio non lo si attraversa, si chiude la porta e ci si fa vedere dalla finestra. È un'altra cosa da questo esercizio. Sul sito: «Cosa fare in caso di blackout».",
         "sicurezza": "Usa ostacoli morbidi e libera il pavimento; un adulto sorveglia sempre il percorso.",
     },
     {

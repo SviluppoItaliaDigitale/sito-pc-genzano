@@ -225,8 +225,8 @@ capitoli:
     giusta: true
   - testo: Corro a prendere i bambini a scuola
     perche: 'La scuola applica il suo piano di emergenza: portarli fuori li esporrebbe alla nube.'
-  risposta: 'Entra nell’edificio chiuso più vicino, chiudi porte e finestre, spegni ventilazione, condizionatori e caldaie, sigilla gli spifferi con panni umidi. Se l’edificio ha più piani, sali ai piani alti: molti gas pericolosi sono più pesanti dell’aria e ristagnano in basso. Se c’è un incendio con fumo, segui le indicazioni dei soccorritori. Ascolta i canali ufficiali ed esci solo se le autorità dispongono l’evacuazione.'
-  breve: 'B · Riparati al chiuso: porte e finestre chiuse, ventilazione spenta, piani alti; con incendio e fumo segui i soccorritori.'
+  risposta: 'Entra nell’edificio chiuso più vicino, chiudi porte e finestre, spegni ventilazione, condizionatori e caldaie, sigilla gli spifferi con panni umidi. Il piano più sicuro dipende dalla sostanza: segui le indicazioni delle autorità. Se c’è un incendio con fumo, segui quelle dei soccorritori. Ascolta i canali ufficiali e resta al chiuso fino al cessato allarme, a meno che le autorità dispongano l’evacuazione.'
+  breve: 'B · Riparati al chiuso: porte e finestre chiuse, ventilazione spenta. Segui le autorità e resta dentro fino al cessato allarme.'
   fonti:
   - titolo: 'Rischio industriale: cosa fare durante'
     url: /rischi-prevenzione/rischio-industriale/#cosa-fare-durante
