@@ -1,0 +1,62 @@
+{{/* Statistiche degli interventi di un anno. Parametri: page, posizione, anno,
+     conTitolo (titolo con l'anno, sottotitoli un livello più sotto), corrente. */}}
+{{ $anno := .anno }}{{ $p := . }}
+{{ $sub := cond .conTitolo "h5" "h4" }}
+{{/* le ancore della pagina nate nel 2026 restano al 2026 */}}
+{{ $suf := cond (eq $anno 2026) "" (printf "-%d" $anno) }}
+{{ $chiave := printf "open_data_interventi_%d" $anno }}
+{{ $file := printf "static/open-data/statistiche-interventi-%d.json" $anno }}
+{{ $haDati := fileExists $file }}
+{{ if ne $haDati (isset site.Data $chiave) }}{{ errorf "interventi-anno: del %d c'è solo una parte dei file (%s, data/%s.json)" $anno $file $chiave }}{{ end }}
+{{ if .conTitolo }}<h4 id="interventi-{{ $anno }}">Interventi del {{ $anno }}</h4>{{ end }}
+{{ if not $haDati }}
+<p><strong>Nessun rapporto approvato finora.</strong> I dati del {{ $anno }} compariranno qui dopo il primo aggiornamento dal gestionale del Gruppo.</p>
+{{ else }}
+{{ $j := os.ReadFile $file | transform.Unmarshal }}
+{{ if not .corrente }}
+<p>Il {{ $anno }} è concluso.{{ if eq $anno 2026 }} I dati partono dal 4 aprile, con il nuovo gestionale: non raccontano l'intero anno.{{ end }} Cambiano solo se un rapporto del {{ $anno }} viene approvato o corretto in ritardo.</p>
+{{ end }}
+<div class="alert alert-light" role="note">
+  📅 Dati aggiornati al <strong>{{ time.AsTime $j.periodo.al | time.Format ":date_long" }}</strong>{{ with $j.generato_il }} (ultimo export del gestionale elaborato il {{ time.AsTime . | time.Format ":date_long" }}){{ end }}.
+</div>
+<div class="table-responsive">
+<table>
+<caption>Statistiche operative del Gruppo{{ if .conTitolo }}, {{ $anno }}{{ end }} — dati provvisori, aggregati e anonimi</caption>
+<thead>
+<tr><th scope="col">Sezione</th><th scope="col">Voce</th><th scope="col">Valore</th></tr>
+</thead>
+<tbody>
+{{ range slice (dict "tit" "Interventi" "nome" "statistiche-interventi") (dict "tit" "Volontari" "nome" "statistiche-volontari") }}
+  {{ $s := . }}
+  {{ range $i, $r := os.ReadFile (printf "static/open-data/%s-%d.csv" .nome $anno) | transform.Unmarshal (dict "delimiter" ",") }}
+    {{ if gt $i 0 }}<tr><td>{{ $s.tit }}</td><td>{{ index $r 0 }}</td><td>{{ index $r 1 }}</td></tr>{{ end }}
+  {{ end }}
+{{ end }}
+</tbody>
+</table>
+</div>
+
+{{ $di := cond .conTitolo (printf " nel %d" $anno) "" }}
+{{ printf `<%s id="mese-per-mese-e-giorno-per-giorno%s">Mese per mese e giorno per giorno</%s>` $sub $suf $sub | safeHTML }}
+<p>I grafici di questa sezione sono collegati. Scegli un mese nel primo: il calendario e i grafici di tipologie, ore di inizio e mezzi mostreranno solo quel mese. Nel calendario ogni casella è un giorno: sceglilo per sapere quanti interventi ci sono stati e, quando c'è, leggere l'articolo che li racconta. Ogni grafico ha il pulsante per scaricarne i dati in CSV.</p>
+<p>Per non rendere riconoscibile il singolo intervento, il calendario dice solo quanti interventi ci sono stati ogni giorno e quante ore sono durati. Tipologie, ore di inizio e mezzi sono contati mese per mese.</p>
+{{ $grafici := slice
+  (dict "g" "mesi" "t" (printf "Interventi mese per mese%s" $di) "n" "Le ore di servizio sommano il tempo di ogni volontario presente.")
+  (dict "g" "calendario" "t" (printf "Gli interventi giorno per giorno%s" $di))
+  (dict "h" "Interventi per tipologia" "id" "interventi-per-tipologia" "g" "tipologie" "t" (printf "Interventi per tipologia%s" $di) "n" "Le voci sono quelle del registro: dove manca la tipologia si usa il motivo dell'uscita, per questo alcune voci si somigliano.")
+  (dict "h" "Ora di inizio degli interventi" "id" "ora-di-inizio-degli-interventi" "g" "orari" "t" (printf "Interventi per ora di inizio%s" $di))
+  (dict "h" "Automezzi impiegati" "id" "automezzi-impiegati" "g" "mezzi" "t" (printf "Automezzi impiegati%s (numero di interventi per mezzo)" $di) "n" "In un intervento possono uscire più mezzi insieme.")
+}}
+{{ range $grafici }}
+{{ if .h }}{{ printf `<%s id="%s%s">%s</%s>` $sub .id $suf .h $sub | safeHTML }}{{ end }}
+{{ partial "grafico-interattivo.html" (dict "page" $p.page "posizione" $p.posizione "dati" $chiave "grafico" .g "titolo" .t "nota" (.n | default "")) }}
+{{ end }}
+
+<p><strong>Scarica i dati grezzi{{ if .conTitolo }} del {{ $anno }}{{ end }}:</strong></p>
+<ul>
+{{ range slice (slice "statistiche-interventi" "Statistiche interventi") (slice "interventi-per-tipologia" "Interventi per tipologia") (slice "automezzi-impiegati" "Automezzi impiegati (senza targhe)") (slice "statistiche-volontari" "Statistiche volontari") }}
+{{ $base := printf "open-data/%s-%d" (index . 0) $anno }}
+<li>{{ index . 1 }} — <a href="{{ printf "%s.csv" $base | relURL }}" aria-label="{{ index . 1 }} {{ $anno }}, CSV">CSV</a> · <a href="{{ printf "%s.json" $base | relURL }}" aria-label="{{ index . 1 }} {{ $anno }}, JSON">JSON</a></li>
+{{ end }}
+</ul>
+{{ end }}

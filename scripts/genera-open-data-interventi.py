@@ -9,9 +9,15 @@ nessun richiedente, nessuna descrizione, nessun luogo/indirizzo specifico.
 Il file .xlsx NON va committato (contiene nomi dei volontari): resta sul PC.
 Questo script ne estrae solo i numeri.
 
-Scrive anche data/open_data_interventi.json, i dati dei grafici interattivi
-della pagina /open-data/: per giorno quanti interventi e quante ore, per mese
-misure, tipologie, fasce orarie e automezzi (vedi la sezione GRAFICI sotto).
+UN ANNO, UN GRUPPO DI FILE (dal 30/12/2026). Ogni intervento appartiene all'anno
+della sua data di inizio, qualunque sia il numero del rapporto. Per ogni anno:
+static/open-data/<dataset>-AAAA.csv e .json, più data/open_data_interventi_AAAA.json
+con i dati dei grafici di /open-data/ (per giorno quanti interventi e quante ore,
+per mese misure, tipologie, fasce orarie e automezzi: vedi la sezione GRAFICI).
+Gli indirizzi senza anno (statistiche-interventi.csv ecc.) sono nati nel 2026 e
+restano il 2026, identici ai file -2026: chi li usa già non si trova un altro
+anno sotto lo stesso indirizzo. Un file si riscrive solo se cambiano i dati, non
+per la sola data di generazione: un'approvazione tardiva del 2026 tocca solo il 2026.
 
 Entrano nei dati SOLO i rapporti con Stato «Approvato» (dal 30/12/2026): quelli
 in attesa, in bozza o senza uno stato conosciuto restano fuori da ogni conteggio,
@@ -30,14 +36,13 @@ Senza argomento prende automaticamente l'export PIÙ RECENTE fra ~/Scaricati, ~/
 (file `gcpc-genzano-di-roma_global_reports_*.xlsx`): il nome cambia a ogni
 esportazione, quindi basta scaricare il nuovo file e rilanciare lo script.
 
-L'export del gestionale è CUMULATIVO ("global report"): contiene sempre tutto
-dall'adozione del sistema. Perciò NON serve scartare a mano i dati già usati:
-ogni nuovo export ricontiene i vecchi + i nuovi, e questo script ricalcola e
-SOVRASCRIVE i totali aggregati, correzioni comprese. I dati restano PROVVISORI (dal nuovo gestionale,
-non da inizio anno). Se l'export NON è cumulativo (filtrato a un periodo),
-NON usare questo script: sovrascriverebbe i totali con un sottoinsieme.
-Usa invece scripts/aggiorna-open-data-delta.py, che aggiunge ai dataset
-pubblicati le sole righe nuove dell'export parziale.
+L'export serve COMPLETO per gli anni che contiene: tutto il 2026, tutto il 2027
+o tutti e due. Per ognuno di quegli anni lo script ricalcola e SOVRASCRIVE i
+totali aggregati, correzioni comprese; gli anni che nell'export non ci sono
+restano com'erano. Se di un anno manca un rapporto già conteggiato, o se nella
+numerazione manca un rapporto, si ferma senza scrivere: l'export è filtrato (e
+allora serve scripts/aggiorna-open-data-delta.py, che aggiunge le sole righe
+nuove) oppure il rapporto è stato annullato (--rapporto-annullato).
 """
 import argparse
 import csv
@@ -48,6 +53,8 @@ import re
 import sys
 import os
 import datetime
+from collections import Counter
+from zoneinfo import ZoneInfo
 
 try:
     import openpyxl
@@ -171,6 +178,15 @@ def leggi_rapporti(wb):
           f"{sum(map(len, escluse.values()))}")
     for stato, rr in escluse.items():
         print(f"    {stato}: " + ", ".join(numero(r, col) for r in rr))
+    futuri = [numero(r, col) for r in approvate
+              if (parse_data_it(col(r, "Data Inizio")) or oggi()) > oggi()]
+    if futuri:
+        sys.exit("Data di inizio nel futuro nei rapporti approvati " + ", ".join(futuri)
+                 + ": correggi il registro e riesporta. Nessun file scritto.")
+    illeggibili = senza_data(approvate, col)
+    if illeggibili:
+        sys.exit("Data di inizio non leggibile negli interventi " + ", ".join(illeggibili)
+                 + ": correggi il registro e riesporta. Nessun file scritto.")
     # L'anno di un intervento è quello della data di inizio, non del numero.
     for r in approvate:
         d = parse_data_it(col(r, "Data Inizio"))
@@ -218,45 +234,75 @@ def controlla_membri(wb, approvate, escluse, col):
 
 
 # ---------- REGISTRO dei rapporti già conteggiati ----------
-# Solo numeri di rapporto, a intervalli per anno del numero: nessuna data,
-# tipologia o persona. Il delta riconosce così anche un rapporto approvato in
-# ritardo con un numero più basso dell'ultimo pubblicato.
+# Solo numeri di rapporto, a intervalli, sotto l'anno in cui sono conteggiati
+# (quello della data di inizio): nessuna data, tipologia o persona. Un numero di
+# un altro anno si scrive per intero ("267/2026" sotto il 2027). Il delta
+# riconosce così anche un rapporto approvato in ritardo con un numero più basso
+# dell'ultimo pubblicato. "annullati": numeri che il Gruppo ha confermato annullati.
 REGISTRO = "data/registro_interventi.json"
 
 
 def registro_da_file():
-    """Insieme delle chiavi (anno, numero) già conteggiate, o None se il file manca."""
+    """(conteggiati, annullati): anno -> insieme di chiavi (anno, numero), e insieme.
+    Se il file manca: ({}, insieme vuoto)."""
     if not os.path.exists(REGISTRO):
-        return None
+        return {}, set()
     try:
         with open(REGISTRO, encoding="utf-8") as fp:
-            contati = json.load(fp)["conteggiati"]
-        out = set()
-        for anno, testo in contati.items():
+            reg = json.load(fp)
+        contati = {}
+        for anno, testo in reg["conteggiati"].items():
+            chiavi = contati.setdefault(int(anno), set())
             for pezzo in filter(None, (p.strip() for p in testo.split(","))):
+                if "/" in pezzo:
+                    chiavi.add(chiave_numero(pezzo))
+                    continue
                 a, _, b = pezzo.partition("-")
-                out.update((int(anno), n) for n in range(int(a), int(b or a) + 1))
-        return out
+                chiavi.update((int(anno), n) for n in range(int(a), int(b or a) + 1))
+        return contati, {chiave_numero(n) for n in reg.get("annullati", [])}
     except (OSError, ValueError, KeyError, AttributeError) as e:
         sys.exit(f"{REGISTRO} non si legge ({e}). Nessun file scritto.")
 
 
-def scrivi_registro(chiavi):
-    contati = {}
-    for anno in sorted({a for a, _ in chiavi}):
+def scrivi_registro(contati, annullati):
+    testi = {}
+    for anno in sorted(a for a in contati if contati[a]):
         intervalli = []
-        for n in sorted(n for a, n in chiavi if a == anno):
+        for n in sorted(n for a, n in contati[anno] if a == anno):
             if intervalli and n == intervalli[-1][1] + 1:
                 intervalli[-1][1] = n
             else:
                 intervalli.append([n, n])
-        contati[str(anno)] = ", ".join(str(a) if a == b else f"{a}-{b}" for a, b in intervalli)
+        altri = sorted(k for k in contati[anno] if k[0] != anno)
+        testi[str(anno)] = ", ".join([str(a) if a == b else f"{a}-{b}" for a, b in intervalli]
+                                     + [f"{n}/{a}" for a, n in altri])
     with open(REGISTRO, "w", encoding="utf-8") as fp:
-        json.dump({"nota": "Numeri dei rapporti approvati già conteggiati negli open data. Lo scrivono "
-                           "gli script degli open data interventi: non modificare a mano.",
-                   "conteggiati": contati}, fp, ensure_ascii=False, indent=2)
+        json.dump({"nota": "Numeri dei rapporti approvati già conteggiati negli open data, per anno "
+                           "della data di inizio. Lo scrivono gli script degli open data interventi: "
+                           "non modificare a mano.",
+                   "conteggiati": testi,
+                   "annullati": [f"{n}/{a}" for a, n in sorted(annullati)]},
+                  fp, ensure_ascii=False, indent=2)
         fp.write("\n")
     print(f"  scritto {REGISTRO} (solo numeri dei rapporti)")
+
+
+def righe_per_anno(righe, col):
+    out = {}
+    for r in righe:
+        out.setdefault(parse_data_it(col(r, "Data Inizio")).year, []).append(r)
+    return dict(sorted(out.items()))
+
+
+def mancanti(anno, presenti, contati, annullati):
+    """Che cosa manca nell'export per essere completo su un anno:
+    (rapporti già conteggiati in quell'anno, buchi nella numerazione)."""
+    tutti = set().union(*contati.values()) if contati else set()
+    spariti = contati.get(anno, set()) - presenti - annullati
+    numeri = [n for a, n in presenti if a == anno]
+    buchi = ({(anno, n) for n in range(1, max(numeri, default=0) + 1)}
+             - presenti - tutti - annullati)
+    return spariti, buchi
 
 
 def elenco_numeri(chiavi):
@@ -273,9 +319,42 @@ MESI = {"gennaio": 1, "febbraio": 2, "marzo": 3, "aprile": 4, "maggio": 5,
         "novembre": 11, "dicembre": 12}
 MESI_NOME = {v: k for k, v in MESI.items()}
 
-NOTA = ("Dati PROVVISORI: censiti solo dall'adozione del nuovo gestionale, "
-        "non coprono l'intero anno (mancano i mesi precedenti). Aggregati e "
-        "anonimi, senza dati personali.")
+PRIMO_ANNO = 2026            # il gestionale parte il 4 aprile 2026
+DATASET = ("statistiche-interventi", "interventi-per-tipologia",
+           "automezzi-impiegati", "statistiche-volontari")
+
+
+def oggi():
+    """La data di oggi a Roma, ovunque giri lo script. OPEN_DATA_OGGI serve alle prove."""
+    finto = os.environ.get("OPEN_DATA_OGGI")
+    return (datetime.date.fromisoformat(finto) if finto
+            else datetime.datetime.now(ZoneInfo("Europe/Rome")).date())
+
+
+def nota(anno):
+    inizio = ("Dati PROVVISORI: censiti solo dall'adozione del nuovo gestionale, "
+              "non coprono l'intero anno (mancano i mesi precedenti)."
+              if anno == PRIMO_ANNO else
+              f"Dati PROVVISORI del {anno}: si aggiornano a ogni export del gestionale.")
+    return inizio + " Aggregati e anonimi, senza dati personali."
+
+
+def data_estesa(d):
+    return f"{'1°' if d.day == 1 else d.day} {MESI_NOME[d.month]} {d.year}"
+
+
+def periodo_anno(anno, date, ultimo):
+    """Il 2026 parte dal primo rapporto del gestionale, gli altri anni dal 1° gennaio."""
+    dal = min(date) if anno == PRIMO_ANNO else datetime.date(anno, 1, 1)
+    # ultimo numero di intervento incluso: informazione per chi legge i dati;
+    # le righe nuove si riconoscono dal registro, non da qui.
+    return {"dal": dal.isoformat(), "al": max(date).isoformat(), "ultimo_numero": ultimo}
+
+
+def etichetta_periodo(periodo):
+    dal, al = (datetime.date.fromisoformat(periodo[k]) for k in ("dal", "al"))
+    return f"dal {data_estesa(dal)} al {data_estesa(al)}"
+
 
 # un automezzo nel campo Veicoli: "M04 Evo [Pickup] (TARGA)". Più mezzi sono
 # concatenati nella stessa cella. La targa serve SOLO a deduplicare e NON si
@@ -376,51 +455,112 @@ def ultimo_numero(righe, col):
     return max(nums)[1].strip() if nums else None
 
 
-def write_kv(nome, indicatori, periodo):
-    """Scrive un dataset chiave/valore in CSV + JSON."""
-    csv_path = os.path.join(OUT, nome + ".csv")
-    with open(csv_path, "w", newline="", encoding="utf-8") as fp:
-        w = csv.writer(fp)
-        w.writerow(["indicatore", "valore"])
-        for k, v in indicatori:
-            w.writerow([k, v])
-    json_path = os.path.join(OUT, nome + ".json")
-    with open(json_path, "w", encoding="utf-8") as fp:
-        json.dump({
-            "dataset": nome,
-            "fonte": "Gruppo Comunale Volontari di Protezione Civile di Genzano di Roma",
-            "licenza": "CC BY 4.0",
-            "periodo": periodo,
-            "nota": NOTA,
-            "generato_il": datetime.date.today().isoformat(),
-            "dati": {k: v for k, v in indicatori},
-        }, fp, ensure_ascii=False, indent=2)
-    print(f"  scritto {csv_path} + .json")
+def scrivi_dataset(anno, nome, intestazione, righe, dati, periodo):
+    """Scrive CSV e JSON di un anno (e, per il 2026, anche agli indirizzi senza
+    anno). Se cambierebbe solo la data di generazione non tocca niente."""
+    base = f"{nome}-{anno}"
+    nuovo = {
+        "dataset": nome,
+        "anno": anno,
+        "fonte": "Gruppo Comunale Volontari di Protezione Civile di Genzano di Roma",
+        "licenza": "CC BY 4.0",
+        "periodo": periodo,
+        "nota": nota(anno),
+        "generato_il": oggi().isoformat(),
+        "dati": dati,
+    }
+    nomi = [base] + ([nome] if anno == PRIMO_ANNO else [])
+
+    def vecchio(n):
+        try:
+            with open(os.path.join(OUT, n + ".json"), encoding="utf-8") as fp:
+                return {**json.load(fp), "generato_il": None}
+        except (OSError, ValueError):
+            return None
+
+    if all(vecchio(n) == {**nuovo, "generato_il": None} for n in nomi):
+        return
+    for n in nomi:
+        with open(os.path.join(OUT, n + ".csv"), "w", newline="", encoding="utf-8") as fp:
+            w = csv.writer(fp)
+            w.writerow(intestazione)
+            w.writerows(righe)
+        with open(os.path.join(OUT, n + ".json"), "w", encoding="utf-8") as fp:
+            json.dump(nuovo, fp, ensure_ascii=False, indent=2)
+        print(f"  scritto {OUT}/{n}.csv + .json")
 
 
-def write_rows(nome, header, rows, periodo):
-    csv_path = os.path.join(OUT, nome + ".csv")
-    with open(csv_path, "w", newline="", encoding="utf-8") as fp:
-        w = csv.writer(fp)
-        w.writerow(header)
-        w.writerows(rows)
-    json_path = os.path.join(OUT, nome + ".json")
-    with open(json_path, "w", encoding="utf-8") as fp:
-        json.dump({
-            "dataset": nome,
-            "fonte": "Gruppo Comunale Volontari di Protezione Civile di Genzano di Roma",
-            "licenza": "CC BY 4.0",
-            "periodo": periodo,
-            "nota": NOTA,
-            "generato_il": datetime.date.today().isoformat(),
-            "dati": [dict(zip(header, r)) for r in rows],
-        }, fp, ensure_ascii=False, indent=2)
-    print(f"  scritto {csv_path} + .json")
+def leggi_dataset(nome, anno):
+    with open(os.path.join(OUT, f"{nome}-{anno}.json"), encoding="utf-8") as fp:
+        return json.load(fp)
+
+
+def scrivi_anno(x):
+    """Scrive tutti i file di un anno: `x` viene da componi_anno()."""
+    anno, periodo = x["anno"], x["periodo"]
+    for nome, voci in (("statistiche-interventi", x["interventi"]), ("statistiche-volontari", x["volontari"])):
+        scrivi_dataset(anno, nome, ["indicatore", "valore"], voci, dict(voci), periodo)
+    for nome, testata, conti in (("interventi-per-tipologia", ["tipologia", "numero_interventi"], x["tip"]),
+                                 ("automezzi-impiegati", ["automezzo", "interventi"], x["mez"])):
+        righe = sorted(([k, v] for k, v in conti.items()), key=lambda r: -r[1])
+        scrivi_dataset(anno, nome, testata, righe, [dict(zip(testata, r)) for r in righe], periodo)
+    scrivi_grafici(anno, x["grafici"])
+
+
+def file_anno(anno):
+    """Tutti i file pubblicati di un anno."""
+    return [os.path.join(OUT, f"{n}-{anno}.{e}") for n in DATASET for e in ("csv", "json")] + [dati_grafici(anno)]
+
+
+def componi_anno(anno, periodo, m, attivi, presenze, agg):
+    """Mette insieme dataset e grafici di un anno e li controlla. Non scrive nulla."""
+    g = costruisci_grafici(agg, periodo, anno)
+    problemi = controlla_grafici(g, m["n"], m["tip"], m["mez"], m["ore"])
+    if problemi:
+        sys.exit(f"Grafici del {anno} non coerenti con i dataset (" + "; ".join(problemi)
+                 + "). Nessun file scritto.")
+    return {"anno": anno, "periodo": periodo, "tip": m["tip"], "mez": m["mez"], "grafici": g,
+            "interventi": [
+                ("Periodo (provvisorio)", etichetta_periodo(periodo)),
+                ("Interventi registrati", m["n"]),
+                ("Interventi con automezzo", m["con_mezzo"]),
+                ("Automezzi impiegati (distinti)", m["distinti"]),
+                ("Ore di intervento totali", m["ore"]),
+                ("Chilometri percorsi totali", m["km"])],
+            "volontari": [
+                ("Volontari con almeno un intervento", attivi),
+                ("Presenze dei volontari agli interventi", presenze)]}
+
+
+# Un intervento con PIÙ mezzi ha più letture del contachilometri nella stessa
+# cella, separate da spazi (es. "227412  13161"): si estraggono tutti i numeri e
+# si accoppiano per posizione, iniziali[i] -> finali[i].
+def km_letture(x):
+    return [float(t) for t in re.findall(r"\d+(?:[.,]\d+)?", str(x or "").replace(",", "."))]
+
+
+def misura_righe(righe, col):
+    """Totali di un gruppo di righe approvate. Tipologia: "Tipologia evento" del
+    menu dove c'è, altrimenti il "Motivo". Le targhe servono solo a contare i
+    mezzi distinti e non escono da qui."""
+    m = {"n": len(righe), "min": 0, "km": 0.0, "con_mezzo": 0, "tip": Counter(), "mez": Counter()}
+    targhe = set()
+    for r in righe:
+        m["min"] += minuti(col(r, "Durata"))
+        m["km"] += sum(b - a for a, b in zip(km_letture(col(r, "Km iniziali")),
+                                             km_letture(col(r, "Km finali"))) if b >= a)
+        m["tip"][tipologia(r, col)] += 1
+        mezzi = automezzi(col(r, "Veicoli"))
+        m["con_mezzo"] += bool(mezzi)
+        targhe.update(t for _, t in mezzi)
+        m["mez"].update({e for e, _ in mezzi})     # un mezzo conta 1 volta per intervento
+    m.update(ore=round(m["min"] / 60, 1), km=int(m["km"]), distinti=len(targhe))
+    return m
 
 
 # ---------- GRAFICI INTERATTIVI di /open-data/ (15/10/2026) ----------
 # Lo shortcode grafico-interattivo della pagina degli open data legge
-# data/open_data_interventi.json. Solo aggregati, al livello che la pagina
+# data/open_data_interventi_AAAA.json. Solo aggregati, al livello che la pagina
 # dichiara: per GIORNO soltanto quanti interventi e quante ore; tipologie,
 # fasce orarie di partenza e automezzi solo per MESE. Un giorno con un solo
 # intervento, accanto alla sua tipologia, racconterebbe quel singolo evento, e
@@ -431,7 +571,10 @@ def write_rows(nome, header, rows, periodo):
 # Gli articoli che raccontano le giornate stanno in data/racconti_interventi.json,
 # curato a mano (giorno -> pagine): il file dei grafici vi rimanda per nome,
 # così aggiungere un racconto non richiede di rigenerare i dati.
-DATI_GRAFICI = "data/open_data_interventi.json"
+def dati_grafici(anno):
+    return f"data/open_data_interventi_{anno}.json"
+
+
 RACCONTI = "racconti_interventi"          # data/racconti_interventi.json
 FASCE = ["Prima delle 12", "12–14", "14–16", "16–18", "18–20", "Dopo le 20"]
 
@@ -471,12 +614,12 @@ def grafici_vuoti():
     return {"giorni": {}, "mesi": {}, "per_mese": {"tipologie": {}, "orari": {}, "mezzi": {}}}
 
 
-def grafici_da_file():
+def grafici_da_file(anno):
     """Aggregati del file già pubblicato, per sommarci un export parziale.
     Ore (al decimo) e ore di servizio (all'unità) sono arrotondate nel file:
     sommando il delta si eredita quell'incertezza, che si azzera al primo
     export cumulativo (come per i totali di statistiche-interventi)."""
-    with open(DATI_GRAFICI, encoding="utf-8") as fp:
+    with open(dati_grafici(anno), encoding="utf-8") as fp:
         g = json.load(fp)
     agg = grafici_vuoti()
     for x in g["giorni"]:
@@ -555,16 +698,16 @@ def senza_data(righe, col):
     return [str(col(r, "Numero")) for r in righe if not parse_data_it(col(r, "Data Inizio"))]
 
 
-def scrivi_grafici(out):
+def scrivi_grafici(anno, out):
     """Scrive il file dei grafici già costruito e controllato."""
-    with open(DATI_GRAFICI, "w", encoding="utf-8") as fp:
+    with open(dati_grafici(anno), "w", encoding="utf-8") as fp:
         json.dump(out, fp, ensure_ascii=False, indent=1)
         fp.write("\n")
-    print(f"  scritto {DATI_GRAFICI} (grafici di /open-data/, solo aggregati)")
+    print(f"  scritto {dati_grafici(anno)} (grafici di /open-data/, solo aggregati)")
     racconti_mancanti(out["giorni"])
 
 
-def costruisci_grafici(agg, periodo):
+def costruisci_grafici(agg, periodo, anno):
     """Dati dei grafici in memoria (nessun file scritto)."""
     dal = datetime.date.fromisoformat(periodo["dal"])
     al = datetime.date.fromisoformat(periodo["al"])
@@ -589,7 +732,7 @@ def costruisci_grafici(agg, periodo):
         elif dal_qui:
             nome += f" (dal {dal.day})"
         elif al_qui:
-            nome += f" (fino al {al.day})"
+            nome += f" (fino al {'1°' if al.day == 1 else al.day})"
         etichette.append(nome)
     vuoto = {"n": 0, "ore": 0.0, "serv": 0.0}
 
@@ -611,7 +754,7 @@ def costruisci_grafici(agg, periodo):
         "titolo": "Interventi del Gruppo Comunale Volontari di Protezione Civile di Genzano di Roma",
         "fonte": "Registro interventi del Gruppo Comunale Volontari di Protezione Civile di Genzano di Roma, dati aggregati e anonimi",
         "aggiornato": periodo["al"],
-        "testi": {"tutto": "tutto il periodo", "rivivi": "Rivivi l'attività del Gruppo giorno per giorno"},
+        "testi": {"tutto": "tutto il periodo" if anno == PRIMO_ANNO else f"tutto il {anno}", "rivivi": "Rivivi l'attività del Gruppo giorno per giorno"},
         "giorni": giorni,
         "serie": {
             "mesi": {"etichette": etichette, "chiavi": chiavi, "misure": [
@@ -647,135 +790,78 @@ def main():
     os.makedirs(OUT, exist_ok=True)
     wb = openpyxl.load_workbook(src, read_only=True, data_only=True)
 
-    # ---------- INTERVENTI ----------
     data, escluse, col = leggi_rapporti(wb)
-    if not data:
+    controlla_membri(wb, data, escluse, col)
+
+    def chiavi(righe):
+        return {chiave_numero(col(r, "Numero")) for r in righe}
+
+    contati, gia_annullati = registro_da_file()
+    approvati = chiavi(data)
+    non_approvati = chiavi(r for rr in escluse.values() for r in rr)
+    presenti = approvati | non_approvati
+    annullati = (annullati | gia_annullati) - presenti
+    anni = righe_per_anno(data, col)
+
+    # Ogni anno presente nell'export deve esserci tutto.
+    for anno in anni:
+        spariti, buchi = mancanti(anno, presenti, contati, annullati)
+        if spariti:
+            sys.exit(f"Nell'export mancano {len(spariti)} rapporti già conteggiati nel {anno} ("
+                     + elenco_numeri(sorted(spariti)[:10]) + (", …" if len(spariti) > 10 else "")
+                     + "): è un export vecchio o filtrato. Se è parziale usa aggiorna-open-data-delta.py; "
+                     "se un rapporto è stato annullato, conferma con --rapporto-annullato. Nessun file scritto.")
+        if buchi:
+            sys.exit(f"Nella numerazione del {anno} mancano " + elenco_numeri(sorted(buchi)[:10])
+                     + (", …" if len(buchi) > 10 else "") + ": se l'export è filtrato usa "
+                     "aggiorna-open-data-delta.py; se sono stati annullati (chiedilo al Gruppo), "
+                     "conferma con --rapporto-annullato. Nessun file scritto.")
+    altri = {a: k for a, k in contati.items() if a not in anni}
+    # Anni senza più rapporti approvati: quelli contati sono tutti ritirati, annullati
+    # o spostati in un altro anno. I loro file si tolgono e la pagina torna a dire
+    # che non ci sono rapporti approvati.
+    svuotati = [a for a, k in altri.items() if k and k <= presenti | annullati]
+    if PRIMO_ANNO in svuotati:
+        sys.exit(f"Così il {PRIMO_ANNO} resterebbe senza interventi: controlla l'export. Nessun file scritto.")
+    if not data and not svuotati:
         sys.exit("Nessun rapporto approvato nell'export. Nessun file scritto.")
-    # L'export cumulativo contiene tutti i rapporti già conteggiati: se ne manca
-    # uno è vecchio, filtrato o il rapporto è stato annullato.
-    contati = registro_da_file() or set()
-    approvati = {chiave_numero(col(r, "Numero")) for r in data}
-    non_approvati = {chiave_numero(col(r, "Numero")) for rr in escluse.values() for r in rr}
-    spariti = contati - approvati - non_approvati - annullati
-    if spariti:
-        sys.exit(f"Nell'export mancano {len(spariti)} rapporti già conteggiati ("
-                 + elenco_numeri(sorted(spariti)[:10]) + (", …" if len(spariti) > 10 else "")
-                 + "): è un export vecchio o filtrato. Se è parziale usa aggiorna-open-data-delta.py; "
-                 "se un rapporto è stato annullato, conferma con --rapporto-annullato. Nessun file scritto.")
-    ritirati = contati & non_approvati
-    if ritirati:
-        print("  ATTENZIONE: già conteggiati ma ora non approvati, quindi tolti: " + elenco_numeri(ritirati))
-    tardivi = {k for k in approvati - contati if contati and k < max(contati)}
+    for anno in svuotati:
+        del altri[anno]
+        print(f"  {anno}: nessun rapporto approvato rimasto, i suoi dati si tolgono")
+    for anno, k in altri.items():
+        # un rapporto già contato in un anno che l'export non contiene per intero
+        if k & (presenti | annullati):
+            sys.exit(f"Rapporti conteggiati nel {anno} che ora hanno un'altra data, sono annullati o non sono approvati: "
+                     + elenco_numeri(k & (presenti | annullati)) + f". Serve un export che contenga tutto il {anno}. "
+                     "Nessun file scritto.")
+        print(f"  {anno}: non è nell'export, i suoi dati restano com'erano")
+    prima = set().union(*contati.values()) if contati else set()
+    if prima & non_approvati:
+        print("  ATTENZIONE: già conteggiati ma ora non approvati, quindi tolti: "
+              + elenco_numeri(prima & non_approvati))
+    tardivi = {k for k in approvati - prima if prima and k < max(prima)}
     if tardivi:
         print("  approvati in ritardo, aggiunti ora: " + elenco_numeri(tardivi))
-    n_tot = len(data)
-    min_tot = sum(minuti(col(r, "Durata")) for r in data)
-    ore = round(min_tot / 60, 1)
-    # Un intervento con PIÙ mezzi ha più letture del contachilometri nella
-    # stessa cella, separate da spazi (es. "227412  13161"). float() su quella
-    # cella fallirebbe e scarterebbe i km dell'intervento: vanno estratti tutti
-    # i numeri e accoppiati per posizione iniziali[i] -> finali[i].
-    def km_letture(x):
-        return [float(t) for t in re.findall(r"\d+(?:[.,]\d+)?",
-                                             str(x or "").replace(",", "."))]
 
-    km = 0
-    for r in data:
-        ini = km_letture(col(r, "Km iniziali"))
-        fin = km_letture(col(r, "Km finali"))
-        for a, b in zip(ini, fin):
-            if b >= a:
-                km += b - a
-    date = [parse_data_it(col(r, "Data Inizio")) for r in data]
-    date = [d for d in date if d]
-    periodo = {"dal": min(date).isoformat() if date else None,
-               "al": max(date).isoformat() if date else None,
-               # ultimo numero di intervento incluso: serve a
-               # aggiorna-open-data-delta.py per riconoscere le righe nuove
-               # di un export parziale, anche se cadono nello stesso giorno.
-               "ultimo_numero": ultimo_numero(data, col)}
-    per_label = ""
-    if date:
-        d0, d1 = min(date), max(date)
-        per_label = (f"dal {d0.day} {MESI_NOME[d0.month]} {d0.year} "
-                     f"al {d1.day} {MESI_NOME[d1.month]} {d1.year}")
-
-    # tipologie: si usa "Tipologia evento" (vocabolario controllato a menu) dove
-    # compilato; dove è vuoto ("-") si ripiega sul "Motivo", che gli operatori
-    # compilano sempre. NB: "Motivo" è un campo più libero del menu: va tenuto
-    # generico e senza dati personali nel gestionale (qui sono tutte categorie
-    # operative: "Taglio pianta", "Incendio sterpaglie", ...).
-    from collections import Counter
-    tip = Counter(tipologia(r, col) for r in data)
-
-    # automezzi impiegati (dedup per targa entro la cella; targa MAI pubblicata)
-    veic_interventi = Counter()   # etichetta -> n. interventi in cui è usato
-    targhe_distinte = set()
-    interventi_con_mezzo = 0
-    for r in data:
-        mezzi = automezzi(col(r, "Veicoli"))
-        if not mezzi:
-            continue
-        interventi_con_mezzo += 1
-        visti = set()
-        for etichetta, targa in mezzi:
-            targhe_distinte.add(targa)
-            if etichetta not in visti:        # un mezzo conta 1 volta per intervento
-                visti.add(etichetta)
-                veic_interventi[etichetta] += 1
-
-    # ---------- MEMBRI (solo aggregato, niente nomi) ----------
-    vol_attivi, rap_tot = controlla_membri(wb, data, escluse, col)
-    # "Volontari in organico" rimosso dall'output: il foglio "Interventi membri"
-    # elenca i membri presenti nell'export del gestionale, non è la consistenza
-    # ufficiale dell'organico. Si pubblicano solo gli aggregati legati agli
-    # interventi effettivi.
-    # ---------- GRAFICI di /open-data/ (solo aggregati) ----------
-    # Si costruiscono e si controllano PRIMA di scrivere qualunque file: se una
-    # data non si legge o i conti non tornano, i dataset pubblicati restano com'erano.
-    illeggibili = senza_data(data, col)
-    if illeggibili:
-        sys.exit("Data di inizio non leggibile negli interventi " + ", ".join(illeggibili)
-                 + ": correggi il registro e riesporta. Nessun file scritto.")
-    agg = grafici_vuoti()
-    for r in data:
-        aggiungi_grafico(agg, record_grafico(r, col))
-    g = costruisci_grafici(agg, periodo)
-    problemi = controlla_grafici(g, n_tot, tip, veic_interventi, ore)
-    if problemi:
-        sys.exit("Grafici non coerenti con i dataset (" + "; ".join(problemi) + "). Nessun file scritto.")
-
-    # ---------- scrittura: dataset di static/open-data/ e grafici ----------
-    write_kv("statistiche-interventi", [
-        ("Periodo (provvisorio)", per_label or "n.d."),
-        ("Interventi registrati", n_tot),
-        ("Interventi con automezzo", interventi_con_mezzo),
-        ("Automezzi impiegati (distinti)", len(targhe_distinte)),
-        ("Ore di intervento totali", ore),
-        ("Chilometri percorsi totali", int(km)),
-    ], periodo)
-
-    write_rows("interventi-per-tipologia",
-               ["tipologia", "numero_interventi"],
-               sorted(([k, v] for k, v in tip.items()), key=lambda x: -x[1]),
-               periodo)
-
-    write_rows("automezzi-impiegati",
-               ["automezzo", "interventi"],
-               sorted(([k, v] for k, v in veic_interventi.items()), key=lambda x: -x[1]),
-               periodo)
-
-    write_kv("statistiche-volontari", [
-        ("Volontari con almeno un intervento", vol_attivi),
-        ("Presenze dei volontari agli interventi", rap_tot),
-    ], periodo)
-
-    scrivi_grafici(g)
-    scrivi_registro(approvati)
+    # Si calcola e si controlla tutto PRIMA di scrivere qualunque file.
+    pronti = []
+    for anno, righe in anni.items():
+        agg = grafici_vuoti()
+        for r in righe:
+            aggiungi_grafico(agg, record_grafico(r, col))
+        periodo = periodo_anno(anno, [parse_data_it(col(r, "Data Inizio")) for r in righe],
+                               ultimo_numero(righe, col))
+        pronti.append(componi_anno(anno, periodo, misura_righe(righe, col),
+                                   *conta_volontari(righe, col), agg))
+    for x in pronti:
+        scrivi_anno(x)
+    for f in [f for anno in svuotati for f in file_anno(anno) if os.path.exists(f)]:
+        os.remove(f)
+    scrivi_registro({**altri, **{a: chiavi(rr) for a, rr in anni.items()}}, annullati)
 
     print("\nRiepilogo (anonimo):")
-    print(f"  interventi: {n_tot}, ore {ore}, km {int(km)}, {per_label}")
-    print(f"  volontari: {vol_attivi} attivi, {rap_tot} presenze")
+    for x in pronti:
+        print(f"  {x['anno']}: " + ", ".join(f"{k.lower()} {v}" for k, v in x["interventi"] + x["volontari"]))
     print("\nNessun dato personale scritto. Il file .xlsx NON va committato.")
 
 

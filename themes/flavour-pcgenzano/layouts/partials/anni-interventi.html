@@ -1,0 +1,4 @@
+{{- /* Anni con le statistiche degli interventi, dal più recente al 2026 (primo
+     anno del gestionale). A Capodanno Roma è sempre un'ora avanti rispetto a UTC:
+     così il cambio d'anno non dipende dal fuso di chi costruisce il sito. */ -}}
+{{- return seq (now.UTC.Add (time.ParseDuration "1h")).Year 2026 -}}

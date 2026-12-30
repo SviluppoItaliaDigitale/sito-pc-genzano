@@ -174,11 +174,12 @@ Il Sindaco può modificare orari e periodi con ordinanza: fai riferimento al [si
 ## In caso di emergenza
 
 ### Fumo in casa
-1. **non aprire** porte calde (fiamme si propagano);
-2. **strisciare** sotto il fumo (più respirabile);
-3. **uscire** e chiamare **112**;
-4. **non tornare** indietro per oggetti;
-5. **radunare** familiari in punto prestabilito.
+1. **non aprire** una porta se è calda: dietro c'è il fuoco;
+2. **uscire** se la via è libera, restando bassi se nella stanza c'è fumo;
+3. **chiudere** le porte alle spalle e chiamare il **112** da fuori;
+4. **non attraversare** scale o corridoi pieni di fumo: resta in una stanza, chiudi la porta, tappa gli spiragli con un panno bagnato, chiama il **112** e fatti vedere dalla finestra senza sporgerti;
+5. **non tornare** indietro per oggetti;
+6. **radunare** i familiari in un punto prestabilito.
 
 ### Odore di gas
 1. **non accendere** luci, fiamme o interruttori;

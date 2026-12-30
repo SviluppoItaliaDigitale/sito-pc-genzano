@@ -4,7 +4,7 @@ description: "Dataset aperti delle attività del Gruppo Comunale Volontari di Pr
 layout: "single"
 toc: true
 tts: true
-dataUltimaRevisione: "2026-10-16"
+dataUltimaRevisione: "2026-12-30"
 ---
 
 Il **Gruppo Comunale Volontari di Protezione Civile di Genzano di Roma** pubblica i dati delle proprie attività in **formato aperto** (CSV + JSON), riusabili da chiunque sotto **licenza Creative Commons BY 4.0** ai sensi del **D.Lgs. 36/2006** ("Codice di riutilizzo dell'informazione del settore pubblico") e della direttiva **(UE) 2019/1024** sui dati aperti.
@@ -41,40 +41,11 @@ Il feed CAP è generato automaticamente da `data/allerta.json` (a sua volta alim
 
 ### Statistiche operative del Gruppo (dati provvisori)
 
-> ⚠️ **Dati provvisori.** Queste statistiche sono censite **solo a partire dall'adozione del nuovo sistema gestionale (aprile 2026)**: **non coprono l'intero anno** e non includono i mesi precedenti. Sono **aggregate e anonime** — nessun nome, nessun indirizzo, nessun dato personale. Si aggiornano a ogni nuovo export del gestionale.
+> ⚠️ **Dati provvisori.** Queste statistiche partono dall'**adozione del nuovo sistema gestionale (4 aprile 2026)**: per il 2026 **non coprono l'intero anno** e non includono i mesi precedenti. Contano **solo i rapporti di intervento approvati**. Sono **aggregate e anonime**: nessun nome, nessun indirizzo, nessun dato personale. Si aggiornano a ogni nuovo export del gestionale.
 
-{{< statistiche-attivita >}}
+{{< interventi-anni >}}
 
-#### Mese per mese e giorno per giorno
-
-I grafici di questa sezione sono collegati. Scegli un mese nel primo: il calendario e i grafici di tipologie, ore di inizio e mezzi mostreranno solo quel mese. Nel calendario ogni casella è un giorno: sceglilo per sapere quanti interventi ci sono stati e, quando c'è, leggere l'articolo che li racconta. Ogni grafico ha il pulsante per scaricarne i dati in CSV.
-
-Per non rendere riconoscibile il singolo intervento, il calendario dice solo quanti interventi ci sono stati ogni giorno e quante ore sono durati. Tipologie, ore di inizio e mezzi sono contati mese per mese.
-
-{{< grafico-interattivo dati="open_data_interventi" grafico="mesi" titolo="Interventi mese per mese" nota="Le ore di servizio sommano il tempo di ogni volontario presente." >}}
-
-{{< grafico-interattivo dati="open_data_interventi" grafico="calendario" titolo="Gli interventi giorno per giorno" >}}
-
-#### Interventi per tipologia
-
-{{< grafico-interattivo dati="open_data_interventi" grafico="tipologie" titolo="Interventi per tipologia" nota="Le voci sono quelle del registro: dove manca la tipologia si usa il motivo dell'uscita, per questo alcune voci si somigliano." >}}
-
-#### Ora di inizio degli interventi
-
-{{< grafico-interattivo dati="open_data_interventi" grafico="orari" titolo="Interventi per ora di inizio" >}}
-
-#### Automezzi impiegati
-
-{{< grafico-interattivo dati="open_data_interventi" grafico="mezzi" titolo="Automezzi impiegati (numero di interventi per mezzo)" nota="In un intervento possono uscire più mezzi insieme." >}}
-
-Il periodo coperto e la data di aggiornamento sono indicati nel riquadro in cima alle statistiche e nel campo `periodo` di ogni dataset. I dati sono **generati automaticamente** dall'export del gestionale, che **resta riservato e non viene pubblicato** perché contiene dati personali: il sito ne espone solo i numeri aggregati.
-
-**Scarica i dati grezzi:**
-
-- Statistiche interventi — [CSV](/open-data/statistiche-interventi.csv) · [JSON](/open-data/statistiche-interventi.json)
-- Interventi per tipologia — [CSV](/open-data/interventi-per-tipologia.csv) · [JSON](/open-data/interventi-per-tipologia.json)
-- Automezzi impiegati (senza targhe) — [CSV](/open-data/automezzi-impiegati.csv) · [JSON](/open-data/automezzi-impiegati.json)
-- Statistiche volontari — [CSV](/open-data/statistiche-volontari.csv) · [JSON](/open-data/statistiche-volontari.json)
+Il periodo coperto e la data di aggiornamento sono indicati nel riquadro in cima alle statistiche e nel campo `periodo` di ogni dataset. Ogni intervento appartiene all'anno in cui è cominciato e ogni anno ha i suoi file, con l'anno nel nome. Gli indirizzi senza anno (per esempio [statistiche-interventi.csv](/open-data/statistiche-interventi.csv)) restano validi e contengono sempre i dati del 2026. I dati sono **generati automaticamente** dall'export del gestionale, che **resta riservato e non viene pubblicato** perché contiene dati personali: il sito ne espone solo i numeri aggregati.
 
 ### In preparazione
 
@@ -120,10 +91,10 @@ Eventuali microdati sensibili sono **aggregati** a livello mensile o di macro-ar
 | `numeri-utili-emergenza.{csv,json}` | a ogni variazione | **pubblicato** |
 | `codici-colore-allerta.{csv,json}` | a ogni variazione | **pubblicato** |
 | `eventi-storici-castelli-romani.{csv,json}` | a ogni nuovo evento documentato | **pubblicato** |
-| `statistiche-interventi.{csv,json}` | a ogni export del gestionale | **pubblicato (provvisorio)** |
-| `interventi-per-tipologia.{csv,json}` | a ogni export del gestionale | **pubblicato (provvisorio)** |
-| `automezzi-impiegati.{csv,json}` | a ogni export del gestionale | **pubblicato (provvisorio)** |
-| `statistiche-volontari.{csv,json}` | a ogni export del gestionale | **pubblicato (provvisorio)** |
+| `statistiche-interventi-AAAA.{csv,json}` (AAAA è l'anno) | a ogni export del gestionale | **pubblicato (provvisorio)** |
+| `interventi-per-tipologia-AAAA.{csv,json}` (AAAA è l'anno) | a ogni export del gestionale | **pubblicato (provvisorio)** |
+| `automezzi-impiegati-AAAA.{csv,json}` (AAAA è l'anno) | a ogni export del gestionale | **pubblicato (provvisorio)** |
+| `statistiche-volontari-AAAA.{csv,json}` (AAAA è l'anno) | a ogni export del gestionale | **pubblicato (provvisorio)** |
 | `clima-*.json` | ogni mese (il 1°); da febbraio comprende l'anno appena concluso | **pubblicato** |
 | `laboratorio-genzano-estate-2026*.{csv,json}` | istantanea dell'estate 2026, non si aggiorna | **pubblicato** |
 
