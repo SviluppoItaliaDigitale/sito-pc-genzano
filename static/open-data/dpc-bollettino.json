@@ -1,10 +1,10 @@
 {
- "stamp": "20261229_1401",
- "name": "Bollettino del 29 dicembre 2026 ore 14:01",
+ "stamp": "20261230_1413",
+ "name": "Bollettino del 30 dicembre 2026 ore 14:13",
  "_snapshot": {
-  "letto": "2026-12-29T20:00:48Z",
+  "letto": "2026-12-30T15:53:26Z",
   "fonte": "https://github.com/pcm-dpc/DPC-Bollettini-Criticita-Idrogeologica-Idraulica",
-  "timbro_da": "fonte ufficiale",
+  "timbro_da": "fonte ufficiale e mirror opendatasicilia (concordi)",
   "licenza": "CC BY 4.0 — Dipartimento della Protezione Civile",
   "nota": "Il timbro è il bollettino completo più recente fra il repository ufficiale del Dipartimento e il mirror opendatasicilia. Le carte restano quelle ufficiali. Se una fonte è ferma o non risponde, si usa l'altra."
  }
