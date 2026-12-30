@@ -368,11 +368,11 @@ const cartL=(t,c)=>{const [x,z]=lagM(0,1.5),g=cassa(t,3.4,.86,x,LC[1]+3.5,z,LR,c
 const cartLag=[cartL(['AL RIPARO','DENTRO CASA'],'#0a8a43'),cartL(['ULTIMO TUONO:','ASPETTA 30 MINUTI'],'#c44a00'),cartL(['30 MINUTI PASSATI:','ORA SI PUÒ USCIRE'],'#0a8a43')];
 /* posto di ognuno dentro la stanza, davanti alla finestra */
 const POSTIL=[[-1.35,.62],[-.95,.86],[-.35,.62],[.1,.86]],SOGLIA=[lagM(1.17,2.3),lagM(1.17,1.2),lagM(1.1,.45)];
-function rifugio(q,dt){const n=sel===Z[2],g=Z[2].go;if(!n){rifugioLAG=lagT=0;lagTuono=false}else if(g>0||q>.12){if(q>.12)rifugioLAG=calmo?1:cl(rifugioLAG+dt*.17);if(g>0){lagT=0;if(q>.7)lagTuono=true}}
- if(n&&lagTuono&&!g&&rifugioLAG>=1)lagT+=calmo?LAGATT+20:dt;else if(n&&!g&&q<=.12&&!lagTuono)rifugioLAG=0;
+function rifugio(q,dt){const n=sel===Z[2],g=Z[2].go;if(!n){rifugioLAG=lagT=0;lagTuono=false}/* dal primo tuono si entra sempre fino in fondo, anche se il sereno torna subito */else{if(g>0){if(lagT>LAGATT)rifugioLAG=0;lagT=0;if(q>.12)lagTuono=true}if(lagTuono)rifugioLAG=calmo?1:cl(rifugioLAG+dt*.17)}
+ if(n&&lagTuono&&!g&&rifugioLAG>=1)lagT+=calmo?LAGATT+20:dt;
  const esce=cl((lagT-LAGATT)/7);let dentro=0;LAG.forEach((w,i)=>{const k=cl((rifugioLAG-w.k)/.9)*(1-cl((esce-w.k)/.9)),[x,z]=lungo([[w.a,w.b],[w.c,w.d],...SOGLIA,lagM(...POSTIL[i])],k),d=hypot(x-LC[0],z-LC[2]);va(w,x,d<2.35?LC[1]+.02:H(x,z),z,dt,LR);w.g.visible=true;if(k>=1)dentro++});
  const tutti=dentro===LAG.length,ap=tutti?0:1;portaL.rotation.y=calmo?0:mix(portaL.rotation.y,n&&ap&&rifugioLAG>0?-1.75:0,dt?min(1,dt*4):0);
- const f=!n||!lagTuono&&rifugioLAG<=0?0:lagT>LAGATT?3:!g&&lagTuono?2:tutti?1:0;cartLag.forEach((c,i)=>c.visible=f===i+1);
+ const f=!n||!lagTuono&&rifugioLAG<=0?0:lagT>LAGATT?3:!g&&tutti?2:tutti?1:0;cartLag.forEach((c,i)=>c.visible=f===i+1);
  faseTesto('temporale',n,f===3?'Sono passati 30 minuti dall’ultimo tuono: adesso si può uscire.':f===2?'Il sereno è tornato, ma si resta in casa: bisogna aspettare 30 minuti dopo l’ultimo tuono.':f===1?'Sono al riparo dentro casa, con la porta chiusa.':rifugioLAG>0?'Si sente un tuono: tutti lasciano la spiaggia ed entrano in casa.':'')}
 /* tecnici e forze dell'ordine negli altri luoghi arrivano con le partenze qui sopra */
 function nuoviLuoghi(t,dt){{const p=BG.attributes.position;for(let i=0;i<p.count;i++){const x=p.getX(i);p.setZ(i,sin(x*5-t*4.2)*.085*x)}p.needsUpdate=true}partenze(dt);eventi(t,dt);viabilitaMinore(dt)}

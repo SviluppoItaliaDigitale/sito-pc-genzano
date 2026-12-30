@@ -262,7 +262,7 @@ persona(F,24.6,5.62,14,.6,{k:'su',c:'#c0392b'});persona(F,25.5,5.62,13.9,.9,{k:'
  for(const[x,c]of[[17.3,'#d9d4c7'],[19.9,'#3b6ea5']])auto(F,x,3.7,29.8,PI/2,c);
  {const X=new B;[18.4,19.2,20.6,21.6,23,26,18].forEach(x=>persona(X,x,3.7,0,R(-.6,.6),{lu:R()<.5,s:R()<.25?.72:1}))}/* le persone dell'area di attesa sono più sotto; qui si conserva solo la sequenza casuale */}
 // 112: incidente
-persona(F,1.2,3.72,39.6,.25,{k:'tel',c:'#f2b134',s:1.15});F.box('#111',1.02,4.47,39.9,.07,.17,.03);persona(F,5.4,3.72,37.3,-.4,{k:'giu',c:'#2e86ab'});persona(F,6,3.72,37.5,-1,{lu:1,c:'#6a4c93'});
+persona(F,1.2,3.72,39.6,.25,{k:'tel',c:'#f2b134',s:1.15});persona(F,5.4,3.72,37.3,-.4,{k:'giu',c:'#2e86ab'});persona(F,6,3.72,37.5,-1,{lu:1,c:'#6a4c93'});
 
 // alberi
 {let n=0;for(let i=0;i<16000&&n<(leg?520:830);i++){const x=R(-61,61),z=R(-61,61);if(!lib(x,z))continue;const h=H(x,z),bosco=hypot(x+36,z+17)<14,lag=hypot(x+36,z-10)<17;

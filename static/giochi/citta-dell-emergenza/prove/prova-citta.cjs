@@ -63,6 +63,9 @@ const GL = ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swifts
     /* temporale: al riparo, attesa di 30 minuti, uscita */
     { const r = await p.evaluate(() => { const i = P.Z.findIndex((z) => z.id === 'temporale'), t = () => document.getElementById('faseV').textContent; P.vai(i); P.attiva(i, 1); P.avanza(12); const a = t(); P.attiva(i, 0); P.avanza(4); const b = t(); P.avanza(12); const c = t(); P.vai(null); return [a, b, c]; });
       ok(/riparo dentro casa/.test(r[0]) && /aspettare 30 minuti/.test(r[1]) && /si può uscire/.test(r[2]), n + 'temporale: ' + r.join(' | ')); }
+    /* sereno rimesso dopo 2 secondi: si entra lo stesso, si aspetta e solo dopo si esce; un secondo temporale ricomincia da fuori */
+    { const r = await p.evaluate(() => { const i = P.Z.findIndex((z) => z.id === 'temporale'), t = () => document.getElementById('faseV').textContent; P.vai(i); P.attiva(i, 1); P.avanza(2); P.attiva(i, 0); const x = [t()]; P.avanza(8); x.push(t()); P.avanza(14); x.push(t()); P.avanza(8); P.attiva(i, 1); P.avanza(2); x.push(t()); P.vai(null); return x; });
+      ok(/entrano in casa/.test(r[0]) && /aspettare 30 minuti/.test(r[1]) && /si può uscire/.test(r[2]) && /entrano in casa/.test(r[3]), n + 'temporale interrotto: ' + r.join(' | ')); }
     /* i mezzi partono anche se si tocca subito il pulsante; le scene a fasi arrivano in fondo e ripartono */
     { const r = await p.evaluate(() => { const v = (id) => P.vai(P.Z.findIndex((z) => z.id === id)), t = () => document.getElementById('faseV').textContent, b = () => document.querySelector('#azione button').click(), o = [];
       v('dispersi'); b(); P.avanza(1); o.push(P.stato().pas > 0); P.avanza(70); o.push(/Rientrano/.test(t())); b(); P.avanza(2); o.push(!/Rientrano/.test(t()));
