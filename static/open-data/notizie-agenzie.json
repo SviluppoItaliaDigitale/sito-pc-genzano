@@ -5,22 +5,82 @@
    "https://www.ansa.it/sito/notizie/cronaca/cronaca_rss.xml",
    "https://www.adnkronos.com/RSS_PrimaPagina.xml"
   ],
-  "generato": "2026-12-30T01:15:43+00:00",
+  "generato": "2026-12-30T07:56:59+00:00",
   "nota": "Titoli e link dai feed RSS pubblici delle agenzie, con attribuzione. Copia locale per lettura same-origin dalla Sala situazioni."
  },
  "count": 30,
  "notizie": [
   {
+   "data": "2026-12-30T07:17:13+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Il delitto di Garlasco sempre \"in tendenza\" nel 2026: i destini intrecciati di Sempio e Stasi e gli scenari per il 2027",
+   "url": "https://www.adnkronos.com/cronaca/garlasco-tendenza-2026-destini-stasi-sempio_2m2y5WCzsh9uEcBXy2jD6G"
+  },
+  {
+   "data": "2026-12-30T07:13:44+00:00",
+   "fonte": "ANSA",
+   "titolo": "Raid russi su Kiev prima della tregua di Capodanno, un morto e quattro feriti",
+   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/30/raid-russi-su-kiev-prima-della-tregua-di-capodanno-un-morto-e-quattro-feriti_293d6e4e-1bd8-4a75-8e56-d86298200398.html"
+  },
+  {
+   "data": "2026-12-30T07:01:25+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Influenza e altri virus, verso il picco a Capodanno. Pregliasco: \"Ecco il decalogo anti-contagio\"",
+   "url": "https://www.adnkronos.com/cronaca/influenza-covid-capodanno-contagio-consigli-pregliasco_gStokhuGlDXA0f0B4HS4G"
+  },
+  {
+   "data": "2026-12-30T07:00:37+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Trump: \"Colloqui molto positivi con Cuba\". Ma avverte: \"Pronti a un nuovo attacco, se necessario\"",
+   "url": "https://www.adnkronos.com/internazionale/esteri/cuba-attacco-usa-trump-news-oggi_4FRQLnWR5hjf2SIIeMPZIA"
+  },
+  {
+   "data": "2026-12-30T06:53:58+00:00",
+   "fonte": "ANSA",
+   "titolo": "PRIME PAGINE | La manovra è legge. Le opposizioni, 'per fortuna è l'ultima'",
+   "url": "https://www.ansa.it/sito/podcast/ansa_voice_daily/2026/12/30/prime-pagine-la-manovra-e-legge.-le-opposizioni-per-fortuna-e-lultima_ba78fed0-8781-468c-92bd-954eba13754c.html"
+  },
+  {
+   "data": "2026-12-30T06:52:16+00:00",
+   "fonte": "ANSA",
+   "titolo": "Trump: 'Discussioni con Cuba vanno bene, ma un altro attacco se serve' - IL LIVEBLOG",
+   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/30/trump-discussioni-con-cuba-vanno-bene-ma-un-altro-attacco-se-serve-il-liveblog_eda35ac6-2463-4754-b6a3-34d5d3a9cf49.html"
+  },
+  {
+   "data": "2026-12-30T06:49:27+00:00",
+   "fonte": "ANSA",
+   "titolo": "Ragazza uccisa a Bologna, si pensa sia una giovane scomparsa",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/29/ragazza-uccisa-a-bologna-si-vaglia-la-segnalazione-su-una-giovane-scomparsa_3a636a45-87ad-4597-8825-d85278fdbe6e.html"
+  },
+  {
+   "data": "2026-12-30T06:29:13+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Capodanno e fuochi d'artificio, notte nera per cani e gatti: le 5 cose da fare e le 5 da evitare",
+   "url": "https://www.adnkronos.com/cronaca/capodanno-botti-cani-gatti-regole_2SUq35Xz0ezyveSRK3KaZW"
+  },
+  {
+   "data": "2026-12-30T06:27:21+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Ucraina, attacchi russi prima della tregua: Kiev sotto le bombe e 223 minatori bloccati sottoterra",
+   "url": "https://www.adnkronos.com/internazionale/esteri/guerra-ucraina-russia-news-oggi-20-dicembre-2026_48RDqDJaHCVIDmb0Tq1sv5"
+  },
+  {
+   "data": "2026-12-30T06:05:41+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Manovra, guida ai bonus: dai mobili agli elettrodomestici, dal veterinario alla scuola",
+   "url": "https://www.adnkronos.com/economia/bonus-manovra-sconti-2027_26VQAYvAof0WBHndLqe8n0"
+  },
+  {
+   "data": "2026-12-29T23:21:52+00:00",
+   "fonte": "ANSA",
+   "titolo": "La Corea del Nord ha sottratto 7 miliardi di dollari in criptovalute all'estero",
+   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/29/la-corea-del-nord-ha-sottratto-7-miliardi-di-dollari-in-criptovalute-allestero_2f1e5c26-93d6-4611-a823-6e48748afd4a.html"
+  },
+  {
    "data": "2026-12-29T23:09:05+00:00",
    "fonte": "ADNKRONOS",
    "titolo": "Crans Montana, la mamma Achille Barosi: \"Non mi chieda un ricordo di mio figlio...\". Elsa Rubino: \"Quella notte ha rotto qualcosa in noi\"",
    "url": "https://www.adnkronos.com/cronaca/crans-montana-achille-barosi-elsa-rubino_1KOEH2pWoN61v7pS7qIszu"
-  },
-  {
-   "data": "2026-12-29T23:06:33+00:00",
-   "fonte": "ANSA",
-   "titolo": "Gli Usa di Trump sotto attacco all'Onu: 'Violato il diritto internazionale'",
-   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/29/gli-usa-di-trump-sotto-attacco-allonu-violato-il-diritto-internazionale_1d9313da-f69f-4ae9-b8c8-4db7a6dc476e.html"
   },
   {
    "data": "2026-12-29T23:06:17+00:00",
@@ -39,18 +99,6 @@
    "fonte": "ADNKRONOS",
    "titolo": "Ucraina, Zelensky: \"Russia prepara altro attacco massiccio prima di nuova tregua\"",
    "url": "https://www.adnkronos.com/internazionale/esteri/ucraina-russia-tregua-allarme-zelensky_5aeSZ6Rgfk5l5uVC5SYD18"
-  },
-  {
-   "data": "2026-12-29T23:00:52+00:00",
-   "fonte": "ANSA",
-   "titolo": "Ucraina, Kiev sotto attacco missilistico: potenti esplosioni in città",
-   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/29/ucraina-kiev-sotto-attacco-missilistico-potenti-esplosioni-in-citta_293d6e4e-1bd8-4a75-8e56-d86298200398.html"
-  },
-  {
-   "data": "2026-12-29T22:56:11+00:00",
-   "fonte": "ANSA",
-   "titolo": "Ragazza uccisa a Bologna, si pensa sia una giovane scomparsa",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/29/ragazza-uccisa-a-bologna-si-vaglia-la-segnalazione-su-una-giovane-scomparsa_3a636a45-87ad-4597-8825-d85278fdbe6e.html"
   },
   {
    "data": "2026-12-29T21:42:08+00:00",
@@ -77,12 +125,6 @@
    "url": "https://www.ansa.it/vaticano/notizie/2026/12/29/il-vaticano-diffonde-le-foto-di-max_44de002d-0cf4-4b2c-b1cb-d2654202d8ef.html"
   },
   {
-   "data": "2026-12-29T20:51:45+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Scalata alla Lazio, il 18 febbraio udienza in Cassazione",
-   "url": "https://www.adnkronos.com/cronaca/scalata-alla-lazio-il-18-febbraio-udienza-in-cassazione_7EkxydAo3DDCdM8FyEdhuy"
-  },
-  {
    "data": "2026-12-29T20:50:46+00:00",
    "fonte": "ANSA CRONACA",
    "titolo": "#AccadeOggi",
@@ -93,12 +135,6 @@
    "fonte": "ANSA CRONACA",
    "titolo": "Morta dopo la caduta dall'auto in corsa, indagato l'ex compagno",
    "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/29/-morta-dopo-la-caduta-dallauto-in-corsa-indagato-lex-compagno-_80aa1689-0b60-4768-99a7-22c5211551a6.html"
-  },
-  {
-   "data": "2026-12-29T20:35:12+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Israele, Netanyahu non vuole lasciare residenza premier: Eisenkot deve stare in hotel",
-   "url": "https://www.adnkronos.com/internazionale/esteri/israele-netanyahu-residenza-premier_1L26JASlXkPjK857hzZ3Ru"
   },
   {
    "data": "2026-12-29T20:27:32+00:00",
@@ -113,22 +149,10 @@
    "url": "https://www.ansa.it/sito/notizie/cultura/2026/12/29/la-figlia-di-clint-eastwood-posta-una-delle-ultime-foto-del-padre_7ed59692-3a10-42f6-88a7-b5e905e0de94.html"
   },
   {
-   "data": "2026-12-29T20:13:57+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Landini: \"Cuba non ha occhi per piangere e produce armi? Trump come Putin\"",
-   "url": "https://www.adnkronos.com/politica/landini-in-onda-la7-cuba-trump_7mztonn0v9B6T9JzEmIsE8"
-  },
-  {
    "data": "2026-12-29T20:09:17+00:00",
    "fonte": "ANSA",
    "titolo": "Capodanno, paura dei botti, come proteggere gli animali domestici",
    "url": "https://www.ansa.it/canale_lifestyle/notizie/pets/2026/12/28/capodanno-paura-dei-botti-come-proteggere-gli-animali-domestici_ee1a897f-f951-46a1-bff9-d413da3c77c6.html"
-  },
-  {
-   "data": "2026-12-29T19:58:16+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "SuperEnalotto, estrazione oggi 29 dicembre: numeri vincenti",
-   "url": "https://www.adnkronos.com/cronaca/superenalotto-oggi-estrazione-numeri-vincenti_1Gw4GQLBHxHYr8gVogdtuO"
   },
   {
    "data": "2026-12-29T19:55:43+00:00",
@@ -149,12 +173,6 @@
    "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/29/donna-trovata-morta-in-un-fosso-a-foligno_3891c7b5-da09-48a3-b5d1-d11b73379791.html"
   },
   {
-   "data": "2026-12-29T19:42:39+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Salvini: \"Ranucci? Mai avuto dispiacere di conoscere o frequentare certi personaggi, non posso che querelare\"",
-   "url": "https://www.adnkronos.com/politica/salvini-ranucci-indagine-attentato_b2G234JusMwnYR8AQEEs0"
-  },
-  {
    "data": "2026-12-29T19:42:23+00:00",
    "fonte": "ANSA CRONACA",
    "titolo": "Tg1, indagato per omicidio il figlio della badante trovata morta in Umbria",
@@ -167,28 +185,10 @@
    "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/29/ranucci-ai-pm-lavitola-mi-disse-che-salvini-mi-faceva-spiare_3b31e046-476c-4df6-b6f4-36cc3978e8ae.html"
   },
   {
-   "data": "2026-12-29T19:09:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Google, rubati i codici di Gemini 4: hacker sfrutta le credenziali di un dipendente",
-   "url": "https://www.adnkronos.com/economia/google-hacker-furto-codici-gemini_4LBXGSStJWcc3N8A4OfCoO"
-  },
-  {
    "data": "2026-12-29T19:01:17+00:00",
    "fonte": "ANSA",
    "titolo": "Spagna: il re incarica Feijoo, ma l'intesa con Vox ancora non è chiusa",
    "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/29/spagna-il-re-incarica-feijoo-ma-lintesa-con-vox-ancora-non-e-chiusa_db622c78-3fbe-4710-b5ec-0fcab95fec22.html"
-  },
-  {
-   "data": "2026-12-29T18:56:19+00:00",
-   "fonte": "ANSA",
-   "titolo": "Roma violenta, un morto e un ferito a Tor Bella Monaca",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/29/spari-in-periferia-a-roma-un-morto-e-un-ferito_4a3f4384-22d5-41c8-854f-d400fbb46e65.html"
-  },
-  {
-   "data": "2026-12-29T18:54:22+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Ragazza morta in casa a Bologna, ipotesi omicidio",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/29/ragazza-morta-in-casa-a-bologna-ipotesi-omicidio_5d53d73a-18b6-456e-9276-3ddaf70a6a3f.html"
   }
  ]
 }
