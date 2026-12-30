@@ -13,6 +13,8 @@ npm install --no-save three@0.181.2 esbuild
 node scripts/citta-emergenza/costruisci.mjs
 ```
 
+Sicurezza (30/12/2026): dopo «Ferma la perdita» le persone restano al chiuso finché le autorità non comunicano il cessato allarme; il fumo non si attraversa; placche del DAE solo sul torace nudo, nessuno tocca durante analisi e scarica; nella valanga si controlla subito il respiro. Lo verifica `prova-citta.cjs`.
+
 La voce di ogni luogo è in `static/giochi/citta-dell-emergenza/voci/` e legge il campo `v`: se cambia il testo, si registra di nuovo il file (voce Serena, gratuita; «112» si scrive «uno uno due»). Prova: `static/giochi/citta-dell-emergenza/prove/prova-citta.cjs`.
 
 Il gioco arriva anche sul sito della Misericordia di Ariccia, con la sua veste: lo importa `scripts/gemello-pc/importa.py` di quel repository. L'attributo `data-base` di `<html>` dice a quale sito portano i collegamenti delle schede.

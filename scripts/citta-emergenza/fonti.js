@@ -16,7 +16,7 @@ coc:[['Piano di emergenza comunale','piano-emergenza/'],['Il modello di interven
 ricovero:[['Cartografia: le aree di ricovero','cartografia/'],['Piano familiare','piano-familiare/']],
 calore:[['Ondate di calore, sulle indicazioni del Ministero della Salute','rischi-prevenzione/ondate-di-calore/']],
 siccita:[DPC,['Siccità e crisi idrica','rischi-prevenzione/siccita/']],
-'incendio-casa':[['Incendi domestici','comunicazioni/2026-05-13-incendi-domestici-cucina-elettrodomestici/'],['Cosa fare in caso di emergenza','formazione/cosa-fare-in-caso-di/']],
+'incendio-casa':[['Vigili del fuoco e Ministero dell’Interno, «Io sono sicuro»: cosa fare in caso di incendio (PDF)','https://www1.interno.gov.it/mininterno/export/sites/default/it/assets/files/20/0766_pieghevole_iosonosicuro.pdf'],['Incendi domestici','comunicazioni/2026-05-13-incendi-domestici-cucina-elettrodomestici/'],['Cosa fare in caso di emergenza','formazione/cosa-fare-in-caso-di/']],
 gas:[['Vigili del Fuoco, «Attenti al monossido» (PDF)','https://www.vigilfuoco.it/sites/default/files/noi-docs/14_noivvf_02_2016_attenti%20al%20monossido.pdf'],['Monossido di carbonio','comunicazioni/2026-10-02-monossido-carbonio-intossicazioni/'],['Idee sbagliate: odore di gas','rischi-prevenzione/idee-sbagliate/']],
 blackout:[['Blackout','rischi-prevenzione/blackout/']],
 scuola:[['Scuole di Genzano e rischi del territorio','rischi-prevenzione/scuole-genzano-rischi-locali/'],['Kit per il docente supplente','formazione/schede-stampabili/kit-docente-supplente/']],
