@@ -20,7 +20,7 @@ draft: false
 
 A **tutta Genzano**, dal **centro storico** al **Buonriposo**, dalle **Fontane** alle **Due Santini**, da **Villa Sforza** alla **Cecchina** e **Landi**, e a ogni **cittadino** sparso nel mondo:
 
-**Buon ultimo di anno**.
+**Buon ultimo dell'anno**.
 
 Che la serata sia **serena**, che la mezzanotte sia **festosa**, che il **2027** arrivi portando **speranza**.
 
@@ -35,7 +35,7 @@ A **chiunque** oggi sente che il 2026 è stato un **buon anno**:
 
 A chi invece sente che è stato un **anno difficile**:
 - **non** sei solo;
-- **il 2026** ha portato a tante **prove**;
+- **il 2026** ha portato tante **prove**;
 - **c'è sempre** una possibilità di **ripartire**;
 - **il 2027** può essere diverso.
 

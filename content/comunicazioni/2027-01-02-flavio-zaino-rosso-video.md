@@ -69,7 +69,7 @@ Il Dipartimento della Protezione Civile consiglia almeno un litro d'acqua a test
 ## Come usarlo in classe o a casa
 
 - Fermate il video sull'immagine degli oggetti e chiedete al bambino a che cosa serve ognuno.
-- Fate disegnare lo zaino e che cosa ci metterebbe la sua famiglia.
+- Fate disegnare lo zaino e ciò che ci metterebbe la sua famiglia.
 - A casa affidate al bambino un compito vero: provare la torcia o leggere la data di scadenza dell'acqua.
 - Leggete il capitolo 1 del libro pop-up e costruite la scena: il libro si stampa su fogli A4.
 
