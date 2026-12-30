@@ -58,6 +58,7 @@ for(const id in SQD){const o=SQD[id].mesh(S);(PRES[id]||(PRES[id]=[])).push(o)}
 /* togliAlberi: gli alberi che coprirebbero una scena spariscono, senza spostare gli altri */
 const togliAlberi=via=>{for(const k in AL){const a=AL[k];let c=0;a.l.forEach(([x,,z],i)=>{if(via(x,z)){OB.position.set(0,-90,0);OB.scale.setScalar(.001);OB.updateMatrix();a.m.setMatrixAt(i,OB.matrix);c=1}});if(c)a.m.instanceMatrix.needsUpdate=true}};
 togliAlberi((x,z)=>Object.values(SPED).some(e=>e.m.some(m=>hypot(m[1]-x,m[2]-z)<2.4))||RACC.some(v=>dl(x,z,v)<1.9)||hypot(x-9.5,z-60.6)<5.6);
+MEZZI.sa(valFuo);
 const FERM=[];{const m={};for(const id in SPED)SPED[id].m.forEach(a=>{const f=(PRES[id]||[]).find(o=>o.mezzo&&hypot(o.position.x-a[1],o.position.z-a[2])<1.6);a.fisso=f});void m}
 /* Le squadre specialistiche modellate direttamente nella scena non sono duplicate.
    Per gli altri equipaggi indichiamo tragitti pedonali e due postazioni di lavoro,
@@ -317,14 +318,16 @@ for(const id in EV)if(!Z.find(z=>z.id===id))throw Error('scena senza luogo: '+id
 /* Viabilità durante lo sgombero e il piccolo incidente: ostacoli e persone
    restano fuori dalla traiettoria dei mezzi al lavoro. */
 const BNEVE=gr(0,0,0),B112=gr(0,0,0);
-for(const [g,X,Z1]of[[BNEVE,12.6,-25.4],[B112,10.5,42.4]])nb(g,b=>{for(const dz of[-.8,0,.8]){const y=H(X,Z1+dz);b.box('#fff',X,y+.02,Z1+dz,.34,.05,.34);b.a('con','#ff7a1a',X,y+.23,Z1+dz,.14,.4,.14);b.cyl('#fff',X,y+.25,Z1+dz,.08,.07)}});
+for(const [g,X,Z1]of[[B112,10.5,42.4]])nb(g,b=>{for(const dz of[-.8,0,.8]){const y=H(X,Z1+dz);b.box('#fff',X,y+.02,Z1+dz,.34,.05,.34);b.a('con','#ff7a1a',X,y+.23,Z1+dz,.14,.4,.14);b.cyl('#fff',X,y+.25,Z1+dz,.08,.07)}});
 const CNEVE=[0,1].map((k)=>{const g=gr(0,-60,0);nb(g,b=>auto(b,0,0,0,0,k?'#dce4ef':'#8a6c45'));return g}),C112=[0,1].map(k=>{const g=gr(0,-60,0);nb(g,b=>auto(b,0,0,0,0,k?'#e4d8c8':'#3e5b7c'));return g});
+/* neve: le auto aspettano sulla strada che sale da est, dietro la barriera, e ripartono verso ovest: lo spazzaneve è fermo in fondo, oltre l'incrocio */
+const VNE=[...strada2([14.6,-15.5],[0,-25.4]),...strada2([-8,-25.5],[-21,-6]).slice(1)],LNE=lun(VNE),fermiN=[0,1].map(k=>[(3.2-k*2.9)/LNE,0]);{let k=.0;while(k<1&&lungo(VNE,k)[1]>-21.5)k+=.002;const[x,z]=lungo(VNE,k+1.7/LNE),[u,w]=lungo(VNE,k+2/LNE),r=Math.atan2(-(w-z),u-x);fermiN.forEach((f,i)=>f[0]=max(0,k-i*2.9/LNE));BNEVE.position.set(x,H(x,z),z);BNEVE.rotation.y=r;nb(BNEVE,b=>{for(const dz of[-.8,0,.8]){b.box('#fff',0,.02,dz,.34,.05,.34);b.a('con','#ff7a1a',0,.23,dz,.14,.4,.14);b.cyl('#fff',0,.25,dz,.08,.07)}})}
 let pulitoN=0;
 function viabilitaMinore(dt){
  const neve=sel&&sel.id==='neve'&&!VS.go,inc=sel&&sel.id==='112',okN=!!neve&&(PA.id==='neve'&&PA.s===2||!PA.id),okI=!!inc&&(PA.id==='112'&&PA.s===2||!PA.id);
  if(okN&&sel.q>.995)pulitoN+=dt;else pulitoN=0;
- BNEVE.visible=okN&&pulitoN<3;B112.visible=okI;
- CNEVE.forEach((g,i)=>{const k=cl((pulitoN-3-i*1.1)/5);g.visible=okN&&k<1;guida2(g,[[16.1+i*3,-25.3],[13.9+i*.4,-25.3],[0,-25.3],[-13,-25.3]],k,undefined,dt,undefined)});
+ BNEVE.visible=okN&&pulitoN<3.2;B112.visible=okI;
+ CNEVE.forEach((g,i)=>{const k=cl((pulitoN-3.6-i*1.4)/8),e=k*k*(3-2*k);g.visible=okN&&k<1;guida2(g,VNE,mix(fermiN[i][0],1,e),undefined,dt)});
  C112.forEach((g,i)=>{g.visible=okI;guida2(g,[[13.2+i*3,42.4],[12.7+i*2.7,42.4]],cl(PA.a*.7),undefined,dt,PI)});
  /* il testo di stato si scrive solo quando cambia: i lettori di schermo lo leggono a ogni modifica */
  if(okN){const f=pulitoN>=3?'Dopo la verifica di percorribilità gli agenti riaprono il transito gradualmente.':sel.q>.995?'Sgombero completato. Gli agenti attendono la verifica della percorribilità.':'Il traffico resta fermo a distanza: lo spazzaneve lavora con il percorso libero.',p=$('faseV');if(p&&p.textContent!==f)p.textContent=f}
@@ -355,6 +358,7 @@ const qB=(x,z)=>H(x,z)+.02,BOS=[
  {w:fg({...VVF,ma:lancia},'naso'),P:[[-21.9,-12.2],[-24.2,-12.7],[-26.4,-14.4]],t:0},{w:fg({...VVF,lu:1},'naso'),P:[[-20.9,-12.3],[-23.6,-12.7],[-25.5,-14.2]],t:.7},
  {w:fg({...AIB,ma:lancia},'naso'),P:[[-22.9,-7.9],[-24.6,-9],[-26.6,-11]],t:5},{w:fg({...AIB,lu:1},'naso'),P:[[-21.8,-7.6],[-24.2,-8.8],[-25.6,-10.4]],t:5.8},
  {w:fg({...AIB,ma:flab},'spa'),P:[[-20.4,-7.2],[-24.4,-7],[-27.2,-8.8]],t:7},{w:fg({...AIB},'tel'),P:[[-19.6,-7.6],[-21.6,-7]],t:7.6}],BOSD=48;
+togliAlberi((x,z)=>x>0&&x<9&&z>-23&&z<-15&&H(x,z)>7.5||dl(x,z,[[5,-25.4],[9.8,-25.3]])<1.9);
 togliAlberi((x,z)=>BOS.some(p=>dl(x,z,p.P)<1.5)||dl(x,z,[[-26.8,-11.2],[-32.4,-13.6]])<1||dl(x,z,[[-26.6,-14.4],[-31.6,-15.2]])<.8||dl(x,z,[[-26,-11],[-30.4,-3]])<2.6||dl(x,z,[[-23,-9],[-26.5,-2]])<2.4);
 let boscoB=0;
 const tubB=[tubo([[-23.2,qB(-23.2,-13.9)+.5,-13.85],[-24,qB(-24,-14)+.06,-14],[-25.5,qB(-25.5,-14.3)+.5,-14.35],[-26.4,qB(-26.4,-14.4)+.9,-14.45]]),tubo([[-23.55,qB(-23.6,-9.6)+.9,-9.6],[-24.2,qB(-24.2,-9.9)+.08,-9.9],[-25.5,qB(-25.5,-10.6)+.5,-10.6],[-26.6,qB(-26.6,-11)+.9,-11.05]],'#d3202a',.04)];PRES.incendio=PRES.incendio.filter(o=>!tubB.includes(o));
