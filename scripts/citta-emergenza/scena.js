@@ -262,8 +262,8 @@ persona(F,24.6,5.62,14,.6,{k:'su',c:'#c0392b'});persona(F,25.5,5.62,13.9,.9,{k:'
  for(const[x,c]of[[17.3,'#d9d4c7'],[19.9,'#3b6ea5']])auto(F,x,3.7,29.8,PI/2,c);
  {const X=new B;[18.4,19.2,20.6,21.6,23,26,18].forEach(x=>persona(X,x,3.7,0,R(-.6,.6),{lu:R()<.5,s:R()<.25?.72:1}))}/* le persone dell'area di attesa sono più sotto; qui si conserva solo la sequenza casuale */}
 // 112: incidente
-auto(F,3.4,3.72,41.9,.5,'#c0392b');auto(F,5.6,3.72,41.1,2.6,'#e8e6df');persona(F,1.2,3.72,39.6,.25,{k:'tel',c:'#f2b134',s:1.15});F.box('#111',1.02,4.47,39.9,.07,.17,.03);persona(F,4.4,3.72,39.9,-.4,{k:'giu',c:'#2e86ab'});persona(F,4.95,3.72,40,-1,{lu:1,c:'#6a4c93'});
-F.a('con','#d3202a',6.9,3.95,42.2,.3,.5,.03);
+persona(F,1.2,3.72,39.6,.25,{k:'tel',c:'#f2b134',s:1.15});F.box('#111',1.02,4.47,39.9,.07,.17,.03);persona(F,4.4,3.72,39.9,-.4,{k:'giu',c:'#2e86ab'});persona(F,4.95,3.72,40,-1,{lu:1,c:'#6a4c93'});
+
 // alberi
 {let n=0;for(let i=0;i<16000&&n<(leg?520:830);i++){const x=R(-61,61),z=R(-61,61);if(!lib(x,z))continue;const h=H(x,z),bosco=hypot(x+36,z+17)<14,lag=hypot(x+36,z-10)<17;
   if(h>17||hypot(x-26,z+28)<7.5&&abs(x-26)<4.6)continue;if(!bosco&&!lag&&fb(x*.12+3,z*.12)<-.02&&R()<.86)continue;
@@ -800,7 +800,7 @@ function scene2(dt,t,Q,E){
    const k=casaRecT,i=k<.5?0:1,u=k<.5?k*2:(k-.5)*2,p=casaPers[i],ap=[p.x,p.y,p.z+.85],grd=[23.9,3.9,53.8],m=u<.3?ss(0,.3,u):u<.52?1:1-ss(.52,.9,u);
    tipScalaV.set(mix(grd[0],ap[0],m),mix(grd[1],ap[1],m),mix(grd[2],ap[2],m));dirScalaV.copy(tipScalaV).sub(baseScalaV);ladderCasa.scale.y=max(.1,dirScalaV.length());ladderCasa.quaternion.setFromUnitVectors(upScalaV,dirScalaV.normalize());ladderCasa.visible=n&&arr;basketCasa.position.copy(tipScalaV);basketCasa.visible=n&&arr;pompS.g.position.copy(tipScalaV);pompS.g.position.x+=.22;pompS.g.rotation.y=PI/2;pompS.g.visible=n&&arr&&k<.99;
    casaPers.forEach((v,j)=>{const a=cl((k-j*.5)*2),b=ss(.30,.48,a),c=ss(.90,1,a),r=a<.52?b:a<.90?1:1-c;let x,y,z;if(a<.52){x=mix(v.x,tipScalaV.x-.17,b);y=mix(v.y,tipScalaV.y,b);z=mix(v.z,tipScalaV.z,b)}else if(a<.9){x=tipScalaV.x-.17;y=tipScalaV.y;z=tipScalaV.z}else{x=mix(grd[0]-.17,24.5+j*.5,c);y=mix(grd[1],3.72,c);z=mix(grd[2],55.1,c)}if(a===0){x=v.x;y=v.y;z=v.z}if(a>=1){x=24.5+j*.5;y=3.72;z=55.1}va(v.w,x,y,z,dt,1);v.w.g.visible=true});
-   casaSan.forEach((g,j)=>{const k2=cl((k-j*.5-.35)/.15),[x,z]=lungo([[15.6+j*.4,46.9],[13.2,47],[13.2,54.8],[24.5+j*.5,55.8]],k2);va(g,x,H(x,z),z,dt,1);g.g.visible=n&&arr&&k2>0});
+   valutaCasa(k,n&&arr,casaSan);casaSan.forEach((g,j)=>{const k2=cl((k-j*.5-.35)/.15),[x,z]=lungo([[15.6+j*.4,46.9],[13.2,47],[13.2,54.8],...(j?[[23.6,56.3],[25.9,56.2],[25.9,55.5]]:[[23.6,55.5]])],k2);va(g,x,H(x,z),z,dt,1);g.g.visible=n&&arr&&k2>0&&(k2<1||k<.5+j*.5)});
    faseTesto('incendio-casa',n,!Z[14].go?'':k>=.96?'Le persone sono in zona sicura: il soccorso sanitario le visita.':k>0?'I Vigili del fuoco portano giù una persona alla volta.':'Le scale sono piene di fumo: chi è in casa chiude la porta, chiama il 112 e si fa vedere dalla finestra.');
     if(on){fuC.step(dt,n&&k>.92?0:1);fmC.step(dt,n&&k>.92?0:1)}}
  {const q=Q(15),a=E(cl(q/.28));for(const{g,q:k}of ante)g.rotation.y=k*a*1.9;portaG.rotation.y=a*1.75;ril.material.color.set(q>.93?'#00c853':sin(t*8)>-.2?'#f0001c':'#5a0008');for(const w of USC){const k=cl((q-w.k)/.68),[x,z]=lungo(w.P,k);va(w,x,GY+.02,z,dt,k>.5?.1:Math.PI-.3);if(w.tel){w.tel.visible=k>=1;w.g.visible=k<1}}vis(gasP.o,s(15));if(s(15))gasP.step(dt,1)}
@@ -1045,7 +1045,7 @@ function stato(dt){
   squadraBosco(dt,g);}
  {const q=Q(7),z=Z[7],mu=z.go!==q&&!(z.d%1);inverti(spz,mix(-6.9,6.9,q),9.05,-25.4,0,z.d||0,.75,-1);spz.updateMatrixWorld();/* durante la valanga lo spazzaneve resta fuori scena: lì si consegna la persona all'ambulanza */spz.visible=!(sel===z&&VS.go);disco.rotation.y=mu?t*14:0;sale.o.visible=sel===z&&spz.visible;if(sale.o.visible)sale.step(dt,mu?1:0);const x=spz.position.x;stra.scale.x=max(.001,(7.8-cl(x,-7.8,7.8))/15.6);stra.position.x=(7.8+cl(x,-7.8,7.8))/2;if(q>=.97||VS.go&&sel===z)stra.scale.x=.001;neve.step(dt,q>.9&&sel===z?.12:1)}
  {const q=Q(8),e=k=>1-(1-cl(k))**3;const g=e(q/.55),d=Z[8].d||0,n=cl((q-.6)/.36);inverti(amb,mix(-30,.1,g),3.75,42.1,0,d,.55,1);inverti(vf,mix(-40,-4.7,g),3.75,43,0,d,.55,-1);amb.visible=q>.02;vf.visible=q>.04;
-  S112.forEach(({w,l,a,z,r})=>{const f=n>=1;va(w,mix(a[0],z[0],n),3.72,mix(a[1],z[1],n),dt,r);w.g.visible=n>0&&!f;l.visible=f});acq9.o.visible=sel===Z[8];if(sel===Z[8])acq9.step(dt,n>=1?1:0);onde.forEach((m,i)=>{const k=(t*.55+i/3)%1;m.scale.setScalar(.35+k*2.1);m.material.opacity=(1-k)*.9*(1-cl(q*2));m.quaternion.copy(cam.quaternion)});fumoA.step(dt,Q(8)>.96?.25:1)}
+  S112.forEach(({w,l,a,z,r})=>{const f=n>=1;va(w,mix(a[0],z[0],n),3.72,mix(a[1],z[1],n),dt,r);w.g.visible=n>0&&!f;l.visible=f});acq9.o.visible=sel===Z[8];if(sel===Z[8])acq9.step(dt,n>=1?1:0);onde.forEach((m,i)=>{const k=(t*.55+i/3)%1;m.scale.setScalar(.35+k*2.1);m.material.opacity=(1-k)*.9*(1-cl(q*2));m.quaternion.copy(cam.quaternion)});fumoA.step(dt,t112>0?0:Q(8)>.96?.25:1)}
  {const q=Q(9);cam10.forEach((p,i)=>{const n=cl((q-p.k)/.65),a=cl(n/.6),b=cl((n-.6)/.4),fz=33.75+i*.56,x=mix(mix(11.5,20.5,a),24.5,b),z=mix(mix(36.5-p.k*8,37.6,a),fz,b);va(p,x,mix(H(x,z),3.72,ss(14,16,x)),z,dt,PI)});if(!sel||sel===Z[9])lanciaP(palla,CER,3.72,t,bim)}
  {const q=E(Q(10));tet.position.y=10.35+q*5.2;tet.rotation.y=q*.22}
  {tende.forEach((g,i)=>{const s=sel===Z[11]?E(cl(Q(11)*2-i*.13)):1;g.scale.set(mix(.9,1,s),max(.04,s),mix(.9,1,s))})}
@@ -1063,6 +1063,7 @@ function seguiSoccorso(){
  if(id==='defibrillatore'&&(!ruolo||ruolo[2]==='mis')&&rcpT>0&&rcpT<=.80)Object.assign(D,{x:-19.3,y:4.7,z:52.1,r:13*quanto(sel),t:GIR(D.t,-.55,1),p:.98});
  if(id==='defibrillatore'&&(!ruolo||ruolo[2]==='mis')&&rcpT>.80&&rcpT<.995){const p=rcpBarella.position;Object.assign(D,{x:p.x+.3,y:p.y+1.15,z:p.z-.5,r:13*quanto(sel),t:GIR(D.t,-.55,1),p:1.04})}
  /* persona dispersa: la valutazione e l'accompagnamento restano al centro */
+ if(id==='incendio-casa'&&!ruolo&&casaRecT>.02)Object.assign(D,{x:mix(18.6,20.4,ss(.3,.6,casaRecT)),y:5.6,z:mix(50.4,52.2,ss(.3,.6,casaRecT)),r:20*quanto(sel),t:GIR(D.t,.25,1),p:1.02});
  if(id==='dispersi'&&!ruolo&&dispU>0&&dispU<18)Object.assign(D,{x:-42.4,y:9.4,z:-28.6,r:17*quanto(sel),t:GIR(D.t,-.35,1),p:1});
  if(id==='dispersi'&&(!ruolo||ruolo[2]==='sa'||ruolo[2]==='mis')&&dispT>0&&dispT<1){const p=dispT<=.35?dispersoSed.position:disperso.g.position,f=ss(.9,.99,dispT);Object.assign(D,{x:mix(p.x+.3,-45.7,f),y:mix(max(p.y,8)+.9,9.4,f),z:mix(p.z,-28.9,f),r:mix(11,14,f)*quanto(sel),t:GIR(D.t,-.35,1),p:1.02})}
  if(id==='incidente'&&(!ruolo||ruolo[2]==='hems')&&EV.incidente.n){const q=EV.incidente.q;if(q>.60&&q<.94){const p=ELIINC.position,carico=q>=.72&&q<.775;Object.assign(D,{x:p.x+(carico?.7:0),y:p.y+(carico?-.5:.2),z:p.z+(carico?1.5:0),r:(carico?14:q<.70?19:17)*quanto(sel),t:GIR(D.t,.42,1),p:.90})}else if(q>=.94&&q<.965&&BARH.visible){const p=BARH.position;Object.assign(D,{x:p.x,y:p.y+1.1,z:p.z,r:15*quanto(sel),t:GIR(D.t,.42,1),p:.98})}else if(q>=.965&&q<1){/* prima della fine la regia torna sulla strada che riapre: a fine scena l'inquadratura è già ferma */const c=EV.incidente.cam[8];Object.assign(D,c,{r:c.r*quanto(sel),t:GIR(D.t,c.t,1)})}}

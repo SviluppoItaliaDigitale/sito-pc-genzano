@@ -115,7 +115,7 @@ const cornice=(pts,z)=>{let x0=Infinity,z0=Infinity,x1=-Infinity,z1=-Infinity,y=
 const cameraPanoramica=z=>{const c=z.tg||[z.p[0],H(...z.p)+1.7,z.p[1]],P=z.id==='alluvione'?[[27.6,3,15.2],[46.6,3.8,17.6],[38.6,3,17.2]]:[c,...SPED[z.id].m.map(a=>[a[1],H(a[1],a[2]),a[2]])],f=cornice(P,z);f.r=max(f.r,z.cam[0]*quanto(z)*1.2);const v=vista(z);return{...f,t:v.t,p:min(.95,v.p)}};
 const arrivati=()=>{if(PA.s!==1)return;PA.s=2;const z=sel;SPED[PA.id].m.forEach((a,i)=>{const f=PA.f[i];if(f.mancante)return;guida2(f.g,f.P,1,undefined,0,a[3]);if(a.fisso)f.g.visible=false});mostraPres(PA.id,true);for(const a of SPED[PA.id].m){const f=PA.f[SPED[PA.id].m.indexOf(a)];if(f.mancante&&a.fisso)a.fisso.visible=false}const v=$('viag');if(v)v.hidden=true;if(z&&regiaAutomatica()){const p=cameraPanoramica(z);Object.assign(D,p,{t:GIR(D.t,p.t,1)})}PA.a=0;if(PA.dopo)PA.dopo();if(z&&ruoliAttivi&&sel===z)mostraRuolo(ruoliIndice,1)};
 /* quando un intervento è concluso: scene a fasi arrivate in fondo, luoghi con un loro tempo, negli altri il pulsante che riporta la calma */
-const FINITO={incendio:()=>boscoT>=1,dispersi:()=>dispU>3,incidente:()=>EV.incidente.q>=.94,scuola:()=>scT>52},RESTA=['neve','112','attesa','coc','ricovero','calore'];
+const FINITO={incendio:()=>boscoT>=1,dispersi:()=>dispU>3,incidente:()=>EV.incidente.q>=.94,scuola:()=>scT>52,112:()=>t112>24},RESTA=['neve','attesa','coc','ricovero','calore'];
 const conclusa=id=>{if(calmo)return false;if(FINITO[id])return FINITO[id]();if(EV[id]&&EV[id].n)return EV[id].q>=1&&(!EV[id].coda||EV[id].u>=EV[id].coda);const z=sel;if(z.go>.3)PA.on=1;return!!PA.on&&!(z.go>.05)&&z.q<.06};
 function partenze(dt){
  if(!PA.id)return;if(!sel||sel.id!==PA.id)return chiudiPA();
@@ -219,13 +219,16 @@ const VETRI=gr(0,0,0);nb(VETRI,b=>{for(let i=0;i<26;i++)b.a('ico','#dfeaf2',8.4+
 const CARRI=[0,1].map(i=>{const g=gr(0,-60,0);nb(g,b=>{camion(b,'#f2b134');b.box('#5b646b',-.55,.46,0,2.55,.1,1.02);for(const q of[-1,1])b.box('#f2b134',-.55,.54,q*.5,2.55,.08,.05);b.box('#f2b134',.68,.5,0,.08,.75,.96);b.box('#ff8a1f',1.2,1.46,0,.24,.16,.84);b.a('cyl','#33302c',.5,.66,0,.12,.5,.12,PI/2)});for(const q of[1,-1])pann(g,fianco('carro',1.6,.2,(g,w)=>testo(g,'SOCCORSO STRADALE',w/2,.1,.15,'#1b2733',1.5)),-.55,.4,.56*q,q>0?0:PI);return g});
 const SPAZ=(b,x,y,z)=>{b.a('cyl','#8a5a36',x-.1,y-.12,z+.1,.02,.95,.02,.8);b.box('#c98a2b',x-.1,y-.55,z+.4,.42,.12,.1)},OPS=[0,1].map(i=>fg({c:'#ff7a1a',g:'#34435e',v:'#e8e23a',st:'#dfe3e8',e:'#ffffff',...(i?{}:{ma:SPAZ})},i?'ind':'spa'));
 const VIAI=[[-.4,75.69],[-.9,75.66],[-5.4,75.66],[-8.2,74.9],[-10.4,73.9],[-12.4,72.9],[-14.6,72.3],[-20.3,71.8],[-28,70.7],[-34,69.5]];
+/* g: carro, d: auto con posto di partenza; arriva a t0 in retromarcia in (x0,z0), rivolto a ovest, carica e riparte a t1 */
+const morbido=k=>k*k*(3-2*k),carica=(g,d,x0,z0,t0,t1,Via,u,s,dt,lato=0,vel=1)=>{const Pa=[...Via.slice().reverse(),[x0-2,z0+.02],[x0,z0]],Pv=[[x0,z0],[x0-2,z0+.02],...Via],k=morbido(cl((u-t0)/5)),v=morbido(cl((u-t1-1)/6));
+ g.visible=s&&u>t0&&v<1;if(v>0)guida2(g,Pv,v,YI,dt);else{guida2(g,Pa,k,YI,0);g.rotation.y+=PI;if(k>=1)g.rotation.y=PI}
+ /* l'auto sale sul pianale tirata dal verricello */const c=morbido(cl((u-t0-5.2)/4)),X=x0+.62;
+ if(c<=0){d.g.position.set(d.x,YI,d.z);d.g.rotation.set(0,d.r,0)}else if(v<=0){const a=cl(c/.45),b=cl((c-.45)/.55),r=lato?PI:0,xa=x0+2.95;d.g.position.set(mix(mix(d.x,xa,a),X,b),YI+.44*ss(0,.7,b),mix(d.z,z0,a));d.g.rotation.set(0,mix(d.r,r,a),0)}
+ else{const y=g.rotation.y;d.g.position.set(g.position.x-cos(y)*.62,g.position.y+.44,g.position.z+sin(y)*.62);d.g.rotation.set(0,y+(lato?0:PI),0)}
+ return v};
 /* u: secondi dopo la consegna in ospedale */
-function sgombero(u,dt,s){const E3=k=>k*k*(3-2*k),arr=[[1,4.6],[15.5,7]],fine=[10.5,27.5];
- CARRI.forEach((g,i)=>{const [t0,x0]=arr[i],z0=i?74.9:75.6,Pa=[...VIAI.slice().reverse(),[x0-2,z0+.02],[x0,z0]],Pv=[[x0,z0],[x0-2,z0+.02],...VIAI],k=E3(cl((u-t0)/5)),v=E3(cl((u-fine[i]-1)/6)),d=VEI[i];
-  g.visible=s&&u>t0&&v<1;if(v>0)guida2(g,Pv,v,YI,dt);else{guida2(g,Pa.R||Pa,k,YI,0);g.rotation.y+=PI;if(k>=1)g.rotation.y=PI}
-  /* l'auto sale sul pianale tirata dal verricello */const c=E3(cl((u-t0-5.2)/4)),X=x0+.62;
-  if(c<=0){d.g.position.set(d.x,YI,d.z);d.g.rotation.set(0,d.r,0)}else if(v<=0){const a=cl(c/.45),b=cl((c-.45)/.55),r=i?PI:0,xa=x0+2.95;d.g.position.set(mix(mix(d.x,xa,a),X,b),YI+.44*ss(0,.7,b),mix(d.z,z0,a));d.g.rotation.set(0,mix(d.r,r,a),0)}
-  else{const y=g.rotation.y;d.g.position.set(g.position.x-cos(y)*.62,g.position.y+.44,g.position.z+sin(y)*.62);d.g.rotation.set(0,y+(i?0:PI),0)}
+function sgombero(u,dt,s){const E3=morbido;
+ CARRI.forEach((g,i)=>{const d=VEI[i],v=carica(g,d,i?7:4.6,i?74.9:75.6,i?15.5:1,i?27.5:10.5,VIAI,u,s,dt,i);
   d.g.visible=!s||v<1});
  /* gli altri due veicoli possono muoversi da soli: escono con il traffico che riprende */
  [2,3].forEach((j,i)=>{const d=VEI[j],k=E3(cl((u-36-i*1.6)/7)),P=d.P||(d.P=[[d.x,d.z],[d.x-(i?4:3),75.6],[4,75.66],...VIAI]);if(k>0)guida2(d.g,P,k,YI,dt);else{d.g.position.set(d.x,YI,d.z);d.g.rotation.y=i?PI:mix(d.r,PI,E3(cl((u-33)/2.4)))}d.g.visible=!s||k<1});
@@ -338,12 +341,18 @@ const CNEVE=[0,1].map((k)=>{const g=gr(0,-60,0);nb(g,b=>auto(b,0,0,0,0,k?'#dce4e
 /* neve: le auto aspettano sulla strada che sale da est, dietro la barriera, e ripartono verso ovest: lo spazzaneve è fermo in fondo, oltre l'incrocio */
 const VNE=[...strada2([14.6,-15.5],[0,-25.4]),...strada2([-8,-25.5],[-21,-6]).slice(1)],LNE=lun(VNE),fermiN=[0,1].map(k=>[(3.2-k*2.9)/LNE,0]);{let k=.0;while(k<1&&lungo(VNE,k)[1]>-21.5)k+=.002;const[x,z]=lungo(VNE,k+1.7/LNE),[u,w]=lungo(VNE,k+2/LNE),r=Math.atan2(-(w-z),u-x);fermiN.forEach((f,i)=>f[0]=max(0,k-i*2.9/LNE));BNEVE.position.set(x,H(x,z),z);BNEVE.rotation.y=r;nb(BNEVE,b=>{for(const dz of[-.8,0,.8]){b.box('#fff',0,.02,dz,.34,.05,.34);b.a('con','#ff7a1a',0,.23,dz,.14,.4,.14);b.cyl('#fff',0,.25,dz,.08,.07)}})}
 let pulitoN=0;
+const VIA112=[[-4,42.6],[-10,43.5],[-17,43.5],[-24,43.3],[-28,40.4]],AUTO112=[[3.4,41.9,.5,'#c0392b'],[5.6,41.1,2.6,'#e8e6df']].map(([x,z,r,c])=>{const g=gr(x,3.72,z);g.rotation.y=r;nb(g,b=>auto(b,0,0,0,0,c));return{g,x,z,r}}),TRI112=gr(6.9,3.95,42.2),CARRI2=CARRI.map(g=>{const c=g.clone(true);S.add(c);c.visible=false;return c});nb(TRI112,b=>b.a('con','#d3202a',0,0,0,.3,.5,.03));
 function viabilitaMinore(dt){
  const neve=sel&&sel.id==='neve'&&!VS.go,inc=sel&&sel.id==='112',okN=!!neve&&(PA.id==='neve'&&PA.s===2||!PA.id),okI=!!inc&&(PA.id==='112'&&PA.s===2||!PA.id);
  if(okN&&sel.q>.995)pulitoN+=dt;else pulitoN=0;
- BNEVE.visible=okN&&pulitoN<3.2;B112.visible=okI;
+ BNEVE.visible=okN&&pulitoN<3.2;
  CNEVE.forEach((g,i)=>{const k=cl((pulitoN-3.6-i*1.4)/8),e=k*k*(3-2*k);g.visible=okN&&k<1;guida2(g,VNE,mix(fermiN[i][0],1,e),undefined,dt)});
- C112.forEach((g,i)=>{g.visible=okI;guida2(g,[[13.2+i*3,42.4],[12.7+i*2.7,42.4]],cl(PA.a*.7),undefined,dt,PI)});
+ /* 112: finiti i soccorsi il carro attrezzi porta via le due auto, poi gli agenti riaprono la strada */
+ if(!inc||calmo)t112=0;else if(sel.go>0){if(sel.q>.9)fatto112=true;t112=0}else if(fatto112&&sel.q<=.001)t112+=dt;if(!inc)fatto112=false;
+ if(inc||t112>0||!sel||AUTO112.sporco){AUTO112.sporco=inc?1:0;AUTO112.forEach((d,i)=>{const v=carica(CARRI2[i],d,i?1.9:-.6,i?41.5:42.1,i?13:.5,i?23:10,VIA112,t112,t112>0,dt,i);d.g.visible=v<1});TRI112.visible=t112<24}
+ B112.visible=okI&&t112<31;
+ C112.forEach((g,i)=>{const v=morbido(cl((t112-32-i*1.6)/8)),x=12.7+i*2.7;g.visible=okI&&v<1;if(v>0)guida2(g,[[x,42.4],[8,41.9],[2,41.6],...VIA112],v,undefined,dt);else guida2(g,[[13.2+i*3,42.4],[x,42.4]],cl(PA.a*.7),undefined,dt,PI)});
+ faseTesto('112',inc,!inc||calmo?'':t112>31?'La strada è libera: gli agenti fanno ripartire il traffico.':t112>0?'I soccorsi sono rientrati. Il carro attrezzi porta via le auto e gli agenti restano finché serve.':!sel.go?(fatto112?'I sanitari e i Vigili del fuoco hanno finito e rientrano.':''):sel.q>.93?'I sanitari assistono chi è ferito. I Vigili del fuoco mettono in sicurezza le auto.':sel.q>.02?'La centrale ha mandato chi serve. La Polizia locale ferma il traffico: così si lavora senza altri pericoli.':'Chi ha visto l’incidente si ferma in un posto sicuro e chiama il 112.');
  /* il testo di stato si scrive solo quando cambia: i lettori di schermo lo leggono a ogni modifica */
  if(okN){const f=pulitoN>=3?'Dopo la verifica di percorribilità gli agenti riaprono il transito gradualmente.':sel.q>.995?'Sgombero completato. Gli agenti attendono la verifica della percorribilità.':'Il traffico resta fermo a distanza: lo spazzaneve lavora con il percorso libero.',p=$('faseV');if(p&&p.textContent!==f)p.textContent=f}
 }
@@ -386,6 +395,7 @@ function squadraBosco(dt,lancio){const n=sel===Z[6],arr=n&&arrivo();if(!n)boscoT
 
 /* ===== scuola: prova di evacuazione con due uscite, appello, un alunno che manca, rientro in classe ===== */
 let scT=0;
+var t112,fatto112;t112=0;
 /* tre file sul piazzale: le prime due classi escono dall'ingresso, la terza dalla seconda uscita; i percorsi non si incrociano */
 const CSC=[-5.6,-1.9,1.8],CPO=['#c0392b','#e8590c','#f2b134','#2e86ab','#3b8f5a'],PSC=[[[-2.35,52.2],[-2.5,53.3],[-4.4,53.7]],[[-1.65,52.2],[-1.6,53.5]],[[1.6,52],[1.6,53.5]]],MANCA=8;
 const cla=[];for(let i=0;i<39;i++){const k=floor(i/13),j=i%13,o={lu:i%2,s:j?.74:1.02,c:j?CPO[j%5]:'#33698f',pe:PELLE[i%4],h:CAP[(i*2+1)%5]},f=j?[CSC[k]-.95+(j-1)%4*.63,55+floor((j-1)/4)*.62]:[CSC[k],54.2];cla.push({...fg(o,j?'':'man'),j,k,P:[...PSC[k],...(j?[[CSC[k]-1.45+(j%2?0:2.9),54.3]]:[]),f],t:k*2.2+(k===1?3.6:0)+j*.42})}
@@ -401,3 +411,8 @@ function provaScuola(dt){const n=sel===Z[17],go=n&&Z[17].go>0;if(!go)scT=0;else 
  VFS.forEach((w,i)=>{const e=t>50?[[.1+i*.5,53.6],[2.4+i*.5,53.2],[4.4,52.6],[4.4,49.6]]:t<36?[[4.4,49.6],[4.4,53],[1.8+i*.5,53],[1.6,52]]:[[1.6,52],[.7+i*.6,53.3],[.1+i*.5,53.6]];vo2(w,e,t>50?cl((t-50.4-i*.4)/5.4):t<36?cl((t-28.5-i*.5)/5):cl((t-37.6-i*.7)/2.4),dt,.3,Y,go&&t>28.5&&!(t>34+i*.5&&t<37.6+i*.7)&&t<55.8+i*.4)});
  finSC.visible=go&&t>48;
  faseTesto('scuola',n,!go?'':t>53?'La prova è finita: si rientra una classe alla volta.':t>48?'Adesso ci sono tutti. Il responsabile dice che la prova è conclusa.':t>41?'Trovato! Era rimasto in un’altra aula. Torna subito dalla sua classe.':t>27?'Nella classe al centro manca un bambino. L’insegnante lo dice subito: lo cercano i Vigili del fuoco, non i compagni.':t>20?'Al punto di raccolta ogni insegnante fa l’appello.':t>10?'Chi usa la carrozzina esce con la persona incaricata di aiutare. Il personale controlla che le aule siano vuote.':'Suona l’allarme: è una prova. Ogni classe segue la sua uscita, in fila e senza correre.')}
+
+/* incendio in casa: i sanitari visitano le persone in zona sicura; la scala lavora con gli stabilizzatori appoggiati a terra */
+const CASV=[0,1].map(i=>{const x=i?25.9:23.6,g=gr(x,H(x,55.5)+.01,55.5);nb(g,b=>persona(b,0,0,0,i?-1.9:1.9,{...MISE,lu:i,k:i?'gin':'man'}));g.visible=false;return g});
+const STAB=gr(21.5,H(21.5,53.6)+.02,53.6);STAB.rotation.y=2.75;nb(STAB,b=>{for(const x of[-1.45,.45])for(const q of[-1,1]){b.box('#c9ced3',x,.3,q*.72,.12,.1,.5);b.box('#8b949c',x,.02,q*.95,.09,.34,.09);b.box('#33302c',x,0,q*.95,.26,.04,.26)}});STAB.visible=false;
+function valutaCasa(k,v){CASV.forEach((g,j)=>g.visible=v&&k>=.5+j*.5);STAB.visible=v&&k>0}

@@ -48,7 +48,7 @@ const Z=[
  no:['Non buttare in strada la neve che togli.','Non usare moto, bici e monopattini.','Non intralciare i mezzi spazzaneve.','Fuori pista non andare mai da solo.'],
  l:['conoscere/catalogo-dei-rischi/rischio-neve-gelo/','Approfondisci neve e gelo'],
  v:'Con la neve e con il ghiaccio, spostati solo se serve. In auto vai piano, usa il freno motore e tieni la distanza. E lascia passare i mezzi spazzaneve.'},
-{id:'112',h:'chiamata-112',t:'Chiama il 112',p:[2,40],y:8,cam:[16,.1,.86],tg:[2.2,4.6,41.6],on:'Fai arrivare i soccorsi',off:'Ricomincia',
+{id:'112',h:'chiamata-112',t:'Chiama il 112',p:[2,40],y:8,cam:[16,.1,.86],tg:[2.2,4.6,41.6],on:'Fai arrivare i soccorsi',off:'Concludi l’intervento',
  i:'Il 112 è il numero unico per le emergenze. È gratuito e funziona anche senza credito.',
  si:['Spiega dove sei: comune, via, numero civico o un punto riconoscibile.','Racconta che cosa è successo e quante persone sono coinvolte.','Rispondi con calma alle domande.','Di’ come ti chiami e lascia il tuo numero di telefono.'],
  no:['Non chiudere la chiamata prima che te lo dica l’operatore.','Non chiamare il 112 per chiedere informazioni sul meteo o sulla viabilità.','Non dare per scontato che abbia già chiamato qualcun altro.'],
