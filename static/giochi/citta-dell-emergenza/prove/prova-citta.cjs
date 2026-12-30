@@ -58,6 +58,10 @@ const GL = ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swifts
       if (!/segnale di rifugio/.test(R('sostanze', 'Cittadini'))) e.push('sostanze, Cittadini: manca il segnale di rifugio');
       if (!/autorizza/.test(R('treno', 'Vigili')) || !/elettrica/.test(R('treno', 'Vigili'))) e.push('treno: binari senza autorizzazione del gestore');
       if (!/piano lo prevede/.test(R('scuola', 'Insegnanti')) || !/nessuno rientra/.test(R('scuola', 'Insegnanti'))) e.push('scuola: controllo delle aule senza condizioni');
+      const S = P.Z.find((q) => q.id === 'sostanze'), TR = P.Z.find((q) => q.id === 'treno');
+      if (!/segnale di rifugio/.test(S.si[0]) || !/evacuare/.test(S.si[4]) || !/andare via/.test(S.v)) e.push('sostanze: riparo universale nella scheda o nella voce');
+      if (!/luogo chiuso più vicino/.test(JSON.stringify(P.casi.sostanze[0]))) e.push('sostanze, in auto: manca il luogo chiuso');
+      if (/segnali che fermano i treni/.test(TR.si.join(' ')) || !/non sempre/.test(TR.si.join(' '))) e.push('treno: la sbarra rotta non ferma sempre i treni');
       if (JSON.stringify(P.ruoli).includes('Istituto dei terremoti') || !R('terremoto', 'Istituto Nazionale di Geofisica e Vulcanologia')) e.push('INGV: nome non ufficiale'); return e; });
     ok(!sicuro.length, n + sicuro.join('; '));
     // i mezzi di soccorso viaggiano sulle strade: né prati, né lago, né fiamme (28/12/2026, quelli dell'elisoccorso tagliavano per il bosco in fiamme)
