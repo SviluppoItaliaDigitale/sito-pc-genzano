@@ -507,6 +507,11 @@ def scrivi_anno(x):
     scrivi_grafici(anno, x["grafici"])
 
 
+def file_anno(anno):
+    """Tutti i file pubblicati di un anno."""
+    return [os.path.join(OUT, f"{n}-{anno}.{e}") for n in DATASET for e in ("csv", "json")] + [dati_grafici(anno)]
+
+
 def componi_anno(anno, periodo, m, attivi, presenze, agg):
     """Mette insieme dataset e grafici di un anno e li controlla. Non scrive nulla."""
     g = costruisci_grafici(agg, periodo, anno)
@@ -786,8 +791,6 @@ def main():
     wb = openpyxl.load_workbook(src, read_only=True, data_only=True)
 
     data, escluse, col = leggi_rapporti(wb)
-    if not data:
-        sys.exit("Nessun rapporto approvato nell'export. Nessun file scritto.")
     controlla_membri(wb, data, escluse, col)
 
     def chiavi(righe):
@@ -814,11 +817,22 @@ def main():
                      "aggiorna-open-data-delta.py; se sono stati annullati (chiedilo al Gruppo), "
                      "conferma con --rapporto-annullato. Nessun file scritto.")
     altri = {a: k for a, k in contati.items() if a not in anni}
+    # Anni senza più rapporti approvati: quelli contati sono tutti ritirati, annullati
+    # o spostati in un altro anno. I loro file si tolgono e la pagina torna a dire
+    # che non ci sono rapporti approvati.
+    svuotati = [a for a, k in altri.items() if k and k <= presenti | annullati]
+    if PRIMO_ANNO in svuotati:
+        sys.exit(f"Così il {PRIMO_ANNO} resterebbe senza interventi: controlla l'export. Nessun file scritto.")
+    if not data and not svuotati:
+        sys.exit("Nessun rapporto approvato nell'export. Nessun file scritto.")
+    for anno in svuotati:
+        del altri[anno]
+        print(f"  {anno}: nessun rapporto approvato rimasto, i suoi dati si tolgono")
     for anno, k in altri.items():
         # un rapporto già contato in un anno che l'export non contiene per intero
-        if k & presenti:
-            sys.exit(f"Rapporti conteggiati nel {anno} che ora hanno un'altra data o non sono approvati: "
-                     + elenco_numeri(k & presenti) + f". Serve un export che contenga tutto il {anno}. "
+        if k & (presenti | annullati):
+            sys.exit(f"Rapporti conteggiati nel {anno} che ora hanno un'altra data, sono annullati o non sono approvati: "
+                     + elenco_numeri(k & (presenti | annullati)) + f". Serve un export che contenga tutto il {anno}. "
                      "Nessun file scritto.")
         print(f"  {anno}: non è nell'export, i suoi dati restano com'erano")
     prima = set().union(*contati.values()) if contati else set()
@@ -841,6 +855,8 @@ def main():
                                    *conta_volontari(righe, col), agg))
     for x in pronti:
         scrivi_anno(x)
+    for f in [f for anno in svuotati for f in file_anno(anno) if os.path.exists(f)]:
+        os.remove(f)
     scrivi_registro({**altri, **{a: chiavi(rr) for a, rr in anni.items()}}, annullati)
 
     print("\nRiepilogo (anonimo):")

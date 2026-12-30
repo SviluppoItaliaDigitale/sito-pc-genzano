@@ -338,11 +338,45 @@ def prove_anni():
             rapporto("2/2027", "2027-01-02")])
     rifiuta("spostato d'anno: il generatore vuole tutto il 2026", "che contenga tutto il 2026")
 
+    # l'ultimo rapporto approvato del 2027 viene annullato, o torna in attesa
+    def solo_uno():
+        for f in gen.file_anno(2027):
+            if os.path.exists(f):
+                os.remove(f)
+        gen.scrivi_registro({2026: gen.registro_da_file()[0][2026] - {(2027, 1)}}, set())
+        export([uno])
+        assert genera()[0] == 0 and atteso(2027, n=1)
+
+    def vuoto27():
+        with open(gen.REGISTRO, encoding="utf-8") as fp:
+            return "2027" not in json.load(fp)["conteggiati"] and not any(map(os.path.exists, gen.file_anno(2027)))
+
+    tutto26 = [*BASE, quattro_ok, sera, rapporto("7/2026", "2026-12-31"), due]
+    tutto26.insert(5, rapporto("6/2026", "2026-12-31"))
+    solo_uno()
+    export([*tutto26, uno])
+    prova("spostato di nuovo nel 2026 con un export completo", genera()[0] == 0 and atteso(n=8), "")
+    fermo = del2026()
+    export([[r if i != 1 else ATTESA for i, r in enumerate(uno)]])
+    rc, out = genera()
+    prova("ultimo rapporto del 2027 di nuovo in attesa: anno vuoto", rc == 0 and vuoto27() and del2026() == fermo, out)
+    solo_uno()
+    export(tutto26)
+    rc, out = genera("--rapporto-annullato", "1/2027")
+    prova("ultimo rapporto del 2027 annullato: anno vuoto", rc == 0 and vuoto27() and del2026() == fermo, out)
+    solo_uno()
+    export([uno, tre])
+    genera()
+    export(tutto26)
+    rifiuta("annullato uno solo dei rapporti del 2027: serve tutto l'anno", "che contenga tutto il 2027", genera,
+            "--rapporto-annullato", "1/2027")
+    genera_ok = [[r if i != 1 else ATTESA for i, r in enumerate(x)] for x in tutto26]
+    export(genera_ok)
+    rifiuta("il 2026 non si svuota mai", "resterebbe senza interventi")
+
     # primo import del 2027 con un export filtrato: niente domande, l'anno era vuoto
-    for f in os.listdir("static/open-data"):
-        if "2027" in f:
-            os.remove(os.path.join("static/open-data", f))
-    os.remove(gen.dati_grafici(2027))
+    for f in gen.file_anno(2027):
+        os.remove(f)
     gen.scrivi_registro({2026: gen.registro_da_file()[0][2026] - {(2027, 2)}, 2027: set()}, set())
     export([rapporto("3/2027", "2027-01-05", chi=(A, B, C))])
     rc, out = delta()
