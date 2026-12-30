@@ -1,5 +1,6 @@
 {
   "dataset": "interventi-per-tipologia",
+  "anno": 2026,
   "fonte": "Gruppo Comunale Volontari di Protezione Civile di Genzano di Roma",
   "licenza": "CC BY 4.0",
   "periodo": {
@@ -7,7 +8,7 @@
     "al": "2026-12-28",
     "ultimo_numero": "266/2026"
   },
-  "nota": "Dati PROVVISORI: censiti solo dall'adozione del nuovo gestionale, non coprono l'intero anno (mancano i mesi precedenti). Aggregati e anonimi, senza dati personali.",
+  "nota": "Dati PROVVISORI: censiti solo dall'adozione del nuovo gestionale, non coprono l'intero anno (mancano i mesi precedenti). Tipologie e mezzi con meno di 3 interventi, e le altre voci che servono perché quelli non si ricavino per differenza, sono riuniti in «Altre tipologie» e «Altri mezzi». Aggregati e anonimi, senza dati personali.",
   "generato_il": "2026-12-28",
   "dati": [
     {
@@ -35,11 +36,11 @@
       "numero_interventi": 13
     },
     {
-      "tipologia": "Incendio sterpaglie",
+      "tipologia": "Attività Coordinamento",
       "numero_interventi": 5
     },
     {
-      "tipologia": "Attività Coordinamento",
+      "tipologia": "Incendio sterpaglie",
       "numero_interventi": 5
     },
     {
@@ -47,28 +48,8 @@
       "numero_interventi": 4
     },
     {
-      "tipologia": "Perlustrazione",
-      "numero_interventi": 2
-    },
-    {
-      "tipologia": "Manifestazione Giro d'italia",
-      "numero_interventi": 1
-    },
-    {
-      "tipologia": "Incendio boschivo interfaccia",
-      "numero_interventi": 1
-    },
-    {
-      "tipologia": "Ricerca persona",
-      "numero_interventi": 1
-    },
-    {
-      "tipologia": "Evento Regionale",
-      "numero_interventi": 1
-    },
-    {
-      "tipologia": "Evento Nazionale",
-      "numero_interventi": 1
+      "tipologia": "Altre tipologie",
+      "numero_interventi": 7
     }
   ]
 }

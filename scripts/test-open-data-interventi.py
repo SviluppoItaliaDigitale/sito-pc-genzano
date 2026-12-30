@@ -589,6 +589,11 @@ def prove_stato_soglia():
     prova("2026 senza soglia: resta tutto pubblicato", v["Interventi con automezzo"] == 2 and "soglia" not in grafici()
           and "con_soglia" not in open(gen.REGISTRO, encoding="utf-8").read())
     prima = stato()
+    for f in [f"static/open-data/{n}{a}.json" for n in gen.DATASET for a in ("", "-2026")]:   # export del 28
+        with open(f, encoding="utf-8") as fp:
+            d = json.load(fp)
+        with open(f, "w", encoding="utf-8") as fp:
+            json.dump({**d, "generato_il": "2026-12-28"}, fp, ensure_ascii=False, indent=2)
 
     def proteggi(prologo="pass"):
         codice = ("import importlib, sys; sys.path.insert(0, sys.argv.pop(1)); "
@@ -603,6 +608,7 @@ def prove_stato_soglia():
     v = leggi("statistiche-interventi", 2026)["dati"]
     prova("--proteggi: soglia nei grafici e nel registro", rc == 0 and "soglia" in grafici()
           and json.load(open(gen.REGISTRO, encoding="utf-8"))["con_soglia"] == [2026], out)
+    prova("--proteggi: resta la data dell'ultimo export", {leggi(n)["generato_il"] for n in gen.DATASET} == {"2026-12-28"})
     prova("due interventi con automezzo su sette: mezzi e km non pubblicati",
           [v[k] for k in gen.SUI_MEZZI] == [None] * 3 and v["Interventi registrati"] == 7
           and not leggi("automezzi-impiegati", 2026)["dati"]
@@ -663,6 +669,13 @@ def dati_del_sito():
             grafici(anno)["serie"]["mezzi"]["etichette"])
         fuori = (voci - {*gen.TIPOLOGIE_AMMESSE, gen.NON_CLASSIFICATO, gen.ALTRE["tipologie"]}) | (mezzi - {*gen.MEZZI_AMMESSI, gen.ALTRO_MEZZO, gen.ALTRE["mezzi"]})
         prova(f"dati del sito {anno}: solo etichette dell'elenco controllato", not fuori, str(fuori))
+        if gen.protetto(anno):
+            serie = grafici(anno)["serie"]
+            for nome, altre in gen.ALTRE.items():
+                r = gen.ricavabili(*pubblicate(serie[nome]), altre)
+                prova(f"dati del sito {anno}: niente voci piccole ricavabili da {nome}", not r, str(r))
+            t = sum(x["numero_interventi"] for x in leggi("interventi-per-tipologia", anno)["dati"])
+            prova(f"dati del sito {anno}: le tipologie sommano agli interventi", t == n, str(t))
     uguali = True
     for nome in gen.DATASET:
         for est in ("csv", "json"):
