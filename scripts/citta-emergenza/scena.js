@@ -475,15 +475,10 @@ const eli=gr(0,0,0);nb(eli,b=>{b.a('sph','#f2c230',0,0,0,1,.62,.6);b.a('sph','#2
 const pala=gr(0,.88,0,eli);nb(pala,b=>{b.box('#333',0,0,0,4.8,.03,.16);b.box('#333',0,0,0,.16,.03,4.8)});
 const sec=gr(0,-3,0,eli);nb(sec,b=>{b.cyl('#ff7a1a',0,0,0,.4,.6);b.cyl('#333',0,.6,0,.015,2)});
 const acquaE=new Pt(70,0,p=>{p.x=eli.position.x+R(-.3,.3);p.y=eli.position.y-3.1;p.z=eli.position.z+R(-.3,.3);p.l=1.1;p.s=R(.4,.9);p.r=.75;p.g=.9;p.b=1;p.a=.6},(p,d)=>{p.y-=d*7;p.s+=d;p.a-=d*.4});
-posa(g=>cassone(g,'pc'),-22.4,H(-22.8,-9),-9.6,1.2);posa(defender,-20.6,H(-20.6,-5.4)+.05,-5.4,2.2);
-nb(S,b=>{const f=(x,z,r,k,o)=>vol(b,x,H(x,z),z,r,k,Object.assign({e:'#1b1c1f'},o));f(-25.3,-10.6,-2,'naso',{ma:lancia});f(-24.6,-10,-2,'naso');f(-23.6,-8,2.2,'av');f(-25.4,-12.8,-1.9,'spa',{ma:(b,x,y,z)=>{b.a('cyl','#8a5a36',x-.1,y-.12,z+.1,.02,.9,.02,.8);b.box('#33302c',x-.1,y-.5,z+.38,.26,.02,.3)}})});
-const acqB=getto([-25.75,H(-25.3,-10.6)+.95,-10.85],[-32.4,H(-32.4,-13.8)+1.1,-13.8],1.5,110,.7);tubo([[-23.2,H(-23,-9)+.5,-9],[-23.8,H(-23.8,-9.6)+.08,-9.4],[-24.5,H(-24.5,-9.6)+.5,-9.9],[-25.6,H(-25.3,-10.6)+.88,-10.8]]);
-const boscoVVF=gr(-20.2,H(-20.2,-11.8)+.02,-11.8);cassone(boscoVVF,'vf');boscoVVF.rotation.y=-.25;boscoVVF.mezzo=1;(PRES.incendio||(PRES.incendio=[])).push(boscoVVF);boscoVVF.visible=false;
-const boscoVig=[0,1].map(i=>viv(b=>persona(b,0,0,0,0,{...VVF,k:'cam',ma:i?undefined:lancia})));
-const boscoLance=[0,1].map(i=>gr(0,-60,0));boscoLance.forEach((g,i)=>nb(g,b=>persona(b,0,0,0,0,{...VVF,k:'naso',ma:lancia})));
+posa(g=>cassone(g,'pc'),-19.2,H(-19.2,-5.6)+.04,-5.6,2.2);posa(defender,-22.6,H(-22.6,-9.2)+.05,-9.2,-.39);posa(g=>cassone(g,'vf'),-21.4,H(-21.4,-13.4)+.04,-13.4,-.25);
+/* getti delle due squadre: Vigili del fuoco dal loro mezzo, volontari antincendio dal modulo sul fuoristrada (squadraBosco in luoghi.js) */
+const acqB=getto([-26.95,H(-26.6,-11)+.95,-11.2],[-32.4,H(-32.4,-13.6)+1.1,-13.6],1.5,110,.7),acqVVF=getto([-26.75,H(-26.4,-14.4)+.95,-14.5],[-31.6,H(-31.6,-15.2)+.8,-15.2],1.3,90,.5,.24);
 let boscoT=0;
-const acqVVF=getto([-23.2,H(-23.2,-12.1)+.7,-12.1],[-29.3,H(-29.3,-14.5)+.6,-14.5],1.3,80,.5,.22);
-tubo([[-20.2,H(-20.2,-11.8)+.45,-11.8],[-21.45,H(-21.45,-11.8)+.08,-11.8],[-22.7,H(-22.7,-12)+.3,-12]]);
 
 // 8 spazzaneve
 const spz=gr(-8.5,9.05,-25.4);cassone(spz,'pc');nb(spz,b=>{b.a('tet','#ff7a1a',-.75,2.05,0,1.7,-.55,1.1);b.box('#eef4fb',-.75,2,0,1.5,.1,.86);b.box('#ff7a1a',-1.68,.5,0,.24,.9,.4);b.a('box','#ff7a1a',2.15,.42,0,.12,.72,2.1,0,.32,-.15);b.box('#444',1.9,.3,0,.4,.12,.4)});
@@ -873,7 +868,7 @@ function vai(z,fuoco=1){manuale=false;chiudiRuoli(false);if(z){viaAvvio();noGuid
 const COL=['Verde','Gialla','Arancione','Rossa'],DICO=['Verde: nessuna allerta. Non sono previsti fenomeni significativi, ma un temporale improvviso è possibile.','Gialla: criticità ordinaria. Sono possibili fenomeni localizzati, anche intensi.','Arancione: criticità moderata. I fenomeni possono essere diffusi e pericolosi.','Rossa: criticità elevata. Sono previsti fenomeni molto intensi, che possono causare gravi danni.'];
 const GIROC=[['Ingresso','La guardiania registra chi entra e chi esce. Mezzi e persone hanno passaggi separati.',-21.6,5,41,10,.12,1.12],['Segreteria','Qui ti registri all’arrivo e segnali medicine, allergie e altri bisogni.',-17.2,4.9,39.4,9,.1,1.1],['Infermeria','I soccorritori della Misericordia assistono chi si è fatto male o non sta bene.',-19.1,4.8,33.2,8.5,.1,1.08],['Bagni e docce','Stanno lontani dalla cucina e si puliscono più volte al giorno. Un bagno è accessibile a chi usa la carrozzina.',-25,4.8,33.4,9.5,.1,1.12],['Cucina e mensa','I volontari cucinano e servono i pasti. Si fa la fila e si mangia insieme.',-12.4,4.8,34,10.5,.05,1.06],['Tende','Ogni famiglia ha i suoi letti e le coperte per dormire.',-18,4.8,30,10.5,.05,1.02],['Area gioco','I bambini giocano con un volontario: anche questo aiuta a stare meglio.',-11.6,4.8,39.8,8.5,.1,1.05]];
 /* inquadratura di partenza di ogni luogo: la stessa quando si apre, quando si ricomincia e quando si chiudono i compiti. VISTA corregge i casi in cui case o alberi coprono la scena. */
-const VISTA={coc:{y:7.9,z:-2.9},allerta:{y:8},terremoto:{y:7.8,z:-9},temporale:{x:-28.2,y:5.9,z:13.6,r:19,t:-.82,p:1.13},incendio:{y:10},frana:{y:7.5,p:.84},casa:{x:9.4,y:6.3,z:22},alluvione:{x:29.5,y:3.4,z:10,p:.86}};
+const VISTA={coc:{y:7.9,z:-2.9},allerta:{y:8},terremoto:{y:7.8,z:-9},temporale:{x:-28.2,y:5.9,z:13.6,r:19,t:-.82,p:1.13},incendio:{x:-27.4,y:9.4,z:-11.4,r:21.5},frana:{y:7.5,p:.84},casa:{x:9.4,y:6.3,z:22},alluvione:{x:29.5,y:3.4,z:10,p:.86}};
 function vista(z){const[x,q]=z.p,[r,t,p]=z.cam,g=z.tg||[x,H(x,q)+1.7,q],v={x:g[0],y:g[1],z:g[2],r,t,p,...VISTA[z.id]};v.r*=quanto(z);return v}
 function inquadra(z){manuale=false;Object.assign(D,vista(z))}
 
@@ -918,7 +913,7 @@ function ricomincia(z){z.q=0;rcpT=daeT=dispT=0;rcpTesto='';const p=$('faseV');if
 /* scena a fasi: (ri)comincia; se i mezzi stanno viaggiando, si salta il tragitto */
 function avvia(z){const e=EV[z.id],b=$('azione').querySelector('button');if(PA.s===1){PA.dopo=0;arrivati();return}e.fatto=0;avviaEV(z.id);if(PA.id)e.viaggio=PA.s===2?1:0;if(!manuale||z.toc)inquadra(z);b.textContent='Ricomincia';SU.attiva(z.id,1)}
 $('azione').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(manuale&&sel)inquadra(sel);if(b.closest('#viag')){e.stopPropagation();arrivati();return}if(PA.s===1&&!(sel&&EV[sel.id])){PA.dopo=0;arrivati()}else if(PA.id&&!PA.s&&SPED[PA.id].prima)chiudiPA()},true);
-function attiva(z,v){z.go=v;SU.attiva(z.id,v);const b=$('azione').querySelector('button');if(b)b.textContent=v?z.off:z.on;if(z.id==='incendio')vento=v?-1:1;if(calmo||pausa)z.q=v}
+function attiva(z,v){z.go=v;SU.attiva(z.id,v);const b=$('azione').querySelector('button');if(b)b.textContent=v?z.off:z.on;if(z.id==='incendio'){vento=v?-1:1;if(boscoT>.7)boscoT=0}if(calmo||pausa)z.q=v}
 const passo=k=>vai(ORD[((sel?sel.k-1:-1)+k+Z.length)%Z.length]);
 
 /* ---------- voce e visita guidata ---------- */
@@ -1037,7 +1032,7 @@ function stato(dt){
   stazSisma.visible=sel===Z[5]&&ingvTempo>.55;sba=q*.05;
   for(const k of tego){if(q>.5){k.k+=dt*.8;const f=max(0,k.k-k.d),y=max(5.68,k.y-9*f*f);k.m.visible=f>0;k.m.position.set(k.x,y,k.z+min(f,.65)*1.8);k.m.rotation.set(min(f,.65)*7,k.x,0);if(f>4)k.k=0}else{k.k=0;k.m.visible=false}}}
  {const a=t*.42;eli.position.set(-34+cos(a)*8,17.5+sin(a*2)*.5,-14.5+sin(a)*5);eli.rotation.y=-a-PI/2;eli.rotation.x=0;pala.rotation.y=t*24;sec.rotation.z=sin(t*2)*.1;const g=sin(a)>.1&&cos(a)>-.7;fuocoL.intensity=60+18*sin(t*9)+12*sin(t*14);
-  fumo.o.visible=!sel||sel===Z[6];fuoco.step(dt,1);fumo.step(dt,1);acquaE.step(dt,g?1:0);acqB.o.visible=sel===Z[6];if(acqB.o.visible)acqB.step(dt,1);const n=sel===Z[6],arr=arrivo();if(!n)boscoT=0;else if(arr)boscoT=calmo?1:cl(boscoT+dt*.15);boscoVVF.visible=n&&arr;boscoVig.forEach((w,i)=>{const a=cl(boscoT-i*.12),[x,z]=lungo([[-20.2-i*.6,-11.2],[ -21.4-i*.6,-11.7],[-22.8-i*.8,-12.05+i*.75]],a);va(w,x,H(x,z),z,dt,-2.1);w.g.visible=n&&arr&&a<.995;boscoLance[i].visible=n&&arr&&a>=.995;boscoLance[i].position.set(x,H(x,z),z);boscoLance[i].rotation.y=-2.1});acqVVF.o.visible=n&&arr&&boscoT>.94;if(acqVVF.o.visible)acqVVF.step(dt,1)}
+  squadraBosco(dt,g);}
  {const q=Q(7),z=Z[7],mu=z.go!==q&&!(z.d%1);inverti(spz,mix(-8.6,8.6,q),9.05,-25.4,0,z.d||0,.75,-1);spz.updateMatrixWorld();/* durante la valanga lo spazzaneve resta fuori scena: lì si consegna la persona all'ambulanza */spz.visible=!(sel===z&&VS.go);disco.rotation.y=mu?t*14:0;sale.o.visible=sel===z&&spz.visible;if(sale.o.visible)sale.step(dt,mu?1:0);const x=spz.position.x;stra.scale.x=max(.001,(9-cl(x,-9,9))/18);stra.position.x=(9+cl(x,-9,9))/2;if(q>=1)stra.scale.x=.001;neve.step(dt,q>.9&&sel===z?.12:1)}
  {const q=Q(8),e=k=>1-(1-cl(k))**3;const g=e(q/.55),d=Z[8].d||0,n=cl((q-.6)/.36);inverti(amb,mix(-30,.1,g),3.75,42.1,0,d,.55,1);inverti(vf,mix(-40,-4.7,g),3.75,43,0,d,.55,-1);amb.visible=q>.02;vf.visible=q>.04;
   S112.forEach(({w,l,a,z,r})=>{const f=n>=1;va(w,mix(a[0],z[0],n),3.72,mix(a[1],z[1],n),dt,r);w.g.visible=n>0&&!f;l.visible=f});acq9.o.visible=sel===Z[8];if(sel===Z[8])acq9.step(dt,n>=1?1:0);onde.forEach((m,i)=>{const k=(t*.55+i/3)%1;m.scale.setScalar(.35+k*2.1);m.material.opacity=(1-k)*.9*(1-cl(q*2));m.quaternion.copy(cam.quaternion)});fumoA.step(dt,Q(8)>.96?.25:1)}

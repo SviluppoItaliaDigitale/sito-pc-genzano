@@ -50,7 +50,7 @@ const BASE={pc:[-21.6,-36.4,0],jeep:[-21.4,-34.6,0],acqua:[-21.8,-38,0]},UFF=[];
 SEDI.forEach(([k,t,x,z,m,c],i)=>{const y=3.72;nb(S,b=>{edificio(b,x,y,z,0,3.3,2.8,2,{m,p:'#5b646d',t:'#a3492f',piatto:i%3===1});if(k==='vvf'||k==='mis'||k==='cri'){b.box(k==='vvf'?'#c4242b':'#dfe3e8',x+.62,y,z+1.42,1.5,1.4,.1);for(let j=1;j<4;j++)b.box('#8b949c',x+.62,y+j*.34,z+1.475,1.5,.03,.02)}});cassa(t,3.1,.34,x,y+1.62,z+1.53,0,c);bandiere(x,y+3.1,z+1.32,1.35,1.5);BASE[k]=[x+.3,z+2.5,0];
  const g=gr(x+.3,y,z+2.5);MEZZI[k](g);UFF.push({k,g,x,z,w:viv(b=>persona(b,0,0,0,0,{...DIV[k],div:0,k:'cam'})),w2:viv(b=>persona(b,0,0,0,0,{...DIV[k],div:0,k:'cam',lu:i%2}))})});
 /* ---- partenze: chi va dove. prima = l'azione del luogo comincia quando i mezzi arrivano ---- */
-const SPED={alluvione:{m:[['vvf',23,-5.7,0,'tel'],['pl',27.8,-4.8,0,'av'],['jeep',20.2,-4.9,0]]},frana:{m:[['vvf',22.6,-17.2,0,'ind'],['cc',30.4,-17.2,PI,'av'],['pc',19.4,-17.4,0,'tel']]},terremoto:{m:[['vvf',8.2,-7.8,PI/2,'tel'],['mis',12.8,-2.5,0,'man'],['ingv',22.8,-2.6,2.8],['cc',8.2,-3.8,0,'av']]},incendio:{m:[['pc',-22.4,-9.6,1.2],['jeep',-20.6,-5.4,2.2],['vvf',-20.2,-11.8,PI/2],['cc',-20.6,-1.8,1.6,'tel']]},neve:{prima:1,m:[['ps',9.4,-21.4,2.6,'av']]},112:{prima:1,m:[['pl',8.6,42.6,PI,'av'],['cc',-4.6,40.6,.1,'tel']]},attesa:{m:[['cri',30.2,37.4,PI/2,'man'],['jeep',29.8,40.4,2.7,'ind']]},coc:{da:[0,10.4],m:[['jeep',-4.7,5.1,-2.2],['mis',4.9,5.6,-1.1],['cc',7.2,2.9,-.9,'tel'],['pl',-6.8,2.6,-2.2,'av']]},ricovero:{prima:1,m:[['pc',-14.7,39.7,PI/2],['ei',-25.6,42.2,.4,'por'],['cri',-22.6,44.8,.1,'man']]},calore:{m:[['mis',-42.2,29.4,PI-.2,'man']]},siccita:{m:[['acqua',-51.5,-1,.35]]},'incendio-casa':{m:[['vvf',21.5,53.6,2.75],['mis',15.6,46.9,0,'man'],['ps',17.6,44.6,.2,'av']]},gas:{prima:1,m:[['vvf',46.8,14.6,1.6,'tel']]},scuola:{m:[['vvf',2.6,46.9,.3,'ind'],['pl',-2.4,44.9,.1,'av'],['jeep',-6.7,46.5,0,'ind'],['mis',5.9,45.2,0,'man'],['cc',-8.4,43.6,0,'tel'],['ps',8.2,45,0,'av']]},sostanze:{m:[['vvf',47.6,-15.6,.7],['cc',44.6,-20.6,2.6,'av'],['mis',43.6,-17.6,1.2]]},animali:{prima:1,m:[['jeep',-31.5,39.65,-.2]]},defibrillatore:{m:[['mis',-16.4,46.6,PI/2]]},dispersi:{prima:1,m:[['sa',-41.6,-28.4,PI],['vvf',-39.4,-30.6,PI,'tel'],['cc',-37.4,-29.8,PI,'av']]},
+const SPED={alluvione:{m:[['vvf',23,-5.7,0,'tel'],['pl',27.8,-4.8,0,'av'],['jeep',20.2,-4.9,0]]},frana:{m:[['vvf',22.6,-17.2,0,'ind'],['cc',30.4,-17.2,PI,'av'],['pc',19.4,-17.4,0,'tel']]},terremoto:{m:[['vvf',8.2,-7.8,PI/2,'tel'],['mis',12.8,-2.5,0,'man'],['ingv',22.8,-2.6,2.8],['cc',8.2,-3.8,0,'av']]},incendio:{m:[['vvf',-21.4,-13.4,-.25],['jeep',-22.6,-9.2,-.39,,4],['pc',-19.2,-5.6,2.2,,5],['cc',-20.6,-1.8,1.6,'tel']]},neve:{prima:1,m:[['ps',9.4,-21.4,2.6,'av']]},112:{prima:1,m:[['pl',8.6,42.6,PI,'av'],['cc',-4.6,40.6,.1,'tel']]},attesa:{m:[['cri',30.2,37.4,PI/2,'man'],['jeep',29.8,40.4,2.7,'ind']]},coc:{da:[0,10.4],m:[['jeep',-4.7,5.1,-2.2],['mis',4.9,5.6,-1.1],['cc',7.2,2.9,-.9,'tel'],['pl',-6.8,2.6,-2.2,'av']]},ricovero:{prima:1,m:[['pc',-14.7,39.7,PI/2],['ei',-25.6,42.2,.4,'por'],['cri',-22.6,44.8,.1,'man']]},calore:{m:[['mis',-42.2,29.4,PI-.2,'man']]},siccita:{m:[['acqua',-51.5,-1,.35]]},'incendio-casa':{m:[['vvf',21.5,53.6,2.75],['mis',15.6,46.9,0,'man'],['ps',17.6,44.6,.2,'av']]},gas:{prima:1,m:[['vvf',46.8,14.6,1.6,'tel']]},scuola:{m:[['vvf',2.6,46.9,.3,'ind'],['pl',-2.4,44.9,.1,'av'],['jeep',-6.7,46.5,0,'ind'],['mis',5.9,45.2,0,'man'],['cc',-8.4,43.6,0,'tel'],['ps',8.2,45,0,'av']]},sostanze:{m:[['vvf',47.6,-15.6,.7],['cc',44.6,-20.6,2.6,'av'],['mis',43.6,-17.6,1.2]]},animali:{prima:1,m:[['jeep',-31.5,39.65,-.2]]},defibrillatore:{m:[['mis',-16.4,46.6,PI/2]]},dispersi:{prima:1,m:[['sa',-41.6,-28.4,PI],['vvf',-39.4,-30.6,PI,'tel'],['cc',-37.4,-29.8,PI,'av']]},
  elicottero:{m:[['sa',-26.6,-58.6,2.4,'tel'],['mis',-32.4,-59.4,1.2],['gdf',-24.6,-56.2,1.2,'ind']]},ospedale:{m:[['vvf',66.6,-1.6,0],['cc',63.6,-5.4,1.5,'av'],['pc',70.4,-1.7,0,'ind']]},incidente:{m:[['vvf',5.6,75.9,0],['mis',1.54,74.07,0],['ps',21.8,77.1,PI],['cri',-1.75,73.6,0],['pc',28,71.9,PI,'ind'],['pl',24.2,71.9,PI]]},ordigno:{m:[['cc',-68.4,14.2,2.8,'av'],['pl',-66,18.9,0,'ind'],['ei',-77.4,14.2,0],['jeep',-70.8,17.6,0]]},grotta:{m:[['sa',55.2,-45.7,.3],['mis',51.9,-43.2,.3],['cc',48,-39.7,1,'tel']]},treno:{m:[['vvf',46.1,16.8,PI/2],['ps',44.3,14.4,PI,'av']]}};
 /* squadre già in scena, nascoste finché i mezzi non arrivano */
 for(const id in SQD){const o=SQD[id].mesh(S);(PRES[id]||(PRES[id]=[])).push(o)}
@@ -96,26 +96,31 @@ const FL={},flotta=(id,i,a)=>FL[id+i]||(FL[id+i]=(()=>{
  /* Se la rete non permette un tragitto sicuro, il veicolo resta alla sede: mai attraversare il pericolo. */
  return{g,e,P:P||[[b[0],b[1]],[b[0],b[1]]],L:P?max(.01,lun(P)):.01,mancante:!P}
 })());
-const PA={id:0,s:0,t:0};/* s: 0 niente, 1 in viaggio, 2 arrivati */
+/* attesa prima della partenza: i mezzi escono uno alla volta; il sesto campo di SPED è il ritardo di chi viene chiamato dopo */
+const attesaM=(id,i)=>1.1+i*.7+(SPED[id].m[i][5]||0);
+const PA={id:0,s:0,t:0,a:0,z:0};/* s: 0 niente, 1 in viaggio, 2 arrivati */
 /* soccorsi sul posto: mezzi arrivati, oppure nessuna partenza in corso (visita guidata, gioco, «riduci movimento»: i mezzi sono già fermi in scena) */
 const arrivo=()=>PA.s===2||calmo||!PA.id;
 const mostraPres=(id,v)=>{for(const o of PRES[id]||[])o.visible=v};
 /* chi gira o avvicina la scena a mano tiene l'inquadratura: la regia la riprende solo con un altro luogo, un'altra azione o un compito scelto */
 const regiaLibera=()=>!manuale&&!dita.size,regiaAutomatica=()=>!calmo&&!pausa&&regiaLibera()&&!partita&&!giro&&!cameraRuoliAttiva();
 function chiudiPA(){if(PA.id){mostraPres(PA.id,true);SPED[PA.id].m.forEach((a,i)=>{const f=FL[PA.id+i];if(f){f.g.visible=false;f.e.forEach(w=>w.g.visible=w.f.visible=false)}})}PA.id=0;PA.s=0;const v=$('viag');if(v)v.hidden=true}
-function preparaPA(z){chiudiPA();if(!SPED[z.id]||calmo||partita||!SPED[z.id].m||giro)return false;PA.id=z.id;PA.s=0;mostraPres(z.id,false);return true}
-function parti(dopo){const id=PA.id;if(!id||PA.s)return;const L=SPED[id].m.map((a,i)=>{const f=flotta(id,i,a);f.g.visible=!f.mancante;f.e.forEach(w=>w.g.visible=w.f.visible=false);return f});PA.f=L;PA.s=1;PA.t=0;PA.dopo=dopo;/* tragitto di circa 10-12 secondi: sui percorsi lunghi i mezzi vanno più veloci */PA.v=max(8.5,max(.01,...L.filter(f=>!f.mancante).map(f=>f.L))/9.5);PA.K=L.map((f,i)=>f.mancante?1:0);PA.dur=max(12,...L.map((f,i)=>f.L/PA.v+1.1+i*.7));PA.a=0;PA.rientri={};
+function preparaPA(z){chiudiPA();if(!SPED[z.id]||calmo||partita||!SPED[z.id].m||giro)return false;PA.id=z.id;PA.s=PA.on=PA.z=0;mostraPres(z.id,false);return true}
+function parti(dopo){const id=PA.id;if(!id||PA.s)return;const L=SPED[id].m.map((a,i)=>{const f=flotta(id,i,a);f.g.visible=!f.mancante;f.e.forEach(w=>w.g.visible=w.f.visible=false);return f});PA.f=L;PA.s=1;PA.t=0;PA.dopo=dopo;/* tragitto di circa 10-12 secondi: sui percorsi lunghi i mezzi vanno più veloci */PA.v=max(8.5,max(.01,...L.filter(f=>!f.mancante).map(f=>f.L))/9.5);PA.K=L.map((f,i)=>f.mancante?1:0);PA.dur=max(12,...L.map((f,i)=>f.L/PA.v+attesaM(id,i)));PA.a=PA.z=0;PA.rientri={};
  const v=$('viag');if(v){v.hidden=false;const nomi=[...new Set(SPED[id].m.filter((a,i)=>!L[i].mancante).map(a=>NOMI[a[0]]))];v.firstChild.textContent=nomi.length?'Partono: '+nomi.join(', ')+'.':'Percorso di intervento non disponibile.'}SU.attiva('112',1)}
 /* Inquadra un insieme di punti, tenendo conto dello spazio rimasto accanto alla scheda. */
 const cornice=(pts,z)=>{let x0=Infinity,z0=Infinity,x1=-Infinity,z1=-Infinity,y=0;for(const p of pts){x0=min(x0,p[0]);x1=max(x1,p[0]);z0=min(z0,p[2]);z1=max(z1,p[2]);y+=p[1]}const r=max(17,hypot(x1-x0,z1-z0)*1.25+8)*quanto(z);return{x:(x0+x1)/2,y:y/pts.length+.4,z:(z0+z1)/2,r:cl(r,18,240)}};
 /* nell'alluvione si inquadra il soccorso in acqua (gommone, auto, persone), non i mezzi rimasti sulla strada */
 const cameraPanoramica=z=>{const c=z.tg||[z.p[0],H(...z.p)+1.7,z.p[1]],P=z.id==='alluvione'?[[27.6,3,15.2],[46.6,3.8,17.6],[38.6,3,17.2]]:[c,...SPED[z.id].m.map(a=>[a[1],H(a[1],a[2]),a[2]])],f=cornice(P,z);f.r=max(f.r,z.cam[0]*quanto(z)*1.2);const v=vista(z);return{...f,t:v.t,p:min(.95,v.p)}};
 const arrivati=()=>{if(PA.s!==1)return;PA.s=2;const z=sel;SPED[PA.id].m.forEach((a,i)=>{const f=PA.f[i];if(f.mancante)return;guida2(f.g,f.P,1,undefined,0,a[3]);if(a.fisso)f.g.visible=false});mostraPres(PA.id,true);for(const a of SPED[PA.id].m){const f=PA.f[SPED[PA.id].m.indexOf(a)];if(f.mancante&&a.fisso)a.fisso.visible=false}const v=$('viag');if(v)v.hidden=true;if(z&&regiaAutomatica()){const p=cameraPanoramica(z);Object.assign(D,p,{t:GIR(D.t,p.t,1)})}PA.a=0;if(PA.dopo)PA.dopo();if(z&&ruoliAttivi&&sel===z)mostraRuolo(ruoliIndice,1)};
+/* quando un intervento è concluso: scene a fasi arrivate in fondo, luoghi con un loro tempo, negli altri il pulsante che riporta la calma */
+const FINITO={incendio:()=>boscoT>=1},RESTA=['neve','112','attesa','coc','ricovero','calore'];
+const conclusa=id=>{if(calmo)return false;if(FINITO[id])return FINITO[id]();if(EV[id]&&EV[id].n)return EV[id].q>=1;const z=sel;if(z.go>.3)PA.on=1;return!!PA.on&&!(z.go>.05)&&z.q<.06};
 function partenze(dt){
  if(!PA.id)return;if(!sel||sel.id!==PA.id)return chiudiPA();
  if(PA.s===1){
   PA.t+=dt;let fine=1;const pts=[];
-  PA.f.forEach((f,i)=>{if(f.mancante)return;const a=SPED[PA.id].m[i],k=cl((PA.t-1.1-i*.7)*PA.v/f.L);PA.K[i]=k;if(k<1)fine=0;const[x,y,z]=guida2(f.g,f.P,k,undefined,dt,a[3]);if(PA.t>=1.1+i*.7||i===0)pts.push([x,y+.5,z])});
+  PA.f.forEach((f,i)=>{if(f.mancante)return;const a=SPED[PA.id].m[i],k=cl((PA.t-attesaM(PA.id,i))*PA.v/f.L);PA.K[i]=k;if(k<1)fine=0;const[x,y,z]=guida2(f.g,f.P,k,undefined,dt,a[3]);if(PA.t>=attesaM(PA.id,i)||i===0)pts.push([x,y+.5,z])});
   if(pts.length&&regiaAutomatica()&&dt>0){
    const q=cl(PA.t/PA.dur),e=q*q*(3-2*q),p0=pts[0],f=cornice(pts,sel),p=cameraPanoramica(sel),wide=cl((q-.58)/.42),blend=wide*wide*(3-2*wide),k=cl((q-.06)/.32),b=k*k*(3-2*k);
    D.x=mix(mix(p0[0],f.x,b),p.x,blend);D.y=mix(mix(p0[1]+.6,f.y,b),p.y,blend);D.z=mix(mix(p0[2],f.z,b),p.z,blend);/* camera alta durante il tragitto: mai dentro le case o sotto i tetti */D.r=max(20,mix(mix(23*quanto(sel),f.r,b),p.r,blend));D.p=mix(.7,p.p,e);D.t=GIR(D.t,p.t,min(1,dt*1.25))
@@ -123,14 +128,17 @@ function partenze(dt){
  }
  if(PA.s===2){
   PA.a+=dt;
+  /* fine dell'intervento: l'equipaggio torna al mezzo, sale e parte. Con «Chi fa cosa?» aperto restano tutti al lavoro. */
+  if(conclusa(PA.id)&&!ruoliAttivi)PA.z+=dt;else if(PA.z){PA.z=0;PA.rientri={};PA.f.forEach((f,i)=>{if(f.mancante)return;const a=SPED[PA.id].m[i];f.g.visible=!a.fisso;guida2(f.g,f.P,1,undefined,0,a[3]);if(a.fisso)a.fisso.visible=true})}
   PA.f.forEach((f,i)=>{
    const a=SPED[PA.id].m[i];if(f.mancante)return;
-   f.e.forEach((w,j)=>{const k=cl((PA.a-.4*j)/max(1.6,w.Lp/.9)),[x,z]=lungo(w.porta,k),r=a[3];va(w,x,H(x,z)+.02,z,dt,r);w.g.visible=k<1;w.f.visible=k>=1;w.f.position.set(x,H(x,z)+.02,z);w.f.rotation.y=r+(j?.5:-.2)});
+   f.e.forEach((w,j)=>{const dt1=max(1.6,w.Lp/.9),k=cl((PA.a-.4*j)/dt1)*(1-cl((PA.z-1-.4*j)/dt1)),[x,z]=lungo(w.porta,k),r=a[3];va(w,x,H(x,z)+.02,z,dt,r);w.g.visible=k<1&&!(PA.z&&k<=0);w.f.visible=k>=1;w.f.position.set(x,H(x,z)+.02,z);w.f.rotation.y=r+(j?.5:-.2)});
    /* Il recupero dedicato in scena abilita soltanto alla fine la partenza del mezzo con la persona affidata. */
    /* La persona dispersa resta con la squadra accanto al fuoristrada, in zona sicura: il mezzo non riparte. */
-   const via=PA.id==='defibrillatore'&&a[0]==='mis'&&typeof rcpT!=='undefined'&&rcpT>=.995;
-   if(via&&!PA.rientri[i])PA.rientri[i]={t:0,P:f.P.slice().reverse()};
-   let ri=PA.rientri[i];if(ri&&!via){delete PA.rientri[i];ri=null;f.g.visible=!a.fisso;guida2(f.g,f.P,1,undefined,0,a[3])}
+   const via=PA.id==='defibrillatore'&&a[0]==='mis'&&typeof rcpT!=='undefined'&&rcpT>=.995,parte=!via&&(a[4]||PA.id==='incendio')&&!RESTA.includes(PA.id)&&PA.z>3+i*2.2+max(0,...f.e.map(w=>max(1.6,w.Lp/.9)));
+   if(parte&&a.fisso){a.fisso.visible=false}
+   if((via||parte)&&!PA.rientri[i])PA.rientri[i]={t:0,P:f.P.slice().reverse()};
+   let ri=PA.rientri[i];if(ri&&!via&&!parte){delete PA.rientri[i];ri=null;f.g.visible=!a.fisso;guida2(f.g,f.P,1,undefined,0,a[3])}
    if(ri){ri.t+=dt;const q=cl((ri.t-.8)*PA.v/max(.01,f.L));f.g.visible=q<1;if(q>0)guida2(f.g,ri.P,q,undefined,dt);else{const p=ri.P[1]||ri.P[0],o=ri.P[0];f.g.rotation.y=GIR(f.g.rotation.y,Math.atan2(-(p[1]-o[1]),p[0]-o[0]),min(1,dt*4))}f.e.forEach(w=>w.g.visible=w.f.visible=false)}
   })
  }
@@ -340,3 +348,19 @@ function rifugio(q,dt){const n=sel===Z[2],g=Z[2].go;if(!n){rifugioLAG=lagT=0;lag
 /* tecnici e forze dell'ordine negli altri luoghi arrivano con le partenze qui sopra */
 function nuoviLuoghi(t,dt){{const p=BG.attributes.position;for(let i=0;i<p.count;i++){const x=p.getX(i);p.setZ(i,sin(x*5-t*4.2)*.085*x)}p.needsUpdate=true}partenze(dt);eventi(t,dt);viabilitaMinore(dt)}
 
+
+/* ===== incendio di bosco: Vigili del fuoco, poi i volontari antincendio con l'acqua del modulo; bonifica e rientro ===== */
+const AIB={...PCG,e:'#d3202a',s:1.05},flab=(b,x,y,z)=>{b.a('cyl','#8a5a36',x-.1,y-.12,z+.1,.02,.9,.02,.8);b.box('#33302c',x-.1,y-.5,z+.38,.26,.02,.3)};
+const qB=(x,z)=>H(x,z)+.02,BOS=[
+ {w:fg({...VVF,ma:lancia},'naso'),P:[[-21.9,-12.2],[-24.2,-12.7],[-26.4,-14.4]],t:0},{w:fg({...VVF,lu:1},'naso'),P:[[-20.9,-12.3],[-23.6,-12.7],[-25.5,-14.2]],t:.7},
+ {w:fg({...AIB,ma:lancia},'naso'),P:[[-22.9,-7.9],[-24.6,-9],[-26.6,-11]],t:5},{w:fg({...AIB,lu:1},'naso'),P:[[-21.8,-7.6],[-24.2,-8.8],[-25.6,-10.4]],t:5.8},
+ {w:fg({...AIB,ma:flab},'spa'),P:[[-20.4,-7.2],[-24.4,-7],[-27.2,-8.8]],t:7},{w:fg({...AIB},'tel'),P:[[-19.6,-7.6],[-21.6,-7]],t:7.6}],BOSD=48;
+togliAlberi((x,z)=>BOS.some(p=>dl(x,z,p.P)<1.5)||dl(x,z,[[-26.8,-11.2],[-32.4,-13.6]])<1||dl(x,z,[[-26.6,-14.4],[-31.6,-15.2]])<.8||dl(x,z,[[-26,-11],[-30.4,-3]])<2.6||dl(x,z,[[-23,-9],[-26.5,-2]])<2.4);
+let boscoB=0;
+const tubB=[tubo([[-23.2,qB(-23.2,-13.9)+.5,-13.85],[-24,qB(-24,-14)+.06,-14],[-25.5,qB(-25.5,-14.3)+.5,-14.35],[-26.4,qB(-26.4,-14.4)+.9,-14.45]]),tubo([[-23.55,qB(-23.6,-9.6)+.9,-9.6],[-24.2,qB(-24.2,-9.9)+.08,-9.9],[-25.5,qB(-25.5,-10.6)+.5,-10.6],[-26.6,qB(-26.6,-11)+.9,-11.05]],'#d3202a',.04)];PRES.incendio=PRES.incendio.filter(o=>!tubB.includes(o));
+function squadraBosco(dt,lancio){const n=sel===Z[6],arr=n&&arrivo();if(!n)boscoT=0;else if(arr)boscoT=calmo?.45:cl(boscoT+dt/BOSD);const t=boscoT*BOSD,vivo=1-ss(30,36,t),tutti=n&&PA.z>0;
+ fumo.o.visible=!sel||n;fuoco.step(dt,vivo);fumo.step(dt,vivo<.05?.12:vivo);fuocoL.intensity*=vivo;acquaE.step(dt,lancio&&vivo>.2?1:0);sec.visible=true;
+ BOS.forEach(p=>{const L=p.L||(p.L=lun(p.P)),d=L/1.1,k=cl((t-p.t)/d)*(1-cl((t-(BOSD-1-d))/d));vo2(p.w,p.P,calmo?1:k,dt,-1.95,qB,arr&&t>=p.t&&t<BOSD&&!tutti)});
+ {const f=arr&&t>=BOSD-8;if(n&&f!==boscoB){boscoB=f;const b=$('azione').querySelector('button');if(b)b.textContent=f?'Ricomincia':sel.go>0?sel.off:sel.on}}
+ tubB.forEach((m,i)=>m.visible=arr&&t>(i?9:4)&&t<40);acqVVF.o.visible=n&&t>5&&t<38;acqB.o.visible=n&&t>10&&t<39;if(acqVVF.o.visible)acqVVF.step(dt,t<37?1:0);if(acqB.o.visible)acqB.step(dt,t<38?1:0);
+ faseTesto('incendio',n,!arr?'La sala operativa antincendio della Regione (SOUP) riceve l’allarme e manda le squadre.':t>=BOSD-8?'Le squadre avvisano la SOUP che il fuoco è spento, riavvolgono i tubi e rientrano.':t>35?'Le fiamme sono spente, ma il lavoro continua: si bagna il terreno, perché il fuoco può ripartire.':t>16?'Le squadre a terra e l’elicottero lavorano insieme, in contatto con la SOUP.':t>5?'Arrivano i volontari antincendio della Protezione Civile. L’acqua viene dal serbatoio sul fuoristrada.':'I Vigili del fuoco stendono i tubi e cominciano dal bordo dell’incendio.')}
