@@ -7,7 +7,7 @@ weight: 12
 toc: true
 # Schema.org HowTo — 3 step PRIMA/DURANTE/DOPO per rich result Google.
 howto_prima: "Informati se vicino a casa, scuola o lavoro ci sono stabilimenti a rischio di incidente rilevante: l'inventario nazionale è pubblicato da ISPRA e i Comuni interessati devono informare la popolazione. Impara a riconoscere i cartelli arancioni sui camion che trasportano merci pericolose. Memorizza la regola base del riparo al chiuso: entrare, chiudere, ascoltare. Tieni in casa nastro adesivo e panni per sigillare porte e finestre, e una radio a pile."
-howto_durante: "Se vedi una nube anomala, senti un odore chimico intenso o le autorità diramano l'allarme, entra nell'edificio chiuso più vicino: nella maggior parte dei casi il riparo al chiuso protegge più della fuga. Chiudi porte e finestre, spegni ventilazione e condizionatori, sigilla gli spifferi. Sali ai piani alti: molti gas pesanti ristagnano in basso (se c’è un incendio con fumo, segui le indicazioni dei soccorritori). Ascolta radio, IT-alert e canali ufficiali. Esci solo se le autorità dispongono l'evacuazione."
+howto_durante: "Se vedi una nube anomala, senti un odore chimico intenso o le autorità diramano l'allarme, entra nell'edificio chiuso più vicino: nella maggior parte dei casi il riparo al chiuso protegge più della fuga. Chiudi porte e finestre, spegni ventilazione e condizionatori, sigilla gli spifferi. Di solito sono più sicuri i piani alti, perché molti gas sono pesanti e ristagnano in basso; il piano giusto però dipende dalla sostanza e dalla situazione. Segui le indicazioni delle autorità e dei soccorritori. Ascolta radio, IT-alert e canali ufficiali. Esci solo se le autorità dispongono l'evacuazione."
 howto_dopo: "Esci solo dopo il cessato allarme ufficiale. Aera bene tutti i locali. Non consumare frutta e verdura dell'orto né acqua di pozzi privati finché le autorità sanitarie non confermano che è sicuro. Segui le indicazioni di ASL e Comune su eventuali controlli sanitari. Segnala al 112 persone con sintomi da esposizione (irritazioni, difficoltà respiratorie)."
 ---
 
@@ -46,7 +46,7 @@ Per la spiegazione del fenomeno e della normativa leggi la pagina materia [Il ri
 
 - **Entra nell'edificio chiuso più vicino**: nella maggior parte dei rilasci tossici il riparo al chiuso protegge più della fuga all'aperto.
 - **Chiudi porte e finestre**, spegni ventilazione, condizionatori e caldaie; sigilla gli spifferi con nastro o panni umidi.
-- **Sali ai piani alti**: molti gas pericolosi sono più pesanti dell'aria e ristagnano in basso (al contrario, in caso di incendio con fumo segui le indicazioni dei soccorritori).
+- **Di solito sali ai piani alti**: molti gas pericolosi sono più pesanti dell'aria e ristagnano in basso. Il piano giusto però dipende dalla sostanza e dalla situazione: **segui le indicazioni delle autorità e dei soccorritori**, anche in caso di incendio con fumo.
 - **Ascolta i canali ufficiali**: radio, IT-alert, sito e canali del Comune.
 - Se sei in auto vicino al luogo dell'incidente: chiudi i finestrini, spegni la ventilazione e allontanati **perpendicolarmente alla direzione del vento** se le autorità lo indicano.
 - Esci solo se le autorità dispongono l'**evacuazione**.
@@ -77,6 +77,7 @@ Per la spiegazione del fenomeno e della normativa leggi la pagina materia [Il ri
 **Fonti istituzionali**
 
 - [Dipartimento della Protezione Civile — Rischio industriale](https://rischi.protezionecivile.gov.it/it/) — comportamenti di autoprotezione.
+- [Dipartimento della Protezione Civile — Linee guida per l'informazione alla popolazione, parte 2, pagine 45 e 51](https://www.protezionecivile.gov.it/static/20052ad37957f026e7d7ece33e7ea357/parte-2-linee-guida-linformazione-alla-popolazione.pdf#page=45) (PDF) — il piano in cui ripararsi dipende dalla sostanza e deve essere «idoneo». Verificato il 30 dicembre 2026.
 - [ISPRA — Rischio industriale](https://www.isprambiente.gov.it/) — inventario nazionale degli stabilimenti a rischio di incidente rilevante.
 - [Ministero dell'Ambiente e della Sicurezza Energetica (MASE)](https://www.mase.gov.it/) — attuazione della direttiva Seveso III.
 

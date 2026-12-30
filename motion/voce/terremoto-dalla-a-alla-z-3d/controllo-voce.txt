@@ -1,0 +1,68 @@
+Tratto 7:30-8:02 del video (tempi contati da 7:30).
+== 2026-10-29-terremoto-dalla-a-alla-z-video-3d.mp4
+OK    1.02 parole 1.00 fonemi 1.00 | Per dire quanto è forte un terremoto
+si usano due misure diverse:
+OK    5.16 parole 1.00 fonemi 0.98 | la magnitudo e l'intensità.
+OK    8.35 parole 1.00 fonemi 0.99 | La magnitudo misura l'energia
+liberata dalla faglia:
+DA RIASCOLTARE  11.55 parole 1.00 fonemi 0.83 | si stima con il sismografo.
+      fonemi: si: ∅→ʎa; stima: a→ɐ; sismografo: a→ɐ; sismografo: O→U
+DA RIASCOLTARE  15.23 parole 1.00 fonemi 0.97 | La prima scala la inventò
+Charles Richter nel 1935.
+      fonemi: Charles: R→∅; Richter: E→ə
+DA RIASCOLTARE  21.02 parole 0.97 fonemi 0.96 | Oggi, per i terremoti forti, si usa la
+magnitudo momento, che tiene conto di quanto
+      sentito: Oggi per i terremoti forti si usa la magnitudo momento che tiene conto di
+      differenze: [(['quanto'], [])]
+      fonemi: quanto: UaNtO→∅
+DA RIASCOLTARE  26.08 parole 0.92 fonemi 0.91 | è grande il pezzo di faglia che si è rotto
+e di quanto si sono spostati i blocchi.
+      sentito: quanto è grande il pezzo di fanglia che si è rotto e di quanto si sono spostati i blocchi.
+      differenze: [([], ['quanto']), (['faglia'], ['fanglia'])]
+      fonemi: è: ∅→dIkUaNtO; faglia: ∅→N; blocchi: ∅→l
+
+Tratto 8:38-9:04 del video (tempi contati da 8:38), 30/12/2026.
+== 2026-10-29-terremoto-dalla-a-alla-z-video-3d.mp4
+DA RIASCOLTARE   2.34 parole 1.00 fonemi 0.98 | dal primo, avvertito solo dagli strumenti,
+al dodicesimo, la distruzione totale.
+      fonemi: distruzione: ʦ→θ
+DA RIASCOLTARE   9.16 parole 0.83 fonemi 0.95 | Così ogni terremoto ha tante intensità:
+      sentito: Così ogni terremoto ha tanta intensità.
+      differenze: [(['tante'], ['tanta'])]
+      fonemi: ha: ∅→U; tante: E→a
+DA RIASCOLTARE  13.31 parole 0.97 fonemi 0.94 | più alte vicino all'epicentro, più basse
+lontano, e diverse secondo il terreno e gli
+      sentito: più alte vicino all 'epicentro, più basse lontano e diverse secondo il terreno e
+      differenze: [(['gli'], [])]
+      fonemi: più: p→k; secondo: O→U; il: I→E; gli: ʎI→∅
+DA RIASCOLTARE  18.92 parole 0.50 fonemi 0.62 | edifici.
+      sentito: e gli edifici.
+      differenze: [([], ['e', 'gli'])]
+      fonemi: edifici: d→ʎEð; edifici: I→ɨ
+DA RIASCOLTARE  20.89 parole 0.81 fonemi 0.94 | Anche tu puoi aiutare: se senti una scossa,
+rispondi al questionario «Hai sentito il
+      sentito: Anche tu puoi aiutare. Se senti una scossa, rispondi al questionario ai sentimenti.
+      differenze: [(['hai', 'sentito', 'il'], ['ai', 'sentimenti'])]
+      fonemi: puoi: U→∅; aiutare: t→ð; sentito: tOIl→∅
+
+Tratto 8:38-9:04 rifatto con «diverse intensità», 30/12/2026.
+== 2026-10-29-terremoto-dalla-a-alla-z-video-3d.mp4
+DA RIASCOLTARE   2.34 parole 1.00 fonemi 0.98 | dal primo, avvertito solo dagli strumenti,
+al dodicesimo, la distruzione totale.
+      fonemi: distruzione: ʦ→θ
+DA RIASCOLTARE   9.16 parole 1.00 fonemi 0.89 | Così ogni terremoto ha diverse intensità:
+      fonemi: ogni: I→E; diverse: d→Uv; diverse: E→l
+DA RIASCOLTARE  13.31 parole 0.97 fonemi 0.94 | più alte vicino all'epicentro, più basse
+lontano, e diverse secondo il terreno e gli
+      sentito: più alte vicino all 'epicentro, più basse lontano, e diverse secondo il terreno e
+      differenze: [(['gli'], [])]
+      fonemi: più: p→k; secondo: O→U; il: I→E; gli: ʎI→∅
+DA RIASCOLTARE  18.92 parole 0.50 fonemi 0.62 | edifici.
+      sentito: e gli edifici.
+      differenze: [([], ['e', 'gli'])]
+      fonemi: edifici: d→ʎEð; edifici: I→ɨ
+DA RIASCOLTARE  20.89 parole 0.81 fonemi 0.96 | Anche tu puoi aiutare: se senti una scossa,
+rispondi al questionario «Hai sentito il
+      sentito: Anche tu puoi aiutare. Se senti una scossa, rispondi al questionario ai sentimenti.
+      differenze: [(['hai', 'sentito', 'il'], ['ai', 'sentimenti'])]
+      fonemi: puoi: U→∅; sentito: tOIl→∅

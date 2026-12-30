@@ -4,7 +4,7 @@ date: 2027-01-15
 description: "Il rischio chimico-industriale: i segnali da riconoscere, il riparo al chiuso, cosa fare in auto e dopo il cessato allarme, e quando chiamare il 112."
 episodio: 15
 audio: "/podcast/episodi/2027-01-15-rischio-industriale-podcast.m4a"
-durata: "3 min 49 s"
+durata: "4 min 1 s"
 tts: false
 draft: false
 ---
@@ -69,6 +69,8 @@ Perché molti gas pericolosi sono più pesanti dell'aria e ristagnano in basso.
 
 Esatto. Ma attenzione, al contrario, in caso di incendio con fumo, si seguono le indicazioni dei soccorritori.
 
+Una precisazione importante. Il piano in cui ripararsi dipende dalla sostanza e dalla situazione. Entra subito al chiuso, e segui le indicazioni delle autorità e dei soccorritori.
+
 Certo, la situazione cambia. E nel caso in cui l'emergenza sorprenda qualcuno in auto, proprio vicino all'incidente?
 
 In auto l'indicazione è chiudere i finestrini e spegnere la ventilazione.
@@ -110,6 +112,10 @@ Riguardo ai soccorsi, è bene ricordare che il Gruppo Comunale non può essere a
 Chiaro.
 
 L'invito per tutti è di leggere le pagine sul sito protezionecivilegenzano.it.
+
+## A quale piano ripararsi
+
+**Il piano dipende dalla sostanza e dalla situazione.** Con i gas più pesanti dell'aria, il caso più frequente, sono più sicuri i piani alti. Da solo però non puoi sapere quale sostanza è uscita: entra subito al chiuso e segui le indicazioni delle autorità e dei soccorritori. Fonte: [Linee guida per l'informazione alla popolazione, parte 2, pagine 45 e 51](https://www.protezionecivile.gov.it/static/20052ad37957f026e7d7ece33e7ea357/parte-2-linee-guida-linformazione-alla-popolazione.pdf#page=45) (PDF), Dipartimento della Protezione Civile.
 
 ## Per approfondire sul nostro sito
 
