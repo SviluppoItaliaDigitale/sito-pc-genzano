@@ -280,6 +280,10 @@ I dataset in `static/open-data/` (`statistiche-interventi`, `interventi-per-tipo
 - **Dal 2027 il delta non somma:** i dati pubblicati riuniscono le voci con meno di 3 interventi (rule 04a), quindi per il 2027 serve sempre un export dal 1° gennaio, che il delta ricalcola intero accanto alle righe tardive del 2026; se manca qualcosa si ferma senza scrivere.
 - Le **ore** ereditano ±0,1 h di arrotondamento dal totale pubblicato: se ne dà atto nell'output e si azzera al primo export cumulativo.
 
+🔴 **Mai testo libero negli open data (30/12/2026).** Tipologie e mezzi si pubblicano solo se sono in `TIPOLOGIE_AMMESSE` e `MEZZI_AMMESSI` di `genera-open-data-interventi.py`; il resto esce come «Non classificato» o «Altro mezzo» e lo script scrive «DA CLASSIFICARE» con i soli numeri dei rapporti. Il «Motivo» può contenere nomi e indirizzi. Una voce nuova si aggiunge a mano, dopo aver controllato nel gestionale che è una categoria o un mezzo del Gruppo.
+
+🎆 **Capodanno (30/12/2026).** `check-allerta.yml`, che parte da fuori ogni 5 minuti, il 1° gennaio fra le 00:00 e le 05:59 di Roma chiama `scripts/pubblica-capodanno.sh`: avvia `deploy.yml` se dopo mezzanotte non c'è già una pubblicazione, così la sezione dell'anno nuovo compare subito.
+
 **Date sbagliate nel gestionale** (dal 28/10/2026): quando una data di un rapporto è sbagliata alla fonte e il Gruppo non può correggerla, la data vera va in `CORREZIONI_DATE` di `genera-open-data-interventi.py` (numero del rapporto → data, con il motivo in commento); la applicano entrambi gli script a ogni export. Primo caso: 217/2026, Memorial Giordano Funari, sabato 24 ottobre e non domenica 25.
 
 Dopo lo script, il resto della procedura è invariato: articoli per le giornate di intervento non ancora raccontate (gate `pc-article-reviewer`, niente nomi, orari arrotondati), PR, merge, verifica del deploy. Il file `.xlsx` non si committa mai.
