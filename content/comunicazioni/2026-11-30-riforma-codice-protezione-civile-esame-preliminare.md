@@ -39,6 +39,10 @@ Lo schema di decreto è all'esame del Parlamento come atto del Governo n. 477. A
 
 Per il parere della Commissione Ambiente e della Commissione parlamentare per la semplificazione il termine è l'**11 gennaio 2027**. Le audizioni e i pareri servono a raccogliere osservazioni sul testo: non cambiano il Codice in vigore.
 
+## Aggiornamento del 29 dicembre: nessuna intesa in Conferenza unificata
+
+Il 29 dicembre 2026 la **Conferenza unificata** ha esaminato lo schema di decreto (punto 3 dell'ordine del giorno) e non ha raggiunto l'intesa prevista dall'articolo 18 della legge 167/2025: il resoconto della seduta registra «mancata intesa». È un passaggio dell'iter, non una decisione definitiva sul testo. Il Codice in vigore non cambia.
+
 ## Che cosa significa per Genzano di Roma
 
 Per ora non cambia nulla: il Codice in vigore resta quello del 2018. Se il testo sarà confermato, il punto che riguarda più da vicino i Comuni è il legame fra piano di protezione civile e pianificazione urbanistica. Il comunicato non parla dei volontari né dei gruppi comunali: eventuali effetti sul volontariato si potranno valutare solo sul testo definitivo.
@@ -49,4 +53,5 @@ Per sapere che cosa fare in caso di allerta o di emergenza restano valide le ind
 
 - Presidenza del Consiglio dei ministri: [Comunicato stampa del Consiglio dei Ministri n. 200](https://www.governo.it/it/articolo/comunicato-stampa-del-consiglio-dei-ministri-n-200/33190), 25 novembre 2026 (consultato il 30 novembre 2026).
 - Camera dei deputati: [Audizioni su codice protezione civile](https://comunicazione.camera.it/archivio-prima-pagina), notizia del 18 dicembre 2026 (consultata il 19 dicembre 2026); [diretta del 21 dicembre](https://webtv.camera.it/evento/33259); [scheda dell'atto del Governo n. 477](https://www.camera.it/leg19/682?atto=477&tipoAtto=Atto&idLegislatura=19&tab=), iter e audizioni (consultata il 23 dicembre 2026).
+- Conferenza unificata: [Report della seduta del 29 dicembre 2026](https://www.statoregioni.it/it/conferenza-unificata/sedute-2026/seduta-del-29-dicembre-2026/report-della-seduta-della-conferenza-unificata-del-29-dicembre-2026/), punto 3 (consultato il 30 dicembre 2026).
 - Normattiva: [legge 10 novembre 2025, n. 167](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2025-11-10;167), pubblicata nella Gazzetta Ufficiale n. 265 del 14 novembre 2025.
