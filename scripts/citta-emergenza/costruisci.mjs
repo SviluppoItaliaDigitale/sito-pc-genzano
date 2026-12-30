@@ -1,6 +1,7 @@
 /* Costruisce static/giochi/citta-dell-emergenza/ (index.html e citta.js) da pagina.html, dati.js, fonti.js, loghi.js, suoni.js, scena.js e luoghi.js (inserito in scena.js).
    Uso, dalla radice del repository: npm install --no-save three@0.181.2 esbuild && node scripts/citta-emergenza/costruisci.mjs
-   Il codice esce in ECMAScript 2018 (Chrome 64), come chiede la regola LIM. --base e --uscita servono solo per copie di prova. */
+   Il codice esce in ECMAScript 2018 (Chrome 64), come chiede la regola LIM. --base e --uscita servono solo per copie di prova.
+   L'anno del microtesto è quello corrente a Roma (--anno AAAA per un altro); a ogni pubblicazione lo aggiorna scripts/aggiorna_anno_microtesto.py. */
 import { build, transform } from 'esbuild';
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { createHash } from 'node:crypto';
@@ -9,6 +10,8 @@ import path from 'node:path';
 const QUI = import.meta.dirname, RADICE = path.resolve(QUI, '../..');
 const arg = (n, d) => { const i = process.argv.indexOf(n); return i > 0 ? process.argv[i + 1] : d; };
 const BASE = arg('--base', '/'), USCITA = arg('--uscita', path.join(RADICE, 'static/giochi/citta-dell-emergenza'));
+const ANNO = arg('--anno', new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Rome', year: 'numeric' }).format(new Date()));
+if (!/^20\d\d$/.test(ANNO)) throw new Error('anno del microtesto non valido: ' + ANNO);
 const leggi = f => readFileSync(path.join(QUI, f), 'utf8');
 const dati = leggi('dati.js').replace(/^const PC='[^']*';/m, `const PC=typeof document==='undefined'?${JSON.stringify(BASE)}:document.documentElement.getAttribute('data-base')||'/';`) + '\n' + leggi('fonti.js');
 const suoni = leggi('loghi.js') + '\n' + leggi('suoni.js'), scena = leggi('scena.js').replace('/*LUOGHI*/', () => leggi('luoghi.js')), imp = "import * as T from 'three';";
@@ -40,7 +43,7 @@ for (const m of [...h.matchAll(/<style>([\s\S]*?)<\/style>/g)]) {
   const c = await transform(m[1], { loader: 'css', target: 'chrome64', charset: 'utf8' });
   h = h.replace(m[1], () => '\n' + c.code);
 }
-const micro = 'Protezione Civile Genzano di Roma · protezionecivilegenzano.it · 2026 · '.repeat(24);
+const micro = `Protezione Civile Genzano di Roma · protezionecivilegenzano.it · ${ANNO} · `.repeat(24);
 h = h.replace('@@TESTI@@', () => testi).replace('@@MICRO@@', micro).replaceAll('@@BASE@@', BASE).replace('@@VERS@@', createHash('sha256').update(js).digest('hex').slice(0, 10));
 if (/@@/.test(h)) throw new Error('segnaposto rimasto nella pagina');
 writeFileSync(path.join(USCITA, 'citta.js'), js); writeFileSync(path.join(USCITA, 'index.html'), h);

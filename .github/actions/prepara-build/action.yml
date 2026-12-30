@@ -154,6 +154,16 @@ runs:
         BASE_URL: ${{ inputs.base-url }}
       run: hugo --minify --baseURL "$BASE_URL"
 
+    - name: "📅 Anno corrente nel microtesto delle pagine statiche"
+      # 30/12/2026: tre giochi hanno l'anno scritto nella cornice di microtesto. Qui, sulla
+      # sola copia costruita e prima dell'indice di ricerca e del manifesto delle impronte,
+      # diventa quello di Roma: il 1° gennaio cambia da solo. Se una pagina non ha più il
+      # microtesto atteso la pubblicazione va avanti con un avviso (sulle PR è un errore).
+      shell: bash
+      run: |
+        python3 scripts/aggiorna_anno_microtesto.py --radice public \
+          || echo "::warning::Anno del microtesto non aggiornato in tutte le pagine: vedi scripts/aggiorna_anno_microtesto.py"
+
     - name: "🔎 Prepara le pagine statiche per la ricerca"
       # data-pagefind-body è esclusivo per Pagefind: lo script lo aggiunge alle
       # pagine HTML autonome di static/ (schede, giochi, kit, storie…).

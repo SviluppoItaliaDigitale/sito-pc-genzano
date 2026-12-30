@@ -55,6 +55,9 @@ import pikepdf
 import yaml
 from PIL import Image
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from anno_grafica import anno as anno_di  # noqa: E402
+
 RADICE = Path(__file__).resolve().parent.parent
 CARTELLA = RADICE / "content" / "sala-stampa" / "comunicati"
 BASE_PRODUZIONE = "https://www.protezionecivilegenzano.it/"
@@ -412,7 +415,7 @@ def rifinisci(dati: bytes, c: dict, destinazione: Path) -> dict:
         grezzo.flush()
         pdf = pikepdf.open(grezzo.name)
         box = [float(v) for v in pdf.pages[0].mediabox]
-        cornice = prepara_cornice(pdf, box[2] - box[0], box[3] - box[1], c["data"].year)
+        cornice = prepara_cornice(pdf, box[2] - box[0], box[3] - box[1], anno_di(c["data"]))
         fuori = 0
         for pg in pdf.pages:
             fuori += segna_artefatti(pdf, pg)

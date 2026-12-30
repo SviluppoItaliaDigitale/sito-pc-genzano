@@ -683,6 +683,22 @@ jobs:
       - name: "🖼️ Cornice di microtesto sulle grafiche fatte in altro modo"
         run: python3 scripts/microtesto_cornice.py --prova
 
+      # 30/12/2026: l'anno di microtesto, filigrana e © è quello della data di
+      # pubblicazione, ora di Roma. Casi limite di fine anno (2026-2027-2028); pagine
+      # statiche con l'anno scritto a mano, aggiornate a ogni deploy; anno inciso nelle
+      # immagini degli articoli dal 2027 toccati da questa PR (tutte: --tutte).
+      - name: "📅 Anno giusto nelle grafiche e nel microtesto"
+        run: |
+          python3 scripts/anno_grafica.py --prova
+          python3 scripts/aggiorna_anno_microtesto.py --prova
+          python3 scripts/aggiorna_anno_microtesto.py --sorgenti
+          base="origin/${{ github.base_ref }}"
+          if git diff --name-only "$base"...HEAD | grep -qE '^scripts/(anno_grafica|microtesto_cornice|genera-cover|check-anno-cornice)\.py$'; then
+            python3 scripts/check-anno-cornice.py --tutte
+          else
+            python3 scripts/check-anno-cornice.py --da-git "$base"
+          fi
+
   italiano:
     name: "Italiano — refusi e grammatica"
     runs-on: ubuntu-latest
