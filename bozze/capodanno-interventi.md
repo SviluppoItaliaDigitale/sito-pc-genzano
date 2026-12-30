@@ -10,7 +10,9 @@ Dalla prima pubblicazione dopo la mezzanotte del 1° gennaio, senza toccare nien
 
 ## Passi del 1° gennaio, in ordine
 
-1. **Ultimo export.** Si lavora il primo export arrivato dopo le 18 del 31 dicembre, con la procedura di `COORDINAMENTO.md`. Se non è arrivato si chiede ad Alessandro. L'ultimo già lavorato risulta dalla issue #2369 e dai JSON: non si richiede di nuovo.
+Sono due cose separate: **la sezione 2027 si attiva a mezzanotte in ogni caso**, anche senza rapporti e senza aspettare il bilancio. **Bilancio, articolo e post aspettano la copertura completa del 2026.**
+
+1. **Copertura completa del 31 dicembre.** Vale solo un export cumulativo **estratto dopo la mezzanotte** (conta l'ora di estrazione, non quella di arrivo della mail), oppure una prova scritta che copre tutta la giornata del 31 e tutti gli approvati. Un export arrivato la sera del 31 aggiorna i dati ma **non chiude l'anno**. Se la copertura non è dimostrata si chiede l'export ad Alessandro e intanto articolo e post non escono: nessun numero si presenta come definitivo. I rapporti ancora in attesa restano esclusi. L'ultimo export lavorato risulta dalla issue #2369 e dai JSON; il file nuovo si conserva, fuori dal repository, finché non risulta lavorato lì.
 2. **Controllo degli approvati.** `python3 scripts/genera-open-data-interventi.py <file>.xlsx` conta solo gli «Approvato» e scrive i numeri di quelli in attesa. Se ce ne sono del 2026, si chiede ad Alessandro se aspettare: nel gestionale non si approva né si modifica niente. Se lo script si ferma, ci si ferma.
 3. **Chiusura.** Unire i dati aggiornati, aspettare il deploy, controllare `/open-data/`: 2026 fino all'ultima data dell'export, 2027 vuoto o con i primi rapporti.
 4. **Se dopo mezzanotte non è partito nessun deploy:** avviarlo a mano (`gh workflow run deploy.yml --ref main`).
