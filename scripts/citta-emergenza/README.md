@@ -17,4 +17,6 @@ Sicurezza (30/12/2026): dopo «Ferma la perdita» le persone restano al chiuso f
 
 La voce di ogni luogo è in `static/giochi/citta-dell-emergenza/voci/` e legge il campo `v`: se cambia il testo, si registra di nuovo il file (voce Serena, gratuita; «112» si scrive «uno uno due»). Prova: `static/giochi/citta-dell-emergenza/prove/prova-citta.cjs`.
 
+Mezzi (30/12/2026): ogni strada, piazzola e rampa disegnata finisce nel registro `SUPERF` di `scena.js`; i mezzi si fermano e passano solo lì. `static/giochi/citta-dell-emergenza/prove/prova-mezzi.cjs` (misure in `mezzi.js`) percorre i 31 luoghi a passi di 0,05 secondi e si ferma se un mezzo esce di strada, tocca un oggetto o un altro mezzo, entra in acqua, compare, sparisce, si gira di scatto o non arriva. Si può provare un solo luogo: `prova-mezzi.cjs http://127.0.0.1:8882 frana`. Dopo ogni spostamento di mezzi, case, alberi o persone va rilanciata.
+
 Il gioco arriva anche sul sito della Misericordia di Ariccia, con la sua veste: lo importa `scripts/gemello-pc/importa.py` di quel repository. L'attributo `data-base` di `<html>` dice a quale sito portano i collegamenti delle schede.

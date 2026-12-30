@@ -47,7 +47,7 @@ const GL = ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swifts
       P.vai(n('gas')); P.avanza(1); if (!/pericolo/.test(av())) e.push('gas: ' + av()); P.attiva(n('gas'), 1); P.avanza(9); if (!/pulita/.test(av())) e.push('gas alla fine: ' + av());
       P.vai(n('ricovero')); const zone = new Set(); for (let i = 0; i < 7; i++) { g('due').click(); P.avanza(.2); zone.add(g('faseV').textContent); } if (zone.size !== 7) e.push('zone del campo: ' + zone.size); g('due').click(); if (g('faseV').textContent) e.push('il giro del campo non torna all\'inizio');
       P.vai(n('neve')); g('due').click(); P.avanza(36); if (!/^Ritrovato!/.test(g('faseV').textContent) || !/consegna ai sanitari dove l’ambulanza può arrivare/.test(g('faseV').textContent)) e.push('valanga: ' + g('faseV').textContent); g('due').click();
-      P.vai(n('112')); P.attiva(n('112'), 1); P.avanza(8); P.attiva(n('112'), 0); P.avanza(12); if (P.Z[n('112')].q !== 0) e.push('i mezzi del 112 non tornano'); P.vai(null); return e; });
+      P.vai(n('112')); P.attiva(n('112'), 1); P.avanza(8); P.attiva(n('112'), 0); P.avanza(45, 0); if (P.Z[n('112')].q !== 0) e.push('i mezzi del 112 non tornano'); P.vai(null); return e; });
     ok(!scene.length, n + scene.join('; '));
     // sicurezza (30/12/2026): fermata la perdita non si esce, il cessato allarme lo comunicano le autorità; placche solo sul torace nudo; niente «sali ai piani alti» o uscita nel fumo senza condizioni
     const sicuro = await p.evaluate(async () => { const e = [], i = P.Z.findIndex((z) => z.id === 'sostanze'), f = () => document.getElementById('faseV').textContent, T = (id) => { const z = P.Z.find((q) => q.id === id); return z.si.join(' ') + ' ' + z.v; };
@@ -65,8 +65,15 @@ const GL = ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swifts
       if (/segnali che fermano i treni/.test(TR.si.join(' ')) || !/non sempre/.test(TR.si.join(' '))) e.push('treno: la sbarra rotta non ferma sempre i treni');
       if (JSON.stringify(P.ruoli).includes('Istituto dei terremoti') || !R('terremoto', 'Istituto Nazionale di Geofisica e Vulcanologia')) e.push('INGV: nome non ufficiale'); return e; });
     ok(!sicuro.length, n + sicuro.join('; '));
-    // i mezzi di soccorso viaggiano sulle strade: né prati, né lago, né fiamme (28/12/2026, quelli dell'elisoccorso tagliavano per il bosco in fiamme)
-    if (w === 1024) { const t = await p.evaluate(() => P.tragitti()), fuori = t.filter(([id, punti, strada, inizio, fine, fuoco]) => punti < 10 || strada > 2 || inizio > 3 || fine > (/^coc/.test(id) ? 11 : 4) || (fuoco < 9 && !/^(incendio|dispersi) /.test(id))); ok(t.length > 50 && !fuori.length, n + 'mezzi fuori strada: ' + fuori.map((x) => x[0]).join(', ')); }
+    // ogni mezzo ha il suo percorso e nessuno passa vicino alle fiamme (28/12/2026, quelli dell'elisoccorso tagliavano per il bosco); strade, urti e soste li misura prova-mezzi.cjs
+    if (w === 1024) { const t = await p.evaluate(() => P.tragitti()), fuori = t.filter(([id, punti, , , , fuoco]) => punti < 4 || (fuoco < 9 && !/^(incendio|dispersi) /.test(id))); ok(t.length > 50 && !fuori.length, n + 'mezzi senza percorso o vicini alle fiamme: ' + fuori.map((x) => x[0]).join(', ')); }
+    // apertura dei luoghi: dal 15 al 25% più ampia di prima (30/12/2026), così si vede tutta la scena; la frana inquadra anche le due chiusure della strada
+    if (w === 1024) { await p.setViewportSize({ width: 1366, height: 768 }); await p.waitForTimeout(400); const PRIMA = {"allerta":17,"casa":16.2,"temporale":19,"alluvione":23,"frana":22,"terremoto":19,"incendio":21.5,"neve":21,"112":16,"attesa":17,"coc":15.5,"ricovero":25,"calore":17,"siccita":16,"incendio-casa":16.5,"gas":13.5,"blackout":17,"scuola":20,"sostanze":21,"animali":17,"it-alert":16,"defibrillatore":10.5,"dispersi":18,"sede":21,"treno":25,"elicottero":27,"ospedale":24,"incidente":22,"ordigno":20,"grotta":20,"caserme":25};
+      const stretti = await p.evaluate((PRIMA) => { const no = []; for (const id in PRIMA) { P.vai(P.Z.findIndex((z) => z.id === id)); P.avanza(.05); const k = P.D.r / PRIMA[id]; if (k < 1.14 || k > (id === 'frana' ? 1.7 : 1.27)) no.push(id + ' ' + k.toFixed(2)); } P.vai(null); return no; }, PRIMA); ok(!stretti.length, n + 'apertura troppo stretta o troppo larga: ' + stretti.join(', ')); await p.setViewportSize({ width: w, height: h }); }
+    // nella stessa partita da soli un luogo non esce due volte
+    if (w === 1024) ok(await p.evaluate(() => { for (let i = 0; i < 300; i++) { const l = P.missioni(10).map((x) => x[0]); if (l.length !== 10 || new Set(l).size !== 10) return false; } return true; }), n + 'partita con lo stesso luogo due volte');
+    // chi è a terra si vede solo nella sua scena, e il drone vola solo durante la ricerca
+    if (w === 1024) { const fuori = await p.evaluate(() => { const no = []; let dr; P.S.traverse((o) => { if (o.name === 'drone') dr = o; }); for (const z of [null, ...P.Z]) { P.vai(z ? P.Z.indexOf(z) : null); P.avanza(.2); const f = P.figure(); if (f.vittima && (!z || z.id !== 'defibrillatore')) no.push('persona dell’arresto cardiaco in ' + (z ? z.id : 'vista intera')); if (dr.visible && (!z || z.id !== 'dispersi')) no.push('drone in ' + (z ? z.id : 'vista intera')); } P.vai(null); return no; }); ok(!fuori.length, n + fuori.join(', ')); }
     // la scheda non copre i comandi, neanche sul telefono in orizzontale
     /* regia: dopo un gesto la camera resta dove l'ha messa chi gioca; un'azione nuova la rimette al suo posto */
     { const r = await p.evaluate(async () => { const f = () => [P.D.r, P.D.t].map((x) => x.toFixed(2)).join(); P.vai(P.Z.findIndex((z) => z.id === 'incidente')); P.avanza(1); document.querySelector('#azione button').click(); P.parti(); P.avanza(4);
@@ -81,7 +88,7 @@ const GL = ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swifts
     /* i mezzi partono anche se si tocca subito il pulsante; le scene a fasi arrivano in fondo e ripartono */
     { const r = await p.evaluate(() => { const v = (id) => P.vai(P.Z.findIndex((z) => z.id === id)), t = () => document.getElementById('faseV').textContent, b = () => document.querySelector('#azione button').click(), o = [];
       v('dispersi'); b(); P.avanza(1); o.push(P.stato().pas > 0); P.avanza(70); o.push(/Rientrano/.test(t())); b(); P.avanza(2); o.push(!/Rientrano/.test(t()));
-      v('scuola'); b(); P.avanza(60); o.push(/prova è finita/.test(t())); b(); P.avanza(2); o.push(/Suona l’allarme/.test(t())); P.vai(null); return o; });
+      v('scuola'); b(); P.avanza(85, 0); o.push(/via libera/.test(t())); b(); P.avanza(2); o.push(/Suona l’allarme/.test(t())); P.vai(null); return o; });
       ok(r.every(Boolean), n + 'fine e ricominciamento di dispersi e scuola: ' + r.join()); }
     /* valanga: la persona passa dalla neve alla slitta, alla barella e nel vano; prima della partenza un sanitario è con lei e l'altro guida */
     { const r = await p.evaluate(() => { P.vai(P.Z.findIndex((z) => z.id === 'neve')); document.getElementById('due').click(); let v, n = 0; const e = [], fino = (t) => { while ((v = P.valanga()).t < t && n++ < 400) P.avanza(.25, 0); return v; };
@@ -122,10 +129,10 @@ const GL = ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swifts
     await p.addInitScript('self.__prova=1'); await p.goto(URL); await p.waitForFunction('window.cittaPronta');
     const r = await p.evaluate(async () => { document.getElementById('aEsplora').click(); const o = {}, salta = () => { const b = document.querySelector('#viag:not([hidden]) button'); if (b) b.click(); };
       for (const id of ['defibrillatore', 'dispersi']) { P.vai(P.Z.findIndex((z) => z.id === id)); await new Promise((f) => setTimeout(f, id === "defibrillatore" ? 14500 : 5000)); if (!P.Z.find((z) => z.id === id).go) document.querySelector('#azione button').click();
-        for (let i = 0; i < 60; i++) { salta(); P.avanza(1); } const fine = P.stato(); document.querySelector('#azione button').click(); P.avanza(.5); o[id] = [fine, P.stato(), P.figure()]; }
+        for (let i = 0; i < (id === 'defibrillatore' ? 240 : 60); i++) { salta(); P.avanza(1, 0); } const fine = P.stato(); document.querySelector('#azione button').click(); P.avanza(.5); o[id] = [JSON.parse(JSON.stringify(fine)), JSON.parse(JSON.stringify(P.stato())), P.figure()]; if (id === 'defibrillatore') { P.avanza(22, 0); o.preme = P.figure().massaggio; } }
       return o; });
     const [fa, ia, fga] = r.defibrillatore, [fd, id2, fgd] = r.dispersi;
-    ok(fa.rcpT >= .995 && ia.rcpT < .05 && fga.vittima && fga.massaggio, 'arresto cardiaco: «Ricomincia» non riporta il paziente ' + JSON.stringify(r.defibrillatore));
+    ok(fa.rcpT >= .995 && ia.rcpT < .05 && fga.vittima && !fga.massaggio && r.preme, 'arresto cardiaco: «Ricomincia» non riporta all’inizio (prima si controlla la persona, poi si comincia a premere) ' + JSON.stringify(r.defibrillatore));
     ok(fd.dispT >= .995 && id2.dispT < .05 && fgd.disperso, 'persona dispersa: «Ricomincia» non riporta la scena all\'inizio ' + JSON.stringify(r.dispersi)); await c.close();
   }
   await b.close();
