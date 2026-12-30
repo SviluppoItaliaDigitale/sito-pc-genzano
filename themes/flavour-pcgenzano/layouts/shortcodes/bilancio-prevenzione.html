@@ -39,30 +39,32 @@
 </table>
 </div>
 {{- end }}
-{{- $fi := "static/open-data/statistiche-interventi.json" -}}
-{{- $fv := "static/open-data/statistiche-volontari.json" -}}
+{{- /* Un anno per colonna, solo gli anni già cominciati e con dati (30/12/2026). */ -}}
+{{- $colonne := slice -}}
+{{- $chiavi := slice "Interventi registrati" "Ore di intervento totali" "Volontari con almeno un intervento" "Presenze dei volontari agli interventi" -}}
+{{- range partial "anni-interventi.html" . }}
+{{- $fi := printf "static/open-data/statistiche-interventi-%d.json" . -}}
+{{- $fv := printf "static/open-data/statistiche-volontari-%d.json" . -}}
 {{- if and (fileExists $fi) (fileExists $fv) }}
 {{- $ji := os.ReadFile $fi | transform.Unmarshal -}}
-{{- $jv := os.ReadFile $fv | transform.Unmarshal -}}
-{{- $i := $ji.dati -}}{{- $v := $jv.dati -}}
-{{- $chiavi := slice "Interventi registrati" "Ore di intervento totali" -}}
-{{- $chiaviV := slice "Volontari con almeno un intervento" "Presenze dei volontari agli interventi" -}}
-{{- $ok := true -}}
-{{- range $chiavi }}{{ if not (isset $i .) }}{{ $ok = false }}{{ end }}{{ end -}}
-{{- range $chiaviV }}{{ if not (isset $v .) }}{{ $ok = false }}{{ end }}{{ end -}}
-{{- if not $ok }}{{ errorf "bilancio-prevenzione: negli open data manca una voce attesa (%v, %v)" $chiavi $chiaviV }}{{ end }}
-<p>Le allerte sono una parte del lavoro del Gruppo. Tutta l'attività registrata, dal {{ time.AsTime $ji.periodo.dal | time.Format ":date_long" }} al {{ time.AsTime $ji.periodo.al | time.Format ":date_long" }}, è nei <a href="{{ "open-data/" | relURL }}">dati aperti</a>:</p>
+{{- $dati := merge $ji.dati (os.ReadFile $fv | transform.Unmarshal).dati -}}
+{{- $anno := . }}{{- range $chiavi }}{{ if not (isset $dati .) }}{{ errorf "bilancio-prevenzione: negli open data del %d manca «%s»" $anno . }}{{ end }}{{ end -}}
+{{- $colonne = $colonne | append (dict "anno" . "periodo" $ji.periodo "dati" $dati) -}}
+{{- end }}{{ end }}
+{{- with $colonne }}
+{{- $primo := (index . (sub (len .) 1)).periodo.dal }}{{ $ultimo := (index . 0).periodo.al }}
+<p>Le allerte sono una parte del lavoro del Gruppo. Tutta l'attività registrata, dal {{ time.AsTime $primo | time.Format ":date_long" }} al {{ time.AsTime $ultimo | time.Format ":date_long" }}, è nei <a href="{{ "open-data/" | relURL }}">dati aperti</a>:</p>
 <div class="table-responsive">
 <table class="table bilancio-prevenzione">
 <caption>Attività complessiva del Gruppo, non solo durante le allerte: dati provvisori del registro interventi, aggregati e anonimi.</caption>
 <thead>
-<tr><th scope="col">Indicatore</th><th scope="col">Valore</th></tr>
+<tr><th scope="col">Indicatore</th>{{ if eq (len .) 1 }}<th scope="col">Valore</th>{{ else }}{{ range . }}<th scope="col">{{ .anno }}{{ if eq .anno 2026 }} (dal 4 aprile){{ end }}</th>{{ end }}{{ end }}</tr>
 </thead>
 <tbody>
-<tr><th scope="row" class="text-body">Interventi registrati</th><td>{{ index $i "Interventi registrati" | lang.FormatNumber 0 }}</td></tr>
-<tr><th scope="row" class="text-body">Ore di intervento</th><td>{{ index $i "Ore di intervento totali" | lang.FormatNumber 0 }}</td></tr>
-<tr><th scope="row" class="text-body">Volontari con almeno un intervento</th><td>{{ index $v "Volontari con almeno un intervento" | lang.FormatNumber 0 }}</td></tr>
-<tr><th scope="row" class="text-body">Presenze dei volontari agli interventi</th><td>{{ index $v "Presenze dei volontari agli interventi" | lang.FormatNumber 0 }}</td></tr>
+{{- $c := . }}
+{{- range $chiavi }}{{ $k := . }}
+<tr><th scope="row" class="text-body">{{ replace $k " totali" "" }}</th>{{ range $c }}<td>{{ index .dati $k | lang.FormatNumber 0 }}</td>{{ end }}</tr>
+{{- end }}
 </tbody>
 </table>
 </div>

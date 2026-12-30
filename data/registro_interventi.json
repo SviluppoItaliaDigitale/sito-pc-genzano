@@ -1,6 +1,9 @@
 {
-  "nota": "Numeri dei rapporti approvati già conteggiati negli open data. Lo scrivono gli script degli open data interventi: non modificare a mano.",
+  "nota": "Numeri dei rapporti approvati già conteggiati negli open data, per anno della data di inizio. Lo scrivono gli script degli open data interventi: non modificare a mano.",
   "conteggiati": {
     "2026": "1-190, 192-266"
-  }
+  },
+  "annullati": [
+    "191/2026"
+  ]
 }

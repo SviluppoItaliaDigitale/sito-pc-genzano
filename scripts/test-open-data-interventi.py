@@ -61,9 +61,13 @@ def export(righe, membri=None, senza=None, ritocca=0):
     wb.save("export.xlsx")
 
 
+OGGI = ["2026-12-31"]           # il giorno finto in cui girano gli script
+
+
 def lancia(script, *args):
     p = subprocess.run([sys.executable, os.path.join(QUI, script), "export.xlsx", *args],
-                       capture_output=True, text=True)
+                       capture_output=True, text=True,
+                       env={**os.environ, "OPEN_DATA_OGGI": OGGI[0]})
     return p.returncode, p.stdout + p.stderr
 
 
@@ -75,14 +79,19 @@ def delta(*a):
     return lancia("aggiorna-open-data-delta.py", *a)
 
 
-def leggi(nome):
-    with open(f"static/open-data/{nome}.json", encoding="utf-8") as fp:
+def leggi(nome, anno=2026):
+    with open(f"static/open-data/{nome}-{anno}.json", encoding="utf-8") as fp:
         return json.load(fp)
 
 
-def stato():
+def grafici(anno=2026):
+    with open(gen.dati_grafici(anno), encoding="utf-8") as fp:
+        return json.load(fp)
+
+
+def stato(anno=2026):
     """Tutti i valori pubblicati che contano, in un dizionario."""
-    s, v = leggi("statistiche-interventi"), leggi("statistiche-volontari")["dati"]
+    s, v = leggi("statistiche-interventi", anno), leggi("statistiche-volontari", anno)["dati"]
     with open(gen.REGISTRO, encoding="utf-8") as fp:
         reg = json.load(fp)["conteggiati"]
     return {"n": s["dati"]["Interventi registrati"], "ore": s["dati"]["Ore di intervento totali"],
@@ -90,8 +99,8 @@ def stato():
             "mezzi": s["dati"]["Automezzi impiegati (distinti)"],
             "attivi": v["Volontari con almeno un intervento"],
             "presenze": v["Presenze dei volontari agli interventi"],
-            "tip": {x["tipologia"]: x["numero_interventi"] for x in leggi("interventi-per-tipologia")["dati"]},
-            "al": s["periodo"]["al"], "ultimo": s["periodo"]["ultimo_numero"], "reg": reg}
+            "tip": {x["tipologia"]: x["numero_interventi"] for x in leggi("interventi-per-tipologia", anno)["dati"]},
+            "dal": s["periodo"]["dal"], "al": s["periodo"]["al"], "ultimo": s["periodo"]["ultimo_numero"], "reg": reg}
 
 
 def impronta():
@@ -108,8 +117,8 @@ def prova(nome, cond, dettaglio=""):
     print(("OK   " if cond else "ERRORE ") + nome + ("" if cond else f"\n{dettaglio}"))
 
 
-def atteso(**k):
-    s = stato()
+def atteso(anno=2026, **k):
+    s = stato(anno)
     diff = {c: (s[c], v) for c, v in k.items() if s[c] != v}
     if diff:
         print(f"  trovato/atteso: {diff}")
@@ -141,7 +150,7 @@ def prove():
           "esclusi perché non approvati: 2" in out and "4/2026" in out and "5/2026" in out, out)
     export([r[:1] + ["  APPROVATO "] + r[2:] for r in BASE])
     prova("stato scritto con maiuscole e spazi diversi", genera()[0] == 0 and atteso(**base))
-    g = json.load(open(gen.DATI_GRAFICI, encoding="utf-8"))
+    g = grafici()
     prova("grafici sulle stesse righe", sum(x["n"] for x in g["giorni"]) == 3
           and g["serie"]["mesi"]["misure"][2]["valori"] == [4, 4, 2], str(g["serie"]["mesi"]))
 
@@ -166,7 +175,7 @@ def prove():
     export(BASE + [rapporto("3/2026", "2026-06-01", chi=(B,), ore="9 ore")])
     rifiuta("stesso numero con dati diversi", "dati diversi: 3/2026")
     export(BASE[1:])
-    rifiuta("export filtrato o vecchio passato al generatore", "già conteggiati (1/2026)")
+    rifiuta("export filtrato o vecchio passato al generatore", "già conteggiati nel 2026 (1/2026)")
     export([rapporto("4/2026", "2026-06-02", ATTESA)])
     rifiuta("nessun rapporto approvato", "Nessun rapporto approvato")
     export(BASE + [rapporto("boh", "2026-06-02")])
@@ -210,11 +219,11 @@ def prove():
     tardivo = [r if i != 1 else SI for i, r in enumerate(attesa4)]
     export([BASE[1], tardivo, cinque])
     rifiuta("tardiva: volontario mai visto, chiede", "--volontari-nuovi", delta)
-    rc, out = delta("--volontari-nuovi", "1")
+    rc, out = delta("--volontari-nuovi", "2026=1")
     dopo4 = dict(n=5, ore=9.5, km=45, attivi=4, presenze=9, ultimo="5/2026", al="2026-06-05", reg={"2026": "1-5"})
     prova("tardiva: il delta la recupera", rc == 0 and atteso(**dopo4), out)
     prima = impronta()
-    delta("--volontari-nuovi", "1")
+    delta("--volontari-nuovi", "2026=1")
     prova("tardiva: una volta sola", impronta() == prima)
     export(BASE + [tardivo, cinque])
     prova("tardiva: il cumulativo dà gli stessi totali", genera()[0] == 0 and atteso(**dopo4))
@@ -234,46 +243,138 @@ def prove():
     # delta senza registro coerente
     os.rename(gen.REGISTRO, "via")
     export([BASE[1], cinque])
-    rifiuta("registro mancante: il delta chiede un cumulativo", "serve un export cumulativo", delta)
+    rifiuta("registro mancante: il delta chiede un cumulativo", "serve un export completo", delta)
     os.rename("via", gen.REGISTRO)
 
-    # cambio d'anno
-    tutti = BASE + [tardivo, cinque,
-                    rapporto("6/2026", "2026-12-31", ora="22:00", ore="5 ore"),
-                    rapporto("7/2026", "2027-01-01"),       # numero 2026, data 2027
-                    rapporto("1/2027", "2027-01-01"),
-                    rapporto("2/2027", "2026-12-31")]       # numero 2027, data 2026
-    export(tutti)
+    export(BASE + [tardivo, cinque])
+    rifiuta("export completo passato al delta", "è COMPLETO", delta)
+    export(BASE + [tardivo, cinque, rapporto("8/2026", "2026-06-08")])
+    rifiuta("buco nella numerazione: si chiede", "mancano 6/2026, 7/2026")
+    rc, out = genera("--rapporto-annullato", "6/2026", "--rapporto-annullato", "7/2026")
+    prova("buco confermato come annullato", rc == 0 and atteso(n=6, reg={"2026": "1-5, 8"}), out)
+    export(BASE + [tardivo, cinque, rapporto("8/2026", "2026-06-08"), rapporto("9/2026", "2026-06-09")])
+    prova("gli annullati confermati si ricordano", genera()[0] == 0 and atteso(n=7))
+
+
+def prove_anni():
+    """31 dicembre 2026 - gennaio 2027: due anni, due gruppi di file."""
+    vecchi = [f"static/open-data/{n}.{e}" for n in gen.DATASET for e in ("csv", "json")]
+
+    def legge(f):
+        with open(f, "rb") as fp:
+            return fp.read()
+
+    def del2026():
+        return [legge(f) for f in vecchi] + [legge(gen.dati_grafici(2026))]
+
+    OGGI[0] = "2026-12-31"
+    quattro = rapporto("4/2026", "2026-12-30", ATTESA, chi=(A, C))
+    sera = rapporto("5/2026", "2026-12-31", ora="22:00", ore="5 ore")     # finisce il 1° gennaio
+    export(BASE + [quattro, sera])
     rc, out = genera()
-    g = json.load(open(gen.DATI_GRAFICI, encoding="utf-8"))
-    per_giorno = {x["d"]: x["n"] for x in g["giorni"]}
-    prova("anno: vale la data di inizio, anche a cavallo della mezzanotte",
-          rc == 0 and per_giorno["2026-12-31"] == 2 and per_giorno["2027-01-01"] == 2, out)
-    prova("anno: numero e data incoerenti segnalati",
-          "7/2026 inizia il 2027-01-01" in out and "2/2027 inizia il 2026-12-31" in out
+    prova("31/12: solo il 2026", rc == 0 and atteso(n=4, al="2026-12-31", reg={"2026": "1-3, 5"})
+          and not os.path.exists(gen.dati_grafici(2027)), out)
+    prova("indirizzi senza anno identici ai file del 2026",
+          all(legge(f) == legge(f.replace(".", "-2026.")) for f in vecchi))
+    export(BASE + [quattro, sera, rapporto("6/2026", "2027-01-01")])
+    rifiuta("31/12: data nel futuro", "nel futuro nei rapporti approvati 6/2026")
+
+    # 1° gennaio, export dell'anno nuovo: il 2026 non si muove
+    OGGI[0] = "2027-01-01"
+    fermo = del2026()
+    sei = rapporto("6/2026", "2027-01-01", chi=(A,), ora="00:30")          # numero 2026, data 2027
+    uno = rapporto("1/2027", "2027-01-01", chi=(A, B), mezzi=CISTERNA)
+    export([sei, uno])
+    rc, out = genera()
+    nuovo = dict(n=2, ore=4.0, km=20, mezzi=2, attivi=2, presenze=3, dal="2027-01-01", al="2027-01-01",
+                 ultimo="1/2027", reg={"2026": "1-3, 5", "2027": "1, 6/2026"})
+    prova("1/1: export del solo 2027 apre il 2027", rc == 0 and atteso(2027, **nuovo), out)
+    prova("1/1: il 2026 resta identico al byte", del2026() == fermo)
+    prova("1/1: numero e data incoerenti segnalati", "6/2026 inizia il 2027-01-01" in out
           and "1/2027 inizia" not in out, out)
-    prova("anno: dopo 7/2026 viene 1/2027", atteso(ultimo="2/2027", reg={"2026": "1-7", "2027": "1-2"}))
-    tre = rapporto("3/2027", "2027-01-02")
-    export([tutti[-2], tre])
+    g = grafici(2027)
+    prova("1/1: grafici del 2027 dal 1° gennaio", len(g["giorni"]) == 1 and g["giorni"][0]["n"] == 2
+          and g["serie"]["mesi"]["etichette"] == ["Gennaio (fino al 1°)"], str(g["serie"]["mesi"]))
+    prova("1/1: niente file 2027 a un indirizzo senza anno", leggi("statistiche-interventi")["periodo"]["al"]
+          == json.loads(legge("static/open-data/statistiche-interventi.json"))["periodo"]["al"] == "2026-12-31")
+
+    # export misto completo, con approvazione tardiva del 2026 e un 2/2027 datato 31/12
+    OGGI[0] = "2027-01-03"
+    fermo27 = legge(gen.dati_grafici(2027)), legge("static/open-data/statistiche-interventi-2027.json")
+    quattro_ok = [r if i != 1 else SI for i, r in enumerate(quattro)]
+    export(BASE + [quattro_ok, sera, sei, uno])
+    rc, out = genera()
+    prova("misto: la tardiva aggiorna solo il 2026", rc == 0 and atteso(n=5, reg={
+        "2026": "1-5", "2027": "1, 6/2026"}) and "approvati in ritardo, aggiunti ora: 4/2026" in out
+          and fermo27 == (legge(gen.dati_grafici(2027)), legge("static/open-data/statistiche-interventi-2027.json")), out)
+    prima = impronta()
+    OGGI[0] = "2027-01-04"
+    genera()
+    prova("misto: rilanciato un altro giorno non cambia nessun file", impronta() == prima)
+    due = rapporto("2/2027", "2026-12-31")                                   # numero 2027, data 2026
+    tre = rapporto("3/2027", "2027-01-03", chi=(D,))
+    export(BASE + [quattro_ok, sera, sei, uno, due, tre])
+    rc, out = genera()
+    prova("misto: ogni rapporto nell'anno della sua data", rc == 0
+          and atteso(n=6, reg={"2026": "1-5, 2/2027", "2027": "1, 3, 6/2026"})
+          and atteso(2027, n=3, attivi=3, presenze=4)
+          and {x["d"]: x["n"] for x in grafici()["giorni"]}["2026-12-31"] == 2, out)
+
+    # export filtrato a cavallo d'anno: il delta aggiorna i due anni, ognuno per sé
+    OGGI[0] = "2027-01-08"
+    export([sera, uno, tre, rapporto("7/2026", "2026-12-31"), rapporto("4/2027", "2027-01-07", chi=(A, C))])
+    rifiuta("a cavallo: il generatore si ferma", "già conteggiati nel 2026")
+    rifiuta("a cavallo: volontario da chiarire nel 2027", "--volontari-nuovi 2027=N", delta)
+    rifiuta("a cavallo: troppi volontari dichiarati", "quelli da chiarire sono 1", delta,
+            "--volontari-nuovi", "2027=2")
+    rc, out = delta("--volontari-nuovi", "2027=1")
+    prova("a cavallo: il delta aggiorna due anni", rc == 0
+          and atteso(n=7, attivi=3) and atteso(2027, n=4, attivi=4, presenze=6, al="2027-01-07"), out)
+
+    # un rapporto già contato cambia anno: serve un export completo
+    export([rapporto("5/2026", "2027-01-01"), sei, uno, tre, rapporto("4/2027", "2027-01-07", chi=(A, C)), due])
+    rifiuta("spostato d'anno: il delta si ferma", "in un altro anno: 5/2026", delta)
+    export([rapporto("5/2026", "2027-01-01"), sei, uno, tre, rapporto("4/2027", "2027-01-07", chi=(A, C)),
+            rapporto("2/2027", "2027-01-02")])
+    rifiuta("spostato d'anno: il generatore vuole tutto il 2026", "che contenga tutto il 2026")
+
+    # primo import del 2027 con un export filtrato: niente domande, l'anno era vuoto
+    for f in os.listdir("static/open-data"):
+        if "2027" in f:
+            os.remove(os.path.join("static/open-data", f))
+    os.remove(gen.dati_grafici(2027))
+    gen.scrivi_registro({2026: gen.registro_da_file()[0][2026] - {(2027, 2)}, 2027: set()}, set())
+    export([rapporto("3/2027", "2027-01-05", chi=(A, B, C))])
     rc, out = delta()
-    prova("anno: export parziale del solo 2027", rc == 0 and atteso(n=10, ultimo="3/2027", al="2027-01-02"), out)
+    prova("primo import 2027 parziale", rc == 0 and atteso(2027, n=1, attivi=3, presenze=3,
+          dal="2027-01-01", al="2027-01-05"), out)
 
 
 def dati_del_sito():
-    """I dati pubblicati oggi: registro, dataset e grafici contano gli stessi interventi."""
-    n = leggi("statistiche-interventi")["dati"]["Interventi registrati"]
-    g = json.load(open(gen.DATI_GRAFICI, encoding="utf-8"))
-    prova(f"dati del sito: registro, dataset e grafici concordano ({n})",
-          len(gen.registro_da_file()) == n == sum(x["n"] for x in g["giorni"]))
+    """I dati pubblicati oggi: per ogni anno registro, dataset e grafici contano gli stessi interventi."""
+    contati, _ = gen.registro_da_file()
+    for anno, chiavi in contati.items():
+        n = leggi("statistiche-interventi", anno)["dati"]["Interventi registrati"]
+        g = sum(x["n"] for x in grafici(anno)["giorni"])
+        prova(f"dati del sito {anno}: registro, dataset e grafici concordano ({n})", len(chiavi) == n == g,
+              f"registro {len(chiavi)}, dataset {n}, grafici {g}")
+    uguali = True
+    for nome in gen.DATASET:
+        for est in ("csv", "json"):
+            with open(f"static/open-data/{nome}.{est}", "rb") as a, \
+                    open(f"static/open-data/{nome}-2026.{est}", "rb") as b:
+                uguali = uguali and a.read() == b.read()
+    prova("dati del sito: indirizzi senza anno uguali al 2026", uguali)
 
 
 if __name__ == "__main__":
     os.chdir(os.path.dirname(QUI))
     dati_del_sito()
-    with tempfile.TemporaryDirectory() as t:
-        os.chdir(t)
-        os.makedirs("data")
-        prove()
-        os.chdir("/")
+    for gruppo in (prove, prove_anni):
+        with tempfile.TemporaryDirectory() as t:
+            os.chdir(t)
+            os.makedirs("data")
+            gruppo()
+            os.chdir("/")
     print(f"\n{sum(esiti)} prove superate su {len(esiti)}")
     sys.exit(0 if all(esiti) else 1)

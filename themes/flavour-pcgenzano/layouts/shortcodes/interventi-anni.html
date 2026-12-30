@@ -1,0 +1,9 @@
+{{/* Statistiche degli interventi di /open-data/, un anno alla volta (30/12/2026).
+     I dati li scrivono scripts/genera-open-data-interventi.py e
+     aggiorna-open-data-delta.py, un gruppo di file per anno: qui non c'è nessun
+     numero scritto a mano. Un anno compare dalla mezzanotte italiana del suo
+     1° gennaio, alla prima build utile, anche se non ha ancora dati: in quel
+     caso la pagina lo dice. Il più recente sta in alto. Finché c'è solo il 2026
+     non servono i titoli degli anni. Uso: shortcode interventi-anni, senza parametri. */}}
+{{ $anni := partial "anni-interventi.html" . }}
+{{ range $anni }}{{ partial "interventi-anno.html" (dict "page" $.Page "posizione" $.Position "anno" . "conTitolo" (gt (len $anni) 1) "corrente" (eq . (index $anni 0))) }}{{ end }}

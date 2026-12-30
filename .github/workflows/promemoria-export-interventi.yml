@@ -1,7 +1,7 @@
 name: "📊 Promemoria export interventi (open data)"
 
-# Gli open data degli interventi (static/open-data/statistiche-interventi.json
-# e correlati) si aggiornano SOLO manualmente: serve scaricare l'export
+# Gli open data degli interventi (static/open-data/statistiche-interventi-AAAA.json
+# e correlati, un gruppo di file per anno) si aggiornano SOLO manualmente: serve scaricare l'export
 # cumulativo dal gestionale (login umano, non automatizzabile in CI) e
 # rilanciare scripts/genera-open-data-interventi.py. Senza un promemoria i
 # dati restano indietro di settimane (ad agosto 2026: fermi al 30/07 con
@@ -35,7 +35,8 @@ jobs:
       - name: "📅 Controlla l'età del dataset"
         id: eta
         run: |
-          AL=$(python3 -c "import json; print(json.load(open('static/open-data/statistiche-interventi.json'))['periodo']['al'] or '')")
+          # Dal 30/12/2026 ogni anno ha i suoi file: vale il giorno più recente fra tutti.
+          AL=$(python3 -c "import glob, json; print(max(json.load(open(f))['periodo']['al'] for f in glob.glob('static/open-data/statistiche-interventi-[0-9]*.json')))")
           TS=$(date -u -d "$AL" +%s 2>/dev/null || echo "")
           [ -n "$TS" ] && GIORNI=$(( ($(date -u +%s) - TS) / 86400 )) || GIORNI=999
           echo "al=$AL" >> "$GITHUB_OUTPUT"
@@ -54,8 +55,8 @@ jobs:
           Gli open data degli interventi sono fermi al **$AL** ($GIORNI giorni fa, soglia: 21).
 
           **Procedura (ripetibile, ~mezz'ora con Claude Code):**
-          1. Scarica l'export dal gestionale (file \`gcpc-genzano-di-roma_global_reports_*.xlsx\`) in \`~/Scaricati\` (lo script lo cerca anche sulla Scrivania e nell'archivio \`~/Documenti/Archivio-desktop/Protezione Civile Genzano\`), possibilmente **senza filtro di data** (cumulativo).
-          2. Se l'export è cumulativo lancia \`python3 scripts/genera-open-data-interventi.py\` (ricalcola i dataset aggregati e anonimi in \`static/open-data/\` e i dati dei grafici in \`data/open_data_interventi.json\`). Se invece è **parziale** (filtrato a un periodo) lancia \`python3 scripts/aggiorna-open-data-delta.py <file.xlsx>\`, che aggiunge ai dataset pubblicati e ai grafici solo gli interventi nuovi: mai rigenerare da un export filtrato, cancellerebbe i mesi precedenti.
+          1. Scarica l'export dal gestionale (file \`gcpc-genzano-di-roma_global_reports_*.xlsx\`) in \`~/Scaricati\` (lo script lo cerca anche sulla Scrivania e nell'archivio \`~/Documenti/Archivio-desktop/Protezione Civile Genzano\`), con tutto l'anno in corso (dal 1° gennaio). Se servono anche approvazioni tardive dell'anno prima, dal 1° gennaio di quell'anno. Prima guarda l'ultimo commento della issue «Interventi: controllo quotidiano»: un export già lavorato non si richiede di nuovo.
+          2. Lancia \`python3 scripts/genera-open-data-interventi.py\`: ricalcola gli anni che l'export contiene per intero (dataset aggregati e anonimi in \`static/open-data/\`, dati dei grafici in \`data/open_data_interventi_AAAA.json\`) e lascia stare gli altri. Conta solo i rapporti approvati. Se si ferma perché mancano rapporti già conteggiati, l'export è **parziale**: lancia \`python3 scripts/aggiorna-open-data-delta.py <file.xlsx>\`, che aggiunge solo gli interventi nuovi.
           3. In sessione Claude Code: **un articolo per ogni giornata di intervento non ancora raccontata**, datato all'intervento se esce entro il giorno dopo, altrimenti al giorno di uscita con i giorni degli interventi nel titolo (orari arrotondati, niente nomi/targhe per privacy, fonti giornalistiche a supporto, gate \`pc-article-reviewer\`). Le giornate già coperte da articoli esistenti non si duplicano. Per ogni giornata raccontata aggiungi la riga giorno → articolo in \`data/racconti_interventi.json\` (il generatore elenca le giornate ancora senza racconto).
           4. Build pulita → PR → merge → verifica deploy.
           5. Il file .xlsx NON va committato (contiene nomi dei volontari). Questa issue si chiude da sola al prossimo controllo, quando il dataset risulta fresco.
