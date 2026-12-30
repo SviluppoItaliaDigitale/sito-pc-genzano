@@ -1,7 +1,7 @@
 ---
 title: "Fuochi di Capodanno: come arrivare al primo gennaio senza farti male"
 date: 2026-11-25T00:03:00+01:00
-description: "Un video in 3D di poco più di un minuto sui fuochi di Capodanno: quali non comprare, come leggere l'etichetta, come stare a distanza e cosa fare se qualcuno si ferisce."
+description: "Fuochi di Capodanno, i consigli di prevenzione: che cosa non comprare, come leggere l'etichetta, come stare a distanza e cosa fare se qualcuno si ferisce."
 badge: "Prevenzione"
 canale: "approfondimenti"
 priorita: "normale"
@@ -14,7 +14,6 @@ allegati: []
 draft: false
 tts: true
 versione_facile: "2026-11-25-capodanno-petardi-video-3d-facile"
-social_video: "/video/2026-11-25-capodanno-petardi-video-3d.mp4"
 social_citazione: "Se un fuoco non esplode, non toccarlo e non riaccenderlo: segnalalo al 112."
 social_punti:
   - "Compra solo da rivenditori autorizzati, con il marchio CE e le istruzioni in italiano."
@@ -25,38 +24,11 @@ social_crediti: "Musica: «Born Of The Sky» di Scott Buckley (scottbuckley.com.
 social: false
 ---
 
-Ultima sera dell'anno ai Castelli: in piazza si aspetta la mezzanotte e in molte case c'è una confezione di petardi pronta sul tavolo. È la scena di un **video in 3D di circa un minuto e venti secondi**: in poche mosse, come arrivare al primo gennaio senza farti male e senza far male agli altri, animali compresi.
+**Il video di questa pagina è sospeso fino al 2 gennaio 2027.** In questi giorni a Genzano vale l'ordinanza del Sindaco sui fuochi d'artificio: qui restano i consigli di prevenzione scritti.
 
-Il video ha una voce che legge e i sottotitoli sempre visibili, così si capisce anche senza audio. Le indicazioni di prevenzione sono scritte anche in questa pagina.
+Ultima sera dell'anno ai Castelli: in piazza si aspetta la mezzanotte e in molte case c'è una confezione di petardi pronta sul tavolo. Ecco come arrivare al primo gennaio senza farti male e senza far male agli altri, animali compresi.
 
-**A Genzano, il 31 dicembre 2026 e il 1 gennaio 2027**, vale l'[ordinanza del Sindaco n. 30](/comunicazioni/2026-12-30-capodanno-petardi-sicurezza/): vieta i fuochi in luogo pubblico, e in luogo privato se le ricadute arrivano su luoghi pubblici o su proprietà altrui. Il video contiene indicazioni sull'accensione: non seguirle dove l'ordinanza vieta i fuochi. La scelta più sicura è **non usare botti**.
-
-{{< video src="/video/2026-11-25-capodanno-petardi-video-3d.mp4"
-          poster="/video/2026-11-25-capodanno-petardi-video-3d-poster.webp"
-          verticale="true"
-          titolo="Video con voce e sottotitoli: fuochi di Capodanno, come arrivare al primo gennaio senza farti male"
-          caption="Fuochi di Capodanno: come arrivare al primo gennaio senza farti male. Le scene sono illustrazioni, non riprese reali. Video: Gruppo Comunale Volontari di Protezione Civile di Genzano di Roma." >}}
-
-Lo stesso video in formato orizzontale, per il computer, la televisione o la proiezione: [scarica il video orizzontale (MP4)](/video/2026-11-25-capodanno-petardi-video-3d-16x9.mp4).
-
-<details class="faq-item">
-<summary><strong>Trascrizione del video</strong></summary>
-
-Fuochi d'artificio a Capodanno: come arrivare al primo gennaio senza farti male.
-
-Compra solo da rivenditori autorizzati, con il marchio CE sulla confezione. Mai botti illegali o fatti in casa: sono imprevedibili. Leggi l'etichetta in italiano: categoria, età minima e distanza di sicurezza. I petardi non si vendono ai minori di 18 anni.
-
-Controlla l'ordinanza del tuo Comune: può limitare o vietare i fuochi.
-
-Accendi all'aperto, lontano da persone, case e auto. Appoggia il fuoco a terra, mai in mano: accendi e allontanati subito. Se non esplode, non toccarlo e non riaccenderlo, neanche dopo ore: segnalalo al 112.
-
-Non lasciare mai soli i bambini vicino ai fuochi. Tieni gli animali in casa, finestre chiuse, e non lasciarli soli.
-
-Se qualcuno si ferisce, chiama il 112. Sulle bruciature, acqua fredda: niente burro, niente olio.
-
-Buon 1° gennaio. In emergenza: 112.
-
-</details>
+**A Genzano, il 31 dicembre 2026 e il 1 gennaio 2027**, vale l'[ordinanza del Sindaco n. 30](/comunicazioni/2026-12-30-capodanno-petardi-sicurezza/): vieta i fuochi in luogo pubblico, e in luogo privato se le ricadute arrivano su luoghi pubblici o su proprietà altrui. La scelta più sicura è **non usare botti**.
 
 ## Prima di comprare
 
@@ -101,10 +73,6 @@ Controlla se il **Comune** ha pubblicato un'**ordinanza** per il Capodanno: può
 - Su una bruciatura metti **acqua fredda**. Non usare burro né olio: trattengono il calore e favoriscono le infezioni.
 
 In emergenza chiama il **112**.
-
-Musica: «Born Of The Sky» di Scott Buckley ([scottbuckley.com.au](https://www.scottbuckley.com.au/)), con licenza [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), adattata per il video.
-
-Voce sintetica: modello distribuito con licenza Coqui Public Model License ([testo della licenza](https://huggingface.co/coqui/XTTS-v2/blob/main/LICENSE.txt)).
 
 ## Per approfondire
 

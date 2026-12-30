@@ -2,7 +2,7 @@
 title: "Fuochi di Capodanno: come non farti male"
 date: 2026-11-25T00:03:00+01:00
 draft: false
-description: "Un video di circa 1 minuto e 20 secondi sui fuochi di Capodanno. Quali non comprare, come stare lontano e cosa fare se qualcuno si fa male."
+description: "I consigli per i fuochi di Capodanno. Quali non comprare, come stare lontano e cosa fare se qualcuno si fa male."
 badge: "Prevenzione"
 priorita: "normale"
 autore: "Gruppo Comunale Volontari PC Genzano"
@@ -19,15 +19,9 @@ build:
   publishResources: true
 ---
 
-Questo è un **video di circa 1 minuto e 20 secondi**. Parla dei fuochi d'artificio e dei petardi di Capodanno. Il video ha una voce e le scritte. Lo capisci anche senza audio.
+**Il video di questa pagina non si vede fino al 2 gennaio 2027.** Qui trovi i consigli scritti.
 
-**Attenzione.** A Genzano, il 31 dicembre 2026 e il 1 gennaio 2027, il Comune vieta i fuochi nei luoghi pubblici. Li vieta anche nei luoghi privati, se le scintille o i pezzi cadono su luoghi pubblici o sulle cose degli altri. Il video parla anche di come si accendono i fuochi: non farlo dove è vietato. La cosa più sicura è **non usare i fuochi**.
-
-{{< video src="/video/2026-11-25-capodanno-petardi-video-3d.mp4"
-          poster="/video/2026-11-25-capodanno-petardi-video-3d-poster.webp"
-          verticale="true"
-          titolo="Video con voce e scritte: fuochi di Capodanno, come arrivare al primo gennaio senza farti male"
-          caption="Fuochi di Capodanno. Le scene sono disegni, non riprese vere. Video: Gruppo Comunale Volontari di Protezione Civile di Genzano di Roma." >}}
+**Attenzione.** A Genzano, il 31 dicembre 2026 e il 1 gennaio 2027, il Comune vieta i fuochi nei luoghi pubblici. Li vieta anche nei luoghi privati, se le scintille o i pezzi cadono su luoghi pubblici o sulle cose degli altri. La cosa più sicura è **non usare i fuochi**.
 
 ## Quando compri
 
