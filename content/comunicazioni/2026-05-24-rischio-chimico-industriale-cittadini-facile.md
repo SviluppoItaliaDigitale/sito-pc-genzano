@@ -39,7 +39,7 @@ Se senti che c'è un gas nell'aria:
 - **Entra in casa subito.**
 - **Chiudi tutte le porte e le finestre.**
 - **Spegni il condizionatore e la ventilazione.**
-- Se il gas è pesante, sali ai piani alti. Se è leggero, resta al piano terra.
+- Di solito è meglio salire ai piani alti. Ascolta le autorità: ti dicono che cosa fare.
 - **Ascolta la radio o la TV** per le notizie ufficiali.
 - **Non uscire** finché le autorità non dicono che è finita.
 

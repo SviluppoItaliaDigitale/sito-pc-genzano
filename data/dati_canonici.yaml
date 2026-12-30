@@ -1638,3 +1638,26 @@ dati:
     vietati:
       - regex: '(?i)\b(?:tre|3) fischi\b(?! in un minuto)|\bfischi\w* (?:tre|3) volte|\bsoffia\w* (?:tre|3) volte'
         perche: "La richiesta di soccorso è di sei segnali in un minuto (uno ogni 10 secondi); tre in un minuto sono la risposta di chi ha sentito (Regione Valle d'Aosta, CAI e Soccorso alpino, verificato il 25/12/2026)."
+
+  # Aggiunte il 30/12/2026: due indicazioni sbagliate dette a voce in un video e in un podcast.
+  - id: magnitudo-stima
+    dato: "La magnitudo di un terremoto è una stima"
+    valore: "si stima con i sismografi; scale diverse (ML, Mw, Md) possono dare valori leggermente diversi per lo stesso terremoto"
+    fonti:
+      - nome: "INGV Osservatorio Vesuviano, «Comprendere i Campi Flegrei»: «non esiste un unico valore numerico di magnitudo indipendente dal metodo»"
+        url: "https://www.ov.ingv.it/index.php/divulgazione/comprendere-i-campi-flegrei"
+    vietati:
+      - regex: '(?i)\b(?:ha|hanno) una sola magnitudo|magnitudo[^.\n]{0,60}\bun solo numero\b'
+        perche: "Per lo stesso terremoto le scale possono dare stime leggermente diverse (INGV, verificato il 30/12/2026)."
+
+  - id: nube-tossica-piano
+    dato: "A quale piano ripararsi se c'è una nube tossica"
+    valore: "di solito i piani alti, ma il piano dipende dalla sostanza e dalla situazione: si seguono le indicazioni delle autorità"
+    fonti:
+      - nome: "Dipartimento della Protezione Civile, linee guida per l'informazione alla popolazione, parte 2, pagine 45 e 51"
+        url: "https://www.protezionecivile.gov.it/static/20052ad37957f026e7d7ece33e7ea357/parte-2-linee-guida-linformazione-alla-popolazione.pdf#page=45"
+    vietati:
+      - regex: '(?i)\bpiù legger[oaie]\b[^.\n]{0,60}(?:restare in basso|piano basso|piano terra|cantina)|(?:piano terra|in basso)[^.\n]{0,30}se è più legger[oa]|se è leggero, resta al piano terra'
+        perche: "Chi è in casa non può sapere quale sostanza è uscita: il piano lo indicano le autorità (linee guida del Dipartimento, verificate il 30/12/2026)."
+        contesto: '(?i)gas|sostanza|nube'
+        finestra: 200

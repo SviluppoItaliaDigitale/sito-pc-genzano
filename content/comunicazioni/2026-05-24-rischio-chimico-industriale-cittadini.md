@@ -61,7 +61,7 @@ Queste informazioni sono disponibili nel **Piano di emergenza esterno** (PEE) re
 - **Chiuditi in casa** (shelter in place).
 - **Sigillare porte e finestre** con nastro adesivo e panni bagnati se serve.
 - **Spegnere impianti di aria condizionata** e ventilazione.
-- **Salire ai piani alti** se la sostanza è più pesante dell'aria (propano, cloro); rimanere al piano terra se è più leggera (ammoniaca, metano).
+- **Di solito salire ai piani alti**: molti gas pericolosi, come il cloro, sono più pesanti dell'aria e ristagnano in basso. Il piano giusto però dipende dalla sostanza e dalla situazione: segui le indicazioni delle autorità.
 - **Ascoltare la radio** per comunicazioni ufficiali.
 - **Non uscire** finché non è dato il cessato allarme.
 

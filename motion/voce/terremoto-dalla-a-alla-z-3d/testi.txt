@@ -108,7 +108,7 @@ L'intensità, invece, misura gli effetti:
 che cosa sentono le persone e che cosa succede agli edifici.
 In Italia si usa la scala Mercalli-Cancani-Sieberg, con dodici gradi:
 dal primo, avvertito solo dagli strumenti, al dodicesimo, la distruzione totale.
-Così ogni terremoto ha una sola magnitudo, ma tante intensità:
+Così ogni terremoto ha diverse intensità:
 più alte vicino all'epicentro, più basse lontano, e diverse secondo il terreno e gli
 edifici.
 Anche tu puoi aiutare: se senti una scossa, rispondi al questionario «Hai sentito il
