@@ -120,7 +120,7 @@ Oltre ai dataset del Gruppo, queste sono le fonti aperte ufficiali utili per inq
 - **[Open Data dei Vigili del Fuoco](https://opendata.vigilfuoco.it/)** — statistiche e dataset del Corpo Nazionale sugli interventi di soccorso.
 - **[INGV — terremoti](https://terremoti.ingv.it/)** — eventi sismici in tempo reale (servizio FDSN, open data). Alimentano le schede *Terremoti* e *Vulcani* del nostro [cruscotto del territorio](/cruscotto/).
 - **[EFFIS — Copernicus](https://forest-fire.emergency.copernicus.eu/)** — incendi boschivi in Europa (focolai da satellite, aree bruciate). Stessa fonte della scheda *Incendi* del [cruscotto](/cruscotto/).
-- **[ARPA Lazio — Qualità dell'aria](https://qa.arpalazio.net/)** — mappe ufficiali di previsione di PM10, NO₂, ozono e polveri sahariane per il Lazio. Stessa fonte della scheda *Aria* del [cruscotto](/cruscotto/).
+- **[ARPA Lazio — Qualità dell'aria](https://www.arpalazio.it/immagini-previsioni-aria)** — mappe ufficiali di previsione di PM10, NO₂, ozono e polveri sahariane per il Lazio. Stessa fonte della scheda *Aria* del [cruscotto](/cruscotto/).
 
 ### Catalogo nazionale
 
