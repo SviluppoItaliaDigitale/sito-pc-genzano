@@ -8,7 +8,8 @@ let falliti = 0; const ok = (c, m) => { if (!c) { console.log('NO  ' + m); falli
 const GL = ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'];
 (async () => {
   const b = await chromium.launch({ args: GL });
-  for (const [w, h] of [[1024, 768], [900, 700], [375, 740], [844, 390], [667, 375]]) {
+  /* i cinque schermi si provano insieme: uno dopo l'altro la prova superava i 20 minuti (30/12/2026) */
+  await Promise.all([[1024, 768], [900, 700], [375, 740], [844, 390], [667, 375]].map(async ([w, h]) => {
     const c = await b.newContext({ viewport: { width: w, height: h }, hasTouch: true }), p = await c.newPage(), errori = [];
     p.setDefaultTimeout(120000);
     p.on('pageerror', (e) => errori.push(e.message)); p.on('console', (m) => m.type() === 'error' && errori.push(m.text().slice(0, 200))); p.on('response', (r) => { if (r.status() > 399) errori.push(r.status() + ' ' + r.url()); });
@@ -45,7 +46,7 @@ const GL = ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swifts
     const scene = await p.evaluate(() => { const g = (i) => document.getElementById(i), n = (id) => P.Z.findIndex((z) => z.id === id), e = [], av = () => document.querySelector('#targhe .avviso').textContent;
       P.vai(n('gas')); P.avanza(1); if (!/pericolo/.test(av())) e.push('gas: ' + av()); P.attiva(n('gas'), 1); P.avanza(9); if (!/pulita/.test(av())) e.push('gas alla fine: ' + av());
       P.vai(n('ricovero')); const zone = new Set(); for (let i = 0; i < 7; i++) { g('due').click(); P.avanza(.2); zone.add(g('faseV').textContent); } if (zone.size !== 7) e.push('zone del campo: ' + zone.size); g('due').click(); if (g('faseV').textContent) e.push('il giro del campo non torna all\'inizio');
-      P.vai(n('neve')); g('due').click(); P.avanza(36); if (!/^Ritrovato!/.test(g('faseV').textContent) || !/consegna all’ambulanza in zona accessibile/.test(g('faseV').textContent)) e.push('valanga: ' + g('faseV').textContent); g('due').click();
+      P.vai(n('neve')); g('due').click(); P.avanza(36); if (!/^Ritrovato!/.test(g('faseV').textContent) || !/consegna ai sanitari dove l’ambulanza può arrivare/.test(g('faseV').textContent)) e.push('valanga: ' + g('faseV').textContent); g('due').click();
       P.vai(n('112')); P.attiva(n('112'), 1); P.avanza(8); P.attiva(n('112'), 0); P.avanza(12); if (P.Z[n('112')].q !== 0) e.push('i mezzi del 112 non tornano'); P.vai(null); return e; });
     ok(!scene.length, n + scene.join('; '));
     // sicurezza (30/12/2026): fermata la perdita non si esce, il cessato allarme lo comunicano le autorità; placche solo sul torace nudo; niente «sali ai piani alti» o uscita nel fumo senza condizioni
@@ -83,7 +84,7 @@ const GL = ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swifts
       v('scuola'); b(); P.avanza(60); o.push(/prova è finita/.test(t())); b(); P.avanza(2); o.push(/Suona l’allarme/.test(t())); P.vai(null); return o; });
       ok(r.every(Boolean), n + 'fine e ricominciamento di dispersi e scuola: ' + r.join()); }
     /* valanga: la persona passa dalla neve alla slitta, alla barella e nel vano; prima della partenza un sanitario è con lei e l'altro guida */
-    { const r = await p.evaluate(() => { P.vai(P.Z.findIndex((z) => z.id === 'neve')); document.getElementById('due').click(); let v, n = 0; const e = [], fino = (t) => { while ((v = P.valanga()).t < t && n++ < 400) P.avanza(.25); return v; };
+    { const r = await p.evaluate(() => { P.vai(P.Z.findIndex((z) => z.id === 'neve')); document.getElementById('due').click(); let v, n = 0; const e = [], fino = (t) => { while ((v = P.valanga()).t < t && n++ < 400) P.avanza(.25, 0); return v; };
       if (!fino(6).sullaSlitta) e.push('non è sulla slitta'); if (!fino(15.5).sullaBarella || v.sullaSlitta) e.push('non passa sulla barella'); fino(22.5); if (!v.nelVano || !v.sullaBarella || !v.persona || v.partita) e.push('nel vano senza sanitario o senza barella: ' + JSON.stringify(v)); if (!v.guida) e.push('nessuno va alla guida'); fino(30); if (!v.partita || v.aperta || v.persona) e.push('l’ambulanza non riparte chiusa'); P.vai(null); return e; });
       ok(!r.length, n + 'valanga: ' + r.join('; ')); }
     /* «Chi fa cosa?»: per ogni compito una divisa disegnata e un testo breve */
@@ -100,7 +101,7 @@ const GL = ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swifts
     ok(!piccoli.length, n + 'comandi piccoli: ' + piccoli.join(', '));
     ok(await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth), n + 'pagina più larga dello schermo');
     ok(!errori.length, n + errori.join(' | ')); await c.close();
-  }
+  }));
   
   { // persona dispersa: il recupero arriva in fondo anche se si preme il pulsante prima che partano i mezzi
     const c = await b.newContext({ viewport: { width: 700, height: 500 } }), p = await c.newPage(); p.setDefaultTimeout(120000);
