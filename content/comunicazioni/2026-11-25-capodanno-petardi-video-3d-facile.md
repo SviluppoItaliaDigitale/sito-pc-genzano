@@ -2,7 +2,7 @@
 title: "Fuochi di Capodanno: come non farti male"
 date: 2026-11-25T00:03:00+01:00
 draft: false
-description: "Un video di circa 1 minuto e 20 secondi sui fuochi di Capodanno. Quali comprare, dove accenderli e cosa fare se qualcuno si fa male."
+description: "Un video di circa 1 minuto e 20 secondi sui fuochi di Capodanno. Quali non comprare, come stare lontano e cosa fare se qualcuno si fa male."
 badge: "Prevenzione"
 priorita: "normale"
 autore: "Gruppo Comunale Volontari PC Genzano"
@@ -21,6 +21,8 @@ build:
 
 Questo è un **video di circa 1 minuto e 20 secondi**. Parla dei fuochi d'artificio e dei petardi di Capodanno. Il video ha una voce e le scritte. Lo capisci anche senza audio.
 
+**Attenzione.** A Genzano, il 31 dicembre 2026 e il 1 gennaio 2027, il Comune vieta i fuochi nei luoghi pubblici. Li vieta anche nei luoghi privati, se le scintille o i pezzi cadono su luoghi pubblici o sulle cose degli altri. Il video parla anche di come si accendono i fuochi: non farlo dove è vietato. La cosa più sicura è **non usare i fuochi**.
+
 {{< video src="/video/2026-11-25-capodanno-petardi-video-3d.mp4"
           poster="/video/2026-11-25-capodanno-petardi-video-3d-poster.webp"
           verticale="true"
@@ -35,22 +37,20 @@ Questo è un **video di circa 1 minuto e 20 secondi**. Parla dei fuochi d'artifi
 - Non comprare botti illegali o fatti in casa. Sono molto pericolosi.
 - I **petardi** non si vendono a chi ha meno di 18 anni.
 
-## Prima di accendere
+## Le regole del Comune
 
-Il Comune può **vietare** i fuochi. Guarda il sito del Comune.
+Il Comune può **vietare** i fuochi. A Genzano, il 31 dicembre 2026 e il 1 gennaio 2027, i fuochi sono vietati nei luoghi pubblici. Sono vietati anche nei luoghi privati, se le scintille o i pezzi cadono su luoghi pubblici o sulle cose degli altri.
 
-## Quando accendi
+## Stai lontano
 
-1. Leggi le istruzioni sulla scatola.
-2. Accendi i fuochi **all'aperto**. Stai lontano da persone, case e auto.
-3. Metti il fuoco **a terra**. Non tenerlo in mano.
-4. Accendi e vai subito lontano.
-
-Il fuoco non esplode? **Non toccarlo.** Non accenderlo di nuovo. Chiama il **112**.
+- La cosa più sicura è **non usare i fuochi**.
+- Non tenere mai un fuoco in mano.
+- Altre persone usano i fuochi? **Resta lontano.**
+- Vedi un fuoco a terra? **Non toccarlo e non raccoglierlo**, anche se sembra spento. Vai in un posto sicuro. Chiama il **112**.
 
 ## Bambini e animali
 
-- Non lasciare i bambini da soli vicino ai fuochi.
+- Tieni i bambini e i ragazzi lontani dai fuochi. Non devono usarli.
 - Tieni cani e gatti **in casa**. Chiudi le finestre. Stai con loro.
 
 ## Qualcuno si fa male

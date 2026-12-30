@@ -35,7 +35,7 @@ Ogni anno in Italia i petardi causano problemi:
 
 ## L'ordinanza del Sindaco
 
-Il 29 dicembre 2026 il Sindaco ha firmato una ordinanza. L'ordinanza è una regola ufficiale. Vale il 31 dicembre 2026 e il 1 gennaio 2027.
+Il 29 dicembre 2026 il Sindaco ha firmato un'ordinanza. L'ordinanza è una regola ufficiale. Vale il 31 dicembre 2026 e il 1 gennaio 2027.
 
 L'ordinanza vieta:
 
@@ -64,25 +64,25 @@ I petardi si comprano solo dai 18 anni.
 
 Non comprare mai petardi senza etichetta CE. Non comprare mai petardi ai mercati abusivi. Sono i più pericolosi.
 
-## Dove e come usare i petardi
+## Stai lontano dai petardi
 
-Usa i petardi in spazio aperto. Stai lontano dalle case, dalle auto e dalle persone. Leggi sull'etichetta la distanza giusta. Stai lontano dagli alberi. Stai lontano dalle auto e dai garage.
+La cosa più sicura è **non usare i petardi**.
 
 Non usare mai petardi:
 
-- dai balconi
-- in casa, se l'etichetta dice solo spazi aperti
+- dove l'ordinanza li vieta
+- dai balconi o in casa
+- vicino a persone, animali, case, auto e alberi
 - tenendoli in mano
-- verso le persone
-- con l'alcol
+- dopo aver bevuto alcolici
 
-Leggi sempre le istruzioni sulla confezione. Appoggia il petardo a terra. Accendilo e allontanati subito. Tieni un secchio d'acqua vicino.
+Altre persone usano i fuochi? Resta lontano. Porta lontano anche i bambini e gli animali.
 
-Se un petardo non scoppia, non toccarlo. Non accenderlo di nuovo. Chiama il 112.
+Vedi un petardo a terra? Non avvicinarti. Non toccarlo. Non raccoglierlo, anche se sembra spento. Può ancora scoppiare. Vai in un posto sicuro e chiama il 112.
 
 ## I bambini e i petardi
 
-I bambini non comprano petardi. Non lasciarli mai soli vicino ai fuochi. Spiega ai bambini i rischi. Non fare gare di chi spara più forte.
+I bambini e i ragazzi non accendono i botti e non li tengono in mano. Tienili lontani da chi usa i fuochi. Spiega ai bambini i rischi. Insegna a non toccare un botto caduto a terra.
 
 ## Gli animali domestici
 
@@ -102,13 +102,13 @@ Se il tuo cane o gatto scappa per paura, chiama subito il canile municipale. Con
 
 **Ustione da petardo**: metti subito acqua fresca corrente per almeno 20 minuti. Non usare burro, olio, ghiaccio o dentifricio. Copri con una garza pulita.
 
-**Mano o dito colpiti dall'esplosione**: non togliere nulla dalla ferita. Premi con un panno pulito. Chiama il 112, il numero unico di emergenza.
+**Mano o dito colpiti dall'esplosione**: chiama il 112, il numero unico di emergenza. Premi con un panno pulito sulla ferita. Non togliere nulla dalla ferita e non premere sopra l'oggetto: premi intorno. Non muovere la mano ferita.
 
 **Occhio colpito**: non strofinare l'occhio. Coprilo con una benda senza premere. Vai subito al pronto soccorso.
 
 ## Come chiamare il 112
 
-Il 112 è il numero unico di emergenza. È gratis. Funziona sempre. Dì all'operatore:
+Il 112 è il numero unico di emergenza. È gratis. Funziona sempre. Di' all'operatore:
 
 - dove sei (via, numero civico)
 - cosa è successo
@@ -120,14 +120,16 @@ Non riagganciare finché l'operatore non te lo dice.
 
 I petardi possono causare incendi. Se vedi un incendio:
 
+- allontanati dal fuoco
 - chiama subito il 112
+- non buttare acqua sulle prese elettriche
 - esci dall'edificio
 - non tornare indietro
 - aspetta i vigili del fuoco
 
 ## La Protezione Civile di Genzano
 
-La sera del 31 dicembre siamo pronti. Lavoriamo con la Polizia Locale e i Vigili del Fuoco. Non siamo un numero di emergenza. In caso di emergenza chiama sempre il 112.
+I volontari intervengono se il Comune li chiama. Non siamo un numero di emergenza. In caso di emergenza chiama sempre il 112.
 
 ## Per festeggiare in sicurezza
 

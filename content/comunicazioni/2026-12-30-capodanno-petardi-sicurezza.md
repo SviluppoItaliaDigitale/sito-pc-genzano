@@ -1,7 +1,7 @@
 ---
 title: "Capodanno e petardi: sicurezza e rispetto"
 date: 2026-12-30T00:01:00+01:00
-description: "Capodanno e botti a Genzano: che cosa vieta l'ordinanza del Sindaco del 29 dicembre 2026, le sanzioni, le regole d'uso e che cosa fare in caso di ferite."
+description: "Capodanno e botti a Genzano: che cosa vieta l'ordinanza del Sindaco del 29 dicembre 2026, le sanzioni, come stare a distanza e che cosa fare in caso di ferite."
 badge: "Prevenzione"
 canale: "approfondimenti"
 priorita: "normale"
@@ -18,7 +18,7 @@ versione_facile: "2026-12-30-capodanno-petardi-sicurezza-facile"
 draft: false
 ---
 
-**30 dicembre 2026**. **Domani** è **Capodanno**. I **petardi** e i **fuochi d'artificio** fanno parte della tradizione italiana, ma ogni anno causano **infortuni**, **incendi**, **feriti** tra persone e **danni** agli animali. Le **regole** e il **buon senso** devono essere la **guida**.
+**30 dicembre 2026**. **Domani** è **Capodanno**. I **petardi** e i **fuochi d'artificio** fanno parte della tradizione italiana, ma ogni anno causano **infortuni**, **incendi** e **danni** agli animali. Le **regole** e il **buon senso** devono essere la **guida**.
 
 ## I numeri del problema
 
@@ -55,7 +55,6 @@ La Polizia Locale e le altre forze di polizia controllano il rispetto dell'ordin
 
 ### Sanzioni
 - chi non rispetta l'ordinanza del Sindaco rischia una **sanzione amministrativa** da 25 a 500 euro, salvo che la legge preveda altro (art. 7-bis del D.Lgs. 267/2000);
-- **sequestro** del materiale;
 - vendere o fabbricare fuochi non riconosciuti o senza marcatura CE è un **reato**.
 
 ## Categorie di petardi
@@ -96,53 +95,42 @@ Le età minime le fissa il D.Lgs. 123/2015 (art. 5):
 
 **Non fidarti**: sono i più **pericolosi**.
 
-## Regole d'uso
+## Distanza e prevenzione
 
-### Dove
-- **all'aperto**, lontano da case, auto e persone, alla distanza minima di sicurezza scritta sull'etichetta;
-- **lontano** da alberi (incendi boschivi!);
-- **lontano** da auto, garage, finestre;
-- **mai** da balconi o terrazzi con altre costruzioni vicine;
-- **mai** verso persone o animali.
+**La scelta più sicura è non usare botti.** Per i prodotti consentiti valgono solo le istruzioni e le distanze che il produttore scrive sull'etichetta: questa pagina non le sostituisce.
 
-### Quando
-- **rispetta** i divieti dell'ordinanza del Comune: il 31 dicembre e il 1 gennaio i fuochi non si usano in luogo pubblico né dove le ricadute arrivano su strade, piazze o proprietà altrui;
-- **non** accendere i fuochi quando c'è vento.
+### Che cosa non fare
+- **non usare** fuochi dove l'ordinanza li vieta: il 31 dicembre e il 1 gennaio in luogo pubblico, e in luogo privato se le ricadute arrivano su strade, piazze o proprietà altrui;
+- **mai** da balconi, terrazzi o al chiuso, e mai vicino ad alberi, case, auto e garage;
+- **mai** con il vento;
+- **mai** in mano o in tasca, e mai verso persone o animali;
+- **mai** modificare un prodotto, unirne più di uno o usarne uno rovinato;
+- **mai** dopo aver bevuto alcolici: rallentano i riflessi e tolgono giudizio;
+- **mai** darli ai bambini e ai ragazzi: tienili a distanza.
 
-### Come
-- **leggi le istruzioni** sull'etichetta;
-- **non** modificare i petardi;
-- **appoggia** il fuoco su una superficie piana, accendi e allontanati subito;
-- **se non si accende** o non esplode, non toccarlo e non riaccenderlo, neanche dopo ore: segnalalo al 112;
-- **usa** un accendino a distanza o una torcia;
-- **tieni** pronti secchio d'acqua o estintore;
-- **niente** alcol (rallenta riflessi, toglie giudizio).
+### Se altri usano i fuochi vicino a te
+- **resta lontano** e porta lontano bambini, anziani e animali;
+- **guarda** lo spettacolo da un luogo riparato, non da sotto o da vicino.
 
-### Mai
-- **in mano** (mai!);
-- **in tasca** (mai!);
-- **al chiuso**, se l'etichetta dice «da usarsi soltanto in spazi aperti»: segui sempre l'etichetta;
-- **sparati uno dietro l'altro velocemente**;
-- **verso** persone;
-- **bambini** senza supervisione adulta diretta;
-- **se il petardo** sembra difettoso.
+### Botti a terra
+- **non avvicinarti** a un botto che non si è acceso o non è esploso, neanche dopo ore;
+- **non toccare**, non spostare e non raccogliere ciò che resta a terra, anche se sembra spento: da fuori non si riconosce un botto inesploso;
+- **tieni lontane** le altre persone e segnalalo al **112** da un luogo sicuro.
 
 ## Sicurezza in casa
 
 ### Prepararsi
 - **finestre chiuse** durante lo sparo (fumi, polveri, schegge);
 - **tende** ignifughe o tenute lontane da balconi;
-- **estintore** in casa se possibile;
-- **secchio** d'acqua pronto su balcone;
+- **estintore** in casa, se sai usarlo;
 - **telefono** a portata per chiamare 112 in emergenza.
 
 ### Bambini e adolescenti
-- **MAI** da soli con petardi;
-- **sotto i 14 anni** nessun fuoco d'artificio si può comprare; i petardi solo dai 18 anni;
-- **mai lasciarli soli** vicino ai fuochi;
+- **vigila** perché non usino né tengano botti e fuochi d'artificio, come raccomanda l'ordinanza;
+- **sotto i 14 anni** nessun fuoco d'artificio si può comprare né ricevere; i fuochi F2 e i petardi solo dai 18 anni;
+- **tienili a distanza** da chi usa i fuochi;
 - **spiega** i rischi concreti;
-- **mostra** come si usano correttamente;
-- **niente accensioni** competitive.
+- **insegna** a non toccare mai un botto caduto a terra o inesploso: si avvisa un adulto.
 
 ### Anziani
 - **fragilità** sensoriali (orecchi, occhi);
@@ -187,10 +175,7 @@ Se il tuo cane/gatto **scappa** per paura:
 - **boschi** castellani: fauna in ricovero invernale.
 
 ### Rispetto
-- **evita** lo sparo in zone naturali;
-- **parchi**: divieto spesso ribadito;
-- **lago**: non sparare verso acqua;
-- **boschi**: rischio incendio + disturbo fauna.
+Parchi, lago e boschi: **nessun fuoco d'artificio**. Si rischiano incendi e si spaventano gli animali.
 
 ## In caso di infortunio
 
@@ -203,10 +188,10 @@ Se il tuo cane/gatto **scappa** per paura:
 - **non** bucare eventuali bolle.
 
 **Trauma da esplosione** (soprattutto mani):
-- **non** rimuovere oggetti conficcati;
-- **comprimi** con un panno per fermare l'emorragia;
-- **solleva** la parte;
-- **chiama il 112 immediatamente**.
+- **chiama il 112 immediatamente** e segui le indicazioni dell'operatore;
+- **premi** con un panno pulito direttamente sulla ferita che sanguina;
+- **non** rimuovere oggetti conficcati e non premere sopra di loro: premi intorno;
+- **non** muovere né raddrizzare una mano o un arto gravemente feriti.
 
 **Occhio colpito**:
 - **non strofinare**;
@@ -226,18 +211,19 @@ Se il tuo cane/gatto **scappa** per paura:
 - **petardi** che finiscono su balconi vicini;
 - **scintille** su vegetazione secca;
 - **fuochi** illegali in terreni incolti;
-- **mozziconi** di petardi raccolti e buttati prima dello spegnimento completo.
+- **residui** ancora caldi finiti fra i rifiuti o le foglie secche.
 
 ### Prevenzione
 - **balconi** sgombri da materiale infiammabile;
 - **vicini**: accordatevi per sorvegliarvi a vicenda;
-- **dopo** il Capodanno: raccogli tutti i residui;
+- **dopo** il Capodanno: non toccare e non raccogliere i botti rimasti a terra; allontana le persone e segnala quelli inesplosi o sospetti al 112 da un luogo sicuro;
 - **lago** e **boschi**: nessun fuoco.
 
 ### Se scoppia un incendio
-- **112** subito;
-- **valuta** se puoi spegnere senza rischi (estintore, acqua);
-- **altrimenti** evacua e aspetta i vigili del fuoco;
+- **allontanati** dal fuoco e chiama subito il **112**;
+- **non** fare interventi improvvisati: un estintore lo usa solo chi è addestrato, con l'estintore adatto e una via di fuga alle spalle;
+- **mai acqua** su impianti elettrici in tensione o su liquidi infiammabili;
+- **esci** e aspetta i vigili del fuoco in un luogo sicuro;
 - **non salire** sul tetto o sul balcone a rischio.
 
 ## La nostra presenza
@@ -248,16 +234,17 @@ La notte di Capodanno il **112** smista le chiamate a Vigili del Fuoco, soccorso
 ### Supporto
 - **interveniamo** solo se attivati dalle autorità;
 - **non sostituiamo** il 112;
-- **segnalazioni** ordinarie: attenderete;
+- **segnalazioni** non urgenti: possono richiedere più tempo;
 - **emergenze**: sempre al 112.
 
 ## Un'alternativa
 
 ### Luci al posto dei botti
-- **luminarie** sicure;
-- **bengala** e fontane a scintille in regola (in luogo aperto, seguendo l'etichetta);
-- **lanterne volanti** (attenzione: vietate in molti comuni per rischio incendi);
+- **luminarie** e luci elettriche a norma;
+- **torce** e luci a batteria per i bambini;
 - **proiezioni** luminose sulla casa.
+
+Le lanterne volanti non sono un'alternativa sicura: portano fiamme libere dove non si controllano.
 
 ### Esperienze
 - **cena in piazza** (dove organizzata);
