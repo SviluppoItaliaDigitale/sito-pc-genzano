@@ -1661,3 +1661,19 @@ dati:
         perche: "Chi è in casa non può sapere quale sostanza è uscita: il piano lo indicano le autorità (linee guida del Dipartimento, verificate il 30/12/2026)."
         contesto: '(?i)gas|sostanza|nube'
         finestra: 200
+
+  - id: incendio-fumo-via-di-fuga
+    dato: "Che cosa fare se il fumo riempie le scale o il corridoio"
+    valore: "si esce solo se la via è libera, bassi se nella stanza c'è fumo; dove il fumo riempie scale o corridoi non si entra: porta chiusa, panni bagnati nelle fessure, 112, finestra"
+    fonti:
+      - nome: "Vigili del fuoco e Ministero dell'Interno, pieghevole «Io sono sicuro»"
+        url: "https://www1.interno.gov.it/mininterno/export/sites/default/it/assets/files/20/0766_pieghevole_iosonosicuro.pdf"
+    # Nato il 30/12/2026: quiz, puzzle, un articolo e le procedure dicevano di
+    # strisciare nel fumo per uscire, perché in basso «l'aria è pulita».
+    vietati:
+      - regex: "(?i)\\bstrisci\\w*(?:\\*\\*)?\\s+(?:sul\\s+pavimento\\s+)?(?:sotto|nel|dentro)\\s+(?:il\\s+)?fumo"
+        perche: "Nel fumo non si entra: si esce solo se la via è libera, altrimenti si resta al chiuso e si chiama il 112."
+      - regex: "(?i)aria\\s+(?:è\\s+)?(?:più\\s+)?pulita"
+        perche: "In basso l'aria non è «pulita»: si sta bassi perché il fumo sale, ma solo verso un'uscita libera."
+        contesto: 'fumo'
+        finestra: 160

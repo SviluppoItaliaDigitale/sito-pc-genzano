@@ -221,9 +221,9 @@ No: la porta socchiusa non basta a disperdere il monossido. Il generatore si usa
 **Fonte:** [Cosa fare in caso di incendio in casa](/formazione/cosa-fare-in-caso-di/) e le [filastrocche della sicurezza](/formazione/storie-e-racconti/filastrocche-sicurezza/) per i più piccoli.
 
 <details class="faq-item">
-<summary><strong>Verifica: come si attraversa una stanza piena di fumo?</strong></summary>
+<summary><strong>Verifica: nella stanza entra fumo, che cosa fai?</strong></summary>
 
-Bassi, a quattro zampe, dove l'aria è più pulita, verso la porta o la finestra più vicina.
+Resti basso, perché il fumo sale. Se la via è libera esci e chiudi le porte. Se scale o corridoio sono pieni di fumo non li attraversi: chiudi la porta, chiami il 112 e ti fai vedere dalla finestra.
 
 </details>
 

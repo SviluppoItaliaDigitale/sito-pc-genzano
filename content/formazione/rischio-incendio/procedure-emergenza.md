@@ -121,8 +121,8 @@ Regole per gli occupanti:
 - **Chiudere** porte e finestre dietro di sé (se sicuro farlo)
 - **Portarsi al punto di raccolta**, mai tornare indietro
 - **Aiutare** persone con difficoltà (se possibile)
-- **Abbassarsi** verso il pavimento se c'è fumo (l'aria è più pulita)
-- **Bagnare un fazzoletto** per respirare attraverso il tessuto umido
+- **Abbassarsi** se nella stanza c'è fumo, perché il fumo sale, e coprire naso e bocca con un panno umido
+- **Non attraversare** scale o corridoi pieni di fumo: restare nella stanza, chiudere la porta, tappare le fessure con panni bagnati, chiamare il 112 e farsi vedere dalla finestra senza sporgersi
 
 ### 6. Punto di raccolta e appello
 

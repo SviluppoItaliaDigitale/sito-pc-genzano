@@ -100,10 +100,12 @@ Questo apparecchio suona un allarme se c'è monossido di carbonio in casa. Ma se
 ### Fumo in casa
 
 1. Non aprire le porte calde.
-2. Striscia sul pavimento sotto il fumo.
-3. Esci di casa.
-4. Chiama il 112.
+2. Se la via è libera, esci subito. Se nella stanza c'è fumo, resta basso.
+3. Chiudi le porte dietro di te.
+4. Da fuori chiama il 112.
 5. Non tornare dentro per nessun motivo.
+
+**Se le scale sono piene di fumo**, non entrare nel fumo. Resta in casa e chiudi la porta. Metti panni bagnati nelle fessure. Chiama il 112. Fatti vedere dalla finestra.
 
 ### Senti odore di gas
 
