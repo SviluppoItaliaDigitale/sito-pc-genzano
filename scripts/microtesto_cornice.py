@@ -162,6 +162,20 @@ def _strisce(W: int, H: int, s: int) -> tuple:
 def anno_inciso(img: Image.Image, corpo: int = 8, anni=range(2025, 2033)) -> tuple:
     """Legge l'anno della cornice già incisa: (anno, forza, distacco).
 
+    Pillow spazia le lettere in due modi, secondo le librerie della macchina che ha
+    fatto la grafica: se con quello di qui la cornice non si legge, si prova l'altro.
+    """
+    font = _font(corpo)
+    esito = _leggi_anno(img, corpo, list(anni), font)
+    if esito[0] is None and isinstance(font, ImageFont.FreeTypeFont):
+        semplice = font.font_variant(layout_engine=ImageFont.Layout.BASIC)
+        esito = max(esito, _leggi_anno(img, corpo, list(anni), semplice), key=lambda e: e[1])
+    return esito
+
+
+def _leggi_anno(img: Image.Image, corpo: int, anni: list, font) -> tuple:
+    """Una lettura con un carattere dato.
+
     Il testo della cornice è sempre lo stesso, quindi non serve indovinarlo: si
     confrontano i bordi dell'immagine con le strisce attese per ogni anno. La
     forza (0-1) dice se la cornice c'è. Il distacco vale 1 se nei punti in cui le
@@ -170,11 +184,10 @@ def anno_inciso(img: Image.Image, corpo: int = 8, anni=range(2025, 2033)) -> tup
     distingue (distacco sotto 0,3).
     """
     W, H = img.size
-    s, font = corpo + 4, _font(corpo)
+    s = corpo + 4
     if min(W, H) < 4 * s:
         return None, 0.0, 0.0
     lum = img.convert("RGB").convert("L")
-    anni = list(anni)
     segnale, maschere = [], {a: [] for a in anni}
     sfoca = ImageFilter.GaussianBlur(4)
     for box, giro in _strisce(W, H, s):
@@ -458,6 +471,14 @@ def prova() -> int:
             w = t / f"cover-{a}.webp"
             cornice_microtesto(Image.new("RGB", (1200, 630), (0, 51, 102)), anno=a).save(w, quality=45)
             attesa(anno_inciso(Image.open(w))[0] == a, f"WebP: l'anno {a} non si rilegge")
+        global _font
+        vero = _font   # una grafica fatta su una macchina che spazia le lettere nell'altro modo
+        _font = lambda c: vero(c).font_variant(layout_engine=ImageFont.Layout.BASIC)
+        try:
+            altra = cornice_microtesto(Image.new("RGB", (1200, 630), (0, 51, 102)), anno=2028)
+        finally:
+            _font = vero
+        attesa(anno_inciso(altra)[0] == 2028, "l'anno non si rilegge con l'altra spaziatura delle lettere")
         attesa(anno_inciso(Image.new("RGB", (1200, 630), (0, 51, 102)))[0] is None, "letta una cornice che non c'è")
         senza = t / "data-sbagliata.png"
         Image.new("RGB", (1080, 1350), (0, 51, 102)).save(senza)
