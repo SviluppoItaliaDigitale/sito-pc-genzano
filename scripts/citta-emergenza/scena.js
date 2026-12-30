@@ -393,8 +393,13 @@ const allAuto=gr(0,0,0,galle);nb(allAuto,b=>persona(b,0,.52,0,0,{k:'sed',c:'#f2b
 const allPax=gr(0,.15,-.1,gommone);nb(allPax,b=>persona(b,0,0,0,PI/2,{k:'sed',c:'#f2b134',v:'#ff7a1a',g:'#34435e',s:.85}));allPax.visible=false;
 const allPaxPass=gr(0,-60,0);nb(allPaxPass,b=>persona(b,0,0,0,0,{k:'su',c:'#f2b134',v:'#ff7a1a',g:'#34435e',s:.85}));allPaxPass.visible=false;
 const allPaxTerra=viv(b=>persona(b,0,0,0,0,{k:'cam',c:'#f2b134',v:'#ff7a1a',g:'#34435e',s:.85})),allSocTerra=viv(b=>persona(b,0,0,0,0,{...VVF,k:'cam',v:'#ff7a1a'}));
-const rm01=gr(23.3,H(23.3,-4.1)+.04,-4.1);rm01.rotation.y=.35;nb(rm01,b=>{b.box('#8b949c',0,.32,0,1.9,.13,1.1);b.box('#c4242b',-.22,.45,0,1.1,.78,.85);b.box('#e8ecf0',-.18,1.19,0,1.16,.06,.9);b.box('#1b1c1f',-.84,.66,0,.06,.5,.5);for(const q of[-1,1]){b.a('cyl','#2b2624',0,.24,q*.6,.28,.16,.28,PI/2);b.a('cyl','#c9ced3',0,.24,q*.685,.14,.025,.14,PI/2)}b.box('#8b949c',1.25,.25,0,.72,.07,.07);b.box('#222',1.6,.25,0,.17,.1,.1);b.a('cyl','#c9ced3',.35,.72,0,.17,.3,.17,0,0,PI/2)});
-const allPompa=viv(b=>vol(b,0,0,0,0,'man',{e:'#fff'}));rm01.visible=false;let allTempo=0;
+/* idrovora carrellata, dalle foto del mezzo vero: rimorchio basso bianco a un asse con le sponde, timone a V con ruotino, motore e pompa bianchi a vista, palo con il faro, bocche metalliche, scritta della Regione Lazio. Davanti = +x (timone) */
+const rm01=gr(0,-60,0),PIAZID=[18.6,-2.2],TRAINO=3.12;nb(rm01,b=>{const w='#f1f3f4',m='#b9c0c6',n='#2b2624';b.box(w,-.1,.42,0,2.1,.08,1.2);for(const q of[-1,1]){b.box(w,-.1,.5,q*.58,2.1,.26,.05);b.box(w,-.1+q*1.03,.5,0,.05,.26,1.2);b.a('cyl',n,-.15,.29,q*.71,.29,.17,.29,PI/2);b.a('cyl','#dfe3e8',-.15,.29,q*.8,.17,.025,.17,PI/2);b.box(w,-.15,.6,q*.72,.72,.05,.24);b.a('box',m,1.33,.43,q*.24,.86,.07,.07,0,q*.52);b.box('#c22',-1.15,.46,q*.48,.03,.12,.14)}
+ b.box(m,1.72,.4,0,.24,.1,.12);b.a('cyl',n,1.42,.14,.16,.14,.07,.14,PI/2);b.cyl(m,1.42,.16,.12,.03,.4);
+ /* motore a vista */b.box(w,.32,.5,0,.72,.42,.5);b.box('#9aa3ab',.36,.92,0,.46,.12,.34);for(let k=0;k<4;k++)b.box('#cfd5da',.12+k*.14,.62,.27,.05,.24,.06);b.a('cyl','#8b949c',.72,.72,0,.2,.08,.2,0,0,PI/2);b.cyl('#6b747b',.5,.95,-.16,.045,.42);
+ /* pompa e bocche */b.a('cyl',w,-.3,.8,0,.31,.34,.31,0,0,PI/2);b.a('cyl',m,-.56,.8,0,.17,.24,.17,0,0,PI/2);b.a('cyl',m,-.68,.8,0,.21,.05,.21,0,0,PI/2);b.cyl(m,-.3,1.02,.0,.13,.3);b.cyl(m,-.3,1.28,0,.18,.05);
+ /* palo con faro */b.cyl(m,.62,.5,.4,.03,1.55);b.box('#33302c',.62,2,.4,.12,.2,.34);b.box('#fff6cf',.55,2.02,.4,.03,.15,.28)});
+rm01.visible=false;let allTempo=0;
 const cassaPoi=[],treno=gr(44,5.05,9);
 /* carrozze con i finestrini veri: dentro si vedono i passeggeri */
 nb(treno,b=>{for(let i=0;i<3;i++){b.in(i*3.1,0,0);b.box('#2b2f36',0,.08,0,2.7,.12,.8);b.box('#8b949c',0,.18,0,2.95,.04,1.02);for(const q of[-1,1]){b.box('#e8ecf0',0,.2,q*.5,2.95,.48,.05);b.box('#1c4f9c',0,.3,q*.515,2.97,.22,.05);b.box('#e8ecf0',0,1.12,q*.5,2.95,.18,.05);for(let k=0;k<=4;k++)b.box('#e8ecf0',-1.45+k*.725,.6,q*.5,.07,.6,.05)}for(const q of[-1,1])b.box('#e8ecf0',q*1.46,.2,0,.05,1.05,1);b.box('#c9ced3',0,1.26,0,2.95,.1,1.05);
@@ -582,7 +587,7 @@ const tende=[],YC=3.72;for(let i=0;i<8;i++){const g=gr(-24.2+(i%4)*4.1,YC,26.4+f
 const cassa=(tx,w,h,x,y,z,ry=0,bg='#0b3a75',fg='#fff',p=S,lum=0)=>{const c=document.createElement('canvas'),k=128;c.width=w*k;c.height=h*k;const g=c.getContext('2d');g.fillStyle=bg;g.fillRect(0,0,c.width,c.height);g.fillStyle=fg;g.textAlign='center';g.textBaseline='middle';const r=[].concat(tx),q=c.height/(r.length+.35);r.forEach((t,i)=>{let s=q*.72;g.font=`700 ${s}px "Titillium Web",Arial,sans-serif`;const m=g.measureText(t).width;if(m>c.width*.9)s*=c.width*.9/m;g.font=`700 ${s}px "Titillium Web",Arial,sans-serif`;g.fillText(t,c.width/2,(i+.68)*q)});
  const t=new T.CanvasTexture(c);t.colorSpace=T.SRGBColorSpace;t.anisotropy=8;const m=new T.Mesh(new T.PlaneGeometry(w,h),lum?new T.MeshBasicMaterial({map:t}):new T.MeshStandardMaterial({map:t,roughness:.6}));m.position.set(x,y,z);m.rotation.y=ry;p.add(m);return m};
 for(const f of cassaPoi)f();
-cassa('RM01',.8,.24,-.25,1.1,.45,0,'#c4242b','#fff',rm01);
+for(const q of[-1,1])cassa(['REGIONE LAZIO','PROTEZIONE CIVILE'],.86,.22,.42,.635,q*.615,q>0?0:PI,'#f1f3f4','#12407f',rm01);
 valFine=cassa(['CONSEGNA AI SANITARI','NELLA ZONA ACCESSIBILE'],2.4,.75,-6.9,11.6,-27.9,0,'#0a8a43');valFine.visible=false;
 /* cartello su due pali */
 const cartello=(tx,w,h,x,z,bg='#0b3a75',y=YC,al=1.75)=>{nb(S,b=>{for(const q of[-1,1])b.cyl('#cdd3d8',x+q*(w/2-.08),y,z-.04,.03,al+h);b.box(bg,x,y+al,z-.03,w+.06,h+.04,.04)});cassa(tx,w,h,x,y+al+h/2+.02,z,0,bg)};
@@ -888,9 +893,17 @@ function cameraRuoliAttiva(){return ruoliAttivi&&PA.s!==1}
 function chiudiRuoli(rientra=true){ruoliAttivi=false;ruoliIndice=0;$('scheda').classList.remove('ruoli-aperti');$('ruoliPannello').hidden=true;$('ruoliApri').textContent='Chi fa cosa?';$('ruoliApri').setAttribute('aria-expanded','false');if(rientra&&sel&&PA.s!==1)inquadra(sel)}
 function riempiRuoli(z){const a=$('ruoliScelta');a.textContent='';(RUOLI[z.id]||[]).forEach((r,i)=>{const o=document.createElement('option');o.value=String(i);o.textContent=r[0];a.append(o)});$('ruoli').hidden=!a.options.length}
 const RUOLI_FONTI={ingv:'https://www.ingv.it/monitoraggio-e-infrastrutture/emergenze/emergenze-sismiche',mis:'https://www.ares118.it/carta-dei-servizi/il-servizio-118.html',cri:'https://www.ares118.it/carta-dei-servizi/il-servizio-118.html',sa:'https://www.cnsas.it/',ps:'https://poliziadistato.it/articolo/46-Stradale',pc:'https://volontariato.protezionecivile.gov.it/it/volontariato-di-protezione-civile/',jeep:'https://volontariato.protezionecivile.gov.it/it/volontariato-di-protezione-civile/',acqua:'https://volontariato.protezionecivile.gov.it/it/volontariato-di-protezione-civile/'};
+/* accanto al nome: la divisa dell'ente, con gli stessi colori delle figure in scena; per chi non ha divisa un disegno del suo lavoro */
+const SEGNI=[[/Vigili del fuoco/,'vvf'],[/Soccorso alpino/,'sa'],[/[Cc]arabinieri/,'cc'],[/Polizia locale/,'pl'],[/Polizia/,'ps'],[/anitari|elisoccorso|Elisoccorso|Misericordia/i,'mis'],[/veterinari|ospedal/i,'camice'],[/Protezione Civile|Volontari|Sala radio/,'pc'],[/Gestore|Tecnici|Centro Funzionale/,'tecnico'],[/Insegnanti/,'scuola'],[/Centrale/,'cuffie'],[/Comune|Sindaco|Autorità/,'comune']];
+const segnoRuolo=r=>{const k=r[2]&&DIV[r[2]]?r[2]:(SEGNI.find(s=>s[0].test(r[0]))||[0,'persona'])[1],o=DIV[k]||{camice:{c:'#f4f6f8',st:'#8fb8d8'},tecnico:{c:'#ff7a1a',st:'#dfe3e8',e:'#f2c230'},scuola:{c:'#33698f'},cuffie:{c:'#0b3a75'},comune:{c:'#34435e'},persona:{c:'#3b8f5a'}}[k],R=(f,x,y,w,h,q=0)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${q}" fill="${f}"/>`,cas=k==='jeep'&&sel&&sel.id==='incendio'?'#d3202a':o.e;
+ let s=R('#dcebf8',0,0,56,64,10)+R(o.c,8,40,40,24,9)+R(o.pe||'#d9a07a',23,32,10,10,3);if(o.sp)s+=R(o.sp,8,40,40,7,5);if(o.v)s+=R(o.v,15,41,26,23,4);if(o.st)s+=R(o.st,15,53,26,4);
+ s+=`<circle cx="28" cy="24" r="11" fill="${o.pe||'#d9a07a'}"/><circle cx="24" cy="25" r="1.6" fill="#1d1d22"/><circle cx="32" cy="25" r="1.6" fill="#1d1d22"/>`;
+ if(cas)s+=`<path d="M15 21a13 12 0 0 1 26 0z" fill="${cas}" stroke="#5b6b7a" stroke-width=".8"/>`+R(cas,13,19.5,30,3.4,1.5);else if(o.b)s+=R(o.b,16,10,24,8,4)+R(o.bf||o.b,16,16,24,3)+R('#111',17,18.5,22,2.4,1.2);else s+=`<path d="M17 23a11 12 0 0 1 22 0q-11-7-22 0z" fill="${o.h||'#3a2a20'}"/>`;
+ if(k==='cuffie')s+='<path d="M16 25a12 13 0 0 1 24 0" fill="none" stroke="#22272d" stroke-width="2.4"/>'+R('#22272d',14,22,5,9,2)+R('#22272d',37,22,5,9,2);if(k==='comune')s+='<path d="M14 42l24 22h-8L10 47z" fill="#0a8a43"/><path d="M17 41l23 21-2 2L14 43z" fill="#fff"/><path d="M20 41l22 20-2 2L17 42z" fill="#d3202a"/>';
+ return`<svg viewBox="0 0 56 64" width="56" height="64" focusable="false">${s}</svg>`};
 function mostraRuolo(indice,arrivo2=0){
  const z=sel,l=z&&RUOLI[z.id];if(!l||!l.length)return;
- ruoliIndice=cl(indice,0,l.length-1);const r=l[ruoliIndice],a=$('ruoliScelta');a.value=String(ruoliIndice);$('ruoliContatore').textContent='Compito '+(ruoliIndice+1)+' di '+l.length;$('ruoliNome').textContent=r[0];$('ruoliTesto').textContent=r[1];
+ ruoliIndice=cl(indice,0,l.length-1);const r=l[ruoliIndice],a=$('ruoliScelta');a.value=String(ruoliIndice);$('ruoliContatore').textContent='Compito '+(ruoliIndice+1)+' di '+l.length;$('ruoliNome').textContent=r[0];$('ruoliTesto').textContent=r[1];$('ruoloSegno').innerHTML=segnoRuolo(r);
  $('ruoliPrima').disabled=ruoliIndice===0;$('ruoliDopo').disabled=ruoliIndice===l.length-1;
  /* un pulsante appena disabilitato perde il fuoco: lo si riporta su «Chi fa cosa?» */if(document.activeElement&&document.activeElement.disabled)$('ruoliApri').focus();
  const f=RUOLI_FONTI[r[2]]||(z.id==='112'?'https://prefettura.interno.gov.it/it/prefetture/rieti/112-nue-numero-unico-emergenza':r[0].includes('Elisoccorso')?'https://www.ares118.it/elisoccorso.html':'https://servizio-nazionale.protezionecivile.gov.it/it/strutture-operative/');$('ruoliFonte').href=f;
@@ -901,7 +914,7 @@ function mostraRuolo(indice,arrivo2=0){
  if(PA.s===1){$('ruoliNota').textContent='I mezzi stanno arrivando: scegli il compito dopo il tragitto per vedere la squadra.';return}
  $('ruoliNota').textContent=obiettivo?'Inquadratura della zona assegnata alla squadra.':'Questo compito può svolgersi anche fuori dalla scena inquadrata.';
  if(arrivo2&&manuale)return;
- manuale=false;if(obiettivo){const[x,z1]=obiettivo;Object.assign(D,{x,y:H(x,z1)+1.4,z:z1,r:Math.max(11,14*quanto(z)),t:z.cam[1],p:1.04})}else inquadra(z);
+ manuale=false;if(obiettivo){const[x,z1,su=1.4,lon=14,gira=z.cam[1]]=obiettivo;Object.assign(D,{x,y:H(x,z1)+su,z:z1,r:Math.max(11,lon*quanto(z)),t:gira,p:1.04})}else inquadra(z);
 }
 $('ruoliApri').onclick=()=>{if(ruoliAttivi){chiudiRuoli();return}if(!sel)return;ruoliAttivi=true;$('scheda').classList.add('ruoli-aperti');$('ruoliPannello').hidden=false;$('ruoliApri').setAttribute('aria-expanded','true');$('ruoliApri').textContent='Chiudi i compiti';mostraRuolo(0)};
 $('ruoliScelta').onchange=e=>mostraRuolo(Number(e.target.value));
@@ -1033,7 +1046,7 @@ function stato(dt){
    allAuto.visible=k<.35;allPax.visible=n&&k>=.52&&k<.89;const h=cl((k-.35)/.17);allPaxPass.visible=n&&k>=.35&&k<.52;allPaxPass.position.set(mix(galle.position.x,capX,h),mix(galle.position.y+.9,y+.15,h)+sin(h*PI)*.22,mix(galle.position.z,capZ,h));allPaxPass.rotation.y=-PI/2;
    const u=cl((k-.89)/.11),[px,pz]=lungo([[42.35,17.2],[43.9,17.25],[44.5,17.3]],u);allPaxTerra.g.visible=n&&k>=.89;allSocTerra.g.visible=n&&k>=.89;va(allPaxTerra,px,H(px,pz),pz,dt,.7);va(allSocTerra,px+.6,H(px+.6,pz),pz,dt,.7);
    /* la regia segue il soccorso in acqua: gommone, auto e persone restano nell'inquadratura anche sul telefono */if(n&&arr&&k>0&&dt>0&&regiaAutomatica()){const f=k<.52?[mix(c[0],capX,.5),mix(c[1],capZ,.5)]:k<.89?c:[px+.3,pz];D.x=f[0];D.z=f[1];D.y=y+.6;D.r=15*quanto(sel)}
-   rm01.visible=n&&arr;allPompa.g.visible=n&&arr;va(allPompa,22.35,H(22.35,-4.05),-4.05,dt,1.1)}
+   idrovora(n,arr,k,y,dt)}
  {const q=Q(4);for(const w of FRA){const k=cl((q-.03-w.k)/.5),x=mix(w.a,w.c,k),z=mix(w.b,w.d,k);va(w,x,H(x,z),z,dt,q>.5?(w.c>w.a?-1.9:1.9):-2.8*sign(w.a-26))}for(const f of fr){const k=E(cl((q-f.k*.6)/(1-f.k*.6)));const z=mix(f.z0,f.z1,k);f.m.position.set(f.x+(f.x-26)*.35*k,H(f.x+(f.x-26)*.35*k,z)+.15+abs(sin(k*PI*4+f.r))*.5*sin(k*PI),z);f.m.rotation.x=k*f.r}pali.rotation.x=E(cl(q*2-.9))*1.15;pali.rotation.z=E(cl(q*2-.9))*.4}
  {const q=calmo?0:Q(5)*(sel===Z[5]?1:0),s=q*(.6+.4*sin(t*.9));sism.forEach((g,i)=>{g.rotation.z=sin(t*13+i*1.7)*.016*s;g.rotation.x=sin(t*11+i)*.009*s;g.position.x+=(([11.6,22.4,23.4,17][i]+sin(t*17+i)*.07*s)-g.position.x)});crepe.visible=Q(5)>.5;for(const{g,w,x,z,i}of TER){const sc=Q(5)>.12,a=t*.4+i*2;g.visible=sc;w.g.visible=!sc;va(w,sc?x:x+sin(a)*1.1,5.62,sc?z:z+cos(a*.8)*.9,sc?0:dt)}if(sel===Z[5]){if(Q(5)>.5){sismaHaTremato=true;sismaUscita=0;ingvTempo=0}if(sismaHaTremato&&Q(5)<.08)sismaUscita=calmo?1:cl(sismaUscita+dt*.12)}else{sismaHaTremato=false;sismaUscita=0;ingvTempo=0}
   for(const p of sismaFam){const k=cl((sismaUscita-p.i*.06)/.94),[x,z]=lungo([[p.x,p.z],[17.4+p.i*.42,-8.8],[17.9+p.i*.42,-6.8],[18.2+p.i*.42,-3.3]],k);p.a.visible=k<=0;p.a.position.x=p.x+(q>.1?sin(t*17)*.07*q:0);p.w.g.visible=k>0;va(p.w,x,5.62,z,dt,.1)}
