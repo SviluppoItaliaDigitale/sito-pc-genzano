@@ -237,7 +237,7 @@ Se il tuo cane/gatto **scappa** per paura:
 ### Se scoppia un incendio
 - **112** subito;
 - **valuta** se puoi spegnere senza rischi (estintore, acqua);
-- **altrimenti** evacua e aspetta vigili del fuoco;
+- **altrimenti** evacua e aspetta i vigili del fuoco;
 - **non salire** sul tetto o sul balcone a rischio.
 
 ## La nostra presenza
