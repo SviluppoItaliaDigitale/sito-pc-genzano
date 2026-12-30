@@ -937,7 +937,7 @@ function azione(z){const a=$('azione');
 function ricomincia(z){z.q=0;rcpT=daeT=dispT=dispU=scT=0;rcpTesto='';const p=$('faseV');if(p)p.textContent='';attiva(z,1)}
 /* scena a fasi: (ri)comincia; se i mezzi stanno viaggiando, si salta il tragitto */
 function avvia(z){const e=EV[z.id],b=$('azione').querySelector('button');if(PA.s===1){PA.dopo=0;arrivati();return}e.fatto=0;avviaEV(z.id);if(PA.id)e.viaggio=PA.s===2?1:0;if(!manuale||z.toc)inquadra(z);b.textContent='Ricomincia';SU.attiva(z.id,1)}
-$('azione').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(manuale&&sel)inquadra(sel);if(b.closest('#viag')){e.stopPropagation();arrivati();return}if(PA.s===1&&!(sel&&EV[sel.id])){PA.dopo=0;arrivati()}else if(PA.id&&!PA.s&&SPED[PA.id].prima)chiudiPA()},true);
+$('azione').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(manuale&&sel)inquadra(sel);if(b.closest('#viag')){e.stopPropagation();arrivati();return}if(PA.s===1&&!(sel&&EV[sel.id])){PA.dopo=0;arrivati()}else if(PA.id&&!PA.s&&SPED[PA.id].prima)PA.id==='dispersi'?/* il fuoristrada serve alla scena: parte subito */parti():chiudiPA()},true);
 function attiva(z,v){z.go=v;SU.attiva(z.id,v);const b=$('azione').querySelector('button');if(b)b.textContent=v?z.off:z.on;if(z.id==='incendio'){vento=v?-1:1;if(boscoT>.7)boscoT=0}if(calmo||pausa)z.q=v}
 const passo=k=>vai(ORD[((sel?sel.k-1:-1)+k+Z.length)%Z.length]);
 

@@ -63,6 +63,14 @@ const GL = ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swifts
     /* temporale: al riparo, attesa di 30 minuti, uscita */
     { const r = await p.evaluate(() => { const i = P.Z.findIndex((z) => z.id === 'temporale'), t = () => document.getElementById('faseV').textContent; P.vai(i); P.attiva(i, 1); P.avanza(12); const a = t(); P.attiva(i, 0); P.avanza(4); const b = t(); P.avanza(12); const c = t(); P.vai(null); return [a, b, c]; });
       ok(/riparo dentro casa/.test(r[0]) && /aspettare 30 minuti/.test(r[1]) && /si può uscire/.test(r[2]), n + 'temporale: ' + r.join(' | ')); }
+    /* i mezzi partono anche se si tocca subito il pulsante; le scene a fasi arrivano in fondo e ripartono */
+    { const r = await p.evaluate(() => { const v = (id) => P.vai(P.Z.findIndex((z) => z.id === id)), t = () => document.getElementById('faseV').textContent, b = () => document.querySelector('#azione button').click(), o = [];
+      v('dispersi'); b(); P.avanza(1); o.push(P.stato().pas > 0); P.avanza(70); o.push(/Rientrano/.test(t())); b(); P.avanza(2); o.push(!/Rientrano/.test(t()));
+      v('scuola'); b(); P.avanza(60); o.push(/prova è finita/.test(t())); b(); P.avanza(2); o.push(/Suona l’allarme/.test(t())); P.vai(null); return o; });
+      ok(r.every(Boolean), n + 'fine e ricominciamento di dispersi e scuola: ' + r.join()); }
+    /* «Chi fa cosa?»: per ogni compito una divisa disegnata e un testo breve */
+    { const r = await p.evaluate(() => { const no = []; P.Z.forEach((z, i) => { P.vai(i); const a = document.getElementById('ruoliApri'); if (!a || a.hidden) return; a.click(); const s = document.getElementById('ruoloSelect') || document.querySelector('#ruoliPannello select'); for (let k = 0; k < s.options.length; k++) { const g = document.querySelector('#ruoloSegno svg'), x = document.getElementById('ruoloVoce').textContent; if (!g || x.length < 40 || x.length > 330) no.push(z.id + ' ' + k + ' ' + x.length); const d = document.getElementById('ruoliDopo'); if (!d.disabled) d.click(); } a.click(); }); P.vai(null); return no; });
+      ok(!r.length, n + 'compiti senza divisa o con testo fuori misura: ' + r.slice(0, 8).join(' | ')); }
     ok(await p.evaluate(() => { P.vai(3); const a = document.getElementById('scheda').getBoundingClientRect(), m = document.getElementById('mossa').getBoundingClientRect(); P.vai(null); return m.right <= a.left + 1 || a.right <= m.left + 1 || m.bottom <= a.top + 1 || a.bottom <= m.top + 1; }), n + 'la scheda copre i comandi');
     // suoni: nessuno prima del primo tocco, poi si spengono dal pannello e la scelta resta
     ok(await p.evaluate(() => !P.suoni().c), n + 'i suoni partono prima di un tocco');
