@@ -16,11 +16,12 @@ Uso:  python3 scripts/aggiorna-open-data-delta.py <export-parziale.xlsx> [--dry-
                                                    [--volontari-nuovi N]
 
 Come riconosce le righe nuove
-  - se il dataset pubblicato riporta `periodo.ultimo_numero` (es. "130/2026"),
-    sono nuove le righe con numero di intervento maggiore: funziona anche se
-    l'aggiornamento precedente si è fermato a metà giornata;
-  - altrimenti (dataset generati prima di questa funzione) sono nuove le righe
-    con Data Inizio successiva a `periodo.al`.
+  - contano solo i rapporti con Stato «Approvato» (leggi_rapporti del
+    generatore: uno stato mai visto o la colonna mancante fermano tutto);
+  - sono nuovi i rapporti approvati il cui numero non è in
+    data/registro_interventi.json. Un rapporto approvato in ritardo entra quindi
+    al primo export che lo contiene, anche se il suo numero è più basso di
+    `periodo.ultimo_numero`; rilanciare lo stesso export non aggiunge nulla.
 
 Indicatori NON additivi, trattati esplicitamente
   - "Automezzi impiegati (distinti)": il pubblicato non contiene le targhe;
@@ -39,6 +40,11 @@ Indicatori NON additivi, trattati esplicitamente
 Guardie
   - se l'export copre già l'inizio del periodo pubblicato è CUMULATIVO: lo
     script rifiuta e rimanda a genera-open-data-interventi.py;
+  - se il registro manca o non conta gli stessi interventi dei dataset, si ferma
+    e chiede un export cumulativo;
+  - se un rapporto già conteggiato non è più approvato si ferma: solo un export
+    cumulativo può toglierlo. Lo stesso vale per le correzioni (ore, km, mezzi)
+    ai rapporti già conteggiati, che il delta non vede;
   - se non ci sono righe nuove non scrive nulla;
   - il file .xlsx NON va mai committato (contiene nomi).
 """
@@ -63,10 +69,6 @@ OUT = gen.OUT
 def carica(nome):
     with open(os.path.join(OUT, nome + ".json"), encoding="utf-8") as fp:
         return json.load(fp)
-
-
-def nomi(cella):
-    return {n.strip() for n in str(cella or "").split("|") if n.strip()}
 
 
 def main():
@@ -96,38 +98,34 @@ def main():
 
     # ---------- export ----------
     wb = openpyxl.load_workbook(a.xlsx, read_only=True, data_only=True)
-    ws = gen.foglio_interventi(wb)
-    rows = list(ws.iter_rows(values_only=True))
-    idx = gen.indice_colonne(rows[0])
-
-    def col(r, name):
-        i = idx.get(name)
-        return r[i] if i is not None and i < len(r) else None
-
-    data = [r for r in rows[1:] if col(r, "Numero") not in (None, "")]
-    data = gen.applica_correzioni(data, idx)
+    print(f"Export: {os.path.basename(a.xlsx)}")
+    data, escluse, col = gen.leggi_rapporti(wb)
     date_exp = [d for d in (gen.parse_data_it(col(r, "Data Inizio")) for r in data) if d]
     if not date_exp:
-        sys.exit("Nessuna data leggibile nell'export.")
-    print(f"Export: {os.path.basename(a.xlsx)} — {len(data)} righe, "
-          f"dal {min(date_exp)} al {max(date_exp)}")
+        sys.exit("Nessun rapporto approvato con data leggibile nell'export. Nessun file scritto.")
+    print(f"  approvati dal {min(date_exp)} al {max(date_exp)}")
 
     if min(date_exp) <= dal_pub:
         sys.exit("L'export copre già l'inizio del periodo pubblicato: è CUMULATIVO.\n"
                  "Usa scripts/genera-open-data-interventi.py, che ricalcola tutto.")
 
     # ---------- righe nuove ----------
-    if ultimo_pub and gen.chiave_numero(ultimo_pub):
-        soglia = gen.chiave_numero(ultimo_pub)
-        nuove = [r for r in data
-                 if (gen.chiave_numero(col(r, "Numero")) or (0, 0)) > soglia]
-        criterio = f"numero > {ultimo_pub}"
-    else:
-        nuove = [r for r in data
-                 if (gen.parse_data_it(col(r, "Data Inizio")) or dal_pub) > al_pub]
-        criterio = f"data > {al_pub} (dataset senza ultimo_numero)"
-    vecchie = [r for r in data if r not in nuove]
-    print(f"Righe nuove ({criterio}): {len(nuove)}")
+    contati = gen.registro_da_file()
+    if contati is None or len(contati) != stat["dati"]["Interventi registrati"]:
+        sys.exit(f"{gen.REGISTRO} manca o non conta gli stessi interventi dei dataset pubblicati: "
+                 "serve un export cumulativo (genera-open-data-interventi.py). Nessun file scritto.")
+
+    def chiave(r):
+        return gen.chiave_numero(col(r, "Numero"))
+
+    ritirati = contati & {chiave(r) for rr in escluse.values() for r in rr}
+    if ritirati:
+        sys.exit("Rapporti già conteggiati che ora non sono approvati: " + gen.elenco_numeri(ritirati)
+                 + ". Il delta non può toglierli: serve un export cumulativo "
+                 "(genera-open-data-interventi.py). Nessun file scritto.")
+    nuove = [r for r in data if chiave(r) not in contati]
+    vecchie = [r for r in data if chiave(r) in contati]
+    print(f"Righe nuove (approvate e non ancora conteggiate): {len(nuove)}")
     if not nuove:
         print("Niente da aggiungere: dataset già aggiornato.")
         return
@@ -160,15 +158,15 @@ def main():
             d_con_mezzo += 1
             for et in {e for e, _ in mezzi}:
                 d_veic[et] += 1
-    d_presenze = sum(len(nomi(col(r, "Utenti"))) for r in nuove)
+    d_presenze = sum(len(gen.persone(col(r, "Utenti"))) for r in nuove)
 
     # automezzi distinti: etichette mai viste nel pubblicato
     etichette_pub = {x["automezzo"] for x in mez_pub["dati"]}
     veic_nuovi = sorted(set(d_veic) - etichette_pub)
 
     # volontari: chi compare SOLO nelle righe nuove?
-    nomi_nuove = set().union(*[nomi(col(r, "Utenti")) for r in nuove])
-    nomi_vecchie = set().union(*[nomi(col(r, "Utenti")) for r in vecchie]) if vecchie else set()
+    nomi_nuove = set().union(*[gen.persone(col(r, "Utenti")) for r in nuove])
+    nomi_vecchie = set().union(*[gen.persone(col(r, "Utenti")) for r in vecchie]) if vecchie else set()
     mai_visti = sorted(nomi_nuove - nomi_vecchie)
     if mai_visti and a.volontari_nuovi is None:
         sys.exit(f"\n{len(mai_visti)} volontari compaiono SOLO nelle righe nuove e non "
@@ -181,7 +179,8 @@ def main():
     v = stat["dati"]
     ore = round(v["Ore di intervento totali"] + d_min / 60, 1)
     al_new = max(max(date_exp), al_pub)
-    ultimo_new = gen.ultimo_numero(nuove, col)
+    ultimo_new = max([gen.ultimo_numero(nuove, col)] + ([ultimo_pub] if ultimo_pub else []),
+                     key=gen.chiave_numero)
     periodo_new = {"dal": periodo["dal"], "al": al_new.isoformat(),
                    "ultimo_numero": ultimo_new}
     label = (f"dal {dal_pub.day} {gen.MESI_NOME[dal_pub.month]} {dal_pub.year} "
@@ -265,6 +264,7 @@ def main():
     else:
         print(f"  {gen.DATI_GRAFICI} assente: i grafici si creano con un export cumulativo "
               "(genera-open-data-interventi.py).")
+    gen.scrivi_registro(contati | {chiave(r) for r in nuove})
     print("\nDataset aggiornati per delta. Il file .xlsx NON va committato.")
 
 
