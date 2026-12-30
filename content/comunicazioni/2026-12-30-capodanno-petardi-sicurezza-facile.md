@@ -35,7 +35,7 @@ Ogni anno in Italia i petardi causano problemi:
 
 ## L'ordinanza del Sindaco
 
-Il 29 dicembre 2026 il Sindaco ha firmato una ordinanza. L'ordinanza è una regola ufficiale. Vale il 31 dicembre 2026 e il 1 gennaio 2027.
+Il 29 dicembre 2026 il Sindaco ha firmato un'ordinanza. L'ordinanza è una regola ufficiale. Vale il 31 dicembre 2026 e il 1 gennaio 2027.
 
 L'ordinanza vieta:
 
@@ -82,7 +82,7 @@ Vedi un petardo a terra? Non avvicinarti. Non toccarlo. Non raccoglierlo, anche 
 
 ## I bambini e i petardi
 
-I bambini e i ragazzi non accendono i botti e non li tengono in mano. Tienili lontani da chi usa i fuochi. Spiega ai bambini i rischi. Insegna a non toccare un botto caduto a terra. Non fare gare di chi spara più forte.
+I bambini e i ragazzi non accendono i botti e non li tengono in mano. Tienili lontani da chi usa i fuochi. Spiega ai bambini i rischi. Insegna a non toccare un botto caduto a terra.
 
 ## Gli animali domestici
 
@@ -108,7 +108,7 @@ Se il tuo cane o gatto scappa per paura, chiama subito il canile municipale. Con
 
 ## Come chiamare il 112
 
-Il 112 è il numero unico di emergenza. È gratis. Funziona sempre. Dì all'operatore:
+Il 112 è il numero unico di emergenza. È gratis. Funziona sempre. Di' all'operatore:
 
 - dove sei (via, numero civico)
 - cosa è successo
@@ -129,7 +129,7 @@ I petardi possono causare incendi. Se vedi un incendio:
 
 ## La Protezione Civile di Genzano
 
-La sera del 31 dicembre siamo pronti. Lavoriamo con la Polizia Locale e i Vigili del Fuoco. Non siamo un numero di emergenza. In caso di emergenza chiama sempre il 112.
+I volontari intervengono se il Comune li chiama. Non siamo un numero di emergenza. In caso di emergenza chiama sempre il 112.
 
 ## Per festeggiare in sicurezza
 

@@ -18,7 +18,7 @@ versione_facile: "2026-12-30-capodanno-petardi-sicurezza-facile"
 draft: false
 ---
 
-**30 dicembre 2026**. **Domani** è **Capodanno**. I **petardi** e i **fuochi d'artificio** fanno parte della tradizione italiana, ma ogni anno causano **infortuni**, **incendi**, **feriti** tra persone e **danni** agli animali. Le **regole** e il **buon senso** devono essere la **guida**.
+**30 dicembre 2026**. **Domani** è **Capodanno**. I **petardi** e i **fuochi d'artificio** fanno parte della tradizione italiana, ma ogni anno causano **infortuni**, **incendi** e **danni** agli animali. Le **regole** e il **buon senso** devono essere la **guida**.
 
 ## I numeri del problema
 
@@ -55,7 +55,6 @@ La Polizia Locale e le altre forze di polizia controllano il rispetto dell'ordin
 
 ### Sanzioni
 - chi non rispetta l'ordinanza del Sindaco rischia una **sanzione amministrativa** da 25 a 500 euro, salvo che la legge preveda altro (art. 7-bis del D.Lgs. 267/2000);
-- **sequestro** del materiale;
 - vendere o fabbricare fuochi non riconosciuti o senza marcatura CE è un **reato**.
 
 ## Categorie di petardi
@@ -131,8 +130,7 @@ Le età minime le fissa il D.Lgs. 123/2015 (art. 5):
 - **sotto i 14 anni** nessun fuoco d'artificio si può comprare né ricevere; i fuochi F2 e i petardi solo dai 18 anni;
 - **tienili a distanza** da chi usa i fuochi;
 - **spiega** i rischi concreti;
-- **insegna** a non toccare mai un botto caduto a terra o inesploso: si avvisa un adulto;
-- **niente gare** di accensione.
+- **insegna** a non toccare mai un botto caduto a terra o inesploso: si avvisa un adulto.
 
 ### Anziani
 - **fragilità** sensoriali (orecchi, occhi);
@@ -177,10 +175,7 @@ Se il tuo cane/gatto **scappa** per paura:
 - **boschi** castellani: fauna in ricovero invernale.
 
 ### Rispetto
-- **evita** lo sparo in zone naturali;
-- **parchi**: divieto spesso ribadito;
-- **lago**: non sparare verso acqua;
-- **boschi**: rischio incendio + disturbo fauna.
+Parchi, lago e boschi: **nessun fuoco d'artificio**. Si rischiano incendi e si spaventano gli animali.
 
 ## In caso di infortunio
 
@@ -239,7 +234,7 @@ La notte di Capodanno il **112** smista le chiamate a Vigili del Fuoco, soccorso
 ### Supporto
 - **interveniamo** solo se attivati dalle autorità;
 - **non sostituiamo** il 112;
-- **segnalazioni** ordinarie: attenderete;
+- **segnalazioni** non urgenti: possono richiedere più tempo;
 - **emergenze**: sempre al 112.
 
 ## Un'alternativa

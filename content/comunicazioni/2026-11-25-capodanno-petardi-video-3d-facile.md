@@ -21,6 +21,8 @@ build:
 
 Questo è un **video di circa 1 minuto e 20 secondi**. Parla dei fuochi d'artificio e dei petardi di Capodanno. Il video ha una voce e le scritte. Lo capisci anche senza audio.
 
+**Attenzione.** A Genzano, il 31 dicembre 2026 e il 1 gennaio 2027, il Comune vieta i fuochi nei luoghi pubblici. Li vieta anche nei luoghi privati, se le scintille o i pezzi cadono su luoghi pubblici o sulle cose degli altri. Il video parla anche di come si accendono i fuochi: non farlo dove è vietato. La cosa più sicura è **non usare i fuochi**.
+
 {{< video src="/video/2026-11-25-capodanno-petardi-video-3d.mp4"
           poster="/video/2026-11-25-capodanno-petardi-video-3d-poster.webp"
           verticale="true"
@@ -37,7 +39,7 @@ Questo è un **video di circa 1 minuto e 20 secondi**. Parla dei fuochi d'artifi
 
 ## Le regole del Comune
 
-Il Comune può **vietare** i fuochi. A Genzano, il 31 dicembre 2026 e il 1 gennaio 2027, i fuochi sono vietati in strada, in piazza e nei luoghi pubblici. Il video non permette quello che il Comune vieta.
+Il Comune può **vietare** i fuochi. A Genzano, il 31 dicembre 2026 e il 1 gennaio 2027, i fuochi sono vietati nei luoghi pubblici. Sono vietati anche nei luoghi privati, se le scintille o i pezzi cadono su luoghi pubblici o sulle cose degli altri.
 
 ## Stai lontano
 

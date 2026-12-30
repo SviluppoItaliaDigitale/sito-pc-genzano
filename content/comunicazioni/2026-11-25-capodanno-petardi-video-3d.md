@@ -29,7 +29,7 @@ Ultima sera dell'anno ai Castelli: in piazza si aspetta la mezzanotte e in molte
 
 Il video ha una voce che legge e i sottotitoli sempre visibili, così si capisce anche senza audio. Le indicazioni di prevenzione sono scritte anche in questa pagina.
 
-**A Genzano, il 31 dicembre 2026 e il 1 gennaio 2027**, vale l'[ordinanza del Sindaco n. 30](/comunicazioni/2026-12-30-capodanno-petardi-sicurezza/): vieta i fuochi in luogo pubblico, e in luogo privato se le ricadute arrivano su luoghi pubblici o su proprietà altrui. Il video è generale e non autorizza ciò che l'ordinanza vieta.
+**A Genzano, il 31 dicembre 2026 e il 1 gennaio 2027**, vale l'[ordinanza del Sindaco n. 30](/comunicazioni/2026-12-30-capodanno-petardi-sicurezza/): vieta i fuochi in luogo pubblico, e in luogo privato se le ricadute arrivano su luoghi pubblici o su proprietà altrui. Il video contiene indicazioni sull'accensione: non seguirle dove l'ordinanza vieta i fuochi. La scelta più sicura è **non usare botti**.
 
 {{< video src="/video/2026-11-25-capodanno-petardi-video-3d.mp4"
           poster="/video/2026-11-25-capodanno-petardi-video-3d-poster.webp"
