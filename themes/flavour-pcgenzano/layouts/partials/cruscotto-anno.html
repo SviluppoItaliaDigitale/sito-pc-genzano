@@ -1,0 +1,91 @@
+{{/* Un anno del cruscotto degli interventi di /open-data/ (shortcode interventi-anni).
+     Parametri: page, posizione, anno, corrente (è l'anno in corso).
+     Contatori e grafici leggono gli stessi file dei dati da scaricare. Per giorno
+     solo quanti interventi e quante ore; tipologie, mezzi e ore di inizio solo per
+     mese: qui non si aggiungono incroci. JS: static/js/cruscotto-interventi.js. */}}
+{{ $anno := .anno }}{{ $p := . }}
+{{/* le ancore della pagina nate nel 2026 restano al 2026 */}}
+{{ $suf := cond (eq $anno 2026) "" (printf "-%d" $anno) }}
+{{ $chiave := printf "open_data_interventi_%d" $anno }}
+{{ $file := printf "static/open-data/statistiche-interventi-%d.json" $anno }}
+{{ $haDati := fileExists $file }}
+{{ if ne $haDati (isset site.Data $chiave) }}{{ errorf "cruscotto-anno: del %d c'è solo una parte dei file (%s, data/%s.json)" $anno $file $chiave }}{{ end }}
+<div class="cru-pannello" data-anno="{{ $anno }}" data-chiave="{{ $chiave }}">
+<h4 id="interventi-{{ $anno }}">Interventi del {{ $anno }}</h4>
+{{ if not $haDati }}
+<p><strong>Nessun rapporto approvato finora.</strong> I dati del {{ $anno }} compariranno qui dopo il primo aggiornamento dal gestionale del Gruppo.</p>
+{{ else }}
+{{ $j := os.ReadFile $file | transform.Unmarshal }}
+{{ $v := os.ReadFile (printf "static/open-data/statistiche-volontari-%d.json" $anno) | transform.Unmarshal }}
+{{ $d := index site.Data $chiave }}
+{{ $mesi := $d.serie.mesi }}
+<p>Dati dal {{ time.AsTime $j.periodo.dal | time.Format ":date_long" | replaceRE "^1 " "1° " }} al <strong>{{ time.AsTime $j.periodo.al | time.Format ":date_long" }}</strong>{{ with $j.generato_il }}, con l'export del gestionale elaborato il {{ time.AsTime . | time.Format ":date_long" }}{{ end }}.{{ if eq $anno 2026 }} Il conteggio parte dal 4 aprile, con il nuovo gestionale: non racconta l'intero anno.{{ end }}{{ if not .corrente }} Il {{ $anno }} è concluso: i numeri cambiano solo se un rapporto viene approvato o corretto in ritardo.{{ end }}</p>
+
+{{/* giornate con interventi e valori di ogni mese, dai dati dei grafici */}}
+{{ $giornate := dict }}{{ $attive := 0 }}
+{{ range $d.giorni }}{{ if gt .n 0 }}{{ $attive = add $attive 1 }}{{ $k := substr .d 0 7 }}{{ $giornate = merge $giornate (dict $k (add 1 (index $giornate $k | default 0))) }}{{ end }}{{ end }}
+{{ $serv := 0 }}{{ $servNoto := true }}{{ range (index $mesi.misure 2).valori }}{{ if eq . nil }}{{ $servNoto = false }}{{ else }}{{ $serv = add $serv . }}{{ end }}{{ end }}
+{{ $perMese := dict }}
+{{ range $i, $k := $mesi.chiavi }}{{ $perMese = merge $perMese (dict $k (dict "n" (index (index $mesi.misure 0).valori $i) "g" (index $giornate $k | default 0) "ore" (index (index $mesi.misure 1).valori $i) "serv" (index (index $mesi.misure 2).valori $i))) }}{{ end }}
+
+<div class="cru-filtri" hidden>
+  <label for="cru-mese-{{ $anno }}">Mese</label>
+  <select id="cru-mese-{{ $anno }}" class="cru-mese">
+    <option value="">{{ $d.testi.tutto | humanize }}</option>
+    {{ range $i, $k := $mesi.chiavi }}<option value="{{ $k }}">{{ index $mesi.etichette $i }}</option>{{ end }}
+  </select>
+  <button type="button" class="cru-azzera" disabled>Azzera il filtro</button>
+</div>
+
+{{ $np := printf "da %v interventi in su" ($d.soglia | default 3) }}
+{{ $npm := printf "da %v interventi con automezzo in su" ($d.soglia | default 3) }}
+<dl class="cru-numeri" data-cru-mesi="{{ $perMese | jsonify }}">
+  {{ range slice
+    (slice "n" "Interventi" (index $j.dati "Interventi registrati") 0)
+    (slice "g" "Giornate con interventi" $attive 0)
+    (slice "ore" "Ore di intervento" (index $j.dati "Ore di intervento totali") 1)
+    (slice "serv" "Ore di servizio dei volontari" (cond $servNoto $serv nil) 0) }}
+  <div class="cru-numero"><dt>{{ index . 1 }}</dt><dd data-cru="{{ index . 0 }}"{{ with index . 2 }} data-valore="{{ . }}"{{ end }}>{{ if eq (index . 2) nil }}<span class="cru-np">non pubblicate</span>{{ else }}{{ lang.FormatNumber (index . 3) (index . 2) }}{{ end }}</dd></div>
+  {{ end }}
+</dl>
+<dl class="cru-numeri cru-fissi">
+  {{ range slice
+    (slice "Volontari con almeno un intervento" (index $v.dati "Volontari con almeno un intervento"))
+    (slice "Presenze dei volontari" (index $v.dati "Presenze dei volontari agli interventi"))
+    (slice "Interventi con automezzo" (index $j.dati "Interventi con automezzo") true)
+    (slice "Automezzi impiegati" (index $j.dati "Automezzi impiegati (distinti)") true)
+    (slice "Chilometri percorsi" (index $j.dati "Chilometri percorsi totali") true) }}
+  <div class="cru-numero"><dt>{{ index . 0 }}</dt><dd>{{ if eq (index . 1) nil }}<span class="cru-np">{{ if eq (len .) 3 }}{{ $npm }}{{ else }}{{ $np }}{{ end }}</span>{{ else }}{{ lang.FormatNumber 0 (index . 1) }}{{ end }}</dd></div>
+  {{ end }}
+</dl>
+<p class="cru-nota-fissi" hidden>Questi cinque numeri valgono per tutto il periodo, qualunque mese tu scelga.</p>
+
+<h5 id="mese-per-mese-e-giorno-per-giorno{{ $suf }}">Mese per mese e giorno per giorno</h5>
+<p>Scegli un mese, qui sotto o nel menu in alto: contatori, calendario e grafici mostreranno solo quello. Nel calendario ogni casella è un giorno, con il numero di interventi, le ore e, quando c'è, l'articolo che li racconta. Per non rendere riconoscibile il singolo intervento, tipologie, mezzi e ore di inizio sono contati mese per mese{{ with $d.soglia }}, e le voci con meno di {{ . }} interventi sono riunite in «Altre…». In un mese «Altre…» conta anche le voci che in quel mese sono sotto la soglia: per questo può superare il suo totale dell'anno{{ end }}.</p>
+{{ partial "grafico-interattivo.html" (dict "page" $p.page "posizione" $p.posizione "dati" $chiave "grafico" "mesi" "tabella" true "titolo" (printf "Interventi mese per mese nel %d" $anno) "nota" "Le ore di servizio sommano il tempo di ogni volontario presente.") }}
+{{ partial "grafico-interattivo.html" (dict "page" $p.page "posizione" $p.posizione "dati" $chiave "grafico" "calendario" "titolo" (printf "Gli interventi giorno per giorno nel %d" $anno) "nota" "Le ore di ogni giorno sono arrotondate: la loro somma può scostarsi di qualche decimo dal totale.") }}
+
+{{ $viste := slice
+  (dict "h" "Interventi per tipologia" "b" "Tipologia" "id" "interventi-per-tipologia" "g" "tipologie" "t" (printf "Interventi per tipologia nel %d" $anno) "n" "Le voci sono quelle del registro: dove manca la tipologia si usa il motivo dell'uscita, per questo alcune voci si somigliano.")
+  (dict "h" "Automezzi impiegati" "b" "Mezzi" "id" "automezzi-impiegati" "g" "mezzi" "t" (printf "Automezzi impiegati nel %d (numero di interventi per mezzo)" $anno) "n" "In un intervento possono uscire più mezzi insieme.")
+  (dict "h" "Ora di inizio degli interventi" "b" "Ore di inizio" "id" "ora-di-inizio-degli-interventi" "g" "orari" "t" (printf "Interventi per ora di inizio nel %d" $anno))
+}}
+<div class="cru-viste" role="group" aria-label="Scegli come vedere gli interventi del {{ $anno }}" hidden>
+  {{ range $i, $x := $viste }}<button type="button" class="cru-vista-btn" data-vista="{{ .g }}" aria-pressed="{{ if eq $i 0 }}true{{ else }}false{{ end }}">{{ .b }}</button>{{ end }}
+</div>
+{{ range $i, $x := $viste }}
+<div class="cru-vista{{ if eq $i 0 }} cru-attiva{{ end }}" data-vista="{{ .g }}">
+<h5 id="{{ .id }}{{ $suf }}">{{ .h }}</h5>
+{{ if (index $d.serie .g).etichette }}{{ partial "grafico-interattivo.html" (dict "page" $p.page "posizione" $p.posizione "dati" $chiave "grafico" .g "tabella" true "titolo" .t "nota" (.n | default "")) }}{{ else }}<p>Questo dato si pubblica {{ $npm }}.</p>{{ end }}
+</div>
+{{ end }}
+
+<h5 id="scarica-i-dati-{{ $anno }}">Scarica i dati del {{ $anno }}</h5>
+<ul>
+{{ range slice (slice "statistiche-interventi" "Statistiche interventi") (slice "interventi-per-tipologia" "Interventi per tipologia") (slice "automezzi-impiegati" "Automezzi impiegati (senza targhe)") (slice "statistiche-volontari" "Statistiche volontari") }}
+{{ $base := printf "open-data/%s-%d" (index . 0) $anno }}
+<li>{{ index . 1 }} — <a href="{{ printf "%s.csv" $base | relURL }}" aria-label="{{ index . 1 }} {{ $anno }}, CSV">CSV</a> · <a href="{{ printf "%s.json" $base | relURL }}" aria-label="{{ index . 1 }} {{ $anno }}, JSON">JSON</a></li>
+{{ end }}
+</ul>
+{{ end }}
+</div>

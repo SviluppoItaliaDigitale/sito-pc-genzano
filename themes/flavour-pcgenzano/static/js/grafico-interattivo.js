@@ -10,7 +10,10 @@
    arrivano da data-gi-tutto. Senza questo script i grafici restano leggibili.
    Correzioni del 16/10/2026: scegliendo un mese il giorno selezionato passa
    dentro quel mese e il calendario lo porta in vista; «Pausa animazioni»
-   ferma e nasconde «Rivivi» anche a pagina già aperta. */
+   ferma e nasconde «Rivivi» anche a pagina già aperta.
+   Dal 30/12/2026: valori non pubblicati (null) e, nei file con la soglia, righe
+   a zero nascoste; nel cruscotto degli interventi (.cru) l'annuncio del filtro
+   lo dà il cruscotto, una volta sola, e i dati si scaricano anche in JSON. */
 (function () {
   'use strict';
 
@@ -112,14 +115,8 @@
     };
   }
 
-  function scaricaCsv(nome, righe) {
-    var testo = '﻿' + righe.map(function (r) {
-      return r.map(function (c) {
-        var s = String(c);
-        return /[",\r\n]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s;
-      }).join(',');
-    }).join('\r\n') + '\r\n';
-    var url = URL.createObjectURL(new Blob([testo], { type: 'text/csv;charset=utf-8' }));
+  function scarica(nome, testo, tipo) {
+    var url = URL.createObjectURL(new Blob([testo], { type: tipo + ';charset=utf-8' }));
     var a = document.createElement('a');
     a.href = url;
     a.download = nome;
@@ -127,6 +124,16 @@
     a.click();
     a.remove();
     setTimeout(function () { URL.revokeObjectURL(url); }, 2000);
+  }
+
+  function scaricaCsv(nome, righe) {
+    var testo = '﻿' + righe.map(function (r) {
+      return r.map(function (c) {
+        var s = String(c);
+        return /[",\r\n]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s;
+      }).join(',');
+    }).join('\r\n') + '\r\n';
+    scarica(nome, testo, 'text/csv');
   }
 
   function pulsanteCsv(fig, righe) {
@@ -141,12 +148,32 @@
     var nome = (fig.getAttribute('data-gi-chiave') + '-' + fig.getAttribute('data-gi-grafico')).replace(/_/g, '-') + '.csv';
     b.addEventListener('click', function () { scaricaCsv(nome, righe()); });
     p.appendChild(b);
+    if (fig.closest('.cru')) {
+      var j = document.createElement('button');
+      j.type = 'button';
+      j.className = 'gi-scarica';
+      j.textContent = 'Scarica i dati (JSON)';
+      j.addEventListener('click', function () {
+        var tutte = righe(), testata = tutte[0];
+        scarica(nome.replace(/csv$/, 'json'), JSON.stringify(tutte.slice(1).map(function (r) {
+          var o = {};
+          testata.forEach(function (c, i) {
+            var v = r[i];
+            o[c] = v === '' ? null : i && !isNaN(v) ? Number(v) : v;
+          });
+          return o;
+        }), null, 2) + '\n', 'application/json');
+      });
+      p.appendChild(document.createTextNode(' '));
+      p.appendChild(j);
+    }
     fonte.parentNode.insertBefore(p, fonte.nextSibling);
   }
 
   /* Unità di una misura per un valore: "37 interventi", "1 ora di intervento". */
   function conUnita(v, m, completa) {
     var nome = m.nome.toLowerCase();
+    if (v === null) return nome + ' non pubblicate';
     var u = v === 1 && m.unita1 ? m.unita1 : m.unita;
     if (completa && nome.indexOf(m.unita) === 0) u = u + nome.slice(m.unita.length);
     return numero(v) + ' ' + u;
@@ -163,13 +190,18 @@
     var righe = lista(ul.querySelectorAll('.gi-riga'));
     var etichette = righe.map(function (r) { return r.querySelector('.gi-etichetta').textContent.trim(); });
     var misura = 0;
+    var soglia = ul.hasAttribute('data-gi-soglia');
+    var cruscotto = fig.closest('.cru');
 
     function disegna(valori, m) {
       var max = Math.max.apply(null, valori) || 1;
       righe.forEach(function (r, i) {
+        /* con la soglia una riga vuota non è uno zero certo: non si mostra */
+        if (!r.hasAttribute('data-chiave')) r.hidden = valori[i] === null || (soglia && valori[i] === 0);
         r.querySelector('.gi-barra').style.width = (valori[i] / max * 100) + '%';
         var val = r.querySelector('.gi-valore');
-        val.textContent = '';
+        val.textContent = valori[i] === null ? 'non pubblicato' : '';
+        if (valori[i] === null) return;
         var forte = document.createElement('strong');
         forte.textContent = numero(valori[i]);
         val.appendChild(forte);
@@ -195,7 +227,7 @@
     pulsanteCsv(fig, function () {
       var out = [['voce'].concat(misure.map(function (m) { return m.nome.toLowerCase(); }), chiaviMesi)];
       etichette.forEach(function (e, i) {
-        out.push([e].concat(misure.map(function (m) { return m.valori[i]; }), chiaviMesi.map(function (k) { return perMese[k][i]; })));
+        out.push([e].concat(misure.map(function (m) { return m.valori[i]; }), chiaviMesi.map(function (k) { return perMese[k][i]; })).map(function (x) { return x === null ? '' : x; }));
       });
       return out;
     });
@@ -207,7 +239,7 @@
     if (righe.every(function (r) { return r.hasAttribute('data-chiave'); })) {
       var suggerimento = document.createElement('p');
       suggerimento.className = 'gi-suggerimento';
-      suggerimento.textContent = 'Scegli un mese: il calendario e gli altri grafici della pagina mostreranno solo quei giorni.';
+      suggerimento.textContent = 'Scegli un mese: il calendario e gli altri grafici ' + (cruscotto ? "dell'anno" : 'della pagina') + ' mostreranno solo quei giorni.';
       ul.parentNode.insertBefore(suggerimento, ul);
       var riepilogo = document.createElement('p');
       riepilogo.className = 'gi-riepilogo';
@@ -285,7 +317,7 @@
       var mese = ev.detail.mese;
       disegna(valoriDelMese(mese), misure[0]);
       mostraAvviso(ev.detail.etichetta);
-      if (annuncio) annuncio.textContent = 'Il grafico ora mostra ' + (mese ? ev.detail.etichetta : periodoIntero(fig)) + '.';
+      if (annuncio && !cruscotto) annuncio.textContent = 'Il grafico ora mostra ' + (mese ? ev.detail.etichetta : periodoIntero(fig)) + '.';
     });
   }
 

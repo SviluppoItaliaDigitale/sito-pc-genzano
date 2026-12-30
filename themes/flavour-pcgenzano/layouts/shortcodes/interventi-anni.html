@@ -1,9 +1,27 @@
-{{/* Statistiche degli interventi di /open-data/, un anno alla volta (30/12/2026).
-     I dati li scrivono scripts/genera-open-data-interventi.py e
-     aggiorna-open-data-delta.py, un gruppo di file per anno: qui non c'è nessun
-     numero scritto a mano. Un anno compare dalla mezzanotte italiana del suo
-     1° gennaio, alla prima build utile, anche se non ha ancora dati: in quel
-     caso la pagina lo dice. Il più recente sta in alto. Finché c'è solo il 2026
-     non servono i titoli degli anni. Uso: shortcode interventi-anni, senza parametri. */}}
+{{/* Statistiche degli interventi di /open-data/ (30/12/2026). I dati li scrivono
+     scripts/genera-open-data-interventi.py e aggiorna-open-data-delta.py, un
+     gruppo di file per anno: qui non c'è nessun numero scritto a mano. Un anno
+     compare dalla mezzanotte italiana del suo 1° gennaio, alla prima build, anche
+     se non ha ancora dati: in quel caso la pagina lo dice. Finché c'è solo il 2026
+     la pagina resta quella di prima; con il secondo anno diventa il cruscotto
+     (anno, mese, contatori, viste). Senza JavaScript il cruscotto mostra tutti gli
+     anni e tutte le viste, uno sotto l'altra. Uso: shortcode interventi-anni. */}}
 {{ $anni := partial "anni-interventi.html" . }}
-{{ range $anni }}{{ partial "interventi-anno.html" (dict "page" $.Page "posizione" $.Position "anno" . "conTitolo" (gt (len $anni) 1) "corrente" (eq . (index $anni 0))) }}{{ end }}
+{{ if eq (len $anni) 1 }}
+{{ partial "interventi-anno.html" (dict "page" .Page "posizione" .Position "anno" 2026) }}
+{{ else }}
+{{ range slice "css/cruscotto-interventi.css" "js/cruscotto-interventi.js" }}
+{{ $u := printf "%s?v=%s" (relURL .) (readFile (printf "themes/flavour-pcgenzano/static/%s" .) | hash.FNV32a | string) }}
+{{ if strings.HasSuffix . ".css" }}<link rel="stylesheet" href="{{ $u }}">{{ else }}<script src="{{ $u }}" defer></script>{{ end }}
+{{ end }}
+{{/* all'inizio si vede l'anno più recente che ha dati */}}
+{{ $scelto := 0 }}
+{{ range $anni }}{{ if and (eq $scelto 0) (fileExists (printf "static/open-data/statistiche-interventi-%d.json" .)) }}{{ $scelto = . }}{{ end }}{{ end }}
+<div class="cru" role="region" aria-label="Cruscotto degli interventi del Gruppo">
+  <div class="cru-anni" role="group" aria-label="Scegli l'anno" hidden>
+    {{ range sort $anni }}<button type="button" class="cru-anno-btn" data-anno="{{ . }}" aria-pressed="{{ if eq . $scelto }}true{{ else }}false{{ end }}">{{ . }}</button>{{ end }}
+  </div>
+  <p class="cru-stato visually-hidden" role="status"></p>
+  {{ range $anni }}{{ partial "cruscotto-anno.html" (dict "page" $.Page "posizione" $.Position "anno" . "corrente" (eq . (index $anni 0))) }}{{ end }}
+</div>
+{{ end }}

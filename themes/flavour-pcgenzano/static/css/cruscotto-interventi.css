@@ -1,0 +1,82 @@
+/* Cruscotto degli interventi di /open-data/ (shortcode interventi-anni, 30/12/2026).
+   Direzione: la bacheca di sede del Gruppo, fogli bianchi su un piano appena
+   azzurrato, blu istituzionale e un solo accento. Contrasti calcolati:
+   #003366 su #fff 12,6:1 e su #f4f7fb 11,7:1; #3d4a57 su #fff 9,0:1; #fff su
+   #003366 12,6:1; bordo dei comandi #003366; menu disattivato #5a6572 su
+   #eef2f7 5,3:1. Ombre sottili, mai unica informazione. Il CSS si carica solo
+   quando la pagina ha almeno due anni. */
+.cru { margin: 1.5rem 0 2rem; padding: 1.25rem; background: #f4f7fb; border: 1px solid #d4dce6; border-radius: 6px; }
+.cru h4 { margin: 1rem 0 .4rem; font-size: 1.75rem; }
+.cru h5 { margin: 2rem 0 .6rem; font-size: 1.3rem; }
+.article-body .cru .gi figcaption, .cru .gi figcaption { padding-left: 0; padding-right: 0; }
+.cru-anni, .cru-viste { display: flex; flex-wrap: wrap; gap: .5rem; }
+.cru-anni[hidden], .cru-viste[hidden], .cru-filtri[hidden] { display: none; }
+.cru-viste { margin-top: 2rem; }
+.cru-anno-btn, .cru-vista-btn, .cru-azzera, .cru-mese {
+  min-height: 2.75rem; border: 2px solid #003366; border-radius: 4px; background: #fff; color: #003366; font: inherit; font-weight: 600; cursor: pointer;
+}
+.cru-anno-btn { padding: .4rem 1.4rem; font-size: 1.15rem; font-variant-numeric: tabular-nums; }
+.cru-vista-btn { padding: .4rem 1.1rem; }
+.cru-anno-btn, .cru-vista-btn, .cru-azzera { transition: background-color .2s ease, color .2s ease, box-shadow .2s ease; }
+.cru-anno-btn:hover, .cru-vista-btn:hover, .cru-azzera:not(:disabled):hover { background: #e7f0fa; }
+.cru-anno-btn[aria-pressed="true"], .cru-vista-btn[aria-pressed="true"] { background: #003366; color: #fff; box-shadow: 0 2px 6px rgba(0, 33, 71, .25); }
+.cru-anno-btn:focus-visible, .cru-vista-btn:focus-visible, .cru-azzera:focus-visible, .cru-mese:focus-visible { outline: 3px solid #003366; outline-offset: 3px; }
+.cru-filtri { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem .75rem; margin: 1rem 0; }
+.cru-filtri label { font-weight: 700; color: #003366; margin: 0; position: static; }
+.cru-mese { padding: .4rem .75rem; min-width: 13rem; max-width: 100%; appearance: auto; }
+.cru-azzera { padding: .4rem 1rem; }
+.cru-azzera:disabled { background: #eef2f7; border-color: #5a6572; color: #5a6572; cursor: default; }
+
+.article-body dl.cru-numeri, .cru-numeri { display: grid; grid-template-columns: repeat(4, 1fr); gap: .9rem; margin: 1rem 0; padding: 0; background: none; border: 0; }
+.cru-numero { display: flex; flex-direction: column-reverse; justify-content: flex-end; padding: .9rem 1rem; background: #fff; border-top: 4px solid #003366; border-radius: 4px; box-shadow: 0 1px 2px rgba(0, 33, 71, .1), 0 4px 14px rgba(0, 33, 71, .07); }
+.cru-numero dt { margin: .15rem 0 0; font-size: .95rem; font-weight: 600; line-height: 1.3; color: #3d4a57; }
+.cru-numero dd { margin: 0; font-size: 2.3rem; font-weight: 700; line-height: 1.1; color: #003366; font-variant-numeric: tabular-nums; }
+.cru-np, .cru-numero dd.cru-senza { font-size: 1rem; font-weight: 600; line-height: 1.4; }
+.article-body dl.cru-fissi, .cru-fissi { grid-template-columns: repeat(5, 1fr); gap: 0; background: #fff; border: 1px solid #d4dce6; border-radius: 4px; }
+.cru-fissi .cru-numero { border-top: 0; border-radius: 0; box-shadow: none; background: none; padding: .7rem .9rem; }
+.cru-fissi .cru-numero + .cru-numero { border-left: 1px solid #d4dce6; }
+.cru-fissi dd { font-size: 1.35rem; }
+.cru-fissi dt { font-size: .85rem; }
+.cru-nota-fissi { font-size: .9rem; color: #3d4a57; }
+
+.cru .gi, .article-body .cru figure.gi { margin: 1rem 0; border-left-width: 1px; border-radius: 4px; box-shadow: 0 1px 2px rgba(0, 33, 71, .1), 0 4px 14px rgba(0, 33, 71, .07); }
+.cru .gi-tabella th[scope="row"] { font-weight: 600; text-align: left; }
+.cru .gi-scarica { min-height: 2.25rem; margin: 0 .25rem .35rem 0; }
+
+@media screen {
+  .cru-js .cru-pannello:not(.cru-attivo), .cru-js .cru-vista:not(.cru-attiva) { display: none; }
+  .cru-js .cru-vista.cru-attiva, .cru-js .cru-pannello.cru-attivo { animation: cru-entra .3s ease-out; }
+}
+@keyframes cru-entra { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+
+@media (max-width: 767.98px) {
+  .cru { padding: 1rem .75rem; margin-left: -.25rem; margin-right: -.25rem; }
+  .article-body dl.cru-numeri, .cru-numeri { grid-template-columns: repeat(2, 1fr); gap: .6rem; }
+  .cru-numero { padding: .7rem .75rem; }
+  .cru-numero dd { font-size: 1.8rem; }
+  .article-body dl.cru-fissi, .cru-fissi { grid-template-columns: 1fr; gap: 0; }
+  .cru-fissi .cru-numero { flex-direction: row; justify-content: space-between; align-items: baseline; gap: 1rem; }
+  .cru-fissi .cru-numero + .cru-numero { border-left: 0; border-top: 1px solid #d4dce6; }
+  .cru-fissi .cru-numero dd { font-size: 1.15rem; text-align: right; }
+  .cru-mese { flex: 1 1 13rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .cru *, .cru-js .cru-vista.cru-attiva, .cru-js .cru-pannello.cru-attivo { animation: none; transition: none; }
+}
+html.a11y-pause-anim .cru *, html.a11y-pause-animations .cru * { animation: none !important; transition: none !important; }
+
+html.a11y-contrast-invert .cru, html.a11y-contrast-yellow-black .cru,
+html.a11y-contrast-invert .cru-numero, html.a11y-contrast-yellow-black .cru-numero,
+html.a11y-contrast-invert .article-body dl.cru-fissi, html.a11y-contrast-yellow-black .article-body dl.cru-fissi,
+html.a11y-contrast-invert .cru button, html.a11y-contrast-yellow-black .cru button,
+html.a11y-contrast-invert .cru-mese, html.a11y-contrast-yellow-black .cru-mese { background: #000; color: inherit; border-color: currentColor; box-shadow: none; }
+html.a11y-contrast-invert .cru, html.a11y-contrast-invert .cru dt, html.a11y-contrast-invert .cru dd, html.a11y-contrast-invert .cru label, html.a11y-contrast-invert .cru p { color: #fff; }
+html.a11y-contrast-yellow-black .cru, html.a11y-contrast-yellow-black .cru dt, html.a11y-contrast-yellow-black .cru dd, html.a11y-contrast-yellow-black .cru label, html.a11y-contrast-yellow-black .cru p { color: #ff0; }
+html.a11y-contrast-invert .cru button[aria-pressed="true"] { background: #fff; color: #000; }
+html.a11y-contrast-yellow-black .cru button[aria-pressed="true"] { background: #ff0; color: #000; }
+
+@media print {
+  .cru { background: none; border: 0; padding: 0; }
+  .cru-anni, .cru-viste, .cru-filtri { display: none !important; }
+  .cru-numero, .cru .gi { box-shadow: none !important; }
+}

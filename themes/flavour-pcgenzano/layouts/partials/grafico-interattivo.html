@@ -1,7 +1,10 @@
 {{/* Corpo dello shortcode grafico-interattivo (documentato lì): sta in un partial
      perché lo usano anche altri template, per esempio partials/interventi-anno.html.
      Parametri: dict "page" (la pagina) "posizione" (per i messaggi d'errore)
-     "dati" "grafico" "titolo" e, facoltativa, "nota". */}}
+     "dati" "grafico" "titolo" e, facoltative, "nota" e "tabella" (true: sotto le
+     barre una tabella con il totale e i mesi). Se il file ha "soglia", le voci
+     piccole sono riunite in «Altre…»: in per_mese null vuol dire «nessuno, oppure
+     compreso in Altre…» e la riga non si mostra, come le voci a zero. */}}
 {{ $chiave := .dati }}
 {{ $g := .grafico }}
 {{ $titolo := .titolo }}
@@ -13,7 +16,7 @@
 {{ $gs := slice "domenica" "lunedì" "martedì" "mercoledì" "giovedì" "venerdì" "sabato" }}
 {{ $tutto := "tutta la campagna" }}{{ $rivivi := "Rivivi la campagna giorno per giorno" }}
 {{ with $d.testi }}{{ with .tutto }}{{ $tutto = . }}{{ end }}{{ with .rivivi }}{{ $rivivi = . }}{{ end }}{{ end }}
-{{ if not (.page.Store.Get "graficoInterattivoJs") }}{{ .page.Store.Set "graficoInterattivoJs" true }}<script src="{{ "js/grafico-interattivo.js" | relURL }}" defer></script>{{ end }}
+{{ if not (.page.Store.Get "graficoInterattivoJs") }}{{ .page.Store.Set "graficoInterattivoJs" true }}<script src="{{ "js/grafico-interattivo.js" | relURL }}?v={{ readFile "themes/flavour-pcgenzano/static/js/grafico-interattivo.js" | hash.FNV32a }}" defer></script>{{ end }}
 {{ if or $d.interventi $d.racconti }}{{ $kd := printf "graficoInterattivoDati-%s" $chiave }}{{ if not (.page.Store.Get $kd) }}{{ .page.Store.Set $kd true }}
   {{ $mappa := $d.racconti }}
   {{ if eq (printf "%T" $mappa) "string" }}{{ $nome := $mappa }}{{ $mappa = index site.Data $nome }}{{ if not $mappa }}{{ errorf "grafico-interattivo: data/%s (racconti di data/%s) non trovato" $nome $chiave }}{{ end }}{{ end }}
@@ -78,7 +81,7 @@
   </div>
   <details class="gi-tabella">
     <summary>Tabella dei giorni con interventi</summary>
-    <div class="table-responsive"><table>
+    <div class="table-responsive" tabindex="0" role="region" aria-label="Tabella: {{ $titolo }}"><table>
       <caption class="visually-hidden">{{ $titolo }}: giorni con almeno un intervento</caption>
       <thead><tr><th scope="col">Giorno</th><th scope="col">Interventi</th><th scope="col">Ore di intervento</th></tr></thead>
       <tbody>
@@ -99,11 +102,11 @@
     {{ range $i, $m := $s.misure }}<button type="button" class="gi-misura" data-indice="{{ $i }}" aria-pressed="{{ cond (eq $i 0) "true" "false" }}">{{ $m.nome }}</button>{{ end }}
   </div>
   {{ end }}
-  <ul class="gi-barre" data-gi-barre="{{ $s.misure | jsonify }}"{{ with $s.per_mese }} data-gi-per-mese="{{ . | jsonify }}"{{ end }}>
+  <ul class="gi-barre" data-gi-barre="{{ $s.misure | jsonify }}"{{ with $s.per_mese }} data-gi-per-mese="{{ . | jsonify }}"{{ end }}{{ if $d.soglia }} data-gi-soglia="{{ $d.soglia }}"{{ end }}>
     {{ range $i, $e := $s.etichette }}
       {{ $v := index $m0.valori $i }}
       {{ $w := 0 }}{{ if gt $max 0 }}{{ $w = div (mul $v 1000) $max }}{{ end }}
-    <li class="gi-riga"{{ with $s.chiavi }} data-chiave="{{ index . $i }}"{{ end }}>
+    <li class="gi-riga"{{ with $s.chiavi }} data-chiave="{{ index . $i }}"{{ else }}{{ if and $d.soglia (eq (float $v) 0.0) }} hidden{{ end }}{{ end }}>
       <span class="gi-etichetta">{{ $e }}</span>
       <span class="gi-traccia" aria-hidden="true"><span class="gi-barra" style="width: {{ div $w 10.0 }}%"></span></span>
       <span class="gi-valore"><strong>{{ $v }}</strong> {{ cond (and (eq (int $v) 1) $m0.unita1) $m0.unita1 $m0.unita }}</span>
@@ -111,6 +114,28 @@
     {{ end }}
   </ul>
   <p class="gi-annuncio visually-hidden" aria-live="polite"></p>
+  {{ if .tabella }}
+  {{ $vuota := cond (gt (int ($d.soglia | default 0)) 0) (printf "0 o meno di %v" $d.soglia) "0" }}
+  <details class="gi-tabella">
+    <summary>Tabella: {{ lower (substr $titolo 0 1) }}{{ substr $titolo 1 }}</summary>
+    <div class="table-responsive" tabindex="0" role="region" aria-label="Tabella: {{ $titolo }}"><table>
+      <caption class="visually-hidden">{{ $titolo }}</caption>
+      {{ if $s.chiavi }}
+      <thead><tr><th scope="col">Mese</th>{{ range $s.misure }}<th scope="col">{{ .nome }}</th>{{ end }}</tr></thead>
+      <tbody>
+      {{ range $i, $e := $s.etichette }}<tr><th scope="row">{{ $e }}</th>{{ range $s.misure }}{{ $x := index .valori $i }}<td>{{ if eq $x nil }}non pubblicato{{ else }}{{ replace (string $x) "." "," }}{{ end }}</td>{{ end }}</tr>
+      {{ end }}
+      </tbody>
+      {{ else }}
+      <thead><tr><th scope="col">Voce</th><th scope="col">Totale</th>{{ range $k, $_ := $s.per_mese }}<th scope="col">{{ index $mesi (int (strings.TrimLeft "0" (substr $k 5 2))) }}</th>{{ end }}</tr></thead>
+      <tbody>
+      {{ range $i, $e := $s.etichette }}<tr><th scope="row">{{ $e }}</th><td>{{ index $m0.valori $i }}</td>{{ range $k, $c := $s.per_mese }}{{ $x := index $c $i }}<td>{{ if eq $x nil }}{{ $vuota }}{{ else }}{{ $x }}{{ end }}</td>{{ end }}</tr>
+      {{ end }}
+      </tbody>
+      {{ end }}
+    </table></div>
+  </details>
+  {{ end }}
 {{ end }}
   <p class="gi-fonte">Fonte: {{ $d.fonte }}, aggiornati al {{ (time $d.aggiornato).Day }} {{ index $mesi (int (time $d.aggiornato).Month) }} {{ (time $d.aggiornato).Year }}.{{ with .nota }} {{ . }}{{ end }}</p>
 </figure>

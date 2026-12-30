@@ -19,6 +19,11 @@ restano il 2026, identici ai file -2026: chi li usa già non si trova un altro
 anno sotto lo stesso indirizzo. Un file si riscrive solo se cambiano i dati, non
 per la sola data di generazione: un'approvazione tardiva del 2026 tocca solo il 2026.
 
+VOCI PICCOLE. Dal 2027 tipologie, mezzi e ore di inizio con meno di 3 interventi
+(nell'anno o nel mese) non si pubblicano da sole: finiscono in «Altre…». Vedi
+SOGLIA e proteggi(). I dati del 2026, già online senza soglia, cambiano solo
+lanciando `--proteggi 2026`.
+
 Entrano nei dati SOLO i rapporti con Stato «Approvato» (dal 30/12/2026): quelli
 in attesa, in bozza o senza uno stato conosciuto restano fuori da ogni conteggio,
 presenze dei volontari comprese. Uno stato mai visto o la colonna mancante
@@ -264,7 +269,10 @@ def registro_da_file():
         sys.exit(f"{REGISTRO} non si legge ({e}). Nessun file scritto.")
 
 
-def scrivi_registro(contati, annullati):
+def scrivi_registro(contati, annullati, protetti=None):
+    """`protetti`: anni fino al 2026 che hanno la soglia (None: restano quelli di ora)."""
+    if protetti is None:
+        protetti = {PRIMO_ANNO} if protetto(PRIMO_ANNO) else set()
     testi = {}
     for anno in sorted(a for a in contati if contati[a]):
         intervalli = []
@@ -281,7 +289,8 @@ def scrivi_registro(contati, annullati):
                            "della data di inizio. Lo scrivono gli script degli open data interventi: "
                            "non modificare a mano.",
                    "conteggiati": testi,
-                   "annullati": [f"{n}/{a}" for a, n in sorted(annullati)]},
+                   "annullati": [f"{n}/{a}" for a, n in sorted(annullati)],
+                   **({"con_soglia": sorted(protetti)} if protetti else {})},
                   fp, ensure_ascii=False, indent=2)
         fp.write("\n")
     print(f"  scritto {REGISTRO} (solo numeri dei rapporti)")
@@ -331,11 +340,185 @@ def oggi():
             else datetime.datetime.now(ZoneInfo("Europe/Rome")).date())
 
 
-def nota(anno):
+# Sotto questa soglia una voce non si pubblica da sola: un solo intervento di un
+# tipo raro, in un mese, farebbe riconoscere il fatto e forse una persona. Tre è
+# il minimo per i dati aggregati nelle regole deontologiche del Garante per la
+# statistica pubblica (allegato A.4 al d.lgs. 196/2003, art. 4, comma 1, lett. a).
+SOGLIA = 3
+# Tipologie che parlano di persone: sempre in «Altre tipologie», quante che siano.
+RE_PERSONE = re.compile(r"person|scompars|dispers|soccors|sanitar|malor|ferit|decess", re.I)
+ALTRE = {"tipologie": "Altre tipologie", "orari": "Altre fasce orarie", "mezzi": "Altri mezzi"}
+
+
+def protetto(anno):
+    """Vale la soglia? Sempre dal 2027; per il 2026 solo dopo --proteggi 2026, che
+    lo scrive nel registro. Se non si può sapere si ferma: mai togliere la soglia
+    perché un file non si legge."""
+    if anno > PRIMO_ANNO:
+        return True
+    dove = REGISTRO if os.path.exists(REGISTRO) else dati_grafici(anno)
+    if not os.path.exists(dove):
+        return False                    # mai pubblicato niente
+    try:
+        with open(dove, encoding="utf-8") as fp:
+            d = json.load(fp)
+        return anno in d.get("con_soglia", []) if dove == REGISTRO else "soglia" in d
+    except (OSError, ValueError, AttributeError, TypeError) as e:
+        sys.exit(f"{dove} non si legge ({e}): non so se il {anno} ha la soglia. Nessun file scritto.")
+
+
+def ricavabili(voci, mesi, altre):
+    """Che cosa può ricavare chi legge SOLO i dati pubblicati: totali dell'anno
+    per voce, celle visibili dei mesi e «Altre…» di ogni mese. Restituisce le voci
+    sotto SOGLIA, scritte o ricavabili (lista vuota se non ce ne sono).
+    Anno e mesi sono un problema solo: ciò che manca a ogni voce sta nelle sue
+    celle nascoste, e «Altre…» di un mese è la somma delle celle nascoste di quel
+    mese. Una cella è ricavabile se in ogni tabella possibile vale 1 o 2."""
+    male = [v for v, n in voci.items() if v != altre and (n < SOGLIA or RE_PERSONE.search(v))]
+    male += [(m, v) for m, c in mesi.items() for v, n in c.items() if v != altre and n < SOGLIA]
+    if [v for v in voci if v != altre] and 0 < voci.get(altre, 0) < SOGLIA:
+        male.append(altre)
+    male += [(m, altre) for m, c in mesi.items() if len(c) > 1 and 0 < c.get(altre, 0) < SOGLIA]
+    resti = {v: n - (sum(c.get(v, 0) for c in mesi.values()) if v != altre else 0) for v, n in voci.items()}
+    male += [(v, "resto dell'anno") for v, n in resti.items() if v != altre and 0 < n < SOGLIA]
+    if male or not [v for v in voci if v != altre]:
+        return male
+    colonne = {m: c[altre] for m, c in mesi.items() if c.get(altre)}
+    libere = {v: [m for m in colonne if v == altre or v not in mesi[m]] for v in resti}
+    x = {v: dict.fromkeys(mm, 0) for v, mm in libere.items()}
+
+    def strada(da_voci, a_mesi, senza=None):
+        """Cammino di scambi da una voce a un mese: +1 su (voce, mese), -1 su (mese, voce)."""
+        visti, coda = {("v", v): None for v in da_voci}, [("v", v) for v in da_voci]
+        while coda:
+            nodo = coda.pop()
+            tipo, k = nodo
+            if tipo == "m" and k in a_mesi:
+                passi = []
+                while visti[nodo]:
+                    passi.append((visti[nodo], nodo))
+                    nodo = visti[nodo]
+                return passi
+            vicini = ([("m", m) for m in libere[k] if (k, m) != senza] if tipo == "v" else
+                      [("v", v) for v in x if x[v].get(k, 0) > 0 and (v, k) != senza])
+            for w in vicini:
+                if w not in visti:
+                    visti[w] = nodo
+                    coda.append(w)
+        return None
+
+    def applica(passi):
+        for a, b in passi:
+            if a[0] == "v":
+                x[a[1]][b[1]] += 1
+            else:
+                x[b[1]][a[1]] -= 1
+
+    # una tabella possibile
+    r, c = dict(resti), dict(colonne)
+    while any(r.values()):
+        passi = strada([v for v in r if r[v]], {m for m in c if c[m]})
+        if not passi:
+            return ["i totali non tornano"]
+        applica(passi)
+        r[passi[-1][0][1]] -= 1
+        c[passi[0][1][1]] -= 1
+    if any(c.values()):
+        return ["i totali non tornano"]
+    # per ogni cella che lì vale 1 o 2: può valere 0, oppure almeno SOGLIA?
+    for v in x:
+        for m in libere[v]:
+            if not 0 < x[v][m] < SOGLIA:
+                continue
+            salva = {k: dict(d) for k, d in x.items()}
+            while x[v][m] and (passi := strada([v], {m}, senza=(v, m))):
+                applica(passi)
+                x[v][m] -= 1
+            ambigua = x[v][m] == 0
+            x = {k: dict(d) for k, d in salva.items()}
+            while not ambigua and x[v][m] < SOGLIA and (passi := strada_inversa(x, libere, v, m)):
+                for (vv, mm), d in passi:
+                    x[vv][mm] += d
+                x[v][m] += 1
+            ambigua = ambigua or x[v][m] >= SOGLIA
+            x = salva
+            if not ambigua:
+                male.append((m, v))
+    return male
+
+
+def strada_inversa(x, libere, v, m):
+    """Scambi che liberano un'unità della voce v e una del mese m, per dare +1 alla
+    cella (v, m): cammino da m a v, come lista di ((voce, mese), ±1)."""
+    visti, coda = {("m", m): None}, [("m", m)]
+    while coda:
+        nodo = coda.pop()
+        tipo, k = nodo
+        if nodo == ("v", v):
+            passi = []
+            while visti[nodo]:
+                prima = visti[nodo]
+                passi.append(((nodo[1], prima[1]), -1) if nodo[0] == "v" else ((prima[1], nodo[1]), 1))
+                nodo = prima
+            return passi
+        vicini = ([("v", w) for w in x if x[w].get(k, 0) > 0 and (w, k) != (v, m)] if tipo == "m" else
+                  [("m", w) for w in libere[k] if (k, w) != (v, m)])
+        for w in vicini:
+            if w not in visti:
+                visti[w] = nodo
+                coda.append(w)
+    return None
+
+
+def proteggi(per_mese, altre):
+    """Riunisce le voci piccole. Entra {mese: {voce: n}}, escono
+    (voci dell'anno, {mese: {voce: n}}), con `altre` al posto di ciò che non si
+    può pubblicare. Finché da ricavabili() esce qualcosa nasconde un'altra cella
+    dei mesi, la più piccola fra quelle legate; finite quelle, un'altra voce
+    dell'anno."""
+    tot = Counter()
+    for conti in per_mese.values():
+        tot.update(conti)
+    tutto = sum(tot.values())
+    nomi = {v for v, n in tot.items() if n >= SOGLIA and not RE_PERSONE.search(v)}
+
+    def pubblica(visibili):
+        voci = {v: tot[v] for v in tot if v in nomi}
+        if tutto > sum(voci.values()):
+            voci[altre] = tutto - sum(voci.values())
+        mesi = {}
+        for m, conti in per_mese.items():
+            mesi[m] = {v: n for v, n in conti.items() if (m, v) in visibili}
+            fuori = sum(conti.values()) - sum(mesi[m].values())
+            if fuori:
+                mesi[m][altre] = fuori
+        if any(altre in c for c in mesi.values()):
+            voci.setdefault(altre, 0)
+        return voci, mesi
+
+    while True:
+        visibili = {(m, v) for m, conti in per_mese.items() for v, n in conti.items() if v in nomi and n >= SOGLIA}
+        while True:
+            voci, mesi = pubblica(visibili)
+            male = ricavabili(voci, mesi, altre)
+            if not male:
+                return voci, mesi
+            if not visibili:
+                break
+            k = set(male[0]) if isinstance(male[0], tuple) else {male[0]}
+            legate = [c for c in visibili if set(c) & k] or visibili
+            visibili.discard(min(legate, key=lambda c: (per_mese[c[0]][c[1]], c)))
+        nomi.discard(min(nomi, key=lambda v: (tot[v], v)))
+
+
+def nota(anno, soglia):
     inizio = ("Dati PROVVISORI: censiti solo dall'adozione del nuovo gestionale, "
               "non coprono l'intero anno (mancano i mesi precedenti)."
               if anno == PRIMO_ANNO else
               f"Dati PROVVISORI del {anno}: si aggiornano a ogni export del gestionale.")
+    if soglia:
+        inizio += (f" Tipologie e mezzi con meno di {SOGLIA} interventi sono riuniti in "
+                   "«Altre tipologie» e «Altri mezzi».")
     return inizio + " Aggregati e anonimi, senza dati personali."
 
 
@@ -455,7 +638,12 @@ def ultimo_numero(righe, col):
     return max(nums)[1].strip() if nums else None
 
 
-def scrivi_dataset(anno, nome, intestazione, righe, dati, periodo):
+NON_PUBBLICATO = f"non pubblicato (meno di {SOGLIA} interventi)"
+NON_PUBBLICATO_MEZZI = f"non pubblicato (meno di {SOGLIA} interventi con automezzo)"
+SUI_MEZZI = ("Interventi con automezzo", "Automezzi impiegati (distinti)", "Chilometri percorsi totali")
+
+
+def scrivi_dataset(anno, nome, intestazione, righe, dati, periodo, soglia):
     """Scrive CSV e JSON di un anno (e, per il 2026, anche agli indirizzi senza
     anno). Se cambierebbe solo la data di generazione non tocca niente."""
     base = f"{nome}-{anno}"
@@ -465,7 +653,7 @@ def scrivi_dataset(anno, nome, intestazione, righe, dati, periodo):
         "fonte": "Gruppo Comunale Volontari di Protezione Civile di Genzano di Roma",
         "licenza": "CC BY 4.0",
         "periodo": periodo,
-        "nota": nota(anno),
+        "nota": nota(anno, soglia),
         "generato_il": oggi().isoformat(),
         "dati": dati,
     }
@@ -484,7 +672,7 @@ def scrivi_dataset(anno, nome, intestazione, righe, dati, periodo):
         with open(os.path.join(OUT, n + ".csv"), "w", newline="", encoding="utf-8") as fp:
             w = csv.writer(fp)
             w.writerow(intestazione)
-            w.writerows(righe)
+            w.writerows([k, v if v is not None else NON_PUBBLICATO_MEZZI if k in SUI_MEZZI else NON_PUBBLICATO] for k, v in righe)
         with open(os.path.join(OUT, n + ".json"), "w", encoding="utf-8") as fp:
             json.dump(nuovo, fp, ensure_ascii=False, indent=2)
         print(f"  scritto {OUT}/{n}.csv + .json")
@@ -499,11 +687,13 @@ def scrivi_anno(x):
     """Scrive tutti i file di un anno: `x` viene da componi_anno()."""
     anno, periodo = x["anno"], x["periodo"]
     for nome, voci in (("statistiche-interventi", x["interventi"]), ("statistiche-volontari", x["volontari"])):
-        scrivi_dataset(anno, nome, ["indicatore", "valore"], voci, dict(voci), periodo)
+        scrivi_dataset(anno, nome, ["indicatore", "valore"], voci, dict(voci), periodo, "soglia" in x["grafici"])
     for nome, testata, conti in (("interventi-per-tipologia", ["tipologia", "numero_interventi"], x["tip"]),
                                  ("automezzi-impiegati", ["automezzo", "interventi"], x["mez"])):
-        righe = sorted(([k, v] for k, v in conti.items()), key=lambda r: -r[1])
-        scrivi_dataset(anno, nome, testata, righe, [dict(zip(testata, r)) for r in righe], periodo)
+        righe = sorted(([k, v] for k, v in conti.items() if v),
+                       key=lambda r: (r[0] in ALTRE.values(), -r[1]))
+        scrivi_dataset(anno, nome, testata, righe, [dict(zip(testata, r)) for r in righe], periodo,
+                       "soglia" in x["grafici"])
     scrivi_grafici(anno, x["grafici"])
 
 
@@ -512,24 +702,44 @@ def file_anno(anno):
     return [os.path.join(OUT, f"{n}-{anno}.{e}") for n in DATASET for e in ("csv", "json")] + [dati_grafici(anno)]
 
 
-def componi_anno(anno, periodo, m, attivi, presenze, agg):
-    """Mette insieme dataset e grafici di un anno e li controlla. Non scrive nulla."""
-    g = costruisci_grafici(agg, periodo, anno)
-    problemi = controlla_grafici(g, m["n"], m["tip"], m["mez"], m["ore"])
+def componi_anno(anno, periodo, m, attivi, presenze, agg, soglia=None):
+    """Mette insieme dataset e grafici di un anno e li controlla. Non scrive nulla.
+    `soglia`: riunire le voci piccole? None: come dice protetto()."""
+    soglia = protetto(anno) if soglia is None else soglia
+    # Con uno o due interventi (con mezzo) in tutto, presenze o chilometri
+    # sarebbero quelli di un singolo fatto.
+    pochi = soglia and 0 < m["n"] < SOGLIA
+    pochi_mezzi = pochi or (soglia and 0 < m["con_mezzo"] < SOGLIA)
+    if pochi_mezzi:
+        agg = {**agg, "per_mese": {**agg["per_mese"], "mezzi": {}}}
+    g = costruisci_grafici(agg, periodo, anno, soglia)
+    tip, mez, problemi = m["tip"], {} if pochi_mezzi else m["mez"], []
+    if soglia:
+        s = g["serie"]
+        problemi = controlla_protezione(g, {"tipologie": tip, "mezzi": mez})
+        tip, mez = (dict(zip(s[k]["etichette"], s[k]["misure"][0]["valori"])) for k in ("tipologie", "mezzi"))
+    problemi += controlla_grafici(g, m["n"], tip, mez, m["ore"])
     if problemi:
         sys.exit(f"Grafici del {anno} non coerenti con i dataset (" + "; ".join(problemi)
                  + "). Nessun file scritto.")
-    return {"anno": anno, "periodo": periodo, "tip": m["tip"], "mez": m["mez"], "grafici": g,
+
+    def p(v):
+        return None if pochi else v
+
+    def pm(v):
+        return None if pochi_mezzi else v
+
+    return {"anno": anno, "periodo": periodo, "tip": tip, "mez": mez, "grafici": g,
             "interventi": [
                 ("Periodo (provvisorio)", etichetta_periodo(periodo)),
                 ("Interventi registrati", m["n"]),
-                ("Interventi con automezzo", m["con_mezzo"]),
-                ("Automezzi impiegati (distinti)", m["distinti"]),
+                ("Interventi con automezzo", pm(m["con_mezzo"])),
+                ("Automezzi impiegati (distinti)", pm(m["distinti"])),
                 ("Ore di intervento totali", m["ore"]),
-                ("Chilometri percorsi totali", m["km"])],
+                ("Chilometri percorsi totali", pm(m["km"]))],
             "volontari": [
-                ("Volontari con almeno un intervento", attivi),
-                ("Presenze dei volontari agli interventi", presenze)]}
+                ("Volontari con almeno un intervento", p(attivi)),
+                ("Presenze dei volontari agli interventi", p(presenze))]}
 
 
 # Un intervento con PIÙ mezzi ha più letture del contachilometri nella stessa
@@ -693,6 +903,27 @@ def controlla_grafici(g, n_tot, tip, mez, ore=None):
     return problemi
 
 
+def controlla_protezione(g, veri):
+    """Le voci pubblicate sono vere, nessuna è sotto la soglia o parla di persone,
+    e «Altre…» contiene tutto il resto, una volta sola."""
+    problemi = []
+    for nome, altre in ALTRE.items():
+        s = g["serie"][nome]
+        tot = dict(zip(s["etichette"], s["misure"][0]["valori"]))
+        mesi = [dict(zip(s["etichette"], c)) for c in s["per_mese"].values()]
+        visti = {m: {v: n for v, n in c.items() if n is not None} for m, c in enumerate(mesi)}
+        if ricavabili(tot, visti, altre):
+            problemi.append(f"{nome}: da totali e mesi si ricava una voce sotto soglia")
+        if nome in veri:
+            if any(v != altre and veri[nome][v] != n for v, n in tot.items()):
+                problemi.append(f"{nome}: una voce diversa dal registro")
+            if sum(tot.values()) != sum(veri[nome].values()):
+                problemi.append(f"{nome}: il totale non torna")
+        if sum(n or 0 for c in mesi for n in c.values()) != sum(tot.values()):
+            problemi.append(f"{nome}: i mesi non fanno il totale")
+    return problemi
+
+
 def senza_data(righe, col):
     """Numeri degli interventi con la data di inizio non leggibile."""
     return [str(col(r, "Numero")) for r in righe if not parse_data_it(col(r, "Data Inizio"))]
@@ -707,7 +938,7 @@ def scrivi_grafici(anno, out):
     racconti_mancanti(out["giorni"])
 
 
-def costruisci_grafici(agg, periodo, anno):
+def costruisci_grafici(agg, periodo, anno, soglia):
     """Dati dei grafici in memoria (nessun file scritto)."""
     dal = datetime.date.fromisoformat(periodo["dal"])
     al = datetime.date.fromisoformat(periodo["al"])
@@ -739,7 +970,26 @@ def costruisci_grafici(agg, periodo, anno):
     def misura(nome, unita, unita1, valori):
         return {"nome": nome, "unita": unita, "unita1": unita1, "valori": valori}
 
+    def serie_protetta(nome, ordine=None):
+        """Come serie_per_mese, ma con le voci piccole riunite. In un mese None
+        vuol dire «nessuno, oppure compreso in Altre…»: mai uno zero falso."""
+        altre = ALTRE[nome]
+        tot, mesi = proteggi({k: agg["per_mese"][nome].get(k, {}) for k in chiavi}, altre)
+        voci = ([v for v in ordine if v in tot] if ordine else
+                sorted((v for v in tot if v != altre), key=lambda e: (-tot[e], e)))
+        voci += [altre] if altre in tot else []
+        return {"etichette": voci,
+                "misure": [misura("Interventi", "interventi", "intervento", [tot[e] for e in voci])],
+                "per_mese": {k: [mesi[k].get(e) for e in voci] for k in chiavi}}
+
+    def servizio(k):
+        """Con uno o due interventi nel mese direbbe quanti volontari c'erano."""
+        m = agg["mesi"].get(k, vuoto)
+        return None if soglia and 0 < m["n"] < SOGLIA else round(m["serv"])
+
     def serie_per_mese(nome, ordine=None):
+        if soglia:
+            return serie_protetta(nome, ordine)
         pm = agg["per_mese"][nome]
         tot = {}
         for k in chiavi:
@@ -760,7 +1010,7 @@ def costruisci_grafici(agg, periodo, anno):
             "mesi": {"etichette": etichette, "chiavi": chiavi, "misure": [
                 misura("Interventi", "interventi", "intervento", [agg["mesi"].get(k, vuoto)["n"] for k in chiavi]),
                 misura("Ore di intervento", "ore", "ora", [round(agg["mesi"].get(k, vuoto)["ore"], 1) for k in chiavi]),
-                misura("Ore di servizio dei volontari", "ore", "ora", [round(agg["mesi"].get(k, vuoto)["serv"]) for k in chiavi]),
+                misura("Ore di servizio dei volontari", "ore", "ora", [servizio(k) for k in chiavi]),
             ]},
             "tipologie": serie_per_mese("tipologie"),
             "orari": serie_per_mese("orari", FASCE),
@@ -769,7 +1019,33 @@ def costruisci_grafici(agg, periodo, anno):
         # rimando al file curato a mano: lo shortcode lo legge al build
         "racconti": RACCONTI,
     }
+    if soglia:
+        out["soglia"] = SOGLIA
     return out
+
+
+def proteggi_pubblicato(anno):
+    """Applica la soglia ai dati già pubblicati di un anno, senza export: cambia
+    solo tipologie, mezzi e fasce orarie. Non si torna indietro senza un export."""
+    contati, annullati = registro_da_file()
+    if anno != PRIMO_ANNO or not contati:
+        sys.exit(f"--proteggi vale per il {PRIMO_ANNO} già pubblicato, con {REGISTRO}. Nessun file scritto.")
+    stat, vol = leggi_dataset("statistiche-interventi", anno), leggi_dataset("statistiche-volontari", anno)
+    v, vv = stat["dati"], vol["dati"]
+    agg = grafici_da_file(anno)
+    tip, mez = (Counter({r[c]: r[n] for r in leggi_dataset(d, anno)["dati"]}) for d, c, n in (
+        ("interventi-per-tipologia", "tipologia", "numero_interventi"),
+        ("automezzi-impiegati", "automezzo", "interventi")))
+    with open(dati_grafici(anno), encoding="utf-8") as fp:
+        if "soglia" in json.load(fp):
+            sys.exit(f"I dati del {anno} hanno già la soglia. Nessun file scritto.")
+    x = componi_anno(anno, stat["periodo"], {
+        "n": v["Interventi registrati"], "tip": tip, "mez": mez, "ore": v["Ore di intervento totali"],
+        "km": v["Chilometri percorsi totali"], "con_mezzo": v["Interventi con automezzo"],
+        "distinti": v["Automezzi impiegati (distinti)"]},
+        vv["Volontari con almeno un intervento"], vv["Presenze dei volontari agli interventi"], agg, soglia=True)
+    scrivi_registro(contati, annullati, {anno})     # per primo: da qui la soglia non si perde più
+    scrivi_anno(x)
 
 
 def main():
@@ -778,7 +1054,12 @@ def main():
     ap.add_argument("--rapporto-annullato", action="append", default=[], metavar="N/AAAA",
                     help="rapporto già conteggiato e poi annullato nel gestionale, che quindi "
                          "manca dall'export (solo se confermato dal Gruppo; ripetibile)")
+    ap.add_argument("--proteggi", type=int, metavar="AAAA",
+                    help="senza export: riunisce le voci con meno di 3 interventi nei dati già "
+                         "pubblicati di quell'anno (serve per il 2026)")
     a = ap.parse_args()
+    if a.proteggi:
+        return proteggi_pubblicato(a.proteggi)
     annullati = {chiave_numero(n) for n in a.rapporto_annullato}
     if None in annullati:
         sys.exit("--rapporto-annullato vuole numeri come 191/2026.")

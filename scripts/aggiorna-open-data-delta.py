@@ -38,6 +38,9 @@ Indicatori NON additivi, trattati esplicitamente
 Guardie
   - se l'export contiene per intero gli anni che tocca, rifiuta e rimanda a
     genera-open-data-interventi.py, che ricalcola tutto;
+  - dal 2027 (e per un 2026 passato con --proteggi) le voci piccole sono riunite
+    e non ci si può sommare niente: di quegli anni serve un export intero, che
+    qui si ricalcola accanto al delta dell'anno prima;
   - se il registro manca o non conta gli stessi interventi dei dataset, si ferma
     e chiede un export cumulativo;
   - se un rapporto già conteggiato non è più approvato si ferma: solo un export
@@ -146,13 +149,19 @@ def main():
         print(f"\n{anno}: righe nuove (approvate e non ancora conteggiate): {len(nuove)}")
         if not nuove:
             continue
+        # Con le voci piccole riunite il pubblicato non basta per sommarci altro.
+        if gen.protetto(anno):
+            if any(gen.mancanti(anno, presenti, contati, annullati)):
+                sys.exit(f"I dati del {anno} riuniscono le voci piccole e non si possono aggiornare per "
+                         f"somma: serve un export che parta dal 1° gennaio {anno}. Nessun file scritto.")
+            nuove = righe
         for r in nuove:
             print(f"  - {gen.numero(r, col)}  {col(r, 'Data Inizio')}  {gen.tipologia(r, col)}")
         d = gen.misura_righe(nuove, col)
         date = [gen.parse_data_it(col(r, "Data Inizio")) for r in nuove]
         d_attivi, d_presenze = gen.conta_volontari(nuove, col)
         ultimo = gen.ultimo_numero(nuove, col)
-        base = base_pubblicata(anno, contati)
+        base = None if gen.protetto(anno) else base_pubblicata(anno, contati)
         if base is None:
             m, attivi, presenze, agg = d, d_attivi, d_presenze, gen.grafici_vuoti()
         else:

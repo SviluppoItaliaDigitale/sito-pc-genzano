@@ -63,7 +63,7 @@
 <tbody>
 {{- $c := . }}
 {{- range $chiavi }}{{ $k := . }}
-<tr><th scope="row" class="text-body">{{ replace $k " totali" "" }}</th>{{ range $c }}<td>{{ index .dati $k | lang.FormatNumber 0 }}</td>{{ end }}</tr>
+<tr><th scope="row" class="text-body">{{ replace $k " totali" "" }}</th>{{ range $c }}<td>{{ $x := index .dati $k }}{{ if eq $x nil }}da 3 interventi in su{{ else }}{{ $x | lang.FormatNumber 0 }}{{ end }}</td>{{ end }}</tr>
 {{- end }}
 </tbody>
 </table>

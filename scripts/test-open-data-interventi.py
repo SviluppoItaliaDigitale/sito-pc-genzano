@@ -13,6 +13,8 @@ import hashlib
 import importlib
 import json
 import os
+import random
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -218,7 +220,9 @@ def prove():
     # approvazione tardiva: 4 < ultimo numero 5
     tardivo = [r if i != 1 else SI for i, r in enumerate(attesa4)]
     export([BASE[1], tardivo, cinque])
-    rifiuta("tardiva: volontario mai visto, chiede", "--volontari-nuovi", delta)
+    rifiuta("tardiva: volontario mai visto, chiede", "--volontari-nuovi 2026=N", delta)
+    rifiuta("tardiva: troppi volontari dichiarati", "quelli da chiarire sono 1", delta,
+            "--volontari-nuovi", "2026=2")
     rc, out = delta("--volontari-nuovi", "2026=1")
     dopo4 = dict(n=5, ore=9.5, km=45, attivi=4, presenze=9, ultimo="5/2026", al="2026-06-05", reg={"2026": "1-5"})
     prova("tardiva: il delta la recupera", rc == 0 and atteso(**dopo4), out)
@@ -286,7 +290,8 @@ def prove_anni():
     uno = rapporto("1/2027", "2027-01-01", chi=(A, B), mezzi=CISTERNA)
     export([sei, uno])
     rc, out = genera()
-    nuovo = dict(n=2, ore=4.0, km=20, mezzi=2, attivi=2, presenze=3, dal="2027-01-01", al="2027-01-01",
+    # con due interventi in tutto: solo conteggio e ore, come nel calendario
+    nuovo = dict(n=2, ore=4.0, km=None, mezzi=None, attivi=None, presenze=None, tip={"Altre tipologie": 2}, dal="2027-01-01", al="2027-01-01",
                  ultimo="1/2027", reg={"2026": "1-3, 5", "2027": "1, 6/2026"})
     prova("1/1: export del solo 2027 apre il 2027", rc == 0 and atteso(2027, **nuovo), out)
     prova("1/1: il 2026 resta identico al byte", del2026() == fermo)
@@ -322,13 +327,13 @@ def prove_anni():
 
     # export filtrato a cavallo d'anno: il delta aggiorna i due anni, ognuno per sé
     OGGI[0] = "2027-01-08"
-    export([sera, uno, tre, rapporto("7/2026", "2026-12-31"), rapporto("4/2027", "2027-01-07", chi=(A, C))])
+    sette, quattro27 = rapporto("7/2026", "2026-12-31"), rapporto("4/2027", "2027-01-07", chi=(A, C))
+    export([sera, uno, tre, sette, quattro27])
     rifiuta("a cavallo: il generatore si ferma", "già conteggiati nel 2026")
-    rifiuta("a cavallo: volontario da chiarire nel 2027", "--volontari-nuovi 2027=N", delta)
-    rifiuta("a cavallo: troppi volontari dichiarati", "quelli da chiarire sono 1", delta,
-            "--volontari-nuovi", "2027=2")
-    rc, out = delta("--volontari-nuovi", "2027=1")
-    prova("a cavallo: il delta aggiorna due anni", rc == 0
+    rifiuta("a cavallo: al 2027 non si somma, serve intero", "parta dal 1° gennaio 2027", delta)
+    export([sera, sei, uno, tre, sette, quattro27])
+    rc, out = delta()
+    prova("a cavallo: il delta somma al 2026 e ricalcola il 2027", rc == 0
           and atteso(n=7, attivi=3) and atteso(2027, n=4, attivi=4, presenze=6, al="2027-01-07"), out)
 
     # un rapporto già contato cambia anno: serve un export completo
@@ -379,9 +384,211 @@ def prove_anni():
         os.remove(f)
     gen.scrivi_registro({2026: gen.registro_da_file()[0][2026] - {(2027, 2)}, 2027: set()}, set())
     export([rapporto("3/2027", "2027-01-05", chi=(A, B, C))])
-    rc, out = delta()
-    prova("primo import 2027 parziale", rc == 0 and atteso(2027, n=1, attivi=3, presenze=3,
-          dal="2027-01-01", al="2027-01-05"), out)
+    rifiuta("primo import 2027 parziale: serve intero", "parta dal 1° gennaio 2027", delta)
+
+
+def tabelle(voci, mesi, altre):
+    """Tutte le tabelle voce per mese possibili per chi legge solo il pubblicato
+    (anno e mesi insieme): la prova indipendente di gen.ricavabili()."""
+    mm = [m for m in mesi if mesi[m].get(altre)]
+    righe = [(v, voci[v] - (0 if v == altre else sum(c.get(v, 0) for c in mesi.values()))) for v in voci]
+
+    def riga(v, resto, liberi, posti):
+        if not liberi:
+            if not resto:
+                yield {}
+            return
+        m = liberi[0]
+        for n in range(min(resto, posti[m]) + 1 if v == altre or v not in mesi[m] else 1):
+            for coda in riga(v, resto - n, liberi[1:], posti):
+                yield {m: n, **coda}
+
+    def tutte(k, posti):
+        if k == len(righe):
+            if not any(posti.values()):
+                yield {}
+            return
+        v, resto = righe[k]
+        for r in riga(v, resto, mm, posti):
+            for coda in tutte(k + 1, {m: posti[m] - r[m] for m in mm}):
+                yield {v: r, **coda}
+
+    return tutte(0, {m: mesi[m][altre] for m in mm})
+
+
+def scoperte(voci, mesi, altre):
+    """Celle che in ogni tabella possibile valgono 1 o 2."""
+    fuori = None
+    for t in tabelle(voci, mesi, altre):
+        ora = {(m, v) for v, r in t.items() for m, n in r.items() if 0 < n < 3}
+        fuori = ora if fuori is None else fuori & ora
+        if not fuori:
+            break
+    return fuori
+
+
+def pubblicate(s):
+    """(voci, mesi) di una serie dei grafici, come li vede un lettore."""
+    return (dict(zip(s["etichette"], s["misure"][0]["valori"])),
+            {m: {v: n for v, n in zip(s["etichette"], c) if n is not None} for m, c in s["per_mese"].items()})
+
+
+def prove_privacy():
+    """Le voci piccole: funzione, file del 2027, applicazione al 2026 pubblicato."""
+    # Residui dell'anno e dei mesi a posto presi da soli, ma insieme dicono che a
+    # gennaio gli allagamenti sono 2: a gennaio mancano 5, dei quali 3 sono incendi.
+    voci = {"Incendio": 9, "Allagamento": 6, "Altre": 0}
+    mesi = {"01": {"Altre": 5}, "02": {"Incendio": 6, "Altre": 4}}
+    prova("anno e mesi letti insieme: la voce nascosta si trova",
+          ("01", "Allagamento") in gen.ricavabili(voci, mesi, "Altre")
+          and ("01", "Allagamento") in scoperte(voci, mesi, "Altre"), str(gen.ricavabili(voci, mesi, "Altre")))
+    vera = {"01": {"Incendio": 3, "Allagamento": 2}, "02": {"Incendio": 6, "Allagamento": 4}}
+    v, m = gen.proteggi(vera, "Altre")
+    prova("la stessa tabella, protetta, non la dice più", not scoperte(v, m, "Altre"), str((v, m)))
+
+    caso = random.Random(2027)
+    diversi, scoperti, trovati = [], [], 0
+    for _ in range(400):
+        pm = {f"{k:02d}": {t: n for t in "ABC" if (n := caso.choice([0, 0, 1, 2, 3, 4, 5]))} for k in range(1, 4)}
+        # un pubblicato qualunque (nasconde celle a caso) per confrontare i due metodi
+        tot = {t: sum(c.get(t, 0) for c in pm.values()) for t in "ABC"}
+        if all(n >= 3 for n in tot.values()):
+            vis = {k: {t: n for t, n in c.items() if n >= 3 and caso.random() < .6} for k, c in pm.items()}
+            for k, c in vis.items():
+                if manca := sum(pm[k].values()) - sum(c.values()):
+                    c["Altre"] = manca
+            a, b = scoperte({**tot, "Altre": 0}, vis, "Altre"), gen.ricavabili({**tot, "Altre": 0}, vis, "Altre")
+            trovati += bool(a)
+            if bool(a) and not b:
+                diversi.append((tot, vis, a, b))
+            semplici = [x for x in b if isinstance(x, tuple) and x[1] not in ("Altre", "resto dell'anno")]
+            if semplici and len(semplici) == len(b) and set(semplici) != a:
+                diversi.append((tot, vis, a, b))
+        v, m = gen.proteggi(pm, "Altre")
+        if [t for t in v if t != "Altre"] and scoperte(v, m, "Altre"):
+            scoperti.append((pm, v, m))
+    prova(f"ricavabili() dà ragione alla prova per esaurimento ({trovati} casi scoperti)", trovati > 20 and not diversi,
+          str(diversi[:2]))
+    prova("400 anni piccoli protetti: niente di ricavabile, provate tutte le tabelle", not scoperti, str(scoperti[:2]))
+
+    male, conti, interi = [], 0, 0
+    tipi = ["Antincendio", "Allagamento", "Taglio pianta", "Evento Locale", "Ricerca persona", "Perlustrazione"]
+    for _ in range(600):
+        pm = {f"2027-{m:02d}": {t: n for t in tipi if (n := caso.choice([0, 0, 0, 1, 1, 2, 3, 4, 9]))}
+              for m in range(1, caso.randint(1, 12) + 1)}
+        voci, mesi = gen.proteggi(pm, "Altre")
+        totale = sum(sum(c.values()) for c in pm.values())
+        conti += sum(voci.values()) == totale and all(sum(mesi[m].values()) == sum(pm[m].values()) for m in pm)
+        male += gen.ricavabili(voci, mesi, "Altre") + [v for v in voci if "persona" in v]
+        interi += len(voci) > 1
+    prova("600 anni a caso: nessuna voce sotto 3, neppure per differenza", not male, str(male[:5]))
+    prova("600 anni a caso: i totali restano quelli veri", conti == 600, str(conti))
+    prova("600 anni a caso: la soglia non svuota i dati", interi > 480, str(interi))
+
+    # file del 2027 con voci rare: un'uscita per una persona, un mezzo usato una volta
+    OGGI[0] = "2027-02-28"
+    righe = [rapporto(f"{i}/2027", f"2027-01-{i:02d}") for i in range(1, 6)]
+    righe += [rapporto(f"{i}/2027", f"2027-02-{i - 5:02d}", tipo="Allagamento", mezzi=CISTERNA, ora="21:00") for i in range(6, 10)]
+    righe += [rapporto("10/2027", "2027-01-20", tipo="Ricerca persona", mezzi="X09 Raro [Barca] (ZZ999ZZ)", ora="13:00"),
+              rapporto("11/2027", "2027-02-20", tipo="Ricerca persona", mezzi=""),
+              rapporto("12/2027", "2027-02-21", tipo="Ricerca persona", mezzi=""),
+              rapporto("13/2027", "2027-02-22", tipo="Fatto unico", mezzi="")]
+    export(righe)
+    rc, out = genera()
+    testi = "".join(open(os.path.join(c, f), encoding="utf-8").read()
+                    for b in ("data", "static") for c, _, ff in os.walk(b) for f in ff)
+    prova("2027: le voci rare non compaiono in nessun file", rc == 0
+          and not [x for x in ("Ricerca", "Fatto unico", "X09", "Raro") if x in testi], out)
+    tip = {x["tipologia"]: x["numero_interventi"] for x in leggi("interventi-per-tipologia", 2027)["dati"]}
+    g = grafici(2027)
+    st = g["serie"]["tipologie"]
+    prova("2027: dataset e grafici dicono la stessa cosa", sum(tip.values()) == 13 == sum(x["n"] for x in g["giorni"])
+          and tip == dict(zip(st["etichette"], st["misure"][0]["valori"])) and list(tip)[-1] == "Altre tipologie", str(tip))
+    prova("2027: ogni mese somma ai suoi interventi", [sum(n or 0 for n in c) for c in st["per_mese"].values()]
+          == g["serie"]["mesi"]["misure"][0]["valori"], str(st))
+    for nome, s in g["serie"].items():
+        if nome == "mesi":
+            continue
+        r = gen.ricavabili(*pubblicate(s), gen.ALTRE[nome])
+        prova(f"2027: niente di ricavabile da {nome}", not r, str(r))
+    prova("2027: il giorno ha solo data, conteggio e ore", all(set(x) == {"d", "n", "ore"} for x in g["giorni"]))
+    export([rapporto("1/2028", "2028-01-02"), rapporto("2/2028", "2028-02-02"), rapporto("3/2028", "2028-02-03")])
+    OGGI[0] = "2028-02-28"
+    genera()
+    prova("mese con uno o due interventi: ore di servizio non pubblicate",
+          grafici(2028)["serie"]["mesi"]["misure"][2]["valori"] == [None, None]
+          and leggi("statistiche-volontari", 2028)["dati"]["Presenze dei volontari agli interventi"] == 6)
+
+
+def prove_stato_soglia():
+    """La soglia del 2026 sta nel registro: un file rotto non la toglie, un errore
+    prima della scrittura non lascia niente a metà, i mezzi hanno la loro soglia."""
+    OGGI[0] = "2026-12-31"
+    tanti = [rapporto(f"{i}/2026", f"2026-04-{i + 3:02d}", mezzi=PICKUP if i < 3 else "") for i in range(1, 8)]
+    export(tanti)
+    genera()
+    v = leggi("statistiche-interventi", 2026)["dati"]
+    prova("2026 senza soglia: resta tutto pubblicato", v["Interventi con automezzo"] == 2 and "soglia" not in grafici()
+          and "con_soglia" not in open(gen.REGISTRO, encoding="utf-8").read())
+    prima = stato()
+
+    def proteggi(prologo="pass"):
+        codice = ("import importlib, sys; sys.path.insert(0, sys.argv.pop(1)); "
+                  f"g = importlib.import_module('genera-open-data-interventi'); {prologo}; g.main()")
+        p = subprocess.run([sys.executable, "-c", codice, QUI, "--proteggi", "2026"], capture_output=True, text=True)
+        return p.returncode, p.stdout + p.stderr
+
+    rc, out = proteggi("g.controlla_protezione = lambda *a: ['errore di prova']")
+    prova("--proteggi con un controllo che non passa: nessun file toccato", rc and stato() == prima
+          and "soglia" not in grafici() and "con_soglia" not in open(gen.REGISTRO, encoding="utf-8").read(), out)
+    rc, out = proteggi()
+    v = leggi("statistiche-interventi", 2026)["dati"]
+    prova("--proteggi: soglia nei grafici e nel registro", rc == 0 and "soglia" in grafici()
+          and json.load(open(gen.REGISTRO, encoding="utf-8"))["con_soglia"] == [2026], out)
+    prova("due interventi con automezzo su sette: mezzi e km non pubblicati",
+          [v[k] for k in gen.SUI_MEZZI] == [None] * 3 and v["Interventi registrati"] == 7
+          and not leggi("automezzi-impiegati", 2026)["dati"]
+          and leggi("statistiche-volontari", 2026)["dati"]["Presenze dei volontari agli interventi"] == 14, str(v))
+    testo = open("static/open-data/statistiche-interventi-2026.csv", encoding="utf-8").read()
+    prova("il CSV dice perché", testo.count("meno di 3 interventi con automezzo") == 3, testo)
+    with open(gen.dati_grafici(2026), "w", encoding="utf-8") as fp:
+        fp.write("{rotto")
+    rc, out = genera()
+    prova("grafici illeggibili: il 2026 resta con la soglia", rc == 0 and "soglia" in grafici(), out)
+    with open(gen.REGISTRO, encoding="utf-8") as fp:
+        reg = fp.read()
+    with open(gen.REGISTRO, "w", encoding="utf-8") as fp:
+        fp.write("{rotto")
+    rifiuta("registro illeggibile: si ferma", "non si legge")
+    os.remove(gen.REGISTRO)
+    with open(gen.dati_grafici(2026), "w", encoding="utf-8") as fp:
+        fp.write("{rotto")
+    rifiuta("registro assente e grafici illeggibili: si ferma", "non si legge")
+    with open(gen.REGISTRO, "w", encoding="utf-8") as fp:
+        fp.write(reg)
+
+
+def prove_soglia_2026():
+    """--proteggi 2026 su una copia dei dati veri: cambiano solo le voci piccole."""
+    base = os.path.dirname(QUI)
+    os.makedirs("static/open-data")
+    for f in [gen.dati_grafici(2026), gen.REGISTRO] + [f"static/open-data/{n}{a}.{e}" for n in gen.DATASET
+                                                      for a in ("", "-2026") for e in ("csv", "json")]:
+        shutil.copy(os.path.join(base, f), f)
+    prima, g0 = stato(), grafici()
+    if "soglia" in g0:
+        return
+    p = subprocess.run([sys.executable, os.path.join(QUI, "genera-open-data-interventi.py"), "--proteggi", "2026"],
+                       capture_output=True, text=True)
+    dopo, g = stato(), grafici()
+    prova("soglia al 2026: totali e calendario identici", p.returncode == 0 and g["giorni"] == g0["giorni"]
+          and g["serie"]["mesi"] == g0["serie"]["mesi"]
+          and {k: v for k, v in prima.items() if k != "tip"} == {k: v for k, v in dopo.items() if k != "tip"}
+          and sum(dopo["tip"].values()) == sum(prima["tip"].values()), p.stdout + p.stderr)
+    for nome in gen.ALTRE:
+        s = g["serie"][nome]
+        r = gen.ricavabili(*pubblicate(s), gen.ALTRE[nome])
+        prova(f"soglia al 2026: niente di ricavabile da {nome}", not r, str(r))
 
 
 def dati_del_sito():
@@ -404,7 +611,7 @@ def dati_del_sito():
 if __name__ == "__main__":
     os.chdir(os.path.dirname(QUI))
     dati_del_sito()
-    for gruppo in (prove, prove_anni):
+    for gruppo in (prove, prove_anni, prove_privacy, prove_stato_soglia, prove_soglia_2026):
         with tempfile.TemporaryDirectory() as t:
             os.chdir(t)
             os.makedirs("data")

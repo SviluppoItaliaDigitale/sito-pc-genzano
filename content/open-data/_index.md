@@ -70,7 +70,7 @@ A condizione che:
 - **Indichi** se hai modificato il materiale
 - **Non insinui** che il Gruppo o il Comune approvino il tuo riutilizzo specifico
 
-Testo completo della licenza: <https://creativecommons.org/licenses/by/4.0/deed.it>
+Testo completo della licenza: [Creative Commons Attribuzione 4.0](https://creativecommons.org/licenses/by/4.0/deed.it)
 
 ## Privacy e anonimizzazione
 
