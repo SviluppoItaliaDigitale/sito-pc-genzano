@@ -55,7 +55,9 @@ const SPED={alluvione:{m:[['vvf',23,-5.7,0,'tel'],['pl',27.8,-4.8,0,'av'],['jeep
 /* squadre già in scena, nascoste finché i mezzi non arrivano */
 for(const id in SQD){const o=SQD[id].mesh(S);(PRES[id]||(PRES[id]=[])).push(o)}
 /* niente alberi dove si fermano i mezzi */
-for(const k in AL){const a=AL[k];let c=0;a.l.forEach(([x,,z],i)=>{if(Object.values(SPED).some(e=>e.m.some(m=>hypot(m[1]-x,m[2]-z)<2.4))||RACC.some(v=>dl(x,z,v)<1.9)||Math.hypot(x-9.5,z-60.6)<5.6){OB.position.set(0,-90,0);OB.scale.setScalar(.001);OB.updateMatrix();a.m.setMatrixAt(i,OB.matrix);c=1}});if(c)a.m.instanceMatrix.needsUpdate=true}
+/* togliAlberi: gli alberi che coprirebbero una scena spariscono, senza spostare gli altri */
+const togliAlberi=via=>{for(const k in AL){const a=AL[k];let c=0;a.l.forEach(([x,,z],i)=>{if(via(x,z)){OB.position.set(0,-90,0);OB.scale.setScalar(.001);OB.updateMatrix();a.m.setMatrixAt(i,OB.matrix);c=1}});if(c)a.m.instanceMatrix.needsUpdate=true}};
+togliAlberi((x,z)=>Object.values(SPED).some(e=>e.m.some(m=>hypot(m[1]-x,m[2]-z)<2.4))||RACC.some(v=>dl(x,z,v)<1.9)||hypot(x-9.5,z-60.6)<5.6);
 const FERM=[];{const m={};for(const id in SPED)SPED[id].m.forEach(a=>{const f=(PRES[id]||[]).find(o=>o.mezzo&&hypot(o.position.x-a[1],o.position.z-a[2])<1.6);a.fisso=f});void m}
 /* Le squadre specialistiche modellate direttamente nella scena non sono duplicate.
    Per gli altri equipaggi indichiamo tragitti pedonali e due postazioni di lavoro,
@@ -98,7 +100,8 @@ const PA={id:0,s:0,t:0};/* s: 0 niente, 1 in viaggio, 2 arrivati */
 /* soccorsi sul posto: mezzi arrivati, oppure nessuna partenza in corso (visita guidata, gioco, «riduci movimento»: i mezzi sono già fermi in scena) */
 const arrivo=()=>PA.s===2||calmo||!PA.id;
 const mostraPres=(id,v)=>{for(const o of PRES[id]||[])o.visible=v};
-const regiaAutomatica=()=>!calmo&&!pausa&&!dita.size&&!partita&&!giro&&(typeof cameraRuoliAttiva!=='function'||!cameraRuoliAttiva())&&performance.now()-att>1100;
+/* chi gira o avvicina la scena a mano tiene l'inquadratura: la regia la riprende solo con un altro luogo, un'altra azione o un compito scelto */
+const regiaLibera=()=>!manuale&&!dita.size,regiaAutomatica=()=>!calmo&&!pausa&&regiaLibera()&&!partita&&!giro&&!cameraRuoliAttiva();
 function chiudiPA(){if(PA.id){mostraPres(PA.id,true);SPED[PA.id].m.forEach((a,i)=>{const f=FL[PA.id+i];if(f){f.g.visible=false;f.e.forEach(w=>w.g.visible=w.f.visible=false)}})}PA.id=0;PA.s=0;const v=$('viag');if(v)v.hidden=true}
 function preparaPA(z){chiudiPA();if(!SPED[z.id]||calmo||partita||!SPED[z.id].m||giro)return false;PA.id=z.id;PA.s=0;mostraPres(z.id,false);return true}
 function parti(dopo){const id=PA.id;if(!id||PA.s)return;const L=SPED[id].m.map((a,i)=>{const f=flotta(id,i,a);f.g.visible=!f.mancante;f.e.forEach(w=>w.g.visible=w.f.visible=false);return f});PA.f=L;PA.s=1;PA.t=0;PA.dopo=dopo;/* tragitto di circa 10-12 secondi: sui percorsi lunghi i mezzi vanno più veloci */PA.v=max(8.5,max(.01,...L.filter(f=>!f.mancante).map(f=>f.L))/9.5);PA.K=L.map((f,i)=>f.mancante?1:0);PA.dur=max(12,...L.map((f,i)=>f.L/PA.v+1.1+i*.7));PA.a=0;PA.rientri={};
@@ -106,8 +109,8 @@ function parti(dopo){const id=PA.id;if(!id||PA.s)return;const L=SPED[id].m.map((
 /* Inquadra un insieme di punti, tenendo conto dello spazio rimasto accanto alla scheda. */
 const cornice=(pts,z)=>{let x0=Infinity,z0=Infinity,x1=-Infinity,z1=-Infinity,y=0;for(const p of pts){x0=min(x0,p[0]);x1=max(x1,p[0]);z0=min(z0,p[2]);z1=max(z1,p[2]);y+=p[1]}const r=max(17,hypot(x1-x0,z1-z0)*1.25+8)*quanto(z);return{x:(x0+x1)/2,y:y/pts.length+.4,z:(z0+z1)/2,r:cl(r,18,240)}};
 /* nell'alluvione si inquadra il soccorso in acqua (gommone, auto, persone), non i mezzi rimasti sulla strada */
-const cameraPanoramica=z=>{const c=z.tg||[z.p[0],H(...z.p)+1.7,z.p[1]],P=z.id==='alluvione'?[[27.6,3,15.2],[46.6,3.8,17.6],[38.6,3,17.2]]:[c,...SPED[z.id].m.map(a=>[a[1],H(a[1],a[2]),a[2]])],f=cornice(P,z);f.r=max(f.r,z.cam[0]*quanto(z)*1.2);return{...f,t:z.cam[1],p:min(.95,z.cam[2])}};
-const arrivati=()=>{if(PA.s!==1)return;PA.s=2;const z=sel;SPED[PA.id].m.forEach((a,i)=>{const f=PA.f[i];if(f.mancante)return;guida2(f.g,f.P,1,undefined,0,a[3]);if(a.fisso)f.g.visible=false});mostraPres(PA.id,true);for(const a of SPED[PA.id].m){const f=PA.f[SPED[PA.id].m.indexOf(a)];if(f.mancante&&a.fisso)a.fisso.visible=false}const v=$('viag');if(v)v.hidden=true;if(z&&regiaAutomatica()){const p=cameraPanoramica(z);Object.assign(D,p,{t:GIR(D.t,p.t,1)})}PA.a=0;if(PA.dopo)PA.dopo();if(z&&ruoliAttivi&&sel===z)mostraRuolo(ruoliIndice)};
+const cameraPanoramica=z=>{const c=z.tg||[z.p[0],H(...z.p)+1.7,z.p[1]],P=z.id==='alluvione'?[[27.6,3,15.2],[46.6,3.8,17.6],[38.6,3,17.2]]:[c,...SPED[z.id].m.map(a=>[a[1],H(a[1],a[2]),a[2]])],f=cornice(P,z);f.r=max(f.r,z.cam[0]*quanto(z)*1.2);const v=vista(z);return{...f,t:v.t,p:min(.95,v.p)}};
+const arrivati=()=>{if(PA.s!==1)return;PA.s=2;const z=sel;SPED[PA.id].m.forEach((a,i)=>{const f=PA.f[i];if(f.mancante)return;guida2(f.g,f.P,1,undefined,0,a[3]);if(a.fisso)f.g.visible=false});mostraPres(PA.id,true);for(const a of SPED[PA.id].m){const f=PA.f[SPED[PA.id].m.indexOf(a)];if(f.mancante&&a.fisso)a.fisso.visible=false}const v=$('viag');if(v)v.hidden=true;if(z&&regiaAutomatica()){const p=cameraPanoramica(z);Object.assign(D,p,{t:GIR(D.t,p.t,1)})}PA.a=0;if(PA.dopo)PA.dopo();if(z&&ruoliAttivi&&sel===z)mostraRuolo(ruoliIndice,1)};
 function partenze(dt){
  if(!PA.id)return;if(!sel||sel.id!==PA.id)return chiudiPA();
  if(PA.s===1){
@@ -318,6 +321,22 @@ function viabilitaMinore(dt){
  /* il testo di stato si scrive solo quando cambia: i lettori di schermo lo leggono a ogni modifica */
  if(okN){const f=pulitoN>=3?'Dopo la verifica di percorribilità gli agenti riaprono il transito gradualmente.':sel.q>.995?'Sgombero completato. Gli agenti attendono la verifica della percorribilità.':'Il traffico resta fermo a distanza: lo spazzaneve lavora con il percorso libero.',p=$('faseV');if(p&&p.textContent!==f)p.textContent=f}
 }
+/* ===== casa in riva al lago: porta che si apre, stanza illuminata, cartelli del riparo e dei 30 minuti ===== */
+const LC=[-24.8,H(-24.5,14),13.4],LR=-.9,lagM=(x,z)=>[LC[0]+x*cos(LR)+z*sin(LR),LC[2]-x*sin(LR)+z*cos(LR)];togliAlberi((x,z)=>hypot(x-LC[0],z-LC[2])<4.2||dl(x,z,[[LC[0],LC[2]],[-36,23.5]])<3.4);
+const casaL=gr(...LC);casaL.rotation.y=LR;nb(casaL,b=>{const m='#f0dcb4';b.box('#b9aa92',0,-1.4,0,3.9,1.4,2.9);interno(b,3.8,2.8,1.75,m,'#b98a5b',b=>{b.box('#c0563b',-.6,.0,.1,1.6,.02,1);b.box('#8a5a36',-1.45,0,-.95,.5,1.2,.4);b.box('#3b6ea5',.3,0,-1.05,1.5,.36,.5);b.box('#3b6ea5',.3,.36,-1.25,1.5,.4,.14)});
+ /* fronte: porta a destra, finestra larga a sinistra */b.box(m,-1.82,0,1.34,.16,1.75,.14);b.box(m,1.82,0,1.34,.16,1.75,.14);b.box(m,.52,0,1.34,.16,1.75,.14);b.box(m,-.68,0,1.34,2.3,.42,.14);b.box(m,0,1.5,1.34,3.8,.25,.14);b.box('#f6efe2',-.68,.4,1.38,2.3,.07,.22);b.box('#f6efe2',-.68,.45,1.36,.06,1.05,.08);for(const x of[.62,1.72])b.box('#7b4a34',x,0,1.38,.08,1.5,.16);b.box('#cbbca2',1.17,-.1,1.7,1.2,.1,.6);b.in(0,1.75,0);tetto(b,3.8,2.8,0,'#b2543a');b.out()});
+const portaL=gr(.66,0,1.4,casaL);nb(portaL,b=>{b.box('#8a5232',.5,0,0,1,1.46,.07);b.a('sph','#d8b04a',.88,.7,.07,.05,.05,.05)});
+const luceL=new T.Mesh(G.box,new T.MeshBasicMaterial({color:'#ffe2a0',toneMapped:false}));luceL.position.set(-.2,1.66,-.2);luceL.scale.set(.5,.06,.3);casaL.add(luceL);
+const cartL=(t,c)=>{const [x,z]=lagM(0,1.5),g=cassa(t,3.4,.86,x,LC[1]+3.5,z,LR,c,'#fff',S,1);g.visible=false;return g};
+const cartLag=[cartL(['AL RIPARO','DENTRO CASA'],'#0a8a43'),cartL(['ULTIMO TUONO:','ASPETTA 30 MINUTI'],'#c44a00'),cartL(['30 MINUTI PASSATI:','ORA SI PUÒ USCIRE'],'#0a8a43')];
+/* posto di ognuno dentro la stanza, davanti alla finestra */
+const POSTIL=[[-1.35,.62],[-.95,.86],[-.35,.62],[.1,.86]],SOGLIA=[lagM(1.17,2.3),lagM(1.17,1.2),lagM(1.1,.45)];
+function rifugio(q,dt){const n=sel===Z[2],g=Z[2].go;if(!n){rifugioLAG=lagT=0;lagTuono=false}else if(g>0||q>.12){if(q>.12)rifugioLAG=calmo?1:cl(rifugioLAG+dt*.17);if(g>0){lagT=0;if(q>.7)lagTuono=true}}
+ if(n&&lagTuono&&!g&&rifugioLAG>=1)lagT+=calmo?LAGATT+20:dt;else if(n&&!g&&q<=.12&&!lagTuono)rifugioLAG=0;
+ const esce=cl((lagT-LAGATT)/7);let dentro=0;LAG.forEach((w,i)=>{const k=cl((rifugioLAG-w.k)/.9)*(1-cl((esce-w.k)/.9)),[x,z]=lungo([[w.a,w.b],[w.c,w.d],...SOGLIA,lagM(...POSTIL[i])],k),d=hypot(x-LC[0],z-LC[2]);va(w,x,d<2.35?LC[1]+.02:H(x,z),z,dt,LR);w.g.visible=true;if(k>=1)dentro++});
+ const tutti=dentro===LAG.length,ap=tutti?0:1;portaL.rotation.y=calmo?0:mix(portaL.rotation.y,n&&ap&&rifugioLAG>0?-1.75:0,dt?min(1,dt*4):0);
+ const f=!n||!lagTuono&&rifugioLAG<=0?0:lagT>LAGATT?3:!g&&lagTuono?2:tutti?1:0;cartLag.forEach((c,i)=>c.visible=f===i+1);
+ faseTesto('temporale',n,f===3?'Sono passati 30 minuti dall’ultimo tuono: adesso si può uscire.':f===2?'Il sereno è tornato, ma si resta in casa: bisogna aspettare 30 minuti dopo l’ultimo tuono.':f===1?'Sono al riparo dentro casa, con la porta chiusa.':rifugioLAG>0?'Si sente un tuono: tutti lasciano la spiaggia ed entrano in casa.':'')}
 /* tecnici e forze dell'ordine negli altri luoghi arrivano con le partenze qui sopra */
 function nuoviLuoghi(t,dt){{const p=BG.attributes.position;for(let i=0;i<p.count;i++){const x=p.getX(i);p.setZ(i,sin(x*5-t*4.2)*.085*x)}p.needsUpdate=true}partenze(dt);eventi(t,dt);viabilitaMinore(dt)}
 

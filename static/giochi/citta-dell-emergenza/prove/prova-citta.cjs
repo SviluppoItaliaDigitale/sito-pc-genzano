@@ -56,6 +56,13 @@ const GL = ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swifts
     // i mezzi di soccorso viaggiano sulle strade: né prati, né lago, né fiamme (28/12/2026, quelli dell'elisoccorso tagliavano per il bosco in fiamme)
     if (w === 1024) { const t = await p.evaluate(() => P.tragitti()), fuori = t.filter(([id, punti, strada, inizio, fine, fuoco]) => punti < 10 || strada > 2 || inizio > 3 || fine > (/^coc/.test(id) ? 11 : 4) || (fuoco < 9 && !/^(incendio|dispersi) /.test(id))); ok(t.length > 50 && !fuori.length, n + 'mezzi fuori strada: ' + fuori.map((x) => x[0]).join(', ')); }
     // la scheda non copre i comandi, neanche sul telefono in orizzontale
+    /* regia: dopo un gesto la camera resta dove l'ha messa chi gioca; un'azione nuova la rimette al suo posto */
+    { const r = await p.evaluate(async () => { const f = () => [P.D.r, P.D.t].map((x) => x.toFixed(2)).join(); P.vai(P.Z.findIndex((z) => z.id === 'incidente')); P.avanza(1); document.querySelector('#azione button').click(); P.parti(); P.avanza(4);
+      document.querySelector('#mossa [data-m]').click(); const a = f(); await new Promise((r) => setTimeout(r, 1300)); P.avanza(25); const b = f(), m = P.manuale(); document.querySelector('#azione button').click(); const d = P.manuale(); P.vai(null); return { a, b, m, d }; });
+      ok(r.a === r.b && r.m && !r.d, n + 'la regia riprende la camera da sola: ' + JSON.stringify(r)); }
+    /* temporale: al riparo, attesa di 30 minuti, uscita */
+    { const r = await p.evaluate(() => { const i = P.Z.findIndex((z) => z.id === 'temporale'), t = () => document.getElementById('faseV').textContent; P.vai(i); P.attiva(i, 1); P.avanza(12); const a = t(); P.attiva(i, 0); P.avanza(4); const b = t(); P.avanza(12); const c = t(); P.vai(null); return [a, b, c]; });
+      ok(/riparo dentro casa/.test(r[0]) && /aspettare 30 minuti/.test(r[1]) && /si può uscire/.test(r[2]), n + 'temporale: ' + r.join(' | ')); }
     ok(await p.evaluate(() => { P.vai(3); const a = document.getElementById('scheda').getBoundingClientRect(), m = document.getElementById('mossa').getBoundingClientRect(); P.vai(null); return m.right <= a.left + 1 || a.right <= m.left + 1 || m.bottom <= a.top + 1 || a.bottom <= m.top + 1; }), n + 'la scheda copre i comandi');
     // suoni: nessuno prima del primo tocco, poi si spengono dal pannello e la scelta resta
     ok(await p.evaluate(() => !P.suoni().c), n + 'i suoni partono prima di un tocco');
