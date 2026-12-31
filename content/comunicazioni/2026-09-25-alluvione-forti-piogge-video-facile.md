@@ -23,6 +23,8 @@ In autunno piove di più. Abbiamo fatto un video breve. Il video dura circa 2 mi
 
 Nel video c'è una voce che legge. Ci sono anche le scritte. Le vedi sempre, anche senza audio. Qui sotto trovi tutto scritto.
 
+**Attenzione. Aggiornamento del 31 dicembre 2026.** Il video dice di chiudere il gas e staccare la corrente. Fallo **solo se non è pericoloso**. Le tue mani e i tuoi piedi devono essere asciutti. C'è acqua vicino al contatore o al quadro della luce? Non andare lì. Sali ai piani alti.
+
 {{< video src="/video/2026-09-25-alluvione-forti-piogge-video.mp4"
           poster="/video/2026-09-25-alluvione-forti-piogge-video-poster.webp"
           verticale="true"

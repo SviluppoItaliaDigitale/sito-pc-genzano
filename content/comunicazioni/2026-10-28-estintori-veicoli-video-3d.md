@@ -76,7 +76,7 @@ Il video è un'animazione in 3D. Veicoli, fiamme e persone sono schematici e non
 
 ## Dove trovi il video
 
-Il video è anche nella guida [Estintori: classi di fuoco, uso corretto e manutenzione](/comunicazioni/2026-05-13-estintori-classi-fuoco-uso-corretto-manutenzione/). Nelle [Risorse pronte](/risorse-pronte/#tema-rischio-incendio) puoi scaricarlo in verticale, pronto da condividere dal telefono.
+Il video è anche nella guida [Estintori: classi di fuoco, uso corretto e manutenzione](/comunicazioni/2026-05-13-estintori-classi-fuoco-uso-corretto-manutenzione/). Per ora non si può scaricare dalle [Risorse pronte](/risorse-pronte/): va corretta un'indicazione, spiegata nell'aggiornamento in alto.
 
 Come funziona l'estintore, dentro, lo spieghiamo nell'altro video: [Dentro l'estintore](/comunicazioni/2026-10-28-estintori-video-3d/).
 
