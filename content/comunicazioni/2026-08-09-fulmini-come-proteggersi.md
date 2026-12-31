@@ -59,7 +59,7 @@ L'automobile è un **buon riparo** dai fulmini grazie all'effetto gabbia di Fara
 ## In casa: precauzioni
 
 - **Non usare** rubinetti, docce, lavabi: le tubature metalliche conducono le scariche.
-- **Scollegare** dal quadro elettrico TV, computer, modem, se possibile.
+- **Scollegare** TV, computer e modem prima che arrivi il temporale: se già tuona, non toccare spine, cavi e quadro elettrico.
 - **Chiudere** porte e finestre.
 - **Tenere** a distanza da termosifoni e apparecchi elettrici.
 - **Non parlare** al telefono fisso (con cavo); i cellulari e i cordless non sono interessati.

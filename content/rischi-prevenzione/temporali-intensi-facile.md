@@ -40,7 +40,7 @@ Il video dice molte cose. Le trovi scritte con frasi semplici nella pagina [Piog
 - Stai lontano da alberi isolati, pali di metallo, tralicci e recinzioni di metallo.
 - Non ripararti sotto tettoie o strutture fragili.
 - In auto, fermati lontano da alberi e fiumi. Non entrare nei sottopassi allagati.
-- In casa, stacca gli apparecchi elettrici dalla presa.
+- In casa, stacca le spine prima del temporale. Se già tuona, non toccare spine e fili.
 - Non usare il telefono fisso con il filo durante i fulmini.
 - Stai lontano da finestre e porte-finestre.
 

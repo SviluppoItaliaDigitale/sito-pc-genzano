@@ -163,7 +163,7 @@ In emergenza chiama il numero 112, e segui solo le fonti ufficiali.
 - Evita alberi isolati, pali, tralicci, tettoie leggere, impalcature e strutture metalliche.
 - Non sostare vicino a corsi d'acqua, piscine, spiagge o campi aperti.
 - In auto, resta nell'abitacolo con finestrini chiusi.
-- Scollega apparecchi elettrici non necessari se il temporale è vicino.
+- Stacca le spine prima che arrivi il temporale. Se già tuona, non toccare spine e cavi.
 - Durante grandinate intense, riparati lontano da vetri e lucernari.
 
 ## Vento forte

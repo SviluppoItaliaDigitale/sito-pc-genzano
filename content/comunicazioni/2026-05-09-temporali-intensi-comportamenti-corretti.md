@@ -37,7 +37,7 @@ Il **Centro Funzionale Regionale (CFR) del Lazio** pubblica ogni giorno bolletti
 ## Cosa fare in casa
 
 1. **Chiudi porte e finestre**, abbassa tapparelle.
-2. **Stacca dalla presa di corrente** televisori, computer, modem: i fulmini possono danneggiare gli impianti.
+2. **Stacca dalla presa di corrente** televisori, computer e modem **prima che arrivi il temporale**: i fulmini possono danneggiare gli impianti. Se già tuona, non toccare spine e cavi.
 3. **Non toccare rubinetti e tubature metalliche** durante un temporale: la rete idrica può condurre scariche.
 4. **Non usare la doccia** mentre tuona.
 5. **Mantieni i bambini calmi**: il rumore fa paura, ma il tuono in casa non è pericoloso. Spiega loro cosa succede.

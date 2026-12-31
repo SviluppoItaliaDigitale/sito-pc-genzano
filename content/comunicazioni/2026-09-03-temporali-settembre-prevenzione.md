@@ -66,7 +66,7 @@ Per misurare la distanza e la pericolosità:
 
 ### In casa
 - **chiudere** finestre e porte;
-- **scollegare** elettrodomestici dalla presa (anche se ci sono salvavita);
+- **scollegare** gli elettrodomestici dalla presa prima che arrivi il temporale (anche se c'è il salvavita); se già tuona, non toccare spine e cavi;
 - **evitare** di usare acqua corrente (i tubi metallici possono condurre una scarica);
 - **tenere** il cellulare carico ma non attaccato al caricabatteria;
 - **seguire** bollettini meteo sulle piattaforme ufficiali.
