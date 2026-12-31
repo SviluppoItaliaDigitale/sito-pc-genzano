@@ -1,9 +1,9 @@
 {
-  "aggiornato": "2026-12-30T21:51",
+  "aggiornato": "2026-12-31T10:39",
   "frame": 12,
   "passo_ore": 6,
   "durata_s": 24,
   "fonte": "Open-Meteo",
-  "span_da": "2026-12-31T00:00",
-  "span_a": "2027-01-02T18:00"
+  "span_da": "2026-12-31T12:00",
+  "span_a": "2027-01-03T06:00"
 }
