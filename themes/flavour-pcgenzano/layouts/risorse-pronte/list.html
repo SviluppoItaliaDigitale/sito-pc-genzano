@@ -45,7 +45,8 @@
              Usiamo slice + with per evitare problemi con `default slice` che
              in Go template passa la funzione invece di chiamarla. */}}
         {{ $tutti := slice }}
-        {{ with $dati.materiali }}{{ $tutti = . }}{{ end }}
+        {{/* `sospeso:` nei dati toglie il materiale da qui e da materiali-correlati senza cancellare il file */}}
+        {{ range $dati.materiali }}{{ if not .sospeso }}{{ $tutti = $tutti | append . }}{{ end }}{{ end }}
         {{ $totale := len $tutti }}
 
         {{ if eq $totale 0 }}
