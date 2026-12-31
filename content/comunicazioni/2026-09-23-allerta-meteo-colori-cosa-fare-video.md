@@ -20,7 +20,7 @@ social_citazione: "Il colore dell'allerta non dice che tempo farà: dice quali e
 social_punti:
   - "Verde: non sono previsti fenomeni significativi. È il momento di prepararsi: piano del Comune, zone a rischio, kit di emergenza."
   - "Gialla e arancione: segui gli avvisi ufficiali, evita sottopassi, argini e ponti, non dormire nei seminterrati."
-  - "Rossa: sali ai piani alti, chiudi il gas, stacca la corrente, non usare l'auto e segui le indicazioni delle autorità."
+  - "Rossa: sali ai piani alti, chiudi gas e corrente solo se sei all'asciutto e senza rischi, non usare l'auto e segui le indicazioni delle autorità."
   - "Genzano di Roma è nella Zona di allerta F, Bacini Costieri Sud. In emergenza chiama il 112."
 ---
 
@@ -78,7 +78,7 @@ Le azioni si sommano: quello che vale con il giallo vale anche con l'arancione e
 **Con l'allerta rossa, mettiti al sicuro.**
 
 1. Sali ai piani alti. Non scendere mai in cantina o in garage per salvare oggetti o l'auto.
-2. Chiudi il gas e stacca la corrente.
+2. Chiudi il gas e stacca la corrente solo se puoi farlo senza rischi, con mani e piedi asciutti; se l'acqua è già vicina al contatore o al quadro, non avvicinarti. (Aggiornamento del 31 dicembre 2026: nel video questa condizione non è detta.)
 3. Non usare l'auto: bastano pochi centimetri d'acqua per perderne il controllo.
 4. Segui le indicazioni delle autorità.
 

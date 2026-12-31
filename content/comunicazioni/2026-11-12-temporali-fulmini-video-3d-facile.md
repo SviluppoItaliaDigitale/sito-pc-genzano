@@ -55,7 +55,7 @@ Vai subito in un luogo chiuso.
 ## Se sei in casa
 
 - Chiudi le finestre.
-- Stacca la spina del televisore e del computer.
+- Stacca la spina del televisore e del computer prima del temporale. Se già tuona, non toccare spine e fili.
 - Non usare il telefono fisso. Puoi usare il cellulare.
 - Fai la doccia e lava i piatti dopo il temporale.
 

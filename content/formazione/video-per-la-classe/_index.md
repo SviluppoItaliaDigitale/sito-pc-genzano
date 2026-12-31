@@ -131,6 +131,8 @@ Per approfondire: [Allerte meteo](/allerte-meteo/).
 
 {{< video src="/video/2026-11-12-temporali-fulmini-video-16x9.mp4" poster="/video/2026-11-12-temporali-fulmini-video-16x9-poster.webp" titolo="Video con voce e sottotitoli: Temporali e fulmini: come stare al sicuro" >}}
 
+**Aggiornamento del 31 dicembre 2026.** Il video dice di staccare le spine: si fa solo prima del temporale. Se è previsto un temporale, stacca in anticipo le spine di televisore, computer ed elettrodomestici. Se già tuona, non usare apparecchi collegati alla corrente e non toccare spine e cavi.
+
 <details class="faq-item">
 <summary><strong>Trascrizione del video</strong></summary>
 

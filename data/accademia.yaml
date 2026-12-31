@@ -212,7 +212,7 @@ corsi:
         punti:
           - "Segnali: piogge intense per ore, fossi che salgono in fretta, acqua che esce da tombini e caditoie, terreno che si crepa sui pendii, alberi che si inclinano."
           - "Prima: tieni liberi tombini e caditoie vicino a casa, non lasciare cose di valore in cantine e garage a rischio, sappi che i piani alti sono la zona sicura."
-          - "Durante, in casa: sali ai piani alti e non scendere mai in cantine, garage o locali interrati. Se l'acqua raggiunge gli impianti, chiudi gas ed elettricità solo se puoi farlo senza rischi e senza toccarli con mani o piedi bagnati."
+          - "Durante, in casa: sali ai piani alti e non scendere mai in cantine, garage o locali interrati. Se l'acqua raggiunge gli impianti, chiudi gas ed elettricità solo se puoi farlo senza rischi, con mani e piedi asciutti; se l'acqua è già vicina al contatore o al quadro, non avvicinarti."
           - "Fuori e in auto: non attraversare mai strade allagate o sottopassaggi. Pochi centimetri d'acqua bastano a far perdere aderenza o spegnere il motore."
           - "Se l'acqua blocca l'auto e puoi uscire senza entrare nella corrente, lasciala e raggiungi a piedi un punto più alto; se non puoi uscire, chiama il 112. Se l'acqua sale nell'abitacolo, sali sul tetto e aspetta lì i soccorsi."
           - "Dopo: non mangiare cibi rimasti a contatto con l'acqua dell'alluvione e fotografa i danni prima di pulire."
@@ -294,7 +294,7 @@ corsi:
           - "In garage, a spostare l'auto."
           - "Ai piani alti, senza scendere nei locali interrati."
         giusta: 2
-        spiegazione: "Cantine, garage e locali interrati sono i luoghi più pericolosi durante un allagamento. Se l'acqua raggiunge gli impianti si chiudono gas ed elettricità, ma solo se si può farlo senza rischi."
+        spiegazione: "Cantine, garage e locali interrati sono i luoghi più pericolosi durante un allagamento. Gas ed elettricità si chiudono solo se si può farlo senza rischi: se l'acqua è già vicina al contatore o al quadro, non ci si avvicina."
         fonte: { pagina: "/rischi-prevenzione/rischio-idrogeologico/", ancora: "cosa-fare-durante", etichetta: "Cosa fare durante l'evento" }
       - testo: "La strada davanti a te è coperta da pochi centimetri d'acqua. In auto che cosa fai?"
         opzioni:
@@ -570,7 +570,7 @@ corsi:
         fonte: { pagina: "/rischi-prevenzione/rischio-sismico/", ancora: "cosa-fare-dopo", etichetta: "Cosa fare dopo la scossa" }
       - testo: "Piove forte da ore e l'acqua comincia a entrare nel garage interrato dove hai l'auto."
         opzioni:
-          - testo: "Non scendi: sali ai piani alti e, se l'acqua raggiunge gli impianti, chiudi gas ed elettricità solo se puoi farlo senza rischi."
+          - testo: "Non scendi: sali ai piani alti; chiudi gas ed elettricità solo se puoi farlo senza rischi e l'acqua non è vicina a contatore e quadro."
             punti: 3
             spiegazione: "Cantine, garage e locali interrati sono i luoghi più pericolosi durante un allagamento: si sale ai piani alti."
           - testo: "Resti al piano terra a controllare quanto sale l'acqua."

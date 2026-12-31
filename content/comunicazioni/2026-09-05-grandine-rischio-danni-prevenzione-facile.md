@@ -65,7 +65,7 @@ Può anche fare male alle persone che sono fuori.
 
 - Chiudi le tapparelle e le serrande.
 - Allontanati dalle finestre.
-- Stacca gli elettrodomestici dalla corrente.
+- Stacca gli elettrodomestici prima del temporale. Se già tuona, non toccare spine e fili.
 
 ## Cosa fare dopo la grandine
 

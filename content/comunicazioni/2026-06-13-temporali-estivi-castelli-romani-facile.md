@@ -48,7 +48,7 @@ Puoi anche controllare le allerte meteo della Regione Lazio. Le pubblica il CFR,
 
 - Chiudi le finestre e le persiane.
 - Porta dentro vasi, ombrelloni e biciclette.
-- Scollega il televisore e il computer.
+- Stacca la tv e il computer prima del temporale. Se già tuona, non toccare spine e fili.
 - Non fare la doccia durante il temporale.
 - Non usare il telefono fisso con il filo.
 - Riempi dei recipienti con acqua. Potrebbe esserci un'interruzione.

@@ -18,14 +18,16 @@ social_video: "/video/2026-10-28-estintori-veicoli-video-3d.mp4"
 social_citazione: "Qualunque mezzo guidi, prima vieni tu, poi il veicolo."
 social_punti:
   - "Se a bordo vedi fumo o fiamme, accosta, spegni il motore, fai scendere tutti lontano dal traffico e chiama il 112."
-  - "Non spalancare il cofano: l'aria ravviva le fiamme. Sollevalo appena, stando di lato, e spruzza nella fessura."
+  - "Non aprire il cofano né il bagagliaio: allontanatevi di almeno 30 metri, al riparo dal traffico, e chiama il 112."
   - "Se prende fuoco un'auto elettrica, l'estintore portatile non basta: allontanati e di' al 112 che è elettrica."
   - "Se le fiamme si avvicinano al serbatoio del GPL o del metano, non provare a spegnerle: allontanati."
 ---
 
 Abbiamo preparato un **video di meno di tre minuti** su che cosa fare se prende fuoco un veicolo: un'auto a benzina, diesel, GPL, metano o elettrica, un camion, uno scuolabus o un autobus. Spiega anche come usare l'estintore e quando invece è meglio lasciar perdere.
 
-Il video ha una voce che legge e i sottotitoli sempre visibili, così si capisce anche senza audio. Tutto quello che dice è scritto anche in questa pagina.
+Il video ha una voce che legge e i sottotitoli sempre visibili, così si capisce anche senza audio. Il testo di questa pagina è aggiornato: dove è diverso dal video, segui quello che leggi qui.
+
+**Aggiornamento del 31 dicembre 2026.** Nel video si sente ancora il consiglio di sollevare appena il cofano: **non farlo**. Non aprire il cofano né il bagagliaio. Allontanatevi di almeno 30 metri, al riparo dal traffico, e chiama il 112. Usa l'estintore solo se le persone sono al sicuro, il fuoco è piccolo e visibile, sai usarlo e puoi scappare. Se l'auto è elettrica o ibrida, non provarci. Non tornare a bordo.
 
 {{< video src="/video/2026-10-28-estintori-veicoli-video-3d.mp4"
           poster="/video/2026-10-28-estintori-veicoli-video-3d-poster.webp"
@@ -37,9 +39,11 @@ Il video ha una voce che legge e i sottotitoli sempre visibili, così si capisce
 
 Se a bordo vedi fumo o fiamme, la prima cosa è fermarsi e scendere. Accosta appena puoi, spegni il motore, accendi le quattro frecce e fai scendere tutti, lontano dal traffico. Poi chiama il **112**.
 
-## L'estintore, solo se il fuoco è piccolo
+## L'estintore, solo dopo aver messo tutti al sicuro
 
-Se il fuoco è piccolo e hai un estintore, non spalancare il cofano: l'aria ravviva le fiamme. Sollevalo appena, stando di lato, e spruzza nella fessura con getti brevi.
+**Non aprire il cofano né il bagagliaio**: l'aria può far crescere il fuoco. Allontanatevi di almeno 30 metri, al riparo dal traffico, e chiama il 112.
+
+Usa l'estintore solo se le persone sono al sicuro, il fuoco è piccolo e visibile senza aprire nulla, sai usarlo e puoi scappare. Se l'auto è elettrica o ibrida, non provarci. Non tornare a bordo.
 
 Se senti odore di carburante o vedi una perdita sotto il veicolo, non accendere niente e allontanati. I vapori della benzina prendono fuoco con una scintilla.
 
@@ -51,10 +55,10 @@ Su scuolabus e autobus l'estintore c'è. Quando sali, guarda dove si trova e dov
 
 Se l'autista non può intervenire, devi saperlo fare anche tu.
 
-1. Fate scendere tutti, dalle porte o dalle uscite di emergenza, rompendo il vetro con il martelletto se serve.
-2. Sgancia l'estintore dal supporto e togli la spina.
-3. Punta alla base delle fiamme e premi la leva, a getti brevi.
-4. Se il fuoco non cala in pochi secondi, lascia perdere e allontanati con gli altri.
+1. Fate scendere tutti, dalle porte o dalle uscite di emergenza, rompendo il vetro con il martelletto se serve, e chiama il 112.
+2. Prova con l'estintore solo se lo sai usare, lo hai preso uscendo senza rischi e il fuoco è piccolo e visibile: brevi getti alla base delle fiamme.
+3. Non aprire il vano motore e non risalire.
+4. Se il fuoco non si spegne subito, lascia perdere e allontanati con gli altri.
 
 Per i bambini sullo scuolabus le indicazioni sono diverse: restano con l'autista e lo seguono. Le trovi nella pagina [Sicurezza sullo scuolabus](/rischi-prevenzione/sicurezza-scuolabus/).
 
@@ -90,6 +94,6 @@ Come funziona l'estintore, dentro, lo spieghiamo nell'altro video: [Dentro l'est
 **Fonti istituzionali:**
 
 - [Vigili del Fuoco](https://www.vigilfuoco.it).
-- [Che cosa fare se un'auto prende fuoco](https://www.vugd.gov.lv/en/what-do-if-car-catches-fire) (in inglese) — Servizio statale antincendio e soccorso della Lettonia: non aprire del tutto il cofano, perché l'aria alimenta il fuoco, e spruzzare dalla fessura.
+- [Vehicle fire safety](https://www.usfa.fema.gov/prevention/vehicle-fires/) (in inglese) — U.S. Fire Administration: non aprire cofano o bagagliaio, allontanarsi di almeno 30 metri e lontano dal traffico.
 - [I rischi per i soccorritori negli incendi delle batterie al litio delle auto elettriche](https://www.ntsb.gov/safety/safety-studies/Documents/SR2001.pdf) (PDF in inglese) — NTSB, l'ente statunitense per la sicurezza dei trasporti: le batterie delle auto elettriche possono riaccendersi dopo lo spegnimento.
 - [Accordo ADR sul trasporto internazionale di merci pericolose su strada](https://unece.org/transport/dangerous-goods/adr-2025-agreement-concerning-international-carriage-dangerous-goods-road) — UNECE.

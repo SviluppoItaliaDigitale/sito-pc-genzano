@@ -316,7 +316,7 @@ hreflang_xdefault: "/facile-da-leggere/"
 <ul class="facile-elenco">
 <li>prendi lo zaino di emergenza;</li>
 <li>prendi medicine, documenti, telefono e caricabatteria;</li>
-<li>chiudi acqua, luce e gas se hai tempo;</li>
+<li>chiudi acqua, luce e gas se hai tempo. Non toccare la luce se c'è acqua vicino;</li>
 <li>chiudi la porta;</li>
 <li>vai all'<a href="/aree-attesa/">area di attesa</a> indicata.</li>
 </ul>

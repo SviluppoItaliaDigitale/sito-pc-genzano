@@ -66,7 +66,7 @@ La macchina ti protegge dai fulmini. Ma attenzione:
 ## Sei in casa: cosa fare
 
 - Non usare il rubinetto, la doccia, il lavandino. I tubi di metallo conducono l'elettricità.
-- Stacca dalla presa la tv, il computer, il modem.
+- Stacca dalla presa la tv, il computer, il modem prima del temporale. Se già tuona, non toccare spine e fili.
 - Chiudi porte e finestre.
 - Stai lontano dai termosifoni.
 - Non usare il telefono fisso con il cavo. Il cellulare va bene.

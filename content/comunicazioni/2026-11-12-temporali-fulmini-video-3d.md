@@ -21,13 +21,15 @@ social_citazione: "Se senti il tuono, anche lontano, sei già in pericolo: raggi
 social_punti:
   - "Il riparo giusto è un edificio. Se non c'è, va bene l'automobile con porte e finestrini chiusi."
   - "Tettoie, gazebo e balconi non riparano. Mai sotto un albero."
-  - "In casa: finestre chiuse, spine staccate, niente telefono fisso."
+  - "In casa: finestre chiuse, spine staccate prima che inizi, niente telefono fisso."
   - "Aspetta 30 minuti dopo l'ultimo tuono prima di tornare fuori."
 ---
 
 Un temporale si forma in fretta e lascia poco tempo per ripararsi. Lo spieghiamo in un **video in 3D di un minuto e mezzo**, ambientato sul rilievo dei Castelli Romani. Dice che cosa fare prima, durante e dopo: dove ripararsi dai fulmini e che cosa evitare.
 
-Il video ha una voce che legge e i sottotitoli sempre visibili, così si capisce anche senza audio. Le indicazioni che dà sono scritte anche in questa pagina.
+Il video ha una voce che legge e i sottotitoli sempre visibili, così si capisce anche senza audio. Il testo di questa pagina è aggiornato: dove è diverso dal video, segui quello che leggi qui.
+
+**Aggiornamento del 31 dicembre 2026.** Il video dice di staccare le spine: fallo solo prima del temporale. Se è previsto un temporale, stacca in anticipo le spine di televisore, computer ed elettrodomestici. Se già tuona, non usare apparecchi collegati alla corrente e non toccare spine e cavi.
 
 {{< video src="/video/2026-11-12-temporali-fulmini-video-3d.mp4"
           poster="/video/2026-11-12-temporali-fulmini-video-3d-poster.webp"
@@ -78,7 +80,7 @@ Se senti il tuono, anche lontano, il temporale è a pochi chilometri e sei già 
 ## In casa
 
 - Chiudi le finestre e stai lontano da porte e finestre.
-- Stacca le spine di televisore, computer ed elettrodomestici.
+- Se è previsto un temporale, stacca in anticipo le spine di televisore, computer ed elettrodomestici. Se già tuona, non usare apparecchi collegati alla corrente e non toccare spine e cavi.
 - Non usare il telefono fisso. Il cellulare e il cordless si possono usare.
 - Rimanda la doccia e i piatti a dopo il temporale.
 

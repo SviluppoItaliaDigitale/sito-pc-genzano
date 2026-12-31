@@ -67,7 +67,7 @@ La Regione Lazio decide il colore ogni giorno. Il Lazio è diviso in zone. Genza
 **Rossa: mettiti al sicuro.**
 
 - Sali ai piani alti. Non scendere in cantina.
-- Chiudi il gas. Stacca la corrente.
+- Chiudi il gas e stacca la corrente solo se non corri rischi. Devi avere mani e piedi asciutti. Se c'è acqua vicino al contatore, non andare.
 - Non usare l'auto.
 - Fai quello che dicono le autorità.
 

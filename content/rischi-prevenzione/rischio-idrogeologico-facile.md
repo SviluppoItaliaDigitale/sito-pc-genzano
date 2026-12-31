@@ -42,7 +42,7 @@ Per controllare le allerte, guarda la pagina [Allerte meteo](/allerte-meteo/).
 
 **Se sei in casa**
 
-- Chiudi gas e corrente se l'acqua arriva agli impianti.
+- Chiudi il gas e stacca la corrente solo se non corri rischi. Devi avere mani e piedi asciutti. Se c'è acqua vicino al contatore, non andare.
 - Sali ai piani alti.
 - Non scendere mai in cantina, in garage o nei locali sotto terra.
 - Tieni chiuse le porte verso i locali bassi. L'acqua entra più piano.

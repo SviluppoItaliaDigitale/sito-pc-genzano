@@ -50,7 +50,7 @@ Più è forte la corrente ascensionale, più grande è il chicco. Temporali seve
 ### In casa
 - **chiudere** tapparelle e serrande;
 - **allontanarsi** dalle finestre esposte al lato sopravento;
-- **scollegare** elettrodomestici sensibili (attenzione anche al rischio di fulmini).
+- **scollegare** gli elettrodomestici sensibili solo prima che arrivi il temporale: se già tuona, non toccare spine e cavi.
 
 ### In auto
 - **fermarsi** in luogo riparato (sottopasso *solo* se non c'è rischio di allagamento);

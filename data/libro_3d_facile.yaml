@@ -137,7 +137,7 @@ capitoli:
     perche: 'Le tettoie leggere non proteggono. Non ripararti lì.'
   - testo: 'Nella casa in muratura o in auto con i finestrini chiusi'
     giusta: true
-  risposta: 'Entra in un edificio solido, o in auto con i finestrini chiusi. Allontanati da alberi isolati, pali di metallo, tralicci e recinzioni di metallo. Non ripararti sotto tettoie o strutture leggere. In casa stacca gli apparecchi elettrici. Stai lontano da finestre e porte finestre.'
+  risposta: 'Entra in un edificio solido, o in auto con i finestrini chiusi. Allontanati da alberi isolati, pali di metallo, tralicci e recinzioni di metallo. Non ripararti sotto tettoie o strutture leggere. In casa non toccare spine e fili. Stai lontano da finestre e porte finestre.'
   breve: 'C · In un edificio solido o in auto con i finestrini chiusi. Mai sotto alberi isolati o tettoie.'
   fonti:
   - titolo: 'Temporali intensi: cosa fare durante'

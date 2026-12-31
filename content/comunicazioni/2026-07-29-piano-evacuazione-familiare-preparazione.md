@@ -105,7 +105,7 @@ Il **piano** riflette questi elementi.
 - **Gattonare** se fumo in alto.
 - **Toccare** porte prima di aprirle.
 - **Uscire** rapidamente.
-- **Chiudere** gas e luce se possibile.
+- **Chiudere** gas e luce se possibile (solo all'asciutto e senza rischi).
 - **Non** tornare indietro.
 
 ## Per rischio terremoto
@@ -119,7 +119,7 @@ Il **piano** riflette questi elementi.
 ### Dopo
 - **Verificare** feriti.
 - **Chiudere** gas.
-- **Spegnere** elettricità.
+- **Spegnere** elettricità (solo all'asciutto e senza rischi).
 - **Uscire** con cautela.
 - **Andare** al punto di raccolta.
 
@@ -135,7 +135,7 @@ Il **piano** riflette questi elementi.
 - **Seguire** ordinanze comunali.
 - **Non** tentare di attraversare acque.
 - **Salire** ai piani alti se possibile.
-- **Staccare** contatore.
+- **Staccare** contatore (solo all'asciutto e senza rischi).
 - **Prendere** kit e documenti.
 
 ## Per rischio gas

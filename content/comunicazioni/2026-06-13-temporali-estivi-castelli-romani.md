@@ -54,7 +54,7 @@ Fonti istituzionali:
 
 - **Chiudi finestre e persiane**: la grandine può infrangere vetri.
 - **Porta dentro** vasi, ombrelloni, giochi, biciclette: il vento li trasforma in proiettili.
-- **Scollega apparecchi elettronici** sensibili (TV, computer) per evitare danni da fulmini.
+- **Stacca le spine** di TV e computer prima che arrivi il temporale. Se già tuona, non toccare spine e cavi.
 - **Non fare la doccia** durante temporale forte: l'impianto idrico può essere un conduttore.
 - **Non usare** telefono fisso con cavo (il cellulare è sicuro).
 - **Riempi recipienti** con acqua potabile in caso di interruzione imprevista del servizio.

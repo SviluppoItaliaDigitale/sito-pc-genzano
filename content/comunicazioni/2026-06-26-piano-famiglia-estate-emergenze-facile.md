@@ -130,7 +130,7 @@ Se sei in macchina, in spiaggia o in campagna:
 
 Se sei a casa:
 
-- Stacca gli elettrodomestici dalla presa.
+- Stacca gli elettrodomestici prima del temporale. Se già tuona, non toccare spine e fili.
 - Chiudi le finestre e le tapparelle.
 - Controlla i tombini della strada se piove molto.
 

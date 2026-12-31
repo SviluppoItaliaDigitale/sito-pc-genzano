@@ -9,6 +9,8 @@ tts: false
 draft: false
 ---
 
+**Aggiornamento del 31 dicembre 2026.** Nel podcast si consiglia di scollegare televisori e computer: fallo solo prima che arrivi il temporale. Se già tuona, non toccare spine e cavi.
+
 ## Trascrizione della puntata
 
 Allora, benvenuti a questo approfondimento. Questo è il podcast del Gruppo Comunale Volontari di Protezione Civile di Genzano di Roma.

@@ -50,7 +50,7 @@ Puoi misurare la distanza del temporale. Conta i secondi tra il lampo e il tuono
 ## Cosa fare se sei in casa
 
 - Chiudi porte e finestre.
-- Stacca gli elettrodomestici dalla presa.
+- Stacca gli elettrodomestici prima del temporale. Se già tuona, non toccare spine e fili.
 - Non usare l'acqua corrente durante il temporale.
 - Tieni il cellulare carico, ma non attaccato al caricabatteria.
 - Segui le previsioni meteo sui siti ufficiali.
