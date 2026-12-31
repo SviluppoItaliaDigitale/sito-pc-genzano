@@ -54,7 +54,7 @@
   {{- $dati := site.Data.risorse_pronte -}}
   {{- if and $temaCandidate $dati -}}
     {{- $allMateriali := slice -}}
-    {{- with $dati.materiali }}{{ $allMateriali = . }}{{ end -}}
+    {{- range $dati.materiali }}{{ if not .sospeso }}{{ $allMateriali = $allMateriali | append . }}{{ end }}{{ end -}}
     {{- $materiali := slice -}}
     {{- if $allMateriali }}{{ $materiali = where $allMateriali "tema" $temaCandidate }}{{ end -}}
     {{- if gt (len $materiali) 0 -}}
