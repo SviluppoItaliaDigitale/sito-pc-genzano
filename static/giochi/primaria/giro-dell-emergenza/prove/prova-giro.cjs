@@ -71,7 +71,11 @@ const ok = (c, m) => { fatti++; if (!c) { falliti++; console.log('NO  ' + m); } 
   }));
   const fermo = (p) => p.waitForFunction(() => document.getElementById('game').getAttribute('data-fase') !== 'moto', null, { timeout: 15000 });
   const premi = async (p, dado) => { await p.evaluate((v) => { window.__avanti += 1000; window.__dado = v || 0; document.getElementById('azione').click(); }, dado); await fermo(p); };
-  const rispondi = (p, k) => p.evaluate((q) => { window.__avanti += 1000; document.querySelectorAll('.gr-risposta')[q].click(); }, k);
+  // Le risposte cambiano posto a ogni pescata: k è il numero della risposta nei dati, il pulsante si trova dal testo.
+  const rispondi = (p, k) => p.evaluate((q) => {
+    const id = document.getElementById('carta').getAttribute('data-carta'), testo = GIRO[id[0] === 'I' ? 'imprevisti' : 'probabilita'][id.slice(1) - 1].risposte[q];
+    window.__avanti += 1000; [...document.querySelectorAll('.gr-risposta')].find((b) => b.lastChild.textContent === testo).click();
+  }, k);
   // Tira e, se la casella ha una carta, la pesca.
   const tiraEPesca = async (p, n) => { await premi(p, n); if ((await stato(p)).fase === 'pesca') await premi(p); };
   const leggiGuida = (p) => p.evaluate(() => { const t = (i) => document.getElementById(i).textContent.replace(/\u00a0/g, ' '); return { chi: t('turno'), dove: t('dove'), cosa: t('cosa'), testo: t('perche') + ' ' + t('poi'), pulsante: document.getElementById('azione').hidden ? '' : t('azione') }; });
@@ -120,11 +124,14 @@ const ok = (c, m) => { fatti++; if (!c) { falliti++; console.log('NO  ' + m); } 
         const i = Number(s.carta.slice(1)) - 1, c = D[m][i], bene = giusta(mosse), mossa = m === 'imprevisti' ? (bene ? 2 : -1) : bene ? 1 : 0, arrivo = Math.max(1, Math.min(36, pos[t] + mossa));
         ok(s.titolo === c.titolo, nome + ': titolo della carta ' + s.carta);
         viste.add(s.carta); pescate[m].push(i);
+        const scritte = await p.evaluate(() => [...document.querySelectorAll('.gr-risposta')].map((b) => [b.firstChild.textContent, b.lastChild.textContent]));
+        ok(scritte.map((x) => x[0]).join('') === 'ABC' && scritte.map((x) => x[1]).sort().join('|') === c.risposte.slice().sort().join('|'), nome + ': la carta ' + s.carta + ' non ha le sue tre risposte: ' + JSON.stringify(scritte));
+        const posto = scritte.findIndex((x) => x[1] === c.risposte[c.giusta]);
         await rispondi(p, bene ? c.giusta : (c.giusta + 1) % 3);
         punti[t][1]++; if (bene) punti[t][0]++;
-        ok(await p.evaluate((a) => { const x = [...document.querySelectorAll('.gr-risposta')]; return x.findIndex((r) => r.classList.contains('correct')) === a[0] && document.querySelectorAll('.gr-risposta.wrong').length === a[1]; }, [c.giusta, bene ? 0 : 1]), nome + ': risposte segnate sulla carta ' + s.carta);
+        ok(await p.evaluate((a) => { const x = [...document.querySelectorAll('.gr-risposta')]; return x.findIndex((r) => r.classList.contains('correct')) === a[0] && document.querySelectorAll('.gr-risposta.wrong').length === a[1]; }, [posto, bene ? 0 : 1]), nome + ': risposte segnate sulla carta ' + s.carta);
         await guida('esito', arrivo === 36 ? 'Concludi la partita' : passa, mossa > 0 ? 'avanzi di ' + mossa : mossa ? 'arretri di 1' : 'resti su questa casella',
-          [c.spiegazione].concat(arrivo === 36 ? ['casella 36'] : [poi, mossa ? 'alla casella ' + arrivo : 'Non perdi il prossimo turno'], bene ? [] : ['La risposta giusta è ' + 'ABC'[c.giusta]]));
+          [c.spiegazione].concat(arrivo === 36 ? ['casella 36'] : [poi, mossa ? 'alla casella ' + arrivo : 'Non perdi il prossimo turno'], bene ? [] : ['La risposta giusta è ' + 'ABC'[posto]]));
         await premi(p);
         pos[t] = arrivo;
         s = await stato(p);
