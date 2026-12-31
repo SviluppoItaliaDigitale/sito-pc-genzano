@@ -16,11 +16,12 @@ copia resta oltre il limite di GitHub anche alleggerita, così il caricamento no
 """
 import argparse
 import os
+import posixpath
 import re
 import sys
 import tempfile
 from pathlib import Path
-from urllib.parse import quote
+from urllib.parse import quote, unquote
 
 BASE_PAGES = "https://sviluppoitaliadigitale.github.io/sito-pc-genzano/"
 PREFISSO_PAGES = "/sito-pc-genzano/"
@@ -118,6 +119,18 @@ def forme(rel):
     return [rel] if codificato == rel else [rel, codificato]
 
 
+RELATIVO = re.compile(r"""(\b(?:href|src|poster|data-src)\s*=\s*)(["']?)(?![a-zA-Z][a-zA-Z0-9+.-]*:|/|#|\?)([^"'\s>]+)""")
+
+
+def relativi(testo, pagina, tolti):
+    """Collegamenti relativi alla pagina («stampa/kit.pdf») verso file tolti: (inizio, fine, percorso dal sito, coda)."""
+    for m in RELATIVO.finditer(testo):
+        solo = re.split(r"[?#]", m.group(3), maxsplit=1)[0]
+        rel = posixpath.normpath(posixpath.join(posixpath.dirname(pagina), unquote(solo)))
+        if rel in tolti:
+            yield m.start(3), m.end(3), rel, m.group(3)[len(solo):]
+
+
 def riscrivi(cartella, percorsi):
     """Porta su Aruba i collegamenti ai file tolti. Restituisce (file cambiati, collegamenti riscritti)."""
     if not percorsi:
@@ -128,6 +141,7 @@ def riscrivi(cartella, percorsi):
     schemi = [re.compile(host + gruppo + DOPO),                       # indirizzo completo della copia
               re.compile(PRIMA + re.escape(PREFISSO_PAGES) + gruppo + DOPO),  # /sito-pc-genzano/…
               re.compile(PRIMA + "/" + gruppo + DOPO)]                 # /… senza sottocartella: su Pages non porterebbe da nessuna parte
+    tolti = set(percorsi)
     cambiati = riscritti = 0
     for p in cartella.rglob("*"):
         if not p.is_file() or p.suffix.lower() not in TESTO or "pagefind" in p.relative_to(cartella).parts:
@@ -137,6 +151,10 @@ def riscrivi(cartella, percorsi):
         for schema in schemi:
             nuovo, n = schema.subn(lambda m: BASE_ARUBA + m.group(1), nuovo)
             n_tot += n
+        if p.suffix.lower() in {".html", ".htm"}:
+            for inizio, fine, rel, coda in reversed(list(relativi(nuovo, p.relative_to(cartella).as_posix(), tolti))):
+                nuovo = nuovo[:inizio] + BASE_ARUBA + quote(rel, safe="/") + coda + nuovo[fine:]
+                n_tot += 1
         if n_tot:
             p.write_bytes(nuovo.encode("utf-8", "surrogateescape"))
             cambiati += 1
@@ -155,8 +173,11 @@ def residui(cartella, percorsi):
     for p in cartella.rglob("*"):
         if not p.is_file() or p.suffix.lower() not in TESTO or "pagefind" in p.relative_to(cartella).parts:
             continue
-        for m in schema.finditer(p.read_bytes().decode("utf-8", "surrogateescape")):
-            trovati.append(f"{p.relative_to(cartella).as_posix()} → {m.group(1)}")
+        testo, pagina = p.read_bytes().decode("utf-8", "surrogateescape"), p.relative_to(cartella).as_posix()
+        for m in schema.finditer(testo):
+            trovati.append(f"{pagina} → {m.group(1)}")
+        if p.suffix.lower() in {".html", ".htm"}:
+            trovati += [f"{pagina} → {rel}" for _, _, rel, _ in relativi(testo, pagina, set(percorsi))]
     return trovati
 
 
@@ -275,11 +296,23 @@ def prova(build_aruba=None):
         (c / "manuali").mkdir(parents=True)
         (c / "index.html").write_text('<link href="/sito-pc-genzano/css/x.css" rel="stylesheet">'
                                       '<a href="/sito-pc-genzano/manuali/grande.pdf">PDF</a>', "utf-8")
+        (c / "giochi/giro/stampa").mkdir(parents=True)
+        (c / "giochi/giro/stampa/kit.pdf").write_bytes(b"0" * (SOGLIA_VOLUMINOSO + 1))
+        (c / "giochi/giro/stampa/foglio.pdf").write_bytes(b"0" * 10)
+        (c / "giochi/giro/index.html").write_text(
+            '<a href="stampa/kit.pdf">a</a><a href=./stampa/kit.pdf#page=2>b</a><a href="../giro/stampa/kit.pdf?v=1">c</a>'
+            '<a href="stampa/foglio.pdf">d</a><a href="#stampa/kit.pdf">e</a><a href="mailto:a@b.it">f</a>', "utf-8")
         (c / "manuali/grande.pdf").write_bytes(b"0" * (2 * MB))
         (c / "manuali/medio.pdf").write_bytes(b"0" * (MB // 2))
         (c / "manuali/piccolo.pdf").write_bytes(b"0" * 1000)
         # tetto stretto: esce il PDF più pesante, e basta
         controlla(alleggerisci(c, tetto_mb=1) == 0, "seconda prova: uscita diversa da 0")
+        relativo = (c / "giochi/giro/index.html").read_text("utf-8")
+        kit = BASE_ARUBA + "giochi/giro/stampa/kit.pdf"
+        controlla(f'href="{kit}"' in relativo and f"href={kit}#page=2>" in relativo and f'href="{kit}?v=1"' in relativo,
+                  "collegamento relativo a un PDF tolto non portato su Aruba")
+        controlla('href="stampa/foglio.pdf"' in relativo and 'href="#stampa/kit.pdf"' in relativo
+                  and 'href="mailto:a@b.it"' in relativo, "collegamento relativo toccato senza bisogno")
         controlla(not (c / "manuali/grande.pdf").exists(), "il PDF più pesante doveva uscire")
         controlla((c / "manuali/medio.pdf").exists() and (c / "manuali/piccolo.pdf").exists(),
                   "usciti più PDF del necessario")
