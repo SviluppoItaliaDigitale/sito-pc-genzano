@@ -827,7 +827,8 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        prova: [prova-citta, prova-mezzi]
+        # I 31 luoghi divisi in quattro turni, più gli errori messi apposta: insieme sono la prova intera, in un quarto del tempo.
+        prova: ['prova-citta.cjs', 'prova-mezzi.cjs guasti', 'prova-mezzi.cjs 1/4', 'prova-mezzi.cjs 2/4', 'prova-mezzi.cjs 3/4', 'prova-mezzi.cjs 4/4']
     steps:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
@@ -847,7 +848,8 @@ jobs:
         run: |
           mkdir -p /tmp/pw && (cd /tmp/pw && npm init -y >/dev/null && npm install --silent playwright@1.56.0 && npx playwright install --with-deps chromium)
           (python3 -m http.server 8882 -d static >/dev/null 2>&1 &) && sleep 2
-          PLAYWRIGHT=/tmp/pw/node_modules/playwright node static/giochi/citta-dell-emergenza/prove/${{ matrix.prova }}.cjs
+          set -- ${{ matrix.prova }}
+          PLAYWRIGHT=/tmp/pw/node_modules/playwright node "static/giochi/citta-dell-emergenza/prove/$1" http://127.0.0.1:8882 ${2:-}
 
   # Mezzi dei simulatori in 3D nel browser (dal 17/12/2026): ogni pezzo al suo posto e ogni scritta della livrea dentro il mezzo,
   # non ridotta sotto il 70%. Ubuntu 24.04 perché Playwright 1.56 non installa Chromium su Ubuntu 26.04.
