@@ -104,7 +104,7 @@ Se stai guidando, in spiaggia, in campagna:
 - **Non scendere** in cantine o sottopassi.
 
 A casa:
-- **Disconnetti** elettrodomestici sensibili.
+- **Disconnetti** gli elettrodomestici sensibili prima che arrivi il temporale: se già tuona, non toccare spine e cavi.
 - **Chiudi** finestre e tapparelle.
 - **Controlla** tombini e caditoie prima del peggioramento.
 
