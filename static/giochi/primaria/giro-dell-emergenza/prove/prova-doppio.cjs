@@ -26,7 +26,9 @@ const ok = (c, m) => { fatti++; if (!c) { falliti++; console.log('NO  ' + m); } 
       window.__tiri = 0; window.__avanti = 0; window.__fasi = [];
       // __avanti serve solo a preparare la partita; le pressioni in prova hanno i loro tempi veri.
       Date.now = () => ora() + window.__avanti;
-      crypto.getRandomValues = (a) => { if (a instanceof Uint32Array && a.length === 1 && window.__dado) { window.__tiri++; a[0] = window.__dado - 1; return a; } return vero(a); };
+      // Si contano solo i dadi: nella fase «pesca» il caso serve a mescolare le risposte della carta.
+      const pesca = () => document.getElementById('game').getAttribute('data-fase') === 'pesca';
+      crypto.getRandomValues = (a) => { if (a instanceof Uint32Array && a.length === 1 && window.__dado && !pesca()) { window.__tiri++; a[0] = window.__dado - 1; return a; } return vero(a); };
       document.addEventListener('DOMContentLoaded', () => {
         const g = document.getElementById('game');
         new MutationObserver(() => window.__fasi.push(g.getAttribute("data-fase"))).observe(g, { attributes: true, attributeFilter: ['data-fase'] });
