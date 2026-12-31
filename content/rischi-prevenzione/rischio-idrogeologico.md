@@ -18,6 +18,8 @@ Il rischio idrogeologico riguarda alluvioni, allagamenti, frane e smottamenti. P
 
 {{< emergenza-ora >}}
 
+**Aggiornamento del 31 dicembre 2026.** Chiudi il gas e stacca la corrente solo se puoi farlo senza rischi e con mani e piedi asciutti. Se c'è acqua vicino al contatore o al quadro, o lungo il percorso, lasciali stare e sali ai piani alti.
+
 {{< video src="/video/2026-09-25-alluvione-forti-piogge-video.mp4"
           poster="/video/2026-09-25-alluvione-forti-piogge-video-poster.webp"
           verticale="true"

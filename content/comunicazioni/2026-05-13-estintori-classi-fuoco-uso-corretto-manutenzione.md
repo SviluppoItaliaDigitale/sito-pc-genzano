@@ -178,6 +178,8 @@ L'estintore è un primo presidio, non uno strumento risolutivo. La priorità è 
 
 In auto, sul camion o sullo scuolabus le regole cambiano: prima si scende, poi si valuta se usare l'estintore. In alcuni casi, come le auto elettriche o le fiamme vicino al serbatoio del gas, non si prova a spegnere. Lo spiega il nostro secondo video in 3D.
 
+**Aggiornamento del 31 dicembre 2026.** Nel video «Fuoco a bordo di un veicolo» si sente ancora il consiglio di sollevare appena il cofano: **non farlo**. Non aprire il cofano né il bagagliaio. Allontanatevi di almeno 30 metri, al riparo dal traffico, e chiama il 112. Usa l'estintore solo se le persone sono al sicuro, il fuoco è piccolo e visibile, sai usarlo e puoi scappare. Se l'auto è elettrica o ibrida, non provarci. Non tornare a bordo. Sugli autobus, dopo aver fatto scendere tutti, non risalire a prendere l'estintore e non aprire il vano motore.
+
 {{< video src="/video/2026-10-28-estintori-veicoli-video-3d.mp4"
           poster="/video/2026-10-28-estintori-veicoli-video-3d-poster.webp"
           verticale="true"

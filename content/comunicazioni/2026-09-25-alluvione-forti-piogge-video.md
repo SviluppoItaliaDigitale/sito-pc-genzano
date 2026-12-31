@@ -19,14 +19,16 @@ social_video: "/video/2026-09-25-alluvione-forti-piogge-video.mp4"
 social_citazione: "Non scendere in cantina o in garage per salvare le tue cose: rischi la vita."
 social_punti:
   - "In un'alluvione l'acqua può salire all'improvviso, anche di uno o due metri in pochi minuti."
-  - "In casa sali ai piani alti, senza ascensore. Chiudi il gas e stacca la corrente."
+  - "In casa sali ai piani alti, senza ascensore. Stacca gas e corrente solo se sei all'asciutto e senza rischi."
   - "Non usare l'auto ed evita sottopassi, argini e ponti: pochi centimetri d'acqua bastano a perderne il controllo."
   - "Genzano di Roma è nella Zona di allerta F. In emergenza chiama il 112."
 ---
 
 Con l'autunno tornano le piogge intense. Abbiamo preparato un **video di circa due minuti** su cosa fare prima, durante e dopo un'alluvione: in casa, all'aperto e in auto.
 
-Il video ha una voce che legge e i sottotitoli sempre visibili, così si capisce anche senza audio. Tutto quello che dice è scritto anche in questa pagina.
+Il video ha una voce che legge e i sottotitoli sempre visibili, così si capisce anche senza audio. Il testo di questa pagina è aggiornato: dove è diverso dal video, segui quello che leggi qui.
+
+**Aggiornamento del 31 dicembre 2026.** Su gas e corrente vale una precauzione in più rispetto al video. Chiudi il gas e stacca la corrente solo se puoi farlo senza rischi e con mani e piedi asciutti. Se c'è acqua vicino al contatore o al quadro, o lungo il percorso, lasciali stare e sali ai piani alti.
 
 {{< video src="/video/2026-09-25-alluvione-forti-piogge-video.mp4"
           poster="/video/2026-09-25-alluvione-forti-piogge-video-poster.webp"
@@ -55,7 +57,9 @@ Non dormire nei seminterrati. Se devi spostarti, scegli un percorso lontano dall
 
 **Non scendere in cantina o in garage per salvare le tue cose: rischi la vita.** Sali ai piani alti, senza usare l'ascensore.
 
-Chiudi il gas e stacca la corrente, ma non toccare gli impianti con mani o piedi bagnati. Non bere l'acqua del rubinetto: potrebbe essere contaminata.
+Chiudi il gas e stacca la corrente solo se puoi farlo senza rischi e con mani e piedi asciutti. Se c'è acqua vicino al contatore o al quadro, o lungo il percorso, lasciali stare e sali ai piani alti. Se sei in pericolo, chiama il 112.
+
+Non bere l'acqua del rubinetto: potrebbe essere contaminata.
 
 ## Se sei all'aperto o in auto
 
