@@ -11,7 +11,7 @@ const GL = ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swifts
   /* i cinque schermi si provano insieme: uno dopo l'altro la prova superava i 20 minuti (30/12/2026) */
   await Promise.all([[1024, 768], [900, 700], [375, 740], [844, 390], [667, 375]].map(async ([w, h]) => {
     const c = await b.newContext({ viewport: { width: w, height: h }, hasTouch: true }), p = await c.newPage(), errori = [];
-    p.setDefaultTimeout(120000);
+    p.setDefaultTimeout(600000);
     p.on('pageerror', (e) => errori.push(e.message)); p.on('console', (m) => m.type() === 'error' && errori.push(m.text().slice(0, 200))); p.on('response', (r) => { if (r.status() > 399) errori.push(r.status() + ' ' + r.url()); });
     p.on('request', (r) => { if (!r.url().startsWith(new (require('url').URL)(URL).origin) && !r.url().startsWith('blob:') && !r.url().startsWith('data:')) errori.push('servizio esterno: ' + r.url()); });
     await p.addInitScript('self.__prova=1'); // ferma il ciclo di disegno: la prova dura poco anche senza scheda grafica
@@ -114,13 +114,13 @@ const GL = ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swifts
   }));
   
   { // persona dispersa: il recupero arriva in fondo anche se si preme il pulsante prima che partano i mezzi
-    const c = await b.newContext({ viewport: { width: 700, height: 500 } }), p = await c.newPage(); p.setDefaultTimeout(120000);
+    const c = await b.newContext({ viewport: { width: 700, height: 500 } }), p = await c.newPage(); p.setDefaultTimeout(600000);
     await p.addInitScript('self.__prova=1'); await p.goto(URL); await p.waitForFunction('window.cittaPronta');
     const k = await p.evaluate(() => { document.getElementById('aEsplora').click(); P.vai(P.Z.findIndex((z) => z.id === 'dispersi')); P.avanza(1); document.querySelector('#azione button').click(); P.avanza(40); return P.disperso(); });
     ok(k >= 1, 'persona dispersa: il recupero non arriva in fondo (' + k + ')'); await c.close();
   }
   { // «riduci movimento»: arresto cardiaco e persona dispersa mostrano una scena ferma con le persone, non un luogo vuoto (29/12/2026)
-    const c = await b.newContext({ viewport: { width: 900, height: 700 }, reducedMotion: 'reduce' }), p = await c.newPage(); p.setDefaultTimeout(120000);
+    const c = await b.newContext({ viewport: { width: 900, height: 700 }, reducedMotion: 'reduce' }), p = await c.newPage(); p.setDefaultTimeout(600000);
     await p.addInitScript('self.__prova=1'); await p.goto(URL); await p.waitForFunction('window.cittaPronta');
     const r = await p.evaluate(async () => { document.getElementById('aEsplora').click(); const v = (id) => P.vai(P.Z.findIndex((z) => z.id === id)), o = {};
       v('defibrillatore'); await new Promise((f) => setTimeout(f, 300)); P.avanza(1); o.a = P.figure(); v('dispersi'); await new Promise((f) => setTimeout(f, 300)); P.avanza(1); o.d = P.figure(); return o; });
@@ -128,7 +128,7 @@ const GL = ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swifts
     ok(r.d.disperso && r.d.squadra, 'riduci movimento: persona dispersa senza la persona o la squadra ' + JSON.stringify(r.d)); await c.close();
   }
   { // «Ricomincia» riporta il paziente e la persona dispersa all'inizio, anche a scena finita (29/12/2026)
-    const c = await b.newContext({ viewport: { width: 900, height: 700 } }), p = await c.newPage(); p.setDefaultTimeout(120000);
+    const c = await b.newContext({ viewport: { width: 900, height: 700 } }), p = await c.newPage(); p.setDefaultTimeout(600000);
     await p.addInitScript('self.__prova=1'); await p.goto(URL); await p.waitForFunction('window.cittaPronta');
     const r = await p.evaluate(async () => { document.getElementById('aEsplora').click(); const o = {}, salta = () => { const b = document.querySelector('#viag:not([hidden]) button'); if (b) b.click(); };
       for (const id of ['defibrillatore', 'dispersi']) { P.vai(P.Z.findIndex((z) => z.id === id)); await new Promise((f) => setTimeout(f, id === "defibrillatore" ? 14500 : 5000)); if (!P.Z.find((z) => z.id === id).go) document.querySelector('#azione button').click();

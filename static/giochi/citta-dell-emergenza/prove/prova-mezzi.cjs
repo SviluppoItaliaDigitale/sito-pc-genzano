@@ -1,5 +1,6 @@
 // Prova dei mezzi della «Città dell'emergenza»: in tutti i luoghi, a passi di 0,05 secondi, nessun mezzo esce di strada, attraversa un oggetto,
-// un altro mezzo o l'acqua, compare o sparisce in vista, si gira di scatto o resta bloccato (misure in mezzi.js). Prima si rompe la scena apposta:
+// un altro mezzo o l'acqua, sale su un'aiuola, compare o sparisce in vista, si gira di scatto o resta bloccato (misure in mezzi.js). Nessuna persona o barella
+// compare o sparisce in vista, passa dentro un'altra persona o sta sotto il suolo. In ogni luogo si conclude anche a metà e si richiama dopo 1, 2 e 4 secondi. Prima si rompe la scena apposta:
 // ogni errore messo a mano deve essere trovato, altrimenti la prova non vale. Poi il treno: dove si ferma, quando riparte, anche alla seconda piena.
 // Uso: servire static/ e lanciare node static/giochi/citta-dell-emergenza/prove/prova-mezzi.cjs [indirizzo] [luogo,luogo|guasti]
 const path = require('path'), { chromium } = require(process.env.PLAYWRIGHT || 'playwright');
@@ -7,9 +8,9 @@ const URL = (process.argv[2] || 'http://127.0.0.1:8882') + '/giochi/citta-dell-e
 let falliti = 0; const no = (m) => { falliti++; console.log('NO  ' + m); };
 (async () => {
   const b = await chromium.launch({ args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] });
-  const apri = async () => { const p = await (await b.newContext({ viewport: { width: 500, height: 400 } })).newPage(); p.setDefaultTimeout(600000); p.on('pageerror', (e) => no('errore nella pagina: ' + e.message)); await p.addInitScript('self.__prova=1'); await p.goto(URL); await p.waitForFunction('window.cittaPronta'); await p.evaluate(() => document.getElementById('aEsplora').click()); await p.addScriptTag({ path: path.join(__dirname, 'mezzi.js') }); return p; };
+  const apri = async () => { const p = await (await b.newContext({ viewport: { width: 1366, height: 768 } })).newPage(); p.setDefaultTimeout(600000); p.on('pageerror', (e) => no('errore nella pagina: ' + e.message)); await p.addInitScript('self.__prova=1'); await p.goto(URL); await p.waitForFunction('window.cittaPronta'); await p.evaluate(() => document.getElementById('aEsplora').click()); await p.addScriptTag({ path: path.join(__dirname, 'mezzi.js') }); return p; };
   /* 1. guasti messi apposta: [nome, violazione attesa, che cosa si rompe] */
-  if (!SOLO || SOLO === 'guasti') { const p = await apri();
+  const guasti = async () => { const p = await apri(); /* accanto alla misura dei luoghi, su una pagina sua */
     const r = await p.evaluate(() => { const esiti = [], id = 'siccita', n = P.Z.findIndex((z) => z.id === id);
       const su = () => { const n = P.Z.findIndex((z) => z.id === 'scuola'); P.vai(null); P.avanza(.1); P.vai(n); P.avanza(1); P.parti(); for (let i = 0; i < 40 && P.pa.s === 1; i++) P.avanza(1); P.S.updateMatrixWorld(true); const f = P.pa.f.find((f) => f.g.visible); if (!f) throw new Error('nessun mezzo sul posto'); return f.g; };
       const cima = (x, z) => { let y = -99; for (const q of MISURA.elenco().solidi) { if (q.userData.ruote) continue; for (const t of MISURA.celle(q).C.get(Math.floor(x) * 1000 + Math.floor(z)) || []) { const h = MISURA.quota(t, x, z); if (h !== null) y = Math.max(y, h); } } return y; };
@@ -40,6 +41,18 @@ let falliti = 0; const no = (m) => { falliti++; console.log('NO  ' + m); };
       viaggio('mezzo che non arriva mai', 'bloccato', () => { P.pa.f[0].rit += .05; });
       { let k = 0; const r = MISURA.luogo(id, .05, () => { const f = P.pa.s === 2 && P.pa.f.find((f, i) => f.g.visible && !(P.pa.rientri && P.pa.rientri[i])); if (f && k < 60) { f.g.rotation.y += .08; f.posa = 1; k++; } }), t = [...new Set(r.violazioni.map((v) => v[0]))]; esiti.push(['mezzo che gira su sé stesso', 'gira sul posto', '', t.join(), t.includes('gira sul posto')]); }
       const f0 = P.flotta(id, 0, P.SPED[id].m[0]); f0.mancante = true; viaggio('mezzo senza percorso', 'mancante', () => {}); f0.mancante = false;
+      /* persone, barelle e mezzi che compaiono, si attraversano o affondano: un guasto alla volta, dentro la misura intera dell'ospedale */
+      { const H = MISURA, fatti = {}, via = (g) => { g.visible = false; }; const scegli = (scena, ok) => { P.cam.updateMatrixWorld(true); for (const a of H.cose(scena).values()) if (ok(a) && H.inVista(scena, a)) return a; return null; };
+        const casi = [['persona che sparisce', 'sparisce in vista', 20, (a) => a.t === 'persona', (a) => via(a.R)], ['barella che sparisce', 'sparisce in vista', 26, (a) => a.R.name === 'barella', (a) => via(a.R)],
+          ['persona dentro un’altra', 'persona contro persona', 32, (a) => a.t === 'persona', (a, s, k) => { const b = scegli(s, (q) => q.t === 'persona' && q.R !== a.R && Math.abs(q.p[1] - a.p[1]) < .3); if (b) { a.R.position.x += b.p[0] - a.p[0] + k * .02 - .1; a.R.position.z += b.p[2] - a.p[2]; } }],
+          ['persona sepolta', 'sotto il suolo', 38, (a) => a.t === 'persona', (a) => { a.R.position.y -= .3; }]];
+        const r = H.luogo('ospedale', .05, (t, scena) => { for (const [nome, , q, ok, fai] of casi) { if (t < q || t > q + .5) { const f = fatti[nome]; if (f && !f.fine && t > q) { f.fine = 1; f.a.R.position.copy(f.p); f.a.R.visible = true; } continue; } let f = fatti[nome]; if (!f) { const a = scegli(scena, ok); if (!a) continue; f = fatti[nome] = { a, k: 0, p: a.R.position.clone() }; } const n = [...H.cose(scena).values()].find((v) => v.R === f.a.R) || f.a; fai(n, scena, f.k++); P.S.updateMatrixWorld(true); } });
+        for (const [nome, atteso, q] of casi) { const t = r.violazioni.filter((v) => { const s = +v[3].slice(2); return s >= q - .1 && s < q + 2.5; }).map((v) => v[0]); esiti.push([nome, atteso, fatti[nome] ? '' : 'nessun soggetto in vista', [...new Set(t)].join(), t.includes(atteso)]); } }
+      prova('mezzo sull’aiuola', 'sull’aiuola', (g) => { for (let x = -80; x < 80; x += .5) for (let z = -80; z < 80; z += .5) if (MISURA.aiuola(x + .6, z + .3)) { g.position.set(x, P.suolo(x, z) + .03, z); g.rotation.set(0, 0, 0); P.S.updateMatrixWorld(true); if (MISURA.istante().out.some((v) => v[0] === 'sull’aiuola')) return; } });
+      /* richiamo a metà: un mezzo che salta e uno che resta invisibile al secondo giro */
+      const RI = 'ordigno', chiama = (nome, atteso, da, fai, dopo) => { const r = MISURA.richiamo(RI, 2, (t) => { if (t > da) fai(t); }); if (dopo) dopo(); const t = [...new Set(r.violazioni.map((v) => v[0]))]; esiti.push([nome, atteso, '', t.join(), t.includes(atteso)]); };
+      let gia = 0; chiama('richiamo con un mezzo che salta', 'salto', 4, () => { const g = P.pa.f.find((f) => f.g.visible); if (g && !gia++) { g.g.position.x += 2.5; P.S.updateMatrixWorld(true); } });
+      chiama('richiamo con un mezzo invisibile', 'nascosto', 2, () => { Object.defineProperty(P.pa.f[2].g, 'visible', { configurable: true, get: () => false, set() {} }); }, () => { const g = P.flotta(RI, 2, P.SPED[RI].m[2]).g; delete g.visible; g.visible = false; });
       const pulito = MISURA.luogo(id); esiti.push(['senza guasti', 'niente', '', pulito.violazioni.map((v) => v[0]).join(), !pulito.violazioni.length]);
       P.vai(null); return esiti; });
     for (const [nome, atteso, prima, t, ok] of r) if (!ok) no(`guasto non trovato: ${nome}, atteso «${atteso}», trovato «${t}», prima «${prima}»`);
@@ -57,10 +70,11 @@ let falliti = 0; const no = (m) => { falliti++; console.log('NO  ' + m); };
       for (const s of [3, 8, 20, 50, 58, 66, 74, 90]) { const m = P.Z.findIndex((z) => z.id === 'alluvione'), a = document.getElementById('acqua'), va = (v) => { a.value = v; a.dispatchEvent(new Event('input')); }; const via = () => { P.vai(m); P.avanza(.2, 0); P.attiva(m, 1); P.parti(); };
         P.vai(null); P.avanza(.2, 0); via(); P.avanza(Math.min(s, 45), 0); if (s > 45) { va(0); P.avanza(s - 45, 0); } P.vai(null); P.avanza(.2, 0); via(); for (let i = 0; i < 12; i++) { P.avanza(.5, 0); for (const v of MISURA.istante().out) no.push('alluvione riaperta dopo ' + s + ' s: ' + v.slice(0, 3).join(' | ')); } }
       P.vai(null); return [...new Set(no)]; });
-    e.forEach((x) => no('treno e rimorchio, ' + x)); await p.context().close(); }
+    e.forEach((x) => no('treno e rimorchio, ' + x)); await p.context().close(); };
+  const insieme = !SOLO || SOLO === 'guasti' ? guasti() : null; if (insieme) insieme.catch(() => {});
   /* 3. tutti i luoghi */
-  if (SOLO !== 'guasti') { const uno = await apri(), ids = SOLO ? SOLO.split(',') : await uno.evaluate(() => P.Z.map((z) => z.id)), coda = ids.slice(); let fatti = 0;
-    await Promise.all(Array.from({ length: Math.min(PAGINE, ids.length) }, async (_, k) => { const p = k ? await apri() : uno; for (let id; (id = coda.shift());) { const r = await p.evaluate((x) => MISURA.luogo(x), id); fatti++; console.log(`${id}: ${r.violazioni.length} (${r.istanti} istanti, ${r.mezzi} mezzi)`); if (r.mezzi < 15) no(id + ': misurati solo ' + r.mezzi + ' mezzi'); r.violazioni.forEach((v) => no(id + ': ' + v.join(' | '))); } await p.context().close(); }));
+  if (SOLO !== 'guasti') { const uno = await apri(), ids = SOLO ? SOLO.split(',') : await uno.evaluate(() => P.Z.map((z) => z.id)), coda = ids.flatMap((id) => [0, 1, 2, 4].map((s) => [id, s])); let fatti = 0;
+    await Promise.all(Array.from({ length: Math.min(PAGINE, ids.length) }, async (_, k) => { const p = k ? await apri() : uno; for (let q; (q = coda.shift());) { const [id, s] = q, r = await p.evaluate(([x, s]) => s ? MISURA.richiamo(x, s) : MISURA.luogo(x), q); if (!s) fatti++; console.log(`${id}${s ? ', richiamo dopo ' + s + ' s' : ''}: ${r.violazioni.length} (${r.istanti} istanti, ${r.mezzi} mezzi)`); if (r.mezzi < 15) no(id + ': misurati solo ' + r.mezzi + ' mezzi'); r.violazioni.forEach((v) => no(id + ': ' + v.join(' | '))); } await p.context().close(); }));
     if (!SOLO && fatti !== 31) no('luoghi misurati: ' + fatti); }
-  await b.close(); console.log(falliti ? falliti + ' problemi' : 'Mezzi: tutto a posto'); process.exit(falliti ? 1 : 0);
+  await insieme; await b.close(); console.log(falliti ? falliti + ' problemi' : 'Mezzi: tutto a posto'); process.exit(falliti ? 1 : 0);
 })().catch((e) => { console.log('FALLITA ' + e.message); process.exit(1); });
