@@ -76,7 +76,7 @@ Durante la scossa: mettiti sotto un tavolo robusto. Proteggi la testa con le bra
 
 ## Cosa fare in caso di alluvione
 
-Segui le ordinanze del Comune. Non attraversare l'acqua. Sali ai piani alti se possibile. Prendi il kit e i documenti. Stacca il contatore della luce. Chiama il 112.
+Segui le ordinanze del Comune. Non attraversare l'acqua. Sali ai piani alti se possibile. Prendi il kit e i documenti. Stacca la luce solo se non c'è acqua vicino al contatore e hai mani e piedi asciutti. Chiama il 112.
 
 ## Cosa fare in caso di fuga di gas
 

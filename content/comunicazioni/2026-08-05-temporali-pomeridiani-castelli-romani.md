@@ -49,7 +49,7 @@ La morfologia del territorio — un complesso vulcanico con rilievi che toccano 
 ## Cosa fare se sei in casa
 
 - **Chiudere** porte e finestre.
-- **Scollegare** elettrodomestici sensibili (computer, TV) durante i fulmini vicini.
+- **Scollegare** computer e TV prima che arrivi il temporale: con i fulmini vicini non toccare spine e cavi.
 - **Non fare** la doccia durante il temporale (le tubature metalliche possono condurre le scariche).
 - **Tenere** a portata una torcia e una radio a batteria in caso di blackout.
 

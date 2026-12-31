@@ -9,7 +9,7 @@ toc: true
 lis_section: "allerte-meteo"
 # Schema.org HowTo — 3 step PRIMA/DURANTE/DOPO per rich result Google.
 howto_prima: "Informati sulle previsioni meteo e sullo stato di allerta. Evita di programmare attività all'aperto durante le allerte per temporali. Individua un luogo sicuro e coperto dove ripararti rapidamente. Assicurati che tombini e caditoie vicino casa siano liberi da foglie e detriti. Verifica lo stato del piano familiare per emergenza meteo."
-howto_durante: "Ripara in un edificio solido o in auto con i finestrini chiusi. Allontanati da alberi isolati, pali metallici, tralicci e recinzioni metalliche. Non ripararti sotto tettoie o strutture precarie. Se sei in auto, accosta in luogo sicuro lontano da alberi e corsi d'acqua; non attraversare sottopassaggi allagati. In casa scollega gli apparecchi elettrici e non usare il telefono fisso con filo durante i fulmini. Allontanati da finestre e porte finestre."
+howto_durante: "Ripara in un edificio solido o in auto con i finestrini chiusi. Allontanati da alberi isolati, pali metallici, tralicci e recinzioni metalliche. Non ripararti sotto tettoie o strutture precarie. Se sei in auto, accosta in luogo sicuro lontano da alberi e corsi d'acqua; non attraversare sottopassaggi allagati. In casa, se già tuona, non toccare spine e cavi e non usare il telefono fisso con filo durante i fulmini. Allontanati da finestre e porte finestre."
 howto_dopo: "Presta attenzione a cavi elettrici caduti o danneggiati. Non entrare in locali allagati dove sono presenti impianti elettrici. Verifica lo stato delle strade prima di metterti in viaggio. Segnala situazioni di pericolo al 112. Non ripararti sotto alberi isolati: sono bersagli naturali per i fulmini. Non attraversare mai strade allagate a piedi o in auto."
 versione_facile: "temporali-intensi-facile"
 ---
@@ -117,7 +117,7 @@ In emergenza chiama il numero 112, e segui solo le fonti ufficiali.
 - Allontanati da alberi isolati, pali metallici, tralicci e recinzioni metalliche.
 - Non ripararti sotto tettoie o strutture precarie.
 - Se sei in auto, accosta lontano da alberi e corsi d'acqua. Non attraversare sottopassaggi allagati.
-- In casa, scollega gli apparecchi elettrici. Non usare il telefono fisso con filo durante i fulmini.
+- In casa, stacca le spine prima che arrivi il temporale. Se già tuona, non toccare spine e cavi e non usare apparecchi collegati alla corrente. Non usare il telefono fisso con filo durante i fulmini.
 - Allontanati da finestre e porte finestre.
 
 ## <i class="bi bi-arrow-counterclockwise text-primary me-2" aria-hidden="true"></i>Cosa fare DOPO {#cosa-fare-dopo}

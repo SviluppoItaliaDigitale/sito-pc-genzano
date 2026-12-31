@@ -50,7 +50,7 @@ Non dormire nei seminterrati. Se devi andare in un altro posto, scegli una strad
 
 **Non scendere in cantina o in garage per salvare le tue cose. Rischi la vita.** Sali ai piani alti. Non usare l'ascensore.
 
-Chiudi il gas. Stacca la corrente. Ma non toccare gli impianti con mani o piedi bagnati. Non bere l'acqua del rubinetto: può essere sporca.
+Chiudi il gas e stacca la corrente solo se non corri rischi. Devi avere mani e piedi asciutti. Se c'è acqua vicino al contatore o per arrivarci, non andare. Sali ai piani alti. Non bere l'acqua del rubinetto: può essere sporca.
 
 ## Se sei fuori o in auto
 

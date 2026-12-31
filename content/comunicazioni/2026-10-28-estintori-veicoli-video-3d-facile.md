@@ -41,7 +41,11 @@ Vedi fumo o fuoco sul mezzo? Fai così:
 
 ## Se il fuoco è piccolo
 
-Hai un estintore e il fuoco è piccolo? Non aprire tutto il cofano. L'aria fa crescere il fuoco. Alza il cofano solo un poco. Stai di lato. Spruzza nella fessura con getti brevi.
+Non aprire il cofano. Non aprire il portabagagli. L'aria fa crescere il fuoco. Andate lontano, almeno 30 metri. State lontani dalle macchine che passano. Chiama il 112.
+
+Usa l'estintore solo se tutti sono al sicuro, il fuoco è piccolo, lo vedi e lo sai usare. Se l'auto è elettrica o ibrida, non provare. Non risalire in auto.
+
+**Aggiornamento del 31 dicembre 2026.** Il video dice ancora di alzare poco il cofano. Non farlo.
 
 Senti odore di benzina? Vedi benzina per terra? Non accendere niente e vai lontano. Basta una scintilla per fare un incendio.
 
@@ -53,10 +57,10 @@ Sullo scuolabus e sull'autobus c'è un estintore. Quando sali, guarda dove è. G
 
 L'autista non può aiutare? Allora:
 
-1. Fate scendere tutti dalle porte o dalle uscite di emergenza.
-2. Prendi l'estintore e togli la spina.
-3. Punta in basso, sul fuoco. Premi la leva con getti brevi.
-4. Il fuoco non diminuisce dopo pochi secondi? Lascia perdere e vai lontano con gli altri.
+1. Fate scendere tutti. Usate le porte o le uscite di emergenza. Chiama il 112.
+2. Usa l'estintore solo se lo sai usare, lo hai preso mentre uscivi e il fuoco è piccolo.
+3. Non aprire il motore. Non risalire.
+4. Il fuoco non si spegne subito? Allontanati con gli altri.
 
 I bambini sullo scuolabus restano con l'autista e fanno quello che dice l'autista.
 

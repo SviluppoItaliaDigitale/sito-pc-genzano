@@ -47,7 +47,7 @@ L'auto ti protegge dai fulmini. Ma attenzione all'acqua per strada. Non passare 
 
 ## Sei in casa
 
-Chiudi le porte e le finestre. Stacca il computer e la televisione dalla presa. Non fare la doccia durante il temporale. I tubi di metallo possono essere pericolosi con i fulmini. Tieni vicino una torcia e una radio a batterie. Possono servire se va via la luce.
+Chiudi le porte e le finestre. Stacca il computer e la televisione dalla presa prima del temporale. Se già tuona, non toccare spine e fili. Non fare la doccia durante il temporale. I tubi di metallo possono essere pericolosi con i fulmini. Tieni vicino una torcia e una radio a batterie. Possono servire se va via la luce.
 
 ## Grandine
 

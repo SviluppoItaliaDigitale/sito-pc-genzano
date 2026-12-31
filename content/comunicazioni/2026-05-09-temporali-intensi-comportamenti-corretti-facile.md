@@ -40,7 +40,7 @@ Quando c'è il temporale:
 
 1. Chiudi le finestre e le porte.
 2. Abbassa le tapparelle.
-3. Stacca la spina di televisori e computer.
+3. Stacca la spina di televisori e computer prima del temporale. Se già tuona, non toccare spine e fili.
 4. Non toccare i rubinetti e i tubi del metallo.
 5. Non fare la doccia mentre tuona.
 6. Porta dentro gli oggetti dal balcone. Potrebbero cadere.

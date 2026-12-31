@@ -109,7 +109,7 @@ No. Torni indietro e prendi un'altra strada, anche se allunga. L'auto si ferma c
 
 {{< pittogramma src="/pittogrammi/arasaac/salire-scale.png" alt="Pittogramma: una persona sale le scale" caption="Con l'acqua che sale ci si sposta ai piani alti, mai in cantina o in garage" size="medium" >}}
 
-**Perché è sbagliata.** Cantine, garage e locali interrati sono i primi a riempirsi e gli ultimi da cui si riesce a uscire: la porta può bloccarsi per la pressione dell'acqua. Durante un allagamento ci si sposta ai piani alti e si chiude il contatore del gas e dell'elettricità se l'acqua raggiunge gli impianti. L'auto si sostituisce, una persona no.
+**Perché è sbagliata.** Cantine, garage e locali interrati sono i primi a riempirsi e gli ultimi da cui si riesce a uscire: la porta può bloccarsi per la pressione dell'acqua. Durante un allagamento ci si sposta ai piani alti. Gas e corrente si chiudono solo se si può farlo senza rischi, con mani e piedi asciutti: se l'acqua è già vicina al contatore o al quadro, non ci si avvicina. L'auto si sostituisce, una persona no.
 
 **Fonte:** [Rischio idrogeologico, cosa fare durante](/rischi-prevenzione/rischio-idrogeologico/#cosa-fare-durante); [Alluvione: cosa fare](https://iononrischio.protezionecivile.gov.it/it/preparati/alluvione/cosa-fare/), campagna «Io non rischio» del Dipartimento della Protezione Civile. Sulla porta: l'Ufficio per l'ambiente della Baviera spiega che bastano meno di cinquanta centimetri d'acqua perché una porta non si apra più contro la spinta dell'acqua ([Richtiges Verhalten im Hochwasserfall](https://www.hochwasserinfo.bayern.de/aktiv_werden/kommunen/themendienst/doc/themendienstbeitrag5.pdf), in tedesco).
 

@@ -212,7 +212,7 @@
         scelte: function (p) {
           var s = [];
           if (p.nonna || p.esiti.nonnanotte > 0) {
-            s.push({ testo: 'Resto su e chiudo la porta che porta al piano di sotto. Se l\'acqua arriva agli impianti e posso farlo senza rischi, stacco gas e corrente.', punti: 3,
+            s.push({ testo: 'Resto su e chiudo la porta che porta al piano di sotto. Stacco gas e corrente solo se l\'acqua non è vicina al contatore e sono all\'asciutto.', punti: 3,
               perche: 'Giusto. Si resta ai piani alti, si chiudono le porte verso i locali bassi e, solo senza rischi, si staccano gas e corrente.' });
             s.push({ testo: 'Scendo a mettere degli stracci sotto la porta della cantina.', punti: 0,
               perche: 'Non si scende mai in cantine, garage o locali interrati durante un allagamento.' });
