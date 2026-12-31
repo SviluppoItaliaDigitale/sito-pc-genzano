@@ -15,6 +15,8 @@ draft: false
 tts: true
 social_sfondo: "/images/2026-12-31-giro-dell-emergenza-gioco-sfondo.webp"
 social_sfondo_alt: "Il tabellone illustrato del gioco: caselle rotonde lungo una strada a spirale, un dado e quattro mezzi colorati usati come pedine."
+social_video: "/video/2026-12-31-giro-dell-emergenza-gioco-v8.mp4"
+social_crediti: "Voce sintetica."
 social_citazione: "Tira il dado, pesca una carta, scegli che cosa fare. Vince chi arriva per primo al punto sicuro."
 social_punti:
   - "Sono 36 caselle lungo una spirale. Le pedine sono quattro mezzi: fuoristrada, pickup, autobotte e furgone."
@@ -29,6 +31,21 @@ social_punti:
 Si gioca dal browser, è gratis e non devi registrarti. Se preferisci la carta, puoi stampare tutto.
 
 {{< bottone-gioco url="/giochi/primaria/giro-dell-emergenza/" testo="Apri «Il giro dell'emergenza»" >}}
+
+{{< video src="/video/2026-12-31-giro-dell-emergenza-gioco-v8.mp4"
+          poster="/video/2026-12-31-giro-dell-emergenza-gioco-v8-poster.webp"
+          verticale="true"
+          titolo="Video con voce e sottotitoli: Il giro dell'emergenza"
+          caption="Il giro dell'emergenza in 35 secondi. Video: Gruppo Comunale Volontari di Protezione Civile di Genzano di Roma." >}}
+
+<details class="faq-item">
+<summary><strong>Descrizione e trascrizione del video</strong></summary>
+
+Una famiglia è seduta intorno al tabellone. La bambina tira il dado, il papà muove il fuoristrada blu di due caselle, la bambina pesca una carta rossa. Il fratellino prima è triste, poi sorride e salta di gioia.
+
+La voce dice: «Tira il dado, muovi la pedina e pesca le carte Imprevisti e Probabilità. Impara a proteggerti con tutta la famiglia! Il Giro dell'emergenza ti aspetta: gioca online o stampa il tabellone!».
+
+</details>
 
 ## Come si gioca
 
@@ -64,3 +81,7 @@ In classe si gioca sulla lavagna interattiva, con un massimo di quattro squadre.
 Il gioco aiuta a ragionare prima, con calma. In un'emergenza vera segui le indicazioni delle autorità e chiama il **112**. Che cosa fare, rischio per rischio, è spiegato in [Cosa fare adesso](/cosa-fare-adesso/).
 
 Gli altri giochi del sito sono nella pagina [Giochi](/giochi/).
+
+## Crediti del video
+
+La voce è sintetica.
