@@ -420,7 +420,7 @@
     mostra('end');
     if (tot && window.GiochiUtil && window.GiochiUtil.salvaEMostraAttestato) window.GiochiUtil.salvaEMostraAttestato('giro-dell-emergenza', giuste, tot, $('attestato'));
     fuoco($('fine-titolo'));
-    inVista($('end'));
+    inVista($('fine-titolo'), $('ancora'));
   }
   function confermaNuova(apri) {
     $('conferma').hidden = !apri;

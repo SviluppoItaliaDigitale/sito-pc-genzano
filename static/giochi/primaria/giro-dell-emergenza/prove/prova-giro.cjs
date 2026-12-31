@@ -360,6 +360,8 @@ const ok = (c, m) => { fatti++; if (!c) { falliti++; console.log('NO  ' + m); } 
     await p.setViewportSize({ width: a[0], height: a[1] });
     for (let k = 0; k < 60 && !(await stato(p)).fine; k++) { if ((await stato(p)).fase === 'carta') await rispondi(p, 0); else await premi(p, 6); }
     await gira('fine');
+    // Margine per i caratteri di altre macchine (31/12/2026: in CI «Nuova partita» finiva di pochi pixel sotto la barra).
+    await p.addStyleTag({ content: '.gr-fine { font-size: 1.12em }' }); await gira('fine con caratteri più grandi');
     ok(!p.errori.length, 'telefono girato: nessun errore ' + p.errori.join(' | '));
     await p.context().close();
   }
