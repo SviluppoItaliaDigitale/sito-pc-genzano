@@ -5,190 +5,190 @@
    "https://www.ansa.it/sito/notizie/cronaca/cronaca_rss.xml",
    "https://www.adnkronos.com/RSS_PrimaPagina.xml"
   ],
-  "generato": "2026-12-31T09:32:27+00:00",
+  "generato": "2026-12-31T17:29:48+00:00",
   "nota": "Titoli e link dai feed RSS pubblici delle agenzie, con attribuzione. Copia locale per lettura same-origin dalla Sala situazioni."
  },
  "count": 30,
  "notizie": [
   {
-   "data": "2026-12-31T09:25:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Valanga in Kashmir, almeno 28 morti e 63 dispersi: sepolto un villaggio",
-   "url": "https://www.adnkronos.com/internazionale/esteri/valanga-kashmir-india-morti_zbk0pvEt0jcanjm0kKMAw"
-  },
-  {
-   "data": "2026-12-31T09:16:46+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Musetti batte Djokovic e Burioni 'esulta' con una vignetta: \"Novak ha avuto paura di una punturina\"",
-   "url": "https://www.adnkronos.com/cronaca/musetti-djokovic-no-vax-burioni_1l3CgOLA9rITWl4W0wWRss"
-  },
-  {
-   "data": "2026-12-31T09:09:27+00:00",
-   "fonte": "ANSA",
-   "titolo": "Valanga su un villaggio nel Kashmir in India, il governatore: 'Temiamo 60 morti'",
-   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/31/valanga-su-villaggio-nel-kashmir-in-india-il-governatore-temiamo-60-morti_e571c537-f8ff-43b4-a269-de975e5003c4.html"
-  },
-  {
-   "data": "2026-12-31T09:09:05+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Italiano 32enne muore a Berlino dopo gli spari della polizia",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/30/italiano-32enne-muore-a-berlino-dopo-gli-spari-della-polizia_062fcac2-52bf-4fbc-93f6-7b50b52ccf25.html"
-  },
-  {
-   "data": "2026-12-31T09:04:18+00:00",
-   "fonte": "ANSA",
-   "titolo": "Ucraina, bombe prima della tregua. Trump sente Putin: 'Nuovo round di negoziati a gennaio'",
-   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/30/ucraina-bombe-prima-della-tregua.-trump-sente-putin-nuovo-round_d349c7be-9b49-461c-b05e-a16477fa78b5.html"
-  },
-  {
-   "data": "2026-12-31T09:00:31+00:00",
-   "fonte": "ANSA",
-   "titolo": "Capodanno, sequestrate 300 'bombe 100' in un garage nel Napoletano",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/31/capodanno-sequestrate-300-bombe-100-in-un-garage-nel-napoletano_741bce7f-4a7d-42f9-857e-6d1021729b49.html"
-  },
-  {
-   "data": "2026-12-31T08:56:05+00:00",
-   "fonte": "ANSA",
-   "titolo": "Da Meloni a Federica Brignone, le donne protagoniste del 2026",
-   "url": "https://www.ansa.it/donne/notizie/2026/12/30/tra-geopolitica-e-sport-le-donne-protagoniste-del-2026_7efe6d70-9bac-4128-b0ec-638ff4a4fe29.html"
-  },
-  {
-   "data": "2026-12-31T08:50:52+00:00",
-   "fonte": "ANSA",
-   "titolo": "New York Times e Axios: 'Trump sta valutando una nuova ondata di attacchi contro l'Iran'",
-   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/31/liran-afferma-che-13-navi-hanno-urtato-mine-vicino-a-hormuz-nelle_0162d42d-82d2-4769-a06f-3cf8317ef622.html"
-  },
-  {
-   "data": "2026-12-31T08:46:28+00:00",
-   "fonte": "ANSA",
-   "titolo": "Uomo trovato morto in strada a Firenze, per la polizia potrebbe essere un omicidio",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/31/uomo-trovato-morto-a-firenze-ipotesi-omicidio_3bc43ab1-7c29-45d9-8c29-5b8955e6b2f3.html"
-  },
-  {
-   "data": "2026-12-31T08:42:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Firenze, cadavere sotto un camion in viale Guidoni: si indaga per omicidio",
-   "url": "https://www.adnkronos.com/cronaca/firenze-uomo-trovato-morto-viale-guidoni-omicidio_EzJ4Du19Ipv83NTCCftzi"
-  },
-  {
-   "data": "2026-12-31T08:37:02+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Meteo Capodanno con la pioggia, poi freddo e neve: ecco le date da segnare",
-   "url": "https://www.adnkronos.com/cronaca/meteo-capodanno-2027-neve-freddo-in-arrivo_4w4jx65BVQQhLKBDLCupNt"
-  },
-  {
-   "data": "2026-12-31T08:20:53+00:00",
-   "fonte": "ANSA",
-   "titolo": "Bologna: Lethicia Willians uccisa a botte e bruciata, indagato il proprietario di casa",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/30/giovane-uccisa-a-bologna-probabilmente-e-stata-picchiata-a-morte_05b6a238-7cfc-4d1b-93d0-c466c0c3afc8.html"
-  },
-  {
-   "data": "2026-12-31T08:17:35+00:00",
-   "fonte": "ANSA",
-   "titolo": "Il Comune Crans-Montana oggi rimuoverà il telo bianco davanti a memoriale",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/30/il-comune-crans-montana-oggi-rimuovera-il-telo-bianco-davanti-a-memoriale_b77fb1c6-d14f-4631-830c-8792b43a3626.html"
-  },
-  {
-   "data": "2026-12-31T08:03:36+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Capodanno con 300 bombe azzurre e 152 Kobra: arrestato 72enne a Castellammare",
-   "url": "https://www.adnkronos.com/cronaca/capodanno-botti-illegali-napoli_4dvZMysObZzRdms64tanLn"
-  },
-  {
-   "data": "2026-12-31T07:47:19+00:00",
+   "data": "2026-12-31T17:25:31+00:00",
    "fonte": "ANSA",
    "titolo": "Mattarella: 'Stagione difficile, ritrovare la fiducia e ricercare la pace'",
    "url": "https://www.ansa.it/sito/notizie/politica/2026/12/30/mattarella-stagione-difficile-ritrovare-la-fiducia-e-ricercare-la-pace_898a48eb-4667-4a7c-b57b-b7e54c4752c7.html"
   },
   {
-   "data": "2026-12-31T07:41:00+00:00",
+   "data": "2026-12-31T17:22:27+00:00",
+   "fonte": "ANSA",
+   "titolo": "Il Papa: 'Guardiamo il mondo dal basso, con gli occhi di chi soffre'",
+   "url": "https://www.ansa.it/vaticano/notizie/2026/12/31/il-papa-guardiamo-il-mondo-dal-basso-con-gli-occhi-di-chi-soffre_1d8d7ce4-95e2-4c32-b427-996c774c5aad.html"
+  },
+  {
+   "data": "2026-12-31T17:02:52+00:00",
+   "fonte": "ANSA",
+   "titolo": "Crans-Montana, rimossi i teli bianchi che coprivano il memoriale. Meloni ai familiari: 'L'Italia si stringe a voi, non siete soli'",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/31/crans-montana-rimossi-i-teli-bianchi-che-coprivano-il-memoriale_d9784403-4224-4af2-a245-d76e7d1d9c11.html"
+  },
+  {
+   "data": "2026-12-31T17:01:57+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "Crans-Montana, un sopravvissuto: 'Attratto dalle fiamme non ho visto il pericolo'",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/31/crans-montana-un-sopravvissuto-attratto-dalle-fiamme-non-ho-visto-il-pericolo_f10353e7-8a9d-4d71-85b7-ebc8c66038a3.html"
+  },
+  {
+   "data": "2026-12-31T16:55:37+00:00",
+   "fonte": "ANSA",
+   "titolo": "Disagi sull'Alta Velocità Roma-Napoli, ritardi fino a 70 minuti",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/31/disagi-sullalta-velocita-roma-napoli-ritardi-fino-a-70-minuti_43f8803d-c21e-44d4-a45d-292dc923ab37.html"
+  },
+  {
+   "data": "2026-12-31T16:55:24+00:00",
+   "fonte": "ANSA",
+   "titolo": "Valanga su un villaggio nel Kashmir in India, 28 morti e 60 dispersi",
+   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/31/valanga-su-villaggio-nel-kashmir-in-india-il-governatore-temiamo-60-morti_e571c537-f8ff-43b4-a269-de975e5003c4.html"
+  },
+  {
+   "data": "2026-12-31T16:46:41+00:00",
+   "fonte": "ANSA",
+   "titolo": "Sydney inaugura il 2027 con uno spettacolo pirotecnico da record a doppia cascata&nbsp;",
+   "url": "https://www.ansa.it/sito/notizie/mondo/asia/2026/12/31/il-mondo-entra-nel-2027-nellatollo-di-kiritimati-gia-scattata-la-mezzanotte_3e711bbe-d6ed-452d-91a6-2ab9bab62a91.html"
+  },
+  {
+   "data": "2026-12-31T16:42:19+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "Il Papa, 'guardiamo il mondo dal basso, con gli occhi di chi soffre'",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/31/il-papa-guardiamo-il-mondo-dal-basso-con-gli-occhi-di-chi-soffre_5bce1932-3715-4d6f-b1e7-13240c2be9da.html"
+  },
+  {
+   "data": "2026-12-31T16:29:00+00:00",
+   "fonte": "ANSA",
+   "titolo": "Tensioni a Bologna durante lo sgombero di un rave party, la polizia entra nell'area dell'ex caserma Stamoto",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/31/tensioni-a-bologna-durante-lo-sgombero-di-un-rave-party_5f988b57-f5fc-459e-94e4-50f591aa22d5.html"
+  },
+  {
+   "data": "2026-12-31T16:28:59+00:00",
    "fonte": "ADNKRONOS",
-   "titolo": "Iran, media: \"Trump valuta nuova ondata di raid\". Teheran: \"Pronti più che mai alla guerra\"",
-   "url": "https://www.adnkronos.com/internazionale/esteri/iran-guerra-trump-news-oggi_4uz3fZO8UlBdZKlzR4KX0c"
+   "titolo": "Decollare nel 2027 e atterrare nel 2026, viaggio indietro nel tempo per almeno 37 voli (e non è un film)",
+   "url": "https://www.adnkronos.com/economia/decollare-nel-2027-e-atterrare-nel-2026-la-curiosita_Y8oIbfRMQHf5sshgLunzp"
   },
   {
-   "data": "2026-12-31T07:21:27+00:00",
+   "data": "2026-12-31T16:24:06+00:00",
    "fonte": "ADNKRONOS",
-   "titolo": "Tra ponti e santi patroni i giorni migliori per le ferie del 2027: il calendario﻿",
-   "url": "https://www.adnkronos.com/cronaca/ponti-santi-patroni-ferie-incastri_1e9soLG1xAR4gzFbxI1YPd"
+   "titolo": "Crans Montana, rimossi i teli attorno al memoriale dopo le proteste",
+   "url": "https://www.adnkronos.com/internazionale/esteri/crans-montana-strage-svizzera-teli-memoriale_458wtulxzZVkPvow2Egwd2"
   },
   {
-   "data": "2026-12-31T07:13:00+00:00",
+   "data": "2026-12-31T16:17:26+00:00",
+   "fonte": "ANSA",
+   "titolo": "Djokovic dopo la sconfitta  al Six Kings: 'Musetti ha giocato in modo incredibile'",
+   "url": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/31/djokovic-dopo-la-sconfitta-al-six-kings-musetti-ha-giocato-in-modo-incredibile_f3a6b3f4-ee5d-40d4-b052-2daf079af6f3.html"
+  },
+  {
+   "data": "2026-12-31T16:08:00+00:00",
    "fonte": "ADNKRONOS",
-   "titolo": "Da Valentino a Clint Eastwood, 2026 anno di grandi addii: tutte le star scomparse, mese per mese",
-   "url": "https://www.adnkronos.com/spettacoli/morti-2026-personaggi-famosi_2XN03trOia210bqq8iRJp8"
+   "titolo": "Perugia, anziana e badante morte in casa: ipotesi entrambe soffocate",
+   "url": "https://www.adnkronos.com/cronaca/perugia-anziana-e-badante-morte-in-casa-indagini-ultimi-sviluppi_2XUWHdqzCHNzSCIFSAkF6M"
   },
   {
-   "data": "2026-12-31T07:11:00+00:00",
+   "data": "2026-12-31T15:54:31+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "Bambino cade dalla seggiovia a Roccaraso, trasportato in ospedale",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/31/bambino-cade-dalla-seggiovia-a-roccaraso-trasportato-in-ospedale_df822543-33c9-4863-b91e-af29f84434d3.html"
+  },
+  {
+   "data": "2026-12-31T15:54:15+00:00",
    "fonte": "ADNKRONOS",
-   "titolo": "Terremoto in Indonesia, scossa di magnitudo 6,8 al largo di Giava: non ci sono vittime",
-   "url": "https://www.adnkronos.com/internazionale/esteri/terremoto-oggi-indonesia_2leyIFymh2YNqpAo4VCWHS"
+   "titolo": "Auto in fiamme oggi sull'Aurelia verso Roma, code e traffico in tilt",
+   "url": "https://www.adnkronos.com/cronaca/auto-in-fiamme-oggi-incidente-aurelia_T0r9SLUKdoJb9YOgbJZji"
   },
   {
-   "data": "2026-12-31T06:38:36+00:00",
+   "data": "2026-12-31T15:53:41+00:00",
    "fonte": "ANSA",
-   "titolo": "Mondiali di calcio, guerre e Sanremo, i bluff delle profezie 2026",
-   "url": "https://www.ansa.it/canale_scienza/notizie/ricerca_istituzioni/2026/12/31/mondiali-di-calcio-guerre-e-sanremo-i-bluff-delle-profezie-2026_3d748e89-fb95-4070-8e08-aa37cb4fb315.html"
+   "titolo": "Francesca Pascale a Kiev per Capodanno: 'Qui si difende anche la nostra libertà'",
+   "url": "https://www.ansa.it/sito/notizie/politica/2026/12/31/francesca-pascale-a-kiev-per-capodanno-qui-si-difende-anche-la-nostra-liberta_a6a586a0-c1c0-4725-8a40-a7a7d6540b39.html"
   },
   {
-   "data": "2026-12-31T06:30:00+00:00",
+   "data": "2026-12-31T15:50:13+00:00",
+   "fonte": "ANSA",
+   "titolo": "Caregiver familiari, dal 4 gennaio le domande di riconoscimento all'Inps",
+   "url": "https://www.ansa.it/responsabilmente/notizie/valori_condivisi/2026/12/31/caregiver-familiari-da-lunedi-4-gennaio-al-via-le-domande-di-riconoscimento-allinps_7bf08f9e-d3ef-450f-bd35-bf744c857078.html"
+  },
+  {
+   "data": "2026-12-31T15:49:27+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "Famiglia del bosco, legale chiede l'immediato ricongiungimento",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/31/famiglia-del-bosco-legale-chiede-limmediato-ricongiungimento_7aa65e1b-ef3c-42a1-9210-cb432bd6e6d0.html"
+  },
+  {
+   "data": "2026-12-31T15:29:05+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "Rivendita e deposito abusivi, sequestrata mezza tonnellata di botti vicino Latina",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/31/rivendita-e-deposito-abusivi-sequestrata-mezza-tonnellata-di-botti-vicino-latina_3bd1d912-7f63-44c8-adfe-c9d8f575797b.html"
+  },
+  {
+   "data": "2026-12-31T15:11:00+00:00",
    "fonte": "ADNKRONOS",
-   "titolo": "Turchia, bus turistico si ribalta nell'est: almeno 23 morti e 25 feriti",
-   "url": "https://www.adnkronos.com/internazionale/esteri/incidente-autobus-turchia-oggi_7jDxSahNAAyDhe5Zf1ImOH"
+   "titolo": "Brunello Cucinelli sotto attacco hacker. Rubati dati aziendali, forse anche di clienti e dipendenti",
+   "url": "https://www.adnkronos.com/economia/brunello-cucinelli-attacco-hacker-furto-dati_6jTdKd29gSkpGxBepBmGJx"
   },
   {
-   "data": "2026-12-31T06:23:19+00:00",
+   "data": "2026-12-31T15:01:03+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "Milano intitolerà una strada a Giulio Regeni, ci sarà anche una panchina gialla",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/31/milano-intitolera-una-strada-a-giulio-regeni-ci-sara-anche-una-panchina_efbf6069-c4f1-41ae-8f11-1de7b5c9e664.html"
+  },
+  {
+   "data": "2026-12-31T14:57:33+00:00",
    "fonte": "ANSA",
-   "titolo": "Trump non molla su Cuba: 'Pronto a nuovi raid se servirà'",
-   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/30/trump-non-molla-su-cuba-pronto-a-nuovi-raid-se-servira_eda35ac6-2463-4754-b6a3-34d5d3a9cf49.html"
+   "titolo": "Capodanno con freddo, nevicate sulle Alpi",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/31/capodanno-con-freddo-nevicate-sulle-alpi_de66abee-c78f-4232-9c86-0311cbc5c1f4.html"
   },
   {
-   "data": "2026-12-31T06:23:10+00:00",
+   "data": "2026-12-31T14:56:43+00:00",
    "fonte": "ANSA",
-   "titolo": "Gli auguri di Xi a Putin: 'Cina e Russia mantengano contatti stretti' anche nel 2027",
-   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/31/gli-auguri-di-xi-a-putin-cina-e-russia-mantengano-contatti-stretti-anche-nel_d6f50f9f-88dc-4506-a379-49338303bb3a.html"
+   "titolo": "Trump parla di 'ottime conversazioni con Cuba' ma L'Avana smentisce: 'Nessun negoziato né dialogo'",
+   "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/31/cuba-al-momento-nessun-negoziato-ne-dialogo-con-gli-usa_1846689f-4ff6-4796-8c5f-03fd625bd38d.html"
   },
   {
-   "data": "2026-12-31T06:19:59+00:00",
-   "fonte": "ANSA",
-   "titolo": "L'allarme da Anthropic: 'Abbiamo impedito un attacco hacker'",
-   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/31/lallarme-da-anthropic-abbiamo-impedito-un-attacco-hacker_29e0d73e-e7c4-49af-8eea-7bb4ecb988a9.html"
+   "data": "2026-12-31T14:52:17+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "Uccisa a Bologna, oggi l'autopsia e poi accertamenti sul telefono",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/31/uccisa-a-bologna-oggi-lautopsia-e-poi-accertamenti-sul-telefono_a5bc1c29-954a-459f-86e2-fb48fa143cb2.html"
   },
   {
-   "data": "2026-12-31T06:18:48+00:00",
-   "fonte": "ANSA",
-   "titolo": "Incidente d'autobus in Turchia, almeno 23 morti",
-   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/31/incidente-dautobus-in-turchia-almeno-23-morti_2061bea9-d3f8-4639-af63-5509977b05e5.html"
+   "data": "2026-12-31T14:42:34+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "Operaio morto in un cantiere a Rovigo, indagata la datrice di lavoro",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/31/operaio-morto-in-un-cantiere-a-rovigo-indagata-la-datrice-di-lavoro_d56a23eb-8de8-4afb-9d60-065cf9a365e6.html"
   },
   {
-   "data": "2026-12-31T06:18:00+00:00",
+   "data": "2026-12-31T14:35:48+00:00",
    "fonte": "ADNKRONOS",
-   "titolo": "2026 anno dei record climatici: ondate di calore con picchi mai registrati dal 1950, primato di grandinate e di danni da vento",
-   "url": "https://www.adnkronos.com/cronaca/2026-record-climatico-caldo-grandine-vento_1hpf1daHYNmo46nXQfDcYU"
+   "titolo": "Marco Fois: \"Io il nuovo Mister Ok, a Capodanno il tuffo nel Tevere nel segno della tradizione romana\"",
+   "url": "https://www.adnkronos.com/cronaca/marco-fois-mister-ok_495MsVJR6hsk8YqdpWlNKL"
   },
   {
-   "data": "2026-12-31T06:09:00+00:00",
+   "data": "2026-12-31T14:33:49+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "Anziano spinto giù per le scale dalla figlia e ucciso con calci alla testa",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/31/anziano-spinto-giu-per-le-scale-dalla-figlia-e-ucciso-con-calci_287b57c6-849e-46ef-a95a-a2056c8beb24.html"
+  },
+  {
+   "data": "2026-12-31T14:08:43+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "Neve in Valle d'Aosta, in arrivo una nuova perturbazione",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/31/neve-in-valle-daosta-in-arrivo-una-nuova-perturbazione_9c3ea0dd-399a-438c-88a8-a71829149a68.html"
+  },
+  {
+   "data": "2026-12-31T13:57:00+00:00",
    "fonte": "ADNKRONOS",
-   "titolo": "Crans Montana, a che punto è l’inchiesta un anno dopo la strage: sentenza e risarcimenti lontani",
-   "url": "https://www.adnkronos.com/cronaca/crans-montana-inchiesta-sentenza-risarcimenti_7nqgBjH5q5e5dHAiTJ455E"
+   "titolo": "Crans Montana, Meloni alle famiglie delle vittime: \"Non siete sole\"",
+   "url": "https://www.adnkronos.com/politica/giorgia-meloni-crans-montana-oggi-social_kLw8eiQHREIXS4FWYu4X5"
   },
   {
-   "data": "2026-12-30T23:13:42+00:00",
+   "data": "2026-12-31T13:54:36+00:00",
    "fonte": "ANSA",
-   "titolo": "Tennis: Musetti piega Djokovic e vince il Six Kings Slam",
-   "url": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/30/tennis-musetti-batte-djokovic-e-vince-il-six-kings-slam_194202da-b0e2-4e17-8725-35c00b149a09.html"
-  },
-  {
-   "data": "2026-12-30T22:25:49+00:00",
-   "fonte": "ANSA",
-   "titolo": "La Rai sospende Bellama', Diaco: 'Sono un soldato, rispetterò la decisione'",
-   "url": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/30/rai-concluso-laudit-su-bellama-sospensione-temporanea-del-programma_f4f16150-c2ed-4d61-aa90-0793067a0458.html"
-  },
-  {
-   "data": "2026-12-30T20:24:00+00:00",
-   "fonte": "ANSA",
-   "titolo": "Diogenes morto in mare, per il calcio del Brasile un'altra fine d'anno tragica",
-   "url": "https://www.ansa.it/sito/notizie/sport/2026/12/30/brasile-morto-il-portiere-del-santos-diogenes-il-corpo-ritrovato-dopo-la-tragedia_e63ffdfd-80dd-44ff-88db-fd37c25663ea.html"
+   "titolo": "Cadavere in strada a Firenze, l'ipotesi della morte per botte e strangolamento",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/31/cadavere-in-strada-a-firenze-lipotesi-della-morte-per-botte-e-strangolamento_3bc43ab1-7c29-45d9-8c29-5b8955e6b2f3.html"
   }
  ]
 }

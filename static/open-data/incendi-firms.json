@@ -1,6 +1,6 @@
 {
  "_snapshot": {
-  "generato": "2026-12-31T09:32:43+00:00",
+  "generato": "2026-12-31T17:30:01+00:00",
   "fonte": "NASA FIRMS — VIIRS (Suomi-NPP, NOAA-20 e NOAA-21), dati near real-time",
   "fonte_url": "https://firms.modaps.eosdis.nasa.gov/",
   "sensori": [
@@ -9,7 +9,7 @@
    "VIIRS_NOAA21_NRT"
   ],
   "finestra_ore": 24,
-  "punti": 33,
+  "punti": 41,
   "avvertenza": "Un punto caldo non è un incendio confermato: è un'anomalia termica vista dal satellite, che può essere anche una fiaccola industriale, una bruciatura agricola o un falso positivo. La segnalazione al 112 vale su ciò che si vede a terra, non su questa mappa."
  },
  "punti": [
@@ -375,6 +375,94 @@
    "affidabilita": "n",
    "potenza_radiativa_mw": 0.98,
    "giorno_notte": "N"
+  },
+  {
+   "lat": 36.8673,
+   "lon": 6.9821,
+   "data": "2026-12-31",
+   "ora_utc": "1255",
+   "sensore": "VIIRS",
+   "satellite": "N21",
+   "affidabilita": "n",
+   "potenza_radiativa_mw": 8.11,
+   "giorno_notte": "D"
+  },
+  {
+   "lat": 36.8677,
+   "lon": 6.9864,
+   "data": "2026-12-31",
+   "ora_utc": "1255",
+   "sensore": "VIIRS",
+   "satellite": "N21",
+   "affidabilita": "n",
+   "potenza_radiativa_mw": 8.11,
+   "giorno_notte": "D"
+  },
+  {
+   "lat": 36.8759,
+   "lon": 6.9449,
+   "data": "2026-12-31",
+   "ora_utc": "1255",
+   "sensore": "VIIRS",
+   "satellite": "N21",
+   "affidabilita": "n",
+   "potenza_radiativa_mw": 6.62,
+   "giorno_notte": "D"
+  },
+  {
+   "lat": 38.7849,
+   "lon": 16.4112,
+   "data": "2026-12-31",
+   "ora_utc": "1214",
+   "sensore": "VIIRS",
+   "satellite": "N20",
+   "affidabilita": "n",
+   "potenza_radiativa_mw": 7.01,
+   "giorno_notte": "D"
+  },
+  {
+   "lat": 45.6532,
+   "lon": 16.3384,
+   "data": "2026-12-31",
+   "ora_utc": "1214",
+   "sensore": "VIIRS",
+   "satellite": "N20",
+   "affidabilita": "n",
+   "potenza_radiativa_mw": 3.14,
+   "giorno_notte": "D"
+  },
+  {
+   "lat": 36.8689,
+   "lon": 6.9823,
+   "data": "2026-12-31",
+   "ora_utc": "1212",
+   "sensore": "VIIRS",
+   "satellite": "N20",
+   "affidabilita": "n",
+   "potenza_radiativa_mw": 5.1,
+   "giorno_notte": "D"
+  },
+  {
+   "lat": 36.8715,
+   "lon": 9.8803,
+   "data": "2026-12-31",
+   "ora_utc": "1212",
+   "sensore": "VIIRS",
+   "satellite": "N20",
+   "affidabilita": "n",
+   "potenza_radiativa_mw": 3.65,
+   "giorno_notte": "D"
+  },
+  {
+   "lat": 36.8783,
+   "lon": 6.9464,
+   "data": "2026-12-31",
+   "ora_utc": "1212",
+   "sensore": "VIIRS",
+   "satellite": "N20",
+   "affidabilita": "n",
+   "potenza_radiativa_mw": 3.65,
+   "giorno_notte": "D"
   }
  ]
 }
