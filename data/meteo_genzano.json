@@ -1,17 +1,17 @@
 {
-  "aggiornato": "2026-12-31T04:07",
+  "aggiornato": "2026-12-31T05:06",
   "data_lunga": "giovedì 31 dicembre 2026",
-  "aggiornato_label": "giovedì 31 dicembre 2026, ore 04:07",
+  "aggiornato_label": "giovedì 31 dicembre 2026, ore 05:06",
   "alba": "07:36",
   "tramonto": "16:48",
   "corrente": {
-    "temp": 8.9,
-    "percepita": 6.6,
+    "temp": 8.8,
+    "percepita": 6.4,
     "cielo": "Coperto",
     "icona": "<g><g><ellipse cx=\"28.0\" cy=\"33.6\" rx=\"25.8\" ry=\"12.5\" fill=\"#cfd8e0\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><circle cx=\"16.8\" cy=\"28.0\" r=\"11.5\" fill=\"#cfd8e0\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><circle cx=\"36.8\" cy=\"25.6\" r=\"9.9\" fill=\"#cfd8e0\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><circle cx=\"28.0\" cy=\"20.8\" r=\"11.5\" fill=\"#cfd8e0\" stroke=\"#9aa7b4\" stroke-width=\"1\"/></g></g>",
-    "umidita": 95,
+    "umidita": 90,
     "vento": 12,
-    "raffiche": 51
+    "raffiche": 47
   },
   "giorni": [
     {
@@ -20,7 +20,7 @@
       "cielo": "Rovesci",
       "tmax": 12,
       "tmin": 9,
-      "pioggia": 95,
+      "pioggia": 100,
       "pioggia_mm": 11.3,
       "raffiche": 80,
       "uv": 1,
@@ -32,7 +32,7 @@
       "cielo": "Coperto",
       "tmax": 10,
       "tmin": 6,
-      "pioggia": 18,
+      "pioggia": 23,
       "pioggia_mm": 0.3,
       "raffiche": 46,
       "uv": 2,
