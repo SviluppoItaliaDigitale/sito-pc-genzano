@@ -1,10 +1,10 @@
-ultimo_audit: '2026-12-29'
-totale: 159
+ultimo_audit: '2026-12-31'
+totale: 160
 riepilogo:
   ACCESSIBILE: 99
   PARZIALE: 0
   NON_ACCESSIBILE: 0
-  TERZO: 60
+  TERZO: 61
   ERRORE: 0
 documenti:
 - path: /allegati/2026/2026-05-08-dpc-art-39-rimborsi-volontari-lavoratori-autonomi.pdf
@@ -301,6 +301,21 @@ documenti:
   pages: 2
   errors: []
   text_chars_sample: 10549
+  origine: TERZO
+  origine_descrizione: Gazzetta Ufficiale della Repubblica Italiana (testi legislativi
+    originali)
+  verdict: TERZO
+- path: /allegati/2026/gazzetta-ufficiale-2026-12-30-n-302-legge-241-conversione-decreto-205-campi-flegrei.pdf
+  file: gazzetta-ufficiale-2026-12-30-n-302-legge-241-conversione-decreto-205-campi-flegrei.pdf
+  size_kb: 2242.4
+  sha256: 3dbd24b67038fab6f1bba648a630105067cf4933a09f59a21bc2d6105d2997b8
+  searchable: true
+  tagged: false
+  language: null
+  title: null
+  pages: 7
+  errors: []
+  text_chars_sample: 17258
   origine: TERZO
   origine_descrizione: Gazzetta Ufficiale della Repubblica Italiana (testi legislativi
     originali)
