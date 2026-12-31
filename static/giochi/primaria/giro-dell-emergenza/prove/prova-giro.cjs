@@ -331,6 +331,39 @@ const ok = (c, m) => { fatti++; if (!c) { falliti++; console.log('NO  ' + m); } 
     await p.context().close();
   }
 
+  // Telefono girato in ogni fase, andata e ritorno: comandi liberi, partita identica. Con la sola altezza che cambia la pagina non si sposta.
+  for (const [a, z] of [[[667, 375], [390, 844]], [[390, 844], [844, 390]], [[740, 360], [360, 740]], [[1024, 768], [768, 1024]]]) {
+    p = await apri({ viewport: { width: a[0], height: a[1] }, hasTouch: true });
+    const foto = () => p.evaluate(() => JSON.stringify([document.getElementById('game').getAttribute('data-fase'), document.getElementById('giocatori').textContent, document.getElementById('carta-titolo').textContent, document.getElementById('cosa').textContent, document.getElementById('perche').textContent, document.getElementById('dove').textContent]));
+    const gira = async (dove) => {
+      const prima = await foto();
+      for (const m of [z, a, z, a]) {
+        await p.setViewportSize({ width: m[0], height: m[1] }); await p.waitForTimeout(220);
+        const no = await coperti(p); ok(!no.length, a.join('×') + ' girato a ' + m.join('×') + ', ' + dove + ': ' + no.join(' | '));
+        const v = await p.evaluate(() => { const b = [...document.querySelectorAll('#azione, #ancora')].find((x) => x.offsetWidth); if (!b) return true; const r = b.getBoundingClientRect(), n = document.querySelector('.bottom-nav'); return r.top >= document.getElementById('gioco-barra').getBoundingClientRect().bottom - 1 && r.bottom <= innerHeight - (n ? n.offsetHeight : 0) + 1; });
+        ok(v, a.join('×') + ' girato a ' + m.join('×') + ', ' + dove + ': il pulsante non si vede');
+      }
+      ok(await foto() === prima, a.join('×') + ', ' + dove + ': girando il telefono la partita è cambiata');
+    };
+    await inizia(p, 2); await gira('tiro');
+    for (const [m, titolo] of [['imprevisti', 'Tuono al parco'], ['imprevisti', 'Fumo sulle scale'], ['probabilita', 'Aiuto per tutti']]) {
+      await inizia(p, 1);
+      const c = D[m].find((x) => x.titolo === titolo);
+      await p.evaluate((q) => { for (let i = 0; i < 12; i++) GIRO[q[0]][i] = q[1]; }, [m, c]);
+      await premi(p, D.caselle[m][0] - 1); await gira('pesca «' + titolo + '»'); await premi(p); await gira('carta «' + titolo + '»');
+      await rispondi(p, (c.giusta + 1) % 3); await gira('esito «' + titolo + '»');
+    }
+    await premi(p);
+    const y = await p.evaluate(() => { scrollTo(0, 120); return scrollY; });
+    await p.setViewportSize({ width: a[0], height: a[1] - 40 }); await p.waitForTimeout(150);
+    ok(Math.abs(await p.evaluate(() => scrollY) - y) < 2, a.join('×') + ': cambia solo l\'altezza e la pagina si sposta');
+    await p.setViewportSize({ width: a[0], height: a[1] });
+    for (let k = 0; k < 60 && !(await stato(p)).fine; k++) { if ((await stato(p)).fase === 'carta') await rispondi(p, 0); else await premi(p, 6); }
+    await gira('fine');
+    ok(!p.errori.length, 'telefono girato: nessun errore ' + p.errori.join(' | '));
+    await p.context().close();
+  }
+
   // Impaginazione: partite intere a 1, 2 e 4 giocatori e le carte più lunghe, a ogni misura.
   const lunghezza = (c) => c.titolo.length + c.domanda.length + c.risposte.join('').length + c.spiegazione.length;
   for (const [w, h] of [[360, 740], [390, 844], [667, 375], [844, 390], [768, 1024], [1024, 768], [1366, 768], [1920, 1080], [2560, 1440], [3840, 2160]]) {

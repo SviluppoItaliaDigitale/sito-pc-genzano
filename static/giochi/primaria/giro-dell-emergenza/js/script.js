@@ -223,7 +223,9 @@
     ['intro', 'game', 'end'].forEach(function (id) { $(id).hidden = id !== quale; });
     document.body.classList.toggle('giro-in-corso', quale === 'game');
   }
+  var ultimaVista = null, larghezza = window.innerWidth;
   function inVista(el, ultimo) {
+    ultimaVista = [el, ultimo];
     // Telefono in orizzontale: la guida ha il suo scorrimento, la pagina resta ferma sul tabellone.
     var dentro = $('guida').contains(el) && window.getComputedStyle($('guida')).overflowY === 'auto';
     if (dentro) {
@@ -467,7 +469,13 @@
     $('ancora').addEventListener('click', function (e) { if (voluto(e)) inizia(p.g.length); });
     $('cambia').addEventListener('click', function (e) { if (!voluto(e)) return; numero++; p.id = -1; mostra('intro'); inVista($('quanti')); fuoco(document.querySelector('.gr-scelta')); });
     trascina();
-    window.addEventListener('resize', function () { if (!$('game').hidden) misura(); });
+    window.addEventListener('resize', function () {
+      if (!$('game').hidden) misura();
+      // Girato il telefono, guida e pulsante tornano liberi. Se cambia solo l'altezza (barra del browser, tastiera) la pagina resta dov'è.
+      if (window.innerWidth === larghezza) return;
+      larghezza = window.innerWidth;
+      if (ultimaVista && ultimaVista[0].offsetWidth) inVista(ultimaVista[0], ultimaVista[1]);
+    });
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', avvia); else avvia();
 })();
