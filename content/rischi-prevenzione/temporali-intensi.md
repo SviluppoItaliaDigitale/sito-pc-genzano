@@ -21,6 +21,8 @@ I temporali intensi portano piogge forti, fulmini, grandine e raffiche di vento 
 
 Dove ripararsi quando arriva un temporale, e che cosa evitare: lo mostriamo in un video in 3D di un minuto e mezzo sul rilievo dei Castelli Romani.
 
+**Aggiornamento del 31 dicembre 2026.** Il video dice di staccare le spine: fallo solo prima del temporale. Se già tuona, non usare apparecchi collegati alla corrente e non toccare spine e cavi.
+
 {{< video src="/video/2026-11-12-temporali-fulmini-video-3d.mp4"
           poster="/video/2026-11-12-temporali-fulmini-video-3d-poster.webp"
           verticale="true"

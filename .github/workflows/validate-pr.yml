@@ -869,3 +869,12 @@ jobs:
           PLAYWRIGHT=/tmp/pw/node_modules/playwright node static/giochi/pronto-intervento/prove/prova-mezzi.cjs
           PLAYWRIGHT=/tmp/pw/node_modules/playwright node static/giochi/campo-accoglienza/prove/prova-accessibilita.cjs
           PLAYWRIGHT=/tmp/pw/node_modules/playwright node static/giochi/assets/prove/prova-veste.cjs
+          # Il giro dell'emergenza (dal 31/12/2026): partite intere con le regole ricalcolate, poi carte, regole e caselle uguali fra pagina e PDF.
+          # Come online: i file del tema e, sopra, static/. Con il solo static/ manca custom.css e la testata del sito esce dallo schermo.
+          mkdir /tmp/come-online && cp -rs "$PWD/themes/flavour-pcgenzano/static/." /tmp/come-online/ && cp -rsf "$PWD/static/." /tmp/come-online/
+          python3 -m http.server 8883 -d /tmp/come-online >/dev/null 2>&1 &
+          for i in $(seq 20); do curl -sf -o /dev/null http://127.0.0.1:8883/giochi/primaria/giro-dell-emergenza/ && break; sleep .5; done
+          PLAYWRIGHT=/tmp/pw/node_modules/playwright node static/giochi/primaria/giro-dell-emergenza/prove/prova-giro.cjs http://127.0.0.1:8883/giochi/primaria/giro-dell-emergenza/
+          PLAYWRIGHT=/tmp/pw/node_modules/playwright node static/giochi/primaria/giro-dell-emergenza/prove/prova-doppio.cjs http://127.0.0.1:8883/giochi/primaria/giro-dell-emergenza/
+          bash scripts/apt-installa.sh poppler-utils
+          python3 scripts/giro-emergenza/genera.py --check

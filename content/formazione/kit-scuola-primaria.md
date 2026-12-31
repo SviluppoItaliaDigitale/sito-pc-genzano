@@ -998,7 +998,7 @@ Percorso di educazione alla sicurezza domestica su una sola regola, ripetuta in 
 
 - [Piano di Emergenza Familiare](/piano-familiare/) — Da stampare e compilare con la famiglia
 - [Quiz di Protezione Civile](/quizpc/) — Quiz interattivo online
-- [Giochi della Sicurezza — Primaria](/giochi/primaria/) — giochi educativi per bambini 6-11 anni (più 10 per l'infanzia 3-6 e 10 per i ragazzi 11-19, totale 33)
+- [Giochi della Sicurezza — Primaria](/giochi/primaria/) — giochi educativi per bambini 6-11 anni, fra cui [Il giro dell'emergenza](/giochi/primaria/giro-dell-emergenza/), da giocare in classe sulla lavagna o su carta; ci sono anche i giochi per l'infanzia (3-6 anni) e per i ragazzi (11-19 anni)
 - [La Protezione Civile nella scuola](https://www.protezionecivilegenzano.it/documenti/download/PC_scuola.pdf) — Manuale DPC e Ministero dell'Istruzione
 - [Io non rischio](https://www.iononrischio.it/) — Materiali della campagna nazionale
 - [Aree di emergenza di Genzano](/cartografia/) — Mappa delle aree di attesa

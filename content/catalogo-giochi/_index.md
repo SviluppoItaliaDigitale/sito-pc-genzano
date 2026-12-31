@@ -10,7 +10,7 @@ toc: true
 sitemap:
   priority: 0.7
   changefreq: monthly
-dataUltimaRevisione: "2026-12-28"
+dataUltimaRevisione: "2026-12-31"
 ---
 
 Il **Gruppo Comunale Volontari di Protezione Civile di Genzano di Roma** mette a disposizione una raccolta di **giochi educativi gratuiti** sulla sicurezza e sulla protezione civile, divisi in tre fasce d'età: **infanzia (3-6 anni)**, **scuola primaria (6-11 anni)** e **ragazzi e adulti (11-19 anni e oltre)**.
@@ -119,6 +119,10 @@ In emergenza scegli la risposta più sicura, non la più veloce. **[Apri la sche
 ### [Il Cruciverba](/catalogo-giochi/cruciverba/)
 
 Schemi tematici: cosa fare adesso, codici colore, allerta meteo, fonti ufficiali, IT-alert e fake news, sismo Castelli, AIB. **[Apri la scheda →](/catalogo-giochi/cruciverba/)** · [Gioca subito →](/giochi/primaria/cruciverba/)
+
+### [Il giro dell'emergenza](/catalogo-giochi/giro-dell-emergenza/)
+
+Un percorso a spirale con dado, 36 caselle e 24 carte: da 1 a 4 giocatori, dagli 8 anni, sullo schermo o stampato. **[Apri la scheda →](/catalogo-giochi/giro-dell-emergenza/)** · [Gioca subito →](/giochi/primaria/giro-dell-emergenza/)
 
 ### [Il Labirinto di Evacuazione](/catalogo-giochi/labirinto-evacuazione/)
 
