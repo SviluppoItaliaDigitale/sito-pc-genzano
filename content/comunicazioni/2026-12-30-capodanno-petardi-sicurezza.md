@@ -18,7 +18,7 @@ versione_facile: "2026-12-30-capodanno-petardi-sicurezza-facile"
 draft: false
 ---
 
-In vista del Capodanno 2027. I **petardi** e i **fuochi d'artificio** fanno parte della tradizione italiana, ma ogni anno causano **infortuni**, **incendi** e **danni** agli animali. Le **regole** e il **buon senso** devono essere la **guida**.
+In vista del Capodanno 2027, ricordiamo che i **petardi** e i **fuochi d'artificio** fanno parte della tradizione italiana, ma ogni anno causano **infortuni**, **incendi** e **danni** agli animali. Le **regole** e il **buon senso** devono essere la **guida**.
 
 ## I video degli artificieri dei Carabinieri
 
