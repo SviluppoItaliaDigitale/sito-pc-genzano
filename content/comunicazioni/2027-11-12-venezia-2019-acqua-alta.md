@@ -63,7 +63,7 @@ Se l'acqua entra in strada o in casa, valgono le regole delle alluvioni:
 
 - **Spostati ai piani alti** della casa.
 - **Non scendere mai** in cantine, garage o locali interrati.
-- **Chiudi il contatore** del gas e dell'elettricità se l'acqua raggiunge gli impianti.
+- **Chiudi il gas e stacca la corrente** solo se puoi farlo senza rischi, con mani e piedi asciutti; se l'acqua è già vicina al contatore o al quadro, non avvicinarti.
 - **Non attraversare aree allagate**: pochi centimetri d'acqua possono nascondere buche o tombini aperti.
 - **Non entrare**, dopo l'evento, in locali allagati con impianti elettrici presenti.
 

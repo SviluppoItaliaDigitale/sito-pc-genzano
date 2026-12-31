@@ -44,7 +44,7 @@ Non entrare mai in un fienile in fiamme. Non cercare di spegnere un grande incen
 
 ## In caso di alluvione
 
-Se hai tempo, sposta gli animali in zone più alte. Togli la corrente elettrica nelle zone a rischio. Non entrare in una stalla allagata. Puoi prendere la scossa. Chiama il 112.
+Se hai tempo, sposta gli animali in zone più alte. Togli la corrente nelle zone a rischio solo se non c'è già acqua e hai mani e piedi asciutti. Non entrare in una stalla allagata. Puoi prendere la scossa. Chiama il 112.
 
 Dopo l'alluvione chiama il veterinario. Gli animali possono essere malati. Gli animali morti vanno smaltiti dall'ASL, il servizio sanitario locale.
 

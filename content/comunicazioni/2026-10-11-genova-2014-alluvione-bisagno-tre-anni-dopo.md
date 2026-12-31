@@ -46,7 +46,7 @@ Le regole del Dipartimento della Protezione Civile per l'alluvione:
 - **Non uscire** per spostare l'auto e non metterti in viaggio con l'acqua sulle strade.
 - **Sali ai piani superiori** se ti trovi al piano terra o in un seminterrato; evita l'ascensore.
 - **Evita sottopassi, argini e ponti**: sono i punti più pericolosi.
-- **Chiudi il gas e stacca la corrente**, senza toccare impianti con mani o piedi bagnati.
+- **Chiudi il gas e stacca la corrente** solo se puoi farlo senza rischi, con mani e piedi asciutti; se l'acqua è già vicina al contatore o al quadro, non avvicinarti.
 
 ## Per approfondire
 
