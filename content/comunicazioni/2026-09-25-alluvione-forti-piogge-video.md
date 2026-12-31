@@ -80,7 +80,7 @@ Genzano di Roma è nella **Zona di allerta F**: quando leggi un'allerta, guarda 
 
 ## Dove trovi il video
 
-Il video è anche nella pagina [Rischio idrogeologico](/rischi-prevenzione/rischio-idrogeologico/). Nelle [Risorse pronte](/risorse-pronte/#tema-rischio-idrogeologico) puoi scaricarlo per condividerlo, in verticale per il telefono e in orizzontale per il computer, la televisione o la proiezione a scuola.
+Il video è anche nella pagina [Rischio idrogeologico](/rischi-prevenzione/rischio-idrogeologico/). Per ora non si può scaricare dalle [Risorse pronte](/risorse-pronte/): va corretta un'indicazione, spiegata nell'aggiornamento in alto.
 
 Per i colori dell'allerta ci sono i due video dell'articolo [Allerta meteo in due video](/comunicazioni/2026-09-23-allerta-meteo-colori-cosa-fare-video/).
 

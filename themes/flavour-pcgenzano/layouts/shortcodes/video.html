@@ -18,6 +18,9 @@
 {{- if not $src }}{{ errorf "shortcode video: parametro src obbligatorio (%s)" .Position }}{{ end -}}
 {{- $verticale := eq (.Get "verticale") "true" -}}
 {{- .Page.Store.Set "usaVideoPlayer" true -}}
+{{- /* Un video con `sospeso:` in data/risorse_pronte.yaml non offre il collegamento per scaricarlo */ -}}
+{{- $sospeso := false -}}
+{{- range site.Data.risorse_pronte.materiali }}{{ if and .sospeso (eq .file_url $src) }}{{ $sospeso = true }}{{ end }}{{ end -}}
 <figure class="video-campagna video-locale{{ if $verticale }} video-verticale{{ end }}">
   <video class="video-js" data-bs-video controls preload="none" playsinline
          {{ if $verticale }}width="720" height="1280"{{ else }}width="1280" height="720"{{ end }}
@@ -25,7 +28,8 @@
          {{- with .Get "titolo" }} aria-label="{{ . }}"{{ end }}>
     <source src="{{ $src | strings.TrimPrefix "/" | relURL }}" type="video/mp4">
     <p>Il tuo browser non supporta la riproduzione del video.
-       <a href="{{ $src | strings.TrimPrefix "/" | relURL }}">Scarica il video (MP4)</a>.</p>
+       {{- if not $sospeso }}
+       <a href="{{ $src | strings.TrimPrefix "/" | relURL }}">Scarica il video (MP4)</a>.{{ end }}</p>
   </video>
   {{- with .Get "caption" }}<figcaption>{{ . | markdownify }}</figcaption>{{ end }}
 </figure>

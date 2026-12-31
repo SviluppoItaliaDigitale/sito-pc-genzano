@@ -40,6 +40,8 @@ La Regione Lazio decide il colore ogni giorno. Il Lazio è diviso in zone. Genza
 
 ## Secondo video: cosa fare
 
+**Attenzione. Aggiornamento del 31 dicembre 2026.** Il video dice di chiudere il gas e staccare la corrente. Fallo **solo se non è pericoloso**. Le tue mani e i tuoi piedi devono essere asciutti. C'è acqua vicino al contatore o al quadro della luce? Non andare lì. Sali ai piani alti.
+
 {{< video src="/video/2026-09-23-allerta-meteo-cosa-fare.mp4"
           poster="/video/2026-09-23-allerta-meteo-cosa-fare-poster.webp"
           verticale="true"

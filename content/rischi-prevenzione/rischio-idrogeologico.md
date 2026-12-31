@@ -24,7 +24,7 @@ Il rischio idrogeologico riguarda alluvioni, allagamenti, frane e smottamenti. P
           poster="/video/2026-09-25-alluvione-forti-piogge-video-poster.webp"
           verticale="true"
           titolo="Video con voce e sottotitoli: alluvione e forti piogge, come comportarsi"
-          caption="Cosa fare prima, durante e dopo un'alluvione, in circa due minuti. La versione orizzontale, per la proiezione a scuola, è nelle [Risorse pronte](/risorse-pronte/#tema-rischio-idrogeologico). Video: Gruppo Comunale Volontari di Protezione Civile di Genzano di Roma, sulle indicazioni della campagna «Io non rischio» del Dipartimento della Protezione Civile." >}}
+          caption="Cosa fare prima, durante e dopo un'alluvione, in circa due minuti. Video: Gruppo Comunale Volontari di Protezione Civile di Genzano di Roma, sulle indicazioni della campagna «Io non rischio» del Dipartimento della Protezione Civile." >}}
 
 <details class="faq-item">
 <summary><strong>Trascrizione del video</strong></summary>
