@@ -1562,8 +1562,8 @@ documenti:
   verdict: ACCESSIBILE
 - path: /presentazioni/2026-05-29-temporali-intensi-presentazione-pdf-16x10.pdf
   file: 2026-05-29-temporali-intensi-presentazione-pdf-16x10.pdf
-  size_kb: 1010.6
-  sha256: c2314b99b24061417551fe4c65b3ce0c3b236bbd36257db2a72e4e855c77820a
+  size_kb: 1070.8
+  sha256: a089c5914748b16a60cd3bb338dd862c1a50640f2e3ae741415b344d60022ff6
   searchable: true
   tagged: true
   language: it-IT
@@ -1576,8 +1576,8 @@ documenti:
   verdict: ACCESSIBILE
 - path: /presentazioni/2026-05-29-temporali-intensi-presentazione-pdf-4x3.pdf
   file: 2026-05-29-temporali-intensi-presentazione-pdf-4x3.pdf
-  size_kb: 939.2
-  sha256: 0144fdb029e0d6aef560828decb5d9dc6d0016fc0a68d49cc1cfe315b0835615
+  size_kb: 991.5
+  sha256: b5d7237531e54a9ea04f6acc139c3adbf3b0e6d153a79b6ae5c6aa4815c39673
   searchable: true
   tagged: true
   language: it-IT
@@ -1591,7 +1591,7 @@ documenti:
 - path: /presentazioni/2026-05-29-temporali-intensi-presentazione-pdf.pdf
   file: 2026-05-29-temporali-intensi-presentazione-pdf.pdf
   size_kb: 1133.8
-  sha256: 183a8e5ba908df66f59c5dabaa3bbc6c619ada12b17d0322716b7e07b9568d6a
+  sha256: 0f05693efb357ceb56e636152abf16d09bd004b962d1201237b4f70014caeec7
   searchable: true
   tagged: true
   language: it-IT
