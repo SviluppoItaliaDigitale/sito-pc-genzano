@@ -76,6 +76,7 @@ materiali:
   data_pubblicazione: '2026-09-23'
   licenza: CC BY-NC-SA 4.0
 - id: allerta-meteo-video-cosa-fare-2026-09-23
+  sospeso: 'Istruzioni da correggere nell''audio: file sospeso dal 31/12/2026 finché non esce la versione corretta'
   tema: allerta-meteo
   tema_titolo: Allerta meteo
   tipo: video
@@ -98,6 +99,7 @@ materiali:
   data_pubblicazione: '2026-09-24'
   licenza: CC BY-NC-SA 4.0
 - id: allerta-meteo-video-cosa-fare-16x9-2026-09-24
+  sospeso: 'Istruzioni da correggere nell''audio: file sospeso dal 31/12/2026 finché non esce la versione corretta'
   tema: allerta-meteo
   tema_titolo: Allerta meteo
   tipo: video
@@ -177,6 +179,7 @@ materiali:
   data_pubblicazione: '2026-10-28'
   licenza: CC BY-NC-SA 4.0
 - id: rischio-incendio-video-3d-veicoli-2026-10-28
+  sospeso: 'Istruzioni da correggere nell''audio: file sospeso dal 31/12/2026 finché non esce la versione corretta'
   tema: rischio-incendio
   tema_titolo: Rischio incendi boschivi
   tipo: video
@@ -281,6 +284,7 @@ materiali:
   data_pubblicazione: '2026-10-24'
   licenza: CC BY-NC-SA 4.0
 - id: rischio-idrogeologico-video-2026-09-25
+  sospeso: 'Istruzioni da correggere nell''audio: file sospeso dal 31/12/2026 finché non esce la versione corretta'
   tema: rischio-idrogeologico
   tema_titolo: Rischio idrogeologico
   tipo: video
@@ -292,6 +296,7 @@ materiali:
   data_pubblicazione: '2026-09-25'
   licenza: CC BY-NC-SA 4.0
 - id: rischio-idrogeologico-video-16x9-2026-09-25
+  sospeso: 'Istruzioni da correggere nell''audio: file sospeso dal 31/12/2026 finché non esce la versione corretta'
   tema: rischio-idrogeologico
   tema_titolo: Rischio idrogeologico
   tipo: video
