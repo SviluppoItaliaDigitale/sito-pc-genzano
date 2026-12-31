@@ -433,6 +433,11 @@ def prove_della_ricerca(p, pagina):
     pagina.evaluate("window.scrollTo(0, 0)")
     pagina.evaluate("""() => { const r = document.querySelector('[data-disc="filtri"]').getBoundingClientRect();
                                window.scrollBy({ top: r.top - 120, left: 0, behavior: 'instant' }); }""")
+    # Si misura a pagina ferma: caratteri arrivati e stessa posizione per 10 fotogrammi (31/12/2026: 4 px di assestamento presi per uno spostamento).
+    pagina.evaluate("""async () => { await document.fonts.ready;
+                                     for (let y = -1, uguali = 0, n = 0; uguali < 10 && n < 300; n++) {
+                                       await new Promise(requestAnimationFrame);
+                                       if (scrollY === y) uguali++; else { y = scrollY; uguali = 0; } } }""")
     prima = pagina.evaluate("window.scrollY")
     pagina.select_option("#disc-regione", "lazio")
     p.uguali("regione Lazio dal menu", visibili(pagina), p.regione("Lazio"))

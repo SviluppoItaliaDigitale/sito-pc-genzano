@@ -1,8 +1,8 @@
 // Prova del gioco «Il giro dell'emergenza». Gioca partite intere da 1 a 4 giocatori con il dado comandato e un caso ripetibile,
 // e a ogni mossa confronta caselle, turni, carte e risposte con le regole ricalcolate qui da dati.js. Controlla anche: tutte e 24
 // le carte, la guida (in ogni fase una sola azione attiva, con il testo che corrisponde allo stato vero), mazzo finito, arrivo oltre il 36, doppio tocco, Invio tenuto premuto, scheda nascosta, partita ricominciata a metà, tastiera, annunci,
-// movimento ridotto, zoom e impaginazione da 360 a 3840 px. Dura circa un minuto e mezzo.
-// Uso: servire static/ (python3 -m http.server 8882 -d static) e lanciare: node static/giochi/primaria/giro-dell-emergenza/prove/prova-giro.cjs [indirizzo]
+// movimento ridotto, i pulsanti fissi del sito che non coprono niente, zoom e impaginazione da 360 a 3840 px. Dura circa due minuti.
+// Uso: servire i file come online (tema e, sopra, static/: vedi validate-pr.yml, mezzi-simulatori) e lanciare: node static/giochi/primaria/giro-dell-emergenza/prove/prova-giro.cjs [indirizzo]
 const { chromium } = require(process.env.PLAYWRIGHT || 'playwright');
 const URL_GIOCO = process.argv[2] || 'http://127.0.0.1:8882/giochi/primaria/giro-dell-emergenza/';
 const LOCALE = new URL(URL_GIOCO).host;
@@ -15,7 +15,13 @@ const ok = (c, m) => { fatti++; if (!c) { falliti++; console.log('NO  ' + m); } 
   async function apri(opz) {
     const c = await b.newContext(Object.assign({ viewport: { width: 1366, height: 768 }, reducedMotion: 'reduce' }, opz));
     // Solo il server locale: la prova non dipende dal sito pubblicato né dalle statistiche.
-    await c.route('**/*', (r) => (new URL(r.request().url()).host === LOCALE ? r.continue() : r.abort()));
+    // Gli indirizzi completi del sito (barra di accessibilità, loghi) si leggono dagli stessi file, in locale; il resto non esce.
+    await c.route('**/*', (r) => {
+      const u = new URL(r.request().url());
+      if (u.host === LOCALE) return r.continue();
+      if (u.host !== 'www.protezionecivilegenzano.it') return r.abort();
+      return r.fetch({ url: new URL(u.pathname, URL_GIOCO).href }).then((x) => r.fulfill({ response: x, headers: Object.assign({}, x.headers(), { 'access-control-allow-origin': '*' }) })).catch(() => r.abort().catch(() => 0));
+    });
     await c.addInitScript(() => {
       let seme = 20270101;
       const vero = crypto.getRandomValues.bind(crypto);
@@ -51,7 +57,7 @@ const ok = (c, m) => { fatti++; if (!c) { falliti++; console.log('NO  ' + m); } 
     p.on('console', (m) => { if (m.type() === 'error' && !/Failed to load resource|sprites\.svg/.test(m.text())) p.errori.push('console: ' + m.text()); });
     p.on('response', (r) => { if (r.status() >= 400 && r.url().includes('giro-dell-emergenza')) p.errori.push(r.status() + ' ' + r.url()); });
     await p.goto(URL_GIOCO);
-    await p.waitForFunction(() => document.querySelector('.gr-scelta svg') && document.getElementById('gioco-barra'));
+    await p.waitForFunction(() => { const f = document.querySelector('.a11y-fab'); return document.querySelector('.gr-scelta svg') && document.getElementById('gioco-barra') && f && getComputedStyle(f).position === 'fixed'; });
     return p;
   }
   // Dopo la scelta il sito porta il gioco sotto la barra, con 120 ms di ritardo: si aspetta che l'abbia fatto.
@@ -277,6 +283,53 @@ const ok = (c, m) => { fatti++; if (!c) { falliti++; console.log('NO  ' + m); } 
   ok(!p.errori.length, 'Chrome 64: nessun errore ' + p.errori.join(' | '));
   if (process.env.FOTO) await inizia(p, 4), await p.screenshot({ path: process.env.FOTO });
   await p.context().close();
+
+  // Pulsanti fissi del sito (112 e accessibilità): nessun comando del gioco ci finisce sotto. Rettangoli veri, tolleranza zero.
+  // «zona» limita i comandi da guardare; di un comando dentro un riquadro che scorre conta solo la parte che si vede.
+  const coperti = (p, zona) => p.evaluate((zona) => {
+    const no = [], q = (e) => e.getBoundingClientRect();
+    const fissi = [...document.querySelectorAll('.sos-button, .a11y-fab')].filter((e) => e.offsetWidth && getComputedStyle(e).visibility !== 'hidden').map((e) => [e.className.split(' ')[0], q(e)]);
+    for (const [n, r] of fissi) if (r.width < 44 || r.top < 0 || r.left < 0 || r.right > innerWidth || r.bottom > innerHeight) no.push(n + ' non si vede intero');
+    for (const c of document.querySelectorAll(zona || 'main button, main a.btn, main input, main summary')) {
+      if (!c.getClientRects().length) continue;
+      let { left, top, right, bottom } = q(c);
+      for (let e = c.parentElement; e && e !== document.body; e = e.parentElement) if (/auto|scroll|hidden/.test(getComputedStyle(e).overflowY)) { const r = q(e); left = Math.max(left, r.left); top = Math.max(top, r.top); right = Math.min(right, r.right); bottom = Math.min(bottom, r.bottom); }
+      if (right <= left || bottom <= top) continue;
+      for (const [n, r] of fissi) { const a = Math.max(0, Math.min(right, r.right) - Math.max(left, r.left)) * Math.max(0, Math.min(bottom, r.bottom) - Math.max(top, r.top)); if (a > 0) no.push(n + ' sopra «' + (c.id || c.textContent.trim().slice(0, 30)) + '» per ' + Math.round(a) + ' px²'); }
+    }
+    return no;
+  }, zona);
+  // Lo stesso a qualsiasi scorrimento della pagina, per i comandi che stanno fuori dalla guida.
+  const scorrendo = async (p, zona, dove) => {
+    const no = new Set(), fine = await p.evaluate(() => document.documentElement.scrollHeight - innerHeight), y0 = await p.evaluate(() => scrollY);
+    for (let y = 0; y <= fine; y += 37) { await p.evaluate((k) => scrollTo(0, k), y); (await coperti(p, zona)).forEach((x) => no.add(x.replace(/ per .*/, ''))); }
+    await p.evaluate((k) => scrollTo(0, k), y0);
+    ok(!no.size, dove + ', scorrendo: ' + [...no].join(' | '));
+  };
+  for (const [w, h] of [[360, 740], [390, 844], [412, 915], [667, 375], [844, 390], [768, 1024], [1366, 768]]) {
+    p = await apri({ viewport: { width: w, height: h }, hasTouch: w < 1000 });
+    const misura = w + '×' + h, libero = async (dove) => { const no = await coperti(p); ok(!no.length, misura + ', ' + dove + ': ' + no.join(' | ')); };
+    ok(await p.evaluate(() => innerWidth >= 992 || !!document.querySelector('.sos-button').offsetWidth && !!document.querySelector('.a11y-fab').offsetWidth), misura + ': 112 e accessibilità ci sono');
+    await p.click('.vg-cop-btn'); await p.waitForTimeout(60); await libero('scelta dei giocatori');
+    await inizia(p, 4); await libero('tiro');
+    await scorrendo(p, '.gr-zoom button, #nuova', misura + ', partita');
+    await p.click('#nuova'); await scorrendo(p, '.gr-conferma button', misura + ', conferma'); await p.click('#nuova-no');
+    // Tutte e 24 le carte, prima e dopo una risposta sbagliata (l'esito più lungo).
+    let pos = 99;
+    for (const [m, c] of ['imprevisti', 'probabilita'].reduce((l, m) => l.concat(D[m].map((c) => [m, c])), [])) {
+      if (pos > 28) { await inizia(p, 1); pos = 1; }
+      const meta = D.caselle[m].find((n) => n > pos);
+      await p.evaluate((q) => { for (let i = 0; i < 12; i++) GIRO[q[0]][i] = q[1]; }, [m, c]);
+      await premi(p, meta - pos); await libero('pesca'); await premi(p); await libero('carta «' + c.titolo + '»');
+      ok(await p.evaluate(() => { const g = document.getElementById('guida').getBoundingClientRect(), alto = Math.max(g.top, document.getElementById('gioco-barra').getBoundingClientRect().bottom), t = document.getElementById('cosa').getBoundingClientRect(); return t.top >= alto - 1; }), misura + ', carta «' + c.titolo + '»: si comincia dall\'istruzione');
+      await rispondi(p, (c.giusta + 1) % 3); await libero('esito «' + c.titolo + '»');
+      await premi(p); pos = Math.max(1, meta + (m === 'imprevisti' ? -1 : 0)); await libero('turno dopo');
+    }
+    for (let k = 0; k < 60 && !(await stato(p)).fine; k++) { const f = (await stato(p)).fase; await libero(f); if (f === 'carta') await rispondi(p, 0); else await premi(p, 6); }
+    await libero('fine'); await scorrendo(p, '#end button, #end input, #end a', misura + ', fine');
+    ok(!p.errori.length, misura + ': nessun errore ' + p.errori.join(' | '));
+    await p.context().close();
+  }
 
   // Impaginazione: partite intere a 1, 2 e 4 giocatori e le carte più lunghe, a ogni misura.
   const lunghezza = (c) => c.titolo.length + c.domanda.length + c.risposte.join('').length + c.spiegazione.length;

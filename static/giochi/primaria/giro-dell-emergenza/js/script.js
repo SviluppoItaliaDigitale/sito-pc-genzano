@@ -158,7 +158,11 @@
 
   /* ---- Zoom e spostamento ---- */
   function misura() {
-    var v = $('vista'), w = v.clientWidth;
+    var v = $('vista'), b = $('gioco-barra'), st = $('game').style, w;
+    // Sul telefono in orizzontale lo stile ricava da qui l'altezza di tabellone e guida (100vh conta anche la barra del browser).
+    st.setProperty('--giro-alto', window.innerHeight + 'px');
+    st.setProperty('--giro-barra', (b ? b.offsetHeight : 58) + 'px');
+    w = v.clientWidth;
     if (!w) return;
     v.style.height = Math.round(w * G.altezza / G.larghezza) + 'px';
     var scala = w * zoom / 100 / G.larghezza, t = $('tabellone').classList;
@@ -220,11 +224,21 @@
     document.body.classList.toggle('giro-in-corso', quale === 'game');
   }
   function inVista(el, ultimo) {
+    // Telefono in orizzontale: la guida ha il suo scorrimento, la pagina resta ferma sul tabellone.
+    var dentro = $('guida').contains(el) && window.getComputedStyle($('guida')).overflowY === 'auto';
+    if (dentro) {
+      $('guida').scrollTop = el === $('guida') ? 0 : $('guida').scrollTop + el.getBoundingClientRect().top - $('guida').getBoundingClientRect().top - 8;
+      el = $('guida');
+      ultimo = null;
+    }
     // Lo spostamento più piccolo che basta: in alto c'è la barra del gioco, in basso quella del telefono.
-    var r = el.getBoundingClientRect(), fine = Math.max(r.bottom, ultimo ? ultimo.getBoundingClientRect().bottom : 0), b = $('gioco-barra'), n = document.querySelector('.bottom-nav'), sos = document.querySelector('.sos-button');
+    var r = el.getBoundingClientRect(), fine = Math.max(r.bottom, ultimo ? ultimo.getBoundingClientRect().bottom : 0), b = $('gioco-barra'), n = document.querySelector('.bottom-nav'), fissi = document.querySelectorAll('.sos-button, .a11y-fab'), i, f;
     var alto = (b ? b.offsetHeight : 0) + 10, basso = window.innerHeight - (n ? n.offsetHeight : 0) - 10, di = 0;
-    // Sul telefono il pulsante del 112 non deve coprire quello del gioco.
-    if (sos && sos.offsetWidth && r.right > sos.getBoundingClientRect().left) basso = Math.min(basso, sos.getBoundingClientRect().top - 10);
+    // Sul telefono il 112 e il pulsante dell'accessibilità non devono coprire quelli del gioco.
+    for (i = 0; i < fissi.length; i++) {
+      f = fissi[i].getBoundingClientRect();
+      if (f.width && r.right > f.left && r.left < f.right) basso = Math.min(basso, f.top - 10);
+    }
     if (fine > basso) di = fine - basso;
     if (r.top - di < alto) di = r.top - alto;
     if (di) window.scrollTo(0, Math.max(0, (window.pageYOffset || 0) + di));

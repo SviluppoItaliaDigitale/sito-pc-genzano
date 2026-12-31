@@ -2,7 +2,7 @@
 // far partire anche l'azione dopo. Per ogni passaggio (dado, pesca, risposta, esito, turno, arrivo, nuova partita) preme con mouse,
 // dito e tastiera veri del browser e controlla: un passaggio solo, giocatore, casella e turni giusti, nessun dado partito da sé.
 // Controlla anche il caso buono: pressioni volute, a un secondo l'una dall'altra, funzionano tutte. Dura circa un minuto.
-// Uso: servire static/ (python3 -m http.server 8882 -d static) e lanciare: node static/giochi/primaria/giro-dell-emergenza/prove/prova-doppio.cjs [indirizzo]
+// Uso: servire i file come online (tema e, sopra, static/: vedi validate-pr.yml, mezzi-simulatori) e lanciare: node static/giochi/primaria/giro-dell-emergenza/prove/prova-doppio.cjs [indirizzo]
 const { chromium } = require(process.env.PLAYWRIGHT || 'playwright');
 const URL_GIOCO = process.argv[2] || 'http://127.0.0.1:8882/giochi/primaria/giro-dell-emergenza/';
 const LOCALE = new URL(URL_GIOCO).host;
@@ -14,7 +14,13 @@ const ok = (c, m) => { fatti++; if (!c) { falliti++; console.log('NO  ' + m); } 
   async function apri(dito) {
     // Movimento ridotto: il caso peggiore, perché la fase dopo comincia subito.
     const c = await b.newContext({ viewport: dito ? { width: 390, height: 844 } : { width: 1366, height: 768 }, hasTouch: dito, reducedMotion: 'reduce' });
-    await c.route('**/*', (r) => (new URL(r.request().url()).host === LOCALE ? r.continue() : r.abort()));
+    // Gli indirizzi completi del sito (barra di accessibilità, loghi) si leggono dagli stessi file, in locale; il resto non esce.
+    await c.route('**/*', (r) => {
+      const u = new URL(r.request().url());
+      if (u.host === LOCALE) return r.continue();
+      if (u.host !== 'www.protezionecivilegenzano.it') return r.abort();
+      return r.fetch({ url: new URL(u.pathname, URL_GIOCO).href }).then((x) => r.fulfill({ response: x, headers: Object.assign({}, x.headers(), { 'access-control-allow-origin': '*' }) })).catch(() => r.abort().catch(() => 0));
+    });
     await c.addInitScript(() => {
       const vero = crypto.getRandomValues.bind(crypto), ora = Date.now.bind(Date);
       window.__tiri = 0; window.__avanti = 0; window.__fasi = [];
