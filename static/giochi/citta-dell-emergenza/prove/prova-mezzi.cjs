@@ -32,11 +32,13 @@ let falliti = 0; const no = (m) => { falliti++; console.log('NO  ' + m); };
       fig('persona dentro un mezzo', 'figura nel mezzo', (p) => { const g = P.pa.f[0].g.position; p.set(g.x, g.y, g.z); });
       fig('persona dentro un albero', 'figura nell’albero', (p) => { const t = MISURA.elenco().tronchi[0]; p.set(t[0], t[1], t[2]); });
       fig('barella contro un muro', 'barella contro', () => { let b; P.S.children.forEach((o) => { if (!b && o.name === 'barella') b = o; }); const v = b.visible, q = b.position.clone(); b.visible = true; b.position.set(13.95, 3.75, 49.4); return () => { b.visible = v; b.position.copy(q); }; });
+      fig('persona dentro una barella', 'barella contro persona', (p) => { let b; P.S.children.forEach((o) => { if (!b && o.name === 'barella') b = o; }); const v = b.visible, q = b.position.clone(); b.visible = true; b.position.set(17, 3.75, 46.6); p.set(17.1, 3.75, 46.7); return () => { b.visible = v; b.position.copy(q); }; });
       /* guasti lungo il viaggio: si provano con la misura intera di un luogo */
       const viaggio = (nome, atteso, fai, dopo) => { let fatto = 0; const r = MISURA.luogo(id, .05, (t) => { if (P.pa.s === 1 && t > 6) { fai(fatto); fatto++; } }); if (dopo) dopo(); const t = [...new Set(r.violazioni.map((v) => v[0]))]; esiti.push([nome, atteso, '', t.join(), t.includes(atteso)]); };
       viaggio('mezzo nascosto in viaggio', 'nascosto', (k) => { if (!k) Object.defineProperty(P.pa.f[0].g, 'visible', { configurable: true, get: () => false, set() {} }); }, () => { delete P.flotta(id, 0, P.SPED[id].m[0]).g.visible; P.flotta(id, 0, P.SPED[id].m[0]).g.visible = false; });
       viaggio('salto da un punto all’altro', 'salto', (k) => { if (!k) P.pa.t += 1.5; });
       viaggio('mezzo che non arriva mai', 'bloccato', () => { P.pa.f[0].rit += .05; });
+      { let k = 0; const r = MISURA.luogo(id, .05, () => { const f = P.pa.s === 2 && P.pa.f.find((f, i) => f.g.visible && !(P.pa.rientri && P.pa.rientri[i])); if (f && k < 60) { f.g.rotation.y += .08; f.posa = 1; k++; } }), t = [...new Set(r.violazioni.map((v) => v[0]))]; esiti.push(['mezzo che gira su sé stesso', 'gira sul posto', '', t.join(), t.includes('gira sul posto')]); }
       const f0 = P.flotta(id, 0, P.SPED[id].m[0]); f0.mancante = true; viaggio('mezzo senza percorso', 'mancante', () => {}); f0.mancante = false;
       const pulito = MISURA.luogo(id); esiti.push(['senza guasti', 'niente', '', pulito.violazioni.map((v) => v[0]).join(), !pulito.violazioni.length]);
       P.vai(null); return esiti; });
