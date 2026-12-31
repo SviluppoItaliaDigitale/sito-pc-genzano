@@ -69,6 +69,7 @@ Giochi che richiedono lettura e ragionamento. Adatti per attività in classe ind
 | [Chiamata al 112](/giochi/primaria/chiamata-112/) | Simulazione chiamata di emergenza | 10-15 min | Comunicazione operativa, calma in stress | Chiamata completa e corretta |
 | [Cosa faccio se...](/giochi/primaria/cosa-faccio-se/) | Scelte di autoprotezione in scenari multipli | 10-15 min | Decision making in emergenza | Tutti gli scenari superati |
 | [Cruciverba della Protezione Civile](/giochi/primaria/cruciverba/) | Termini, sigle, ruoli del Sistema PC | 15-20 min | Lessico tecnico, ricerca | Cruciverba completato |
+| [Il giro dell'emergenza](/giochi/primaria/giro-dell-emergenza/) | Autoprotezione in 24 situazioni, dal terremoto alla chiamata al 112 (dagli 8 anni) | 20-30 min | Scelte ragionate, discussione in gruppo, rispetto dei turni | Casella 36 raggiunta |
 | [Labirinto dell'evacuazione](/giochi/primaria/labirinto-evacuazione/) | Percorso di esodo, vie sicure | 5-10 min | Orientamento, evacuazione | Uscita raggiunta |
 | [Memory dei segnali](/giochi/primaria/memory/) | Pittogrammi ISO 7010 (W, P, M, E, F) | 5-10 min | Lettura segnaletica formale | Tutte le coppie trovate |
 | [Posiziona i cartelli](/giochi/primaria/posiziona-cartelli/) | Dove va il cartello "uscita di sicurezza"? | 5-10 min | Logica spaziale, sicurezza edifici | Cartelli posizionati correttamente |

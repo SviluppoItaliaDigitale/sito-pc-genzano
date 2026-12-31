@@ -1,0 +1,19 @@
+{
+ "nome": "Gruppo Comunale Volontari di Protezione Civile di Genzano di Roma",
+ "nome_breve": "Protezione Civile Genzano di Roma",
+ "sito": "www.protezionecivilegenzano.it",
+ "microtesto": "PROTEZIONE CIVILE GENZANO DI ROMA · www.protezionecivilegenzano.it · elaborazione grafica del Gruppo Comunale Volontari di Protezione Civile · © {anno} · ",
+ "licenza": "Materiale didattico gratuito, licenza CC BY-NC-SA 4.0",
+ "colore": "#003366",
+ "accento": "#ffbe2e",
+ "logo": "static/images/logo-pc-genzano-hires.png",
+ "logo_alt": "Logo del Gruppo Comunale Volontari di Protezione Civile di Genzano di Roma",
+ "affiliazioni": "static/images/footer-print-affiliazioni.png",
+ "affiliazioni_alt": "Affiliazioni: Quality Label del Corpo europeo di solidarietà, codice E10435833; Coordinamento FE.PI.VOL.; Servizio Nazionale Protezione Civile, volontariato",
+ "carattere": "Titillium Web",
+ "font": {
+  "400": "scripts/mappe_meteo_pro/fonts/TitilliumWeb-Regular.ttf",
+  "600": "scripts/mappe_meteo_pro/fonts/TitilliumWeb-SemiBold.ttf",
+  "700": "scripts/mappe_meteo_pro/fonts/TitilliumWeb-Bold.ttf"
+ }
+}

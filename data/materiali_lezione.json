@@ -4550,6 +4550,25 @@
   },
   {
    "tipo": "gioco",
+   "titolo": "Il giro dell'emergenza",
+   "url": "/giochi/primaria/giro-dell-emergenza/",
+   "fasce": [
+    "primaria-bassa",
+    "primaria-alta"
+   ],
+   "minuti": null,
+   "temi": [
+    "terremoto",
+    "acqua",
+    "meteo",
+    "112",
+    "casa"
+   ],
+   "desc": "Gioco di percorso per 1-4 giocatori, dagli 8 anni: terremoto, alluvione, temporali, 112 e piano familiare in 24 carte. Sullo schermo o da stampare.",
+   "facilitata": false
+  },
+  {
+   "tipo": "gioco",
    "titolo": "Labirinto di Evacuazione",
    "url": "/giochi/primaria/labirinto-evacuazione/",
    "fasce": [

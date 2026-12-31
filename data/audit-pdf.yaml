@@ -1,7 +1,7 @@
-ultimo_audit: '2026-12-29'
-totale: 159
+ultimo_audit: '2026-12-31'
+totale: 161
 riepilogo:
-  ACCESSIBILE: 99
+  ACCESSIBILE: 101
   PARZIALE: 0
   NON_ACCESSIBILE: 0
   TERZO: 60
@@ -632,6 +632,34 @@ documenti:
   text_chars_sample: 2938
   origine: GRUPPO
   origine_descrizione: Comunicato stampa del Gruppo (scripts/genera-comunicati-pdf.py)
+  verdict: ACCESSIBILE
+- path: /giochi/primaria/giro-dell-emergenza/stampa/giro-dell-emergenza-kit-a4.pdf
+  file: giro-dell-emergenza-kit-a4.pdf
+  size_kb: 686.5
+  sha256: 45eabb91c23aded33c63ae69a5e8139491156a2f7b076f0506a1a96e93d19dbc
+  searchable: true
+  tagged: true
+  language: it
+  title: Il giro dell’emergenza – kit A4 – Protezione Civile Genzano di Roma
+  pages: 9
+  errors: []
+  text_chars_sample: 9228
+  origine: GRUPPO
+  origine_descrizione: Classificazione di default (assumiamo nostro produzione)
+  verdict: ACCESSIBILE
+- path: /giochi/primaria/giro-dell-emergenza/stampa/giro-dell-emergenza-tabellone-a3.pdf
+  file: giro-dell-emergenza-tabellone-a3.pdf
+  size_kb: 648.3
+  sha256: 36d05bdb90e08f0b43c3b7e7ef430c23c6f032fa76811c1774b15a2e38f01c20
+  searchable: true
+  tagged: true
+  language: it
+  title: Il giro dell’emergenza – tabellone A3 – Protezione Civile Genzano di Roma
+  pages: 1
+  errors: []
+  text_chars_sample: 3500
+  origine: GRUPPO
+  origine_descrizione: Classificazione di default (assumiamo nostro produzione)
   verdict: ACCESSIBILE
 - path: /manuali/Caritas_Banco_Alimentare_Manuale_Emporio_Solidale.pdf
   file: Caritas_Banco_Alimentare_Manuale_Emporio_Solidale.pdf

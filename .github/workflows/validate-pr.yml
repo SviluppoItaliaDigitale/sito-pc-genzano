@@ -869,3 +869,8 @@ jobs:
           PLAYWRIGHT=/tmp/pw/node_modules/playwright node static/giochi/pronto-intervento/prove/prova-mezzi.cjs
           PLAYWRIGHT=/tmp/pw/node_modules/playwright node static/giochi/campo-accoglienza/prove/prova-accessibilita.cjs
           PLAYWRIGHT=/tmp/pw/node_modules/playwright node static/giochi/assets/prove/prova-veste.cjs
+          # Il giro dell'emergenza (dal 31/12/2026): partite intere con le regole ricalcolate, poi carte, regole e caselle uguali fra pagina e PDF.
+          PLAYWRIGHT=/tmp/pw/node_modules/playwright node static/giochi/primaria/giro-dell-emergenza/prove/prova-giro.cjs
+          PLAYWRIGHT=/tmp/pw/node_modules/playwright node static/giochi/primaria/giro-dell-emergenza/prove/prova-doppio.cjs
+          bash scripts/apt-installa.sh poppler-utils
+          python3 scripts/giro-emergenza/genera.py --check

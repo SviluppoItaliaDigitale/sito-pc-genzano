@@ -2,7 +2,7 @@ _[Indice manuale](README.md)_
 
 # Parte 34 — Catalogo dei giochi (`/catalogo-giochi/`)
 
-Da maggio 2026 il sito ha la sezione `/catalogo-giochi/`, **catalogo informativo** dei 33 giochi educativi della sicurezza. Affianca — non sostituisce — l'**Arena PC Genzano** (`/giochi/`), la webapp interattiva con badge e progressi.
+Da maggio 2026 il sito ha la sezione `/catalogo-giochi/`, **catalogo informativo** dei 34 giochi educativi della sicurezza. Affianca — non sostituisce — l'**Arena PC Genzano** (`/giochi/`), la webapp interattiva con badge e progressi.
 
 Questa parte del manuale spiega cosa contiene il catalogo, perché esiste in parallelo all'Arena, come è generato dal manifest del Coach come fonte unica di verità, e come aggiungere o modificare una scheda.
 
@@ -32,7 +32,7 @@ Hub `content/catalogo-giochi/_index.md` con `layout: "list"`. Contiene:
 1. **Intro** che spiega cosa è il catalogo e rimanda all'Arena
 2. **Indice per fascia** con ancore di sezione:
    - `#infanzia` (10 giochi, 3-6 anni)
-   - `#primaria` (13 giochi, 6-11 anni)
+   - `#primaria` (14 giochi, 6-11 anni)
    - `#ragazzi` (10 giochi, 11-19 anni e oltre)
 3. Per ogni fascia: durata media, lingua, lista di tutti i giochi con:
    - nome del gioco (link alla scheda)
@@ -104,7 +104,7 @@ sitemap:
 
 ## 34.5 Fonte unica di verità: il manifest del Coach
 
-🟢 **Le 33 schede non sono scritte a mano.** Sono generate da `static/giochi/assets/js/coach.js`, dove vive il manifest `CONTENUTI` con:
+🟢 **Le 34 schede non sono scritte a mano.** Sono generate da `static/giochi/assets/js/coach.js`, dove vive il manifest `CONTENUTI` con:
 
 - `titolo` → nome umano del gioco (es. *"Consigli per Acchiappa il Pericolo"* → *"Acchiappa il Pericolo"*)
 - `fascia` → `"infanzia"` | `"primaria"` | `"ragazzi"`
@@ -120,7 +120,7 @@ sitemap:
 # 1. estrai il manifest da coach.js → JSON
 node /tmp/dump-coach-manifest.js > /tmp/coach-manifest.json
 
-# 2. genera le 33 schede + hub
+# 2. genera le 34 schede + hub
 python3 /tmp/genera-schede-giochi.py
 ```
 
@@ -183,7 +183,7 @@ console.log(JSON.stringify(sandbox.CONTENUTI, null, 2));
 
 ## 34.8 Lo script `genera-schede-giochi.py`
 
-Legge il JSON prodotto da 34.7 e genera le 33 schede + l'hub. La logica è:
+Legge il JSON prodotto da 34.7 e genera le 34 schede + l'hub. La logica è:
 
 1. **Pulisce il titolo:** rimuove i prefissi `Consigli per ` e `Consigli con `, capitalizza la prima lettera se serve.
 2. **Compone la description AGID** (≤ 160 char) con il nome del gioco + fascia + prima frase della regola.
@@ -292,7 +292,7 @@ Per coerenza con la rule editoriale del sito:
 | Cambia la regola di un gioco esistente | Modifica `regola` nel manifest Coach, rigenera la scheda di quel gioco |
 | Cambia un link teoria | Modifica `teoria` nel manifest Coach, rigenera la scheda |
 | Cambia la fascia d'età standard (durata, lingua) | Modifica `FASCIA_META` in `genera-schede-giochi.py` e rigenera tutto |
-| D.M. ed. civica viene aggiornato | Cerca e sostituisci `D.M. 183/2024` su tutti i 33 file + hub |
+| D.M. ed. civica viene aggiornato | Cerca e sostituisci `D.M. 183/2024` su tutti i 34 file + hub |
 
 **Verifiche automatiche:**
 
@@ -307,7 +307,7 @@ Quando un futuro intervento tocca i giochi del sito, ricorda:
 
 1. **Coach è la fonte unica di verità**, sia per il bottone consigli sia per il catalogo.
 2. **Aggiungere un gioco** = 6 passi (34.6), non meno.
-3. **Le 33 schede non si editano a mano**: editare il manifest e rigenerare.
+3. **Le 34 schede non si editano a mano**: editare il manifest e rigenerare.
 4. **`/giochi/` = Arena interattiva**, `/catalogo-giochi/` = catalogo informativo. Sono complementari, non sostitutive.
 5. **`image: ""` resta vuoto** nel frontmatter: la cover tipografica banner è generata automaticamente (mai foto utente nel banner).
 6. **Bottone CTA = shortcode `bottone-gioco`**, non Markdown attribute syntax (incompatibile con Goldmark del sito).

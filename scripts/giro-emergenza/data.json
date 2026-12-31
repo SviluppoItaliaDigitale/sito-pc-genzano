@@ -1,0 +1,427 @@
+{
+ "titolo": "Il giro dell’emergenza",
+ "tabellone": "La strada fino al punto sicuro",
+ "eta": "dagli 8 anni",
+ "caselle": {
+  "imprevisti": [3, 5, 8, 11, 14, 17, 20, 23, 26, 29, 32, 34],
+  "probabilita": [2, 4, 7, 10, 13, 16, 19, 22, 25, 28, 31, 35]
+ },
+ "simboli": {
+  "imprevisti": [
+   "!",
+   "Imprevisto"
+  ],
+  "probabilita": [
+   "?",
+   "Probabilità"
+  ],
+  "normale": [
+   "●",
+   "Passa il turno"
+  ],
+  "partenza": [
+   "▶",
+   "Partenza"
+  ],
+  "arrivo": [
+   "✓",
+   "Punto sicuro"
+  ]
+ },
+ "mosse": {
+  "imprevisti": {
+   "giusta": 2,
+   "sbagliata": -1
+  },
+  "probabilita": {
+   "giusta": 1,
+   "sbagliata": 0
+  }
+ },
+ "regole": [
+  "Muovi la pedina del numero uscito.",
+  "Casella !: Imprevisto (+2 se rispondi bene, −1 altrimenti).",
+  "Casella ?: Probabilità (+1 se rispondi bene, altrimenti resti).",
+  "Casella ●: passa il turno.",
+  "Il primo che raggiunge o supera 36 vince. Le mosse bonus non fanno pescare altre carte.",
+  "Mazzi mescolati all’inizio; la carta usata si mette da parte; finite le 12, si rimescolano tutte e si riparte."
+ ],
+ "regole_schermo": [
+  "Tira il dado: il mezzo avanza da solo.",
+  "Casella !: tocca «Pesca Imprevisto» (+2 se rispondi bene, −1 altrimenti).",
+  "Casella ?: tocca «Pesca Probabilità» (+1 se rispondi bene, altrimenti resti).",
+  "Casella ●: passa il turno.",
+  "In ogni momento la guida dice che cosa fare: premi il pulsante che ti indica.",
+  "Il primo che raggiunge o supera 36 vince. Le mosse bonus non fanno pescare altre carte.",
+  "Mazzi mescolati all’inizio; la carta usata si mette da parte; finite le 12, si rimescolano tutte e si riparte."
+ ],
+ "solitario": "In solitario prova a migliorare il numero di turni e le risposte corrette.",
+ "sicurezza": [
+  "In una vera emergenza avvisa un adulto e segui le autorità, non le regole del gioco.",
+  "Non chiamare il 112 per esercitazione."
+ ],
+ "preparazione": [
+  "Si gioca da 1 a 4, dagli 8 anni. Ogni giocatore sceglie un mezzo e parte dalla casella 1.",
+  "Ritaglia le 24 carte, separa i due mazzi, mescolali e mettili coperti.",
+  "Serve un dado a sei facce. Se non c’è, piega i sei biglietti numerati, mettili in un sacchetto e rimetti dentro quello pescato."
+ ],
+ "lettura": "Un altro giocatore o un adulto legge la carta e controlla la risposta nella pagina delle soluzioni. Chi gioca da solo la guarda dopo aver risposto. Alla fine si legge sempre la spiegazione. Mazzi mescolati all’inizio; la carta usata si mette da parte; finite le 12, si rimescolano tutte e si riparte.",
+ "mezzi": [
+  "Fuoristrada",
+  "Pickup operativo",
+  "Autobotte",
+  "Furgone logistico"
+ ],
+ "ritaglio": "Ritaglia ogni pedina lungo il bordo e piega sulle linee tratteggiate: i due disegni restano fuori. Incolla una sull’altra le due basi. Ritaglia i sei biglietti.",
+ "fonti": {
+  "T": {
+   "nome": "Terremoto – Io non rischio",
+   "url": "https://iononrischio.protezionecivile.gov.it/it/preparati/terremoto/cosa-fare/"
+  },
+  "A": {
+   "nome": "Alluvione – Io non rischio",
+   "url": "https://iononrischio.protezionecivile.gov.it/it/preparati/alluvione/cosa-fare/"
+  },
+  "M": {
+   "nome": "Rischi meteo – Dipartimento della Protezione Civile",
+   "url": "https://rischi.protezionecivile.gov.it/it/meteo-idro/sei-preparato/"
+  },
+  "K": {
+   "nome": "Prepararsi a un’emergenza – Protezione Civile",
+   "url": "https://www.protezionecivile.gov.it/it/approfondimento/sai-come-prepararti-unemergenza/"
+  },
+  "I": {
+   "nome": "Rischio industriale – Io non rischio",
+   "url": "https://iononrischio.protezionecivile.gov.it/it/preparati/industriale/cosa-fare/"
+  },
+  "V14": {
+   "nome": "Vademecum La Protezione Civile in famiglia – Dipartimento della Protezione Civile",
+   "pagina": 14,
+   "url": "https://www.protezionecivile.gov.it/static/40f6aa132a339e223934865d7a37341d/vademecum_pc_ita.pdf#page=14"
+  },
+  "V36": {
+   "nome": "Vademecum La Protezione Civile in famiglia – Dipartimento della Protezione Civile",
+   "pagina": 36,
+   "url": "https://www.protezionecivile.gov.it/static/40f6aa132a339e223934865d7a37341d/vademecum_pc_ita.pdf#page=36"
+  },
+  "V44": {
+   "nome": "Vademecum La Protezione Civile in famiglia – Dipartimento della Protezione Civile",
+   "pagina": 44,
+   "url": "https://www.protezionecivile.gov.it/static/40f6aa132a339e223934865d7a37341d/vademecum_pc_ita.pdf#page=44"
+  },
+  "V51": {
+   "nome": "Vademecum La Protezione Civile in famiglia – Dipartimento della Protezione Civile",
+   "pagina": 51,
+   "url": "https://www.protezionecivile.gov.it/static/40f6aa132a339e223934865d7a37341d/vademecum_pc_ita.pdf#page=51"
+  },
+  "V54": {
+   "nome": "Vademecum La Protezione Civile in famiglia – Dipartimento della Protezione Civile",
+   "pagina": 54,
+   "url": "https://www.protezionecivile.gov.it/static/40f6aa132a339e223934865d7a37341d/vademecum_pc_ita.pdf#page=54"
+  },
+  "B": {
+   "nome": "Linee guida IRC 2025, rianimazione di base",
+   "url": "https://www.ircouncil.it/wp-content/uploads/2026/02/CAPITOLO_4-BLS-ADULTO.pdf#page=7"
+  },
+  "L": {
+   "nome": "Numero 112 – Regione Lazio",
+   "url": "https://comunicazione.regione.lazio.it/112/"
+  },
+  "S": {
+   "nome": "Codice della strada, art. 177 – Normattiva",
+   "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art177"
+  }
+ },
+ "imprevisti": [
+  {
+   "titolo": "Scossa in classe",
+   "domanda": "Il pavimento trema mentre sei in aula. Che cosa fai?",
+   "risposte": [
+    "Corro per le scale",
+    "Mi riparo sotto un tavolo resistente",
+    "Mi avvicino al vetro"
+   ],
+   "giusta": 1,
+   "spiegazione": "Durante la scossa riparati da ciò che può cadere; non precipitarti fuori.",
+   "fonte": "T"
+  },
+  {
+   "titolo": "Sottopasso allagato",
+   "domanda": "La strada davanti a te è piena d’acqua. Come prosegui?",
+   "risposte": [
+    "Mi fermo e torno indietro con l’adulto",
+    "Attraverso correndo",
+    "Chiedo di passare lo stesso con l’auto"
+   ],
+   "giusta": 0,
+   "spiegazione": "Non attraversare strade e sottopassi allagati: la profondità e la corrente possono ingannare.",
+   "fonte": "A"
+  },
+  {
+   "titolo": "Fumo sulle scale",
+   "domanda": "Le scale sono invase dal fumo e non hai un’altra uscita sicura.",
+   "risposte": [
+    "Scendo nello stesso fumo",
+    "Mi nascondo senza avvisare",
+    "Resto in una stanza, chiudo la porta, chiamo il 112 e mi faccio vedere dalla finestra"
+   ],
+   "giusta": 2,
+   "spiegazione": "Non entrare nel fumo. Se puoi, chiudi le fessure con panni bagnati. Di’ dove sei e non sporgerti.",
+   "fonte": "V36"
+  },
+  {
+   "titolo": "Tuono al parco",
+   "domanda": "Un temporale sorprende la tua squadra durante il gioco.",
+   "risposte": [
+    "Cerco riparo in un edificio",
+    "Mi metto sotto un albero isolato",
+    "Resto sul prato"
+   ],
+   "giusta": 0,
+   "spiegazione": "Un edificio chiuso è un riparo migliore di un albero o uno spazio aperto.",
+   "fonte": "M"
+  },
+  {
+   "titolo": "Acqua al piano terra",
+   "domanda": "L’acqua entra nella casa. Cosa fai?",
+   "risposte": [
+    "Scendo in cantina",
+    "Salgo ai piani più alti se posso farlo in sicurezza",
+    "Uso l’ascensore"
+   ],
+   "giusta": 1,
+   "spiegazione": "Durante un’alluvione evita cantine e ascensori; raggiungi i livelli più alti.",
+   "fonte": "A"
+  },
+  {
+   "titolo": "Una persona in difficoltà",
+   "domanda": "Una persona è a terra e non risponde. Sei con un adulto.",
+   "risposte": [
+    "La filmo",
+    "La lascio sola",
+    "Avviso subito l’adulto: si chiama il 112 e si ascolta l’operatore"
+   ],
+   "giusta": 2,
+   "spiegazione": "L’adulto controlla che il posto sia sicuro e chiama subito il 112. Se sei solo, grida aiuto e chiama tu: l’operatore ti dice che cosa fare.",
+   "fonte": "B"
+  },
+  {
+   "titolo": "Vento forte",
+   "domanda": "Durante una raffica un ramo cade vicino a te.",
+   "risposte": [
+    "Mi allontano da alberi e oggetti instabili",
+    "Mi fermo a fotografarlo sotto l’albero",
+    "Mi arrampico per sistemarlo"
+   ],
+   "giusta": 0,
+   "spiegazione": "Allontanati dai pericoli, non improvvisare interventi.",
+   "fonte": "M"
+  },
+  {
+   "titolo": "Segnale di riparo",
+   "domanda": "Le autorità danno il segnale di rifugio al chiuso per una nube pericolosa.",
+   "risposte": [
+    "Attraverso la nube per vederla",
+    "Entro, chiudo porte e finestre, ascolto gli avvisi",
+    "Apro le finestre"
+   ],
+   "giusta": 1,
+   "spiegazione": "Il riparo vale quando indicato dalle autorità; se ordinano l’evacuazione segui le istruzioni.",
+   "fonte": "I"
+  },
+  {
+   "titolo": "Scossa finita",
+   "domanda": "La scossa è terminata e puoi uscire in sicurezza.",
+   "risposte": [
+    "Uso l’ascensore",
+    "Torno a prendere il telefono",
+    "Seguo le indicazioni e raggiungo l’area di attesa"
+   ],
+   "giusta": 2,
+   "spiegazione": "Segui il piano comunale e le indicazioni di chi coordina l’emergenza.",
+   "fonte": "T"
+  },
+  {
+   "titolo": "Chiamata di emergenza",
+   "domanda": "Chiami il 112 perché hai visto un incidente. Che cosa dici?",
+   "risposte": [
+    "Dove sei, cosa è successo, se ci sono feriti",
+    "Solo il tuo nome",
+    "Riaggancio subito"
+   ],
+   "giusta": 0,
+   "spiegazione": "Rispondi alle domande e riaggancia solo quando te lo dice l’operatore.",
+   "fonte": "L"
+  },
+  {
+   "titolo": "Strada interrotta",
+   "domanda": "Il Comune chiude una strada per un rischio di allagamento.",
+   "risposte": [
+    "Sposto le transenne",
+    "Rispetto la chiusura e seguo le deviazioni",
+    "Passo perché ho fretta"
+   ],
+   "giusta": 1,
+   "spiegazione": "Le chiusure proteggono te e i soccorritori. Non entrare nelle aree interdette.",
+   "fonte": "A"
+  },
+  {
+   "titolo": "Ordine di evacuazione",
+   "domanda": "Per un incidente industriale le autorità ordinano di evacuare.",
+   "risposte": [
+    "Resto comunque a casa",
+    "Vado a vedere lo stabilimento",
+    "Mi allontano seguendo il percorso indicato"
+   ],
+   "giusta": 2,
+   "spiegazione": "A volte si resta al chiuso, a volte si va via: segui sempre le indicazioni ufficiali.",
+   "fonte": "I"
+  }
+ ],
+ "probabilita": [
+  {
+   "titolo": "Zaino pronto",
+   "domanda": "Quale oggetto è utile nello zaino di emergenza?",
+   "risposte": [
+    "Torcia e batterie",
+    "Un soprammobile",
+    "Solo una console"
+   ],
+   "giusta": 0,
+   "spiegazione": "Una torcia, acqua, radio, documenti e necessità personali aiutano a essere pronti.",
+   "fonte": "K"
+  },
+  {
+   "titolo": "Piano di famiglia",
+   "domanda": "Come prepari un punto di ritrovo?",
+   "risposte": [
+    "Lo scelgo dopo un’emergenza",
+    "Lo concordo prima e conosco il piano comunale",
+    "Lo tengo segreto"
+   ],
+   "giusta": 1,
+   "spiegazione": "Conoscere percorsi sicuri e punti di incontro aiuta tutti a orientarsi.",
+   "fonte": "V54"
+  },
+  {
+   "titolo": "Notizia affidabile",
+   "domanda": "Ricevi un messaggio di allerta senza fonte. Cosa fai?",
+   "risposte": [
+    "Lo inoltro subito",
+    "Lo giro agli amici dicendo che è vero",
+    "Chiedo a un adulto di controllare i canali ufficiali"
+   ],
+   "giusta": 2,
+   "spiegazione": "Prima di credere o inoltrare si controlla chi lo dice: Comune, Protezione Civile, siti ufficiali.",
+   "fonte": "V44"
+  },
+  {
+   "titolo": "Casa più sicura",
+   "domanda": "Come sistemi gli oggetti pesanti in casa?",
+   "risposte": [
+    "In basso; i mobili alti li fissano gli adulti",
+    "Sul bordo dei ripiani alti",
+    "Sopra la porta"
+   ],
+   "giusta": 0,
+   "spiegazione": "Ciò che può cadere va messo in basso o fissato. Chiedi a un adulto di farlo.",
+   "fonte": "T"
+  },
+  {
+   "titolo": "Prova di evacuazione",
+   "domanda": "Durante una prova a scuola, cosa fai?",
+   "risposte": [
+    "Corro e supero tutti",
+    "Seguo l’insegnante e partecipo all’appello",
+    "Torno in aula per lo zaino"
+   ],
+   "giusta": 1,
+   "spiegazione": "Il percorso e il punto di raccolta si imparano durante le esercitazioni.",
+   "fonte": "V14"
+  },
+  {
+   "titolo": "Aiuto per tutti",
+   "domanda": "Un familiare ha bisogno di aiuto per muoversi o per le sue cure. Che cosa serve?",
+   "risposte": [
+    "Nessun piano",
+    "Aspetto la prossima emergenza",
+    "Un piano fatto in famiglia, avvisando anche il Comune"
+   ],
+   "giusta": 2,
+   "spiegazione": "Il piano deve tenere conto delle necessità di ciascuno, anche di mobilità e terapie.",
+   "fonte": "A"
+  },
+  {
+   "titolo": "Radio a pile",
+   "domanda": "Perché una radio a pile è utile?",
+   "risposte": [
+    "Può ricevere notizie ufficiali anche se manca corrente",
+    "Sostituisce sempre il telefono",
+    "Serve a inviare chiamate al 112"
+   ],
+   "giusta": 0,
+   "spiegazione": "La radio è uno dei mezzi per ascoltare informazioni se altri canali non funzionano.",
+   "fonte": "V51"
+  },
+  {
+   "titolo": "Meteo prima di uscire",
+   "domanda": "Vuoi partire per una passeggiata. Qual è la scelta prudente?",
+   "risposte": [
+    "Ignoro le previsioni",
+    "Controllo bollettini e allerte ufficiali",
+    "Mi fido solo delle nuvole"
+   ],
+   "giusta": 1,
+   "spiegazione": "Informarsi prima aiuta a pianificare e a rimandare attività esposte al rischio.",
+   "fonte": "M"
+  },
+  {
+   "titolo": "Il numero giusto",
+   "domanda": "Quale numero unico chiami in una vera emergenza nel Lazio?",
+   "risposte": [
+    "Un numero a caso",
+    "Un amico sui social",
+    "112"
+   ],
+   "giusta": 2,
+   "spiegazione": "Il 112 mette in contatto con i servizi di emergenza. Non chiamarlo per gioco.",
+   "fonte": "L"
+  },
+  {
+   "titolo": "Passaggio libero",
+   "domanda": "Un mezzo dei soccorsi deve passare. Come puoi aiutare?",
+   "risposte": [
+    "Mi sposto di lato con l’adulto e lascio libero il passaggio",
+    "Mi metto davanti al mezzo",
+    "Lo seguo per curiosità"
+   ],
+   "giusta": 0,
+   "spiegazione": "Quando senti la sirena si lascia libera la strada: i soccorsi arrivano prima.",
+   "fonte": "S"
+  },
+  {
+   "titolo": "Kit personale",
+   "domanda": "Cosa aggiungi allo zaino se hai esigenze specifiche?",
+   "risposte": [
+    "Niente: sono tutti uguali",
+    "Il necessario concordato con famiglia e medico",
+    "Materiale scelto a caso"
+   ],
+   "giusta": 1,
+   "spiegazione": "Adatta il kit alle tue necessità e a quelle delle persone che vivono con te.",
+   "fonte": "K"
+  },
+  {
+   "titolo": "Conoscere il territorio",
+   "domanda": "Dove trovi informazioni sulle aree di attesa e sui rischi locali?",
+   "risposte": [
+    "In una catena di messaggi",
+    "In un videogioco qualunque",
+    "Nel piano di protezione civile del Comune"
+   ],
+   "giusta": 2,
+   "spiegazione": "Conosci il piano prima dell’emergenza, insieme alla famiglia.",
+   "fonte": "T"
+  }
+ ]
+}
