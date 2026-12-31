@@ -18,7 +18,23 @@ versione_facile: "2026-12-30-capodanno-petardi-sicurezza-facile"
 draft: false
 ---
 
-**30 dicembre 2026**. **Domani** è **Capodanno**. I **petardi** e i **fuochi d'artificio** fanno parte della tradizione italiana, ma ogni anno causano **infortuni**, **incendi** e **danni** agli animali. Le **regole** e il **buon senso** devono essere la **guida**.
+In vista del Capodanno 2027, ricordiamo che i **petardi** e i **fuochi d'artificio** fanno parte della tradizione italiana, ma ogni anno causano **infortuni**, **incendi** e **danni** agli animali. Le **regole** e il **buon senso** devono essere la **guida**.
+
+## I video degli artificieri dei Carabinieri
+
+**Aggiornamento del 31 dicembre 2026.** Il Comando provinciale dei Carabinieri di Catanzaro ha diffuso il 30 dicembre due filmati di prevenzione. Le dimostrazioni, condotte da personale specializzato su manichini, mostrano che un'esplosione ravvicinata può causare lesioni gravi e permanenti alle mani, al viso, agli occhi e all'udito. Anche un prodotto regolarmente commercializzato può essere pericoloso.
+
+La scelta più sicura è rinunciare ai botti. Tieni i bambini e gli animali lontani dai fuochi. Non toccare mai un petardo rimasto a terra, neanche se sembra spento. Allontanati, avvisa le persone vicine e chiama il 112 da un luogo sicuro.
+
+A Genzano, il 31 dicembre e il 1 gennaio si applica l'ordinanza sindacale n. 30 del 29 dicembre 2026. Rispetta i divieti locali e festeggia senza mettere in pericolo te stesso e gli altri.
+
+### Guarda i filmati
+
+I filmati contengono dimostrazioni degli effetti di esplosioni su manichini. Sono stati realizzati dal Comando provinciale dei Carabinieri di Catanzaro e diffusi dalla stampa. Non riprodurre le prove.
+
+- [Filmato dei Carabinieri diffuso da ANSA](https://www.ansa.it/sito/videogallery/italia/2026/12/30/botti-monito-dei-carabinieri-limprudenza-puo-costare-la-vita_eb55622c-5b0c-4b5c-9c77-9cb516f8ebb3.html).
+- [Filmato diffuso da Noi di Calabria (YouTube)](https://www.youtube.com/watch?v=o3wacdnY3Tk).
+- [Consigli ufficiali dei Carabinieri sui fuochi d'artificio](https://www.carabinieri.it/in-vostro-aiuto/consigli/pillole-di-prevenzione/fuochi-dartificio).
 
 ## I numeri del problema
 

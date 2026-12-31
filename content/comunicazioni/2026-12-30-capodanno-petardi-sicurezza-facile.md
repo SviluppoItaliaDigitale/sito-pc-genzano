@@ -24,6 +24,14 @@ build:
 
 I petardi fanno parte delle feste di Capodanno. Ma ogni anno molte persone si fanno male. Queste regole ti aiutano a festeggiare in modo sicuro.
 
+## I video dei Carabinieri
+
+Il 30 dicembre 2026 i Carabinieri di Catanzaro hanno diffuso due video. Gli esperti mostrano su manichini perché i botti sono pericolosi. Possono fare molto male alle mani, agli occhi e alle orecchie.
+
+La scelta più sicura è non usare i botti. Se vedi un petardo a terra, non toccarlo. Allontanati, avvisa un adulto e chiama il 112 da un posto sicuro. Non ripetere le prove del video.
+
+[Guarda il filmato dei Carabinieri diffuso da ANSA](https://www.ansa.it/sito/videogallery/italia/2026/12/30/botti-monito-dei-carabinieri-limprudenza-puo-costare-la-vita_eb55622c-5b0c-4b5c-9c77-9cb516f8ebb3.html). Il video mostra gli effetti delle esplosioni su manichini. Puoi leggerne la spiegazione qui sopra anche senza guardarlo.
+
 ## I rischi dei petardi
 
 Ogni anno in Italia i petardi causano problemi:
