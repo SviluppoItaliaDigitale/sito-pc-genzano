@@ -7,6 +7,9 @@ e i raster non ottimizzati (PNG, JPEG) oltre 2 MB. I collegamenti a quei file pu
 che non si toccano. WebP, SVG e i documenti sotto i 2 MB restano, così l'anteprima si legge da sola.
 Se dopo questi tagli la copia supera ancora il tetto, escono anche i PDF più pesanti fra quelli rimasti.
 
+Mette anche /sito-pc-genzano davanti agli indirizzi scritti dalla radice («/images/cover.webp»), che sulla copia
+darebbero 404: dal 31/12/2026, quando mancavano le copertine degli articoli.
+
 Uso in deploy.yml, dopo la build per GitHub Pages e prima del manifesto e del caricamento:
     python3 scripts/alleggerisci-copia-pages.py public [--tetto-mb 500]
     python3 scripts/alleggerisci-copia-pages.py --prova [public]   # prove su cartelle finte e, se
@@ -162,6 +165,39 @@ def riscrivi(cartella, percorsi):
     return cambiati, riscritti
 
 
+RADICE = re.compile(r"""(\b(?:href|src|poster|data-src)\s*=\s*["']?)/(?![/"'\s>])(?!sito-pc-genzano/)([^"'\s>?#]*)""")
+
+
+def dalla_radice(cartella):
+    """Aggiunge /sito-pc-genzano agli indirizzi «/images/x.webp» delle pagine, solo se il file o la pagina è nella copia."""
+    cambiati = corretti = 0
+    esiste = {}
+
+    def nella_copia(rel):
+        if rel not in esiste:
+            f = cartella / unquote(rel)
+            esiste[rel] = f.is_file() or (f / "index.html").is_file()
+        return esiste[rel]
+
+    for p in cartella.rglob("*.html"):
+        testo = p.read_bytes().decode("utf-8", "surrogateescape")
+        n = 0
+
+        def metti(m):
+            nonlocal n
+            if not nella_copia(m.group(2)):
+                return m.group(0)
+            n += 1
+            return m.group(1) + PREFISSO_PAGES + m.group(2)
+
+        nuovo = RADICE.sub(metti, testo)
+        if n:
+            p.write_bytes(nuovo.encode("utf-8", "surrogateescape"))
+            cambiati += 1
+            corretti += n
+    return cambiati, corretti
+
+
 def residui(cartella, percorsi):
     """Collegamenti della copia che portano ancora a un file tolto (sulla copia darebbero 404)."""
     if not percorsi:
@@ -202,6 +238,7 @@ def alleggerisci(cartella, tetto_mb, riepilogo=None):
     for p in togli:
         p.unlink()
     cambiati, riscritti = riscrivi(cartella, rel)
+    pagine, corretti = dalla_radice(cartella)
     resto = residui(cartella, rel)
     righe = [f"Copia per GitHub Pages: {prima / MB:.0f} MB prima, {dopo / MB:.0f} MB dopo (tetto {tetto_mb} MB, "
              f"limite di GitHub {leggibile(LIMITE_PAGES)}). Su Aruba non cambia nulla."]
@@ -210,6 +247,7 @@ def alleggerisci(cartella, tetto_mb, riepilogo=None):
         if cat in elenchi:
             righe += [f"  - {doc} ({peso_doc / MB:.0f} MB)" for doc, peso_doc in elenchi[cat]]
     righe.append(f"- collegamenti portati su {BASE_ARUBA}: {riscritti} in {cambiati} file")
+    righe.append(f"- indirizzi dalla radice portati sotto {PREFISSO_PAGES}: {corretti} in {pagine} pagine")
     if resto:
         righe.append(f"- collegamenti rimasti verso file tolti: {len(resto)} (sulla copia danno 404)")
         righe += [f"  - {r}" for r in resto[:20]]
@@ -264,7 +302,12 @@ def prova(build_aruba=None):
             '<a href="https://sviluppoitaliadigitale.github.io/sito-pc-genzano/presentazioni/p.pptx">PPTX</a>'
             "<a href='/sito-pc-genzano/podcast/episodi/b%20c.m4a?v=1'>audio</a>"
             '<a href="/manuali/grande.pdf">PDF</a><a href="/sito-pc-genzano/manuali/piccolo.pdf">piccolo</a>'
+            '<img src=/images/cover.webp><img src="/images/manca.webp"><a href="/manuali/">Manuali</a>'
+            '<a href="//altro.it/images/cover.webp">altro</a><a href="/">home</a>'
             '<p>/sito-pc-genzano/video/a.mp4.png resta</p>', "utf-8")
+        (c / "images").mkdir()
+        (c / "images/cover.webp").write_bytes(b"1")
+        (c / "manuali/index.html").write_text("<p>Manuali</p>", "utf-8")
         (c / "podcast/index.json").write_text('{"audio":"/sito-pc-genzano/podcast/episodi/b c.m4a"}', "utf-8")
         (c / "rss.xml").write_text('<enclosure url="https://sviluppoitaliadigitale.github.io/sito-pc-genzano/'
                                    'video/a.mp4" />', "utf-8")
@@ -282,7 +325,12 @@ def prova(build_aruba=None):
         controlla("src=/sito-pc-genzano/video/a.vtt" in html, "sottotitoli toccati per sbaglio")
         controlla(f'href="{BASE_ARUBA}presentazioni/p.pptx"' in html, "presentazione non portata su Aruba")
         controlla(f"href='{BASE_ARUBA}podcast/episodi/b%20c.m4a?v=1'" in html, "audio con spazio non portato su Aruba")
-        controlla('href="/manuali/grande.pdf"' in html, "PDF toccato senza bisogno")
+        controlla('href="/sito-pc-genzano/manuali/grande.pdf"' in html, "PDF dalla radice senza la cartella della copia")
+        controlla("src=/sito-pc-genzano/images/cover.webp" in html, "copertina dalla radice senza la cartella della copia")
+        controlla('href="/sito-pc-genzano/manuali/"' in html, "pagina dalla radice senza la cartella della copia")
+        controlla('src="/images/manca.webp"' in html, "toccato un indirizzo che non è nella copia")
+        controlla('href="//altro.it/images/cover.webp"' in html and 'href="/">' in html, "toccato un altro sito o la radice")
+        controlla(dalla_radice(c) == (0, 0), "la correzione degli indirizzi non è ripetibile")
         controlla("/sito-pc-genzano/video/a.mp4.png resta" in html, "testo con nome simile toccato")
         controlla(f'"audio":"{BASE_ARUBA}podcast/episodi/b c.m4a"' in (c / "podcast/index.json").read_text("utf-8"),
                   "JSON non riscritto")
