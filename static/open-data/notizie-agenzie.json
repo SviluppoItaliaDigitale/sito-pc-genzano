@@ -5,28 +5,76 @@
    "https://www.ansa.it/sito/notizie/cronaca/cronaca_rss.xml",
    "https://www.adnkronos.com/RSS_PrimaPagina.xml"
   ],
-  "generato": "2026-12-30T21:53:51+00:00",
+  "generato": "2026-12-31T02:18:12+00:00",
   "nota": "Titoli e link dai feed RSS pubblici delle agenzie, con attribuzione. Copia locale per lettura same-origin dalla Sala situazioni."
  },
  "count": 30,
  "notizie": [
   {
-   "data": "2026-12-30T21:26:46+00:00",
+   "data": "2026-12-30T23:39:15+00:00",
    "fonte": "ANSA",
-   "titolo": "Tennis: Musetti batte Djokovic e vince il Six Kings Slam",
+   "titolo": "Ucraina, bombe prima della tregua. Trump sente Putin: 'Nuovo round di negoziati a gennaio'",
+   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/30/ucraina-bombe-prima-della-tregua.-trump-sente-putin-nuovo-round_d349c7be-9b49-461c-b05e-a16477fa78b5.html"
+  },
+  {
+   "data": "2026-12-30T23:13:42+00:00",
+   "fonte": "ANSA",
+   "titolo": "Tennis: Musetti piega Djokovic e vince il Six Kings Slam",
    "url": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/30/tennis-musetti-batte-djokovic-e-vince-il-six-kings-slam_194202da-b0e2-4e17-8725-35c00b149a09.html"
+  },
+  {
+   "data": "2026-12-30T23:10:33+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Cuba, 007 Usa: \"Il regime è saldo\". Diaz-Canel: \"Non mi inchino a Trump, droni non erano una minaccia\"",
+   "url": "https://www.adnkronos.com/internazionale/esteri/cuba-usa-trump-attacco-regime_3vePKm87CAdEQmTH3wXA6z"
+  },
+  {
+   "data": "2026-12-30T23:07:37+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Dalla strage di Crans-Montana a Domenico, il bimbo con il 'cuore bruciato': i casi di cronaca che hanno segnato il 2026",
+   "url": "https://www.adnkronos.com/cronaca/2026-cronaca-crans-montana-domenico_5dqjq6RPE8afuYd4XNpzPq"
+  },
+  {
+   "data": "2026-12-30T23:05:02+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Meteo Capodanno 2027: svolta con pioggia, neve e temperature a picco",
+   "url": "https://www.adnkronos.com/cronaca/meteo-capodanno-pioggia-temperature-calo_7C6llGZDwOoYfRXzbkX58s"
+  },
+  {
+   "data": "2026-12-30T23:02:57+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Capodanno 2027, da Milano a Napoli: piano sicurezza, divieti e ordinanze",
+   "url": "https://www.adnkronos.com/cronaca/capodanno-2027-piano-sicurezza-roma-milano-napoli_jafBRvUj0Si8cbDP1HaYw"
+  },
+  {
+   "data": "2026-12-30T22:33:18+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Furto da oltre 500mila euro in villa a Forte dei Marmi, avvocato americano cita a giudizio il proprietario: Andrea Bocelli",
+   "url": "https://www.adnkronos.com/internazionale/esteri/bocelli-villa-forte-marmi-denuncia_TewxFtbD3H9Pat2obf7bN"
+  },
+  {
+   "data": "2026-12-30T22:25:49+00:00",
+   "fonte": "ANSA",
+   "titolo": "La Rai sospende Bellama', Diaco: 'Sono un soldato, rispetterò la decisione'",
+   "url": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/30/rai-concluso-laudit-su-bellama-sospensione-temporanea-del-programma_f4f16150-c2ed-4d61-aa90-0793067a0458.html"
+  },
+  {
+   "data": "2026-12-30T22:23:00+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Il prosciutto cotto cancerogeno per la scienza? Il medico fa chiarezza, i cibi da monitorare",
+   "url": "https://www.adnkronos.com/salute/prosciutto-cotto-cancro-colon-medico_2ZKR6dzJ4OWOYxgWQ3FxwY"
+  },
+  {
+   "data": "2026-12-30T22:22:45+00:00",
+   "fonte": "ANSA",
+   "titolo": "'Primarie aperte al voto dei sedicenni'. E al centro si affollano i candidati",
+   "url": "https://www.ansa.it/sito/notizie/politica/2026/12/30/giovani-democratici-il-voto-ai-sedicenni-alle-primarie-per-noi-e-identitario_558762a5-3bfe-4c7c-b2bd-4fa9e6619400.html"
   },
   {
    "data": "2026-12-30T21:21:00+00:00",
    "fonte": "ADNKRONOS",
    "titolo": "Ucraina-Russia, in vigore tregua di Capodanno. Trump sente Putin: \"Vuole la pace, nuovi negoziati a gennaio\"",
    "url": "https://www.adnkronos.com/internazionale/esteri/ucraina-russia-tregua-capodanno_7riYVQFEcaLOzhLhIM04Zp"
-  },
-  {
-   "data": "2026-12-30T21:20:47+00:00",
-   "fonte": "ANSA",
-   "titolo": "Ucraina, bombe prima della tregua. Trump sente Putin: 'Nuovo round di negoziati a gennaio'",
-   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/30/ucraina-bombe-prima-della-tregua.-trump-sente-putin-nuovo-round_d349c7be-9b49-461c-b05e-a16477fa78b5.html"
   },
   {
    "data": "2026-12-30T21:11:19+00:00",
@@ -95,12 +143,6 @@
    "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/29/venti-anni-fa-la-condanna-a-morte-di-saddam-hussein_2c815d95-4e6e-4a20-babd-2c5874d96f00.html"
   },
   {
-   "data": "2026-12-30T19:22:56+00:00",
-   "fonte": "ANSA",
-   "titolo": "'Primarie aperte al voto dei sedicenni'. E al centro si affollano i candidati",
-   "url": "https://www.ansa.it/sito/notizie/politica/2026/12/30/giovani-democratici-il-voto-ai-sedicenni-alle-primarie-per-noi-e-identitario_558762a5-3bfe-4c7c-b2bd-4fa9e6619400.html"
-  },
-  {
    "data": "2026-12-30T19:16:19+00:00",
    "fonte": "ADNKRONOS",
    "titolo": "Berlino, media: \"Italiano armato di coltello muore dopo conflitto a fuoco con la polizia\"",
@@ -147,48 +189,6 @@
    "fonte": "ANSA",
    "titolo": "Lascia Firenze a 24 anni e apre una norcineria a Castelluccio di Norcia",
    "url": "https://www.ansa.it/umbria/notizie/2026/12/30/lascia-firenze-a-24-anni-e-apre-norcineria-a-castelluccio-di-norcia_cdd9b3bb-bb1b-4b3c-87da-41da9570895f.html"
-  },
-  {
-   "data": "2026-12-30T18:29:03+00:00",
-   "fonte": "ANSA",
-   "titolo": "Il ceo di Kering fa mea culpa, da Pinault fiducia a de Meo",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/30/gucci-nel-ciclone-dopo-le-gaffe-kering-ai-minimi-da-luglio-2016.-de-meo_699d0dde-2c4f-4a56-b163-1a1f80642695.html"
-  },
-  {
-   "data": "2026-12-30T18:18:55+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Donne morte in Umbria, trovato in Polonia il figlio della badante",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/30/donne-morte-in-umbria-rintracciato-in-polonia-figlio-della-badante_b75f8d11-649d-456a-9b6f-548c0cfe4669.html"
-  },
-  {
-   "data": "2026-12-30T18:17:35+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Morto Gene Yoon, portò la Fila al successo mondiale: aveva 81 anni",
-   "url": "https://www.adnkronos.com/economia/fila-gene-yoon-morto-biella_1149vvQwV8D2DeOKr4UXzF"
-  },
-  {
-   "data": "2026-12-30T18:13:00+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Caso Mollicone, per la morte del brigadiere si indaga per omicidio",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/30/caso-mollicone-per-la-morte-del-brigadiere-si-indaga-per-omicidio_78dde5a0-ce61-4dd9-b4cd-dce601c116f7.html"
-  },
-  {
-   "data": "2026-12-30T18:04:05+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Bimbo di 6 mesi morto per trauma cranico, indagato lo zio 15enne",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/30/bimbo-di-6-mesi-morto-per-trauma-cranico-indagato-lo-zio-15enne_428ef0d5-2cea-40b4-8b91-cc30a4563d1a.html"
-  },
-  {
-   "data": "2026-12-30T18:01:53+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Per strade e stazioni 10mila militari, nuovo Piano del Viminale",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/30/piano-del-viminale-su-impiego-piu-militari-800-nelle-stazioni_d74a9718-1b93-45f7-bc15-ca5c5eacdeca.html"
-  },
-  {
-   "data": "2026-12-30T17:54:07+00:00",
-   "fonte": "ANSA",
-   "titolo": "Boccata d'ossigeno per le bollette, la luce cala del 7,6%",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/30/cala-la-bolletta-della-luce-76-nel-primo-trimestre-2027-per-vulnerabili_9ffac15e-ea34-4ddd-832f-f0c16bee5e4c.html"
   }
  ]
 }
