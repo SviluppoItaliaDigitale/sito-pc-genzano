@@ -23,6 +23,8 @@ Abbiamo fatto un nuovo video. Il video dice cosa fare se c'è fuoco su un'auto, 
 
 Nel video c'è una voce che legge. Ci sono anche le scritte. Qui sotto trovi tutto scritto.
 
+**Aggiornamento del 31 dicembre 2026.** Il video dice ancora di alzare poco il cofano. **Non farlo.** Non aprire il cofano. Vai lontano e chiama il 112.
+
 {{< video src="/video/2026-10-28-estintori-veicoli-video-3d.mp4"
           poster="/video/2026-10-28-estintori-veicoli-video-3d-poster.webp"
           verticale="true"
@@ -44,8 +46,6 @@ Vedi fumo o fuoco sul mezzo? Fai così:
 Non aprire il cofano. Non aprire il portabagagli. L'aria fa crescere il fuoco. Andate lontano, almeno 30 metri. State lontani dalle macchine che passano. Chiama il 112.
 
 Usa l'estintore solo se tutti sono al sicuro, il fuoco è piccolo, lo vedi e lo sai usare. Se l'auto è elettrica o ibrida, non provare. Non risalire in auto.
-
-**Aggiornamento del 31 dicembre 2026.** Il video dice ancora di alzare poco il cofano. Non farlo.
 
 Senti odore di benzina? Vedi benzina per terra? Non accendere niente e vai lontano. Basta una scintilla per fare un incendio.
 
