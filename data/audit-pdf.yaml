@@ -1,8 +1,8 @@
 ultimo_audit: '2026-12-31'
-totale: 162
+totale: 163
 riepilogo:
   ACCESSIBILE: 101
-  PARZIALE: 0
+  PARZIALE: 1
   NON_ACCESSIBILE: 0
   TERZO: 61
   ERRORE: 0
@@ -204,6 +204,20 @@ documenti:
   origine: TERZO
   origine_descrizione: Comune di Genzano di Roma (ordinanze, delibere)
   verdict: TERZO
+- path: /allegati/2026/decreto-capo-dipartimento-protezione-civile-4035-2026-12-31-contributi-volontariato-2026-2028.pdf
+  file: decreto-capo-dipartimento-protezione-civile-4035-2026-12-31-contributi-volontariato-2026-2028.pdf
+  size_kb: 417.6
+  sha256: 4a0631f14698356a5283d730b2be39b42dc3fe7a6d4e7d32d5c4a78273e7ffac
+  searchable: true
+  tagged: true
+  language: Lang <FEFF00490054002D00490054>
+  title: null
+  pages: 27
+  errors: []
+  text_chars_sample: 8419
+  origine: GRUPPO
+  origine_descrizione: Classificazione di default (assumiamo nostro produzione)
+  verdict: PARZIALE
 - path: /allegati/2026/determinazione-g13519-2026-convenzione-coordinamenti-volontariato-pc.pdf
   file: determinazione-g13519-2026-convenzione-coordinamenti-volontariato-pc.pdf
   size_kb: 313.1
