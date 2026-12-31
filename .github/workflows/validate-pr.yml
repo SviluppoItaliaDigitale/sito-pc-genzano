@@ -816,6 +816,41 @@ jobs:
           fi
           echo "✅ Nessun errore di italiano bloccante sui file modificati."
 
+  # Città dell'emergenza (dal 30/12/2026): in tutti i 31 luoghi, a passi di 0,05 secondi, nessun mezzo esce di strada, tocca un oggetto
+  # o un altro mezzo, compare o sparisce in vista. Prima si guasta la scena apposta: se un guasto non viene trovato la prova fallisce.
+  # Due prove in parallelo, ognuna sulla sua macchina (31/12/2026: in coda agli altri giochi prova-citta superava i tempi).
+  mezzi-citta:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    permissions:
+      contents: read
+    strategy:
+      fail-fast: false
+      matrix:
+        # I 31 luoghi divisi in quattro turni, più gli errori messi apposta: insieme sono la prova intera, in un quarto del tempo.
+        prova: ['prova-citta.cjs', 'prova-mezzi.cjs guasti', 'prova-mezzi.cjs 1/4', 'prova-mezzi.cjs 2/4', 'prova-mezzi.cjs 3/4', 'prova-mezzi.cjs 4/4']
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      - name: La Città è cambiata?
+        id: citta
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+        run: |
+          # Se il confronto non riesce, la prova si fa lo stesso.
+          if git fetch -q --depth=1 origin "$BASE" && file=$(git diff --name-only "$BASE" HEAD) && ! grep -qE '^(static/giochi/citta-dell-emergenza|static/giochi/assets|static/vendor/bootstrap-italia/fonts|scripts/citta-emergenza)/|^\.github/workflows/validate-pr\.yml$' <<<"$file"; then
+            echo "si=no" >> "$GITHUB_OUTPUT"; echo "Nessun file della Città in questa modifica: prova non necessaria."
+          else
+            echo "si=si" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Prove della Città dell'emergenza
+        if: steps.citta.outputs.si == 'si'
+        run: |
+          mkdir -p /tmp/pw && (cd /tmp/pw && npm init -y >/dev/null && npm install --silent playwright@1.56.0 && npx playwright install --with-deps chromium)
+          (python3 -m http.server 8882 -d static >/dev/null 2>&1 &) && sleep 2
+          set -- ${{ matrix.prova }}
+          PLAYWRIGHT=/tmp/pw/node_modules/playwright node "static/giochi/citta-dell-emergenza/prove/$1" http://127.0.0.1:8882 ${2:-}
+
   # Mezzi dei simulatori in 3D nel browser (dal 17/12/2026): ogni pezzo al suo posto e ogni scritta della livrea dentro il mezzo,
   # non ridotta sotto il 70%. Ubuntu 24.04 perché Playwright 1.56 non installa Chromium su Ubuntu 26.04.
   mezzi-simulatori:
@@ -834,4 +869,3 @@ jobs:
           PLAYWRIGHT=/tmp/pw/node_modules/playwright node static/giochi/pronto-intervento/prove/prova-mezzi.cjs
           PLAYWRIGHT=/tmp/pw/node_modules/playwright node static/giochi/campo-accoglienza/prove/prova-accessibilita.cjs
           PLAYWRIGHT=/tmp/pw/node_modules/playwright node static/giochi/assets/prove/prova-veste.cjs
-          PLAYWRIGHT=/tmp/pw/node_modules/playwright node static/giochi/citta-dell-emergenza/prove/prova-citta.cjs
