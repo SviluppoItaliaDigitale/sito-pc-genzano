@@ -52,12 +52,14 @@ L'assenza di allerta significa che **non sono previsti fenomeni significativi**,
 
 ### I colori dell'allerta in due video
 
-Due video brevi, con voce e sottotitoli, riassumono questa sezione: il primo spiega che cosa significa ogni colore, il secondo che cosa fare. Le stesse informazioni sono scritte qui sotto, colore per colore. Puoi scaricarli dalle [Risorse pronte](/risorse-pronte/), in verticale e in orizzontale, per condividerli.
+Due video brevi, con voce e sottotitoli, riassumono questa sezione: il primo spiega che cosa significa ogni colore, il secondo che cosa fare. Le stesse informazioni sono scritte qui sotto, colore per colore. Il primo si scarica dalle [Risorse pronte](/risorse-pronte/#tema-allerta-meteo), in verticale e in orizzontale. Il secondo per ora non si scarica: va corretta un'indicazione.
 
 <div class="video-coppia">
 {{< video src="/video/2026-09-23-allerta-meteo-codici-colore.mp4" poster="/video/2026-09-23-allerta-meteo-codici-colore-poster.webp" verticale="true" titolo="Video con voce e sottotitoli: i quattro colori dell'allerta meteo e il loro significato" caption="Che cosa significano i quattro colori." >}}
 {{< video src="/video/2026-09-23-allerta-meteo-cosa-fare.mp4" poster="/video/2026-09-23-allerta-meteo-cosa-fare-poster.webp" verticale="true" titolo="Video con voce e sottotitoli: cosa fare con l'allerta verde, gialla, arancione e rossa" caption="Cosa fare, dal verde al rosso." >}}
 </div>
+
+**Aggiornamento del 31 dicembre 2026.** Su gas e corrente vale una precauzione che il secondo video non dice. Chiudi il gas e stacca la corrente solo se puoi farlo senza rischi e con mani e piedi asciutti. Se c'è acqua vicino al contatore o al quadro, o lungo il percorso, lasciali stare e sali ai piani alti.
 
 Cosa fare se l'acqua arriva davvero, in casa, all'aperto e in auto, lo spiega un terzo video nella pagina [Rischio idrogeologico](/rischi-prevenzione/rischio-idrogeologico/).
 

@@ -86,7 +86,7 @@ In emergenza chiama il **112**, il Numero Unico Europeo. E, se puoi farlo senza 
 
 ## Dove trovi i video e lo stato dell'allerta
 
-Da oggi i due video sono anche nella pagina [Allerte meteo](/allerte-meteo/), accanto allo stato dell'allerta per Genzano aggiornato in automatico dai bollettini ufficiali. Chi vuole condividerli può scaricarli dalle [Risorse pronte](/risorse-pronte/), nella sezione dedicata all'allerta meteo: ci sono la versione verticale per il telefono e quella orizzontale, per lo schermo del computer, la televisione o la proiezione a scuola.
+Da oggi i due video sono anche nella pagina [Allerte meteo](/allerte-meteo/), accanto allo stato dell'allerta per Genzano aggiornato in automatico dai bollettini ufficiali. Chi vuole condividere il video sui colori può scaricarlo dalle [Risorse pronte](/risorse-pronte/#tema-allerta-meteo): ci sono la versione verticale per il telefono e quella orizzontale, per lo schermo del computer, la televisione o la proiezione a scuola. Il video «cosa fare» per ora non si scarica: va corretta un'indicazione su gas e corrente.
 
 Per sapere che cosa cambia in concreto nel nostro territorio, con le zone più delicate e le azioni del Comune, c'è la scheda [Allerta meteo: cosa significa a Genzano, colore per colore](/allerte-meteo/cosa-significa-a-genzano/).
 
