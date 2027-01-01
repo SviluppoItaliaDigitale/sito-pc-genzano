@@ -540,7 +540,7 @@ In Italia non ci sono più centrali nucleari in funzione. Entro 200 chilometri d
 
 Il rapporto dell'AIEA racconta squadre ostacolate da macerie, buio, nuove scosse e allarmi maremoto. E dalle radiazioni: per questo alcune azioni non si poterono fare in tempo. Il centro di emergenza, a 5 chilometri, dovette essere evacuato anch'esso.
 
-> **Che cosa puoi fare tu.** Se le autorità chiedono di restare al chiuso, chiudi porte e finestre e spegni i condizionatori che prendono aria da fuori. Non metterti in viaggio. Se eri fuori, togli i vestiti esterni e fai la doccia. Non andare a prendere i bambini a scuola, a meno che non te lo dicano: lì sono protetti. Non comprare pastiglie di iodio per conto tuo. Servono solo in alcuni casi e le distribuiscono le autorità.
+> **Che cosa puoi fare tu.** Se le autorità chiedono di restare al chiuso, chiudi porte e finestre e spegni condizionatori, ventilazione e prese d'aria esterne. Non metterti in viaggio. Se eri fuori, togli vestiti e scarpe e chiudili bene in un sacchetto di plastica, lontano da persone e animali. Poi fai la doccia con acqua e sapone. Non andare a prendere i bambini a scuola, a meno che non te lo dicano: lì sono protetti. Non comprare pastiglie di ioduro di potassio per conto tuo. Servono solo in alcuni casi e solo se lo dispongono le autorità sanitarie.
 
 ---
 
@@ -602,7 +602,7 @@ Fonti del capitolo: [ISPRA, sversamenti di petrolio (PDF)](https://www.isprambie
 
 ### Che cosa è successo
 
-Alle 3.01 di una domenica notte una linea elettrica in Svizzera tocca un albero e si stacca. Alle 3.25 ne cade un'altra. L'Italia resta isolata dall'Europa e **due minuti e mezzo dopo** la rete crolla. Il Nord torna in gran parte acceso prima delle 8, il Centro verso mezzogiorno, la Sicilia solo alle 21.40.
+Alle 3.01 di una domenica notte una linea elettrica in Svizzera tocca un albero e si stacca. Alle 3.25 ne cade un'altra. L'Italia resta isolata dall'Europa e **due minuti e mezzo dopo** la rete crolla. Resta accesa la Sardegna. Il Nord torna in gran parte acceso prima delle 8, il Centro verso mezzogiorno, la Sicilia solo alle 21.40.
 
 Durante la riaccensione si fermano anche alcune reti di telecomunicazione, fra cui quelle di Roma e Firenze.
 
@@ -614,7 +614,7 @@ I gestori sanno riaccendere la rete un pezzo alla volta. Per le emergenze esisto
 
 Le radio collegano chi lavora nei soccorsi. Non sostituiscono i telefoni di tutti. E nessuno può portare un generatore in ogni casa: per un guasto improvviso non c'è preavviso, nemmeno per chi vive grazie a un apparecchio elettrico.
 
-> **Che cosa puoi fare tu.** Tieni pronti una torcia, una radio a pile e una batteria carica per il telefono. Usa il cellulare solo se serve. Non accendere in casa o in garage generatori, bracieri, barbecue o fornelli da campeggio: producono **monossido di carbonio**, un gas senza odore che uccide. Se in casa c'è un apparecchio salvavita, chiedi oggi al medico e al fornitore quanto dura la batteria e che cosa fare quando finisce. Se c'è pericolo per una persona chiama il **112**.
+> **Che cosa puoi fare tu.** Tieni pronti una torcia, una radio a pile e una batteria carica per il telefono. Usa il cellulare solo se serve. Non accendere in casa bracieri, barbecue o fornelli da campeggio. Il generatore portatile sta solo all'aperto, lontano da finestre, porte e prese d'aria: mai in garage, nemmeno con la porta aperta. Producono tutti **monossido di carbonio**, un gas senza odore che uccide. Se in casa c'è un apparecchio salvavita, chiedi oggi al medico e al fornitore quanto dura la batteria e che cosa fare quando finisce. Se c'è pericolo per una persona chiama il **112**.
 
 ---
 
@@ -666,7 +666,7 @@ Quella notte hanno lavorato insieme ospedali, ambulanze, vigili del fuoco e volo
 
 Un palazzo si svuota dalle scale. Un ospedale no: molte persone non camminano e alcune non possono restare senza una macchina nemmeno pochi minuti. E dopo manca l'ospedale. A Tivoli i reparti sono tornati in funzione dopo circa sei mesi; il pronto soccorso ha richiesto ancora più tempo.
 
-> **Che cosa puoi fare tu.** Quando entri in un ospedale guarda dove sono le uscite di sicurezza. Se vedi fumo o fiamme avvisa subito il personale. Se viene dato l'ordine di uscire, mantieni la calma e raggiungi l'uscita di sicurezza che ti indica il personale, senza correre e **senza usare gli ascensori**. Se sei ricoverato e non riesci a muoverti da solo, avvisa il personale e segui le sue indicazioni. Se l'incendio è nella tua stanza e puoi farlo, esci e chiudi la porta.
+> **Che cosa puoi fare tu.** Quando entri in un ospedale guarda dove sono le uscite di sicurezza. Se vedi fumo o fiamme avvisa subito il personale. Se viene dato l'ordine di uscire, mantieni la calma e raggiungi l'uscita di sicurezza che ti indica il personale, se è praticabile, senza correre e **senza usare gli ascensori**. Non attraversare il fumo: se la via è bloccata, avvisa il personale. Se sei ricoverato e non riesci a muoverti da solo, avvisa il personale e segui le sue indicazioni. Se l'incendio è nella tua stanza e puoi farlo in sicurezza, esci e chiudi la porta.
 
 ---
 
