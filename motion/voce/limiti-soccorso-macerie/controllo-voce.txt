@@ -1,0 +1,51 @@
+== 2027-03-02-limiti-soccorso-macerie-video.mp4
+DA RIASCOLTARE   0.25 parole 1.00 fonemi 0.97 | Dopo un terremoto, individuare
+un superstite è solo l’inizio.
+      fonemi: individuare: I→∅
+DA RIASCOLTARE   5.38 parole 1.00 fonemi 0.96 | Nel sisma del Centro Italia
+del 2016, i soccorritori hanno
+      fonemi: del: d→ð; soccorritori: O→∅
+DA RIASCOLTARE   9.16 parole 0.94 fonemi 0.94 | estratto persone dalle macerie
+e riaperto strade interrotte.
+      sentito: hanno estratto persone dalle macerie e riaperto strade interrotte.
+      differenze: [([], ['hanno'])]
+      fonemi: estratto: ∅→IaNO; macerie: ʧ→ʃ
+DA RIASCOLTARE  13.10 parole 1.00 fonemi 0.98 | Oggi le squadre USAR usano cani, geofoni,
+telecamere e attrezzature speciali.
+      fonemi: attrezzature: E→I
+DA RIASCOLTARE  19.29 parole 1.00 fonemi 0.96 | Ma le macerie possono essere instabili:
+raggiungere una persona senza
+      fonemi: macerie: ʧ→ʃ
+DA RIASCOLTARE  24.31 parole 0.95 fonemi 0.96 | provocare un nuovo crollo richiede
+tempo, competenze e condizioni sicure.
+      sentito: Senza provocare un nuovo crollo richiede tempo, competenze e condizioni sicure.
+      differenze: [([], ['senza'])]
+      fonemi: provocare: ∅→ENʦa; condizioni: O→∅
+DA RIASCOLTARE  29.79 parole 1.00 fonemi 0.90 | Se i crolli sono molti,
+le richieste possono
+      fonemi: crolli: O→a; possono: ONO→∅
+DA RIASCOLTARE  32.19 parole 0.93 fonemi 0.94 | superare le risorse
+disponibili nella prima fase.
+      sentito: possono superare le risorse disponibili nella prima fase.
+      differenze: [([], ['possono'])]
+      fonemi: superare: ∅→OSONO
+DA RIASCOLTARE  35.55 parole 1.00 fonemi 0.91 | E non esiste ancora un
+metodo per prevedere
+      fonemi: prevedere: E→∅; prevedere: E→I; prevedere: E→I
+DA RIASCOLTARE  37.99 parole 0.91 fonemi 0.94 | con precisione il prossimo terremoto.
+      sentito: vedere con precisione il prossimo terremoto.
+      differenze: [([], ['vedere'])]
+      fonemi: con: ∅→dERE
+DA RIASCOLTARE  40.72 parole 0.95 fonemi 0.97 | Possiamo però ridurre i danni:
+edifici più sicuri, mobili fissati,
+      sentito: Possiamo però ridurre i danni, edifici più sicuri, i mobili fissati.
+      differenze: [([], ['i'])]
+      fonemi: mobili: O→a
+DA RIASCOLTARE  45.00 parole 1.00 fonemi 0.99 | un piano familiare e la
+conoscenza delle aree di attesa.
+      fonemi: un: ∅→I
+OK   48.86 parole 1.00 fonemi 1.00 | Durante una scossa, proteggiti.
+Non precipitarti fuori.
+DA RIASCOLTARE  54.15 parole 1.00 fonemi 0.98 | La prevenzione strutturale è una delle
+forme più importanti di protezione.
+      fonemi: strutturale: ∅→k; delle: d→t

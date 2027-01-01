@@ -238,7 +238,9 @@ class FTPS(ftplib.FTP_TLS):
 
 
 class ErroreAccesso(Exception):
-    pass
+    # True se il server non risponde o cade: vale la pena di aspettare.
+    # False per accesso rifiutato, certificato o parametri mancanti.
+    rete = False
 
 
 # ftplib.all_errors è una tupla (comprende OSError): si unisce, non si annida.
@@ -299,6 +301,7 @@ class Server:
         with self._lock:
             livelli = [("già scelto", self.ctx, self.nome_tls)] if self.ctx else self._livelli()
         ultimo = ""
+        rete = False
         for nome, ctx, nome_tls in livelli:
             ftp = FTPS(context=ctx, timeout=60)
             ftp.nome_tls = nome_tls
@@ -319,13 +322,18 @@ class Server:
                 return ftp
             except ftplib.all_errors as e:
                 ultimo = f"{type(e).__name__}: {e}"
+                # una caduta durante il negoziato TLS (SSLEOFError) è rete,
+                # un certificato che non si verifica no
+                rete = not isinstance(e, (ftplib.error_perm, ssl.SSLCertVerificationError))
                 try:
                     ftp.close()
                 except Exception:
                     pass
                 if "CERTIFICATE_VERIFY_FAILED" not in ultimo and "SSL" not in type(e).__name__:
                     break
-        raise ErroreAccesso(f"collegamento FTPS non riuscito ({ultimo})")
+        err = ErroreAccesso(f"collegamento FTPS non riuscito ({ultimo})")
+        err.rete = rete
+        raise err
 
 
 class Collegamenti:
@@ -912,6 +920,33 @@ def _interrompi(*_args) -> None:
     raise KeyboardInterrupt
 
 
+def aspetta_server(attesa: int, pausa: int) -> None:
+    """Primo collegamento di prova, prima di toccare qualunque file. L'FTP
+    di Aruba a volte smette di rispondere per qualche minuto (1/1/2027: due
+    deploy falliti in mezz'ora): si riprova fino ad `attesa` secondi. Un
+    accesso rifiutato o un certificato non valido non si riprovano."""
+    server = Server()
+    fine = time.monotonic() + attesa
+    t = 0
+    while True:
+        t += 1
+        try:
+            ftp = server.apri()
+        except ErroreAccesso as e:
+            if not e.rete or time.monotonic() + pausa >= fine:
+                raise
+            log(f"   ⏳ {e}: il server non risponde, riprovo fra {pausa} s (tentativo {t}).")
+            time.sleep(pausa)
+            continue
+        try:
+            ftp.quit()
+        except ftplib.all_errors:
+            ftp.close()
+        if t > 1:
+            log(f"   ↻ il server risponde di nuovo (tentativo {t}).")
+        return
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--public", default="public")
@@ -920,6 +955,8 @@ def main() -> int:
     ap.add_argument("--connessioni", type=int, default=4)
     ap.add_argument("--run-id", default=os.environ.get("GITHUB_RUN_ID", f"locale-{os.getpid()}"))
     ap.add_argument("--attesa-lucchetto", type=int, default=1200, help="secondi massimi di attesa se il server è occupato")
+    ap.add_argument("--attesa-server", type=int, default=480, help="secondi massimi di attesa se l'FTP non risponde")
+    ap.add_argument("--pausa-server", type=int, default=30)
     ap.add_argument("--pausa-lucchetto", type=int, default=10)
     ap.add_argument("--lucchetto-morto", type=int, default=LUCCHETTO_MORTO_S,
                     help="secondi senza battito dopo i quali un lucchetto è di un giro morto")
@@ -934,6 +971,7 @@ def main() -> int:
     # l'elenco in sospeso resta sul server per il giro successivo.
     signal.signal(signal.SIGTERM, _interrompi)
     try:
+        aspetta_server(a.attesa_server, a.pausa_server)
         rc = Caricamento(a).esegui()
     except ErroreAccesso as e:
         log(f"❌ {e}")
