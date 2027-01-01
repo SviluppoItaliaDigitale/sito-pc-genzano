@@ -59,7 +59,7 @@ window.PUZZLE_ENTE = {
       fonte: { nome: 'Dipartimento della Protezione Civile, Rischio vulcanico: sei preparato?', url: 'https://rischi.protezionecivile.gov.it/it/vulcanico/sei-preparato/' } },
     { id: 'gas', titolo: 'Gas dal suolo', gruppo: 'terra',
       alt: 'In un prato dei Castelli Romani c’è una pozza con le bolle, chiusa da una staccionata e dai cartelli di pericolo. Due tecnici misurano il gas da fuori. Un signore ha aperto la porta e la finestra della cantina. Lontano, oltre il fuoristrada, un volontario parla con una famiglia.',
-      consiglio: 'In alcune zone dei Castelli Romani dal suolo può uscire anidride carbonica, un gas che non si vede e non ha odore. Non entrare in cantine e garage chiusi da molto tempo: prima un adulto cambia l’aria aprendo da fuori, senza entrare. Se pensi che ci sia gas, resta fuori e avvisa un adulto. Se c’è pericolo o qualcuno sta male, chiamate il 112 da un luogo sicuro.',
+      consiglio: 'In alcune zone dei Castelli Romani dal suolo può uscire anidride carbonica, un gas invisibile e senza odore. In cantine e garage chiusi da tempo un adulto cambia l’aria aprendo da fuori, senza entrare. Nel dubbio restate fuori; se c’è pericolo o qualcuno sta male, chiamate il 112 da un luogo sicuro.',
       fonte: { nome: 'Dipartimento della Protezione Civile, Colli Albani', url: 'https://rischi.protezionecivile.gov.it/it/vulcanico/vulcani-italia/colli-albani/' },
       fonte2: { nome: 'INGV, Rischio da emissioni gassose naturali (PDF)', url: 'https://istituto.ingv.it/images/divulgazione/geopagine/geopagina2.pdf' } },
     { id: 'zaino', titolo: 'Zaino di emergenza', gruppo: 'pronti',
