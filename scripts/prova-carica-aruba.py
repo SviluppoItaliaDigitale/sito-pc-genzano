@@ -28,7 +28,10 @@ Prove (richieste di Alessandro dell'11/11/2026 comprese):
  10. il server accetta meno collegamenti di quelli chiesti: si prosegue
      con quelli accettati;
  11. certificato che non si verifica (senza FTP_TLS_INSECURE): uscita 3,
-     nulla toccato, mai un collegamento senza verifica.
+     nulla toccato, mai un collegamento senza verifica;
+ 12. server che per un po' non risponde: si aspetta e poi si carica;
+     se non torna entro il tempo dato, uscita 3 e nulla toccato; un
+     accesso rifiutato non si riprova.
 
 Uso: python3 scripts/prova-carica-aruba.py   (serve: pip install pyftpdlib pyopenssl)
 Exit 0 se tutte le prove passano.
@@ -528,10 +531,62 @@ def prova_11(b: Banco) -> None:
     verifica(not EVENTI, "nulla toccato sul server")
 
 
+def prova_12(b: Banco) -> None:
+    print("\n12. Server FTP che per un po' non risponde")
+    reset()
+    public = b.tmp / "p12"
+    v = base_v1()
+    scrivi_build(public, v)
+    semina_server(b, public)
+    v["index.html"] = b"home nuova"
+    scrivi_build(public, v)
+    vera = b.porta
+    spenta = porta_libera()
+    b.porta = spenta
+    try:
+        rc, out = lancia(b, public, "--attesa-server", "3", "--pausa-server", "1")
+        verifica(rc == 3 and "il server non risponde, riprovo" in out, "se non torna: uscita 3 dopo i tentativi", out)
+        verifica(not EVENTI, "nulla toccato sul server")
+
+        def riaccendi() -> None:
+            # il collegamento di controllo passa da qui; i dati vanno diretti
+            time.sleep(3)
+            srv = socket.create_server(("127.0.0.1", spenta))
+            while True:
+                try:
+                    c, _ = srv.accept()
+                except OSError:
+                    return
+                s = socket.create_connection(("127.0.0.1", vera))
+                for x, y in ((c, s), (s, c)):
+                    threading.Thread(target=inoltra, args=(x, y), daemon=True).start()
+
+        def inoltra(x: socket.socket, y: socket.socket) -> None:
+            try:
+                while d := x.recv(65536):
+                    y.sendall(d)
+            except OSError:
+                pass
+            finally:
+                try:
+                    y.shutdown(socket.SHUT_WR)
+                except OSError:
+                    pass
+
+        threading.Thread(target=riaccendi, daemon=True).start()
+        rc, out = lancia(b, public, "--attesa-server", "60", "--pausa-server", "1")
+        verifica(rc == 0 and "il server risponde di nuovo" in out, "quando torna, il caricamento riesce", out)
+        verifica(contenuto(b, "index.html") == b"home nuova", "sul server c'è la pagina nuova")
+    finally:
+        b.porta = vera
+    rc, out = lancia(b, public, "--attesa-server", "60", "--pausa-server", "1", password="sbagliata")
+    verifica(rc == 3 and "riprovo" not in out, "accesso rifiutato: nessuna attesa inutile", out)
+
+
 def main() -> int:
     b = Banco()
     try:
-        for prova in (prova_1, prova_2, prova_3, prova_4, prova_5, prova_6, prova_7, prova_8, prova_9, prova_10, prova_11):
+        for prova in (prova_1, prova_2, prova_3, prova_4, prova_5, prova_6, prova_7, prova_8, prova_9, prova_10, prova_11, prova_12):
             prova(b)
             # ogni prova riparte da un server vuoto
             for p in list(b.sito.iterdir()):
