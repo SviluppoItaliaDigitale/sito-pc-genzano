@@ -57,6 +57,7 @@ const visibili = (p) => p.$$eval('#arena-trovati a', (a) => a.filter((x) => x.of
     const campo = await p.evaluate(() => { const r = document.querySelector('#arena-campo').getBoundingClientRect(), nav = document.querySelector('.bottom-nav'), f = nav && nav.offsetHeight ? nav.getBoundingClientRect().top : innerHeight; const e = document.elementFromPoint(r.left + r.width / 2, r.top + r.height / 2); return { giu: r.bottom, f, h: r.height, libero: e && e.id === 'arena-campo' }; });
     ok(campo.giu < campo.f && campo.libero && campo.h >= 44, n + 'campo non subito visibile: ' + JSON.stringify(campo));
     await largo('iniziale');
+    ok(await p.evaluate(() => !/\d/.test(document.querySelector('#arena-conta').textContent + document.querySelector('#arena-tipo').textContent)), n + 'conteggio dell’inventario nella pagina iniziale (AGENTS.md § 5.5)');
     const tutti = await p.$$eval('#arena-griglia a', (a) => a.map((e) => e.dataset.gid));
     ok(tutti.length === TOT && new Set(tutti).size === TOT, n + `griglia con ${tutti.length} giochi su ${TOT}`);
     if (FOTO) await p.screenshot({ path: path.join(FOTO, `giochi-${w}.png`) });

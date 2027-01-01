@@ -199,11 +199,11 @@
       b.setAttribute("aria-pressed", on ? "true" : "false");
       b.classList.toggle("is-attivo", on);
     });
-    // Accanto a ogni scelta il numero dei giochi che darebbe: nessun vicolo cieco
+    // Accanto a ogni scelta il numero dei giochi che darebbe: nessun vicolo cieco. Senza ricerca niente numeri: il sito non pubblica conteggi dell'inventario
     ["tipo", "tema"].forEach(function (k) {
       [].forEach.call($("arena-" + k).options, function (o) {
         var n = quanti(esito.giochi, conFiltro(k, o.value));
-        o.textContent = (o.value ? nomeDi(k, o.value) : "Tutti") + " (" + n + ")";
+        o.textContent = (o.value ? nomeDi(k, o.value) : "Tutti") + (attiva ? " (" + n + ")" : "");
         o.disabled = !n && !!o.value && o.value !== stato[k];
       });
       $("arena-" + k).value = stato[k];
@@ -216,7 +216,7 @@
     document.querySelectorAll("[data-senza-ricerca]").forEach(function (e) { e.hidden = attiva; });
     $("arena-risultati").hidden = !attiva;
     if (attiva) { avvisa(esito, trovati); riempi($("arena-trovati"), trovati); } else $("arena-trovati").textContent = "";
-    $("arena-conta").textContent = !attiva ? giochiScritti(ELENCO.giochi.length) + " e attività fra cui cercare"
+    $("arena-conta").textContent = !attiva ? "Giochi e attività per tutte le età"
       : trovati.length ? giochiScritti(trovati.length) + (trovati.length === 1 ? " trovato" : " trovati") : "Nessun gioco trovato";
     scriviIndirizzo();
   }
@@ -255,6 +255,7 @@
       if (!confirm("Sei sicuro di voler azzerare tutti i progressi e i badge ottenuti?")) return;
       GP.reset();
       render();
+      aggiorna(); // anche le schede trovate con la ricerca mostrano i badge
     });
   }
 
