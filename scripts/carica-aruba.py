@@ -322,7 +322,9 @@ class Server:
                 return ftp
             except ftplib.all_errors as e:
                 ultimo = f"{type(e).__name__}: {e}"
-                rete = not isinstance(e, (ftplib.error_perm, ssl.SSLError))
+                # una caduta durante il negoziato TLS (SSLEOFError) è rete,
+                # un certificato che non si verifica no
+                rete = not isinstance(e, (ftplib.error_perm, ssl.SSLCertVerificationError))
                 try:
                     ftp.close()
                 except Exception:

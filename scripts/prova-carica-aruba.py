@@ -528,6 +528,7 @@ def prova_11(b: Banco) -> None:
     scrivi_build(public, base_v1())
     rc, out = lancia(b, public, insicuro=False)
     verifica(rc == 3, "uscita 3: collegamento rifiutato, ripiego ammesso", out)
+    verifica("riprovo" not in out, "un certificato non valido non si riprova", out)
     verifica(not EVENTI, "nulla toccato sul server")
 
 
@@ -547,6 +548,28 @@ def prova_12(b: Banco) -> None:
         rc, out = lancia(b, public, "--attesa-server", "3", "--pausa-server", "1")
         verifica(rc == 3 and "il server non risponde, riprovo" in out, "se non torna: uscita 3 dopo i tentativi", out)
         verifica(not EVENTI, "nulla toccato sul server")
+
+        # server che accetta e cade durante il negoziato TLS: è rete, si riprova
+        muto = porta_libera()
+        finto = socket.create_server(("127.0.0.1", muto))
+
+        def cade_nel_tls() -> None:
+            while True:
+                try:
+                    c, _ = finto.accept()
+                except OSError:
+                    return
+                c.sendall(b"220 pronto\r\n")
+                c.recv(1024)
+                c.sendall(b"234 AUTH TLS ok\r\n")
+                c.close()
+
+        threading.Thread(target=cade_nel_tls, daemon=True).start()
+        b.porta = muto
+        rc, out = lancia(b, public, "--attesa-server", "3", "--pausa-server", "1")
+        verifica(rc == 3 and "riprovo" in out, "caduta durante il TLS: si riprova", out)
+        finto.close()
+        b.porta = spenta
 
         def riaccendi() -> None:
             # il collegamento di controllo passa da qui; i dati vanno diretti
