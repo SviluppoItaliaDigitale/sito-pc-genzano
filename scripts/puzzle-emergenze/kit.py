@@ -541,7 +541,7 @@ def porta(x, y, w=40, h=78, c='#7a4a2c'):
     return rett(x - 5, y - h - 5, w + 10, h + 5, '#efe4cd', 2) + rett(x, y - h, w, h, c) + rett(x + 5, y - h + 7, w / 2 - 8, h * .38, scuro(c, .22), 2) + rett(x + w / 2 + 3, y - h + 7, w / 2 - 8, h * .38, scuro(c, .22), 2) + rett(x + 5, y - h * .48, w / 2 - 8, h * .4, scuro(c, .22), 2) + rett(x + w / 2 + 3, y - h * .48, w / 2 - 8, h * .4, scuro(c, .22), 2) + cer(x + w / 2 + 5, y - h * .48, 2.8, '#f0c96a')
 
 
-def casa(x, y, w=190, piani=2, c='#eccb9a', tc='#c0603f', pers='#4c7a55', luci=0, col=None, conporta=True, camino=True):
+def casa(x, y, w=190, piani=2, c='#eccb9a', tc='#c0603f', pers='#4c7a55', luci=0, col=None, conporta=True, camino=True, fiori=True):
     h = piani * 78 + 14
     s = ombra(x + w / 2 + 12, y + 2, w * .62, 11, .3)
     s += rett(x, y - h, w, h, sfuma([(0, chiaro(c, .16)), (1, c)], 0, 0, 1, 1)) + rett(x + w * .86, y - h, w * .14, h, scuro(c, .2), o=.45) + rett(x, y - 15, w, 15, scuro(c, .28))
@@ -553,7 +553,7 @@ def casa(x, y, w=190, piani=2, c='#eccb9a', tc='#c0603f', pers='#4c7a55', luci=0
             if r == 0 and conporta and k == col // 2:
                 s += porta(x + p * (k + .5) - 20, y, 40, 72, R.choice(['#7a4a2c', '#2f5d72', '#5a6b3a']))
                 continue
-            s += finestra(x + p * (k + .5) - 14, y - 78 * r - 64, 28, 38, pers, R.random() < luci, r > 0)
+            s += finestra(x + p * (k + .5) - 14, y - 78 * r - 64, 28, 38, pers, R.random() < luci, fiori and r > 0)
     if camino:
         s += rett(x + w * .68, y - h - 66, 22, 44, '#b98058') + rett(x + w * .68 - 4, y - h - 71, 30, 9, '#8c5a3a', 2)
     return s + tetto(x, y - h, w, 50, tc)
