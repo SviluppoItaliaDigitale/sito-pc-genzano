@@ -1,0 +1,58 @@
+== 2027-04-13-limiti-soccorso-vulcani-video.mp4
+DA RIASCOLTARE   0.25 parole 1.00 fonemi 0.92 | Possiamo fermare un’eruzione? No.
+      fonemi: fermare: E→I; eruzione: R→d
+DA RIASCOLTARE   4.47 parole 1.00 fonemi 0.97 | Possiamo sorvegliare il
+vulcano, studiare i segnali
+      fonemi: il: Il→∅
+DA RIASCOLTARE   7.23 parole 1.00 fonemi 0.92 | della sua attività e
+preparare la popolazione.
+      fonemi: della: ∅→alI; popolazione: O→U
+DA RIASCOLTARE  10.18 parole 0.91 fonemi 0.95 | Nel marzo 1944, il Vesuvio
+ha prodotto colate di lava,
+      sentito: Nel marzo 1944 il Vesuvio ha prodotto colate di lava e sovrapposizioni.
+      differenze: [([], ['e', 'sovrapposizioni'])]
+      fonemi: Nel: ∅→I; prodotto: O→Uk; lava: ∅→IS
+DA RIASCOLTARE  14.06 parole 1.00 fonemi 0.96 | esplosioni e ricaduta di ceneri.
+      fonemi: esplosioni: ∅→a
+DA RIASCOLTARE  16.40 parole 0.93 fonemi 0.89 | Oggi strumenti molto
+più avanzati aiutano gli
+      sentito: Oggi strumenti molto più avanzati aiutano gli strumenti.
+      differenze: [([], ['strumenti'])]
+      fonemi: Oggi: O→al; avanzati: ʦ→S; gli: ʎ→l
+DA RIASCOLTARE  19.08 parole 0.93 fonemi 0.95 | studiosi a osservare i
+cambiamenti del vulcano.
+      sentito: gli studiosi a osservare i cambiamenti del vulcano.
+      differenze: [([], ['gli'])]
+      fonemi: studiosi: ∅→OlI
+OK   22.08 parole 1.00 fonemi 0.97 | Ma non possono indicarci
+con certezza l’istante e
+DA RIASCOLTARE  25.28 parole 0.92 fonemi 0.96 | tutte le caratteristiche
+della prossima eruzione.
+      sentito: e tutte le caratteristiche della prossima eruzione.
+      differenze: [([], ['e'])]
+      fonemi: tutte: ∅→E; eruzione: E→I
+OK   28.22 parole 1.00 fonemi 1.00 | I flussi piroclastici sono
+miscele molto calde di
+DA RIASCOLTARE  30.88 parole 0.93 fonemi 0.91 | gas e frammenti che possono
+muoversi rapidamente.
+      sentito: di gas e frammenti che possono muoversi rapidamente.
+      differenze: [([], ['di'])]
+      fonemi: gas: ∅→dEdI; frammenti: E→I; muoversi: U→∅
+DA RIASCOLTARE  34.67 parole 1.00 fonemi 0.96 | In queste condizioni il soccorso
+diretto può non essere possibile.
+      fonemi: soccorso: O→U; diretto: ∅→k; può: ∅→a
+DA RIASCOLTARE  39.02 parole 1.00 fonemi 0.84 | Ecco perché, nelle zone esposte,
+      fonemi: perché: pE→b; nelle: E→I; zone: ʣ→ʦ
+DA RIASCOLTARE  40.96 parole 1.00 fonemi 0.97 | il piano di protezione civile
+prevede l’allontanamento preventivo.
+      fonemi: il: ∅→StE
+DA RIASCOLTARE  45.61 parole 0.94 fonemi 0.95 | Conoscere il proprio piano
+comunale e seguire le
+      sentito: conoscere il proprio piano comunale e seguire le intercettazioni.
+      differenze: [([], ['intercettazioni'])]
+      fonemi: seguire: U→∅; seguire: R→d
+DA RIASCOLTARE  48.81 parole 0.92 fonemi 0.94 | indicazioni ufficiali è
+la strategia essenziale.
+      sentito: le indicazioni ufficiali è la strategia essenziale.
+      differenze: [([], ['le'])]
+      fonemi: indicazioni: ∅→Ela; strategia: ∅→I; essenziale: ∅→N
