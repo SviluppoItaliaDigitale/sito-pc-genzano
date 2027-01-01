@@ -1,7 +1,8 @@
-"""Le prime otto scene della Protezione Civile di Genzano di Roma (divisa rossa e blu, mezzi rossi e fuoristrada verde, dalle foto dei volontari).
+"""Le scene della Protezione Civile di Genzano di Roma (divisa rossa e blu, mezzi rossi e fuoristrada verde, dalle foto dei volontari).
 Regole: volontari con i dispositivi di protezione giusti, nessuno dirige il traffico, nessuno nell'acqua, pubblico lontano dal pericolo."""
 from scene_pc_pezzi import *  # noqa: F403
 from scene_pc_rischi import blackout, calore, frana, gas, maremoto, neve, vento, vulcano
+from scene_pc_lavoro import acqua, attesa, coc, dronevolo, fiume, radioemergenza, scuola, strada
 
 
 def alluvione():
@@ -393,5 +394,6 @@ def addestramento():
 
 
 SCENE = {'alluvione': alluvione, 'terremoto': terremoto, 'incendio': incendio, 'temporali': temporali, 'ricerca': ricerca, 'campo': campo, 'zaino': zaino, 'addestramento': addestramento,
-         'frana': frana, 'neve': neve, 'vento': vento, 'calore': calore, 'blackout': blackout, 'maremoto': maremoto, 'vulcano': vulcano, 'gas': gas}
+         'frana': frana, 'neve': neve, 'vento': vento, 'calore': calore, 'blackout': blackout, 'maremoto': maremoto, 'vulcano': vulcano, 'gas': gas,
+         'scuola': scuola, 'attesa': attesa, 'coc': coc, 'strada': strada}
 COPERTINA = {'scena': 'ricerca', 'su': 200, 'tavolo': '#dfe6ee', 'pezzi': '[[1, 1, -60, -40, -.14], [2, 3, 40, -50, .1], [1, 5, -50, 30, -.12]]'}
