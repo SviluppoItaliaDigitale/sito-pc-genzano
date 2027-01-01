@@ -95,6 +95,22 @@ def scrivi_pdf(d, ente, radice, uscita, data):
             pg.goto(f.as_uri())
             pg.emulate_media(media='print')
             pg.evaluate('document.fonts.ready')
+            # Con un carattere più largo una carta piena può uscire di una riga: solo quella scende fino a 11 punti e stringe gli spazi.
+            strette = pg.evaluate("""() => [...document.querySelectorAll('.carta')].filter(x => {
+                let f = 12;
+                while (x.scrollHeight > x.clientHeight + 1 && f > 11) {
+                    f -= .25;
+                    x.querySelectorAll('li').forEach(e => e.style.fontSize = f + 'pt');
+                    x.querySelectorAll('.domanda').forEach(e => e.style.fontSize = (f + .5) + 'pt');
+                }
+                if (x.scrollHeight > x.clientHeight + 1) {
+                    x.querySelectorAll('li').forEach(e => { e.style.marginBottom = '.8mm'; e.style.lineHeight = 1.15; });
+                    x.querySelectorAll('h3').forEach(e => { e.style.fontSize = '13.5pt'; e.style.marginTop = '1.4mm'; });
+                }
+                return f < 12;
+            }).map(x => x.querySelector('h3')?.textContent)""")
+            if strette:
+                print('carte con il testo più piccolo:', ', '.join(map(str, strette)))
             # Niente deve uscire dal suo foglio, dalla carta o dal cartoncino.
             fuori = pg.evaluate("""() => [...document.querySelectorAll('.foglio,.carta,.gioco,.fianco')].filter(x =>
                 x.scrollHeight > x.clientHeight + 1 || x.scrollWidth > x.clientWidth + 1)

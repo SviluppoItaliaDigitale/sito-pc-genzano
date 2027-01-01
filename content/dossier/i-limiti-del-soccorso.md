@@ -602,7 +602,7 @@ Fonti del capitolo: [ISPRA, sversamenti di petrolio (PDF)](https://www.isprambie
 
 ### Che cosa è successo
 
-Alle 3.01 di una domenica notte una linea elettrica in Svizzera tocca un albero e si stacca. Alle 3.25 ne cade un'altra. L'Italia resta isolata dall'Europa e **due minuti e mezzo dopo** la rete crolla. Il Nord torna in gran parte acceso prima delle 8, il Centro verso mezzogiorno, la Sicilia solo alle 21.40.
+Alle 3.01 di una domenica notte una linea elettrica in Svizzera tocca un albero e si stacca. Alle 3.25 ne cade un'altra. L'Italia resta isolata dall'Europa e **due minuti e mezzo dopo** la rete crolla. Resta accesa la Sardegna. Il Nord torna in gran parte acceso prima delle 8, il Centro verso mezzogiorno, la Sicilia solo alle 21.40.
 
 Durante la riaccensione si fermano anche alcune reti di telecomunicazione, fra cui quelle di Roma e Firenze.
 
@@ -614,7 +614,7 @@ I gestori sanno riaccendere la rete un pezzo alla volta. Per le emergenze esisto
 
 Le radio collegano chi lavora nei soccorsi. Non sostituiscono i telefoni di tutti. E nessuno può portare un generatore in ogni casa: per un guasto improvviso non c'è preavviso, nemmeno per chi vive grazie a un apparecchio elettrico.
 
-> **Che cosa puoi fare tu.** Tieni pronti una torcia, una radio a pile e una batteria carica per il telefono. Usa il cellulare solo se serve. Non accendere in casa o in garage generatori, bracieri, barbecue o fornelli da campeggio: producono **monossido di carbonio**, un gas senza odore che uccide. Se in casa c'è un apparecchio salvavita, chiedi oggi al medico e al fornitore quanto dura la batteria e che cosa fare quando finisce. Se c'è pericolo per una persona chiama il **112**.
+> **Che cosa puoi fare tu.** Tieni pronti una torcia, una radio a pile e una batteria carica per il telefono. Usa il cellulare solo se serve. Non accendere in casa bracieri, barbecue o fornelli da campeggio. Il generatore portatile sta solo all'aperto, lontano da finestre, porte e prese d'aria: mai in garage, nemmeno con la porta aperta. Producono tutti **monossido di carbonio**, un gas senza odore che uccide. Se in casa c'è un apparecchio salvavita, chiedi oggi al medico e al fornitore quanto dura la batteria e che cosa fare quando finisce. Se c'è pericolo per una persona chiama il **112**.
 
 ---
 
