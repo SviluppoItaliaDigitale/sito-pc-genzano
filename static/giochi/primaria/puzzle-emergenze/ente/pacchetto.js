@@ -111,7 +111,7 @@ window.PUZZLE_ENTE = {
       consiglio: 'Se in famiglia avete un drone, non fatelo volare dove c’è un’emergenza: lì lavorano i soccorritori. Serve il permesso di chi guida i soccorsi.',
       fonte: { nome: 'ENAC, Programma di studio per piloti di droni A1/A3 (PDF)', url: 'https://www.enac.gov.it/app/uploads/2025/03/syllabus-A1-A3-2024-finale-REV-1.pdf' } },
     { id: 'fiume', titolo: 'Controllo del fiume', gruppo: 'squadra',
-      alt: 'Due operai del Comune tolgono rami e rifiuti dalla riva di un piccolo fiume. Sull’altra sponda due volontari leggono l’asta che misura l’altezza dell’acqua. Un nonno e una bambina, dietro la staccionata, telefonano per segnalare i rami. Nell’acqua nuotano le anatre.',
+      alt: 'Due operai del Comune tolgono rami e rifiuti dalla riva di un piccolo fiume. Sull’altra sponda due volontari leggono l’asta che misura l’altezza dell’acqua. Dietro la staccionata un nonno, con una bambina, telefona per segnalare i rami. Nell’acqua nuotano le anatre.',
       consiglio: 'Se vedi un tombino intasato, rifiuti abbandonati o rami che bloccano un corso d’acqua, dillo a un adulto: potete segnalarlo al Comune. Quando piove forte resta lontano da argini e ponti.',
       fonte: { nome: 'Io non rischio, Alluvione: cosa fare', url: 'https://iononrischio.protezionecivile.gov.it/it/preparati/alluvione/cosa-fare/' } }
   ]

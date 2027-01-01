@@ -44,7 +44,7 @@ def frana():
     s += vol(1000, 1176, 1.1, {**CASCO, 'sg': .6, 'cap': 'castano', 'barba': 'castano', 'umore': 'parla'}, GU, bd=((54, -204), (92, -236), 'aperta', -30, -1))
     s += gente(1146, 1180, 1.02, '#e0ad3e', '#5a4a3c', 0, 'caschetto', 'rosso', -.5) + bimbo(1234, 1184, .72, '#3a78b0', '#7a4a5c', 0, 'corto', 'rosso', -.5, bs=((-38, -196), (-52, -214), 'presa', 170, 1)) + gr(cane(0, 0, .86, True, '#8a5f3c', None), 1400, 1180)
     s += gente(1520, 1186, 1.04, '#5b7f6a', '#4a5a7d', 3, 'rasato', 'grigio', -.5, {'anziano': True}, bd=((48, -184), (54, -134), 'presa', 90, -1), davanti=linea([(54, -128), (60, 0)], '#7a4a2c', 7))
-    s += sacca(860, 1184, 1, '#3a78b0') + farfalla(620, 1040, '#ffffff') + farfalla(1090, 1060, '#f0c02f', 1.1) + sasso(70, 1150, 1.2) + cespuglio(60, 1060, .9, '#5c9a48', '#e04848')
+    s += sacca(860, 1184, 1, '#3a78b0') + farfalla(620, 1040, '#ffffff') + farfalla(860, 1010, '#f0c02f', 1.1) + sasso(70, 1150, 1.2) + cespuglio(60, 1060, .9, '#5c9a48', '#e04848')
     return documento(s)
 
 
@@ -278,7 +278,7 @@ def maremoto():
     s += vol(1000, 1176, 1.06, {**CASCO, 'sg': .5, 'cap': 'castano', 'barba': 'castano', 'umore': 'parla'}, GU, bd=PUNTA_D, **CAMMINA)
     s += gente(680, 1180, 1.02, '#ffffff', '#3a78b0', 0, 'coda', 'castano', .5, {'copri': 'paglia', 'copri_c': '#d3402f'}, {'manica': 'corta'}, **CAMMINA, bd=((46, -188), (60, -152), 'presa', 60, -1)) + bimbo(780, 1184, .74, '#f0c02f', '#d3402f', 0, 'corto', 'castano', .5, None, {'manica': 'corta'}, **CAMMINA, bs=((-40, -198), (-52, -222), 'presa', 170, 1))
     s += gente(1190, 1184, 1.02, '#4e8f57', '#c9b48a', 3, 'rasato', 'nero', .5, None, {'manica': 'corta'}, **CAMMINA, bd=((46, -188), (60, -152), 'presa', 60, -1)) + bimbo(1290, 1188, .74, '#e9a0b8', '#7d6ac0', 3, 'ricci', 'nero', .5, None, {'manica': 'corta'}, **CAMMINA, bs=((-40, -198), (-52, -222), 'presa', 170, 1))
-    s += gr(cane(0, 0, .9, pett=None, c='#8a5f3c'), 1440, 1180) + gente(1330, 842, .62, '#d98a3a', '#33476b', 1, 'lungo', 'nero', -.5, None, {'manica': 'corta'}, **CAMMINA_S) + gente(1240, 832, .62, '#3f84c4', '#5a4a3c', 0, 'corto', 'grigio', -.5, {'anziano': True}, {'manica': 'corta'}, **CAMMINA_S) + gente(1330, 612, .46, '#8f5f8c', '#33476b', 2, 'coda', 'nero', .5, **CAMMINA) + bimbo(1290, 616, .34, '#f0c02f', '#3a78b0', 2, 'corto', 'nero', .5, **CAMMINA)
+    s += gr(cane(0, 0, .9, pett=None, c='#8a5f3c'), 1398, 1180) + gente(1330, 842, .62, '#d98a3a', '#33476b', 1, 'lungo', 'nero', -.5, None, {'manica': 'corta'}, **CAMMINA_S) + gente(1240, 832, .62, '#3f84c4', '#5a4a3c', 0, 'corto', 'grigio', -.5, {'anziano': True}, {'manica': 'corta'}, **CAMMINA_S) + gente(1330, 612, .46, '#8f5f8c', '#33476b', 2, 'coda', 'nero', .5, **CAMMINA) + bimbo(1290, 616, .34, '#f0c02f', '#3a78b0', 2, 'corto', 'nero', .5, **CAMMINA)
     s += gr(poli([(0, 0), (150, 0), (120, 70), (-40, 70)], '#3a78b0') + P('M-9 17H143M-20 36H134M-30 54H126', 'none', s='#ffffff', w=7), 90, 1050) + gr(poli([(0, 0), (150, 0), (160, 70), (0, 70)], '#f0c02f') + P('M30 0L30 70M70 0L74 70M110 0L118 70', 'none', s='#d3402f', w=9), 350, 1070) + sacca(300, 1100, .8, '#d9607a') + erba(860, 1120, 960, 1196, 10, '#6ba548', ('#ffffff',)) + erba(1500, 1040, 1600, 1196, 16, '#6ba548', ('#ffffff', '#f0c02f')) + farfalla(1540, 1000, '#ffffff', 1)
     return documento(s)
 
