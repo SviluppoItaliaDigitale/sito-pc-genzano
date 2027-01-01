@@ -1,4 +1,7 @@
 ---
+# RITIRATO il 1° gennaio 2027 su decisione di Alessandro: NON PUBBLICARE.
+# Numeri fermi al 13 novembre 2026 (232 interventi); il bilancio valido è 2027-01-01-interventi-2026-in-numeri (265).
+# Copertina e codici QR stanno nella cartella con lo stesso nome.
 title: "Il 2026 del Gruppo: un anno di interventi raccontato con i numeri"
 date: 2027-01-08
 description: "Incendi, alberi caduti, maltempo, eventi in piazza: il 2026 del Gruppo Comunale con i dati del registro interventi dal 4 aprile al 13 novembre."
@@ -18,7 +21,7 @@ social_punti:
   - "87 per incendi e 66 per alberi e rami su suolo pubblico."
   - "35 volontari usciti almeno una volta, 675 ore di intervento."
   - "I numeri aggiornati sono negli open data del sito."
-draft: false
+draft: true
 ---
 
 Il 2026 è stato il primo anno con il nuovo gestionale degli interventi, in uso dal 4 aprile. Da quel giorno ogni uscita del Gruppo ha una scheda, e i dati aggregati e anonimi sono pubblicati negli [open data del sito](/open-data/). Questo bilancio li usa così come sono.
