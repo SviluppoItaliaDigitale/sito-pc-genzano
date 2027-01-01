@@ -10,7 +10,7 @@ toc: true
 # Schema.org HowTo — 3 step PRIMA/DURANTE/DOPO per rich result Google.
 # Aggiunto 12 maggio 2026.
 howto_prima: "Informati sullo stato di allerta consultando la pagina Allerte Meteo. Verifica che tombini e caditoie vicino casa siano liberi da foglie e detriti. Metti in sicurezza auto e beni che si trovano in locali interrati o a rischio allagamento. Non lasciare oggetti di valore in cantine o garage a rischio. Tieni pronto il kit di emergenza. Individua le zone più sicure dell'abitazione (i piani alti)."
-howto_durante: "Se sei in casa, chiudi il gas e stacca la corrente solo se puoi farlo senza rischi, con mani e piedi asciutti; se l'acqua è già vicina al contatore o al quadro, non avvicinarti. Spostati ai piani alti della casa. NON scendere mai in cantine, garage o locali interrati. Tieni chiuse le porte che danno verso i locali più bassi per rallentare l'ingresso dell'acqua. Se sei all'aperto, allontanati dai corsi d'acqua, dai fossi, dai ponti e dalle zone depresse. Non attraversare mai strade allagate, né a piedi né in auto."
+howto_durante: "Se sei in casa, chiudi il gas e stacca la corrente solo se puoi farlo senza rischi, con mani e piedi asciutti; se l'acqua è già vicina alla valvola del gas, al contatore o al quadro, non avvicinarti. Spostati ai piani alti della casa. NON scendere mai in cantine, garage o locali interrati. Tieni chiuse le porte che danno verso i locali più bassi per rallentare l'ingresso dell'acqua. Se sei all'aperto, allontanati dai corsi d'acqua, dai fossi, dai ponti e dalle zone depresse. Non attraversare mai strade allagate, né a piedi né in auto."
 howto_dopo: "Non rientrare in casa finché le autorità non lo autorizzano. Non entrare in locali allagati dove sono presenti impianti elettrici. Bevi l'acqua del rubinetto solo se ordinanze o avvisi del Comune non lo vietano. Fai attenzione alle strade che potrebbero essere state danneggiate o rese scivolose dal fango. Segnala al 112 situazioni di pericolo (smottamenti, strade interrotte, persone in difficoltà). Fotografa i danni prima di pulire: le foto possono servire per la segnalazione dei danni al Comune. Non mangiare cibi che sono stati a contatto con l'acqua dell'alluvione. Prima di riattivare gas e impianto elettrico, se necessario chiedi il parere di un tecnico."
 versione_facile: "rischio-idrogeologico-facile"
 ---
@@ -18,7 +18,7 @@ Il rischio idrogeologico riguarda alluvioni, allagamenti, frane e smottamenti. P
 
 {{< emergenza-ora >}}
 
-**Gas e corrente.** Chiudi il gas e stacca la corrente solo se puoi farlo senza rischi e con mani e piedi asciutti. Se c'è acqua vicino al contatore o al quadro, o lungo il percorso, lasciali stare e sali ai piani alti.
+**Gas e corrente.** Chiudi il gas e stacca la corrente solo se puoi farlo senza rischi e con mani e piedi asciutti. Se c'è acqua vicino alla valvola del gas, al contatore o al quadro, o lungo il percorso, lasciali stare e sali ai piani alti.
 
 {{< video src="/video/2026-09-25-alluvione-forti-piogge-video.mp4"
           poster="/video/2026-09-25-alluvione-forti-piogge-video-poster.webp"
@@ -150,7 +150,7 @@ Come riconoscere i segnali di una frana e che cosa fare se la terra si muove: lo
 ## <i class="bi bi-exclamation-triangle-fill text-primary me-2" aria-hidden="true"></i>Cosa fare DURANTE l'evento {#cosa-fare-durante}
 **Se sei in casa:**
 
-- Chiudi il gas e stacca la corrente solo se puoi farlo senza rischi, con mani e piedi asciutti; se l'acqua è già vicina al contatore o al quadro, non avvicinarti.
+- Chiudi il gas e stacca la corrente solo se puoi farlo senza rischi, con mani e piedi asciutti; se l'acqua è già vicina alla valvola del gas, al contatore o al quadro, non avvicinarti.
 - **Spostati ai piani alti** della casa.
 - **Non scendere mai** in cantine, garage o locali interrati.
 - Tieni chiuse le porte verso i locali più bassi per rallentare l'ingresso dell'acqua.

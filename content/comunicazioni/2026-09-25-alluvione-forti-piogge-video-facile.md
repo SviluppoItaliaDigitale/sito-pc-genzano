@@ -52,7 +52,7 @@ Non dormire nei seminterrati. Se devi andare in un altro posto, scegli una strad
 
 **Non scendere in cantina o in garage per salvare le tue cose. Rischi la vita.** Sali ai piani alti. Non usare l'ascensore.
 
-Chiudi il gas e stacca la corrente solo se non corri rischi. Devi avere mani e piedi asciutti. Se c'è acqua vicino al contatore o per arrivarci, non andare. Sali ai piani alti. Non bere l'acqua del rubinetto: può essere sporca.
+Chiudi il gas e stacca la corrente solo se non corri rischi. Devi avere mani e piedi asciutti. Se c'è acqua vicino alla valvola del gas, vicino al contatore o per arrivarci, non andare. Sali ai piani alti. Non bere l'acqua del rubinetto: può essere sporca.
 
 Nel video la leva del gas è **di traverso** sul tubo: vuol dire chiuso. La tua leva è diversa? Chiedi prima come si chiude.
 

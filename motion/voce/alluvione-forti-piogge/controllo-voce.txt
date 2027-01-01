@@ -1,0 +1,51 @@
+== 2026-09-25-alluvione-forti-piogge-video.mp4
+OK    0.45 parole 1.00 fonemi 1.00 | Alluvione e forti piogge: come comportarsi.
+DA RIASCOLTARE   4.98 parole 1.00 fonemi 0.98 | In un’alluvione l’acqua può salire all’improvviso, anche di uno o due metri in pochi minuti.
+      fonemi: può: U→∅
+DA RIASCOLTARE  11.31 parole 0.82 fonemi 0.94 | I punti più pericolosi: in casa, cantine, seminterrati e piani terra.
+      sentito: I punti più pericolosi. In casa, cantine, seminterrati e pianiterra. Fuori.
+      differenze: [(['piani', 'terra'], ['pianiterra', 'fuori'])]
+      fonemi: seminterrati: E→∅; terra: ∅→fUORI
+DA RIASCOLTARE  17.96 parole 0.94 fonemi 0.90 | Fuori, sottopassi, argini, ponti e le zone più basse.
+      sentito: Sottopassi, argini, ponti e le zone più basse.
+      differenze: [(['fuori'], [])]
+      fonemi: Fuori: fUO→∅; ponti: p→b; zone: ʣ→ʦ
+OK   23.67 parole 1.00 fonemi 1.00 | Prima: informati sul piano di protezione civile del tuo Comune e segui le allerte.
+DA RIASCOLTARE  29.90 parole 1.00 fonemi 0.97 | Prepara il kit di emergenza, e non tenere oggetti di valore in cantina.
+      fonemi: kit: ∅→O; emergenza: ʦ→S
+DA RIASCOLTARE  35.57 parole 1.00 fonemi 0.94 | Con l’allerta, non dormire nei seminterrati.
+      fonemi: seminterrati: E→I
+DA RIASCOLTARE  39.98 parole 1.00 fonemi 0.96 | Se devi spostarti, scegli un percorso lontano dalle zone che si allagano.
+      fonemi: scegli: ʎ→l; zone: ʣ→ʦ
+DA RIASCOLTARE  45.27 parole 1.00 fonemi 0.95 | Se l’acqua arriva, non scendere in cantina o in garage per salvare le tue cose: rischi la vita.
+      fonemi: garage: a→E; garage: ∅→E
+OK   53.00 parole 1.00 fonemi 1.00 | Sali ai piani alti, senza ascensore.
+DA RIASCOLTARE  57.04 parole 0.95 fonemi 0.92 | Chiudi gas e corrente solo se il quadro è all’asciutto e lo raggiungi senza rischi, con mani e piedi asciutti.
+      sentito: Chiudi gassi e corrente solo, se il quadro è all 'asciutto e lo raggiungi senza rischi, con mani e piedi asciutti.
+      differenze: [(['gas'], ['gassi'])]
+      fonemi: Chiudi: k→h; senza: ʦ→S; asciutti: ∅→S; asciutti: ∅→altRIN
+DA RIASCOLTARE  66.43 parole 1.00 fonemi 0.94 | Altrimenti sali. Non bere l’acqua del rubinetto: potrebbe essere contaminata.
+      fonemi: Altrimenti: alt→∅; potrebbe: t→d
+OK   73.13 parole 1.00 fonemi 1.00 | Se sei all’aperto, allontanati dall’acqua:
+DA RIASCOLTARE  76.64 parole 1.00 fonemi 0.98 | per la velocità con cui scorre, anche pochi centimetri possono farti cadere.
+      fonemi: cadere: E→∅
+DA RIASCOLTARE  82.38 parole 1.00 fonemi 0.95 | Raggiungi un punto più alto, lontano da pendii e scarpate che possono franare.
+      fonemi: lontano: lO→RU; scarpate: E→I
+OK   87.77 parole 1.00 fonemi 0.96 | Non usare l’auto:
+DA RIASCOLTARE  89.50 parole 1.00 fonemi 0.96 | pochi centimetri d’acqua possono farti perdere il controllo o spegnere il motore.
+      fonemi: d: ̪I→∅; motore: E→I
+OK   94.78 parole 1.00 fonemi 1.00 | Evita sottopassi, argini e ponti.
+DA RIASCOLTARE  98.38 parole 1.00 fonemi 0.96 | Se puoi farlo senza rischi, aiuta gli anziani e le persone con disabilità del tuo palazzo.
+      fonemi: puoi: U→∅; senza: ʦ→S; gli: ʎ→l
+DA RIASCOLTARE 104.17 parole 1.00 fonemi 0.98 | Usa poco il cellulare: le linee libere servono ai soccorsi.
+      fonemi: soccorsi: O→U
+DA RIASCOLTARE 109.18 parole 1.00 fonemi 0.97 | Dopo, segui le indicazioni delle autorità prima di rientrare o spalare il fango.
+      fonemi: segui: G→b; le: E→a
+OK  114.71 parole 1.00 fonemi 1.00 | Stai lontano dalle strade allagate: possono nascondere buche e tombini aperti.
+DA RIASCOLTARE 120.43 parole 0.92 fonemi 0.95 | Bevi l’acqua del rubinetto solo se il Comune non lo vieta.
+      sentito: Bevi l 'acqua del robinetto solo se il comune non lo vieta.
+      differenze: [(['rubinetto'], ['robinetto'])]
+DA RIASCOLTARE 125.33 parole 1.00 fonemi 0.94 | Segui solo le fonti ufficiali. Genzano di Roma è nella zona di allerta F.
+      fonemi: solo: l→R; fonti: O→U; zona: ʣ→ʦ
+DA RIASCOLTARE 131.76 parole 1.00 fonemi 0.94 | In emergenza chiama il 112.
+      fonemi: emergenza: E→a
