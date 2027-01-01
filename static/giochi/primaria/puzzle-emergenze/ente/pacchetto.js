@@ -1,0 +1,3 @@
+window.PUZZLE_ENTE = { nome: 'Protezione Civile Genzano di Roma', cartella: 'ente/', versione: '20270101', logo: '/images/logo-pc-genzano.webp', carattere: '"Titillium Web", Arial, sans-serif',
+  micro: 'PROTEZIONE CIVILE GENZANO DI ROMA · www.protezionecivilegenzano.it · © {anno} · ', colori: { primo: '#003366', scuro: '#001f42', accento: '#ffbe2e', tenue: '#e8f0f8', cornice: '#003366', filo: '#ffbe2e', micro: 'rgba(255,255,255,.75)', tavolo: '#dfe6ee', segno: 'rgba(0,51,102,.35)' },
+  scene: [{ id: 'prova', titolo: 'Prova', alt: 'Prova', consiglio: 'c', fonte: { nome: 'f', url: 'https://www.iononrischio.it/' } }] };
