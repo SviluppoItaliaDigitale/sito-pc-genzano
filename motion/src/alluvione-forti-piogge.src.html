@@ -85,7 +85,7 @@ html[data-fmt="16x9"] #sub{bottom:78px!important}
 </style>
 </head>
 <body>
-<div id="stage" role="img" aria-label=""><div id="marchio" aria-hidden="true">PROTEZIONE CIVILE<small>GENZANO DI ROMA</small></div><div id="piede" aria-hidden="true">Gruppo Comunale Volontari di Protezione Civile · Genzano di Roma<i class="pt"> · </i><br><span>protezionecivilegenzano.it · © 2027</span></div>
+<div id="stage" role="img" aria-label=""><div id="marchio" aria-hidden="true">PROTEZIONE CIVILE<small>GENZANO DI ROMA</small></div><div id="piede" aria-hidden="true">Gruppo Comunale Volontari di Protezione Civile · Genzano di Roma<i class="pt"> · </i><br><span>protezionecivilegenzano.it · © <i id="anno" style="font-style:normal"></i></span></div>
   <div id="scene"></div>
   <div id="wipe"></div>
   <div id="bande"></div>
@@ -94,6 +94,7 @@ html[data-fmt="16x9"] #sub{bottom:78px!important}
 </div>
 <nav id="ui" aria-label="Formato"></nav>
 <button id="avvio" type="button">Tocca per avviare (con audio)</button>
+<script>document.getElementById('anno').textContent = new Intl.DateTimeFormat('it', { year: 'numeric', timeZone: 'Europe/Rome' }).format(new Date()); // anno del render, a Roma</script>
 <script>
 /* ===================== CONFIG — testi, tempi ===================== */
 /* Fonti: «Io non rischio — Alluvione: cosa fare» e «cosa sapere» (iononrischio.protezionecivile.it),
