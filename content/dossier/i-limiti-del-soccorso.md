@@ -666,7 +666,7 @@ Quella notte hanno lavorato insieme ospedali, ambulanze, vigili del fuoco e volo
 
 Un palazzo si svuota dalle scale. Un ospedale no: molte persone non camminano e alcune non possono restare senza una macchina nemmeno pochi minuti. E dopo manca l'ospedale. A Tivoli i reparti sono tornati in funzione dopo circa sei mesi; il pronto soccorso ha richiesto ancora più tempo.
 
-> **Che cosa puoi fare tu.** Quando entri in un ospedale guarda dove sono le uscite di sicurezza. Se vedi fumo o fiamme avvisa subito il personale. Se viene dato l'ordine di uscire, mantieni la calma e raggiungi l'uscita di sicurezza che ti indica il personale, senza correre e **senza usare gli ascensori**. Se sei ricoverato e non riesci a muoverti da solo, avvisa il personale e segui le sue indicazioni. Se l'incendio è nella tua stanza e puoi farlo, esci e chiudi la porta.
+> **Che cosa puoi fare tu.** Quando entri in un ospedale guarda dove sono le uscite di sicurezza. Se vedi fumo o fiamme avvisa subito il personale. Se viene dato l'ordine di uscire, mantieni la calma e raggiungi l'uscita di sicurezza che ti indica il personale, se è praticabile, senza correre e **senza usare gli ascensori**. Non attraversare il fumo: se la via è bloccata, avvisa il personale. Se sei ricoverato e non riesci a muoverti da solo, avvisa il personale e segui le sue indicazioni. Se l'incendio è nella tua stanza e puoi farlo in sicurezza, esci e chiudi la porta.
 
 ---
 
