@@ -61,8 +61,9 @@ def controlla(dati: dict) -> list:
         p, chi = percorso(g["url"]), g["id"]
         if p not in sul_disco and not any((REPO / "content" / p / n).exists() for n in ("_index.md", "index.md")):
             errori.append(f"{chi}: /{p}/ non esiste")
-        if g.get("img") and not (STATIC / "giochi" / g["img"]).resolve().exists():
-            errori.append(f"{chi}: manca l'immagine {g['img']}")
+        # Ogni scheda ha la sua illustrazione, mai il simbolo bianco su fondo blu (Alessandro, 01/01/2027)
+        if not g.get("img") or not (STATIC / "giochi" / g["img"]).resolve().exists():
+            errori.append(f"{chi}: manca l'illustrazione della scheda ({g.get('img') or 'campo img vuoto'})")
         mancano = [k for k in ("nome", "fascia", "eta", "anni", "filtri", "tipo", "temi", "testo", "parole", "icona") if not g.get(k) and k != "parole"]
         if mancano:
             errori.append(f"{chi}: campi vuoti: {', '.join(mancano)}")
@@ -93,6 +94,9 @@ def controlla(dati: dict) -> list:
         if g["fascia"] == "tutti" and fissi.get(g["url"]) != (piana(g["nome"]), piana(g["eta"])):
             errori.append(f"{g['id']}: la scheda in evidenza di /giochi/ dice {fissi.get(g['url'])}, l'elenco {(g['nome'], g['eta'])}")
 
+    errori += [f"{g['id']}: la scheda in evidenza di /giochi/ non mostra la sua illustrazione" for g in giochi
+               if g["fascia"] == "tutti" and f'src="{g["img"] if g.get("img") else "?"}"' not in arena]
+
     # Catalogo informativo: una scheda per ogni gioco di /giochi/, citata anche nella pagina del catalogo
     schede = {}
     for f in (REPO / "content/catalogo-giochi").glob("*.md"):
@@ -116,7 +120,7 @@ def prova(dati: dict) -> int:
         if percorso(g["url"]) in pagine() and not controlla({**dati, "giochi": dati["giochi"][:i] + dati["giochi"][i + 1:]}):
             print(f"NO  {g['id']} tolto dall'elenco e nessuno se ne accorge")
             falliti += 1
-    for campo, valore in (("url", "infanzia/non-esiste/"), ("nome", "Altro nome"), ("temi", ["inventato"]), ("img", "infanzia/x.jpg")):
+    for campo, valore in (("url", "infanzia/non-esiste/"), ("nome", "Altro nome"), ("temi", ["inventato"]), ("img", "infanzia/x.jpg"), ("img", "")):
         copia = json.loads(json.dumps(dati))
         copia["giochi"][0][campo] = valore
         if not controlla(copia):
