@@ -168,7 +168,7 @@ Fonti del capitolo: [Dipartimento della Protezione Civile, terremoto Centro Ital
 
 ### Che cosa è successo
 
-Alle 16.43 del 18 gennaio 2017 una valanga investe l'hotel Rigopiano, dove ci sono 40 persone. Le strade sono chiuse dalla neve e gli elicotteri non possono volare. La prima squadra parte nella notte e arriva **con gli sci** alle 4.30 del mattino. Undici persone si salvano, **29 muoiono**. Le ricerche durano una settimana.
+Alle 16.43 del 18 gennaio 2017 una valanga investe l'hotel Rigopiano. Lì ci sono 40 persone, tra ospiti e personale. Le strade sono chiuse dalla neve e gli elicotteri non possono volare. La prima squadra parte nella notte e arriva **con gli sci** alle 4.30 del mattino. Undici persone si salvano, **29 muoiono**. Le ricerche durano una settimana.
 
 ### Che cosa si sa fare oggi
 
@@ -176,9 +176,9 @@ Il Soccorso Alpino, i Vigili del fuoco e la Guardia di finanza usano cani, sonde
 
 ### Dove si ferma il soccorso
 
-Uno studio svizzero su 1.643 persone sepolte fra il 1981 e il 2020 dà la misura del problema. Se chi è sotto viene liberato entro dieci minuti sopravvive nel **91%** dei casi. Fra dieci e trenta minuti la quota scende al **31%**. Quasi nessuna squadra può arrivare così in fretta: i primi soccorritori sono i compagni di gita.
+Uno studio svizzero dà la misura del problema. Riguarda 1.643 persone rimaste con testa e torace sotto la neve fra il 1981 e il 2020. Per chi viene liberato entro dieci minuti la probabilità stimata di sopravvivere è del **91%**. Fra dieci e trenta minuti scende al **31%**. Quasi nessuna squadra può arrivare così in fretta: i primi soccorritori sono i compagni di gita. Questi tempi non sono una scadenza: le ricerche continuano anche dopo.
 
-> **Che cosa puoi fare tu.** Prima di uscire leggi il bollettino valanghe: il pericolo va da 1 a 5. Porta ARTVA, pala e sonda, e impara a usarli con una guida o un corso. Se una valanga prende qualcuno chiama subito il **112** e di' dove sei. Cerca solo se puoi farlo senza finire sotto un nuovo distacco. Se trovi la persona, liberala in modo che possa respirare.
+> **Che cosa puoi fare tu.** Prima di uscire leggi il bollettino valanghe: il pericolo va da 1 a 5. Indossa l'ARTVA, acceso in trasmissione. Porta pala e sonda, e impara a usarli con una guida o un corso. Se una valanga prende qualcuno chiama subito il **112** e di' dove sei. Cerca solo se puoi farlo senza finire sotto un nuovo distacco. Se trovi la persona, liberala in modo che possa respirare.
 
 ---
 
