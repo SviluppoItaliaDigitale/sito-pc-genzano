@@ -410,8 +410,5 @@ def addestramento():
     return documento(s)
 
 
-def copertina(leggi):
-    return ''
-
-
 SCENE = {'alluvione': alluvione, 'terremoto': terremoto, 'incendio': incendio, 'temporali': temporali, 'ricerca': ricerca, 'campo': campo, 'zaino': zaino, 'addestramento': addestramento}
+COPERTINA = {'scena': 'ricerca', 'su': 200, 'tavolo': '#dfe6ee', 'pezzi': '[[1, 1, -60, -40, -.14], [2, 3, 40, -50, .1], [1, 5, -50, 30, -.12]]'}

@@ -200,7 +200,7 @@ def testa(x, y, rot=0, sg=0, pelle='#f2c6a0', cap='bruno', taglio='corto', copri
     g = sg * 9
     s = ''
     if taglio == 'lungo':
-        s += P('M-27 -6C-32 -38 32 -38 27 -6C31 18 29 34 23 40C10 46 -10 46 -23 40C-29 34 -31 18 -27 -6Z', hs)
+        s += P('M-27 -6C-32 -38 32 -38 27 -6C31 18 29 34 23 40C10 46 -10 46 -23 40C-29 34 -31 18 -27 -6Z', hs) + P('M-9.5 18H9.5L11 40Q0 47 -11 40Z', scuro(pelle, .16))
     if taglio == 'caschetto':
         s += P('M-28 -4C-32 -38 32 -38 28 -4C31 12 28 20 24 23L-24 23C-28 20 -31 12 -28 -4Z', hs)
     if taglio == 'coda':
@@ -781,7 +781,7 @@ def quadro(x, y, w, h, dentro, c='#8a5f3c'):
 def libreria(x, y, w, h, piani=4, c='#a4703f'):
     s = ombra(x + w / 2, y + 2, w * .56, 9, .3) + rett(x, y - h, w, h, scuro(c, .28), 4) + rett(x, y - h, w, 9, c, 3)
     p = h / piani
-    tinte = ['#c8443c', '#3a78b0', '#e0ad3e', '#4e8f57', '#7b5a46', '#e9e2d2', '#2f5d72', '#d9805a', '#8fb5cf']
+    tinte = ['#c8443c', '#3a78b0', '#e0ad3e', '#4e8f57', '#7b5a46', '#e9e2d2', '#2f5d72', '#a8433f', '#8fb5cf']
     for k in range(piani):
         yb = y - h + p * (k + 1) - 7
         s += rett(x + 7, yb, w - 14, 7, c)
@@ -862,3 +862,104 @@ def telefono(x, y, s=1, rot=0, testo=None, c='#22262e'):
 
 def radio(x, y, s=1, rot=0, c='#22262e'):
     return gr(rett(-3, -40, 5, 22, '#15171c', 2) + rett(-9, -20, 18, 38, c, 4) + rett(-6, -15, 12, 9, '#9fd4a8', 1) + P('M-5 0h10M-5 4h10M-5 8h10', 'none', s='#59616e', w=1.8) + cer(6, -22, 2.6, '#e2452b'), x, y, s, rot)
+
+
+# ---- soccorso sanitario e corsi
+def ambulanza(x, y, s=1, flip=False, c='#f7ee86', c2='#1f9fd8', c3='#003f85', rosso='#d3202a', scritta1=None, logo='', acceso=True, portelloni=False):
+    """Ambulanza di fianco, muso a destra, lunga circa 620. «logo» è un pezzo di SVG già pronto, mai girato."""
+    o = scuro(c, .2)
+    b = ombra(310, 2, 350, 20, .5)
+    b += P('M6 -60L6 -262Q8 -288 34 -290L400 -292C440 -292 470 -262 500 -206L584 -176Q612 -166 614 -132L616 -60Z', o) + P('M6 -70L6 -262Q8 -288 34 -290L400 -292C438 -292 466 -262 494 -204L578 -174Q604 -164 606 -136L600 -76Z', c)
+    b += P('M6 -270Q10 -288 34 -290L400 -292C414 -292 428 -288 440 -279L6 -272Z', chiaro(c, .6))
+    b += rett(6, -138, 602, 20, rosso) + rett(6, -116, 604, 9, c3)
+    b += ''.join(P(f'M{k} -272l26 0l-52 134l-26 0Z', col) for k, col in ((96, c2), (130, c3), (164, c2))) + ''.join(P(f'M{k} -107l20 0l-18 47l-20 0Z', col) for k, col in ((70, c2), (98, c3)))
+    b += vetro([(196, -184), (196, -252), (300, -252), (300, -184)], '#d8ecf6', '#8db9d2') + vetro([(392, -176), (392, -256), (424, -256), (424, -176)]) + vetro([(434, -176), (434, -256), (446, -250), (486, -196), (486, -176)])
+    st = ''.join(gr(rett(-5.5, -25, 11, 50, '#0b63b0'), 0, 0, 1, a) for a in (0, 60, 120)) + linea([(0, -19), (0, 19)], '#fff', 2.4) + P('M-4 -12q9 3 4 8t4 9t-6 7', 'none', s='#fff', w=2)
+    b += gr(st, 248, -218, .98) + P('M312 -286V-62M186 -286V-62M384 -284V-62M492 -200V-66', 'none', s=scuro(c, .4), w=2.4) + rett(322, -168, 22, 7, '#22262d', 3) + rett(398, -160, 20, 7, '#22262d', 3)
+    if scritta1:
+        b += gr(scritta(scritta1, 0, 0, 25, c3, largo=178), 278, -76, flip=flip)
+    if logo:
+        b += gr(logo, 348, -222, flip=flip)
+    b += P('M560 -160L596 -150L600 -126L566 -132Z', '#fff6d2', s='#39414d', w=2) + rett(0, -182, 11, 46, '#e23a30', 2) + rett(566, -84, 56, 26, '#39414d', 7) + rett(-6, -84, 40, 22, '#39414d', 6) + P('M494 -200l20 -4l4 30l-18 4Z', '#2a2f38') + rett(196, -62, 250, 9, '#39414d', 3)
+    b += ''.join(P(f'M{k - 54} -56a54 52 0 0 1 108 0Z', '#15181d') + ruota(k, -40, 40) for k in (120, 510)) + lampeggiante(372, -290, 80, acceso=acceso) + lampeggiante(36, -288, 44, acceso=False)
+    if portelloni:
+        b += P('M6 -272L-52 -262L-52 -74L6 -66Z', misto(c, '#ffffff', .35)) + P('M-44 -250L-4 -256L-4 -180L-44 -178Z', '#a9cfe2', s='#39414d', w=2.4) + rett(-52, -140, 58, 18, rosso)
+    return gr(b, x + (620 * s if flip else 0), y, s, flip=flip)
+
+
+def barella(x, y, s=1, telo='#1f7fc0', paziente='', flip=False):
+    """Barella con ruote e schienale alzato; il paziente ha la testa a sinistra e le cinture allacciate."""
+    f = ombra(150, 4, 190, 12, .4)
+    f += linea([(60, -14), (196, -86)], '#8793a0', 9) + linea([(240, -14), (104, -86)], '#aab5c0', 9) + linea([(46, -18), (256, -18)], '#8793a0', 8)
+    f += ''.join(cer(q, -12, 15, '#22262e') + cer(q, -12, 6, '#c8ced6') for q in (56, 246)) + rett(0, -98, 312, 13, '#697581', 6) + rett(-20, -94, 24, 7, '#39414d', 3) + rett(308, -94, 26, 7, '#39414d', 3)
+    f += P('M92 -98L2 -168Q-8 -178 4 -184L18 -184L118 -112L312 -112Q320 -112 320 -104L320 -98Z', '#2b4a78') + P('M96 -110L12 -178Q24 -188 36 -180L126 -118L312 -118Q318 -116 316 -110Z', '#e9f1f7')
+    f += paziente
+    f += P('M110 -132C140 -158 180 -156 214 -148C260 -152 296 -146 312 -128L316 -108L112 -108Z', scuro(telo, .18)) + P('M110 -134C140 -158 180 -156 214 -150C254 -152 290 -148 306 -132C250 -124 170 -124 112 -116Z', telo)
+    f += ''.join(P(f'M{k} {-152 + j}Q{k + 9} -130 {k + 4} -104', 'none', s='#22262e', w=7) + rett(k + 1, -134, 13, 10, '#c8ced6', 2) for k, j in ((150, -2), (236, 2)))
+    f += linea([(96, -128), (186, -128)], '#c8ced6', 5) + linea([(104, -128), (104, -98)], '#c8ced6', 4) + linea([(178, -128), (178, -98)], '#c8ced6', 4)
+    return gr(f, x + (300 * s if flip else 0), y, s, flip=flip)
+
+
+def manichino(x, y, s=1, placche=False, filo=''):
+    """Torso da addestramento supino, testa a destra: il lato sinistro del torace è quello vicino a chi guarda.
+    Placche del defibrillatore: sotto la clavicola destra (lato lontano) e sul fianco sinistro, sotto l'ascella."""
+    p, o = '#e9c3a2', '#c99a78'
+    f = ombra(0, 34, 190, 16, .35)
+    f += P('M118 -34C136 -40 146 -38 156 -36L156 24C146 26 136 28 118 24Z', o)  # collo
+    f += P('M-160 -44C-120 -58 -60 -56 -10 -60C50 -66 96 -72 120 -50C132 -30 132 22 122 40C96 58 50 52 -10 46C-60 42 -120 46 -160 34C-172 10 -172 -20 -160 -44Z', o)
+    f += P('M-158 -46C-120 -58 -60 -56 -10 -60C50 -66 96 -72 118 -50C128 -30 126 8 118 24C90 38 50 32 -10 28C-60 24 -120 26 -160 18C-168 -4 -168 -26 -158 -46Z', p)
+    f += P('M60 -14C20 -18 -40 -18 -96 -12', 'none', s=o, w=3, cap='round') + P('M56 -40C40 -44 26 -40 18 -32M56 12C40 18 26 14 18 6', 'none', s=o, w=3, cap='round') + cer(34, -40, 4, '#b97f63') + cer(34, 14, 4, '#b97f63') + cer(-112, -12, 4, o)
+    f += rett(-176, -48, 26, 86, '#39414d', 6)
+    # testa reclinata indietro
+    f += gr(testa(0, 0, 90, 0, p, '#8a6a50', 'rasato', umore='serio', guance=False, chiusi=True, sc=1.5), 196, -8)
+    if placche:
+        def pl(a, b, r, w, h):
+            return gr(rett(-w / 2, -h / 2, w, h, '#f4f6f8', 9, s='#9aa6b3', sw=2.4) + rett(-w / 2 + 6, -h / 2 + 6, w - 12, h - 12, '#cfe4f2', 5) + P('M3 -11L-7 2H0L-3 11L7 -2H0Z', '#d3202a'), a, b, 1, r)
+        f += filo + pl(86, -42, 12, 42, 34) + pl(4, 38, 6, 56, 30)
+    return gr(f, x, y, s)
+
+
+def dae(x, y, s=1):
+    """Defibrillatore: custodia verde con il cuore e il fulmine (segnale ISO 7010 E010)."""
+    c = 'M0 17C-26 0 -24 -20 -10 -20C-3 -20 0 -14 0 -11C0 -14 3 -20 10 -20C24 -20 26 0 0 17Z'
+    return gr(ombra(0, 2, 66, 8, .35) + rett(-56, -78, 112, 80, '#0d6b3f', 12) + rett(-56, -78, 112, 68, '#14864f', 12) + P(c, '#fff', t='translate(-16 -42) scale(1.25)') + P('M3 -13L-7 2H0L-3 13L7 -2H0Z', '#14864f', t='translate(-16 -43) scale(1.1)') + rett(20, -66, 26, 20, '#0a2f1d', 3) + P('M23 -56h5l3 -6l4 11l3 -5h5', 'none', s='#7fe08a', w=2) + cer(33, -30, 9, '#f2e433', s='#0a4f2f', w=2) + P('M-18 -78v-8q0 -6 6 -6h24q6 0 6 6v8', 'none', s='#0a4f2f', w=7), x, y, s)
+
+
+def panchina(x, y, w=190, c='#9a6a42', s=1):
+    f = ombra(w / 2, 2, w * .6, 9, .4) + ''.join(rett(0, -84 + k * 15, w, 11, c, 3) for k in range(3)) + rett(-5, -40, w + 10, 12, chiaro(c, .1), 3) + rett(-5, -30, w + 10, 5, scuro(c, .3), 2) + ''.join(rett(q, -82, 9, 82, '#39414d', 2) for q in (12, w - 22))
+    return gr(f, x, y, s)
+
+
+def ponte(x, y, w, h, archi=5, c='#c9b694'):
+    """Viadotto ad arcate."""
+    p = w / archi
+    f = rett(0, -h, w, h * .2, chiaro(c, .1)) + rett(-6, -h - 7, w + 12, 9, scuro(c, .2))
+    d = f'M0 {n(-h * .82)}H{n(w)}V0'
+    for k in range(archi - 1, -1, -1):
+        a, b = k * p + p * .14, (k + 1) * p - p * .14
+        d += f'H{n(b)}V{n(-h * .36)}A{n((b - a) / 2)} {n((b - a) / 2)} 0 0 0 {n(a)} {n(-h * .36)}V0'
+    f += P(d + 'H0Z', c) + P(''.join(f'M{n(k * p + 4)} {n(-h * .6 + j * 14)}h{n(p * .14)}' for k in range(1, archi) for j in range(int(h * .55 / 14))), 'none', s=scuro(c, .25), w=2)
+    return gr(f, x, y)
+
+
+def cupola(x, y, s=1, c='#efe0c0', tc='#7f97a8'):
+    """Chiesa a pianta centrale con cupola."""
+    f = rett(-90, -96, 180, 96, c) + rett(40, -96, 50, 96, scuro(c, .18), o=.5) + poli([(-62, -96), (0, -130), (62, -96)], chiaro(c, .3)) + rett(-70, -146, 140, 50, chiaro(c, .1)) + P('M-76 -146C-74 -226 74 -226 76 -146Z', tc) + P('M10 -205C50 -200 74 -180 76 -146H30C30 -176 22 -196 10 -205Z', scuro(tc, .2)) + P('M-46 -146C-44 -180 -24 -198 -4 -205M0 -146V-206M46 -146C44 -180 24 -198 4 -205', 'none', s=chiaro(tc, .3), w=2.6) + rett(-13, -232, 26, 28, c) + P('M-16 -232C-14 -250 14 -250 16 -232Z', tc) + linea([(0, -246), (0, -268)], '#5b5247', 3) + linea([(-7, -260), (7, -260)], '#5b5247', 3)
+    f += ''.join(rett(q, -92, 12, 92, chiaro(c, .35)) for q in (-52, -22, 12, 42)) + porta(-14, 0, 28, 54) + ''.join(rett(q, -136, 14, 26, '#5f86a3', 7) for q in (-46, -7, 32))
+    return ombra(x, y, 130 * s, 10 * s, .28) + gr(f, x, y, s)
+
+
+def fontana(x, y, s=1, c='#cfc4ae'):
+    f = ombra(0, 6, 150, 16, .35) + P('M-130 -36C-126 8 126 8 130 -36Z', scuro(c, .2)) + P('M-130 -36C-126 2 60 6 96 -10L96 -36Z', c) + ell(0, -36, 130, 20, scuro(c, .3)) + ell(0, -37, 120, 15, '#7fc4e8') + rett(-13, -128, 26, 94, c) + rett(3, -128, 10, 94, scuro(c, .2)) + P('M-56 -128C-50 -106 50 -106 56 -128Z', c) + ell(0, -128, 56, 9, '#9fd6f0')
+    f += P('M0 -150C-10 -190 -50 -180 -58 -130M0 -150C10 -190 50 -180 58 -130M0 -160C-4 -190 -26 -190 -30 -140M0 -160C4 -190 26 -190 30 -140M-54 -122C-70 -100 -74 -70 -76 -40M54 -122C70 -100 74 -70 76 -40', 'none', s='#c9ecfb', w=5, cap='round', o=.95) + P('M-90 -36q20 -6 40 0M40 -34q20 -6 44 0', 'none', s='#fff', w=3, cap='round')
+    return gr(f, x, y, s)
+
+
+def sole(x, y, r=60):
+    return cer(x, y, r * 2.6, sfuma([(0, ('#fff3a8', .85)), (.4, ('#ffe97a', .4)), (1, ('#ffe97a', 0))], raggio=True)) + ''.join(linea([(x + math.cos(a) * r * 1.25, y + math.sin(a) * r * 1.25), (x + math.cos(a) * r * (1.6 + .16 * (k % 2)), y + math.sin(a) * r * (1.6 + .16 * (k % 2)))], '#fcd535', r * .13) for k, a in enumerate([i * .5236 for i in range(12)])) + cer(x, y, r, '#fcd535') + cer(x - r * .14, y - r * .14, r * .8, '#ffe97a')
+
+
+def sportina(x, y, s=1, c='#e9dcc0'):
+    """Borsa della spesa con pane, verdura e latte."""
+    f = ombra(0, 2, 40, 6, .3) + gr(rett(-8, -56, 15, 62, '#dba35a', 7) + P('M-5 -44l9 5M-5 -30l9 5M-5 -16l9 5', 'none', s='#a8703a', w=2.6), -14, -60, 1, -10) + ''.join(P(f'M6 -56Q{a} -84 {b} -104Q{a + 14} -84 14 -56Z', k) for a, b, k in ((2, -2, '#4e8f57'), (14, 16, '#63a860'), (26, 32, '#4e8f57'))) + rett(14, -84, 22, 34, '#fff', 2) + rett(14, -74, 22, 11, '#1f7fc0') + cer(-20, -62, 11, '#d3402f')
+    return gr(f + P('M-38 -60H38L32 0H-32Z', c) + P('M12 -60H38L32 0H14Z', scuro(c, .14)) + P('M-16 -60C-16 -34 16 -34 16 -60', 'none', s=scuro(c, .4), w=5), x, y, s)
