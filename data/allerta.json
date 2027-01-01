@@ -1,18 +1,9 @@
 {
-  "livello": "verde",
-  "titolo": "NESSUNA ALLERTA",
-  "descrizione": "Non sono previsti fenomeni significativi sul nostro territorio.",
-  "ultimo_aggiornamento": "2026-12-21T14:48:01+01:00",
-  "ultimo_controllo": "2027-01-01T22:53:47+01:00",
-  "domani": {
-    "livello": "gialla",
-    "titolo": "Previsto giallo",
-    "rischi": [
-      "rischio idrogeologico",
-      "rischio idraulico"
-    ],
-    "data": "2027-01-02"
-  },
+  "livello": "gialla",
+  "titolo": "ALLERTA GIALLA — rischio idrogeologico, rischio idraulico",
+  "descrizione": "Ordinaria per rischio idraulico, Zona F — Bacini Costieri Sud (Genzano). Bollettino DPC/Regione Lazio del 1 gennaio 2027, validità 2 gennaio 00:00–23:59.",
+  "ultimo_aggiornamento": "2027-01-02T00:04:39+01:00",
+  "ultimo_controllo": "2027-01-02T00:04:39+01:00",
   "avviso_meteo": {
     "tipo": "vento",
     "livello": "arancione",
