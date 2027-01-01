@@ -1,0 +1,20 @@
+{{- /* Quadro riassuntivo dei capitoli: una tabella per famiglia, dai campi
+       limite / chi / prima di `famiglie` nel front matter. Sul telefono ogni
+       riga diventa una scheda con le etichette delle colonne. */ -}}
+<section class="dossier-quadro" id="{{ .Get "id" | default "quadro" }}" aria-labelledby="dossier-quadro-t">
+  <div class="dossier-quadro__inner">
+    <h2 id="dossier-quadro-t">{{ .Get "titolo" }}</h2>
+    {{ .Inner | .Page.RenderString (dict "display" "block") }}
+    {{- range .Page.Params.famiglie }}
+    <table role="table">
+      <caption>{{ .nome }}</caption>
+      <thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">Scenario</th><th scope="col" role="columnheader">Dove si ferma il soccorso</th><th scope="col" role="columnheader">Chi interviene</th><th scope="col" role="columnheader">Che cosa si può fare prima</th></tr></thead>
+      <tbody role="rowgroup">
+        {{- range .capitoli }}
+        <tr role="row"><th scope="row" role="rowheader"><a href="#{{ .id }}">{{ .n }}. {{ .titolo }}</a></th><td role="cell" data-t="Dove si ferma">{{ .limite }}</td><td role="cell" data-t="Chi interviene">{{ .chi }}</td><td role="cell" data-t="Che cosa fare prima">{{ .prima }}</td></tr>
+        {{- end }}
+      </tbody>
+    </table>
+    {{- end }}
+  </div>
+</section>

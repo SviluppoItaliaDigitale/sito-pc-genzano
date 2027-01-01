@@ -1,0 +1,11 @@
+{{- /* Apertura di un gruppo di capitoli. Nome e testo vengono da `famiglie`
+       nel front matter (stesso id), così indice e pagina dicono la stessa cosa. */ -}}
+{{- $id := .Get "id" -}}
+{{- range where .Page.Params.famiglie "id" $id }}
+<section class="dossier-famiglia" id="{{ .id }}" aria-labelledby="{{ .id }}-t">
+  <div class="dossier-famiglia__inner">
+    <h2 id="{{ .id }}-t">{{ .nome }}</h2>
+    <p>{{ .testo }}</p>
+  </div>
+</section>
+{{- end }}
