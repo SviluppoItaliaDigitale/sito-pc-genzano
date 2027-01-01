@@ -1,0 +1,56 @@
+== 2027-01-26-limiti-soccorso-valanghe-video.mp4
+DA RIASCOLTARE   0.25 parole 1.00 fonemi 0.95 | Sotto una valanga, il soccorso
+più vicino è chi sta accanto a te.
+      fonemi: soccorso: O→U; vicino: v→b
+DA RIASCOLTARE   4.35 parole 1.00 fonemi 0.96 | Il 18 gennaio 2017 una valanga
+investe l’hotel Rigopiano,
+      fonemi: investe: v→b; hotel: ∅→dE
+DA RIASCOLTARE   9.57 parole 0.78 fonemi 0.96 | in Abruzzo. Al Rigopiano sono
+in 40, tra ospiti e personale.
+      sentito: in Abruzzo. All 'Arigo Piano sono in quaranta, tra ospiti e personale.
+      differenze: [(['al', 'rigopiano'], ['all', 'arigo', 'piano'])]
+      fonemi: Abruzzo: ∅→t; Al: ∅→a
+DA RIASCOLTARE  15.08 parole 1.00 fonemi 0.98 | Le strade sono chiuse dalla neve e
+gli elicotteri non possono volare.
+      fonemi: gli: ʎ→l
+DA RIASCOLTARE  20.02 parole 1.00 fonemi 0.96 | La prima squadra arriva con
+gli sci, prima dell’alba.
+      fonemi: arriva: ∅→v; gli: ʎ→l
+OK   23.57 parole 1.00 fonemi 1.00 | Undici persone si salvano,
+29 perdono la vita.
+DA RIASCOLTARE  27.43 parole 1.00 fonemi 0.96 | Oggi si usano cani, sonde e apparecchi che
+      fonemi: apparecchi: E→I
+DA RIASCOLTARE  30.93 parole 0.95 fonemi 0.97 | trovano il segnale di chi è sotto la neve.
+      sentito: che trovano il segnale di chi è sotto la neve.
+      differenze: [([], ['che'])]
+      fonemi: trovano: ∅→kE
+DA RIASCOLTARE  33.91 parole 1.00 fonemi 0.93 | Ma il limite è il tempo. In uno
+studio svizzero, su persone con
+      fonemi: il: Il→v; svizzero: E→I; con: ∅→t
+DA RIASCOLTARE  38.41 parole 0.87 fonemi 0.94 | testa e torace sotto la neve, la
+probabilità stimata di sopravvivere
+      sentito: Contesta e torace sotto la neve, la probabilità stimata di sopravvivere è
+      differenze: [(['testa'], ['contesta']), ([], ['e'])]
+      fonemi: testa: ∅→kON; e: E→I; stimata: t→d
+DA RIASCOLTARE  42.55 parole 0.50 fonemi 0.97 | era del 91 per cento a dieci
+minuti. Poi scende in fretta.
+      sentito: Poi scende in fretta
+      differenze: [(['era', 'del', 'novantuno', 'per', 'cento', 'a', 'dieci', 'minuti'], [])]
+      fonemi: era: ∅→ER
+DA RIASCOLTARE  48.15 parole 1.00 fonemi 0.95 | Quasi nessuna squadra può
+arrivare in dieci minuti,
+      fonemi: minuti: U→O
+OK   51.41 parole 1.00 fonemi 0.98 | ma le ricerche non si fermano.
+DA RIASCOLTARE  53.68 parole 0.83 fonemi 0.90 | Prima di uscire leggi il bollettino
+valanghe. Indossa l’ARTVA acceso,
+      sentito: Prima di uscire, leggi il bollettino valanghe, indossa l 'art va a acceso.
+      differenze: [(['artva'], ['art', 'va', 'a'])]
+      fonemi: uscire: ∅→a; leggi: E→a; il: l→d; ARTVA: t→d; ARTVA: ∅→k
+DA RIASCOLTARE  58.82 parole 1.00 fonemi 0.98 | in trasmissione. Porta pala e sonda,
+e impara a usarli con una guida.
+      fonemi: e: E→I
+OK   65.54 parole 1.00 fonemi 0.99 | Se una valanga prende qualcuno,
+chiama subito il 112 e di’ dove sei.
+DA RIASCOLTARE  73.06 parole 1.00 fonemi 0.94 | Inizia a cercare solo se non
+rischi un nuovo distacco.
+      fonemi: distacco: ∅→bIpI
