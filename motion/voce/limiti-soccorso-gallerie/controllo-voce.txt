@@ -1,0 +1,50 @@
+== 2027-03-30-limiti-soccorso-gallerie-video.mp4
+DA RIASCOLTARE   0.25 parole 1.00 fonemi 0.96 | In galleria il fumo sale
+fino alla volta e poi
+      fonemi: e: E→I
+DA RIASCOLTARE   2.89 parole 0.94 fonemi 0.91 | corre lungo il tunnel.
+Non ha dove andarsene.
+      sentito: poi corre lungo il tunnel. Non ha dove andarsene.
+      differenze: [([], ['poi'])]
+      fonemi: corre: ∅→pO; lungo: G→b
+OK    7.41 parole 1.00 fonemi 1.00 | Il 24 marzo 1999 un camion prende
+fuoco nel traforo del Monte Bianco.
+OK   13.99 parole 1.00 fonemi 0.99 | Muoiono 39 persone. L’incendio
+dura più di due giorni.
+DA RIASCOLTARE  19.19 parole 0.90 fonemi 0.97 | Da allora il traforo è stato rinnovato,
+e per le gallerie più lunghe delle
+      sentito: Da allora il traforo è stato rinnovato, e per le gallerie più lunghe del mondo.
+      differenze: [(['delle'], ['del', 'mondo'])]
+      fonemi: delle: lE→∅
+DA RIASCOLTARE  23.47 parole 0.96 fonemi 0.95 | grandi strade europee le norme chiedono
+controlli, impianti e piani di emergenza.
+      sentito: delle grandi strade europee, le norme chiedono controlli, impianti e piani di emergenza.
+      differenze: [([], ['delle'])]
+      fonemi: grandi: ∅→GEdElE
+DA RIASCOLTARE  30.21 parole 1.00 fonemi 0.94 | Ma fumo e calore possono
+fermare anche le squadre con
+      fonemi: e: E→I; fermare: E→I
+DA RIASCOLTARE  33.37 parole 0.95 fonemi 0.93 | i respiratori. E i primi
+minuti passano senza di loro.
+      sentito: con i respiratori e i primi minuti passano senza di loro.
+      differenze: [([], ['con'])]
+      fonemi: i: ∅→REkON
+DA RIASCOLTARE  37.77 parole 1.00 fonemi 0.98 | Quando entri in galleria accendi la
+radio e guarda dove sono le uscite.
+      fonemi: accendi: E→a
+DA RIASCOLTARE  42.94 parole 1.00 fonemi 0.94 | Se vedi fumo davanti a te,
+fermati a distanza e accosta.
+      fonemi: fermati: E→I; accosta: a→R; accosta: ∅→S
+OK   47.70 parole 1.00 fonemi 1.00 | Spegni il motore e lascia
+le chiavi inserite.
+DA RIASCOLTARE  50.62 parole 1.00 fonemi 0.94 | Poi cammina lontano dal
+fumo, seguendo i cartelli
+      fonemi: lontano: O→U; dal: a→E
+DA RIASCOLTARE  53.38 parole 1.00 fonemi 0.89 | verso l’uscita di sicurezza
+praticabile più vicina.
+      fonemi: verso: ∅→tElI; sicurezza: R→l; più: U→O
+DA RIASCOLTARE  56.53 parole 0.90 fonemi 0.99 | Chiama aiuto dalla colonnina o con il 112.
+      sentito: Chiamo aiuto dalla colonnina o con l 'uno, uno, due.
+      differenze: [(['chiama'], ['chiamo'])]
+OK   61.33 parole 1.00 fonemi 0.98 | Salva te, non l’auto. Mai
+retromarcia, mai inversione.

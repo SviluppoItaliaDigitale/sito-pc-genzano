@@ -1,0 +1,51 @@
+== 2027-04-08-limiti-soccorso-petrolio-video.mp4
+DA RIASCOLTARE   0.25 parole 1.00 fonemi 0.96 | Quando il petrolio finisce in
+mare, non si recupera mai tutto.
+      fonemi: il: I→E
+DA RIASCOLTARE   4.44 parole 0.88 fonemi 0.97 | L’11 aprile 1991, davanti a Genova,
+la petroliera Haven esplode e
+      sentito: L '11 aprile 1991, davanti a Genova, la petroliera Ai Ven esplode e...
+      differenze: [(['haven'], ['ai', 'ven'])]
+      fonemi: Haven: ha→I
+DA RIASCOLTARE  10.92 parole 0.96 fonemi 0.88 | prende fuoco con 144.000 tonnellate
+di greggio a bordo. Poi affonda.
+      sentito: e prende fuoco con 144 .000 tonnellate di greggio a bordo, poi affonda.
+      differenze: [([], ['e'])]
+      fonemi: prende: ∅→E; 000: ʣEROʣEROʣERO→NIla
+DA RIASCOLTARE  17.35 parole 1.00 fonemi 0.93 | Le chiazze arrivano lungo la
+Liguria e fino alla Costa Azzurra.
+      fonemi: chiazze: E→I; alla: ∅→N; Azzurra: ʣ→NS
+OK   21.36 parole 1.00 fonemi 1.00 | Oggi si usano navi e
+barriere galleggianti,
+OK   24.92 parole 1.00 fonemi 1.00 | e la macchia si segue anche
+dal cielo e dai satelliti.
+DA RIASCOLTARE  28.45 parole 0.94 fonemi 0.93 | Ma onde e correnti la allargano più in
+      sentito: ma onde e correnti la allargano più in fondo
+      differenze: [([], ['fondo'])]
+      fonemi: onde: O→U; in: ∅→f
+DA RIASCOLTARE  30.93 parole 0.93 fonemi 0.97 | fretta di quanto si riesca a raccoglierla.
+      sentito: in fretta di quanto si riesca a raccoglierla.
+      differenze: [([], ['in'])]
+      fonemi: raccoglierla: ʎ→l
+DA RIASCOLTARE  33.62 parole 1.00 fonemi 0.96 | E quando il petrolio tocca terra,
+la pulizia può durare molto a lungo.
+      fonemi: il: I→E; pulizia: U→O
+DA RIASCOLTARE  38.50 parole 0.95 fonemi 0.95 | Anche tu puoi aiutare:
+se vedi una macchia in
+      sentito: Anche tu puoi aiutare, se vedi una macchia in mezzo.
+      differenze: [([], ['mezzo'])]
+      fonemi: puoi: U→∅; in: I→l
+DA RIASCOLTARE  41.40 parole 0.94 fonemi 0.92 | mare o del catrame sulla
+spiaggia, non aspettare.
+      sentito: in mare o del catrame sulla spiaggia, non aspettare.
+      differenze: [([], ['in'])]
+      fonemi: mare: ∅→al; sulla: U→O; aspettare: E→I
+DA RIASCOLTARE  44.85 parole 0.67 fonemi 0.84 | Chiama subito il 1530, il
+numero della Guardia costiera.
+      sentito: Chiama subito l '1 -5 -3 -0, il numero della guardia costiera.
+      differenze: [(['il', 'millecinquecentotrenta'], ['l', 'uno', 'cinque', 'tre', 'zero'])]
+      fonemi: il: ∅→U; 1530: IlE→O; 1530: ʧENtO→∅; 1530: Nta→SERO
+DA RIASCOLTARE  51.27 parole 1.00 fonemi 0.96 | È gratuito e risponde giorno e notte.
+      fonemi: giorno: ∅→h
+DA RIASCOLTARE  54.46 parole 1.00 fonemi 0.89 | Di’ il punto preciso e l’ora.
+      fonemi: ora: ∅→NINI

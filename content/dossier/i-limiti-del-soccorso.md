@@ -330,7 +330,7 @@ Il traforo è stato rinnovato, con un sistema più potente per aspirare i fumi. 
 
 All'aperto il fumo sale e se ne va. In galleria resta. Fumo e calore possono fermare anche le squadre con i respiratori, e i primi minuti passano **senza di loro**. Chi è dentro deve sapere da solo dove sono le uscite.
 
-> **Che cosa puoi fare tu.** Quando entri in galleria accendi la radio e guarda i cartelli delle uscite. Se brucia la tua auto, accendi le quattro frecce e, se puoi, portala fuori; se no fermati in una piazzola o a destra. Se il fumo viene da un altro veicolo, fermati a distanza e accosta. Spegni il motore e **lascia le chiavi inserite**. Poi allontanati dal fumo a piedi, verso l'uscita di sicurezza più vicina, e chiama aiuto dalla colonnina o con il **112**. Salva te, non l'auto. Mai retromarcia, mai inversione.
+> **Che cosa puoi fare tu.** Quando entri in galleria accendi la radio e guarda i cartelli delle uscite. Se brucia la tua auto, accendi le quattro frecce e, se puoi, portala fuori; se no fermati in una piazzola o a destra. Se il fumo viene da un altro veicolo, accendi le quattro frecce, fermati a distanza e accosta. Spegni il motore e **lascia le chiavi inserite**. Poi allontanati dal fumo a piedi, verso l'uscita di sicurezza praticabile più vicina, e chiama aiuto dalla colonnina o con il **112**. Salva te, non l'auto. Mai retromarcia, mai inversione.
 
 ---
 
@@ -588,11 +588,11 @@ Navi e barriere galleggianti servono a contenere la macchia e a raccoglierne una
 
 Il petrolio sparso in mare non si recupera mai tutto. Per la Haven nessuno sa con precisione dove sia finito: l'ISPRA scrive che la quantità versata in acqua non si può stimare. Dalla nave affondata il greggio ha continuato a uscire per più di un anno.
 
-> **Che cosa puoi fare tu.** Se vedi una macchia in mare o del catrame sulla spiaggia, segnalalo subito alla Guardia costiera: il **1530** è gratuito e risponde giorno e notte. Di' il punto preciso e l'ora.
+> **Che cosa puoi fare tu.** Se vedi una macchia in mare o del catrame sulla spiaggia, segnalalo subito alla Guardia costiera: il **1530** è gratuito e risponde giorno e notte. Di' il punto preciso e l'ora. Non toccare e non raccogliere il petrolio: è un prodotto tossico.
 
 ---
 
-Fonti del capitolo: [ISPRA, sversamenti di petrolio (PDF)](https://www.isprambiente.gov.it/contentfiles/00010300/10390-rapporto-149-sversamenti-di-petrolio.pdf/@@download/file/10390_rapporto%20149%20-%20SVERSAMENTI%20DI%20PETROLIO.pdf) · [ITOPF, il caso Haven, in inglese](https://www.itopf.org/in-action/case-studies/haven-italy-1991/) · [CEDRE, scheda sulla Haven, in inglese](https://cedre.fr/en/resources/incident-information-sheets/haven) · [Ministero delle Infrastrutture, numero 1530](https://mit.gov.it/node/2815).
+Fonti del capitolo: [ISPRA, sversamenti di petrolio (PDF)](https://www.isprambiente.gov.it/contentfiles/00010300/10390-rapporto-149-sversamenti-di-petrolio.pdf/@@download/file/10390_rapporto%20149%20-%20SVERSAMENTI%20DI%20PETROLIO.pdf) · [ISPRA, La bonifica delle coste (PDF)](https://www.isprambiente.gov.it/files/pubblicazioni/quaderni/ricercamarina/Quadernon2Labonificadellecoste.pdf) · [ITOPF, il caso Haven, in inglese](https://www.itopf.org/in-action/case-studies/haven-italy-1991/) · [CEDRE, scheda sulla Haven, in inglese](https://cedre.fr/en/resources/incident-information-sheets/haven) · [Ministero delle Infrastrutture, numero 1530](https://mit.gov.it/node/2815).
 {{< /dossier-tavola >}}
 
 {{< dossier-tavola id="blackout" n="21" famiglia="Impianti, trasporti e reti" titolo="Blackout: quando si spegne anche il telefono" caso="Italia, 28 settembre 2003" tavola="20-blackout" >}}
