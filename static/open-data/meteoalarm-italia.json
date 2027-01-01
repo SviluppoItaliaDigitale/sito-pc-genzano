@@ -1,11 +1,11 @@
 {
  "_snapshot": {
-  "generato": "2027-01-01T11:28:59+00:00",
+  "generato": "2027-01-01T19:01:41+00:00",
   "fonte": "MeteoAlarm — EUMETNET, feed ufficiale per l'Italia",
   "fonte_url": "https://meteoalarm.org/",
   "avvisi": 43,
   "scaduti_scartati": 1,
-  "in_corso": 1,
+  "in_corso": 18,
   "avvertenza": "Quadro nazionale, non sostituisce il bollettino di criticità del Dipartimento della Protezione Civile: per Genzano di Roma fa fede la Zona F del bollettino DPC."
  },
  "avvisi": [
@@ -88,7 +88,7 @@
    "identificativo": "2.49.0.0.380.3.IT.270101115521.079"
   },
   {
-   "in_corso": false,
+   "in_corso": true,
    "regione": "Emilia e Romagna",
    "fenomeno": "Vento",
    "livello": "arancione",
@@ -114,7 +114,7 @@
    "identificativo": "2.49.0.0.380.3.IT.270101115521.087"
   },
   {
-   "in_corso": false,
+   "in_corso": true,
    "regione": "Liguria",
    "fenomeno": "Vento",
    "livello": "arancione",
@@ -127,7 +127,7 @@
    "identificativo": "2.49.0.0.380.3.IT.270101115521.069"
   },
   {
-   "in_corso": false,
+   "in_corso": true,
    "regione": "Marche",
    "fenomeno": "Vento",
    "livello": "arancione",
@@ -166,7 +166,7 @@
    "identificativo": "2.49.0.0.380.3.IT.270101115521.092"
   },
   {
-   "in_corso": false,
+   "in_corso": true,
    "regione": "Piemonte",
    "fenomeno": "Vento",
    "livello": "arancione",
@@ -205,7 +205,7 @@
    "identificativo": "2.49.0.0.380.3.IT.270101115521.095"
   },
   {
-   "in_corso": false,
+   "in_corso": true,
    "regione": "Sardegna",
    "fenomeno": "Vento",
    "livello": "arancione",
@@ -231,7 +231,7 @@
    "identificativo": "2.49.0.0.380.3.IT.270101115521.080"
   },
   {
-   "in_corso": false,
+   "in_corso": true,
    "regione": "Toscana",
    "fenomeno": "Vento",
    "livello": "arancione",
@@ -244,7 +244,7 @@
    "identificativo": "2.49.0.0.380.3.IT.270101115521.071"
   },
   {
-   "in_corso": false,
+   "in_corso": true,
    "regione": "Valle d'Aosta",
    "fenomeno": "Neve e ghiaccio",
    "livello": "arancione",
@@ -270,7 +270,7 @@
    "identificativo": "2.49.0.0.380.3.IT.270101115521.082"
   },
   {
-   "in_corso": false,
+   "in_corso": true,
    "regione": "Abruzzo",
    "fenomeno": "Vento",
    "livello": "gialla",
@@ -296,7 +296,7 @@
    "identificativo": "2.49.0.0.380.3.IT.270101115521.097"
   },
   {
-   "in_corso": false,
+   "in_corso": true,
    "regione": "Emilia e Romagna",
    "fenomeno": "Vento",
    "livello": "gialla",
@@ -309,7 +309,7 @@
    "identificativo": "2.49.0.0.380.3.IT.270101115521.067"
   },
   {
-   "in_corso": false,
+   "in_corso": true,
    "regione": "Emilia e Romagna",
    "fenomeno": "Pioggia",
    "livello": "gialla",
@@ -335,7 +335,7 @@
    "identificativo": "2.49.0.0.380.3.IT.270101115521.078"
   },
   {
-   "in_corso": false,
+   "in_corso": true,
    "regione": "Friuli Venezia Giulia",
    "fenomeno": "Vento",
    "livello": "gialla",
@@ -361,7 +361,7 @@
    "identificativo": "2.49.0.0.380.3.IT.270101115521.088"
   },
   {
-   "in_corso": false,
+   "in_corso": true,
    "regione": "Lazio",
    "fenomeno": "Vento",
    "livello": "gialla",
@@ -374,7 +374,7 @@
    "identificativo": "2.49.0.0.380.3.IT.270101115521.074"
   },
   {
-   "in_corso": false,
+   "in_corso": true,
    "regione": "Liguria",
    "fenomeno": "Pioggia",
    "livello": "gialla",
@@ -439,7 +439,7 @@
    "identificativo": "2.49.0.0.380.3.IT.270101115521.083"
   },
   {
-   "in_corso": false,
+   "in_corso": true,
    "regione": "Molise",
    "fenomeno": "Vento",
    "livello": "gialla",
@@ -504,7 +504,7 @@
    "identificativo": "2.49.0.0.380.3.IT.270101115521.098"
   },
   {
-   "in_corso": false,
+   "in_corso": true,
    "regione": "Toscana",
    "fenomeno": "Pioggia",
    "livello": "gialla",
@@ -530,7 +530,7 @@
    "identificativo": "2.49.0.0.380.3.IT.270101115521.086"
   },
   {
-   "in_corso": false,
+   "in_corso": true,
    "regione": "Umbria",
    "fenomeno": "Vento",
    "livello": "gialla",
@@ -556,7 +556,7 @@
    "identificativo": "2.49.0.0.380.3.IT.270101115521.059"
   },
   {
-   "in_corso": false,
+   "in_corso": true,
    "regione": "Veneto",
    "fenomeno": "Vento",
    "livello": "gialla",

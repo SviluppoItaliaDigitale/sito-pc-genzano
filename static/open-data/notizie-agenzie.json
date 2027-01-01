@@ -5,190 +5,190 @@
    "https://www.ansa.it/sito/notizie/cronaca/cronaca_rss.xml",
    "https://www.adnkronos.com/RSS_PrimaPagina.xml"
   ],
-  "generato": "2027-01-01T11:28:47+00:00",
+  "generato": "2027-01-01T19:00:55+00:00",
   "nota": "Titoli e link dai feed RSS pubblici delle agenzie, con attribuzione. Copia locale per lettura same-origin dalla Sala situazioni."
  },
  "count": 30,
  "notizie": [
   {
-   "data": "2027-01-01T11:09:17+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Serie A, sempre più proprietà straniere: dalle milanesi al Cagliari. Ora quelle italiane sono una minoranza",
-   "url": "https://www.adnkronos.com/sport/serie-a-proprieta-straniere-milan-inter-roma-atalanta-cagliari_4Q3sv5UeflaXKs5d1nLspp"
-  },
-  {
-   "data": "2027-01-01T11:09:05+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Migranti, Sea-Watch: \"L'anno si è concluso con un altro naufragio e 25 morti tra cui bambini\"",
-   "url": "https://www.adnkronos.com/cronaca/migranti-altro-naufragio-vittime_ghZ0g4gDR3ANdT6DaM17V"
-  },
-  {
-   "data": "2027-01-01T11:00:47+00:00",
-   "fonte": "ANSA",
-   "titolo": "Capodanno, diciottenne gravemente ustionata dall'esplosione di petardi. Dodicenne ferita da un proiettile vagante",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2027/01/01/capodanno-diciottenne-gravemente-ustionata-dallesplosione-di-petardi.-dodicenne-ferita-da-un-proiettile-vagante_04db9ebf-42a9-42cb-9514-2fbe500033f4.html"
-  },
-  {
-   "data": "2027-01-01T11:00:13+00:00",
-   "fonte": "ANSA",
-   "titolo": "Crans-Montana, la cerimonia a un anno dalla strage. Il presidente svizzero: 'Per i risarcimenti non aspettare i processi",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2027/01/01/crans-montana-la-cerimonia-a-un-anno-dalla-strage.-il-presidente-svizzero-per-i-risarcimenti_deff658f-e7f6-4f1a-9e63-556438928e87.html"
-  },
-  {
-   "data": "2027-01-01T10:59:40+00:00",
-   "fonte": "ANSA",
-   "titolo": "Spara contro un ristorante etnico, si barrica in casa e poi si suicida",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2027/01/01/spara-contro-un-ristorante-etnico-si-barrica-in-casa-e-poi-si-suicida_e0bc825e-14d3-4070-ad2b-680bcb862955.html"
-  },
-  {
-   "data": "2027-01-01T10:57:41+00:00",
+   "data": "2027-01-01T18:56:40+00:00",
    "fonte": "ANSA CRONACA",
-   "titolo": "Crans-Montana, la veglia al Constellation a un anno esatto dalla strage",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2027/01/01/crans-montana-la-veglia-al-constellation-a-un-anno-esatto-dalla-strage_8ce89b96-8792-4df7-9f48-5364a5822181.html"
-  },
-  {
-   "data": "2027-01-01T10:53:44+00:00",
-   "fonte": "ANSA",
-   "titolo": "Media: 'Quattordici vittime nei raid israeliani a Gaza, 7 di una stessa famiglia'",
-   "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2027/01/01/media-almeno-13-morti-in-raid-israeliani-su-gaza.-hamas-pericolosa-escalation_425b4970-450d-4d8d-9a56-2fc716c52ed6.html"
-  },
-  {
-   "data": "2027-01-01T10:53:25+00:00",
-   "fonte": "ANSA",
-   "titolo": "Da Meloni a Federica Brignone, le donne protagoniste del 2026",
-   "url": "https://www.ansa.it/donne/notizie/2026/12/30/tra-geopolitica-e-sport-le-donne-protagoniste-del-2026_7efe6d70-9bac-4128-b0ec-638ff4a4fe29.html"
-  },
-  {
-   "data": "2027-01-01T10:53:13+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Famigliari associazione Next, non abbiamo avuto la forza di tornare a Crans",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2027/01/01/famigliari-associazione-next-non-abbiamo-avuto-la-forza-di-tornare-a-crans_bb1c2227-8e78-47b1-a317-b50c6d1a3d34.html"
-  },
-  {
-   "data": "2027-01-01T10:52:46+00:00",
-   "fonte": "ANSA",
-   "titolo": "Trump: 'Nuovi attacchi all'Iran? Nulla di imminente'",
-   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/31/trump-ad-axios-non-abbiamo-ancora-deciso-su-nuovi-attacchi-alliran_0162d42d-82d2-4769-a06f-3cf8317ef622.html"
-  },
-  {
-   "data": "2027-01-01T10:51:48+00:00",
-   "fonte": "ANSA",
-   "titolo": "Strage di migranti al largo della Tunisia, donne e bambini tra i 25 morti",
-   "url": "https://www.ansa.it/sito/notizie/mondo/2027/01/01/strage-di-migranti-al-largo-della-tunisia-donne-e-bambini-tra-i-25-morti_699e3732-5cd6-4122-89e7-369e49f1fe41.html"
-  },
-  {
-   "data": "2027-01-01T10:44:11+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Prosegue il rave abusivo a Bologna, polizia identifica chi esce",
+   "titolo": "Rave con scontri e polemiche, Lepore attacca il Viminale",
    "url": "https://www.ansa.it/sito/notizie/cronaca/2027/01/01/prosegue-il-rave-abusivo-a-bologna-polizia-identifica-chi-esce_7c5964aa-f2d9-406f-9ed6-7a04db3afcc4.html"
   },
   {
-   "data": "2027-01-01T10:37:30+00:00",
+   "data": "2027-01-01T18:54:15+00:00",
    "fonte": "ANSA",
-   "titolo": "Kiev: 'Sei morti e 15 feriti in violazioni della tregua da parte dei russi'",
-   "url": "https://www.ansa.it/sito/notizie/mondo/europa/2027/01/01/kiev-sei-morti-e-15-feriti-in-violazioni-della-tregua-da-parte-dei-russi_d4e0aba8-b397-4c3b-8458-adf5208d585a.html"
+   "titolo": "Muore il padre di Salvini, il cordoglio della politica",
+   "url": "https://www.ansa.it/sito/notizie/politica/2027/01/01/e-morto-ettore-salvini-il-padre-del-leader-della-lega-_28e5b102-a154-4cf5-bb64-6eef19ce0a53.html"
   },
   {
-   "data": "2027-01-01T10:36:42+00:00",
+   "data": "2027-01-01T18:49:42+00:00",
    "fonte": "ANSA",
-   "titolo": "Scatta l'aumento dei pedaggi autostradali, da oggi +2,1%",
+   "titolo": "'Vite calpestate da piedi stolti', Milano ricorda le vittime di Crans",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2027/01/01/vite-calpestate-da-piedi-stolti-milano-ricorda-le-vittime-di-crans_4ef95038-d6dc-4784-9704-5cd4bf8b750d.html"
+  },
+  {
+   "data": "2027-01-01T18:49:00+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "'Sentenza entro il 2028', l'indagine su Crans è a metà strada",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2027/01/01/sentenza-entro-il-2028-lindagine-su-crans-e-a-meta-strada_c697ece4-4376-43cc-89d5-dc599ff7a21f.html"
+  },
+  {
+   "data": "2027-01-01T18:41:37+00:00",
+   "fonte": "ANSA",
+   "titolo": "Capodanno di sangue a Gaza, 18 uccisi dai raid israeliani",
+   "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2027/01/01/media-salgono-a-17-i-morti-nei-raid-israeliani-a-gaza_425b4970-450d-4d8d-9a56-2fc716c52ed6.html"
+  },
+  {
+   "data": "2027-01-01T18:40:00+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Iran, Londra ritira i diplomatici da Teheran. Trump sente Eisenkot, l'allarme di Axios",
+   "url": "https://www.adnkronos.com/internazionale/esteri/iran-londra-ritira-diplomatici-teheran-allarme_1KAepqKdNAP3by3p8dEkIw"
+  },
+  {
+   "data": "2027-01-01T18:39:30+00:00",
+   "fonte": "ANSA",
+   "titolo": "La fragile la tregua di Capodanno, sei morti tra le accuse incrociate",
+   "url": "https://www.ansa.it/sito/notizie/mondo/europa/2027/01/01/la-fragile-la-tregua-di-capodanno-sei-morti-tra-le-accuse-incrociate_d4e0aba8-b397-4c3b-8458-adf5208d585a.html"
+  },
+  {
+   "data": "2027-01-01T18:37:54+00:00",
+   "fonte": "ANSA",
+   "titolo": "++ Gb, 'ritirato il personale dell'ambasciata in Iran per motivi di sicurezza' ++",
+   "url": "https://www.ansa.it/sito/notizie/flash/2027/01/01/gb-ritirato-il-personale-dellambasciata-in-iran-per-motivi-di-sicurezza_772c35f0-186a-4ca0-841b-a38018a71a40.html"
+  },
+  {
+   "data": "2027-01-01T18:35:57+00:00",
+   "fonte": "ANSA",
+   "titolo": "Nuovo affondo di Trump, blocca le auto cinesi e porta al 35% i dazi al Canada",
+   "url": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2027/01/01/nuovo-affondo-di-trump-blocca-le-auto-cinesi-e-porta-al-35-i-dazi-al-canada_26df1950-6102-4c2f-a684-e5ad494797e0.html"
+  },
+  {
+   "data": "2027-01-01T18:32:49+00:00",
+   "fonte": "ANSA",
+   "titolo": "Raul Castro: 'Supereremo gli ostacoli. I droni colpiti dagli Usa erano solo difensivi'",
+   "url": "https://www.ansa.it/sito/notizie/mondo/2027/01/01/raul-castro-supereremo-gli-ostacoli.-i-droni-colpiti-dagli-usa-erano_92f8f330-7641-4aa9-ad71-838449ef4c40.html"
+  },
+  {
+   "data": "2027-01-01T18:31:31+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "L'omicidio di Lethicia, trovata con un cuscino sul volto",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2027/01/01/lomicidio-di-lethicia-trovata-con-un-cuscino-sul-volto_5a01ddce-2178-4637-8ade-f6272fa59776.html"
+  },
+  {
+   "data": "2027-01-01T18:25:14+00:00",
+   "fonte": "ANSA",
+   "titolo": "All'asta da Christie's la cartella di coccodrillo di Jfk",
+   "url": "https://www.ansa.it/sito/notizie/cultura/moda/2027/01/01/allasta-da-christies-la-cartella-di-coccodrillo-di-jfk_353d69fa-99c3-4374-b910-4938916737ab.html"
+  },
+  {
+   "data": "2027-01-01T18:15:22+00:00",
+   "fonte": "ANSA",
+   "titolo": "Spara contro un ristorante etnico e ferisce tre stranieri",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2027/01/01/spara-contro-un-ristorante-etnico-si-barrica-in-casa-e-poi-si-suicida_e0bc825e-14d3-4070-ad2b-680bcb862955.html"
+  },
+  {
+   "data": "2027-01-01T18:13:41+00:00",
+   "fonte": "ANSA",
+   "titolo": "A Capodanno 300 feriti, boom di sequestri di armi da sparo",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2027/01/01/trecento-i-feriti-nella-notte-di-capodanno.-boom-di-armi-da-sparo-sequestrate_04db9ebf-42a9-42cb-9514-2fbe500033f4.html"
+  },
+  {
+   "data": "2027-01-01T18:07:37+00:00",
+   "fonte": "ANSA",
+   "titolo": "La tragedia di Capodanno, almeno 25 migranti morti al largo della Tunisia",
+   "url": "https://www.ansa.it/sito/notizie/mondo/2027/01/01/la-tragedia-di-capodanno-almeno-25-migranti-morti-al-largo-della-tunisia_699e3732-5cd6-4122-89e7-369e49f1fe41.html"
+  },
+  {
+   "data": "2027-01-01T18:06:16+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "I quattro amici sopravvissuti a Crans, 'a mezzanotte le lacrime'",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2027/01/01/i-quattro-amici-sopravvissuti-a-crans-a-mezzanotte-le-lacrime_e1478ada-4cfd-470d-9bb2-1a802806f391.html"
+  },
+  {
+   "data": "2027-01-01T17:53:42+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "Il racconto della giornata - LIVEBLOG",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2027/01/01/crans-montana-il-ricordo-un-anno-dopo.-il-padre-di-una-ferita-il-comune-si-vergogni_deff658f-e7f6-4f1a-9e63-556438928e87.html"
+  },
+  {
+   "data": "2027-01-01T17:51:44+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Torino, bimbo nasce in casa: la mamma assistita al telefono da un'infermiera durante il parto",
+   "url": "https://www.adnkronos.com/cronaca/bimbo-nasce-in-casa-infermiera-torino_lCaE7eGWkHBqYShHe80Vq"
+  },
+  {
+   "data": "2027-01-01T17:49:35+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "Il mea culpa della Svizzera, ma il sindaco diserta la cerimonia",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2027/01/01/il-mea-culpa-della-svizzera-ma-il-sindaco-diserta-la-cerimonia_951e4eb1-e51c-4de3-9ef0-cfdc908a3964.html"
+  },
+  {
+   "data": "2027-01-01T17:43:59+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "In 300 persone si tuffano nel lago di Garda, anche l'europarlamentare Tosi",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2027/01/01/in-300-persone-si-tuffano-nel-lago-di-garda-anche-leuroparlamentare-tosi_63094e3e-fd2e-4327-a9ac-92db584d68a0.html"
+  },
+  {
+   "data": "2027-01-01T17:38:25+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "Escursionista muore sulle Alpi Apuane, ferita una donna",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2027/01/01/escursionista-muore-sulle-alpi-apuane-ferita-una-donna_e32716c4-c9db-4714-82e6-94d8aeb814e7.html"
+  },
+  {
+   "data": "2027-01-01T17:34:47+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "#AccadeOggi",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2027/01/01/accadeoggi_dd38a7d3-309c-4e12-a6b9-d7b1590e0cf6.html"
+  },
+  {
+   "data": "2027-01-01T17:26:34+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Parroco in crociera da Natale a Pasqua. Zuppi: \"Sorpreso e perplesso\"",
+   "url": "https://www.adnkronos.com/cronaca/parroco-vacanza-crociera-natale-pasqua_7lrOglzxGGRWWB1pDWf9lC"
+  },
+  {
+   "data": "2027-01-01T17:20:55+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "In arrivo perturbazione su gran parte del Paese, allerta arancione in 5 regioni",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2027/01/01/in-arrivo-perturbazione-su-gran-parte-del-paese-allerta-arancione-in-5-regioni_2b221595-49fd-4c92-a872-4c48a8205627.html"
+  },
+  {
+   "data": "2027-01-01T17:17:14+00:00",
+   "fonte": "ANSA",
+   "titolo": "Il Papa: 'Tante guerre dimenticate, superare i conflitti con il dialogo'",
+   "url": "https://www.ansa.it/vaticano/notizie/2027/01/01/il-papa-tante-guerre-dimenticate-superare-i-conflitti-con-il-dialogo_795ee946-99f8-47cd-aa45-09b83ac8f3fc.html"
+  },
+  {
+   "data": "2027-01-01T17:15:58+00:00",
+   "fonte": "ANSA",
+   "titolo": "Autostrade più care, scatta l'aumento dei pedaggi del 2,1%",
    "url": "https://www.ansa.it/sito/notizie/economia/aziende/2027/01/01/scatta-laumento-dei-pedaggi-autostradali-da-oggi-21-_f7f7b832-7224-4113-a576-a0719ea62d9e.html"
   },
   {
-   "data": "2027-01-01T10:32:09+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "++ L'uomo barricato in casa a Catania si è suicidato ++",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2027/01/01/-luomo-barricato-in-casa-a-catania-si-e-suicidato-_7d9b54dd-7720-4d4c-b31e-182c0551e8f3.html"
-  },
-  {
-   "data": "2027-01-01T10:29:32+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Tensioni a Bologna durante lo sgombero di un rave party,  circa 200 identificati e 26 agenti feriti",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/31/tensioni-a-bologna-durante-lo-sgombero-di-un-rave-party_5f988b57-f5fc-459e-94e4-50f591aa22d5.html"
-  },
-  {
-   "data": "2027-01-01T10:28:49+00:00",
+   "data": "2027-01-01T16:29:23+00:00",
    "fonte": "ANSA",
-   "titolo": "Morto Andrea Messuti, uno dei registi del day time di Amici",
-   "url": "https://www.ansa.it/sito/notizie/cultura/2026/12/31/morto-andrea-messuti-uno-dei-registi-del-day-time-di-amici_74d16920-d32c-48fc-bcd4-920ef9d60ede.html"
+   "titolo": "Agenti IA: il 2027 banco di prova, tra i temi aperti il conflitto di interessi",
+   "url": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2027/01/01/agenti-ia-il-2027-banco-di-prova-tra-temi-aperti-il-conflitto-di-interessi_7c7ed165-d35d-4a5d-a896-e2ce75efdd85.html"
   },
   {
-   "data": "2027-01-01T10:22:04+00:00",
+   "data": "2027-01-01T16:15:32+00:00",
    "fonte": "ANSA CRONACA",
-   "titolo": "Spinto per le scale e ucciso a calci, in carcere la figlia 50enne",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2027/01/01/spinto-per-le-scale-e-ucciso-a-calci-in-carcere-la-figlia-50enne_8183e674-79ea-4f62-9e73-0ffe0c368adc.html"
+   "titolo": "Cadavere in strada a Firenze, la vittima è una trans peruviana",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2027/01/01/cadavere-in-strada-a-firenze-la-vittima-e-una-trans-peruviana_bffa51fd-53cb-4f28-b2d5-9bfb8571a660.html"
   },
   {
-   "data": "2027-01-01T10:20:22+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Esce per spargere le ceneri della moglie e muore precipitando dalla scogliera",
-   "url": "https://www.adnkronos.com/cronaca/esce-per-spargere-ceneri-moglie-e-muore-precipitando-da-scogliera_2FvrD8g68saqALZ079UFyo"
-  },
-  {
-   "data": "2027-01-01T10:02:29+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Muore investito da un'auto nel Pesarese, caccia al pirata della strada",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2027/01/01/muore-investito-da-unauto-nel-pesarese-caccia-al-pirata-della-strada_9b409c12-362d-41e2-989f-31cce8566358.html"
-  },
-  {
-   "data": "2027-01-01T09:54:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Giornata mondiale della pace, Papa Leone: \"Chi vuole sovrastare si allontana dalla giustizia\"",
-   "url": "https://www.adnkronos.com/cronaca/giornata-mondiale-della-pace-papa-mattarella_1J4SWOfaf7DkC4NxdBPrT"
-  },
-  {
-   "data": "2027-01-01T09:47:51+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "In 20mila per la festa di Capodanno a Milano dopo 7 anni",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2027/01/01/in-20mila-per-la-festa-di-capodanno-a-milano-dopo-7-anni_242899e1-48f5-4a2f-924d-d024da00f6c9.html"
-  },
-  {
-   "data": "2027-01-01T09:41:33+00:00",
+   "data": "2027-01-01T16:06:49+00:00",
    "fonte": "ANSA",
-   "titolo": "Mattarella: 'Conflitti di inusitata drammaticità e minacce nucleari'",
-   "url": "https://www.ansa.it/sito/notizie/politica/2027/01/01/mattarella-conflitti-di-inusitata-drammaticita-e-minacce-nucleari_f1a5ef3a-8fca-4823-9d61-75e37a9dc1b9.html"
+   "titolo": "La Luna e una stazione orbitale privata nello spazio del 2027",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2027/01/01/la-luna-e-una-stazione-orbitale-privata-nello-spazio-del-2027_7df14dc8-71c4-4857-94a0-17b1d8b704b1.html"
   },
   {
-   "data": "2027-01-01T09:39:22+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Basta un minuto per le scale, glicemia sotto controllo dopo le abbuffate di Natale e Capodanno",
-   "url": "https://www.adnkronos.com/salute/glicemia-esercizio-rischio-diabete-studio_1KoOWZhjQtY8oWHIPJTkIU"
-  },
-  {
-   "data": "2027-01-01T09:38:38+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Crans Montana, la scrittura come cura: \"Non siamo solo sopravvissuti\"",
-   "url": "https://www.adnkronos.com/cronaca/crans-montana-scrittura-come-cura_3I4QHzubPke3MtWaikTAH0"
-  },
-  {
-   "data": "2027-01-01T09:35:49+00:00",
+   "data": "2027-01-01T15:48:17+00:00",
    "fonte": "ANSA CRONACA",
-   "titolo": "Un uomo spara contro ristorante etnico e ferisce tre stranieri",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2027/01/01/un-uomo-spara-contro-ristorante-etnico-e-ferisce-tre-stranieri_e5791845-2989-49f0-82cb-640394a7953f.html"
-  },
-  {
-   "data": "2027-01-01T09:26:56+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Capodanno, 24 intossicati e giovane ustionata in incendio a Napoli",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2027/01/01/capodanno-24-intossicati-e-giovane-ustionata-in-incendio-a-napoli_6cb86eaf-4aa2-4025-8c15-4e2897c59948.html"
-  },
-  {
-   "data": "2027-01-01T09:05:37+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Scopre i ladri in casa nella notte a Napoli, viene ferito al volto",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2027/01/01/scopre-i-ladri-in-casa-nella-notte-a-napoli-viene-ferito-al-volto_a4128b98-6732-4d6c-932c-618219d9c54c.html"
-  },
-  {
-   "data": "2027-01-01T09:01:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Capodanno, 845 interventi dei vigili del fuoco per incendi. A Napoli bambina di 12 anni colpita da proiettile vagante",
-   "url": "https://www.adnkronos.com/cronaca/capodanno-botti-incendi-bilancio_43MnzR1q1Tc0GteskojP8b"
-  },
-  {
-   "data": "2027-01-01T09:00:40+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Lite nel centro di Milano durante il concerto di Capodanno, giovane ferito",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2027/01/01/lite-nel-centro-di-milano-durante-il-concerto-di-capodanno-giovane-ferito_0b709f99-2a8a-467f-938b-1783c9f96412.html"
+   "titolo": "Il capo dei vigili del fuoco si dimette, 'tante cose fanno male'",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2027/01/01/il-capo-dei-vigili-del-fuoco-si-dimette-tante-cose-fanno-male_c4449a8f-85b2-476e-af54-dfa3ee31c714.html"
   }
  ]
 }
