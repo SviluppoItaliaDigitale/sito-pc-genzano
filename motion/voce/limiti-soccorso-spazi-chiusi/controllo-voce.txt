@@ -1,0 +1,46 @@
+== 2027-05-04-limiti-soccorso-spazi-chiusi-video.mp4
+DA RIASCOLTARE   0.25 parole 1.00 fonemi 0.98 | Un ambiente può sembrare tranquillo e
+contenere un pericolo che non si vede.
+      fonemi: può: U→∅; può: ∅→R
+DA RIASCOLTARE   4.74 parole 1.00 fonemi 0.98 | Nel maggio 2024, a
+Casteldaccia, alcuni lavoratori
+      fonemi: lavoratori: RI→∅
+DA RIASCOLTARE   8.88 parole 0.91 fonemi 0.94 | si sono sentiti male in un
+impianto di acque reflue.
+      sentito: i lavoratori si sono sentiti male in un impianto di acque reflue
+      differenze: [([], ['i', 'lavoratori'])]
+      fonemi: si: ∅→atORI
+OK   12.07 parole 1.00 fonemi 1.00 | I Vigili del fuoco hanno
+impiegato specialisti di
+DA RIASCOLTARE  15.13 parole 0.94 fonemi 0.97 | diverse squadre, ma non
+tutti sono stati salvati.
+      sentito: di diverse squadre, ma non tutti sono stati salvati.
+      differenze: [([], ['di'])]
+      fonemi: diverse: ∅→dI
+DA RIASCOLTARE  18.96 parole 1.00 fonemi 0.88 | L’INAIL ricorda che negli
+spazi confinati possono
+      fonemi: INAIL: ∅→a; negli: ʎ→l; spazi: ʦI→∅; possono: NO→∅
+DA RIASCOLTARE  21.98 parole 0.93 fonemi 0.88 | esserci gas pericolosi
+o carenza di ossigeno.
+      sentito: Possono esserci gas pericolosi o carenza di ossigeno.
+      differenze: [([], ['possono'])]
+      fonemi: esserci: E→OSONOI; pericolosi: p→b
+DA RIASCOLTARE  25.85 parole 0.89 fonemi 0.98 | Chi entra d’istinto per aiutare può
+mettere a rischio anche la propria vita.
+      sentito: Chi entra distinto per aiutare può mettere a rischio anche la propria vita.
+      differenze: [(['d', 'istinto'], ['distinto'])]
+      fonemi: d: ̪→∅; può: U→∅
+DA RIASCOLTARE  30.46 parole 1.00 fonemi 0.92 | La difficoltà non è la volontà dei
+soccorritori: è l’accesso a un ambiente
+      fonemi: difficoltà: O→U; volontà: O→U; accesso: O→U; ambiente: tE→∅
+DA RIASCOLTARE  34.62 parole 1.00 fonemi 0.94 | che deve essere valutato e affrontato
+con tecniche e protezioni specifiche.
+      fonemi: che: ∅→GIENtI
+OK   39.39 parole 1.00 fonemi 0.99 | Se una persona è in
+pericolo in una cisterna
+DA RIASCOLTARE  41.83 parole 1.00 fonemi 0.93 | o in una cavità sospetta, non entrare.
+      fonemi: o: ∅→Na; cavità: v→b
+OK   45.14 parole 1.00 fonemi 0.97 | Chiama il 112.
+DA RIASCOLTARE  47.61 parole 1.00 fonemi 0.90 | Fallo da una posizione sicura e spiega
+che si tratta di uno spazio confinato.
+      fonemi: e: E→I; di: I→E; confinato: ∅→ININININp
