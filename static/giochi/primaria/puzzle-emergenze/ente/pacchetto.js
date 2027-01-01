@@ -16,7 +16,7 @@ window.PUZZLE_ENTE = {
       fonte: { nome: 'Io non rischio, Alluvione: cosa fare', url: 'https://iononrischio.protezionecivile.gov.it/it/preparati/alluvione/cosa-fare/' } },
     { id: 'terremoto', titolo: 'Terremoto',
       alt: 'In una stanza il lampadario oscilla e alcuni libri cadono. Due adulti e due bambini sono riparati sotto un tavolo robusto e si proteggono la testa.',
-      consiglio: 'Se sei in casa o a scuola, durante la scossa riparati sotto un tavolo o un banco resistente e proteggi la testa. Non correre fuori: aspetta che la scossa finisca.',
+      consiglio: 'Se sei in un luogo chiuso, durante la scossa riparati sotto un tavolo resistente, oppure vicino a un muro portante o sotto una trave. Non correre fuori: aspetta che la scossa finisca.',
       fonte: { nome: 'Dipartimento della Protezione Civile, Rischio sismico: sei preparato?', url: 'https://rischi.protezionecivile.gov.it/it/sismico/sei-preparato/' } },
     { id: 'incendio', titolo: 'Incendio nel bosco',
       alt: 'Un bosco brucia su una collina lontana e un elicottero lancia acqua. In primo piano, su un piazzale di terra, tre volontari con il casco rosso stanno accanto a una vasca piena e ai mezzi. Una famiglia guarda da lontano, dietro una staccionata.',

@@ -24,6 +24,6 @@ python3 scripts/puzzle-emergenze/somiglianza.py static/giochi/primaria/puzzle-em
 node static/giochi/primaria/puzzle-emergenze/prove/prova-puzzle.cjs http://127.0.0.1:8883/giochi/primaria/puzzle-emergenze/
 ```
 
-La prova accetta un secondo argomento con i soli gruppi da eseguire: `partite`, `trascina`, `cambi`, `tastiera`, `tocco`, `ridotto`, `archivio`, `larghezze`, `axe`, `guasti`. Sulle pull request la esegue il job `puzzle-emergenze` di `validate-pr.yml`.
+La prova accetta un secondo argomento con i soli gruppi da eseguire: `partite`, `trascina`, `cambi`, `tastiera`, `tocco`, `ridotto`, `archivio`, `larghezze`, `gira`, `axe`, `guasti`. Sulle pull request la esegue il job `puzzle-emergenze` di `validate-pr.yml`.
 
 Un consiglio si cambia solo dopo aver riaperto la sua fonte; la data dell'ultima lettura è in testa a `ente/pacchetto.js`.

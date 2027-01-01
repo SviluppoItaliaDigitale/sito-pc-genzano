@@ -37,6 +37,9 @@ def alluvione():
     s += monti(330, 130, '#7d93a0', 190, 4) + monti(370, 110, '#6a8a72', 140, 8)
     s += ''.join(cipresso(x, 372 + (x * 7 % 23), .36) for x in range(30, 1600, 97)) + ''.join(albero(x, 384, .3, c, 90) for x, c in ((90, '#567f4a'), (430, '#4d7844'), (760, '#5d8a4e'), (1120, '#4d7844'), (1540, '#567f4a')))
     s += prato(345, 620, '#6a8a72', 30) + casetta(900, 420, 0.42, 190, 1, '#d9c7a4') + casetta(40, 352, 0.42, 190, 1, '#d8b394') + chiesa(560, 430, .62) + ''.join(albero(x, y, .5, c, 100) for x, y, c in ((800, 520, '#567f4a'), (1010, 500, '#4d7844'), (1130, 470, '#5d8a4e'), (880, 560, '#4d7844')))
+    # traliccio e mulino sulle colline
+    s += P('M468 330L492 200L516 330M476 290H508M482 252H502M478 312L506 270M506 312L480 270', 'none', s='#5b6b7c', w=4, giunti='round') + P('M492 200V176', 'none', s='#5b6b7c', w=4) + cer(492, 174, 5, '#e04848')
+    s += P('M1462 330L1474 236H1510L1522 330Z', '#e8dcc2') + P('M1470 238Q1492 206 1514 238Z', '#a94f35') + rett(1485, 292, 16, 38, '#6a4a30', 3) + gr(''.join(gr(rett(-4, -56, 8, 50, '#7a5b3c') + rett(3, -54, 14, 36, '#f4ead2', 2, s='#a08a68', sw=1.5), 0, 0, 1, a) for a in (20, 110, 200, 290)) + cer(0, 0, 6, '#6a4a30'), 1492, 244)
     # paese allagato: case, piani alti abitati
     s += casa(20, 690, 250, 3, '#e9c08f', '#b9573a', '#3f6f86', .9, 3, False) + casa(300, 660, 210, 3, '#dfa48a', '#a94f35', '#4c7a55', .6, 3, False) + casa(545, 640, 190, 2, '#efe0bd', '#b9573a', '#7a4a3a', .8, 2, False) + casa(1180, 650, 230, 3, '#e8d0a8', '#b3553a', '#3f6f86', .8, 3, False) + casa(1430, 670, 200, 3, '#d9a98c', '#a94f35', '#4c7a55', .7, 2, False)
     s += albero(830, 660, .95, '#4f8546', 160) + albero(1090, 640, .8, '#5a8f4c', 150) + lampione(960, 690, 1, True) + lampione(770, 700, .9, True)
@@ -112,6 +115,9 @@ def terremoto():
     s += libreria(1060, 800, 210, 380, 4) + rett(1070, 404, 24, 12, '#8793a0', 2) + rett(1236, 404, 24, 12, '#8793a0', 2)
     for x, y, a, c in ((1010, 640, 24, '#c8443c'), (980, 740, -35, '#3a78b0'), (1036, 800, 72, '#e0ad3e'), (1000, 550, -14, '#4e8f57')):
         s += gr(rett(-26, -17, 52, 34, scuro(c, .2), 3) + rett(-22, -14, 46, 28, '#fffaf0', 2) + rett(-26, -17, 50, 30, c, 3) + rett(-18, -9, 28, 5, chiaro(c, .5)), x, y, 1, a) + P(f'M{x - 14} {y - 40}v-22M{x + 12} {y - 44}v-26', 'none', s='#b08a55', w=3.4, cap='round', o=.7)
+    # festone che oscilla e quadretto del gatto
+    s += P('M1010 18Q1180 74 1330 30T1620 34', 'none', s='#8a5930', w=4) + ''.join(P(f'M{x - 17} {y}h34l-17 38Z', c) for x, y, c in ((1052, 32, '#3a78b0'), (1108, 44, '#e04848'), (1164, 48, '#4e8f57'), (1220, 47, '#f5d742'), (1276, 42, '#d9607a'), (1400, 24, '#4e8f57'), (1456, 26, '#3a78b0'), (1512, 29, '#e04848'), (1568, 32, '#f5d742')))
+    s += gr(quadro(-44, -40, 88, 80, rett(-36, -32, 72, 64, '#dff0e6') + gatto(-2, 28, .9, '#d98a4a')), 664, 498, 1, -8)
     # credenza a sinistra
     s += ombra(150, 842, 190, 14, .32) + rett(10, 560, 290, 280, '#9a6a42', 6) + rett(10, 556, 290, 15, '#b98354', 4) + ''.join(rett(24 + k * 92, 588, 80, 236, '#84572f', 3) + rett(30 + k * 92, 594, 68, 224, '#a9754a', 3) + cer(36 + (k % 2) * 56 + k * 92, 706, 6, '#f0c96a') for k in range(3))
     s += pianta(66, 560, .8) + gr(P('M-22 0C-30 -30 -16 -44 -14 -60L14 -60C16 -44 30 -30 22 0Z', '#3a78b0') + rett(-15, -66, 30, 9, '#8fb5cf', 3) + P('M-24 -18Q0 -8 24 -18', 'none', s='#fff', w=4), 158, 556, 1, 11) + gr(rett(-34, -50, 68, 46, '#c8443c', 8) + rett(-26, -42, 32, 30, '#f6e7c8', 3) + cer(20, -34, 6, '#fff') + cer(20, -18, 6, '#fff') + linea([(20, -50), (40, -84)], '#8793a0', 4), 246, 560)
@@ -124,8 +130,8 @@ def terremoto():
     s += rett(398, 800, 40, 268, '#5f3c22', 5) + rett(1162, 800, 40, 268, '#5f3c22', 5)
     s += sotto(528, 1086, 1.32, False, abito={'maglia': '#3a78b0', 'pant': '#33476b', 'pelle': PELLI[1]}, t={'cap': 'nero', 'sg': .5, 'umore': 'attento', 'rot': 12}, bd=((88, -132), (64, -172), 'piatta', -152, -1), bs=((-36, -84), (-76, -92), 'presa', 190, 1))
     s += sotto(1078, 1086, 1.3, True, abito={'maglia': '#e0ad3e', 'pant': '#7a4a5c', 'pelle': PELLI[0]}, t={'taglio': 'coda', 'cap': 'castano', 'sg': .5, 'umore': 'attento', 'rot': 12}, bs=((-36, -84), (-76, -92), 'presa', 190, 1), bd=((88, -132), (64, -172), 'piatta', -152, -1))
-    s += persona(765, 1092, 1.02, False, 'f', anca=(0, -34), collo=(4, -108), larg=58, abito={'maglia': '#4e8f57', 'pant': '#3b4d77', 'pelle': PELLI[1]}, t={'taglio': 'ricci', 'cap': 'nero', 'umore': 'attento', 'pelle': PELLI[1], 'sc': 1.06}, gs=((-44, -42), (-18, -12), 0, -1), gd=((46, -42), (20, -12), 0, 1), bs=((-50, -128), (-24, -160), 'piatta', -50, 1), bd=((56, -128), (34, -160), 'piatta', -130, -1))
-    s += persona(884, 1094, .92, False, 'f', anca=(0, -34), collo=(-4, -108), larg=56, abito={'maglia': '#d9607a', 'pant': '#f0e6d0', 'pelle': PELLI[0]}, t={'taglio': 'lungo', 'cap': 'biondo', 'umore': 'attento', 'sc': 1.08}, gs=((-44, -42), (-18, -12), 0, -1), gd=((46, -42), (20, -12), 0, 1), bs=((-50, -128), (-28, -158), 'piatta', -50, 1), bd=((50, -128), (26, -158), 'piatta', -130, -1))
+    s += persona(765, 1092, 1.02, False, 'f', anca=(0, -34), collo=(4, -108), larg=58, abito={'maglia': '#4e8f57', 'pant': '#3b4d77', 'pelle': PELLI[1]}, t={'taglio': 'ricci', 'cap': 'nero', 'umore': 'attento', 'pelle': PELLI[1], 'sc': 1.06}, gs=((-50, -26), (8, -9), 0, 1), gd=((50, -26), (-8, -7), 0, -1), bs=((-50, -128), (-24, -160), 'piatta', -50, 1), bd=((56, -128), (34, -160), 'piatta', -130, -1))
+    s += persona(884, 1094, .92, False, 'f', anca=(0, -34), collo=(-4, -108), larg=56, abito={'maglia': '#d9607a', 'pant': '#f0e6d0', 'pelle': PELLI[0]}, t={'taglio': 'lungo', 'cap': 'biondo', 'umore': 'attento', 'sc': 1.08}, gs=((-50, -26), (8, -9), 0, 1), gd=((50, -26), (-8, -7), 0, -1), bs=((-50, -128), (-28, -158), 'piatta', -50, 1), bd=((50, -128), (26, -158), 'piatta', -130, -1))
     s += gatto(652, 1122, .85)
     s += rett(330, 752, 940, 52, '#7c5030', 8) + rett(330, 742, 940, 40, '#a9713f', 8) + P('M350 756h300M700 764h240M980 754h250M420 770h180', 'none', s='#8a5930', w=3, cap='round') + rett(344, 745, 420, 6, '#d09a62', 3) + rett(372, 800, 856, 30, '#6d4527', 3)
     s += rett(360, 800, 46, 298, '#7c5030', 6) + rett(360, 800, 24, 298, '#96633a', 6) + rett(1194, 800, 46, 298, '#7c5030', 6) + rett(1194, 800, 24, 298, '#96633a', 6)
@@ -171,6 +177,7 @@ def incendio():
     s += erba(0, 756, 1600, 800, 60, '#7c9a46') + erba(0, 1120, 420, 1196, 30, '#7c9a46', ('#fff', '#f0c02f')) + erba(1250, 1130, 1600, 1196, 24, '#7c9a46', ('#fff',))
     s += autobotte(40, 960, .92)
     s += pickup(1130, 918, .92, True, '#245a45', '#ffffff', 'PROTEZIONE CIVILE', tetto_c='#f1f4f2', carico=rett(14, -158, 120, 40, '#d7dde4', 5) + rett(20, -150, 50, 24, '#3a78b0', 4) + cer(104, -138, 16, '#c8443c', s='#7c1f22', w=4))
+    s += albero(1085, 740, .5, '#5d8a4e', 120) + albero(1150, 752, .42, '#6a9a52', 120)
     # vasca pieghevole piena d'acqua
     s += ombra(860, 1044, 270, 26, .4) + P('M612 900C606 980 620 1020 640 1034C760 1066 960 1066 1080 1034C1100 1020 1114 980 1108 900Z', '#b82a22') + P('M612 900C606 980 620 1020 640 1034C700 1050 760 1056 830 1057L830 900Z', '#d9402f') + ''.join(P(f'M{x} 918L{x + (860 - x) * .05:.0f} 1040', 'none', s='#8c1d18', w=5) for x in (690, 770, 860, 950, 1030)) + ell(860, 900, 250, 48, '#8c1d18') + ell(860, 902, 236, 41, sfuma([(0, '#4f9ec9'), (1, '#a5dbf0')])) + P('M690 892q40 -12 80 0t80 0M800 920q50 -12 100 0t90 -4M960 890q30 -8 60 0', 'none', s='#e8f8ff', w=5, cap='round', o=.9) + ell(860, 900, 250, 48, 'none', s='#f4c6b8', w=6, o=.8)
     # manichetta
@@ -295,6 +302,7 @@ def campo():
     s = cielo('#86c8ee', '#e0f2f8') + nuvola(80, 120, 1.2) + nuvola(520, 80, 1) + nuvola(900, 130, 1.3) + nuvola(1380, 90, 1.2) + uccelli([(330, 110, 1), (372, 92, .8), (1240, 70, .9)])
     s += monti(330, 190, '#9dbac8', 210, 15) + monti(380, 120, '#82a98a', 160, 6) + casetta(1240, 392, .4) + casetta(1320, 396, .36, 190, 1, '#dfa48a') + chiesa(1440, 396, .5) + ''.join(cipresso(x, 396, .36) for x in (1200, 1410, 1500, 1560))
     s += ''.join(albero(x, 430 + (x % 17), .55, c, 110) for x, c in ((20, '#4f8b42'), (110, '#5d9a4a'), (210, '#4a8640'), (560, '#5d9a4a'), (660, '#4f8b42'), (1010, '#5a9648'), (1110, '#4a8640'), (1580, '#4f8b42')))
+    s += mongolfiera(500, 222, .9, '#d3402f', '#ffffff') + aquilone(700, 205, .8, '#3a78b0', '#f5d742')
     s += P('M-20 420C400 396 1100 400 1620 410L1620 1220L-20 1220Z', '#94c060') + prato(440, 700, '#94c060', 30)
     # file di tende blu
     s += ''.join(tenda_campo(x, 520, 250, 124, '#3f74b5', .78) for x in (30, 290, 1090, 1350)) + ''.join(tenda_campo(x, 680, 290, 146, c, 1) for x, c in ((-30, '#3a6fb0'), (1290, '#3a6fb0')))
@@ -398,7 +406,7 @@ def addestramento():
         s += rett(x - 10, 352, 310, 348, '#8793a0') + rett(x, 362, 290, 338, '#39465a') + rett(x, 362, 290, 42, '#c8d0d9') + P(''.join(f'M{x} {370 + k * 9}h290' for k in range(4)), 'none', s='#98a5b3', w=2.4) + rett(x, 640, 290, 60, '#55637a') + ''.join(ell(x + 145 + q * 92, 412, 34, 6, '#fff6c4') for q in (-1, 1))
         s += ''.join(rett(x + 12, 430 + k * 54, 74, 7, '#8793a0') + ''.join(rett(x + 16 + j * 23, 408 + k * 54 + (j % 2) * 5, 18, 22 - (j % 2) * 5, R.choice(['#c8443c', '#e0ad3e', '#3a78b0', '#4e8f57']), 3) for j in range(3)) for k in range(2))
     s += gr(autobotte(0, 0, .48, acceso=False), 52, 694) + gr(pickup(0, 0, .62, False, '#245a45', '#ffffff', tetto_c='#f1f4f2', acceso=False), 406, 694)
-    s += rett(716, 362, 226, 180, '#f6efe0') + rett(726, 372, 206, 160, sfuma([(0, '#bfe0f2'), (1, '#6f9fc0')])) + ritaglio(726, 372, 206, 160, persona(778, 620, .72, t={'taglio': 'lungo', 'cap': 'nero', 'sg': .4}, abito=DIV, ombrina=False, bd=((40, -200), (30, -236), 'presa', -95, -1), tra=radio(30, -248, .9))) + P('M829 372V532M726 412H932', 'none', s='#f6efe0', w=8) + rett(704, 532, 250, 34, '#e0cda6') + rett(704, 528, 250, 12, '#cbb58c', 2)
+    s += rett(716, 362, 226, 180, '#f6efe0') + rett(726, 372, 206, 160, sfuma([(0, '#bfe0f2'), (1, '#6f9fc0')])) + ritaglio(726, 372, 206, 160, persona(778, 620, .72, t={'taglio': 'lungo', 'cap': 'nero', 'sg': .4}, abito=DIV, ombrina=False, bd=((40, -200), (30, -236), 'presa', -95, -1), tra=radio(30, -248, .9))) + P('M829 372V532M726 388H932', 'none', s='#f6efe0', w=8) + rett(704, 532, 250, 34, '#e0cda6') + rett(704, 528, 250, 12, '#cbb58c', 2)
     s += porta(850, 700, 74, 120, '#1f4b66')
     s += lampione(985, 704, 1.15) + bandierina(1046, 690, 262) + ombra(1046, 692, 24, 5, .3)
     # torre di esercitazione con scala a pioli
