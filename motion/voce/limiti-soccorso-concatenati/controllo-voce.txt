@@ -1,0 +1,58 @@
+== 2027-02-10-limiti-soccorso-concatenati-video.mp4
+DA RIASCOLTARE   0.25 parole 1.00 fonemi 0.97 | E se le emergenze arrivano tutte insieme?
+      fonemi: emergenze: ∅→I
+DA RIASCOLTARE   3.39 parole 1.00 fonemi 0.96 | Il 18 gennaio 2017, in poche
+ore, quattro forti scosse
+      fonemi: 18: O→a
+DA RIASCOLTARE   8.87 parole 1.00 fonemi 0.92 | colpiscono la provincia
+dell’Aquila. Negli stessi giorni
+      fonemi: colpiscono: ∅→OSE; colpiscono: O→U; Negli: ʎ→l
+DA RIASCOLTARE  12.83 parole 1.00 fonemi 0.91 | il Centro Italia è sotto
+una nevicata eccezionale.
+      fonemi: il: ∅→RN; nevicata: E→I; eccezionale: E→I
+DA RIASCOLTARE  16.44 parole 1.00 fonemi 0.99 | I soccorsi erano già impegnati dall’agosto
+prima, dopo il terremoto di Amatrice.
+      fonemi: impegnati: ∅→N
+DA RIASCOLTARE  22.17 parole 0.96 fonemi 0.98 | Quando le risorse regionali non bastano,
+interviene anche il livello nazionale:
+      sentito: Quando le risorse regionali non bastano interviene anche il livello nazionale con
+      differenze: [([], ['con'])]
+      fonemi: nazionale: ∅→kO
+OK   27.95 parole 1.00 fonemi 1.00 | colonne mobili, volontari,
+Vigili del fuoco e Forze armate.
+DA RIASCOLTARE  33.10 parole 1.00 fonemi 0.95 | Ma ogni emergenza prende mezzi,
+persone e strade all’altra.
+      fonemi: emergenza: ʦ→S; altra: ∅→N
+DA RIASCOLTARE  38.84 parole 1.00 fonemi 0.94 | Nelle prime ore nessuno
+può essere ovunque.
+      fonemi: Nelle: ∅→N; può: U→∅; essere: E→I
+DA RIASCOLTARE  41.69 parole 0.86 fonemi 0.94 | Se sei isolato, preparati a resistere in
+      sentito: Se sei isolato, preparati a resistere insieme.
+      differenze: [(['in'], ['insieme'])]
+      fonemi: sei: E→a; resistere: E→∅; in: ∅→S
+DA RIASCOLTARE  44.59 parole 0.93 fonemi 0.93 | sicurezza e segui le
+indicazioni delle autorità.
+      sentito: in sicurezza e segui le indicazioni delle autorità.
+      differenze: [([], ['in'])]
+      fonemi: sicurezza: ∅→IN; segui: G→b; le: E→a
+DA RIASCOLTARE  48.19 parole 0.96 fonemi 1.00 | Tieni in casa una scorta per
+almeno 3 giorni: cibo che non va
+      sentito: Tieni in casa una scorta per almeno tre giorni. Cibo o che non va?
+      differenze: [([], ['o'])]
+DA RIASCOLTARE  53.13 parole 0.83 fonemi 0.96 | a male e acqua, indicativamente
+4 litri a persona al giorno.
+      sentito: va a male e a qua, indicativamente 4 litri a persona al giorno.
+      differenze: [([], ['va']), (['acqua'], ['a', 'qua'])]
+      fonemi: a: ∅→v; giorno: O→U
+DA RIASCOLTARE  58.79 parole 0.94 fonemi 0.94 | Prepara uno zaino con
+farmaci, copia dei documenti,
+      sentito: Prepara uno zaino con farmaci, copia dei documenti, tolto...
+      differenze: [([], ['tolto'])]
+      fonemi: zaino: ʣ→S; documenti: ∅→tO
+DA RIASCOLTARE  62.13 parole 0.82 fonemi 1.00 | torcia, radio a pile
+e una batteria carica.
+      sentito: torcia a radio a pelle e una batteria carica.
+      differenze: [([], ['a']), (['pile'], ['pelle'])]
+DA RIASCOLTARE  65.75 parole 1.00 fonemi 0.94 | E decidi con la tua famiglia dove trovarvi.
+Basta un foglio: il piano familiare.
+      fonemi: famiglia: ∅→I; foglio: ʎ→lI; familiare: ∅→SN

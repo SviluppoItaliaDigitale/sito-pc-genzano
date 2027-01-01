@@ -45,13 +45,13 @@ Quando Zamberletti arriva ad **Eboli** il 25 novembre 1980, trova un caos. Le st
 
 In sei mesi Zamberletti improvvisa quello che lo Stato non aveva mai messo a sistema: una catena di comando, una mappa logistica, un coordinamento delle associazioni di volontariato, una pianificazione della ricostruzione. Lo fa con un mandato di emergenza, ma capisce immediatamente che **dopo l'Irpinia non si può tornare al "prima"**. Quella esperienza deve diventare struttura permanente.
 
+Pochi mesi dopo l'Irpinia arriva un'altra tragedia che cambia la percezione di tutti: **giugno 1981, Vermicino**. Il piccolo Alfredo Rampi cade in un pozzo artesiano vicino a Frascati. Vigili del Fuoco, speleologi e volontari provano più volte a raggiungerlo, e l'Italia segue i tentativi in **18 ore di diretta televisiva**. Il 12 giugno arriva anche il presidente Pertini. Alfredo non si salva.
+
+Per il Dipartimento della Protezione Civile [quella tragedia](https://servizio-nazionale.protezionecivile.gov.it/it/pagina-base/la-tragedia-di-vermicino/) è una tappa importante nella nascita del Servizio nazionale: mostra i limiti dei soccorsi di allora e il bisogno di coordinarli meglio.
+
 ## Febbraio 1982: nasce la figura del coordinamento
 
 Il 7 febbraio 1982 Zamberletti viene nominato **Ministro per il coordinamento della Protezione Civile** nel governo Spadolini I. È un *ministro senza portafoglio*, una figura che fino ad allora non era mai esistita nell'ordinamento italiano. Il suo dicastero non ha né palazzo né burocrazia: ha un **mandato di coordinamento** sulle altre amministrazioni dello Stato.
-
-A pochi mesi dalla nomina arriva un evento che cambierà ancora di più la percezione collettiva: **giugno 1982, Vermicino**. Il piccolo Alfredo Rampi cade in un pozzo artesiano vicino Frascati. Per **tre giorni** l'Italia intera segue in diretta i tentativi di salvataggio. Vigili del Fuoco, scavatori, speleologi, volontari, persino lo stesso presidente Pertini nelle pause tra una commemorazione e l'altra. Alfredo non si salva. Ma il Paese, mentre lo aspetta, capisce che **la protezione civile non è solo un grande terremoto — è anche un bambino in un pozzo**, è il malato isolato dalla neve, è la famiglia bloccata dall'alluvione.
-
-Vermicino entra nei manuali di **comunicazione del rischio** di tutto il mondo come il primo grande evento di "diretta televisiva continua" su un'emergenza. Da quel momento il giornalismo dell'emergenza non sarà più lo stesso. E la protezione civile italiana inizia a costruire — pian piano — anche una **dottrina della comunicazione**.
 
 ## 1984-1990: il Dipartimento prende forma
 
