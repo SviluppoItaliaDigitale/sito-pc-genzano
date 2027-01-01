@@ -1,0 +1,43 @@
+== 2027-01-19-limiti-soccorso-pozzi-video.mp4
+DA RIASCOLTARE   0.00 parole 1.00 fonemi 0.99 | Giugno 1981, Vermicino.
+Alfredo Rampi cade in un pozzo.
+      fonemi: Giugno: ∅→I
+OK    5.96 parole 1.00 fonemi 0.98 | I soccorritori fanno tutto ciò che
+possono, ma non riescono a salvarlo.
+OK   10.44 parole 1.00 fonemi 0.99 | Quarantacinque anni
+dopo, una domanda rimane:
+DA RIASCOLTARE  13.30 parole 1.00 fonemi 0.97 | se accadesse oggi, saremmo
+certi di riuscirci?
+      fonemi: riuscirci: U→O
+OK   16.58 parole 1.00 fonemi 1.00 | La risposta onesta è no.
+DA RIASCOLTARE  19.22 parole 0.95 fonemi 0.98 | I Vigili del fuoco dispongono
+di squadre e strumenti
+      sentito: I vigili del fuoco dispongono di squadre e strumenti speciali.
+      differenze: [([], ['speciali'])]
+      fonemi: squadre: ∅→I; strumenti: ∅→S
+DA RIASCOLTARE  22.70 parole 0.93 fonemi 0.97 | specialistici, e la tecnologia
+ha fatto grandi passi.
+      sentito: e la tecnologia ha fatto grandi passi.
+      differenze: [(['specialistici'], [])]
+      fonemi: specialistici: ∅→tI
+OK   26.72 parole 1.00 fonemi 0.99 | Ma nei pozzi molto stretti il problema
+non è soltanto vedere la persona:
+DA RIASCOLTARE  30.60 parole 1.00 fonemi 0.92 | è raggiungerla e riportarla fuori
+senza aggravare la situazione.
+      fonemi: è: ∅→ONa; riportarla: I→∅; fuori: U→∅; senza: ʦ→S; aggravare: ∅→N
+DA RIASCOLTARE  34.80 parole 1.00 fonemi 0.98 | Al Politecnico di Torino si studiano
+robot per questo tipo di soccorso.
+      fonemi: soccorso: O→U
+DA RIASCOLTARE  39.06 parole 1.00 fonemi 0.99 | Sono progetti di ricerca,
+non una garanzia.
+      fonemi: progetti: ∅→k
+DA RIASCOLTARE  42.64 parole 1.00 fonemi 0.99 | La difesa più efficace
+comincia prima dell’incidente:
+      fonemi: efficace: ∅→I
+DA RIASCOLTARE  45.50 parole 1.00 fonemi 0.95 | mettere in sicurezza le aperture
+e segnalare quelle pericolose.
+      fonemi: mettere: ∅→E; sicurezza: R→l; quelle: E→I
+OK   49.58 parole 1.00 fonemi 1.00 | In caso di emergenza
+non entrare nel pozzo.
+DA RIASCOLTARE  53.72 parole 1.00 fonemi 0.62 | Chiama il 112.
+      fonemi: Chiama: k→G; due: ∅→pSpOSpSNSpISpS
