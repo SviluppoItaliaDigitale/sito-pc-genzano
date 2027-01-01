@@ -139,8 +139,8 @@
       w = Math.min((alto - sopra - firma - 2 * cor) * LATO, larg * 0.74 - 2 * cor);
       w = Math.max(256, Math.floor(w));
       tw = Math.min(larg - w - 2 * cor - 14, Math.max(230, w * 0.62, Math.min(380, larg * 0.36))); th = w / LATO + 2 * cor + firma;
-      posto = S.n === 2 ? 190 : S.n === 3 ? 150 : S.n === 4 ? 118 : S.n === 6 ? 96 : 84;
-      posto = Math.max(64, Math.min(posto * Math.max(1, Math.min(1.9, w / 800)), (tw - 16) / 2, th - pag - 16));
+      // la casella più grande con cui stanno insieme tutti i pezzi, o almeno ventiquattro
+      for (posto = Math.min(Math.floor((tw - 12) / 2), Math.floor((th - pag - 12) / ALTO), 420); posto > 76; posto -= 2) if (Math.floor((tw - 12) / posto) * Math.floor((th - pag - 12) / (posto * ALTO)) >= Math.min(S.n * S.n, 24)) break;
     } else {
       w = Math.max(256, Math.floor(Math.min(larg - 2 * cor, (alto - sopra - firma - 2 * cor - pag - 110) * LATO)));
       tw = larg; posto = S.n === 2 ? 150 : S.n === 3 ? 110 : S.n === 4 ? 90 : 73;
@@ -381,7 +381,7 @@
 
   // ---- schermate
   function mostra(quale) { ['intro', 'game', 'end'].forEach(function (k) { $(k).hidden = k !== quale; }); document.body.classList.toggle('pz-gioca', quale === 'game'); document.body.classList.toggle('pz-finita', quale === 'end'); }
-  function inCima(e) { var b = $('gioco-barra'); window.scrollTo(0, Math.max(0, e.getBoundingClientRect().top + window.pageYOffset - (b ? b.offsetHeight : 0) - 10)); }
+  function inCima(e) { var b = $('gioco-barra'); window.scrollTo(0, Math.max(0, e.getBoundingClientRect().top + window.pageYOffset - (b ? b.offsetHeight : 0) - 12)); }
   function partita(scena, livello) {
     var g = ++generazione, n = LIVELLI[livello].n, i;
     annulla(); clearTimeout(attesaFine); clearInterval(orologio);

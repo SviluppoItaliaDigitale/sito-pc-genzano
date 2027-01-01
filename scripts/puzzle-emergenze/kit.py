@@ -963,3 +963,37 @@ def sportina(x, y, s=1, c='#e9dcc0'):
     """Borsa della spesa con pane, verdura e latte."""
     f = ombra(0, 2, 40, 6, .3) + gr(rett(-8, -56, 15, 62, '#dba35a', 7) + P('M-5 -44l9 5M-5 -30l9 5M-5 -16l9 5', 'none', s='#a8703a', w=2.6), -14, -60, 1, -10) + ''.join(P(f'M6 -56Q{a} -84 {b} -104Q{a + 14} -84 14 -56Z', k) for a, b, k in ((2, -2, '#4e8f57'), (14, 16, '#63a860'), (26, 32, '#4e8f57'))) + rett(14, -84, 22, 34, '#fff', 2) + rett(14, -74, 22, 11, '#1f7fc0') + cer(-20, -62, 11, '#d3402f')
     return gr(f + P('M-38 -60H38L32 0H-32Z', c) + P('M12 -60H38L32 0H14Z', scuro(c, .14)) + P('M-16 -60C-16 -34 16 -34 16 -60', 'none', s=scuro(c, .4), w=5), x, y, s)
+
+
+# ---- particolari che danno un segno ai riquadri altrimenti vuoti (a 64 pezzi ogni tessera deve riconoscersi)
+def mongolfiera(x, y, s=1, c1='#d3402f', c2='#f5d742'):
+    f = P('M0 -62C-46 -62 -56 -22 -38 8C-28 24 -14 34 -10 42H10C14 34 28 24 38 8C56 -22 46 -62 0 -62Z', c1) + P('M0 -62C-22 -56 -24 -20 -16 10C-12 24 -6 34 -4 42H4C6 34 12 24 16 10C24 -20 22 -56 0 -62Z', c2) + P('M28 -50C48 -34 50 -10 38 8C28 24 14 34 10 42H4C22 20 34 -12 28 -50Z', scuro(c1, .25), o=.6)
+    return gr(f + linea([(-9, 42), (-8, 56)], '#6a4a30', 1.6) + linea([(9, 42), (8, 56)], '#6a4a30', 1.6) + rett(-10, 55, 20, 14, '#9a6a42', 3), x, y, s)
+
+
+def aereo(x, y, s=1, c='#ffffff'):
+    return gr(linea([(-190, 20), (-46, 5)], '#ffffff', 5, o=.65) + linea([(-150, 24), (-46, 10)], '#ffffff', 3, o=.5) + P('M-44 2L-54 -18H-44L-30 -2Z', '#3a78b0') + P('M-48 2C-20 -8 30 -10 46 -2C52 2 46 8 30 9L-36 12C-46 12 -50 6 -48 2Z', c) + P('M4 4L-18 28H-8L22 6Z', '#c3ccd6') + P('M-22 1h44', 'none', s='#6f9fbd', w=2.6, tratto='4 4'), x, y, s, -6)
+
+
+def aquilone(x, y, s=1, c1='#d3402f', c2='#3a78b0'):
+    return gr(P('M0 -40L26 0L0 46L-26 0Z', c1) + P('M0 -40L26 0H-26Z', c2) + P('M0 -40V46M-26 0H26', 'none', s='#fff', w=2) + P('M0 46q16 18 0 36t4 36', 'none', s='#5b6b7c', w=2) + ''.join(P(f'M{a} {b}l-9 -6v12l18 -12v12Z', c) for a, b, c in ((7, 66, '#f5d742'), (-2, 92, c1))), x, y, s, 18)
+
+
+def radiatore(x, y, w=150, h=96):
+    return ''.join(rett(x + k * 19, y - h, 15, h - 12, '#f4f6f8', 6, s='#c3ccd6', sw=2) for k in range(int(w / 19))) + rett(x - 6, y - h + 10, w + 4, 6, '#dfe5ea', 3) + rett(x - 6, y - 28, w + 4, 6, '#dfe5ea', 3) + cer(x - 8, y - h + 13, 7, '#c9202a')
+
+
+def lampada(x, y, h=300, c='#f0d98a'):
+    return ombra(x, y, 40, 7, .3) + ell(x, y - 4, 34, 8, '#5d4630') + linea([(x, y - 6), (x, y - h + 40)], '#7a5b3c', 7) + ell(x, y - h + 60, 120, 90, sfuma([(0, ('#ffe9a6', .6)), (1, ('#ffe9a6', 0))], raggio=True)) + P(f'M{x - 52} {y - h + 62}L{x - 30} {y - h}H{x + 30}L{x + 52} {y - h + 62}Z', c) + P(f'M{x + 12} {y - h}H{x + 30}L{x + 52} {y - h + 62}H{x + 20}Z', scuro(c, .14))
+
+
+def tombino(x, y, s=1):
+    return gr(ell(0, 0, 46, 15, '#5b6570') + ell(0, -1, 41, 12.5, '#6f7a87') + P('M-28 -4h56M-34 1h68M-26 6h52', 'none', s='#4b5560', w=2.6), x, y, s)
+
+
+def piccione(x, y, s=1, c='#8d98a8', flip=False):
+    return gr(ombra(0, 2, 26, 5, .35) + linea([(-3, -6), (-4, 0)], '#c9505a', 2.4) + linea([(4, -6), (4, 0)], '#c9505a', 2.4) + P('M-34 -14C-20 -32 8 -32 16 -24C18 -40 34 -40 34 -30C34 -16 18 -4 0 -6C-14 -6 -26 -10 -34 -14Z', c) + P('M-26 -15C-12 -26 6 -24 10 -18C0 -10 -14 -10 -26 -15Z', scuro(c, .25)) + P('M14 -24C17 -30 22 -30 26 -24L20 -18Z', '#4f8b7a') + P('M33 -31l8 3l-8 2Z', '#e0c060') + cer(27, -32, 1.8, '#22262e'), x, y, s, flip=flip)
+
+
+def balla(x, y, s=1):
+    return ombra(x, y, 44 * s, 7 * s, .3) + gr(rett(-38, -50, 76, 50, '#d9b650', 22) + ell(-22, -25, 20, 25, '#ecd07a') + ''.join(ell(-22, -25, r, r * 1.25, 'none', s='#b9933a', w=2) for r in (5, 10, 15)) + P('M4 -48q12 22 0 46M20 -46q10 20 0 42', 'none', s='#b9933a', w=2.4), x, y, s)

@@ -4610,6 +4610,25 @@
   },
   {
    "tipo": "gioco",
+   "titolo": "Puzzle delle emergenze",
+   "url": "/giochi/primaria/puzzle-emergenze/",
+   "fasce": [
+    "primaria-bassa",
+    "primaria-alta"
+   ],
+   "minuti": null,
+   "temi": [
+    "terremoto",
+    "acqua",
+    "incendi",
+    "meteo",
+    "casa"
+   ],
+   "desc": "Puzzle a incastro da 4 a 64 pezzi: alluvione, terremoto, incendio, temporali, zaino di emergenza e altre tre scene, con un consiglio utile. Gratis.",
+   "facilitata": false
+  },
+  {
+   "tipo": "gioco",
    "titolo": "Puzzle degli Scenari",
    "url": "/giochi/primaria/puzzle-scenari/",
    "fasce": [

@@ -73,6 +73,7 @@ Giochi che richiedono lettura e ragionamento. Adatti per attività in classe ind
 | [Labirinto dell'evacuazione](/giochi/primaria/labirinto-evacuazione/) | Percorso di esodo, vie sicure | 5-10 min | Orientamento, evacuazione | Uscita raggiunta |
 | [Memory dei segnali](/giochi/primaria/memory/) | Pittogrammi ISO 7010 (W, P, M, E, F) | 5-10 min | Lettura segnaletica formale | Tutte le coppie trovate |
 | [Posiziona i cartelli](/giochi/primaria/posiziona-cartelli/) | Dove va il cartello "uscita di sicurezza"? | 5-10 min | Logica spaziale, sicurezza edifici | Cartelli posizionati correttamente |
+| [Puzzle delle emergenze](/giochi/primaria/puzzle-emergenze/) | Ricomporre scene di protezione civile, da 4 a 64 pezzi | 5-30 min | Osservazione, orientamento nello spazio, comportamenti di autoprotezione | Immagine completata |
 | [Puzzle degli scenari](/giochi/primaria/puzzle-scenari/) | Ricostruire scene di emergenza/soccorso | 10-15 min | Sequenze temporali, risoluzione dei problemi | Puzzle completato |
 | [Quiz della Sicurezza](/giochi/primaria/quiz/) | Domande a risposta multipla sui rischi | 10-15 min | Conoscenza dei rischi del territorio | Punteggio target |
 | [Semaforo del rischio](/giochi/primaria/semaforo-rischio/) | Codici colore allerta meteo verde/giallo/arancione/rosso | 5-8 min | Lettura bollettini allerta | Tutti i colori abbinati |
