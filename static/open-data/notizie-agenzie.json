@@ -5,11 +5,17 @@
    "https://www.ansa.it/sito/notizie/cronaca/cronaca_rss.xml",
    "https://www.adnkronos.com/RSS_PrimaPagina.xml"
   ],
-  "generato": "2026-12-31T22:49:27+00:00",
+  "generato": "2027-01-01T03:20:38+00:00",
   "nota": "Titoli e link dai feed RSS pubblici delle agenzie, con attribuzione. Copia locale per lettura same-origin dalla Sala situazioni."
  },
  "count": 30,
  "notizie": [
+  {
+   "data": "2027-01-01T03:10:35+00:00",
+   "fonte": "ANSA",
+   "titolo": "Crans-Montana, rimossi i teli bianchi che coprivano il memoriale. Nella notte la veglia, familiari in lacrime",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/31/crans-montana-rimossi-i-teli-bianchi-che-coprivano-il-memoriale.-meloni-ai-familiari_d9784403-4224-4af2-a245-d76e7d1d9c11.html"
+  },
   {
    "data": "2026-12-31T22:36:30+00:00",
    "fonte": "ADNKRONOS",
@@ -17,7 +23,13 @@
    "url": "https://www.adnkronos.com/politica/sergio-mattarella-discorso-fine-anno-integrale_2e1KZ6kqMITRLALhT1LjL9"
   },
   {
-   "data": "2026-12-31T21:33:23+00:00",
+   "data": "2026-12-31T22:11:00+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Schlein, Conte e Renzi: le reazioni al discorso di Mattarella",
+   "url": "https://www.adnkronos.com/politica/schlein-conte-renzi-oggi-reazioni-discorso-mattarella_1JalPXhNUWOxPQWopDFP9J"
+  },
+  {
+   "data": "2026-12-31T21:33:00+00:00",
    "fonte": "ADNKRONOS",
    "titolo": "Meloni chiama Mattarella: \"Lavoriamo a un ordine mondiale basato su pace e diritto\". Le reazioni al discorso di fine anno",
    "url": "https://www.adnkronos.com/politica/giorgia-meloni-discorso-sergio-mattarella_2p4Foxb83oHAgdL0RKdoUw"
@@ -33,12 +45,6 @@
    "fonte": "ADNKRONOS",
    "titolo": "Massimo Caputi saluta il 2026 nel ricordo di Roberta Sciubba: \"Mi hai portato via l'amore della mia vita\"",
    "url": "https://www.adnkronos.com/cronaca/massimo-caputi-dramma-ricordo-capodanno-moglie-morta_4F4BpdjwxNsn5CEF6bnDXa"
-  },
-  {
-   "data": "2026-12-31T20:42:37+00:00",
-   "fonte": "ANSA",
-   "titolo": "Crans-Montana, rimossi i teli bianchi che coprivano il memoriale. Meloni ai familiari: 'L'Italia si stringe a voi, non siete soli'",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/31/crans-montana-rimossi-i-teli-bianchi-che-coprivano-il-memoriale.-meloni-ai-familiari_d9784403-4224-4af2-a245-d76e7d1d9c11.html"
   },
   {
    "data": "2026-12-31T20:30:35+00:00",
@@ -183,12 +189,6 @@
    "fonte": "ANSA CRONACA",
    "titolo": "Rivendita e deposito abusivi, sequestrata mezza tonnellata di botti vicino Latina",
    "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/31/rivendita-e-deposito-abusivi-sequestrata-mezza-tonnellata-di-botti-vicino-latina_3bd1d912-7f63-44c8-adfe-c9d8f575797b.html"
-  },
-  {
-   "data": "2026-12-31T15:11:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Brunello Cucinelli sotto attacco hacker. Rubati dati aziendali, forse anche di clienti e dipendenti",
-   "url": "https://www.adnkronos.com/economia/brunello-cucinelli-attacco-hacker-furto-dati_6jTdKd29gSkpGxBepBmGJx"
   }
  ]
 }
