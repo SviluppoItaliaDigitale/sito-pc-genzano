@@ -5,7 +5,10 @@
 (function (radice) {
   "use strict";
   var VUOTE = " il lo la l i gli le un uno una di del dello della dell dei degli delle d a al allo alla all ai agli alle da dal dalla in nel nella nell" +
-    " su sul sulla sull con per tra fra e ed o che chi come cosa mi si voglio vorrei cerco perche quando dove gioco giochi giocare gioca giocattolo ";
+    " su sul sulla sull con per tra fra e ed o che chi come cosa mi si voglio vorrei cerco perche quando dove gioco giochi giocare gioca giocattolo giochino giochini attivita" +
+    " educativo educativa educativi educative didattico didattica didattici didattiche imparare impara online gratis gratuito gratuiti bello belli divertente divertenti ";
+  // Con l'età scritta («bambini di 12 anni») queste parole non aggiungono niente e toglierebbero i giochi giusti
+  var PERSONE = " bambino bambina bambini bambine bimbo bimba bimbi bimbe ragazzo ragazza ragazzi ragazze figlio figlia figli alunno alunni studenti piccoli ";
 
   function norma(t) {
     t = String(t || "").toLowerCase();
@@ -89,8 +92,10 @@
     return {
       // { giochi: [...], corretta: "parola usata al posto di quella scritta" oppure "" }
       cerca: function (testo) {
+        // «scuola media» e «scuola primaria» dicono l'età, non l'argomento «A scuola»
+        testo = norma(testo).replace(/\bscuol[ae] (?=(?:medi|superior|elementar|matern|primari|secondari|dell infanzia))/g, "");
         var m = norma(testo).match(/(?:^| )(\d{1,2}) anni?(?: |$)/), anni = m ? parseInt(m[1], 10) : null;
-        var token = parole(m ? norma(testo).replace(m[0], " ") : testo).filter(function (p) { return VUOTE.indexOf(" " + p + " ") < 0; });
+        var token = parole(m ? norma(testo).replace(m[0], " ") : testo).filter(function (p) { return VUOTE.indexOf(" " + p + " ") < 0 && (anni === null || PERSONE.indexOf(" " + p + " ") < 0); });
         var giochi = trova(token, anni), cambiato = false, nuovi;
         if (!giochi.length && token.length) {
           nuovi = token.map(function (t) {

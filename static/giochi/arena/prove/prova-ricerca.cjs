@@ -29,6 +29,12 @@ const PAROLE = [
 for (const [q, attesi, primi] of PAROLE) { const t = ids(q), dove = primi ? t.slice(0, primi) : t; for (const a of attesi) ok(dove.includes(a), `«${q}» non trova ${a}${primi ? ' fra i primi ' + primi : ''}: ${t.slice(0, 5)}`); }
 for (const g of ELENCO.giochi) ok(ids(g.nome).slice(0, 2).includes(g.id), `«${g.nome}» scritto per intero non è fra i primi due`);
 ok(ids('').length === TOT, 'senza parole non ci sono tutti'); ok(ids('giochi per').length === TOT, '«giochi per» toglie qualcosa');
+// Collaudo del 01/01/2027: parole di tutti i giorni che non trovavano niente, o troppo poco
+for (const q of ['giochi educativi', 'giochi didattici', 'giochi online gratis']) ok(ids(q).length === TOT, `«${q}» non propone tutti i giochi`);
+for (const [a, b] of [['bambini 12 anni', '12 anni'], ['ragazzo di 12 anni', '12 anni'], ['bimbi', 'bambini'], ['droni', 'drone'], ['scuola media', 'medie']]) ok(ids(a).length > 1 && ids(a).length === ids(b).length, `«${a}» ${ids(a).length} giochi, «${b}» ${ids(b).length}`);
+ok(ids('droni').includes('citta-dell-emergenza') && ids('droni').length < 6, '«droni»: ' + ids('droni'));
+for (const q of ['pronto soccorso', 'primo soccorso']) ok(ids(q).length >= 8 && R.cerca(q).giochi.every((g) => g.temi.includes('soccorso') || /soccorso/i.test(g.nome + g.parole + g.testo)), `«${q}»: ` + ids(q));
+ok(ids('primo soccorso')[0] === 'abili-cassetta-soccorso', '«primo soccorso» non comincia dalla cassetta');
 ok(ids('xyzzy').length === 0, '«xyzzy» trova qualcosa'); ok(R.cerca('teremoto').corretta === 'terremoto', 'errore di scrittura non spiegato');
 ok(R.cerca('5 anni').giochi.every((g) => g.anni[0] <= 5), '«5 anni» propone giochi per grandi');
 for (const [chiave, campo] of [['eta', 'eta'], ['tipi', 'tipo'], ['temi', 'tema']]) for (const v of ELENCO[chiave]) ok(ELENCO.giochi.some((g) => R.passa(g, { [campo]: v[0] })), `filtro «${v[1]}» vuoto`);
