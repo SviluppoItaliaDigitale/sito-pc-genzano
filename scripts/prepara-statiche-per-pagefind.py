@@ -71,6 +71,7 @@ def attributi_ricerca(f: Path) -> str:
     return attr
 
 BODY_RE = re.compile(r'<body(?![^>]*\bdata-pagefind-body\b)([^>]*)>', re.IGNORECASE)
+NOINDEX_RE = re.compile(r'<meta\s+name=["\']robots["\']\s+content=["\'][^"\']*noindex,\s*nofollow', re.IGNORECASE)
 HA_MARCATORE_RE = re.compile(r'\bdata-pagefind-body\b', re.IGNORECASE)
 
 # Elementi di servizio da escludere dagli estratti della ricerca.
@@ -137,6 +138,8 @@ def main() -> int:
             # Pagina che rimanda a un indirizzo nuovo: nella ricerca comparirebbe
             # come «Pagina spostata». Senza marcatore Pagefind la salta.
             continue
+        if NOINDEX_RE.search(testo):
+            continue  # pagina di prova (es. motore-castelli/prova.html): non è un contenuto
         if HA_MARCATORE_RE.search(testo):
             gia_a_posto += 1
         else:

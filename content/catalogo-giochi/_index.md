@@ -10,7 +10,7 @@ toc: true
 sitemap:
   priority: 0.7
   changefreq: monthly
-dataUltimaRevisione: "2026-12-31"
+dataUltimaRevisione: "2027-01-01"
 ---
 
 Il **Gruppo Comunale Volontari di Protezione Civile di Genzano di Roma** mette a disposizione una raccolta di **giochi educativi gratuiti** sulla sicurezza e sulla protezione civile, divisi in tre fasce d'età: **infanzia (3-6 anni)**, **scuola primaria (6-11 anni)** e **ragazzi e adulti (11-19 anni e oltre)**.
@@ -19,7 +19,9 @@ Questa pagina è il **catalogo informativo** dei giochi: per ognuno trovi una sc
 
 **Pronti per la LIM.** Tutti i giochi si usano col dito sulla lavagna interattiva della classe, anche a schermo intero, e funzionano sui browser delle lavagne meno recenti. Durante la partita la barra in alto offre «Schermo intero», «Suoni» e «Torna al menu». Come usarli in classe e quali controlli facciamo: [Materiali pronti per la LIM](/lim/).
 
-> Cerchi l'esperienza interattiva con badge e progressi? Vai all'**[Arena PC Genzano](/giochi/)**, il launcher dei giochi con classifica personale.
+Per trovare subito un gioco scrivi che cosa cerchi. Nell'**[Arena PC Genzano](/giochi/)** puoi scegliere anche per età, tipo e argomento, e ritrovi i tuoi badge.
+
+{{< cerca-giochi >}}
 
 > 🌍 **For English-speaking visitors:** these educational games have an **Italian-language interface**. For an overview of our work in English, see [About this practice](/english/about-this-practice/).
 

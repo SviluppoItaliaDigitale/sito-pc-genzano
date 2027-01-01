@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Arena PC Genzano — Giochi della Sicurezza</title>
   <link rel="canonical" href="https://www.protezionecivilegenzano.it/giochi/">
-  <meta name="description" content="Arena PC Genzano: il launcher dei giochi educativi sulla protezione civile. Tutti i giochi in un colpo d'occhio, con i tuoi progressi salvati sul dispositivo. Diviso per fascia d'età.">
+  <meta name="description" content="Arena PC Genzano: il launcher dei giochi educativi sulla protezione civile. Cerca il gioco che vuoi per nome, età, tipo o argomento. I progressi restano sul tuo dispositivo.">
   <meta name="robots" content="index, follow">
   <link rel="icon" type="image/x-icon" href="/images/favicon.ico">
   <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon.png">
@@ -30,18 +30,49 @@
           </ol>
         </nav>
         <h1>Arena PC Genzano</h1>
-        <p class="lead">Tutti i giochi della sicurezza in un colpo d'occhio. Impara le regole della Protezione Civile divertendoti — i tuoi progressi restano sul tuo dispositivo.</p>
-        <p class="mb-0"><a class="btn btn-outline-light btn-sm" href="/catalogo-giochi/"><i class="bi bi-info-circle me-1" aria-hidden="true"></i>Vai al catalogo informativo dei giochi</a> <span class="small ms-2 arena-hero-hint">— una scheda per ogni gioco con fascia d'età, durata, obiettivo didattico e accessibilità</span></p>
+        <!-- Ricerca: funziona da sola con arena/giochi.js (elenco unico), arena/ricerca.js e arena.js -->
+        <form id="arena-cerca" class="arena-cerca" role="search" action="/giochi/" method="get" aria-label="Cerca fra tutti i giochi">
+          <label for="arena-campo" class="arena-cerca-domanda">Che gioco cerchi?</label>
+          <div class="arena-campo">
+            <i class="bi bi-search" aria-hidden="true"></i>
+            <input type="search" id="arena-campo" name="cerca" inputmode="search" enterkeyhint="search" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="terremoto, puzzle, zaino…">
+            <button type="button" id="arena-cancella" aria-label="Cancella la ricerca" hidden><i class="bi bi-x-lg" aria-hidden="true"></i></button>
+          </div>
+          <div class="arena-sotto-campo">
+            <p id="arena-conta" class="arena-conta" role="status"></p>
+            <button type="button" id="arena-apri-filtri" class="arena-apri-filtri" aria-expanded="false" aria-controls="arena-filtri"><i class="bi bi-sliders" aria-hidden="true"></i> <span>Filtri</span></button>
+            <button type="button" id="arena-azzera" class="arena-azzera" hidden>Azzera filtri</button>
+          </div>
+          <div id="arena-filtri" class="arena-filtri">
+            <div class="arena-filtri-eta" role="group" aria-labelledby="arena-eta-h">
+              <span id="arena-eta-h" class="arena-filtri-nome">Età</span>
+              <span id="arena-eta" class="arena-eta"></span>
+            </div>
+            <div class="arena-filtri-scelte">
+              <label for="arena-tipo"><span class="arena-filtri-nome">Tipo di gioco</span><select id="arena-tipo" name="tipo"></select></label>
+              <label for="arena-tema"><span class="arena-filtri-nome">Argomento</span><select id="arena-tema" name="tema"></select></label>
+            </div>
+          </div>
+        </form>
       </div>
     </div>
 
     <div class="container py-4">
+      <noscript><p>La ricerca dei giochi ha bisogno di JavaScript. Tutti i giochi sono anche nel <a href="/catalogo-giochi/">catalogo informativo</a>, con il collegamento a ognuno.</p></noscript>
 
+      <!-- Risultati della ricerca: compaiono qui, subito sotto il campo, al posto delle sezioni con data-senza-ricerca -->
+      <section id="arena-risultati" aria-labelledby="arena-risultati-h" hidden>
+        <h2 class="arena-sez arena-risultati-h" id="arena-risultati-h" tabindex="-1">Giochi trovati</h2>
+        <div id="arena-avviso" class="arena-avviso" hidden></div>
+        <ul class="row g-3 arena-griglia" id="arena-trovati"></ul>
+      </section>
+
+      <div data-senza-ricerca>
       <!-- Tutorial primo accesso (dismissibile) -->
       <div id="arena-intro" class="arena-intro" role="note" hidden>
         <div class="arena-intro-testo">
           <strong><i class="bi bi-stars me-1" aria-hidden="true"></i> Benvenuto nell'Arena!</strong>
-          Scegli un gioco dalla griglia qui sotto. Quando completi un gioco con almeno l'80% ottieni un <strong>badge</strong>.
+          Scrivi qui sopra che cosa cerchi, oppure scegli un gioco dalla griglia. Quando completi un gioco con almeno l'80% ottieni un <strong>badge</strong>.
           I progressi si salvano automaticamente, solo su questo dispositivo: nessun account, niente registrazione.
         </div>
         <button type="button" id="arena-intro-chiudi" class="arena-intro-chiudi" aria-label="Ho capito, chiudi il messaggio di benvenuto">Ho capito</button>
@@ -77,7 +108,7 @@
           <span class="arena-card-img" aria-hidden="true"><img src="citta-dell-emergenza/img/scheda.jpg" alt="" width="640" height="360" loading="lazy"></span>
           <span class="arena-card-nome">La città dell'emergenza</span>
           <span class="arena-card-fascia">Dagli 8 anni</span>
-          <span class="w-100 small">Una città inventata, in 3D, da girare col dito: apri 24 luoghi, dal terremoto al defibrillatore, guarda che cosa succede e che cosa fare. Poi gioca da solo o sfida un'altra squadra.</span>
+          <span class="w-100 small">Una città inventata, in 3D, da girare col dito: apri i suoi luoghi, dal terremoto al defibrillatore, guarda che cosa succede e che cosa fare. Poi gioca da solo o sfida un'altra squadra.</span>
           <span class="arena-card-cta">Esplora e gioca <i class="bi bi-arrow-right" aria-hidden="true"></i></span>
         </a>
         <a href="pronto-intervento/index.html" class="arena-card arena-card-tutti arena-card-continua mt-3">
@@ -85,6 +116,13 @@
           <span class="arena-card-nome">Pronto intervento</span>
           <span class="arena-card-fascia">Dai 14 anni</span>
           <span class="w-100 small">Simulatore di guida con i mezzi veri del Gruppo: la sala radio chiede un intervento, scegli il mezzo giusto nell'autoparco e affronti tre interventi a catena sulle strade dei Castelli Romani.</span>
+          <span class="arena-card-cta">Gioca <i class="bi bi-arrow-right" aria-hidden="true"></i></span>
+        </a>
+        <a href="campo-accoglienza/index.html" class="arena-card arena-card-tutti arena-card-continua mt-3">
+          <span class="arena-card-ico" aria-hidden="true"><i class="bi bi-house-heart-fill"></i></span>
+          <span class="arena-card-nome">Campo di accoglienza dopo il terremoto</span>
+          <span class="arena-card-fascia">Dai 14 anni</span>
+          <span class="w-100 small">Il Comune chiede un'area per chi ha dovuto lasciare casa: scegli quella adatta, raggiungila con un mezzo del Gruppo, disponi tende e servizi e accogli le persone.</span>
           <span class="arena-card-cta">Gioca <i class="bi bi-arrow-right" aria-hidden="true"></i></span>
         </a>
       </section>
@@ -100,16 +138,12 @@
         </div>
       </section>
 
-      <!-- Tutti i giochi: filtri + griglia -->
+      <!-- Tutti i giochi e tutte le attività, dall'elenco unico arena/giochi.js -->
       <h2 class="arena-sez" id="arena-griglia-h"><i class="bi bi-controller me-1" aria-hidden="true"></i> Tutti i giochi</h2>
-      <div class="arena-filtri" role="group" aria-label="Filtra i giochi per fascia d'età">
-        <button type="button" class="arena-filtro" data-fascia="" aria-pressed="true">Tutti</button>
-        <button type="button" class="arena-filtro" data-fascia="infanzia" aria-pressed="false">Infanzia 3-6</button>
-        <button type="button" class="arena-filtro" data-fascia="primaria" aria-pressed="false">Primaria 6-11</button>
-        <button type="button" class="arena-filtro" data-fascia="ragazzi" aria-pressed="false">Ragazzi 11-19</button>
-      </div>
-      <div class="row g-3 arena-griglia" id="arena-griglia" aria-live="polite">
+      <p>Per genitori e insegnanti c'è il <a href="/catalogo-giochi/">catalogo informativo</a>: una scheda per ogni gioco con età, durata, obiettivo didattico e accessibilità.</p>
+      <ul class="row g-3 arena-griglia" id="arena-griglia">
         <!-- Card gioco popolate da arena.js -->
+      </ul>
       </div>
 
       <!-- I tuoi badge: riepilogo + azzera -->
@@ -159,6 +193,8 @@
   <script src="/vendor/bootstrap-italia/js/bootstrap-italia.bundle.min.js"></script>
   <script src="/app-shared/site-chrome.js"></script>
   <script src="/giochi/assets/js/progressione.js"></script>
+  <script src="/giochi/arena/giochi.js"></script>
+  <script src="/giochi/arena/ricerca.js"></script>
   <script src="/giochi/assets/js/arena.js"></script>
 </body>
 </html>

@@ -193,6 +193,8 @@ def main():
 
             if re.search(r'http-equiv=["\']refresh["\']', content, re.IGNORECASE):
                 continue  # pagina di rimando a un indirizzo nuovo: non è un contenuto
+            if re.search(r'<meta\s+name=["\']robots["\']\s+content=["\'][^"\']*noindex,\s*nofollow', content, re.IGNORECASE):
+                continue  # pagina di prova non collegata al sito
 
             title = extract_title(content)
             if not title:
