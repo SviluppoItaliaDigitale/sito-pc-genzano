@@ -547,13 +547,26 @@ def fetch_normattiva(cutoff, errori):
         # Si riprova fino a 3 volte con pause crescenti e, se la pagina resta vuota, l'errore
         # riporta dimensione e titolo della risposta, per distinguere una pagina di blocco
         # da un cambio di struttura.
+        # Dal 01/01/2027: a inizio anno la pagina dell'anno corrente è vuota per davvero (nessun
+        # atto emanato nel nuovo anno) mentre gli atti emanati a dicembre e pubblicati in GU a
+        # gennaio stanno nell'elenco dell'anno prima. Si leggono quindi l'anno corrente e, finché
+        # la finestra di ricerca (cutoff) ricade nell'anno prima, anche quello; l'errore scatta
+        # solo se nessuno dei due anni ha atti.
+        anni = [anno] + ([anno - 1] if cutoff.year < anno else [])
+        pagine_anni = {}
         blocchi, pagina = [], ''
-        for tentativo in range(3):
-            pagina = cli.get(f'{NORMATTIVA_BASE}/ricerca/elencoPerData/anno/{anno}')
-            blocchi = re.findall(r'<div id="collapseDiv_\d+" class="collapse-div boxAtto[^"]*"[^>]*>(.*?)(?=<div id="collapseDiv_|<!-- fine lista|</section>)', pagina, flags=re.S)
-            if blocchi:
-                break
-            time.sleep(20 * (tentativo + 1))
+        for a_ in anni:
+            bl_a, pg_a = [], ''
+            for tentativo in range(3):
+                pg_a = cli.get(f'{NORMATTIVA_BASE}/ricerca/elencoPerData/anno/{a_}')
+                bl_a = re.findall(r'<div id="collapseDiv_\d+" class="collapse-div boxAtto[^"]*"[^>]*>(.*?)(?=<div id="collapseDiv_|<!-- fine lista|</section>)', pg_a, flags=re.S)
+                if bl_a:
+                    break
+                if a_ == anno and len(anni) > 1:
+                    break  # inizio anno: vuota davvero, si passa all'anno prima senza attese
+                time.sleep(20 * (tentativo + 1))
+            pagina = pg_a
+            blocchi += bl_a
         if not blocchi:
             titolo_p = re.search(r'<title[^>]*>(.*?)</title>', pagina, flags=re.S | re.I)
             raise RuntimeError('nessun atto nella pagina dopo 3 tentativi: struttura cambiata? '
