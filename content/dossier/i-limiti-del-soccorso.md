@@ -178,11 +178,11 @@ Il Soccorso Alpino, i Vigili del fuoco e la Guardia di finanza usano cani, sonde
 
 Uno studio svizzero su 1.643 persone sepolte fra il 1981 e il 2020 dà la misura del problema. Se chi è sotto viene liberato entro dieci minuti sopravvive nel **91%** dei casi. Fra dieci e trenta minuti la quota scende al **31%**. Quasi nessuna squadra può arrivare così in fretta: i primi soccorritori sono i compagni di gita.
 
-> **Che cosa puoi fare tu.** Prima di uscire leggi il bollettino valanghe: il pericolo va da 1 a 5. Porta ARTVA, pala e sonda, e impara a usarli con una guida o un corso. Se una valanga prende qualcuno chiama subito il **112** e di' dove sei. Cerca solo se puoi farlo senza finire sotto un nuovo distacco. Se trovi la persona, libera prima la testa e il torace, controlla che respiri e riparala dal freddo.
+> **Che cosa puoi fare tu.** Prima di uscire leggi il bollettino valanghe: il pericolo va da 1 a 5. Porta ARTVA, pala e sonda, e impara a usarli con una guida o un corso. Se una valanga prende qualcuno chiama subito il **112** e di' dove sei. Cerca solo se puoi farlo senza finire sotto un nuovo distacco. Se trovi la persona, liberala in modo che possa respirare.
 
 ---
 
-Fonti del capitolo: [INGV, i tempi della valanga di Rigopiano](https://www.ingv.it/stampa-urp/ufficio-stampa/comunicati-stampa/rigopiano-identificate-le-caratteristiche-e-i-tempi-esatti-della-valanga) · [studio su Rigopiano in Scientific Reports, in inglese](https://www.nature.com/articles/s41598-020-75368-z) · [CNSAS, l'informativa del Governo sui soccorsi](https://www.cnsas.it/2017/02/06/informativa-del-governo-su-rigopiano-delrio-ringrazia-il-soccorso-alpino-e-speleologico/) · [studio sulla sopravvivenza sotto le valanghe, in inglese](https://pmc.ncbi.nlm.nih.gov/articles/PMC11425148/) · [Provincia di Bolzano, valanghe](https://protezione-civile.provincia.bz.it/it/valanghe) · [AINEVA, scala del pericolo](https://aineva.it/pubblicazioni/scala-europea-del-pericolo-di-valanghe/).
+Fonti del capitolo: [INGV, i tempi della valanga di Rigopiano](https://www.ingv.it/stampa-urp/ufficio-stampa/comunicati-stampa/rigopiano-identificate-le-caratteristiche-e-i-tempi-esatti-della-valanga) · [studio su Rigopiano in Scientific Reports, in inglese](https://www.nature.com/articles/s41598-020-75368-z) · [CNSAS, l'informativa del Governo sui soccorsi](https://www.cnsas.it/2017/02/06/informativa-del-governo-su-rigopiano-delrio-ringrazia-il-soccorso-alpino-e-speleologico/) · [studio sulla sopravvivenza sotto le valanghe, in inglese](https://pmc.ncbi.nlm.nih.gov/articles/PMC11425148/) · [Provincia di Bolzano, valanghe](https://protezione-civile.provincia.bz.it/it/valanghe) · [CNSAS, intervista su che cosa fare](https://www.montagna.tv/269969/travolto-da-una-valanga-cosa-fare-valgoi-cnsas-i-primi-minuti-decidono-tutto/) · [AINEVA, scala del pericolo](https://aineva.it/pubblicazioni/scala-europea-del-pericolo-di-valanghe/).
 {{< /dossier-tavola >}}
 
 {{< dossier-tavola id="quota" n="5" famiglia="Arrivare alla persona" titolo="Funivie e pareti: se l’elicottero non può volare" caso="Cabinovia del Monte Bianco, 8 settembre 2016" tavola="12-funivia" >}}
@@ -360,7 +360,7 @@ L'inchiesta pubblica su Grenfell lo ha misurato: le piattaforme arrivate sul pos
 
 ---
 
-Fonti del capitolo: [Governo britannico, inchiesta su Grenfell, in inglese](https://www.gov.uk/government/publications/grenfell-tower-inquiry-phase-2-report-government-response/grenfell-tower-inquiry-phase-2-report-government-response-html) · [rapporto della prima fase, volume 4 (PDF), in inglese](https://assets.publishing.service.gov.uk/media/66d822e07a73423428aa2ee9/Grenfell_Tower_Inquiry_-_Phase_1_report_-_volume_4.pdf) · [AGI, l'incendio di Milano](https://www.agi.it/cronaca/news/2021-08-29/palazzo-milano-incendio-13707870/) · [Ministero dell'Interno, che cosa fare in caso di incendio (PDF)](https://www1.interno.gov.it/mininterno/export/sites/default/it/assets/files/20/0766_pieghevole_iosonosicuro.pdf).
+Fonti del capitolo: [Governo britannico, inchiesta su Grenfell, in inglese](https://www.gov.uk/government/publications/grenfell-tower-inquiry-phase-2-report-government-response/grenfell-tower-inquiry-phase-2-report-government-response-html) · [rapporto della prima fase, volume 4 (PDF), in inglese](https://assets.publishing.service.gov.uk/media/66d822e07a73423428aa2ee9/Grenfell_Tower_Inquiry_-_Phase_1_report_-_volume_4.pdf) · [AGI, l'incendio di Milano](https://www.agi.it/cronaca/news/2021-08-29/palazzo-milano-incendio-13707870/) · [Ministero dell'Interno, che cosa fare in caso di incendio (PDF)](https://www1.interno.gov.it/mininterno/export/sites/default/it/assets/files/20/0766_pieghevole_iosonosicuro.pdf). Sul nostro sito: [il kit per il condominio](/kit-organizzazioni/condominio/).
 {{< /dossier-tavola >}}
 
 {{< dossier-tavola id="batterie" n="12" famiglia="Fuoco e fumo" titolo="Batterie al litio: spente, ma non finite" caso="Surprise, Arizona, 19 aprile 2019" tavola="10-batteria" >}}
@@ -564,7 +564,7 @@ La Guardia costiera coordina motovedette, elicotteri e navi vicine. Dopo quell'i
 
 Nessun mezzo può prendere a bordo migliaia di persone in una volta. E il mare decide i tempi. Nel dicembre 2014 il traghetto Norman Atlantic prese fuoco con vento forte e mare agitato. Ci vollero circa **35 ore** per portare via tutti con gli elicotteri e le navi: 452 salvati, 11 morti e 12 dispersi.
 
-> **Che cosa puoi fare tu.** Appena sali su una nave, partecipa all'esercitazione e impara dov'è il tuo punto di raccolta. Se senti l'allarme vai lì subito, senza ascensore, e segui l'equipaggio. Indossa il giubbotto di salvataggio quando te lo dicono. Non tornare in cabina e non gettarti in mare se non te lo ordinano. Per un'emergenza in mare chiama il **1530** o il **112**.
+> **Che cosa puoi fare tu.** Appena sali su una nave, partecipa all'esercitazione e impara dov'è il tuo punto di raccolta. Se senti l'allarme vai lì subito e segui l'equipaggio. Indossa il giubbotto di salvataggio come ti hanno mostrato. Per un'emergenza in mare chiama il **1530** o il **112**.
 
 ---
 
@@ -588,11 +588,11 @@ Navi e barriere galleggianti servono a contenere la macchia e a raccoglierne una
 
 Il petrolio sparso in mare non si recupera mai tutto. Per la Haven nessuno sa con precisione dove sia finito: l'ISPRA scrive che la quantità versata in acqua non si può stimare. Dalla nave affondata il greggio ha continuato a uscire per più di un anno.
 
-> **Che cosa puoi fare tu.** Se vedi una macchia in mare o del catrame sulla spiaggia, non toccarlo e allontanati con bambini e animali. Segnala il punto alla Guardia costiera; per le emergenze in mare c'è il **1530**.
+> **Che cosa puoi fare tu.** Se vedi una macchia in mare o del catrame sulla spiaggia, segnalalo subito alla Guardia costiera: il **1530** è gratuito e risponde giorno e notte. Di' il punto preciso e l'ora.
 
 ---
 
-Fonti del capitolo: [ISPRA, sversamenti di petrolio (PDF)](https://www.isprambiente.gov.it/contentfiles/00010300/10390-rapporto-149-sversamenti-di-petrolio.pdf/@@download/file/10390_rapporto%20149%20-%20SVERSAMENTI%20DI%20PETROLIO.pdf) · [ITOPF, il caso Haven, in inglese](https://www.itopf.org/in-action/case-studies/haven-italy-1991/) · [CEDRE, scheda sulla Haven, in inglese](https://cedre.fr/en/resources/incident-information-sheets/haven).
+Fonti del capitolo: [ISPRA, sversamenti di petrolio (PDF)](https://www.isprambiente.gov.it/contentfiles/00010300/10390-rapporto-149-sversamenti-di-petrolio.pdf/@@download/file/10390_rapporto%20149%20-%20SVERSAMENTI%20DI%20PETROLIO.pdf) · [ITOPF, il caso Haven, in inglese](https://www.itopf.org/in-action/case-studies/haven-italy-1991/) · [CEDRE, scheda sulla Haven, in inglese](https://cedre.fr/en/resources/incident-information-sheets/haven) · [Ministero delle Infrastrutture, numero 1530](https://mit.gov.it/node/2815).
 {{< /dossier-tavola >}}
 
 {{< dossier-tavola id="blackout" n="21" famiglia="Impianti, trasporti e reti" titolo="Blackout: quando si spegne anche il telefono" caso="Italia, 28 settembre 2003" tavola="20-blackout" >}}
