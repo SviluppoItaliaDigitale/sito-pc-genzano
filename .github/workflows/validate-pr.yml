@@ -877,5 +877,6 @@ jobs:
           PLAYWRIGHT=/tmp/pw/node_modules/playwright node static/giochi/primaria/giro-dell-emergenza/prove/prova-giro.cjs http://127.0.0.1:8883/giochi/primaria/giro-dell-emergenza/
           PLAYWRIGHT=/tmp/pw/node_modules/playwright node static/giochi/primaria/giro-dell-emergenza/prove/prova-doppio.cjs http://127.0.0.1:8883/giochi/primaria/giro-dell-emergenza/
           PLAYWRIGHT=/tmp/pw/node_modules/playwright node static/giochi/primaria/giro-dell-emergenza/prove/prova-risposte.cjs http://127.0.0.1:8883/giochi/primaria/giro-dell-emergenza/
+          PLAYWRIGHT=/tmp/pw/node_modules/playwright node static/giochi/primaria/giro-dell-emergenza/prove/prova-rimbalzo.cjs http://127.0.0.1:8883/giochi/primaria/giro-dell-emergenza/
           bash scripts/apt-installa.sh poppler-utils
           python3 scripts/giro-emergenza/genera.py --check
