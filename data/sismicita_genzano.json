@@ -1,8 +1,12 @@
 {
-  "aggiornato": "2026-12-31",
+  "aggiornato": "2027-01-01",
   "giorni": 7,
   "raggio_km": 30,
-  "numero": 0,
-  "piu_forte": null,
+  "numero": 4,
+  "piu_forte": {
+    "magnitudo": 2.8,
+    "luogo": "2 km S Tivoli (RM)",
+    "data": "2027-01-01"
+  },
   "fonte": "INGV, servizio FDSN webservices.ingv.it"
 }
