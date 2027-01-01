@@ -39,7 +39,7 @@ def frana():
     s += ombra(236, 1128, 60, 9, .3) + gr(trep, 236, 1126, 1.05) + tecnico(330, 1150, 1.08, {'sg': -.7, 'taglio': 'coda', 'cap': 'castano', 'umore': 'attento'}, bs=((-50, -196), (-70, -166), 'presa', 170, 1))
     s += tecnico(480, 1166, 1.1, {'sg': -.3, 'cap': 'grigio', 'occhiali': True}, {'pelle': PELLI[1]}, bd=TIENE_D, tra=cartellina(20, -156, 1.05, 6))
     # volontari che parlano con chi abita lì, e volontaria con la radio
-    s += pickup(1130, 1040, .92, True, testo='PROTEZIONE CIVILE', carico=''.join(cono(x, -118, .8) for x in (40, 84, 122)))
+    s += evo(1130, 1040, .92, True, carico=''.join(cono(x, -118, .8) for x in (40, 84, 122)))
     s += vol(700, 1160, 1.08, {**CASCO, 'sg': .2, 'taglio': 'coda', 'cap': 'nero', 'pelle': PELLI[2]}, {**GU, 'pelle': PELLI[2]}, bd=ORECCHIO_D, tra=radio(33, -242, .95))
     s += vol(1000, 1176, 1.1, {**CASCO, 'sg': .6, 'cap': 'castano', 'barba': 'castano', 'umore': 'parla'}, GU, bd=((54, -204), (92, -236), 'aperta', -30, -1))
     s += gente(1146, 1180, 1.02, '#e0ad3e', '#5a4a3c', 0, 'caschetto', 'rosso', -.5) + bimbo(1234, 1184, .72, '#3a78b0', '#7a4a5c', 0, 'corto', 'rosso', -.5, bs=((-38, -196), (-52, -214), 'presa', 170, 1)) + gr(cane(0, 0, .86, True, '#8a5f3c', None), 1400, 1180)
@@ -201,7 +201,7 @@ def blackout():
     fuori += P('M540 400Q680 350 820 392T1100 372V540H540Z', '#1c2b52')
     for x, w, h, c in ((548, 92, 96, '#324673'), (644, 74, 128, '#3b5080'), (722, 96, 84, '#2e4270'), (822, 70, 116, '#3a4e7c'), (996, 96, 104, '#324673')):
         fuori += rett(x, 478 - h, w, h, c) + poli([(x - 8, 478 - h), (x + w / 2, 478 - h - 30), (x + w + 8, 478 - h)], '#22315a') + ''.join(rett(x + 12 + i * 30, 478 - h + 16 + j * 38, 16, 22, '#16213f') for i in range(int((w - 14) / 30) + 0) for j in range(int((h - 20) / 38)))
-    fuori += rett(540, 476, 560, 70, '#1a2646') + pickup(900, 528, .46, True, testo='PROTEZIONE CIVILE') + vol(850, 532, .36, {**CASCO, 'sg': -.4}, GU, bs=((-50, -190), (-86, -176), 'presa', 180, 1), tra=torcia(-92, -174, 1, 180, '#22262e', False)) + poli([(815, 468), (700, 440), (690, 520)], '#ffe59a', o=.45)
+    fuori += rett(540, 476, 560, 70, '#1a2646') + evo(900, 528, .46, True) + vol(850, 532, .36, {**CASCO, 'sg': -.4}, GU, bs=((-50, -190), (-86, -176), 'presa', 180, 1), tra=torcia(-92, -174, 1, 180, '#22262e', False)) + poli([(815, 468), (700, 440), (690, 520)], '#ffe59a', o=.45)
     s += rett(524, 104, 592, 452, '#c9b394', 6) + ritaglio(540, 120, 560, 420, fuori) + rett(812, 120, 14, 420, '#c9b394') + rett(540, 300, 560, 11, '#c9b394') + rett(508, 548, 624, 24, '#dcc8aa', 5)
     s += P('M470 86H560C556 240 548 400 486 600H440C470 420 474 240 470 86Z', '#9c4a5c') + P('M500 86C502 260 498 430 462 600M536 86C534 250 528 400 486 560', 'none', s='#7f3a4a', w=7) + P('M1170 86H1080C1084 240 1092 400 1154 600H1200C1170 420 1166 240 1170 86Z', '#9c4a5c') + P('M1140 86C1138 260 1142 430 1178 600M1104 86C1106 250 1112 400 1154 560', 'none', s='#7f3a4a', w=7) + rett(430, 72, 780, 16, '#7a5b3c', 8) + cer(430, 80, 13, '#a87c48') + cer(1210, 80, 13, '#a87c48')
     s += pianta(620, 548, .62, '#c0603f', '#3f7a52') + gatto(1010, 550, .72, '#c98a4a')
@@ -354,7 +354,7 @@ def gas():
     # tecnico con il misuratore, fuori dal recinto
     s += tecnico(660, 1110, 1.08, {'sg': .4, 'taglio': 'coda', 'cap': 'nero', 'pelle': PELLI[1], 'umore': 'attento'}, {'pelle': PELLI[1]}, bd=((50, -190), (72, -178), 'presa', 0, -1), bs=((-46, -186), (-50, -140), 'presa', 90, 1), tra=rett(74, -212, 42, 62, '#f0c02f', 6) + rett(80, -204, 30, 24, '#22262e', 3) + scritta('CO2', 95, -187, 13, '#8fe08a') + cer(88, -166, 5, '#d3402f') + cer(104, -166, 5, '#39414d') + linea([(95, -212), (95, -240), (120, -256)], '#39414d', 5), davanti=gr(rett(-24, -40, 48, 40, '#f08a24', 6) + P('M-12 -40q12 -16 24 0', 'none', s='#22262e', w=5), -52, -92))
     # chi abita qui resta lontano, oltre il fuoristrada, con un volontario: il cane è al guinzaglio
-    s += pickup(1000, 980, .92, True, testo='PROTEZIONE CIVILE', carico=rett(20, -150, 56, 36, '#e0ad3e', 4) + rett(84, -146, 46, 32, '#3a78b0', 4))
+    s += evo(1000, 980, .92, True, carico=rett(20, -150, 56, 36, '#e0ad3e', 4) + rett(84, -146, 46, 32, '#3a78b0', 4))
     s += tecnico(880, 1130, 1.08, {'sg': -.5, 'cap': 'castano', 'occhiali': True}, bs=((-46, -186), (-20, -152), 'presa', 20, -1), bd=((50, -190), (28, -166), 'presa', 190, 1), tra=cartellina(-16, -160, 1, -6) + linea([(26, -168), (0, -154)], '#3a78b0', 5))
     s += vol(1230, 1146, 1.1, {**CASCO, 'sg': .5, 'cap': 'grigio', 'barba': 'grigio', 'umore': 'parla'}, GU, bd=((52, -198), (86, -214), 'aperta', -20, -1), bs=TIENE_S, tra=cartellina(-22, -156, 1, -6))
     s += gente(1355, 1152, 1.06, '#d9607a', '#33476b', 0, 'coda', 'biondo', -.5, bd=((48, -186), (62, -146), 'presa', 60, -1)) + bimbo(1446, 1158, .76, '#3a78b0', '#5a4a3c', 0, 'caschetto', 'biondo', -.5, bs=((-40, -196), (-22, -230), 'piatta', -60, 1)) + gr(cane(0, 0, .8, True, '#f2e2c4', None), 1526, 1186) + P('M1479 1056Q1470 1110 1484 1126', 'none', s='#c4242b', w=5)

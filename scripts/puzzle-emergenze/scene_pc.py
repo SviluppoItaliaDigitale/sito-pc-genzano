@@ -53,7 +53,7 @@ def alluvione():
         for k in range(7 - r):
             s += sacco(700 + k * 64 + r * 32, 966 - r * 23, .96, ['#d9c39a', '#cfb78b', '#e2cfa9'][(k + r) % 3])
     s += transenna(520, 972, 1.05) + transenna(1190, 972, 1.05)
-    s += pickup(20, 1100, .98, testo='PROTEZIONE CIVILE', carico=rett(20, -150, 40, 34, '#3a78b0', 4) + gr(sacco(0, 0, .8), 90, -118) + gr(sacco(0, 0, .8), 120, -138) + linea([(16, -122), (16, -168), (140, -168), (140, -122)], '#39414d', 5))
+    s += evo(20, 1100, .98, carico=rett(20, -150, 40, 34, '#3a78b0', 4) + gr(sacco(0, 0, .8), 90, -118) + gr(sacco(0, 0, .8), 120, -138) + linea([(16, -122), (16, -168), (140, -168), (140, -122)], '#39414d', 5))
     s += autobotte(1128, 1112, .72, flip=True)
     # volontari: caschi, guanti, stivali, giubbotti
     s += vol(590, 1160, .98, {**CASCO, 'sg': -.4, 'cap': 'nero', 'umore': 'attento'}, GU, bd=((50, -192), (34, -226), 'presa', -100, -1), tra=radio(33, -240, .95))
@@ -152,7 +152,7 @@ def incendio():
         s += ell(R.uniform(0, 1600), R.uniform(790, 1190), R.uniform(4, 22), R.uniform(2, 5), R.choice(['#b39162', '#d9bd90', '#a78558']), o=.7)
     s += erba(0, 756, 1600, 800, 60, '#7c9a46') + erba(0, 1120, 420, 1196, 30, '#7c9a46', ('#fff', '#f0c02f')) + erba(1250, 1130, 1600, 1196, 24, '#7c9a46', ('#fff',))
     s += autobotte(40, 960, .92)
-    s += pickup(1130, 918, .92, True, '#245a45', '#ffffff', 'PROTEZIONE CIVILE', tetto_c='#f1f4f2', carico=rett(14, -158, 120, 40, '#d7dde4', 5) + rett(20, -150, 50, 24, '#3a78b0', 4) + cer(104, -138, 16, '#c8443c', s='#7c1f22', w=4))
+    s += defender(1130, 918, .92, True)
     s += albero(1085, 740, .5, '#5d8a4e', 120) + albero(1150, 752, .42, '#6a9a52', 120)
     # vasca pieghevole piena d'acqua
     s += ombra(860, 1044, 270, 26, .4) + P('M612 900C606 980 620 1020 640 1034C760 1066 960 1066 1080 1034C1100 1020 1114 980 1108 900Z', '#b82a22') + P('M612 900C606 980 620 1020 640 1034C700 1050 760 1056 830 1057L830 900Z', '#d9402f') + ''.join(P(f'M{x} 918L{x + (860 - x) * .05:.0f} 1040', 'none', s='#8c1d18', w=5) for x in (690, 770, 860, 950, 1030)) + ell(860, 900, 250, 48, '#8c1d18') + ell(860, 902, 236, 41, sfuma([(0, '#4f9ec9'), (1, '#a5dbf0')])) + P('M690 892q40 -12 80 0t80 0M800 920q50 -12 100 0t90 -4M960 890q30 -8 60 0', 'none', s='#e8f8ff', w=5, cap='round', o=.9) + ell(860, 900, 250, 48, 'none', s='#f4c6b8', w=6, o=.8)
@@ -251,7 +251,7 @@ def ricerca():
     s += ombra(1016, 690, 30, 6, .35) + rett(1011, 560, 10, 130, '#8a5f3c', 2) + P('M980 566h74l18 15l-18 15h-74Z', '#b98354') + P('M1052 606h-70l-18 15l18 15h70Z', '#a4703f') + P('M992 581h48M984 621h54', 'none', s='#f3e2b4', w=4, cap='round')
     s += ombra(560, 700, 80, 8, .35) + gr(rett(-70, -26, 140, 26, '#8a5f3c', 12) + ell(68, -13, 11, 13, '#d9b27c') + ell(68, -13, 6, 7, 'none', s='#a4703f', w=2) + P('M-50 -18h60M-30 -9h70', 'none', s='#6a4a30', w=3, cap='round') + cer(-36, -30, 9, '#d3402f') + rett(-39, -26, 6, 9, '#f3e9d6') + cer(-34, -33, 2, '#fff') + cer(-40, -31, 1.6, '#fff'), 560, 700)
     # fuoristrada e tavolo di coordinamento
-    s += pickup(40, 850, .95, False, '#245a45', '#ffffff', 'PROTEZIONE CIVILE', tetto_c='#f1f4f2', carico=linea([(16, -122), (16, -172), (140, -172), (140, -122)], '#39414d', 5) + rett(30, -152, 90, 34, '#c8443c', 5))
+    s += defender(40, 850, .95)
     # la persona ritrovata, seduta e al caldo, con una volontaria accanto
     s += sasso(1240, 800, 2.9, '#b3b0a6')
     s += persona(1240, 806, .96, False, 'f', anca=(0, -66), collo=(0, -156), abito={'maglia': '#8a7a5c', 'pant': '#5a6b7c'}, t={'cap': 'bianco', 'anziano': True, 'sg': .4, 'umore': 'lieto'}, gs=((-26, -60), (-24, -12), 0, -1), gd=((26, -60), (26, -12), 0, 1), mezzo=P('M-44 -150C-20 -166 20 -166 44 -150C58 -110 54 -70 50 -40L-50 -40C-54 -70 -58 -110 -44 -150Z', '#3a78b0') + P('M-44 -150C-20 -166 20 -166 44 -150L40 -138C16 -150 -16 -150 -40 -138Z', '#79a9d3') + P('M-50 -58h100M-52 -76h104', 'none', s='#8fc0dd', w=5) + P('M0 -152V-40', 'none', s='#2b5c8a', w=3), bs=((-36, -104), (-10, -96), 'presa', 0, 1), bd=((36, -104), (12, -94), 'presa', 180, -1), tra=rett(-11, -112, 22, 24, '#f2f4f6', 4) + P('M-4 -118q-4 -8 0 -14M5 -118q-4 -8 0 -14', 'none', s='#fff', w=3, cap='round', o=.9))
@@ -367,7 +367,7 @@ def addestramento():
     for x in (60, 390):
         s += rett(x - 10, 352, 310, 348, '#8793a0') + rett(x, 362, 290, 338, '#39465a') + rett(x, 362, 290, 42, '#c8d0d9') + P(''.join(f'M{x} {370 + k * 9}h290' for k in range(4)), 'none', s='#98a5b3', w=2.4) + rett(x, 640, 290, 60, '#55637a') + ''.join(ell(x + 145 + q * 92, 412, 34, 6, '#fff6c4') for q in (-1, 1))
         s += ''.join(rett(x + 12, 430 + k * 54, 74, 7, '#8793a0') + ''.join(rett(x + 16 + j * 23, 408 + k * 54 + (j % 2) * 5, 18, 22 - (j % 2) * 5, R.choice(['#c8443c', '#e0ad3e', '#3a78b0', '#4e8f57']), 3) for j in range(3)) for k in range(2))
-    s += gr(autobotte(0, 0, .48, acceso=False), 52, 694) + gr(pickup(0, 0, .62, False, '#245a45', '#ffffff', tetto_c='#f1f4f2', acceso=False), 406, 694)
+    s += gr(autobotte(0, 0, .48, acceso=False), 52, 694) + gr(defender(0, 0, .62, acceso=False), 406, 694)
     s += rett(716, 362, 226, 180, '#f6efe0') + rett(726, 372, 206, 160, sfuma([(0, '#bfe0f2'), (1, '#6f9fc0')])) + ritaglio(726, 372, 206, 160, persona(778, 620, .72, t={'taglio': 'lungo', 'cap': 'nero', 'sg': .4}, abito=DIV, ombrina=False, bd=((40, -200), (30, -236), 'presa', -95, -1), tra=radio(30, -248, .9))) + P('M829 372V532M726 388H932', 'none', s='#f6efe0', w=8) + rett(704, 532, 250, 34, '#e0cda6') + rett(704, 528, 250, 12, '#cbb58c', 2)
     s += porta(850, 700, 74, 120, '#1f4b66')
     s += lampione(985, 704, 1.15) + bandierina(1046, 690, 262) + ombra(1046, 692, 24, 5, .3)
