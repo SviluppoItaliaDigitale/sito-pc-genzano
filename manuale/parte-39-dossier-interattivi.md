@@ -15,7 +15,7 @@ Il sistema è un **"motore" riusabile**: l'impianto (sezione + layout + shortcod
 | Interattività | `static/js/dossier.js` (vanilla, nessuna dipendenza) |
 | Card homepage (dossier più recente) | `themes/flavour-pcgenzano/layouts/partials/dossier-home.html` + `static/css/dossier-home.css` |
 | Stile griglia landing | `static/css/dossier-list.css` |
-| Shortcode (9) | `themes/flavour-pcgenzano/layouts/shortcodes/dossier-*.html` |
+| Shortcode (12) | `themes/flavour-pcgenzano/layouts/shortcodes/dossier-*.html` |
 
 Il layout `single.html` definisce `{{ define "main" }}`, carica `dossier.css`, rende la barra di avanzamento, la navigazione a pallini (dai `sezioni` del frontmatter), il `{{ .Content }}` (gli shortcode) e una sezione di condivisione (WhatsApp/Telegram/Facebook/X/email/copia/condivisione nativa), infine carica `dossier.js`.
 
@@ -30,6 +30,8 @@ Il CSS usa `main:has(> .dossier){padding:0}` per uscire dal padding del `<main>`
 - **`dossier-hotspot`** + **`dossier-punto`** — immagine grande con punti cliccabili (popover accessibili). `dossier-punto` accetta `x`/`y` (percentuali sull'immagine) e `titolo`; il corpo è Markdown. I popover si **capovolgono** automaticamente (alto/basso/sinistra/destra) per non uscire dallo schermo.
 - **`dossier-chiusura`** — sezione finale con titolo, testo e fino a 2 CTA (`cta1`/`cta1url`, `cta2`/`cta2url`).
 - **`dossier-fonti`** — crediti e fonti in fondo (Markdown).
+- **`dossier-tavola`** + **`dossier-passo`** — capitolo con un disegno SVG originale in linea (`tavola="NN-nome"`, file in `themes/flavour-pcgenzano/layouts/partials/dossier-limiti/`), tre passi numerati e testo accanto. Parametri: `id`, `n`, `famiglia`, `titolo`, `caso`, `tavola`; i `dossier-passo titolo="…"` stanno in testa al corpo. I passi sono sempre scritti per esteso: con JavaScript il titolo diventa un pulsante (`aria-pressed`) che evidenzia nel disegno i gruppi `data-passo`. Il disegno ha `title` e `desc`; `@ANNO@` nella cornice di microtesto diventa l'anno della pagina. Le animazioni partono solo con la tavola a schermo e si fermano con la riduzione del movimento e con «Pausa animazioni».
+- **`dossier-indice`** — indice ancorato dei capitoli, raggruppati per famiglia; legge `famiglie` dal frontmatter (`nome`, `testo`, `capitoli: [{ id, n, titolo, luogo }]`). Primo uso: `i-limiti-del-soccorso.md` (01/01/2027).
 
 Tutti gli shortcode che accettano un'immagine usano `strings.TrimPrefix "/" | relURL` per restare compatibili con il subpath di GitHub Pages.
 

@@ -1,0 +1,18 @@
+{{- /* Indice ancorato dei capitoli, raggruppati per famiglia.
+       Legge `famiglie` dal front matter: [{ nome, testo, capitoli: [{ id, n, titolo, luogo }] }]. */ -}}
+<nav class="dossier-indice" id="{{ .Get "id" | default "indice" }}" aria-labelledby="dossier-indice-t">
+  <div class="dossier-indice__inner">
+    <h2 id="dossier-indice-t">{{ .Get "titolo" }}</h2>
+    {{ .Inner | .Page.RenderString (dict "display" "block") }}
+    {{- range .Page.Params.famiglie }}
+    <div class="dossier-indice__famiglia">
+      <div><h3>{{ .nome }}</h3><p>{{ .testo }}</p></div>
+      <ul>
+        {{- range .capitoli }}
+        <li><a href="#{{ .id }}"><span class="dossier-indice__n" aria-hidden="true">{{ .n }}</span><span><strong>{{ .titolo }}</strong><span class="dossier-indice__luogo">{{ .luogo }}</span></span></a></li>
+        {{- end }}
+      </ul>
+    </div>
+    {{- end }}
+  </div>
+</nav>

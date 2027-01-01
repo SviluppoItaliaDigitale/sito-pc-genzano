@@ -1,0 +1,2 @@
+{{- /* Passo numerato di una dossier-tavola: non scrive nulla qui, lo mostra il padre. */ -}}
+{{- .Parent.Store.Add "passi" (slice (dict "titolo" (.Get "titolo") "testo" (.Inner | strings.TrimSpace))) -}}
