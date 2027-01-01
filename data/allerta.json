@@ -12,5 +12,16 @@
       "rischio idraulico"
     ],
     "data": "2027-01-02"
+  },
+  "avviso_meteo": {
+    "tipo": "vento",
+    "livello": "arancione",
+    "validita_inizio": "2027-01-02T00:00:00+01:00",
+    "validita_fine": "2027-01-03T06:00:00+01:00",
+    "url": "https://www.regione.lazio.it/sites/default/files/allertamentiregionali-allegati/2027/allertamento_01_01_2027.pdf",
+    "fonte_data": "2027-01-01",
+    "validita_dal": "dalle prime ore",
+    "validita_durata": "18-24 ore",
+    "descrizione": "venti da forti a burrasca sud-occidentali, con raffiche di burrasca forte sui settori costieri e di burrasca forte o tempesta lungo la dorsale appenninica"
   }
 }
