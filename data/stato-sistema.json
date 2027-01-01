@@ -1,47 +1,47 @@
 {
-  "aggiornato": "2026-12-31T13:26:02+00:00",
+  "aggiornato": "2027-01-01T13:57:22+00:00",
   "nota": "File aggiornato automaticamente dal workflow aggiorna-stato-sistema.yml. Stato dei workflow critici di manutenzione del sito.",
   "workflow": [
     {
       "nome": "Pubblicazione del sito",
       "file": "deploy.yml",
       "stato": "success",
-      "ultimo_run": "2026-12-31T13:17:23Z",
+      "ultimo_run": "2027-01-01T13:36:16Z",
       "descrizione": "Costruisce e pubblica il sito a ogni modifica approvata."
     },
     {
       "nome": "Controllo allerta meteo",
       "file": "check-allerta.yml",
       "stato": "success",
-      "ultimo_run": "2026-12-31T13:20:38Z",
+      "ultimo_run": "2027-01-01T13:50:35Z",
       "descrizione": "Verifica i bollettini della Regione Lazio e aggiorna lo stato di allerta."
     },
     {
       "nome": "Audit del sito",
       "file": "audit-sito.yml",
       "stato": "success",
-      "ultimo_run": "2026-12-31T06:02:57Z",
+      "ultimo_run": "2027-01-01T06:37:26Z",
       "descrizione": "Controlla contenuti, link, accessibilità e coerenza ogni 6 ore."
     },
     {
       "nome": "Verifica dopo la pubblicazione",
       "file": "smoke-test-post-deploy.yml",
       "stato": "success",
-      "ultimo_run": "2026-12-31T11:55:39Z",
+      "ultimo_run": "2027-01-01T13:50:27Z",
       "descrizione": "Controlla che le pagine principali rispondano dopo ogni pubblicazione."
     },
     {
       "nome": "Allineamento delle pagine online",
       "file": "verifica-deploy-aruba.yml",
       "stato": "success",
-      "ultimo_run": "2026-12-31T11:55:39Z",
+      "ultimo_run": "2027-01-01T13:50:27Z",
       "descrizione": "Verifica che tutte le pagine online mostrino l'ultima versione pubblicata, senza pagine rimaste indietro."
     },
     {
       "nome": "Audit prestazioni e accessibilità",
       "file": "lighthouse-audit.yml",
       "stato": "success",
-      "ultimo_run": "2026-12-30T23:39:46Z",
+      "ultimo_run": "2026-12-31T23:39:22Z",
       "descrizione": "Misura velocità, accessibilità e SEO con Lighthouse due volte al giorno su tre pagine."
     }
   ]
