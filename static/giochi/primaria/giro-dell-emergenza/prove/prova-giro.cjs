@@ -1,6 +1,6 @@
 // Prova del gioco «Il giro dell'emergenza». Gioca partite intere da 1 a 4 giocatori con il dado comandato e un caso ripetibile,
 // e a ogni mossa confronta caselle, turni, carte e risposte con le regole ricalcolate qui da dati.js. Controlla anche: tutte e 24
-// le carte, la guida (in ogni fase una sola azione attiva, con il testo che corrisponde allo stato vero), mazzo finito, arrivo oltre il 36, doppio tocco, Invio tenuto premuto, scheda nascosta, partita ricominciata a metà, tastiera, annunci,
+// le carte, la guida (in ogni fase una sola azione attiva, con il testo che corrisponde allo stato vero), mazzo finito, arrivo esatto alla 36, doppio tocco, Invio tenuto premuto, scheda nascosta, partita ricominciata a metà, tastiera, annunci,
 // movimento ridotto, i pulsanti fissi del sito che non coprono niente, zoom e impaginazione da 360 a 3840 px. Dura circa due minuti.
 // Uso: servire i file come online (tema e, sopra, static/: vedi validate-pr.yml, mezzi-simulatori) e lanciare: node static/giochi/primaria/giro-dell-emergenza/prove/prova-giro.cjs [indirizzo]
 const { chromium } = require(process.env.PLAYWRIGHT || 'playwright');
@@ -78,6 +78,8 @@ const ok = (c, m) => { fatti++; if (!c) { falliti++; console.log('NO  ' + m); } 
   }, k);
   // Tira e, se la casella ha una carta, la pesca.
   const tiraEPesca = async (p, n) => { await premi(p, n); if ((await stato(p)).fase === 'pesca') await premi(p); };
+  // Il dado che porta al punto sicuro: sei, oppure il numero esatto.
+  const alla36 = async (p) => Math.min(6, 36 - Math.max(...(await stato(p)).pos));
   const leggiGuida = (p) => p.evaluate(() => { const t = (i) => document.getElementById(i).textContent.replace(/\u00a0/g, ' '); return { chi: t('turno'), dove: t('dove'), cosa: t('cosa'), testo: t('perche') + ' ' + t('poi'), pulsante: document.getElementById('azione').hidden ? '' : t('azione') }; });
   const dati = (p) => p.evaluate(() => ({ imprevisti: GIRO.imprevisti, probabilita: GIRO.probabilita, caselle: GIRO.caselle, mezzi: GIRO.mezzi, centri: GIRO.centri.length }));
 
@@ -89,6 +91,7 @@ const ok = (c, m) => { fatti++; if (!c) { falliti++; console.log('NO  ' + m); } 
 
   // Le regole, riscritte qui: se il gioco se ne scosta, la prova lo dice.
   const tipo = (n) => (D.caselle.imprevisti.includes(n) ? 'imprevisti' : D.caselle.probabilita.includes(n) ? 'probabilita' : '');
+  const arriva = (n) => (n > 36 ? 72 - n : Math.max(1, n)); // oltre la 36 si torna indietro; l'arrivo ha anche la sua prova, prova-rimbalzo.cjs
   const viste = new Set();
   async function partita(p, quanti, dado, giusta, nome, aOgniFase) {
     await inizia(p, quanti);
@@ -108,20 +111,21 @@ const ok = (c, m) => { fatti++; if (!c) { falliti++; console.log('NO  ' + m); } 
       turni[t]++;
       await guida('tiro', 'Tira il dado', 'tira il dado', []);
       await premi(p, n);
-      pos[t] = Math.min(36, pos[t] + n);
+      const oltre = pos[t] + n > 36;
+      pos[t] = arriva(pos[t] + n);
       let s = await stato(p);
       ok(!s.carta && !s.fine, nome + ': dopo il dado la carta non si apre e la partita non si chiude da sola');
       if (pos[t] === 36) { await guida('arrivo', 'Concludi la partita', 'al punto sicuro', ['È uscito ' + n]); await premi(p); break; }
       const m = tipo(pos[t]);
       ok(s.pos[t] === pos[t], nome + ': mossa ' + mosse + ', casella ' + s.pos[t] + ' invece di ' + pos[t]);
       if (m) {
-        await guida('pesca', 'Pesca ' + NOME[m], 'Pesca una carta ' + NOME[m], ['È uscito ' + n, 'casella ' + pos[t]]);
+        await guida('pesca', 'Pesca ' + NOME[m], 'Pesca una carta ' + NOME[m], ['È uscito ' + n, (oltre ? 'superi la 36 e torni indietro alla casella ' : 'sei alla casella ') + pos[t]]);
         await premi(p);
         s = await stato(p);
         ok(s.fase === 'carta' && s.carta && s.carta[0] === m[0].toUpperCase(), nome + ': alla casella ' + pos[t] + ' si pesca un mazzo sbagliato o nessuna carta');
         if (!s.carta) break;
         await guida('carta', '', 'Scegli una risposta', []);
-        const i = Number(s.carta.slice(1)) - 1, c = D[m][i], bene = giusta(mosse), mossa = m === 'imprevisti' ? (bene ? 2 : -1) : bene ? 1 : 0, arrivo = Math.max(1, Math.min(36, pos[t] + mossa));
+        const i = Number(s.carta.slice(1)) - 1, c = D[m][i], bene = giusta(mosse), mossa = m === 'imprevisti' ? (bene ? 2 : -1) : bene ? 1 : 0, arrivo = arriva(pos[t] + mossa);
         ok(s.titolo === c.titolo, nome + ': titolo della carta ' + s.carta);
         viste.add(s.carta); pescate[m].push(i);
         const scritte = await p.evaluate(() => [...document.querySelectorAll('.gr-risposta')].map((b) => [b.firstChild.textContent, b.lastChild.textContent]));
@@ -137,7 +141,7 @@ const ok = (c, m) => { fatti++; if (!c) { falliti++; console.log('NO  ' + m); } 
         s = await stato(p);
         if (pos[t] === 36) { ok(s.fine, nome + ': il bonus porta al traguardo'); break; }
       } else {
-        await guida('passa', passa, 'nessuna carta', ['È uscito ' + n, poi]);
+        await guida('passa', passa, 'nessuna carta', ['È uscito ' + n + (oltre ? ': superi la 36 e torni indietro alla casella ' + pos[t] : '.'), poi]);
         await premi(p);
         s = await stato(p);
       }
@@ -157,16 +161,16 @@ const ok = (c, m) => { fatti++; if (!c) { falliti++; console.log('NO  ' + m); } 
   for (const q of [1, 2, 3, 4]) for (const seme of [7, 99]) { const d = casuale(seme * q), g = casuale(seme + q); await partita(p, q, d, () => g() > 2, q + ' giocatori, partita ' + seme); }
 
   // Mazzo finito: fra la 2 e la 3 si pescano 26 Imprevisti; due giocatori passano da tutte le Probabilità.
-  const lunga = await partita(p, 1, (k, x) => (k === 0 ? 2 : k <= 26 ? 1 : 6), (k) => k > 26, 'mazzo Imprevisti');
+  const lunga = await partita(p, 1, (k, x) => (k === 0 ? 2 : k <= 26 ? 1 : Math.min(6, 36 - x)), (k) => k > 26, 'mazzo Imprevisti');
   const I = lunga.imprevisti;
   ok(new Set(I.slice(0, 12)).size === 12 && new Set(I.slice(12, 24)).size === 12 && I[12] !== I[11], 'il mazzo dà 12 carte diverse, poi si rimescola senza ripetere subito l\'ultima');
-  const prossima = (x) => D.caselle.probabilita.find((n) => n > x) || 41;
+  const prossima = (x) => D.caselle.probabilita.find((n) => n > x) || 36;
   const P = (await partita(p, 2, (k, x) => prossima(x) - x, () => false, 'mazzo Probabilità')).probabilita;
   ok(P.length === 24 && new Set(P.slice(0, 12)).size === 12 && new Set(P.slice(12)).size === 12, 'mazzo Probabilità: 24 pescate, due giri completi');
   ok(viste.size === 24, 'tutte le 24 carte si possono pescare (viste ' + viste.size + ')');
   ok(await p.evaluate(() => !!document.querySelector('#attestato .attestato-inject') && /giro-dell-emergenza/.test(JSON.stringify(localStorage))), 'a fine partita il risultato si salva e compare l\'attestato');
 
-  // Traguardo oltre il 36 e scelte della schermata finale.
+  // Scelte della schermata finale.
   await p.evaluate(() => { window.__avanti += 1000; });
   await p.click('#ancora');
   ok((await stato(p)).pos.length === 2, '«Nuova partita» tiene gli stessi giocatori');
@@ -332,7 +336,7 @@ const ok = (c, m) => { fatti++; if (!c) { falliti++; console.log('NO  ' + m); } 
       await rispondi(p, (c.giusta + 1) % 3); await libero('esito «' + c.titolo + '»');
       await premi(p); pos = Math.max(1, meta + (m === 'imprevisti' ? -1 : 0)); await libero('turno dopo');
     }
-    for (let k = 0; k < 60 && !(await stato(p)).fine; k++) { const f = (await stato(p)).fase; await libero(f); if (f === 'carta') await rispondi(p, 0); else await premi(p, 6); }
+    for (let k = 0; k < 60 && !(await stato(p)).fine; k++) { const f = (await stato(p)).fase; await libero(f); if (f === 'carta') await rispondi(p, 0); else await premi(p, await alla36(p)); }
     await libero('fine'); await scorrendo(p, '#end button, #end input, #end a', misura + ', fine');
     ok(!p.errori.length, misura + ': nessun errore ' + p.errori.join(' | '));
     await p.context().close();
@@ -365,7 +369,7 @@ const ok = (c, m) => { fatti++; if (!c) { falliti++; console.log('NO  ' + m); } 
     await p.setViewportSize({ width: a[0], height: a[1] - 40 }); await p.waitForTimeout(150);
     ok(Math.abs(await p.evaluate(() => scrollY) - y) < 2, a.join('×') + ': cambia solo l\'altezza e la pagina si sposta');
     await p.setViewportSize({ width: a[0], height: a[1] });
-    for (let k = 0; k < 60 && !(await stato(p)).fine; k++) { if ((await stato(p)).fase === 'carta') await rispondi(p, 0); else await premi(p, 6); }
+    for (let k = 0; k < 60 && !(await stato(p)).fine; k++) { if ((await stato(p)).fase === 'carta') await rispondi(p, 0); else await premi(p, await alla36(p)); }
     await gira('fine');
     // Margine per i caratteri di altre macchine (31/12/2026: in CI «Nuova partita» finiva di pochi pixel sotto la barra).
     await p.addStyleTag({ content: '.gr-fine { font-size: 1.12em }' }); await gira('fine con caratteri più grandi');

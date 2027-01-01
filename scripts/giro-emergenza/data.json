@@ -47,7 +47,7 @@
   "Casella !: Imprevisto (+2 se rispondi bene, −1 altrimenti).",
   "Casella ?: Probabilità (+1 se rispondi bene, altrimenti resti).",
   "Casella ●: passa il turno.",
-  "Il primo che raggiunge o supera 36 vince. Le mosse bonus non fanno pescare altre carte.",
+  "Vince chi arriva per primo alla 36 con il numero esatto. Se hai passi in più, dalla 36 torni indietro: vale la casella dove ti fermi. Le mosse bonus non fanno pescare altre carte.",
   "Mazzi mescolati all’inizio; la carta usata si mette da parte; finite le 12, si rimescolano tutte e si riparte."
  ],
  "regole_schermo": [
@@ -56,7 +56,7 @@
   "Casella ?: tocca «Pesca Probabilità» (+1 se rispondi bene, altrimenti resti).",
   "Casella ●: passa il turno.",
   "In ogni momento la guida dice che cosa fare: premi il pulsante che ti indica.",
-  "Il primo che raggiunge o supera 36 vince. Le mosse bonus non fanno pescare altre carte.",
+  "Vince chi arriva per primo alla 36 con il numero esatto. Se hai passi in più, dalla 36 torni indietro: vale la casella dove ti fermi. Le mosse bonus non fanno pescare altre carte.",
   "Mazzi mescolati all’inizio; la carta usata si mette da parte; finite le 12, si rimescolano tutte e si riparte."
  ],
  "solitario": "In solitario prova a migliorare il numero di turni e le risposte corrette.",

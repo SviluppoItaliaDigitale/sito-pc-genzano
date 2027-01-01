@@ -41,7 +41,8 @@ sitemap:
 2. Casella !: Imprevisto. Se rispondi bene avanzi di 2, altrimenti torni indietro di 1.
 3. Casella ?: Probabilità. Se rispondi bene avanzi di 1, altrimenti resti dove sei.
 4. Casella ●: passa il turno.
-5. Vince il primo che raggiunge o supera la casella 36. Le mosse bonus non fanno pescare altre carte.
+5. Vince chi arriva per primo alla casella 36 con il numero esatto. Se hai passi in più, dalla 36 torni indietro e vale la casella dove ti fermi. Esempio: dalla 33, con un 5, passi da 34, 35 e 36, poi torni a 35 e ti fermi alla 34.
+6. Le mosse bonus seguono la stessa regola e non fanno pescare altre carte.
 
 Mazzi mescolati all'inizio; la carta usata si mette da parte; finite le 12, si rimescolano tutte e si riparte. Sullo schermo una guida dice in ogni momento a chi tocca e che cosa fare, con un solo pulsante.
 
