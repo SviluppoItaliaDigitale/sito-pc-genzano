@@ -1,9 +1,11 @@
 # Verifica voce, alluvione-forti-piogge
 
-Esito di scripts/controlla-voce-video.py sul verticale da pubblicare: vedi controllo-voce.txt. Verticale e 16x9 hanno la stessa traccia audio (impronta MD5 del flusso 8cd56ccf31a2d793ceb6d3644bcd0b6b).
+Esito di scripts/controlla-voce-video.py sul verticale da pubblicare: vedi controllo-voce.txt. Verticale e 16x9 hanno la stessa traccia audio: MD5 dell'audio decodificato 0783b1729a272862f3f7fb66ab9e11e9, MD5 del flusso AAC 6dab6e5f77ed65e38c48b23e66dccd41.
 
-sha256 6aaac0a248345d526d399d7b52c3be64b6088824326cbf32c77ef5c02419805e 2026-09-25-alluvione-forti-piogge-video.mp4
-sha256 f2897c7d75922cce83ec83a417c7dab8ca4957bc99b9eb648c30e877a4897f8b 2026-09-25-alluvione-forti-piogge-video-16x9.mp4
+Il controllo del riconoscitore è stato fatto sulla versione leggera a 720 punti (MD5 dell'audio decodificato 8cd56ccf31a2d793ceb6d3644bcd0b6b), ricodificata dagli stessi due file in Full HD pubblicati ora. Il 1° gennaio 2027 le due tracce sono state confrontate campione per campione: stessa durata, correlazione 0.99909. L'esito sulla pronuncia vale quindi per i file in Full HD.
+
+sha256 a3345380d6b8daa8fd34d7817c961c349f1bbb50bf8e29055ecfe97eff5feb0f 2026-09-25-alluvione-forti-piogge-video.mp4
+sha256 df439af504ae38d3acde68c341bc2df1eba65f78f5d94671c442231169a0054f 2026-09-25-alluvione-forti-piogge-video-16x9.mp4
 
 ## Correzioni presenti nel file
 - Nella traccia del video ci sono le dodici riprese scelte, comprese quelle corrette delle righe 5, 8 e 10 del testo della voce (confronto delle forme d'onda).

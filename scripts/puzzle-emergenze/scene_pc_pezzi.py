@@ -142,6 +142,30 @@ def drone(x, y, s=1):
     return gr(f + ''.join(rett(q - 3, -20, 6, 14, '#39414d') + ell(q, -21, 34, 5, '#6b7886', o=.55) + cer(q, -4, 4, c) for q, c in ((-54, '#e2452b'), (54, '#3fae5a'))) + linea([(-16, 8), (-24, 24)], '#39414d', 4) + linea([(16, 8), (24, 24)], '#39414d', 4), x, y, s)
 
 
+# ---- mezzi del Gruppo: livree di static/giochi/pronto-intervento/dati/mezzi.json, ricopiate dalle foto. Un mezzo nostro si disegna solo con queste funzioni
+def defender(x, y, s=1, flip=False, acceso=True):
+    """Land Rover Defender 130: verde scuro, tetto bianco, modulo antincendio arancio con il naspo e telaio sul cassone. Stessi ingombri di «pickup»."""
+    c = '#2f4a38'
+    o = scuro(c, .4)
+    b = ombra(215, 3, 250, 17, .55)
+    b += linea([(14, -112), (14, -196), (146, -206)], '#565f66', 7) + linea([(78, -112), (78, -201)], '#565f66', 6) + rett(22, -178, 62, 66, '#c94a22', 6) + rett(22, -178, 62, 15, '#ea7440', 6) + rett(42, -187, 18, 11, '#39414d', 3) + cer(114, -146, 31, '#15181d') + cer(114, -146, 24, 'none', s='#454d55', w=4) + cer(114, -146, 15, 'none', s='#454d55', w=3.4) + cer(114, -146, 6, '#c8ced6')
+    b += P('M2 -50V-122H150V-50Z', o) + P('M2 -60V-122H150V-60Z', c) + rett(-2, -127, 154, 9, chiaro(c, .16), 3) + P('M14 -104H138M14 -88H138', 'none', s=scuro(c, .32), w=3)
+    b += P('M148 -46V-196Q148 -204 158 -204H284Q294 -204 297 -194L311 -130L404 -122Q417 -120 417 -106V-46Z', o) + P('M148 -58V-196Q148 -204 158 -204H284Q294 -204 297 -194L311 -130L402 -122Q413 -120 413 -106L404 -62Z', c)
+    b += P('M143 -184Q144 -211 160 -213H282Q297 -211 301 -184Z', '#d3d6d4') + P('M143 -188Q145 -213 160 -215H281Q295 -212 299 -188Z', '#f4f5f2')
+    b += vetro([(160, -136), (160, -178), (216, -178), (216, -136)]) + vetro([(228, -136), (228, -178), (284, -178), (297, -136)])
+    b += P('M222 -182V-56M152 -128H309M306 -56V-126M318 -116L400 -110', 'none', s=scuro(c, .5), w=3) + rett(194, -116, 18, 6, '#15181d', 3) + rett(280, -116, 18, 6, '#15181d', 3) + linea([(152, -124), (306, -124)], chiaro(c, .25), 3) + linea([(314, -126), (402, -118)], chiaro(c, .25), 4)
+    b += cer(403, -98, 13, '#39414d') + cer(404, -98, 10, '#fff6d2') + cer(406, -76, 5, '#f29a35') + rett(0, -104, 8, 26, '#e23a30', 2) + rett(396, -64, 36, 17, '#22272e', 4) + rett(-8, -64, 26, 15, '#22272e', 4) + linea([(420, -64), (424, -116), (400, -118)], '#22272e', 6) + P('M298 -146h16q5 0 5 5v19h-16Z', '#22272e') + rett(140, -52, 156, 9, '#22272e', 3)
+    b += P('M36 -44V-62Q40 -88 66 -88H106Q130 -88 136 -62V-44ZM304 -44V-62Q308 -88 332 -88H374Q396 -88 402 -62V-44Z', '#14171b') + ruota(86, -38, 38) + ruota(353, -38, 38) + lampeggiante(166, -216, 36, acceso=acceso) + lampeggiante(240, -216, 36, acceso=acceso)
+    return gr(b, x + (420 * s if flip else 0), y, s, flip=flip)
+
+
+def evo(x, y, s=1, flip=False, carico='', acceso=True):
+    """Pick-up EVO Cross 4: bianco con fascia gialla e filo blu, per la squadra, i sacchi e i materiali."""
+    c = '#f4f5f6'
+    b = pickup(0, 0, 1, c=c, fascia=c, carico=carico, acceso=acceso) + rett(12, -107, 374, 15, '#f0a800') + rett(12, -92, 380, 6, '#1e3a8a') + P('M216 -107V-86M300 -107V-86M150 -107V-86', 'none', s='#8a6a20', w=2)
+    return gr(b, x + (420 * s if flip else 0), y, s, flip=flip)
+
+
 # ---- segnale ISO 7010 E007 (punto di raccolta), dallo stesso pittogramma di static/pittogrammi/iso7010/punto-raccolta.svg
 E007 = (
     'm29.772 21.893-7.5945 7.5905 22.091 22.095h-22.08l10.065 10.065h29.682v-29.69l-10.081-10.061v22.091z',
