@@ -14,11 +14,11 @@ allegati: []
 draft: false
 tts: true
 social_video: "/video/2027-04-08-limiti-soccorso-petrolio-video.mp4"
-social_citazione: "Quando il petrolio finisce in mare, non si recupera mai tutto."
+social_citazione: "Se vedi una macchia in mare o del catrame sulla spiaggia, non aspettare: chiama il 1530."
 social_crediti: "Voce sintetica: modello distribuito con licenza Coqui Public Model License (huggingface.co/coqui/XTTS-v2/blob/main/LICENSE.txt)."
 social_punti:
   - "Onde e correnti allargano la macchia più in fretta di quanto si riesca a raccoglierla."
-  - "Se vedi una macchia in mare o del catrame sulla spiaggia, segnalalo subito."
+  - "Non toccare e non raccogliere il petrolio o il catrame: è un prodotto tossico."
   - "Il 1530 della Guardia costiera è gratuito e risponde giorno e notte."
   - "Quando chiami, di' il punto preciso e l'ora."
 ---
@@ -51,12 +51,15 @@ Anche tu puoi aiutare: se vedi una macchia in mare o del catrame sulla spiaggia,
 - Se vedi una macchia in mare o del catrame sulla spiaggia, non aspettare che lo segnali qualcun altro.
 - Chiama subito la Guardia costiera al **1530**: è gratuito e risponde giorno e notte.
 - Di' il punto preciso e l'ora.
+- Non toccare e non raccogliere il petrolio o il catrame. È un prodotto tossico e, camminandoci sopra, lo porti anche dove non c'era.
+- Non entrare in acqua vicino alla macchia e tieni lontani bambini e animali.
+- Lascia il lavoro alle squadre autorizzate e segui le indicazioni della Guardia costiera e del Comune.
 - Se ci sono persone in pericolo in mare, chiama il **1530** o il **112**.
 
 ## Per saperne di più
 
 Il capitolo completo, con le tavole interattive e tutte le fonti, è nel dossier [I limiti del soccorso](/dossier/i-limiti-del-soccorso/#petrolio). Sugli incidenti negli impianti a terra c'è la pagina sul [rischio industriale](/rischi-prevenzione/rischio-industriale/).
 
-*Fonti: [ISPRA, sversamenti di petrolio (PDF)](https://www.isprambiente.gov.it/contentfiles/00010300/10390-rapporto-149-sversamenti-di-petrolio.pdf/@@download/file/10390_rapporto%20149%20-%20SVERSAMENTI%20DI%20PETROLIO.pdf); [Ministero delle Infrastrutture, numero 1530](https://mit.gov.it/node/2815); [ITOPF, il caso Haven, in inglese](https://www.itopf.org/in-action/case-studies/haven-italy-1991/).*
+*Fonti: [ISPRA, sversamenti di petrolio (PDF)](https://www.isprambiente.gov.it/contentfiles/00010300/10390-rapporto-149-sversamenti-di-petrolio.pdf/@@download/file/10390_rapporto%20149%20-%20SVERSAMENTI%20DI%20PETROLIO.pdf); [ISPRA, La bonifica delle coste (PDF)](https://www.isprambiente.gov.it/files/pubblicazioni/quaderni/ricercamarina/Quadernon2Labonificadellecoste.pdf); [Ministero delle Infrastrutture, numero 1530](https://mit.gov.it/node/2815); [ITOPF, il caso Haven, in inglese](https://www.itopf.org/in-action/case-studies/haven-italy-1991/).*
 
 Voce sintetica: modello distribuito con licenza Coqui Public Model License ([testo della licenza](https://huggingface.co/coqui/XTTS-v2/blob/main/LICENSE.txt)).

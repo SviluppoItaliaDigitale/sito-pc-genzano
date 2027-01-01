@@ -51,10 +51,11 @@ Chiama aiuto dalla colonnina o con il 112. Salva te, non l’auto. Mai retromarc
 ## Che cosa puoi fare
 
 - Quando entri in galleria accendi la radio e guarda i cartelli delle uscite.
-- Se il fumo viene da un altro veicolo, fermati a distanza e accosta. Spegni il motore e lascia le chiavi inserite.
+- Se il fumo viene da un altro veicolo, accendi le quattro frecce, fermati a distanza e accosta. Spegni il motore e lascia le chiavi inserite.
 - Se brucia la tua auto, accendi le quattro frecce e, se puoi, portala fuori. Se non puoi, fermati in una piazzola o a destra, spegni il motore e lascia le chiavi inserite.
 - Allontanati dal fumo a piedi, verso l'uscita di sicurezza praticabile più vicina.
 - Chiama aiuto dalla colonnina o con il **112**.
+- Segui i messaggi alla radio, i segnali luminosi e le indicazioni del personale della galleria.
 - Non fare mai retromarcia o inversione.
 
 ## Per saperne di più
