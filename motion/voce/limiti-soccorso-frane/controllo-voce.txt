@@ -1,0 +1,42 @@
+== 2027-02-17-limiti-soccorso-frane-video.mp4
+DA RIASCOLTARE   0.25 parole 1.00 fonemi 0.99 | Una strada percorribile può diventare
+in pochi istanti un torrente.
+      fonemi: può: U→∅
+DA RIASCOLTARE   5.07 parole 0.67 fonemi 0.93 | A Casamicciola, nel 2022, una frana ha
+      sentito: A casa Micciola nel 2022, una frana accettata.
+      differenze: [(['casamicciola'], ['casa', 'micciola']), (['ha'], ['accettata'])]
+      fonemi: 2022: UE→OR; frana: ∅→k
+DA RIASCOLTARE   7.85 parole 0.92 fonemi 0.99 | coinvolto abitazioni e
+vie di comunicazione.
+      sentito: ha coinvolto abitazioni e vie di comunicazione.
+      differenze: [([], ['ha'])]
+      fonemi: coinvolto: ∅→a
+DA RIASCOLTARE  10.84 parole 1.00 fonemi 0.95 | I Vigili del fuoco hanno
+lavorato tra fango e macerie,
+      fonemi: fuoco: ∅→R; macerie: ʧ→ʃ
+DA RIASCOLTARE  14.68 parole 1.00 fonemi 0.98 | con squadre specializzate e mezzi diversi.
+      fonemi: specializzate: ∅→I
+OK   18.05 parole 1.00 fonemi 1.00 | Il limite è la velocità del
+fenomeno: non possiamo promettere di
+DA RIASCOLTARE  22.33 parole 0.96 fonemi 0.92 | arrivare prima che l’acqua o la
+frana raggiungano una persona.
+      sentito: di arrivare prima che l 'acqua o la frana raggiungano una persona.
+      differenze: [([], ['di'])]
+      fonemi: arrivare: ∅→REdI; raggiungano: R→N
+DA RIASCOLTARE  25.79 parole 1.00 fonemi 0.94 | E un mezzo di soccorso non può
+passare dove il terreno non è sicuro.
+      fonemi: mezzo: ʣ→ʦ; soccorso: O→U; può: U→∅
+DA RIASCOLTARE  30.00 parole 1.00 fonemi 0.98 | La prevenzione riduce il rischio. Conosci
+le zone allagabili del tuo Comune.
+      fonemi: zone: ʣ→S
+DA RIASCOLTARE  36.06 parole 1.00 fonemi 0.96 | Non entrare nei sottopassi
+allagati, non attraversare l’acqua
+      fonemi: nei: E→∅; acqua: Ua→∅
+DA RIASCOLTARE  39.90 parole 1.00 fonemi 0.93 | in auto e non scendere in
+cantina durante un’alluvione.
+      fonemi: in: ∅→kUa; auto: U→∅
+DA RIASCOLTARE  43.52 parole 1.00 fonemi 0.76 | Segui gli avvisi ufficiali.
+      fonemi: Segui: GU→b; gli: ʎ→l; avvisi: v→b; ufficiali: U→O
+DA RIASCOLTARE  45.53 parole 1.00 fonemi 0.97 | Spesso la decisione più importante è
+quella presa prima di trovarsi in pericolo.
+      fonemi: quella: E→I; presa: E→I

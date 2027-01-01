@@ -1,0 +1,47 @@
+== 2027-02-03-limiti-soccorso-grotte-video.mp4
+DA RIASCOLTARE   0.25 parole 1.00 fonemi 0.97 | Sotto terra, la distanza non
+si misura soltanto in metri.
+      fonemi: distanza: ʦ→SI
+DA RIASCOLTARE   5.24 parole 0.95 fonemi 0.99 | Una strettoia, una parete
+verticale o un cunicolo pieno
+      sentito: una strettoia, una parete verticale o un cunicolo pieno di...
+      differenze: [([], ['di'])]
+      fonemi: pieno: ∅→d
+DA RIASCOLTARE   9.30 parole 0.83 fonemi 0.95 | d’acqua possono trasformare
+pochi metri in ore di lavoro.
+      sentito: che in un piano d 'acqua possono trasformare pochi metri in ore di lavoro
+      differenze: [([], ['che', 'in', 'un', 'piano'])]
+      fonemi: d: ∅→ENO; d: ̪I→∅
+DA RIASCOLTARE  12.73 parole 1.00 fonemi 0.97 | Nel 2020, nell’Abisso dei
+Giganti, il Soccorso alpino e
+      fonemi: Soccorso: O→U
+DA RIASCOLTARE  16.67 parole 0.88 fonemi 0.90 | speleologico ha dovuto
+organizzare l’assistenza a un
+      sentito: espeleologico ha dovuto organizzare l 'assistenza a un
+      differenze: [(['speleologico'], ['espeleologico'])]
+      fonemi: speleologico: ∅→NOI; speleologico: E→I; dovuto: O→∅; un: ∅→f
+DA RIASCOLTARE  19.89 parole 1.00 fonemi 0.94 | ferito e attendere condizioni
+più sicure per il rientro.
+      fonemi: ferito: ∅→aUN; condizioni: ∅→S; rientro: I→∅
+OK   24.41 parole 1.00 fonemi 1.00 | Il recupero è riuscito.
+DA RIASCOLTARE  26.42 parole 0.90 fonemi 0.96 | In grotta ci sono tre sfide:
+raggiungere la persona,
+      sentito: In grotta ci sono tre sfide. Raggiungere la persona a solito.
+      differenze: [([], ['a', 'solito'])]
+      fonemi: persona: ∅→ha
+OK   30.76 parole 1.00 fonemi 1.00 | assisterla e riportarla all’esterno.
+DA RIASCOLTARE  33.55 parole 1.00 fonemi 0.98 | La pioggia può cambiare completamente
+le condizioni di un percorso.
+      fonemi: può: U→∅; completamente: O→∅
+DA RIASCOLTARE  37.81 parole 1.00 fonemi 0.96 | Le squadre specializzate sanno
+affrontare questi problemi,
+      fonemi: affrontare: E→I; questi: U→∅
+OK   41.39 parole 1.00 fonemi 1.00 | ma non possono promettere tempi certi.
+DA RIASCOLTARE  44.04 parole 1.00 fonemi 0.97 | La prevenzione comincia con una visita
+organizzata, il meteo controllato,
+      fonemi: prevenzione: ʦ→S; controllato: ∅→pE
+OK   48.94 parole 1.00 fonemi 1.00 | persone preparate e un piano
+comunicato all’esterno.
+DA RIASCOLTARE  52.28 parole 1.00 fonemi 0.93 | La grotta non è un luogo
+in cui improvvisare.
+      fonemi: improvvisare: ∅→SpSp
