@@ -140,7 +140,7 @@ Ogni segnale ISO 7010 di sicurezza si abbina al comportamento corretto. **[Apri 
 
 ### [Puzzle delle emergenze](/catalogo-giochi/puzzle-emergenze/)
 
-Otto scene illustrate da ricomporre con pezzi a incastro, da 4 a 64. Alla fine c'è un consiglio utile con la fonte ufficiale. **[Apri la scheda →](/catalogo-giochi/puzzle-emergenze/)** · [Gioca subito →](/giochi/primaria/puzzle-emergenze/)
+Scene illustrate da ricomporre con pezzi a incastro, da 4 a 64, divise per tema: meteo, terra, mare e fuoco, prevenzione, volontari al lavoro. Alla fine c'è un consiglio utile con la fonte ufficiale. **[Apri la scheda →](/catalogo-giochi/puzzle-emergenze/)** · [Gioca subito →](/giochi/primaria/puzzle-emergenze/)
 
 ### [Puzzle Scenari](/catalogo-giochi/puzzle-scenari/)
 

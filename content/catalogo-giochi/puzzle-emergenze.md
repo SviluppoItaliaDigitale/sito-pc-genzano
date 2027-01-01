@@ -1,6 +1,6 @@
 ---
 title: "Gioco: Puzzle delle emergenze"
-description: "Scheda del gioco Puzzle delle emergenze (6-11 anni): otto scene illustrate da ricomporre, da 4 a 64 pezzi, con un consiglio alla fine."
+description: "Scheda del gioco Puzzle delle emergenze (6-11 anni): scene illustrate su rischi, prevenzione e volontari da ricomporre, da 4 a 64 pezzi, con un consiglio."
 image: ""
 image_alt: ""
 date: 2027-01-01
@@ -36,7 +36,7 @@ sitemap:
 
 ## Come si gioca
 
-1. Scegli l'immagine: alluvione, terremoto, incendio nel bosco, temporali, ricerca di una persona, campo di accoglienza, zaino di emergenza o addestramento.
+1. Scegli l'immagine. Sono divise per tema: «Meteo», «Terra, mare e fuoco», «Ci prepariamo» e «Volontari al lavoro». Trovi per esempio l'alluvione, il terremoto, la neve, il maremoto, lo zaino di emergenza, l'area di attesa e la radio di emergenza.
 2. Scegli quanti pezzi: 4, 9, 16, 36 o 64.
 3. Trascina un pezzo sul tavolo, oppure toccalo e poi tocca il suo posto.
 4. Se il posto è giusto il pezzo si aggancia. Altrimenti torna nel vassoio, senza penalità.

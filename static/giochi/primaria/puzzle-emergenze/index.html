@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Puzzle delle emergenze — Giochi Protezione Civile</title>
   <link rel="canonical" href="https://www.protezionecivilegenzano.it/giochi/primaria/puzzle-emergenze/">
-  <meta name="description" content="Puzzle a incastro da 4 a 64 pezzi: alluvione, terremoto, incendio, temporali, zaino di emergenza e altre tre scene, con un consiglio utile. Gratis.">
+  <meta name="description" content="Puzzle a incastro da 4 a 64 pezzi: alluvione, terremoto, incendio, temporali, zaino di emergenza e molte altre scene, con un consiglio utile. Gratis.">
   <meta name="robots" content="index, follow">
   <link rel="icon" type="image/x-icon" href="/images/favicon.ico">
   <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon.png">
@@ -13,7 +13,7 @@
   <link rel="stylesheet" href="/vendor/bootstrap-icons/bootstrap-icons.min.css">
   <link rel="stylesheet" href="/css/custom.css">
   <link rel="stylesheet" href="/app-shared/app-common.css">
-  <link rel="stylesheet" href="css/style.css?v=20270101">
+  <link rel="stylesheet" href="css/style.css?v=20270101b">
   <link rel="stylesheet" href="/giochi/assets/css/coach.css">
   <link rel="stylesheet" href="/giochi/assets/css/veste.css">
   <link rel="stylesheet" href="/giochi/assets/css/ambiente.css">
@@ -45,6 +45,8 @@
           </div>
         </div>
         <h2 id="scegli" tabindex="-1">Scegli l'immagine</h2>
+        <div class="pz-temi" id="temi" role="group" aria-label="Temi delle immagini" hidden></div>
+        <p class="pz-temi-stato" id="temi-stato" role="status" hidden></p>
         <div class="pz-scene" id="scene" role="group" aria-labelledby="scegli"></div>
         <h2 id="quanti">Quanti pezzi?</h2>
         <div class="pz-livelli" id="livelli" role="group" aria-labelledby="quanti"></div>
@@ -132,7 +134,7 @@
         <div class="pz-consiglio">
           <h3>Il consiglio</h3>
           <p id="consiglio"></p>
-          <p class="pz-fonte">Fonte: <a id="fonte" href="/"></a></p>
+          <p class="pz-fonte">Fonte: <a id="fonte" href="/"></a><span id="anche" hidden> e <a id="fonte2" href="/"></a></span></p>
         </div>
         <p class="pz-azioni">
           <button type="button" id="altra" class="btn btn-primary">Un'altra immagine</button>
@@ -146,8 +148,8 @@
   </main>
   <script src="/vendor/bootstrap-italia/js/bootstrap-italia.bundle.min.js"></script>
   <script src="/app-shared/site-chrome.js"></script>
-  <script src="ente/pacchetto.js?v=20270101" defer></script>
-  <script src="js/motore.js?v=20270101" defer></script>
+  <script src="ente/pacchetto.js?v=20270101b" defer></script>
+  <script src="js/motore.js?v=20270101b" defer></script>
   <script src="/giochi/assets/js/coach.js" defer></script>
 </body>
 </html>

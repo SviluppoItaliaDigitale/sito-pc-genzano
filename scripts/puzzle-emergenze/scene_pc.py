@@ -1,32 +1,8 @@
-"""Le otto scene della Protezione Civile di Genzano di Roma (divisa rossa e blu, mezzi rossi e fuoristrada verde, dalle foto dei volontari).
+"""Le scene della Protezione Civile di Genzano di Roma (divisa rossa e blu, mezzi rossi e fuoristrada verde, dalle foto dei volontari).
 Regole: volontari con i dispositivi di protezione giusti, nessuno dirige il traffico, nessuno nell'acqua, pubblico lontano dal pericolo."""
-import kit
-from kit import *  # noqa: F403
-
-
-def kit_defs():
-    return kit._defs
-
-ROSSO, BLU, ARG = '#c4242b', '#1c2b52', '#eef1f4'
-DIV = {'maglia': ROSSO, 'pant': ROSSO, 'fasce': ARG, 'ginocchio': BLU, 'spalline': BLU, 'scarpe': '#23262e'}
-GU = {'guanti': '#e3b94a'}
-CASCO = {'copri': 'casco', 'copri_c': '#f4f6f8'}
-CASCOR = {'copri': 'casco', 'copri_c': '#d3202a'}
-
-
-def ritaglio(x, y, w, h, dentro):
-    """Mostra solo la parte di disegno che cade nel rettangolo."""
-    i = f'c{len(kit_defs())}'
-    kit_defs().append(f'<clipPath id="{i}"><rect x="{x}" y="{y}" width="{w}" height="{h}"/></clipPath>')
-    return f'<g clip-path="url(#{i})">{dentro}</g>'
-
-
-def vol(x, y, s=1, t=None, extra=None, **k):
-    return persona(x, y, s, abito={**DIV, **(extra or {})}, t={**(t or {})}, **k)
-
-
-def sacco(x, y, s=1, c='#d9c39a'):
-    return gr(P('M-34 0C-42 -6 -42 -20 -32 -24C-14 -30 16 -30 32 -24C42 -20 42 -6 34 0Z', scuro(c, .22)) + P('M-33 -4C-40 -9 -38 -19 -30 -23C-12 -28 16 -28 30 -23C36 -18 34 -10 20 -8C0 -5 -18 -5 -33 -4Z', c) + P('M-34 -14l-8 -5M-34 -12l-8 4M-10 -20q8 4 18 0', 'none', s=scuro(c, .4), w=2, cap='round'), x, y, s)
+from scene_pc_pezzi import *  # noqa: F403
+from scene_pc_rischi import blackout, calore, frana, gas, maremoto, neve, vento, vulcano
+from scene_pc_lavoro import acqua, attesa, coc, dronevolo, fiume, radioemergenza, scuola, strada
 
 
 def alluvione():
@@ -342,20 +318,6 @@ def campo():
     return documento(s)
 
 
-def cassetta_ps(x, y, s=1):
-    """Cassetta di primo soccorso con il segnale ISO 7010 E003: croce bianca su fondo verde."""
-    return gr(ombra(0, 2, 62, 8, .35) + rett(-52, -74, 104, 76, '#0d6b3f', 9) + rett(-52, -74, 104, 64, '#14864f', 9) + P('M-20 -74v-10q0 -7 7 -7h26q7 0 7 7v10', 'none', s='#0a4f2f', w=7) + P('M-9 -64h18v17h17v18h-17v17h-18v-17h-17v-18h17Z', '#fff') + rett(-46, -36, 10, 8, '#d7dde4', 2) + rett(36, -36, 10, 8, '#d7dde4', 2), x, y, s)
-
-
-def torcia(x, y, s=1, rot=0, c='#d3402f', luce=True):
-    f = (P('M40 -26L240 -92L240 92L40 26Z', sfuma([(0, ('#fff3a8', .8)), (1, ('#fff3a8', 0))], 0, 0, 1, 0)) if luce else '') + rett(-78, -15, 96, 30, scuro(c, .25), 6) + rett(-78, -15, 96, 22, c, 6) + P('M16 -17L40 -27V27L16 17Z', '#39414d') + ell(40, 0, 7, 27, '#fff6c4') + rett(-36, -19, 20, 8, '#22262e', 3) + P('M-68 -10v20M-60 -10v20', 'none', s=scuro(c, .4), w=3)
-    return gr(f, x, y, s, rot)
-
-
-def bottiglia(x, y, s=1, c='#3a78b0'):
-    return gr(ombra(0, 2, 30, 6, .35) + P('M-21 0V-92Q-21 -106 -10 -112V-128H10V-112Q21 -106 21 -92V0Q0 7 -21 0Z', '#a9d9f2') + P('M6 2V-126H10V-112Q21 -106 21 -92V0Q14 2 6 2Z', '#7fb9dc') + rett(-12, -142, 24, 16, c, 4) + rett(-21, -76, 42, 34, c) + P('M-12 -60q6 -7 12 0t12 0', 'none', s='#fff', w=4) + P('M-14 -98v84', 'none', s='#fff', w=4, cap='round', o=.75), x, y, s)
-
-
 def zaino():
     inizia(71)
     s = rett(0, 0, L, 800, sfuma([(0, '#dcebe4'), (1, '#c5ddd2')]))
@@ -431,5 +393,8 @@ def addestramento():
     return documento(s)
 
 
-SCENE = {'alluvione': alluvione, 'terremoto': terremoto, 'incendio': incendio, 'temporali': temporali, 'ricerca': ricerca, 'campo': campo, 'zaino': zaino, 'addestramento': addestramento}
+SCENE = {'alluvione': alluvione, 'terremoto': terremoto, 'incendio': incendio, 'temporali': temporali, 'ricerca': ricerca, 'campo': campo, 'zaino': zaino, 'addestramento': addestramento,
+         'frana': frana, 'neve': neve, 'vento': vento, 'calore': calore, 'blackout': blackout, 'maremoto': maremoto, 'vulcano': vulcano, 'gas': gas,
+         'scuola': scuola, 'attesa': attesa, 'coc': coc, 'strada': strada,
+         'acqua': acqua, 'radio': radioemergenza, 'drone': dronevolo, 'fiume': fiume}
 COPERTINA = {'scena': 'ricerca', 'su': 200, 'tavolo': '#dfe6ee', 'pezzi': '[[1, 1, -60, -40, -.14], [2, 3, 40, -50, .1], [1, 5, -50, 30, -.12]]'}
