@@ -1,0 +1,10 @@
+{{- /* Campo «Che gioco cerchi?»: porta a /giochi/?cerca=…, che si apre già filtrata.
+       Un modulo HTML normale, senza JavaScript. Lo usano games-cta.html (home) e lo
+       shortcode cerca-giochi (catalogo informativo). Riceve (dict "id" "<id del campo>"). */ -}}
+<form class="cerca-giochi" role="search" action="{{ "giochi/" | relURL }}" method="get" aria-label="Cerca un gioco">
+  <label for="{{ .id }}">Che gioco cerchi?</label>
+  <div class="cerca-giochi-riga">
+    <input type="search" id="{{ .id }}" name="cerca" inputmode="search" enterkeyhint="search" autocomplete="off" placeholder="terremoto, puzzle, zaino…">
+    <button type="submit" class="btn btn-primary">Cerca</button>
+  </div>
+</form>

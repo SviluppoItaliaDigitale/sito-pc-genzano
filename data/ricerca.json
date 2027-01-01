@@ -1,5 +1,5 @@
 {
-  "_nota": "Ordine ed etichette dei risultati della ricerca interna (Pagefind). Le pagine operative pesano di più, così per «allerta», «terremoto», «area di attesa» o «112» il servizio reale viene prima di notizie, simulazioni e giochi (audit esterno 31/10/2026, A12). «tipo» è l'etichetta mostrata accanto al titolo del risultato: vale la prima regola che corrisponde. Ogni «percorso» vale per la pagina e per tutte le sue sottopagine (confronto sull'inizio dell'indirizzo). Alle versioni in italiano semplice (indirizzo che finisce con -facile/) si aggiunge «italiano semplice». Lo leggono il partial ricerca-pagina.html (pagine Hugo) e scripts/prepara-statiche-per-pagefind.py (pagine autonome di static/).",
+  "_nota": "Ordine ed etichette dei risultati della ricerca interna (Pagefind). Le pagine operative pesano di più, così per «allerta», «terremoto», «area di attesa» o «112» il servizio reale viene prima di notizie, simulazioni e giochi (audit esterno 31/10/2026, A12). «tipo» è l'etichetta mostrata accanto al titolo del risultato: vale la prima regola che corrisponde. Ogni «percorso» vale per la pagina e per tutte le sue sottopagine (confronto sull'inizio dell'indirizzo). Una scorciatoia con «titolo» porta a una pagina autonoma di static/ (es. /giochi/). Alle versioni in italiano semplice (indirizzo che finisce con -facile/) si aggiunge «italiano semplice». Lo leggono il partial ricerca-pagina.html (pagine Hugo) e scripts/prepara-statiche-per-pagefind.py (pagine autonome di static/).",
   "peso_operative": 5,
   "operative": [
     {
@@ -246,6 +246,22 @@
         "mappa",
         "cartografi",
         "cartell"
+      ]
+    },
+    {
+      "percorso": "/giochi/",
+      "titolo": "Giochi della sicurezza: trova il tuo",
+      "descrizione": "Cerca un gioco per nome, età, tipo o argomento: puzzle, memory, quiz, avventure e simulatori.",
+      "parole": [
+        "gioc",
+        "gioch",
+        "puzzle",
+        "memory",
+        "quiz",
+        "cruciverba",
+        "anagramm",
+        "labirint",
+        "simulator"
       ]
     },
     {

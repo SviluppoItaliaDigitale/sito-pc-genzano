@@ -5,6 +5,10 @@
        static/js/ricerca-scorciatoie.js, caricato una volta per pagina. */ -}}
 {{- $voci := slice -}}
 {{- range site.Data.ricerca.scorciatoie -}}
+  {{- if .titolo }}{{/* pagina statica fuori da Hugo (es. /giochi/): titolo e descrizione stanno nella regola */}}
+    {{- $voci = $voci | append (dict "url" (strings.TrimPrefix "/" .percorso | relURL) "titolo" .titolo "descrizione" .descrizione "parole" .parole) -}}
+    {{- continue -}}
+  {{- end -}}
   {{- $p := site.GetPage (strings.TrimSuffix "/" .percorso) -}}
   {{- if not $p }}{{ errorf "data/ricerca.json: la pagina %q delle scorciatoie non esiste" .percorso }}{{ end -}}
   {{- $titolo := $p.LinkTitle -}}

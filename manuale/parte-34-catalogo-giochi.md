@@ -149,7 +149,7 @@ Quando aggiungi un nuovo gioco interattivo al sito, segui questi passi:
      ]
    },
    ```
-3. **Aggiungi il gioco all'Arena** in `static/giochi/index.html` (griglia di card).
+3. **Aggiungi il gioco all'area di ricerca**: una riga in `static/giochi/arena/giochi.js`, l'elenco unico (vedi 34.15), più la scheda nell'indice della fascia (`static/giochi/<fascia>/index.html`). Se dà un badge, anche la voce in `CATALOGO` di `assets/js/progressione.js`, con lo stesso nome e la stessa fascia. `python3 scripts/inventario-giochi.py` dice che cosa manca e ferma la PR.
 4. **Rigenera la scheda del catalogo** con i due script di 34.5: a quel punto compare una nuova `content/catalogo-giochi/<slug>.md` e l'hub viene aggiornato automaticamente con il nuovo gioco nella sezione di fascia corretta.
 5. **Verifica con `pc-article-reviewer`** (sulla nuova scheda + sull'hub aggiornato).
 5-bis. **Prova da LIM** (regola `.claude/rules/lim-scuole.md`, dall'01/11/2026): JavaScript entro ECMAScript 2018 (`node scripts/check-sintassi-js.cjs`), `python3 scripts/check-lim.py --pagine /giochi/<fascia>/<slug>/` dopo la build, una partita intera col solo tocco; ogni trascinamento ha un'alternativa a tocco singolo marcata `alternativa-al-trascinamento`; comandi di almeno 44 px; la pagina carica `/css/custom.css` e usa i marcatori delle schermate (`#intro`, `#game`, `#end`), così riceve «Schermo intero» e «Torna al menu». Il riquadro «Pronto per la LIM» compare da solo nei giochi sotto `/giochi/` (lo aggiunge `site-chrome.js`): un gioco fuori da quella cartella va aggiunto a `data/lim.yaml` e a `aggiungiProntoLim`.
@@ -234,7 +234,9 @@ La nuova sezione è linkata da 4 pagine principali del sito:
 
 | Da | Tipo di link | Posizione |
 |---|---|---|
-| `static/giochi/index.html` (Arena) | Bottone "Vai al catalogo informativo dei giochi" | Sotto la `<p class="lead">` del page-hero |
+| `static/giochi/index.html` (Arena) | Collegamento «catalogo informativo» | Sotto il titolo «Tutti i giochi» |
+| `content/catalogo-giochi/_index.md` | Campo «Che gioco cerchi?» (shortcode `cerca-giochi`) che porta a `/giochi/?cerca=…` | Prima dell'indice per fascia |
+| Homepage (`games-cta.html`) | Lo stesso campo, più le schede per fascia e «Tutti i giochi» | Sezione «Giochi della Sicurezza» |
 | `content/formazione/_index.md` | Bottone "Catalogo informativo" affianco al bottone Arena | Card "Voglio imparare giocando" |
 | `content/formazione/_index.md` | Voce lista | Sezione "Storie, giochi e attività" |
 | `content/scuole/_index.md` | Voce lista | Card "Sono uno studente o studentessa" |
@@ -313,10 +315,24 @@ Quando un futuro intervento tocca i giochi del sito, ricorda:
 6. **Bottone CTA = shortcode `bottone-gioco`**, non Markdown attribute syntax (incompatibile con Goldmark del sito).
 7. **D.M. 183/2024** (non 91/2024) è il riferimento corretto per l'Educazione Civica.
 8. **Ogni gioco funziona sulla LIM**: solo tocco, proiettore, browser vecchi (regola `lim-scuole.md`, passo 5-bis).
+9. **Ogni gioco si trova da `/giochi/`**: elenco unico `static/giochi/arena/giochi.js` (34.15), controllato da `scripts/inventario-giochi.py`.
 
 ---
 
 _[Indice manuale](README.md)_
+
+## 34.15 Ricerca dei giochi in `/giochi/` (01/01/2027)
+
+Richiesta di Alessandro: «Verifica che tutti i giochi siano sotto una stessa area di ricerca», «Deve essere molto intuitiva la loro ricerca». In cima all'Arena c'è il campo «Che gioco cerchi?», con filtri per età, tipo e argomento. Trova i giochi di `/giochi/`, le attività di `/abili-a-proteggere/`, i quiz, la Piattaforma formativa e l'Accademia.
+
+- **Elenco unico**: `static/giochi/arena/giochi.js`, una riga JSON per gioco (nome, fascia, età, filtri, tipo, argomenti, descrizione di una riga, altre parole di chi cerca, immagine, badge). Il primo argomento è il principale. In testa al file ci sono le voci dei filtri con le parole di tutti i giorni (terremoto: scossa, sisma…): una parola che manca si aggiunge lì se vale per tutto l'argomento, oppure in `parole` del singolo gioco.
+- **Ricerca**: `static/giochi/arena/ricerca.js`. Non conta accenti, maiuscole, singolare e plurale; prova la parola più simile se una è scritta male, e lo dice; capisce «5 anni». Pagina e filtri: `assets/js/arena.js`, `assets/css/arena.css`.
+- **Link già filtrati**: `/giochi/?cerca=terremoto`, `/giochi/?eta=primaria&tema=fuoco`, `/giochi/?tipo=parole`. Utili in un articolo o in una lezione. I valori sono quelli di `giochi.js`.
+- **Attività semplici**: vanno bene a ogni età; con un filtro per età l'Arena le segnala con un pulsante, senza mescolarle.
+- **Controlli**: `python3 scripts/inventario-giochi.py` (bloccante sulle PR: gioco fuori dall'elenco, scheda verso una pagina che non c'è, nome diverso fra elenco e badge, gioco assente dal suo indice o dal catalogo; `--elenco` stampa tutto, `--prova` prova il controllo). `static/giochi/arena/prove/prova-ricerca.cjs`: con `--solo-parole` gira sulle PR, senza prova la pagina nel browser da 320 a 3840 px (istruzioni in testa al file).
+- **Ricerca generale del sito**: i giochi sono nell'indice di Pagefind e la parola «gioco» (o puzzle, memory, quiz…) mostra la scorciatoia a `/giochi/` (`data/ricerca.json`).
+
+---
 
 ## Genzano si prepara — il gioco di simulazione per tutti (01/11/2026)
 
@@ -324,7 +340,7 @@ Gioco a scenari sulla mappa vera di Genzano (`static/giochi/genzano-si-prepara/`
 
 - **Mappa**: `mappa-genzano.svg` e `luoghi.json` li genera `scripts/genera-mappa-gioco-genzano.py` dai dati OpenStreetMap (ODbL, attribuzione sotto la mappa) e da `data/aree_emergenza.yaml`. `--check` è bloccante in `validate-pr.yml`: se cambiano le aree di attesa, si rigenera `luoghi.json`.
 - **Scenari** (dal 01/11/2026 quattro): un file per scenario, `scenario-temporale.js`, `scenario-terremoto.js`, `scenario-incendio.js`, `scenario-caldo.js`, caricati da `index.html`. Il motore li elenca da solo, in ordine di `ordine`; ogni scenario dichiara icona, allerta (colore `arancione`, `rosso`, `giallo`, `info`, oppure nessuna), casa (`casa` è la chiave del luogo in `luoghi.json`: l'incendio usa `margine`), transizione al «dopo» e righe «Per la vita vera» con collegamenti `[testo](/indirizzo/)`. Un evento può andare all'area di attesa più vicina con `luogo: 'area-vicina'`; le scelte già fatte sono in `p.esiti`; `fase` può essere `prima`, `durante` o `dopo`; il cielo della mappa ha gli stati `pioggia`, `buio`, `notte`, `scossa` (un solo sussulto, mai con il movimento ridotto), `fumo` e `caldo`. Collegamento diretto a uno scenario: `#terremoto`, `#incendio`, `#caldo`, `#temporale`. I testi ripetono le pagine canoniche dei rischi elencate in testa al file: se una di quelle pagine cambia un'indicazione, si aggiorna anche lo scenario. Luoghi veri, eventi e famiglia inventati (Flavio, la nonna Lina, il signor Pasquale), dichiarati come simulazione.
-- **Fascia «tutti»**: in `progressione.js` il gioco ha `fascia: 'tutti'`; l'Arena (`arena.js`) lo mostra con ogni filtro e lo apre da `/giochi/genzano-si-prepara/`, non da una cartella di fascia.
+- **Fascia «tutti»**: in `progressione.js` e in `arena/giochi.js` il gioco ha `fascia: 'tutti'`; l'Arena lo mostra con ogni filtro per età e lo apre da `/giochi/genzano-si-prepara/`, non da una cartella di fascia.
 - **Accessibilità**: scelte come pulsanti, esito scritto oltre al colore, focus sul titolo a ogni passo, lettura ad alta voce, nessun tempo limite; pioggia, alone e movimenti della mappa si fermano con `prefers-reduced-motion` e «Pausa animazioni» anche a pagina aperta. 
 - **LIM** (01/11/2026): pulsante «Schermo intero» dentro il gioco (si esce senza tastiera), bersagli di almeno 56 px con dita e penne (`pointer: coarse`), testo che cresce con la larghezza dello schermo fino ai pannelli 4K, carta che copre sempre il riquadro, codice in ES5 per i browser vecchi dei pannelli Android. Provato a solo tocco su proiettore 1024×768, LIM 1280×800 e 1366×768, pannelli 1920×1080, 4K al 100% e al 200%, pannello Android con scala 150%: partita completa, nessuno scorrimento orizzontale, axe senza violazioni, schermo intero che entra ed esce.
 

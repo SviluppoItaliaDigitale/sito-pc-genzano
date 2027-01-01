@@ -55,7 +55,7 @@ Pagina `/quiz-preparazione/`: quiz **adattivo** (le domande si ramificano in bas
 
 ## 29.11 Hub "Arena PC Genzano" (#11)
 
-L'hub `/giochi/` è ora un **launcher** con tutti i giochi a colpo d'occhio, badge di progresso per gioco, "continua dove avevi lasciato", filtri per fascia. Doppia skin **Arena** (gaming) / **Classica** (sobria, default se `prefers-reduced-motion`). Legge il catalogo da `progressione.js`. File: `static/giochi/assets/{css/arena.css,js/arena.js}`.
+L'hub `/giochi/` è ora un **launcher** con tutti i giochi a colpo d'occhio, badge di progresso per gioco, "continua dove avevi lasciato" e, dal 01/01/2027, la ricerca per parole, età, tipo e argomento (Parte 34, § 34.15). Doppia skin **Arena** (gaming) / **Classica** (sobria, default se `prefers-reduced-motion`). Legge i giochi dall'elenco unico `static/giochi/arena/giochi.js` e i risultati da `progressione.js`. File: `static/giochi/assets/{css/arena.css,js/arena.js}`.
 
 ## 29.12 QR articoli (#6) e Open Data
 

@@ -27,6 +27,16 @@
       <button type="button" class="pcg-ricerca-close" data-pcg-ricerca-close
               aria-label="Chiudi la ricerca">&times;</button>
     </header>
+    {{/* Il campo c'è da subito, prima che Pagefind sia scaricato: il fuoco gli arriva
+         dentro il tocco che apre la finestra, altrimenti il telefono non mostra la
+         tastiera (01/01/2027). Ciò che si scrive passa al campo di Pagefind, nascosto. */}}
+    <form class="pcg-ricerca-modulo" role="search" action="{{ $cercaURL }}" method="get">
+      <label for="pcg-ricerca-campo" class="visually-hidden">Cerca nel sito</label>
+      <i class="bi bi-search" aria-hidden="true"></i>
+      <input type="search" id="pcg-ricerca-campo" name="q" inputmode="search" enterkeyhint="search" autocomplete="off"
+             placeholder="Cerca articoli, rischi, giochi…" autofocus>
+      <button type="button" id="pcg-ricerca-pulisci" hidden>Pulisci</button>
+    </form>
     {{ partial "ricerca-scorciatoie.html" (dict "radice" "pcg-ricerca-ui" "pagina" .) }}
     <div id="pcg-ricerca-ui" class="pcg-ricerca-ui">
       <p class="pcg-ricerca-loading" role="status">Caricamento della ricerca…</p>
@@ -48,6 +58,9 @@
 
     var BUNDLE = "{{ $bundle }}";
     var loaded = false;
+    var campo = document.getElementById("pcg-ricerca-campo");
+    var pulisci = document.getElementById("pcg-ricerca-pulisci");
+    var motore = null; // campo di Pagefind UI, nascosto: riceve ciò che si scrive
 
     function caricaAsset(src, tag) {
       return new Promise(function (resolve, reject) {
@@ -104,13 +117,16 @@
               searching: "Ricerca di [SEARCH_TERM]…"
             }
           });
-          /* Il campo di Pagefind UI ha solo il title: gli si dà un'etichetta
-             esplicita (WCAG 4.1.2 / 3.3.2, audit 25/09/2026 F11). */
-          (function etichetta(tentativi) {
-            var campo = document.querySelector("#pcg-ricerca-ui .pagefind-ui__search-input");
-            if (campo) { if (!campo.getAttribute("aria-label")) campo.setAttribute("aria-label", "Cerca nel sito"); return; }
-            if (tentativi > 0) setTimeout(function () { etichetta(tentativi - 1); }, 100);
-          })(10);
+          (function aggancia(tentativi) {
+            motore = document.querySelector("#pcg-ricerca-ui .pagefind-ui__search-input");
+            if (motore) {
+              motore.tabIndex = -1;
+              motore.setAttribute("aria-hidden", "true");
+              passa(); // ciò che è stato scritto durante il caricamento
+              return;
+            }
+            if (tentativi > 0) setTimeout(function () { aggancia(tentativi - 1); }, 50);
+          })(40);
         })
         .catch(function () {
           var box = document.getElementById("pcg-ricerca-ui");
@@ -121,16 +137,29 @@
         });
     }
 
+    function passa() {
+      if (pulisci) pulisci.hidden = !campo.value;
+      if (!motore || motore.value === campo.value) return;
+      motore.value = campo.value;
+      motore.dispatchEvent(new Event("input", { bubbles: true }));
+    }
+    campo.addEventListener("input", passa);
+    campo.form.addEventListener("submit", function (ev) {
+      if (!motore) return; // Pagefind non c'è: si va alla ricerca a tutta pagina con le parole scritte
+      ev.preventDefault();
+      passa();
+      campo.blur(); // sul telefono chiude la tastiera e lascia vedere i risultati
+    });
+    pulisci.addEventListener("click", function () { campo.value = ""; passa(); campo.focus(); });
+
     function apri() {
       if (typeof dialog.showModal === "function") {
         dialog.showModal();
       } else {
         dialog.setAttribute("open", "");
       }
-      initPagefind().then(function () {
-        var input = dialog.querySelector("input[type='search'], .pagefind-ui__search-input");
-        if (input) { try { input.focus(); } catch (e) {} }
-      });
+      campo.focus(); // subito, dentro il tocco: dopo un'attesa iOS non apre la tastiera
+      initPagefind();
     }
 
     // Trigger: icona ricerca nella navbar (progressive enhancement del link)

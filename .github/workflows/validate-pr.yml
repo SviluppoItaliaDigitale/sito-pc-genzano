@@ -189,6 +189,15 @@ jobs:
       - name: "⛺ Campo di accoglienza: area buona e disposizione giusta sempre possibili, testi degli errori completi"
         run: node static/giochi/campo-accoglienza/prove/prova-semi.mjs 200
 
+      - name: "🎲 Inventario dei giochi: tutti si trovano da /giochi/"
+        # 01/01/2027: quattro giochi non erano nella griglia dell'Arena e le attività
+        # semplici stavano solo nella loro pagina. L'elenco unico è
+        # static/giochi/arena/giochi.js; qui si confronta con le pagine che ci sono,
+        # gli indici, i badge e il catalogo, e si provano le ricerche di tutti i giorni.
+        run: |
+          python3 scripts/inventario-giochi.py
+          python3 scripts/inventario-giochi.py --prova
+          node static/giochi/arena/prove/prova-ricerca.cjs --solo-parole
 
       - name: "🧑‍🏫 «Pronto per la LIM» su ogni scheda e storia"
         # 01/11/2026: le schede e le storie non caricano JavaScript, il segno sta
