@@ -346,5 +346,5 @@ Puzzle a incastro per la primaria (`static/giochi/primaria/puzzle-emergenze/`), 
 - **Due parti**: la base (pagina, stile, motore, prove) è comune; il pacchetto `ente/` contiene scene, testi, fonti, colori e cornice. Il sito della Misericordia di Ariccia importa la base e ha le sue otto scene: i pacchetti non si scambiano.
 - **Scene**: le scrive `scripts/puzzle-emergenze/genera.py`; non si modificano a mano gli SVG. Guida in `scripts/puzzle-emergenze/README.md`.
 - **Consigli**: uno per scena, con la fonte ufficiale visibile a fine partita. Se cambia un'indicazione in una pagina del sito, si cerca anche in `ente/pacchetto.js`.
-- **Gioco**: trascinamento con mouse, dito o penna; oppure tocco sul pezzo e poi sul posto; oppure tastiera. Nessun punteggio, tempo facoltativo, suoni spenti all'inizio.
+- **Gioco**: trascinamento con mouse, dito o penna; oppure tocco sul pezzo e poi sul posto; oppure tastiera. Nessun punteggio, tempo facoltativo, suoni spenti all'inizio. Ogni partita nuova ha un ordine nuovo, diverso dall'ultimo della stessa immagine e dello stesso livello: il browser ne conserva solo l'impronta.
 - **Prova**: `prove/prova-puzzle.cjs`, bloccante sulle PR (job `puzzle-emergenze`), insieme al controllo che ogni tessera sia riconoscibile.
