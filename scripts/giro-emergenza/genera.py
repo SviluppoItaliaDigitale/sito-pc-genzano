@@ -10,6 +10,7 @@
 Servono, per i PDF: playwright con Chromium (CHROMIUM_PATH) e pikepdf; per --check: pdftotext (poppler-utils)."""
 import argparse
 import datetime
+import itertools
 import json
 import os
 import re
@@ -25,6 +26,7 @@ sys.path[:0] = [str(QUI), str(QUI.parent)]
 from anno_grafica import anno  # noqa: E402
 from pedine import COLORI, pedina  # noqa: E402
 from printkit import Stampa  # noqa: E402
+from risposte import difetti, sulla_carta  # noqa: E402
 from spiral import ALTEZZA, CENTRI, LARGHEZZA  # noqa: E402
 from tabellone import tabellone  # noqa: E402
 
@@ -43,6 +45,7 @@ def carica():
                 err.append(f'{m} {i}: servono tre risposte, quella giusta, la spiegazione e una fonte dell\'elenco')
         if len({c['titolo'] for c in d[m]}) != 12:
             err.append(f'{m}: due carte con lo stesso titolo')
+        err += [f'{m}, chiave di stampa: {x}' for x in difetti(d['chiavi_stampa'][m])]
         mossa = d['mosse'][m]
         # La regola scritta deve dire i numeri che il gioco usa davvero.
         atteso = '+%d' % mossa['giusta']
@@ -115,6 +118,15 @@ def _pulito(t):
     return re.sub(r'[\W_]+', '', t, flags=re.U).lower()
 
 
+def lettere_stampate(t, mazzo, i, c):
+    """Dal testo del PDF, senza passare da sulla_carta: dove sta la risposta giusta sulla carta e che lettera dà la soluzione."""
+    sigla, giusta = _pulito(f'{mazzo[0]}{i:02d}' + c['titolo']), c['risposte'][c['giusta']]
+    sulla = [f[0] for f in itertools.permutations('ABC') if sigla + _pulito(c['domanda'] + ''.join(
+        x + r for x, r in sorted(zip(f, [giusta] + [r for r in c['risposte'] if r != giusta])))) in t]
+    sol = re.findall(re.escape(sigla) + '([abc])' + re.escape(_pulito(giusta + c['spiegazione'])), t)
+    return ''.join(sulla), ''.join(sol).upper()
+
+
 def controlla(d, uscita):
     err = []
     js = GIOCO / 'js/dati.js'
@@ -143,13 +155,21 @@ def controlla(d, uscita):
             if _pulito(r) not in t:
                 err.append(f'kit: manca «{r}»')
         for m in ('imprevisti', 'probabilita'):
+            letta = ''
             for i, c in enumerate(d[m], 1):
-                carta = _pulito(f'{m[0]}{i:02d}' + c['titolo'] + c['domanda'] + ''.join('ABC'[k] + r for k, r in enumerate(c['risposte'])))
-                chiave = _pulito(f'{m[0]}{i:02d}' + c['titolo'] + 'ABC'[c['giusta']] + c['risposte'][c['giusta']] + c['spiegazione'] + 'fonte' + c['fonte'])
+                fila, posto = sulla_carta(d, m, i - 1)
+                carta = _pulito(f'{m[0]}{i:02d}' + c['titolo'] + c['domanda'] + ''.join('ABC'[k] + r for k, r in enumerate(fila)))
+                chiave = _pulito(f'{m[0]}{i:02d}' + c['titolo'] + 'ABC'[posto] + c['risposte'][c['giusta']] + c['spiegazione'] + 'fonte' + c['fonte'])
                 if carta not in t:
                     err.append(f'kit: la carta {m[0].upper()}{i:02d} «{c["titolo"]}» è diversa da data.json')
                 if chiave not in t:
                     err.append(f'kit: la soluzione {m[0].upper()}{i:02d} «{c["titolo"]}» è diversa da data.json')
+                sulla, sol = lettere_stampate(t, m, i, c)
+                if len(sulla) != 1 or sulla != sol:
+                    err.append(f'kit: {m[0].upper()}{i:02d} «{c["titolo"]}»: sulla carta la risposta giusta è la {sulla or "?"}, la soluzione dice {sol or "?"}')
+                letta += sol
+            err += [f'kit: soluzioni {m} prevedibili ({letta}): {x}' for x in difetti(letta)]
+            print(f'     soluzioni stampate, {m}: {letta}')
         for k, f in d['fonti'].items():
             if _pulito(k + f['nome']) not in t or _pulito(f['url']) not in t:
                 err.append(f'kit: la fonte {k} è diversa da data.json')

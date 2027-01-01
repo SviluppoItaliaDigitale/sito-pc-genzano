@@ -679,15 +679,15 @@ documenti:
   verdict: ACCESSIBILE
 - path: /giochi/primaria/giro-dell-emergenza/stampa/giro-dell-emergenza-kit-a4.pdf
   file: giro-dell-emergenza-kit-a4.pdf
-  size_kb: 686.5
-  sha256: 45eabb91c23aded33c63ae69a5e8139491156a2f7b076f0506a1a96e93d19dbc
+  size_kb: 666.1
+  sha256: 730a20754ee319f1b82e67100f42cebc6d5960005501a831083b6d4ef8f6c6af
   searchable: true
   tagged: true
   language: it
   title: Il giro dell’emergenza – kit A4 – Protezione Civile Genzano di Roma
   pages: 9
   errors: []
-  text_chars_sample: 9228
+  text_chars_sample: 9826
   origine: GRUPPO
   origine_descrizione: Classificazione di default (assumiamo nostro produzione)
   verdict: ACCESSIBILE

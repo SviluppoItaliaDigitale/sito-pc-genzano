@@ -7,6 +7,7 @@ Pagina: `static/giochi/primaria/giro-dell-emergenza/`. Carte, regole (`regole` p
 | `data.json` | 24 carte, regole, caselle, mosse, fonti e testi del kit |
 | `ente.json` | nome, sito, colori, logo e carattere dei PDF |
 | `spiral.py`, `art.py`, `pedine.py`, `tabellone.py` | tracciato, 14 scene, 4 mezzi, tabellone (SVG, `disegno.py`) |
+| `risposte.py` | ordine delle risposte sulle carte stampate, uguale per carte, soluzioni e controlli |
 | `printkit.py` | impaginazione di tabellone A3 e kit A4 |
 | `genera.py` | scrive dati e PDF; con `--check` controlla che coincidano |
 | `copertina.py` | `img/copertina.jpg` e `img/scheda.jpg`, solo se cambia il tabellone |
@@ -19,5 +20,7 @@ for f in kit-a4 tabellone-a3; do python3 scripts/audit-pdf-accessibilita.py --ag
 ```
 
 L'anno della cornice viene da `scripts/anno_grafica.py`: è quello di oggi, oppure quello di `--data-uscita AAAA-MM-GG`. Il generatore si ferma se un testo esce dal foglio o dalla carta. Sulle PR `validate-pr.yml` lancia `genera.py --check` e le due prove del gioco: `prove/prova-giro.cjs` (partite intere, guida, impaginazione) e `prove/prova-doppio.cjs` (doppio clic, doppio tocco, tasti tenuti premuti).
+
+Sulle carte stampate la lettera della risposta giusta viene da `chiavi_stampa` in `data.json` (12 lettere per mazzo); sullo schermo le risposte si rimescolano da sole a ogni pescata. Il generatore e `--check` si fermano se una chiave non ha quattro A, quattro B e quattro C, ha tre lettere uguali di fila o segue un ciclo, e se la lettera della soluzione stampata non è quella della risposta giusta sulla carta.
 
 PDF per un altro ente, con gli stessi testi: `genera.py --ente FILE.json --radice CARTELLA --uscita CARTELLA`.
