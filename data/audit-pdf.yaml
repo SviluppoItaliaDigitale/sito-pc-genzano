@@ -1,7 +1,7 @@
-ultimo_audit: '2026-12-31'
-totale: 163
+ultimo_audit: '2027-01-01'
+totale: 164
 riepilogo:
-  ACCESSIBILE: 101
+  ACCESSIBILE: 102
   PARZIALE: 1
   NON_ACCESSIBILE: 0
   TERZO: 61
@@ -659,6 +659,21 @@ documenti:
   pages: 2
   errors: []
   text_chars_sample: 2938
+  origine: GRUPPO
+  origine_descrizione: Comunicato stampa del Gruppo (scripts/genera-comunicati-pdf.py)
+  verdict: ACCESSIBILE
+- path: /comunicati/2027/2027-01-01-interventi-2026-in-numeri.pdf
+  file: 2027-01-01-interventi-2026-in-numeri.pdf
+  size_kb: 321.4
+  sha256: 85d09b7c16f399b6e7dc72ba9ba4466af03067d22d806954d283be08ee3e648d
+  searchable: true
+  tagged: true
+  language: it-IT
+  title: Dal 4 aprile al 31 dicembre il Gruppo di Protezione Civile di Genzano è intervenuto
+    265 volte
+  pages: 2
+  errors: []
+  text_chars_sample: 2610
   origine: GRUPPO
   origine_descrizione: Comunicato stampa del Gruppo (scripts/genera-comunicati-pdf.py)
   verdict: ACCESSIBILE
