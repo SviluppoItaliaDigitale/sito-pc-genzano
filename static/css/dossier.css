@@ -823,7 +823,7 @@ html.a11y-pause-anim .dossier-share__hub { transition: none; }
 .dossier-quadro { background: var(--space-1); padding: clamp(3rem, 8vh, 6rem) 6vw; }
 .dossier-quadro h2 { font-size: clamp(1.8rem, 4vw, 3rem); line-height: 1.1; margin: 0 0 1rem; }
 .dossier-quadro__inner > p { color: var(--ink-soft); font-size: 1.12rem; max-width: 66ch; }
-.dossier-quadro table { width: 100%; border-collapse: collapse; margin: 2.4rem 0 0; color: var(--ink-soft); }
+.dossier-quadro table { overflow: visible; box-shadow: none; border-radius: 0; width: 100%; border-collapse: collapse; margin: 2.4rem 0 0; color: var(--ink-soft); }
 /* il tema colora testate e righe pari di tutte le tabelle: qui il fondo resta quello del dossier */
 .dossier .dossier-quadro :is(table, thead, tbody, tr, th, td) { background: transparent !important; color: inherit; }
 .dossier .dossier-quadro :is(thead th, tbody th) { color: var(--ink); }
@@ -888,6 +888,12 @@ html.a11y-pause-anim .dossier-share__hub { transition: none; }
   .dossier-quadro { background: #fff; break-before: page; padding: 1rem 0; }
   .dossier-quadro * { color: #000 !important; }
   .dossier-quadro tr { break-inside: avoid; }
+  .dossier-quadro caption { break-after: avoid; line-height: 1.4; }
+  .dossier-quadro td::before { color: #000 !important; }
+  .dossier-indice__famiglia { padding: .5rem 0; margin: 0; font-size: 9.5pt; }
+  .dossier-indice__famiglia :is(ol, ul) { columns: 2; }
+  .dossier-indice__famiglia li { break-inside: avoid; padding: .15rem 0; }
+  .dossier-tavola__testo hr ~ p { font-size: 7.5pt; line-height: 1.35; overflow-wrap: anywhere; }
   .dossier:has(.dossier-tavola) .reveal, .dossier:has(.dossier-tavola) .dossier-hero__inner * { opacity: 1 !important; transform: none !important; filter: none !important; animation: none !important; transition: none !important; }
   .dossier-tavola h2, .dossier-tavola h3, .dossier-indice h3, .dossier-tavola__testa { break-after: avoid; }
   .dossier-tavola__testo blockquote, .dossier-indice__famiglia { break-inside: avoid; }
@@ -896,6 +902,6 @@ html.a11y-pause-anim .dossier-share__hub { transition: none; }
   .dossier:has(.dossier-tavola) :is(.dossier-hero__bg, .dossier-orbit, .dossier-shootstar) { display: none !important; }
   .dossier:has(.dossier-tavola) :is(.dossier-hero, .dossier-chiusura)::before,
   .dossier:has(.dossier-tavola) :is(.dossier-hero, .dossier-chiusura)::after { display: none !important; }
-  .dossier-tavola__fig svg { max-height: 11cm; }
+  .dossier-tavola__fig svg { max-height: 9.5cm; }
   .dossier-tavola__testo blockquote { border: 2px solid #000; }
 }
