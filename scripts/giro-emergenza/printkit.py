@@ -56,6 +56,7 @@ svg { font-family: 'Carattere' }
 .regole { list-style: none; counter-reset: r }
 .regole li { counter-increment: r; position: relative; padding-left: 9mm; margin-bottom: 2.400mm }
 .a4v .regole li { margin-bottom: 1.300mm } .a4v .regole + p { margin-top: 1.200mm }
+.a4v .sicuro { margin-top: 2.500mm }
 .regole li::before { content: counter(r); position: absolute; left: 0; top: .1em; width: 6.200mm; height: 6.200mm; border-radius: 50%; background: COLORE; color: #fff; font-weight: 700; font-size: 11pt; line-height: 6.200mm; text-align: center }
 .sicuro { border: .7mm solid #b4333e; border-radius: 2.500mm; padding: 2.500mm 3.500mm; margin-top: 4mm }
 .sicuro p { font-weight: 600 }
@@ -167,8 +168,8 @@ class Stampa:
                       f'<div class="faccia">{v}</div><div class="base">base</div></div><b>{i + 1}. {e(nome)}</b></div>')
         dadi = ''.join(f'<div>{k}</div>' for k in range(1, 7))
         corpo = ('<h2>Preparazione</h2>' + ''.join(f'<p>{e(x)}</p>' for x in d['preparazione'])
-                 + '<h2 style="margin-top:4mm">Come si gioca</h2>' + self.regole() + f'<p>{e(d["lettura"])}</p><p>{e(d["solitario"])}</p>' + self.sicuro()
-                 + f'<h2 style="margin-top:4mm">Pedine e biglietti al posto del dado</h2><p class="taglio">{e(d["ritaglio"])}</p>'
+                 + '<h2 style="margin-top:2mm">Come si gioca</h2>' + self.regole() + f'<p>{e(d["lettura"])}</p><p>{e(d["solitario"])}</p>' + self.sicuro()
+                 + f'<h2 style="margin-top:2mm">Pedine e biglietti al posto del dado</h2><p class="taglio">{e(d["ritaglio"])}</p>'
                  f'<div class="pezzi">{pezzi}</div><div class="dadi">{dadi}</div>')
         return self.foglio('a4v', 'Kit A4 · regole e pedine', corpo)
 
