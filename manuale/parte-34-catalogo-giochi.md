@@ -355,11 +355,11 @@ Città in miniatura inventata (`static/giochi/citta-dell-emergenza/`), con 24 lu
 - **Gemello**: il gioco è anche sul sito della Misericordia di Ariccia e si aggiorna da qui.
 - **Prova**: `prove/prova-citta.cjs`, bloccante sulle PR (job `mezzi-simulatori`).
 
-## Puzzle delle emergenze: sedici scene da ricomporre (01/01/2027)
+## Puzzle delle emergenze: scene da ricomporre, per tema (01/01/2027)
 
-Puzzle a incastro per la primaria (`static/giochi/primaria/puzzle-emergenze/`), con cinque livelli da 4 a 64 pezzi e otto scene. È un gioco diverso da «Puzzle Scenari», che resta.
+Puzzle a incastro per la primaria (`static/giochi/primaria/puzzle-emergenze/`), con cinque livelli da 4 a 64 pezzi e 24 scene in quattro temi (filtro letto da `gruppi` e `gruppo` del pacchetto; senza gruppi il filtro non compare). È un gioco diverso da «Puzzle Scenari», che resta.
 
-- **Due parti**: la base (pagina, stile, motore, prove) è comune; il pacchetto `ente/` contiene scene, testi, fonti, colori e cornice. Il sito della Misericordia di Ariccia importa la base e ha le sue otto scene: i pacchetti non si scambiano.
+- **Due parti**: la base (pagina, stile, motore, prove) è comune; il pacchetto `ente/` contiene scene, testi, fonti, colori e cornice. Il sito della Misericordia di Ariccia importa la base e ha le sue scene: i pacchetti non si scambiano.
 - **Scene**: le scrive `scripts/puzzle-emergenze/genera.py`; non si modificano a mano gli SVG. Guida in `scripts/puzzle-emergenze/README.md`.
 - **Consigli**: uno per scena, con la fonte ufficiale visibile a fine partita. Se cambia un'indicazione in una pagina del sito, si cerca anche in `ente/pacchetto.js`.
 - **Gioco**: trascinamento con mouse, dito o penna; oppure tocco sul pezzo e poi sul posto; oppure tastiera. Nessun punteggio, tempo facoltativo, suoni spenti all'inizio. Ogni partita nuova ha un ordine nuovo, diverso dall'ultimo della stessa immagine e dello stesso livello: il browser ne conserva solo l'impronta.
