@@ -562,9 +562,13 @@ def fetch_normattiva(cutoff, errori):
                 bl_a = re.findall(r'<div id="collapseDiv_\d+" class="collapse-div boxAtto[^"]*"[^>]*>(.*?)(?=<div id="collapseDiv_|<!-- fine lista|</section>)', pg_a, flags=re.S)
                 if bl_a:
                     break
-                if a_ == anno and len(anni) > 1:
-                    break  # inizio anno: vuota davvero, si passa all'anno prima senza attese
                 time.sleep(20 * (tentativo + 1))
+            # A inizio anno il vuoto dell'anno corrente si accetta solo dopo i 3 tentativi e
+            # solo se la risposta è la pagina dei risultati di Normattiva (titolo riconosciuto):
+            # una risposta di blocco o intermittente resta un errore (regola «nessun guasto ignorato»).
+            if not bl_a and a_ == anno and len(anni) > 1:
+                if 'Risultato ricerca' not in pg_a:
+                    raise RuntimeError(f'pagina {a_} non riconosciuta dopo 3 tentativi (risposta di {len(pg_a)} caratteri)')
             pagina = pg_a
             blocchi += bl_a
         if not blocchi:
