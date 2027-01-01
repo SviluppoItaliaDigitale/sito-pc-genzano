@@ -760,13 +760,13 @@ Il 18 gennaio 2017, in poche ore, quattro scosse di magnitudo 5 o più colpiscon
 
 ### Che cosa si sa fare oggi
 
-Quando una Regione non basta, parte il Servizio nazionale: colonne mobili, volontari, Vigili del fuoco, Forze armate. In quei giorni si liberano strade, si riallacciano le linee e si raggiungono le frazioni isolate.
+Quando le risorse regionali non bastano, interviene anche il livello nazionale: colonne mobili, volontari, Vigili del fuoco, Forze armate. In quei giorni si liberano strade, si riallacciano le linee e si raggiungono le frazioni isolate.
 
 ### Dove si ferma il soccorso
 
-Ogni emergenza prende mezzi, persone e strade all'altra. Il Dipartimento della Protezione Civile ricorda che il sistema era già **duramente messo alla prova**. In casi così nessuno può essere ovunque nelle prime ore, e chi è isolato deve poter resistere da solo.
+Ogni emergenza prende mezzi, persone e strade all'altra. Il Dipartimento della Protezione Civile ricorda che il sistema era già **duramente messo alla prova**. In casi così nessuno può essere ovunque nelle prime ore. Chi resta isolato deve essere pronto a resistere in sicurezza e seguire le indicazioni delle autorità, anche quando dicono di lasciare la casa.
 
-> **Che cosa puoi fare tu.** Tieni in casa una scorta per almeno 3 giorni: circa 4 litri d'acqua a persona al giorno e cibo che non va a male. Prepara uno zaino con farmaci, copia dei documenti, torcia, radio a pile e una batteria carica per il telefono. Decidi con la tua famiglia dove trovarvi: basta un foglio, il [piano familiare](/piano-familiare/).
+> **Che cosa puoi fare tu.** Tieni in casa una scorta per almeno 3 giorni: circa 4 litri d'acqua a persona al giorno, per bere e per l'igiene, e cibo che non va a male. Con il caldo, in gravidanza, con una malattia o con animali in casa può servire più acqua. Prepara uno zaino con farmaci, copia dei documenti, torcia, radio a pile e una batteria carica per il telefono. Decidi con la tua famiglia dove trovarvi: basta un foglio, il [piano familiare](/piano-familiare/).
 
 ---
 

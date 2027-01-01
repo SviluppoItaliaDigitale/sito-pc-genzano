@@ -1677,3 +1677,19 @@ dati:
         perche: "In basso l'aria non è «pulita»: si sta bassi perché il fumo sale, ma solo verso un'uscita libera."
         contesto: 'fumo'
         finestra: 160
+
+  - id: vermicino-1981
+    dato: "La tragedia di Vermicino: anno, pozzo, famiglia"
+    valore: "10 giugno 1981; pozzo largo 30 cm e profondo 80 m, coperto con una lamiera; il Ministro per il coordinamento arriva nel 1982; Franca Rampi è presidente onoraria del Centro Alfredo Rampi"
+    fonti:
+      - { nome: "Dipartimento della Protezione Civile, La tragedia di Vermicino", url: "https://servizio-nazionale.protezionecivile.gov.it/it/pagina-base/la-tragedia-di-vermicino/" }
+      - { nome: "Centro Alfredo Rampi, Chi siamo (letto il 01/01/2027)", url: "https://www.centrorampi.it/il-centro/" }
+    vietati:
+      - regex: '(?i)giugno\s+1982'
+        perche: "La tragedia è del giugno 1981, prima della nomina del ministro."
+        contesto: "Vermicino"
+        finestra: 160
+      - regex: '(?i)circa\s+28\s+centimetri'
+        perche: "Per il Dipartimento il pozzo era largo 30 centimetri."
+      - regex: '(?i)Franca(?:\*\*)?(?:\s+Rampi)?(?:\*\*)?,?\s+(?:è\s+)?(?:scomparsa|morta)'
+        perche: "Franca Rampi è viva: il Centro Rampi la indica come presidente onorario."
