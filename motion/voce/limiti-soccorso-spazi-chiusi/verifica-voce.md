@@ -2,8 +2,8 @@
 
 Esito di scripts/controlla-voce-video.py sul verticale: vedi controllo-voce.txt. Verticale e 16x9 hanno la stessa traccia audio.
 
-sha256 a2f4e6e904aead9bdf6147f6b534ce6605cf818dfe08710519a45bb5ae533c97 2027-05-04-limiti-soccorso-spazi-chiusi-video.mp4
-sha256 a7508d1af0264f12d0da9ec07da50d52c5845bb88c486c12b6f5ff3f95db2aba 2027-05-04-limiti-soccorso-spazi-chiusi-video-16x9.mp4
+sha256 29ad6475e0dc79fee7a74b1c9d603da9df57c592ca11e9e3b84940d8745230e5 2027-05-04-limiti-soccorso-spazi-chiusi-video.mp4
+sha256 81dde9127376b8de872e736f6ec6444bc2a6d7ef6de4573cd70fd22dda9b3153 2027-05-04-limiti-soccorso-spazi-chiusi-video-16x9.mp4
 
 ## Parole sul dizionario
 Riga di pronuncia.tsv che riguarda questo testo: «INAIL» (DiPI, /ˈinail/).
@@ -14,6 +14,9 @@ Riascolto automatico su ritagli brevi, nessun difetto confermato.
 - «d'istinto»: il riconoscitore scrive «distinto», che ha gli stessi suoni.
 - «cisterna»: la «c» è dolce e si distingue dalla «s» della stessa parola.
 - «acque reflue», «Casteldaccia», «duemilaventiquattro»: trascritti giusti.
+
+## Traccia rifatta il 1/1/2027
+Rifatti solo musica, effetti e mix: nella seconda metà gli effetti erano in anticipo di circa 0,44 s. Voce, immagini e sottotitoli sono gli stessi; il flusso video è identico.
 
 ## Limiti
 - Nessun ascolto umano.
