@@ -330,7 +330,7 @@ Il traforo è stato rinnovato, con un sistema più potente per aspirare i fumi. 
 
 All'aperto il fumo sale e se ne va. In galleria resta. Fumo e calore possono fermare anche le squadre con i respiratori, e i primi minuti passano **senza di loro**. Chi è dentro deve sapere da solo dove sono le uscite.
 
-> **Che cosa puoi fare tu.** Quando entri in galleria accendi la radio e guarda i cartelli delle uscite. Se brucia la tua auto, accendi le quattro frecce e, se puoi, portala fuori; se no fermati in una piazzola o a destra. Se il fumo viene da un altro veicolo, fermati a distanza e accosta. Spegni il motore e **lascia le chiavi inserite**. Poi allontanati dal fumo a piedi, verso l'uscita di sicurezza più vicina, e chiama aiuto dalla colonnina o con il **112**. Salva te, non l'auto. Mai retromarcia, mai inversione.
+> **Che cosa puoi fare tu.** Quando entri in galleria accendi la radio e guarda i cartelli delle uscite. Se brucia la tua auto, accendi le quattro frecce e, se puoi, portala fuori; se no fermati in una piazzola o a destra. Se il fumo viene da un altro veicolo, fermati a distanza e accosta. Spegni il motore e **lascia le chiavi inserite**. Poi allontanati dal fumo a piedi, verso l'uscita di sicurezza praticabile più vicina, e chiama aiuto dalla colonnina o con il **112**. Salva te, non l'auto. Mai retromarcia, mai inversione.
 
 ---
 
