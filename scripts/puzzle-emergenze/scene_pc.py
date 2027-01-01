@@ -395,5 +395,6 @@ def addestramento():
 
 SCENE = {'alluvione': alluvione, 'terremoto': terremoto, 'incendio': incendio, 'temporali': temporali, 'ricerca': ricerca, 'campo': campo, 'zaino': zaino, 'addestramento': addestramento,
          'frana': frana, 'neve': neve, 'vento': vento, 'calore': calore, 'blackout': blackout, 'maremoto': maremoto, 'vulcano': vulcano, 'gas': gas,
-         'scuola': scuola, 'attesa': attesa, 'coc': coc, 'strada': strada}
+         'scuola': scuola, 'attesa': attesa, 'coc': coc, 'strada': strada,
+         'acqua': acqua, 'radio': radioemergenza, 'drone': dronevolo, 'fiume': fiume}
 COPERTINA = {'scena': 'ricerca', 'su': 200, 'tavolo': '#dfe6ee', 'pezzi': '[[1, 1, -60, -40, -.14], [2, 3, 40, -50, .1], [1, 5, -50, 30, -.12]]'}
