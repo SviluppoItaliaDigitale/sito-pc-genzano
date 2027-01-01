@@ -1693,3 +1693,11 @@ dati:
         perche: "Per il Dipartimento il pozzo era largo 30 centimetri."
       - regex: '(?i)Franca(?:\*\*)?(?:\s+Rampi)?(?:\*\*)?,?\s+(?:è\s+)?(?:scomparsa|morta)'
         perche: "Franca Rampi è viva: il Centro Rampi la indica come presidente onorario."
+      - regex: '(?i)pozzo\s+artesiano\s+(?:scoperto|aperto|senza\s+coperchio)'
+        perche: "Per il Dipartimento, quando fu trovato, il pozzo era coperto con una lamiera."
+        contesto: "Vermicino"
+        finestra: 400
+      - regex: '(?i)profond\w*\s+(?:di\s+)?(?:oltre\s+|circa\s+)?60\s+metri'
+        perche: "Il pozzo era profondo 80 metri; 60 è la profondità a cui scivolò il bambino."
+        contesto: "Vermicino"
+        finestra: 400
