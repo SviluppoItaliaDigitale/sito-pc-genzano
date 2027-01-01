@@ -5,8 +5,8 @@
 # Usato dal partial Hugo `video-correlati.html` per renderizzare la
 # sezione 'Approfondimenti video' in fondo agli articoli pertinenti.
 #
-# Pagine coperte: 433 / Video unici usati: 327 /
-# Link totali: 1542 (max 5 per pagina,
+# Pagine coperte: 455 / Video unici usati: 327 /
+# Link totali: 1606 (max 5 per pagina,
 # soglia score >= 2.0).
 
 canali:
@@ -24,7 +24,7 @@ canali:
     nome: CIMA Research Foundation
     tematico_pc: true
     url: https://www.youtube.com/@CIMAfondazione/videos
-    video_count: 94
+    video_count: 89
   cmcc:
     nome: CMCC — Centro Euro-Mediterraneo sui Cambiamenti Climatici
     tematico_pc: false
@@ -34,27 +34,27 @@ canali:
     nome: CNSAS — Corpo Nazionale Soccorso Alpino e Speleologico
     tematico_pc: true
     url: https://www.youtube.com/@CnsasCanaleUfficiale/videos
-    video_count: 58
+    video_count: 56
   dario-bressanini:
     nome: Dario Bressanini — chimica e scienza dell'alimentazione
     tematico_pc: false
     url: https://www.youtube.com/@dariobressanini/videos
-    video_count: 148
+    video_count: 141
   dpc-gov:
     nome: Dipartimento della Protezione Civile (PCM)
     tematico_pc: true
     url: https://www.youtube.com/@DPCgov/videos
-    video_count: 396
+    video_count: 394
   geopop:
     nome: Geopop — divulgazione scientifica
     tematico_pc: false
     url: https://www.youtube.com/@geopop/videos
-    video_count: 1395
+    video_count: 1375
   ingv-terremoti:
     nome: INGV — Istituto Nazionale di Geofisica e Vulcanologia
     tematico_pc: true
     url: https://www.youtube.com/@INGVterremoti/videos
-    video_count: 170
+    video_count: 162
   ingv-vulcani:
     nome: INGVvulcani — Osservatorio Vesuviano e Vulcani INGV
     tematico_pc: true
@@ -74,12 +74,12 @@ canali:
     nome: Link4Universe — Adrian Fartade
     tematico_pc: false
     url: https://www.youtube.com/@link4universe/videos
-    video_count: 1239
+    video_count: 1217
   natgeo-italia:
     nome: National Geographic Italia
     tematico_pc: false
     url: https://www.youtube.com/@natgeoit/videos
-    video_count: 652
+    video_count: 638
   rai-cultura:
     nome: Rai Cultura (documentari)
     tematico_pc: false
@@ -89,17 +89,17 @@ canali:
     nome: Rai News
     tematico_pc: false
     url: https://www.youtube.com/@RaiNews/videos
-    video_count: 2201
+    video_count: 2247
   solarino-sismologo:
     nome: Stefano Solarino — sismologo INGV (divulgazione sismica)
     tematico_pc: true
     url: https://www.youtube.com/@solarinosismologo/videos
-    video_count: 140
+    video_count: 120
   wired-italia:
     nome: Wired Italia
     tematico_pc: false
     url: https://www.youtube.com/@WiredItalia/videos
-    video_count: 802
+    video_count: 799
 pagine:
   aree-attesa:
     title: Aree di attesa di Genzano di Roma
@@ -339,6 +339,17 @@ pagine:
     video:
     - anchored:
       - evacuazione
+      canale: rai-news
+      id: _DbchVhWIzc
+      is_lis: false
+      overlap:
+      - evacuazione
+      - rientra
+      score: 7.0
+      titolo: Astronauta malato rientra in anticipo sulla Terra nella prima evacuazione medica della NASA
+      url: https://youtu.be/_DbchVhWIzc
+    - anchored:
+      - evacuazione
       canale: abili-a-proteggere
       id: jy4kGt-eFWg
       is_lis: false
@@ -381,16 +392,6 @@ pagine:
       score: 6.2
       titolo: 'Grecia, Creta in fiamme: maxi incendio vicino a hotel, evacuazioni di massa'
       url: https://youtu.be/Qobk6sTXalY
-    - anchored:
-      - evacuazione
-      canale: abili-a-proteggere
-      id: Ia_Uf9i6BTk
-      is_lis: false
-      overlap:
-      - evacuazione
-      score: 6.0
-      titolo: Esercitazione TWIST 2013 - Evacuazione di una persona con disabilità motoria - Procedure SAF
-      url: https://youtu.be/Ia_Uf9i6BTk
   catalogo-giochi/simulatore-coc:
     title: 'Gioco: Simulatore COC'
     url: /catalogo-giochi/simulatore-coc/
@@ -598,16 +599,6 @@ pagine:
     - anchored:
       - vesuvio
       canale: geopop
-      id: XAHnSyWIeOU
-      is_lis: false
-      overlap:
-      - vesuvio
-      score: 2.0
-      titolo: SAI CHE IN QUESTA IMMAGINE DEL VESUVIO CI SONO DUE VULCANI?
-      url: https://youtu.be/XAHnSyWIeOU
-    - anchored:
-      - vesuvio
-      canale: geopop
       id: b1Keep6snGg
       is_lis: false
       overlap:
@@ -615,10 +606,33 @@ pagine:
       score: 2.0
       titolo: VESUVIO - Prima era molto più grande! Uno dei miei primissimi video
       url: https://youtu.be/b1Keep6snGg
+    - anchored:
+      - vesuvio
+      canale: geopop
+      id: kb3-B7bF6HM
+      is_lis: false
+      overlap:
+      - vesuvio
+      score: 2.0
+      titolo: 'Scossa di terremoto a Napoli sul Vesuvio: sintesi della situazione'
+      url: https://youtu.be/kb3-B7bF6HM
   comunicazioni/2026-01-10-terremoto-mar-ionio-costa-calabra-magnitudo-5-1:
     title: Terremoto di magnitudo 5.1 al largo della costa calabra sud-orientale
     url: /comunicazioni/2026-01-10-terremoto-mar-ionio-costa-calabra-magnitudo-5-1/
     video:
+    - anchored:
+      - magnitudo
+      canale: rai-news
+      id: RmDN-R7NJNk
+      is_lis: false
+      overlap:
+      - magnitudo
+      - prime
+      - scossa
+      - terremoto
+      score: 8.6
+      titolo: Terremoto in Myanmar, ecco cosa è successo nelle prime ore dalla scossa di magnitudo 7.7
+      url: https://youtu.be/RmDN-R7NJNk
     - anchored:
       - magnitudo
       canale: solarino-sismologo
@@ -667,17 +681,6 @@ pagine:
       score: 6.6
       titolo: 5 terremoti di magnitudo superiore a 3 nello stesso giorno. Ci sono precedenti?
       url: https://youtu.be/DCI9q2IzFtM
-    - anchored:
-      - magnitudo
-      canale: solarino-sismologo
-      id: F6809gcJmXQ
-      is_lis: false
-      overlap:
-      - magnitudo
-      - terremoto
-      score: 6.6
-      titolo: Terremoti in pillole 14. Richter e la sua magnitudo
-      url: https://youtu.be/F6809gcJmXQ
   comunicazioni/2026-01-25-niscemi-seconda-frana-evacuazioni:
     title: Niscemi, una seconda frana colpisce il sud del paese
     url: /comunicazioni/2026-01-25-niscemi-seconda-frana-evacuazioni/
@@ -697,19 +700,6 @@ pagine:
       score: 10.8
       titolo: La mensa allestita presso il palazzetto dello sport Pio La Torre – Frana Niscemi 2026
       url: https://youtu.be/YKzuDqox1qE
-    - anchored:
-      - frana
-      - niscemi
-      canale: rai-news
-      id: XqAePTXBEWg
-      is_lis: false
-      overlap:
-      - altri
-      - frana
-      - niscemi
-      score: 8.0
-      titolo: 'Frana Niscemi: chi sono i 13 indagati. La Procura: "Presto altri"'
-      url: https://youtu.be/XqAePTXBEWg
     - anchored:
       - frana
       - niscemi
@@ -746,6 +736,18 @@ pagine:
       score: 7.8
       titolo: Il Professor Casagli illustra le caratteristiche della frana – Frana Niscemi 2026
       url: https://youtu.be/L98tBMJZn0k
+    - anchored:
+      - frana
+      - niscemi
+      canale: dpc-gov
+      id: k90I_coJTsA
+      is_lis: false
+      overlap:
+      - frana
+      - niscemi
+      score: 7.8
+      titolo: Operazioni di salvataggio animali – Frana Niscemi 2026
+      url: https://youtu.be/k90I_coJTsA
   comunicazioni/2026-01-30-ordinanza-1180-maltempo-gennaio:
     title: 'Ordinanza n. 1180: i primi interventi dopo il maltempo di gennaio al Sud'
     url: /comunicazioni/2026-01-30-ordinanza-1180-maltempo-gennaio/
@@ -840,16 +842,6 @@ pagine:
       titolo: 'Sicuri in Montagna - Racchette da neve: istruzioni per l''uso'
       url: https://youtu.be/_eRFm4JSkYs
     - anchored:
-      - neve
-      canale: rai-news
-      id: L-1ZETTf224
-      is_lis: false
-      overlap:
-      - neve
-      score: 6.0
-      titolo: 'Terremoto in Cina: corsa contro il tempo sotto la neve per salvare i dispersi'
-      url: https://youtu.be/L-1ZETTf224
-    - anchored:
       - montagna
       canale: cnsas
       id: 9UvB3YmhwtA
@@ -862,21 +854,30 @@ pagine:
       score: 4.2
       titolo: 'Sicuri in Montagna - Scalare l''acqua: affrontare le cascate di ghiaccio in sicurezza'
       url: https://youtu.be/9UvB3YmhwtA
+    - anchored:
+      - montagna
+      canale: cnsas
+      id: -mLtpjwaJVQ
+      is_lis: false
+      overlap:
+      - montagna
+      score: 2.0
+      titolo: Sicuri in Montagna - Come chiamare i soccorsi in ambiente impervio
+      url: https://youtu.be/-mLtpjwaJVQ
+    - anchored:
+      - montagna
+      canale: cnsas
+      id: 0ntHvTt1IuQ
+      is_lis: false
+      overlap:
+      - montagna
+      score: 2.0
+      titolo: Sicuri in Montagna - Estote parati... Anche in montagna!
+      url: https://youtu.be/0ntHvTt1IuQ
   comunicazioni/2026-01-31-neve-castelli-romani-organizzazione-facile:
     title: 'Neve ai Castelli Romani: cosa fare'
     url: /comunicazioni/2026-01-31-neve-castelli-romani-organizzazione-facile/
     video:
-    - anchored:
-      - neve
-      canale: rai-news
-      id: L-1ZETTf224
-      is_lis: false
-      overlap:
-      - neve
-      - sotto
-      score: 6.2
-      titolo: 'Terremoto in Cina: corsa contro il tempo sotto la neve per salvare i dispersi'
-      url: https://youtu.be/L-1ZETTf224
     - anchored:
       - neve
       canale: cnsas
@@ -1037,19 +1038,6 @@ pagine:
     - anchored:
       - frana
       - niscemi
-      canale: rai-news
-      id: XqAePTXBEWg
-      is_lis: false
-      overlap:
-      - altri
-      - frana
-      - niscemi
-      score: 8.0
-      titolo: 'Frana Niscemi: chi sono i 13 indagati. La Procura: "Presto altri"'
-      url: https://youtu.be/XqAePTXBEWg
-    - anchored:
-      - frana
-      - niscemi
       canale: dpc-gov
       id: 6eeYoCoFn5M
       is_lis: false
@@ -1083,6 +1071,18 @@ pagine:
       score: 7.8
       titolo: La mensa allestita presso il palazzetto dello sport Pio La Torre – Frana Niscemi 2026
       url: https://youtu.be/YKzuDqox1qE
+    - anchored:
+      - frana
+      - niscemi
+      canale: dpc-gov
+      id: k90I_coJTsA
+      is_lis: false
+      overlap:
+      - frana
+      - niscemi
+      score: 7.8
+      titolo: Operazioni di salvataggio animali – Frana Niscemi 2026
+      url: https://youtu.be/k90I_coJTsA
   comunicazioni/2026-03-10-terremoto-profondo-golfo-napoli:
     title: Terremoto di magnitudo 5.9 nel golfo di Napoli, a oltre 400 chilometri di profondità
     url: /comunicazioni/2026-03-10-terremoto-profondo-golfo-napoli/
@@ -1100,6 +1100,18 @@ pagine:
       score: 8.6
       titolo: 5 terremoti di magnitudo superiore a 3 nello stesso giorno. Ci sono precedenti?
       url: https://youtu.be/DCI9q2IzFtM
+    - anchored:
+      - magnitudo
+      canale: rai-news
+      id: RmDN-R7NJNk
+      is_lis: false
+      overlap:
+      - magnitudo
+      - scossa
+      - terremoto
+      score: 7.6
+      titolo: Terremoto in Myanmar, ecco cosa è successo nelle prime ore dalla scossa di magnitudo 7.7
+      url: https://youtu.be/RmDN-R7NJNk
     - anchored:
       - magnitudo
       canale: ingv-terremoti
@@ -1133,17 +1145,6 @@ pagine:
       score: 6.6
       titolo: Terremoti di magnitudo 4 non sono forti. Lo dicono Mercalli e una convenzione tra scienziati
       url: https://youtu.be/0ZIMo5GmkTM
-    - anchored:
-      - magnitudo
-      canale: solarino-sismologo
-      id: F6809gcJmXQ
-      is_lis: false
-      overlap:
-      - magnitudo
-      - terremoto
-      score: 6.6
-      titolo: Terremoti in pillole 14. Richter e la sua magnitudo
-      url: https://youtu.be/F6809gcJmXQ
   comunicazioni/2026-03-11-tohoku-fukushima-2011-tsunami-emergenze-multiple:
     title: 'Tōhoku, 11 marzo 2011: il terremoto, lo tsunami e Fukushima — quindici anni dopo l''emergenza tripla che ha cambiato
       il mondo'
@@ -1255,19 +1256,6 @@ pagine:
       - coronavirus
       - epidemia
       canale: wired-italia
-      id: 56qeUyN2mew
-      is_lis: false
-      overlap:
-      - coronavirus
-      - dell
-      - epidemia
-      score: 12.6
-      titolo: Le tappe dell'epidemia di nuovo coronavirus
-      url: https://youtu.be/56qeUyN2mew
-    - anchored:
-      - coronavirus
-      - epidemia
-      canale: wired-italia
       id: zr6L8DsvNtU
       is_lis: false
       overlap:
@@ -1304,13 +1292,24 @@ pagine:
     - anchored:
       - epidemia
       canale: rai-news
-      id: CYjOgc6Ux9s
+      id: vUrQybfWdwM
+      is_lis: false
+      overlap:
+      - capo
+      - epidemia
+      score: 7.0
+      titolo: 'Tre morti su una nave da crociera al largo di Capo Verde: probabile epidemia da hantavirus'
+      url: https://youtu.be/vUrQybfWdwM
+    - anchored:
+      - epidemia
+      canale: rai-news
+      id: Utm3lrcoMPQ
       is_lis: false
       overlap:
       - epidemia
       score: 6.0
-      titolo: Ebola, dentro l’epidemia tra paura e umanità
-      url: https://youtu.be/CYjOgc6Ux9s
+      titolo: Diabete, l'epidemia silenziosa
+      url: https://youtu.be/Utm3lrcoMPQ
   comunicazioni/2026-04-06-anniversario-terremoto-abruzzo-2009-fossa:
     title: 'Diciassette anni fa il terremoto dell''Aquila: quando i volontari di Genzano di Roma portarono la speranza a Fossa'
     url: /comunicazioni/2026-04-06-anniversario-terremoto-abruzzo-2009-fossa/
@@ -1589,7 +1588,7 @@ pagine:
       overlap:
       - area
       - esercitazione
-      score: 6.2
+      score: 6.6
       titolo: NEAMWave 2023 - Esercitazione per rischio tsunami nell'area Euro-Mediterranea. INGV-Alessandro Amato
       url: https://youtu.be/qKfP_mrgJdc
   comunicazioni/2026-04-16-catena-comunicazioni-protezione-civile-dpc-cor-com-coc:
@@ -1623,18 +1622,6 @@ pagine:
     title: 'Un ramo a terra e un albero abbattuto con i Vigili del fuoco in via Emilia Romagna: l''intervento del 17 aprile'
     url: /comunicazioni/2026-04-17-ramo-albero-vigili-fuoco-via-emilia-romagna-intervento/
     video:
-    - anchored:
-      - emilia
-      - romagna
-      canale: geopop
-      id: KZyAISKzqVc
-      is_lis: false
-      overlap:
-      - emilia
-      - romagna
-      score: 12.0
-      titolo: Cosa è successo realmente in Emilia-Romagna? Le cause dell'alluvione dal punto di vista scientifico
-      url: https://youtu.be/KZyAISKzqVc
     - anchored:
       - emilia
       - romagna
@@ -1677,25 +1664,20 @@ pagine:
       score: 6.0
       titolo: Mirandola, i danni dopo la scossa del 29 maggio – Terremoto Emilia
       url: https://youtu.be/KjQSuaVrjlY
+    - anchored:
+      - emilia
+      canale: dpc-gov
+      id: beYhBfj9LoE
+      is_lis: false
+      overlap:
+      - emilia
+      score: 6.0
+      titolo: Sant'Agostino, i danni dopo la scossa del 20 maggio – Terremoto Emilia
+      url: https://youtu.be/beYhBfj9LoE
   comunicazioni/2026-04-23-scout-protezione-civile-storia-servizio:
     title: 'Scout e Protezione Civile: una storia di servizio che parte da Firenze'
     url: /comunicazioni/2026-04-23-scout-protezione-civile-storia-servizio/
     video:
-    - anchored:
-      - alluvione
-      - emilia
-      - romagna
-      canale: geopop
-      id: KZyAISKzqVc
-      is_lis: false
-      overlap:
-      - alluvione
-      - dell
-      - emilia
-      - romagna
-      score: 5.6
-      titolo: Cosa è successo realmente in Emilia-Romagna? Le cause dell'alluvione dal punto di vista scientifico
-      url: https://youtu.be/KZyAISKzqVc
     - anchored:
       - emilia
       - romagna
@@ -1738,6 +1720,16 @@ pagine:
       score: 2.0
       titolo: Mirandola, i danni dopo la scossa del 29 maggio – Terremoto Emilia
       url: https://youtu.be/KjQSuaVrjlY
+    - anchored:
+      - emilia
+      canale: dpc-gov
+      id: beYhBfj9LoE
+      is_lis: false
+      overlap:
+      - emilia
+      score: 2.0
+      titolo: Sant'Agostino, i danni dopo la scossa del 20 maggio – Terremoto Emilia
+      url: https://youtu.be/beYhBfj9LoE
   comunicazioni/2026-04-24-frane-movimenti-terreno-castelli-romani:
     title: 'Frane e movimenti del terreno: cosa succede sotto i Castelli Romani'
     url: /comunicazioni/2026-04-24-frane-movimenti-terreno-castelli-romani/
@@ -1808,6 +1800,19 @@ pagine:
       url: https://youtu.be/RiIOiejhOHc
     - anchored:
       - magnitudo
+      - scossa
+      canale: rai-news
+      id: RmDN-R7NJNk
+      is_lis: false
+      overlap:
+      - magnitudo
+      - scossa
+      - terremoto
+      score: 4.6
+      titolo: Terremoto in Myanmar, ecco cosa è successo nelle prime ore dalla scossa di magnitudo 7.7
+      url: https://youtu.be/RmDN-R7NJNk
+    - anchored:
+      - magnitudo
       canale: solarino-sismologo
       id: amf33JBTSQY
       is_lis: false
@@ -1818,17 +1823,6 @@ pagine:
       score: 3.6
       titolo: Venerdì terremoto in diretta.Terremoti e storia. Il Regno d'Italia? Un magnitudo 7
       url: https://youtu.be/amf33JBTSQY
-    - anchored:
-      - scossa
-      canale: dpc-gov
-      id: 0--y1oKrz-4
-      is_lis: false
-      overlap:
-      - scossa
-      - terremoto
-      score: 2.6
-      titolo: San Carlo, i danni dopo la scossa del 20 maggio – Terremoto Emilia
-      url: https://youtu.be/0--y1oKrz-4
   comunicazioni/2026-04-26-chernobyl-40-anni-protezione-civile:
     title: 'Chernobyl, 40 anni dopo: cosa ha insegnato alla protezione civile italiana'
     url: /comunicazioni/2026-04-26-chernobyl-40-anni-protezione-civile/
@@ -1979,7 +1973,7 @@ pagine:
       - irpinia
       - sismico
       - terremoto
-      score: 2.8
+      score: 3.2
       titolo: 'SHAKEMOVIE: propagazione onde sismiche del terremoto Mw 6.9 del 23/11/1980 in Irpinia e Basilicata'
       url: https://youtu.be/NfgA9KZ3IWo
     - anchored:
@@ -2133,6 +2127,34 @@ pagine:
       score: 7.0
       titolo: 'Sarno 1998-2023: il ricordo dei funzionari del Dipartimento'
       url: https://youtu.be/8v4izQL7MuA
+  comunicazioni/2026-05-06-blackout-interruzione-corrente-cosa-fare:
+    title: 'Blackout: cosa fare quando salta la corrente (anche per ore o giorni)'
+    url: /comunicazioni/2026-05-06-blackout-interruzione-corrente-cosa-fare/
+    video:
+    - anchored:
+      - blackout
+      canale: rai-news
+      id: aG-JNELt430
+      is_lis: false
+      overlap:
+      - blackout
+      score: 6.0
+      titolo: 'Blackout a Mosca: la città senza internet'
+      url: https://youtu.be/aG-JNELt430
+  comunicazioni/2026-05-06-blackout-interruzione-corrente-cosa-fare-facile:
+    title: 'Blackout: cosa fare quando non c''è corrente'
+    url: /comunicazioni/2026-05-06-blackout-interruzione-corrente-cosa-fare-facile/
+    video:
+    - anchored:
+      - blackout
+      canale: rai-news
+      id: aG-JNELt430
+      is_lis: false
+      overlap:
+      - blackout
+      score: 6.0
+      titolo: 'Blackout a Mosca: la città senza internet'
+      url: https://youtu.be/aG-JNELt430
   comunicazioni/2026-05-06-friuli-1976-cinquant-anni-protezione-civile:
     title: 'Friuli 1976, cinquant''anni dopo: il terremoto che ha fatto nascere la protezione civile italiana'
     url: /comunicazioni/2026-05-06-friuli-1976-cinquant-anni-protezione-civile/
@@ -2180,28 +2202,18 @@ pagine:
       url: https://youtu.be/RiIOiejhOHc
     - anchored:
       - magnitudo
-      canale: solarino-sismologo
-      id: 0ZIMo5GmkTM
+      - scossa
+      canale: rai-news
+      id: RmDN-R7NJNk
       is_lis: false
       overlap:
       - magnitudo
-      - mercalli
+      - scossa
+      - successo
       - terremoto
-      score: 3.6
-      titolo: Terremoti di magnitudo 4 non sono forti. Lo dicono Mercalli e una convenzione tra scienziati
-      url: https://youtu.be/0ZIMo5GmkTM
-    - anchored:
-      - magnitudo
-      canale: solarino-sismologo
-      id: uOeqEtkG4Go
-      is_lis: false
-      overlap:
-      - intensità
-      - magnitudo
-      - terremoto
-      score: 3.6
-      titolo: La "forza" del terremoto. Intensità e magnitudo.
-      url: https://youtu.be/uOeqEtkG4Go
+      score: 5.6
+      titolo: Terremoto in Myanmar, ecco cosa è successo nelle prime ore dalla scossa di magnitudo 7.7
+      url: https://youtu.be/RmDN-R7NJNk
   comunicazioni/2026-05-08-open-day-antincendio-boschivo-aprilia:
     title: I nostri volontari all'Open Day antincendio boschivo del 9 maggio ad Aprilia
     url: /comunicazioni/2026-05-08-open-day-antincendio-boschivo-aprilia/
@@ -2283,6 +2295,16 @@ pagine:
       titolo: Chi ha paura dei temporali?
       url: https://youtu.be/kT-m1l4haIQ
     - anchored:
+      - temporali
+      canale: rai-news
+      id: EDmg9jgqA6E
+      is_lis: false
+      overlap:
+      - temporali
+      score: 6.0
+      titolo: Temporali e burrasche dopo il grande caldo. Rimandato il Palio di Siena
+      url: https://youtu.be/EDmg9jgqA6E
+    - anchored:
       - grandine
       canale: geopop
       id: 9BeGPf1AX2Q
@@ -2344,6 +2366,16 @@ pagine:
     - anchored:
       - voragine
       canale: ingv-vulcani
+      id: SpzLmhWnw38
+      is_lis: false
+      overlap:
+      - voragine
+      score: 6.0
+      titolo: L'attività alla Voragine - giugno 2024
+      url: https://youtu.be/SpzLmhWnw38
+    - anchored:
+      - voragine
+      canale: ingv-vulcani
       id: eWu1Ph2vCz8
       is_lis: false
       overlap:
@@ -2389,22 +2421,6 @@ pagine:
     title: 'Alluvione dell''Emilia-Romagna, maggio 2023: il fango che ha cambiato la cultura del rischio in pianura'
     url: /comunicazioni/2026-05-17-emilia-romagna-2023-alluvione-maggio/
     video:
-    - anchored:
-      - alluvione
-      - emilia
-      - romagna
-      canale: geopop
-      id: KZyAISKzqVc
-      is_lis: false
-      overlap:
-      - alluvione
-      - dell
-      - emilia
-      - romagna
-      - successo
-      score: 15.4
-      titolo: Cosa è successo realmente in Emilia-Romagna? Le cause dell'alluvione dal punto di vista scientifico
-      url: https://youtu.be/KZyAISKzqVc
     - anchored:
       - emilia
       - romagna
@@ -2452,6 +2468,17 @@ pagine:
       score: 6.6
       titolo: Mirandola, i danni dopo la scossa del 29 maggio – Terremoto Emilia
       url: https://youtu.be/KjQSuaVrjlY
+    - anchored:
+      - emilia
+      canale: dpc-gov
+      id: beYhBfj9LoE
+      is_lis: false
+      overlap:
+      - danni
+      - emilia
+      score: 6.6
+      titolo: Sant'Agostino, i danni dopo la scossa del 20 maggio – Terremoto Emilia
+      url: https://youtu.be/beYhBfj9LoE
   comunicazioni/2026-05-17-giornata-mondiale-telecomunicazioni:
     title: '17 maggio: Giornata mondiale delle telecomunicazioni e il ruolo in emergenza'
     url: /comunicazioni/2026-05-17-giornata-mondiale-telecomunicazioni/
@@ -2590,6 +2617,18 @@ pagine:
     video:
     - anchored:
       - scossa
+      canale: rai-news
+      id: RmDN-R7NJNk
+      is_lis: false
+      overlap:
+      - magnitudo
+      - scossa
+      - terremoto
+      score: 3.6
+      titolo: Terremoto in Myanmar, ecco cosa è successo nelle prime ore dalla scossa di magnitudo 7.7
+      url: https://youtu.be/RmDN-R7NJNk
+    - anchored:
+      - scossa
       canale: dpc-gov
       id: 0--y1oKrz-4
       is_lis: false
@@ -2621,17 +2660,6 @@ pagine:
       score: 2.6
       titolo: Mirandola, i danni dopo la scossa del 29 maggio – Terremoto Emilia
       url: https://youtu.be/KjQSuaVrjlY
-    - anchored:
-      - scossa
-      canale: dpc-gov
-      id: beYhBfj9LoE
-      is_lis: false
-      overlap:
-      - scossa
-      - terremoto
-      score: 2.6
-      titolo: Sant'Agostino, i danni dopo la scossa del 20 maggio – Terremoto Emilia
-      url: https://youtu.be/beYhBfj9LoE
   comunicazioni/2026-05-26-iso-22398-esercitazioni-protezione-civile:
     title: Perché si fanno le esercitazioni di Protezione Civile? Lo standard ISO 22398
     url: /comunicazioni/2026-05-26-iso-22398-esercitazioni-protezione-civile/
@@ -2928,20 +2956,6 @@ pagine:
       url: https://youtu.be/7NKVJqnbt8c
     - anchored:
       - montagna
-      - sentiero
-      - sicuri
-      canale: cnsas
-      id: JEhyPLmVrEc
-      is_lis: false
-      overlap:
-      - montagna
-      - sentiero
-      - sicuri
-      score: 10.0
-      titolo: 'Sicuri sul Sentiero 2022 - Quando il Paese fa rete: montagna e sicurezza'
-      url: https://youtu.be/JEhyPLmVrEc
-    - anchored:
-      - montagna
       - sicuri
       canale: cnsas
       id: ka1TVa3ZAUw
@@ -2968,6 +2982,19 @@ pagine:
       score: 9.2
       titolo: 'Sicuri in Montagna - Freeride: free... Ma con delle regole'
       url: https://youtu.be/YMfRmwyiQv4
+    - anchored:
+      - montagna
+      - sicuri
+      canale: cnsas
+      id: IWz8cJyJWsQ
+      is_lis: false
+      overlap:
+      - montagna
+      - salita
+      - sicuri
+      score: 9.0
+      titolo: 'Sicuri in Montagna: scialpinismo, la salita'
+      url: https://youtu.be/IWz8cJyJWsQ
   comunicazioni/2026-05-30-escursioni-estive-sicurezza-montagna-castelli-facile:
     title: 'Escursioni in montagna: come stare al sicuro'
     url: /comunicazioni/2026-05-30-escursioni-estive-sicurezza-montagna-castelli-facile/
@@ -3102,6 +3129,19 @@ pagine:
     video:
     - anchored:
       - scossa
+      canale: rai-news
+      id: RmDN-R7NJNk
+      is_lis: false
+      overlap:
+      - magnitudo
+      - prime
+      - scossa
+      - terremoto
+      score: 4.6
+      titolo: Terremoto in Myanmar, ecco cosa è successo nelle prime ore dalla scossa di magnitudo 7.7
+      url: https://youtu.be/RmDN-R7NJNk
+    - anchored:
+      - scossa
       canale: geopop
       id: kb3-B7bF6HM
       is_lis: false
@@ -3148,18 +3188,6 @@ pagine:
       score: 3.2
       titolo: Mirandola, i danni dopo la scossa del 29 maggio – Terremoto Emilia
       url: https://youtu.be/KjQSuaVrjlY
-    - anchored:
-      - scossa
-      canale: dpc-gov
-      id: beYhBfj9LoE
-      is_lis: false
-      overlap:
-      - danni
-      - scossa
-      - terremoto
-      score: 3.2
-      titolo: Sant'Agostino, i danni dopo la scossa del 20 maggio – Terremoto Emilia
-      url: https://youtu.be/beYhBfj9LoE
   comunicazioni/2026-06-03-infiorata-2026-attivazione-coc:
     title: 'Infiorata 2026: il Sindaco attiva il Centro Operativo Comunale'
     url: /comunicazioni/2026-06-03-infiorata-2026-attivazione-coc/
@@ -3181,6 +3209,17 @@ pagine:
     title: 'Tromba d''aria a Roma: cos''è successo e perché è un fenomeno raro'
     url: /comunicazioni/2026-06-03-tromba-aria-roma-fenomeno-raro/
     video:
+    - anchored:
+      - temporali
+      canale: rai-news
+      id: EDmg9jgqA6E
+      is_lis: false
+      overlap:
+      - caldo
+      - temporali
+      score: 2.6
+      titolo: Temporali e burrasche dopo il grande caldo. Rimandato il Palio di Siena
+      url: https://youtu.be/EDmg9jgqA6E
     - anchored:
       - temporali
       canale: io-non-rischio
@@ -3429,6 +3468,16 @@ pagine:
       score: 6.0
       titolo: Chi ha paura dei temporali?
       url: https://youtu.be/kT-m1l4haIQ
+    - anchored:
+      - temporali
+      canale: rai-news
+      id: EDmg9jgqA6E
+      is_lis: false
+      overlap:
+      - temporali
+      score: 6.0
+      titolo: Temporali e burrasche dopo il grande caldo. Rimandato il Palio di Siena
+      url: https://youtu.be/EDmg9jgqA6E
   comunicazioni/2026-06-13-temporali-estivi-castelli-romani-facile:
     title: 'Temporali estivi: cosa fare'
     url: /comunicazioni/2026-06-13-temporali-estivi-castelli-romani-facile/
@@ -3443,6 +3492,16 @@ pagine:
       score: 6.0
       titolo: Chi ha paura dei temporali?
       url: https://youtu.be/kT-m1l4haIQ
+    - anchored:
+      - temporali
+      canale: rai-news
+      id: EDmg9jgqA6E
+      is_lis: false
+      overlap:
+      - temporali
+      score: 6.0
+      titolo: Temporali e burrasche dopo il grande caldo. Rimandato il Palio di Siena
+      url: https://youtu.be/EDmg9jgqA6E
   comunicazioni/2026-06-14-campagna-aib-2026-adempimenti-operativi-regione-lazio:
     title: 'Antincendio boschivo 2026: gli adempimenti operativi della Regione Lazio'
     url: /comunicazioni/2026-06-14-campagna-aib-2026-adempimenti-operativi-regione-lazio/
@@ -4248,6 +4307,18 @@ pagine:
       url: https://youtu.be/fJsKkMR4EIM
     - anchored:
       - scossa
+      canale: rai-news
+      id: RmDN-R7NJNk
+      is_lis: false
+      overlap:
+      - scossa
+      - successo
+      - terremoto
+      score: 3.6
+      titolo: Terremoto in Myanmar, ecco cosa è successo nelle prime ore dalla scossa di magnitudo 7.7
+      url: https://youtu.be/RmDN-R7NJNk
+    - anchored:
+      - scossa
       canale: dpc-gov
       id: 0--y1oKrz-4
       is_lis: false
@@ -4268,28 +4339,6 @@ pagine:
       score: 2.6
       titolo: Finale Emilia, i danni dopo la scossa del 20 maggio – Terremoto Emilia
       url: https://youtu.be/4-r2rPCOEPM
-    - anchored:
-      - scossa
-      canale: dpc-gov
-      id: KjQSuaVrjlY
-      is_lis: false
-      overlap:
-      - scossa
-      - terremoto
-      score: 2.6
-      titolo: Mirandola, i danni dopo la scossa del 29 maggio – Terremoto Emilia
-      url: https://youtu.be/KjQSuaVrjlY
-    - anchored:
-      - scossa
-      canale: dpc-gov
-      id: beYhBfj9LoE
-      is_lis: false
-      overlap:
-      - scossa
-      - terremoto
-      score: 2.6
-      titolo: Sant'Agostino, i danni dopo la scossa del 20 maggio – Terremoto Emilia
-      url: https://youtu.be/beYhBfj9LoE
   comunicazioni/2026-06-28-rete-vicinato-attivo-resilienza-quartiere:
     title: 'La rete di vicinato attivo: resilienza di quartiere'
     url: /comunicazioni/2026-06-28-rete-vicinato-attivo-resilienza-quartiere/
@@ -4377,15 +4426,18 @@ pagine:
     url: /comunicazioni/2026-07-01-luglio-mese-piu-caldo-statistico/
     video:
     - anchored:
+      - caldo
       - piena
-      canale: natgeo-italia
-      id: 87iroPg26Qk
+      canale: rai-news
+      id: 4G-UglcIAzA
       is_lis: false
       overlap:
+      - caldo
+      - estate
       - piena
-      score: 2.0
-      titolo: Nel crepuscolo artico, la luna piena sorge mentre un orso polare si muove tra le rocce
-      url: https://youtu.be/87iroPg26Qk
+      score: 4.4
+      titolo: Da Torino a Roma, l'Italia nella morsa di un caldo da piena estate. E in Europa non va meglio
+      url: https://youtu.be/4G-UglcIAzA
   comunicazioni/2026-07-09-esercitazioni-pc-a-cosa-servono:
     title: 'Le esercitazioni di Protezione Civile: a cosa servono davvero'
     url: /comunicazioni/2026-07-09-esercitazioni-pc-a-cosa-servono/
@@ -4453,6 +4505,17 @@ pagine:
     title: 'Seveso, 10 luglio 1976: cinquant''anni dal disastro chimico che ha generato le direttive europee sui rischi industriali'
     url: /comunicazioni/2026-07-10-seveso-1976-cinquant-anni-direttiva-europea/
     video:
+    - anchored:
+      - seveso
+      canale: rai-news
+      id: Zh_2N7Wulus
+      is_lis: false
+      overlap:
+      - case
+      - seveso
+      score: 6.6
+      titolo: 'L''acqua invade le cantine e le case: l''esondazione del Seveso, ondata di maltempo'
+      url: https://youtu.be/Zh_2N7Wulus
     - anchored:
       - diossina
       canale: rai-news
@@ -4723,6 +4786,16 @@ pagine:
       score: 2.0
       titolo: Chi ha paura dei temporali?
       url: https://youtu.be/kT-m1l4haIQ
+    - anchored:
+      - temporali
+      canale: rai-news
+      id: EDmg9jgqA6E
+      is_lis: false
+      overlap:
+      - temporali
+      score: 2.0
+      titolo: Temporali e burrasche dopo il grande caldo. Rimandato il Palio di Siena
+      url: https://youtu.be/EDmg9jgqA6E
   comunicazioni/2026-07-17-grandine-estiva-danni-protezione-facile:
     title: 'La grandine: cosa è e cosa fare'
     url: /comunicazioni/2026-07-17-grandine-estiva-danni-protezione-facile/
@@ -4895,42 +4968,6 @@ pagine:
       score: 6.0
       titolo: 'Kit siccità: gestori di strutture turistiche IT'
       url: https://youtu.be/d3PnplO-uGI
-  comunicazioni/2026-07-20-fine-settimana-incendi-velletri-nemi-aprilia:
-    title: 'Un fine settimana di fuoco: quattro interventi tra Velletri, Nemi e Aprilia'
-    url: /comunicazioni/2026-07-20-fine-settimana-incendi-velletri-nemi-aprilia/
-    video:
-    - anchored:
-      - rogo
-      canale: rai-news
-      id: ZDgG8tgmJRM
-      is_lis: false
-      overlap:
-      - fumo
-      - rogo
-      score: 3.0
-      titolo: Pakistan, rogo in un ospedale a Islamabad, morti per asfissia da fumo 15 neonati
-      url: https://youtu.be/ZDgG8tgmJRM
-    - anchored:
-      - rogo
-      canale: rai-news
-      id: C4LRWz7Cyrk
-      is_lis: false
-      overlap:
-      - alcune
-      - rogo
-      score: 2.6
-      titolo: 'Andalusia, carbonizzati in auto: il dramma di alcune vittime del rogo di Los Gallardos'
-      url: https://youtu.be/C4LRWz7Cyrk
-    - anchored:
-      - rogo
-      canale: rai-news
-      id: zypHDu6eSqE
-      is_lis: false
-      overlap:
-      - rogo
-      score: 2.0
-      titolo: Parla la figlia di una vittima del rogo ThyssenKrupp a Torino
-      url: https://youtu.be/zypHDu6eSqE
   comunicazioni/2026-07-23-disabilita-emergenza-piani-accessibili:
     title: 'Disabilità in emergenza: piani accessibili e inclusivi'
     url: /comunicazioni/2026-07-23-disabilita-emergenza-piani-accessibili/
@@ -5064,6 +5101,17 @@ pagine:
       url: https://youtu.be/Qobk6sTXalY
     - anchored:
       - evacuazione
+      canale: rai-news
+      id: _DbchVhWIzc
+      is_lis: false
+      overlap:
+      - evacuazione
+      - terra
+      score: 2.6
+      titolo: Astronauta malato rientra in anticipo sulla Terra nella prima evacuazione medica della NASA
+      url: https://youtu.be/_DbchVhWIzc
+    - anchored:
+      - evacuazione
       canale: abili-a-proteggere
       id: Ia_Uf9i6BTk
       is_lis: false
@@ -5092,16 +5140,6 @@ pagine:
       score: 2.0
       titolo: PIANO DI EVACUAZIONE DEI CAMPI FLEGREI E VESUVIO - Intervista a chi li progetta
       url: https://youtu.be/HjhnA7sC1OU
-    - anchored:
-      - evacuazione
-      canale: geopop
-      id: xwXlvUH1sa0
-      is_lis: false
-      overlap:
-      - evacuazione
-      score: 2.0
-      titolo: Vesuvio - piano d'evacuazione pronto? Non è quello che dice la protezione civile. Facciamo chiarezza
-      url: https://youtu.be/xwXlvUH1sa0
   comunicazioni/2026-07-29-piano-evacuazione-familiare-preparazione:
     title: 'Piano di evacuazione familiare: preparare la propria casa'
     url: /comunicazioni/2026-07-29-piano-evacuazione-familiare-preparazione/
@@ -5143,6 +5181,17 @@ pagine:
     - anchored:
       - evacuazione
       canale: rai-news
+      id: _DbchVhWIzc
+      is_lis: false
+      overlap:
+      - evacuazione
+      - terra
+      score: 6.6
+      titolo: Astronauta malato rientra in anticipo sulla Terra nella prima evacuazione medica della NASA
+      url: https://youtu.be/_DbchVhWIzc
+    - anchored:
+      - evacuazione
+      canale: rai-news
       id: Qobk6sTXalY
       is_lis: false
       overlap:
@@ -5151,16 +5200,6 @@ pagine:
       score: 6.2
       titolo: 'Grecia, Creta in fiamme: maxi incendio vicino a hotel, evacuazioni di massa'
       url: https://youtu.be/Qobk6sTXalY
-    - anchored:
-      - evacuazione
-      canale: abili-a-proteggere
-      id: jy4kGt-eFWg
-      is_lis: false
-      overlap:
-      - evacuazione
-      score: 6.0
-      titolo: Esercitazione TWIST 2013 - Evacuazione di un disabile uditivo dagli uffici comunali
-      url: https://youtu.be/jy4kGt-eFWg
   comunicazioni/2026-07-29-piano-evacuazione-familiare-preparazione-facile:
     title: Il piano di evacuazione familiare
     url: /comunicazioni/2026-07-29-piano-evacuazione-familiare-preparazione-facile/
@@ -5581,6 +5620,17 @@ pagine:
     video:
     - anchored:
       - temporali
+      canale: rai-news
+      id: EDmg9jgqA6E
+      is_lis: false
+      overlap:
+      - caldo
+      - temporali
+      score: 6.6
+      titolo: Temporali e burrasche dopo il grande caldo. Rimandato il Palio di Siena
+      url: https://youtu.be/EDmg9jgqA6E
+    - anchored:
+      - temporali
       canale: io-non-rischio
       id: kT-m1l4haIQ
       is_lis: false
@@ -5613,6 +5663,44 @@ pagine:
       score: 6.0
       titolo: Chi ha paura dei temporali?
       url: https://youtu.be/kT-m1l4haIQ
+    - anchored:
+      - temporali
+      canale: rai-news
+      id: EDmg9jgqA6E
+      is_lis: false
+      overlap:
+      - temporali
+      score: 6.0
+      titolo: Temporali e burrasche dopo il grande caldo. Rimandato il Palio di Siena
+      url: https://youtu.be/EDmg9jgqA6E
+  comunicazioni/2026-08-07-blackout-estivi-come-affrontarli:
+    title: 'Blackout elettrici estivi: perché accadono e come affrontarli'
+    url: /comunicazioni/2026-08-07-blackout-estivi-come-affrontarli/
+    video:
+    - anchored:
+      - blackout
+      canale: rai-news
+      id: aG-JNELt430
+      is_lis: false
+      overlap:
+      - blackout
+      score: 6.0
+      titolo: 'Blackout a Mosca: la città senza internet'
+      url: https://youtu.be/aG-JNELt430
+  comunicazioni/2026-08-07-blackout-estivi-come-affrontarli-facile:
+    title: 'Blackout: cosa fare quando manca la corrente'
+    url: /comunicazioni/2026-08-07-blackout-estivi-come-affrontarli-facile/
+    video:
+    - anchored:
+      - blackout
+      canale: rai-news
+      id: aG-JNELt430
+      is_lis: false
+      overlap:
+      - blackout
+      score: 6.0
+      titolo: 'Blackout a Mosca: la città senza internet'
+      url: https://youtu.be/aG-JNELt430
   comunicazioni/2026-08-09-fulmini-come-proteggersi:
     title: 'Fulmini in estate: come proteggersi all''aperto e in casa'
     url: /comunicazioni/2026-08-09-fulmini-come-proteggersi/
@@ -5627,6 +5715,16 @@ pagine:
       score: 2.0
       titolo: Chi ha paura dei temporali?
       url: https://youtu.be/kT-m1l4haIQ
+    - anchored:
+      - temporali
+      canale: rai-news
+      id: EDmg9jgqA6E
+      is_lis: false
+      overlap:
+      - temporali
+      score: 2.0
+      titolo: Temporali e burrasche dopo il grande caldo. Rimandato il Palio di Siena
+      url: https://youtu.be/EDmg9jgqA6E
   comunicazioni/2026-08-09-fulmini-come-proteggersi-facile:
     title: 'I fulmini: come stare al sicuro'
     url: /comunicazioni/2026-08-09-fulmini-come-proteggersi-facile/
@@ -5711,6 +5809,19 @@ pagine:
     url: /comunicazioni/2026-08-11-terremoti-colombia-italia-profondita-magnitudo/
     video:
     - anchored:
+      - magnitudo
+      canale: rai-news
+      id: RmDN-R7NJNk
+      is_lis: false
+      overlap:
+      - magnitudo
+      - scossa
+      - successo
+      - terremoto
+      score: 8.4
+      titolo: Terremoto in Myanmar, ecco cosa è successo nelle prime ore dalla scossa di magnitudo 7.7
+      url: https://youtu.be/RmDN-R7NJNk
+    - anchored:
       - dicono
       - magnitudo
       canale: solarino-sismologo
@@ -5723,18 +5834,6 @@ pagine:
       score: 8.4
       titolo: Terremoti di magnitudo 4 non sono forti. Lo dicono Mercalli e una convenzione tra scienziati
       url: https://youtu.be/0ZIMo5GmkTM
-    - anchored:
-      - magnitudo
-      canale: solarino-sismologo
-      id: flNsUnquCis
-      is_lis: false
-      overlap:
-      - energia
-      - magnitudo
-      - meno
-      score: 7.6
-      titolo: Quanta energia in una magnitudo (bomba più, bomba meno...)
-      url: https://youtu.be/flNsUnquCis
     - anchored:
       - magnitudo
       canale: solarino-sismologo
@@ -5891,17 +5990,19 @@ pagine:
       titolo: Ponte Morandi, sette anni fa il crollo che spezzò 43 vite
       url: https://youtu.be/F_mzBvpkzl8
     - anchored:
+      - genova
       - morandi
       - ponte
-      canale: solarino-sismologo
-      id: D6L92HN1xYE
+      canale: rai-news
+      id: H-IP992uZwc
       is_lis: false
       overlap:
+      - genova
       - morandi
       - ponte
-      score: 12.0
-      titolo: Terremoto a seguito della demolizione del ponte Morandi
-      url: https://youtu.be/D6L92HN1xYE
+      score: 14.0
+      titolo: 'Genova si ferma: 8 anni fa la tragedia del Ponte Morandi'
+      url: https://youtu.be/H-IP992uZwc
   comunicazioni/2026-08-15-ferragosto-incendio-marino-valle-dei-preti:
     title: 'Un Ferragosto col mezzo antincendio: sterpaglie e canneto in fiamme a Marino'
     url: /comunicazioni/2026-08-15-ferragosto-incendio-marino-valle-dei-preti/
@@ -6049,6 +6150,19 @@ pagine:
     video:
     - anchored:
       - magnitudo
+      - scossa
+      canale: rai-news
+      id: RmDN-R7NJNk
+      is_lis: false
+      overlap:
+      - magnitudo
+      - scossa
+      - terremoto
+      score: 4.6
+      titolo: Terremoto in Myanmar, ecco cosa è successo nelle prime ore dalla scossa di magnitudo 7.7
+      url: https://youtu.be/RmDN-R7NJNk
+    - anchored:
+      - magnitudo
       canale: ingv-terremoti
       id: 2ZVvY4ufdYM
       is_lis: false
@@ -6095,18 +6209,6 @@ pagine:
       score: 3.2
       titolo: San Carlo, i danni dopo la scossa del 20 maggio – Terremoto Emilia
       url: https://youtu.be/0--y1oKrz-4
-    - anchored:
-      - scossa
-      canale: dpc-gov
-      id: 4-r2rPCOEPM
-      is_lis: false
-      overlap:
-      - danni
-      - scossa
-      - terremoto
-      score: 3.2
-      titolo: Finale Emilia, i danni dopo la scossa del 20 maggio – Terremoto Emilia
-      url: https://youtu.be/4-r2rPCOEPM
   comunicazioni/2026-08-23-pizzo-cengalo-bondo-2017-permafrost-cambiamento-climatico:
     title: 'Pizzo Cengalo, 23 agosto 2017: la frana di Bondo che ha mostrato i nuovi rischi alpini del cambiamento climatico'
     url: /comunicazioni/2026-08-23-pizzo-cengalo-bondo-2017-permafrost-cambiamento-climatico/
@@ -6261,7 +6363,7 @@ pagine:
       - area
       - esercitazione
       - rischio
-      score: 6.4
+      score: 6.8
       titolo: NEAMWave 2023 - Esercitazione per rischio tsunami nell'area Euro-Mediterranea. INGV-Alessandro Amato
       url: https://youtu.be/qKfP_mrgJdc
     - anchored:
@@ -6479,6 +6581,18 @@ pagine:
     title: 'Fine dell''estate meteorologica: cosa cambia nel rischio'
     url: /comunicazioni/2026-08-29-fine-estate-meteorologica-passaggio-autunno/
     video:
+    - anchored:
+      - caldo
+      - temporali
+      canale: rai-news
+      id: EDmg9jgqA6E
+      is_lis: false
+      overlap:
+      - caldo
+      - temporali
+      score: 3.2
+      titolo: Temporali e burrasche dopo il grande caldo. Rimandato il Palio di Siena
+      url: https://youtu.be/EDmg9jgqA6E
     - anchored:
       - temporali
       canale: io-non-rischio
@@ -6706,6 +6820,17 @@ pagine:
     video:
     - anchored:
       - temporali
+      canale: rai-news
+      id: EDmg9jgqA6E
+      is_lis: false
+      overlap:
+      - caldo
+      - temporali
+      score: 6.6
+      titolo: Temporali e burrasche dopo il grande caldo. Rimandato il Palio di Siena
+      url: https://youtu.be/EDmg9jgqA6E
+    - anchored:
+      - temporali
       canale: io-non-rischio
       id: kT-m1l4haIQ
       is_lis: false
@@ -6728,6 +6853,16 @@ pagine:
       score: 6.0
       titolo: Chi ha paura dei temporali?
       url: https://youtu.be/kT-m1l4haIQ
+    - anchored:
+      - temporali
+      canale: rai-news
+      id: EDmg9jgqA6E
+      is_lis: false
+      overlap:
+      - temporali
+      score: 6.0
+      titolo: Temporali e burrasche dopo il grande caldo. Rimandato il Palio di Siena
+      url: https://youtu.be/EDmg9jgqA6E
   comunicazioni/2026-09-04-flex-sentinel-3c-vega-c-fotosintesi-spazio:
     title: 'Il 15 settembre partiranno FLEX e Sentinel-3C: un satellite per misurare la fotosintesi'
     url: /comunicazioni/2026-09-04-flex-sentinel-3c-vega-c-fotosintesi-spazio/
@@ -6735,14 +6870,14 @@ pagine:
     - anchored:
       - satellite
       canale: link4universe
-      id: T-wp_8A2eRE
+      id: MXnPOoJ9y0c
       is_lis: false
       overlap:
       - lancio
       - satellite
       score: 7.0
-      titolo: LIVE - Lancio RocketLab - satellite MIKURA-I
-      url: https://youtu.be/T-wp_8A2eRE
+      titolo: Lancio SpaceX Falcon9  con Satellite militare Coreano.
+      url: https://youtu.be/MXnPOoJ9y0c
     - anchored:
       - satellite
       canale: ingv-vulcani
@@ -6976,6 +7111,18 @@ pagine:
     url: /comunicazioni/2026-09-10-soverato-2000-alluvione-campeggio-le-giare/
     video:
     - anchored:
+      - piena
+      canale: rai-news
+      id: 4G-UglcIAzA
+      is_lis: false
+      overlap:
+      - estate
+      - piena
+      - roma
+      score: 2.8
+      titolo: Da Torino a Roma, l'Italia nella morsa di un caldo da piena estate. E in Europa non va meglio
+      url: https://youtu.be/4G-UglcIAzA
+    - anchored:
       - alluvione
       canale: io-non-rischio
       id: DbGSeVbDLCg
@@ -6987,16 +7134,6 @@ pagine:
       score: 2.2
       titolo: Io non rischio Alluvione – Cosa fare durante un’allerta, durante e dopo un’alluvione
       url: https://youtu.be/DbGSeVbDLCg
-    - anchored:
-      - piena
-      canale: natgeo-italia
-      id: 87iroPg26Qk
-      is_lis: false
-      overlap:
-      - piena
-      score: 2.0
-      titolo: Nel crepuscolo artico, la luna piena sorge mentre un orso polare si muove tra le rocce
-      url: https://youtu.be/87iroPg26Qk
   comunicazioni/2026-09-11-pioggia-alberi-tombini-voragine-otto-interventi:
     title: 'Un giorno di pioggia: otto interventi tra alberi caduti, tombini e una voragine'
     url: /comunicazioni/2026-09-11-pioggia-alberi-tombini-voragine-otto-interventi/
@@ -7021,6 +7158,16 @@ pagine:
       score: 6.0
       titolo: Etna,  13 giugno 2019, Voragine
       url: https://youtu.be/2uqjdFLU8Jo
+    - anchored:
+      - voragine
+      canale: ingv-vulcani
+      id: SpzLmhWnw38
+      is_lis: false
+      overlap:
+      - voragine
+      score: 6.0
+      titolo: L'attività alla Voragine - giugno 2024
+      url: https://youtu.be/SpzLmhWnw38
     - anchored:
       - voragine
       canale: ingv-vulcani
@@ -7196,6 +7343,18 @@ pagine:
     - anchored:
       - esercitazione
       canale: dpc-gov
+      id: 6ImZj3WaeQY
+      is_lis: false
+      overlap:
+      - esercitazione
+      - rischio
+      - sismico
+      score: 7.2
+      titolo: 'MODEX SICILY 2019: esercitazione internazionale sul rischio sismico'
+      url: https://youtu.be/6ImZj3WaeQY
+    - anchored:
+      - esercitazione
+      canale: dpc-gov
       id: Qdr1TEgicd8
       is_lis: false
       overlap:
@@ -7208,26 +7367,15 @@ pagine:
     - anchored:
       - esercitazione
       canale: dpc-gov
-      id: _AYUUv69F3U
+      id: UIpzlwhK2ik
       is_lis: false
       overlap:
       - esercitazione
       - rischio
-      - vulcanico
+      - sismico
       score: 7.2
-      titolo: L'esercitazione nazionale di protezione civile sul rischio vulcanico – Esercitazione VULCANO 2022
-      url: https://youtu.be/_AYUUv69F3U
-    - anchored:
-      - esercitazione
-      canale: dpc-gov
-      id: YInihWkOdI0
-      is_lis: false
-      overlap:
-      - esercitazione
-      - flegrei
-      score: 7.0
-      titolo: Esercitazione nazionale "Exe Flegrei 2024"
-      url: https://youtu.be/YInihWkOdI0
+      titolo: 'CALABRIA 2011: esercitazione nazionale sul rischio sismico'
+      url: https://youtu.be/UIpzlwhK2ik
   comunicazioni/2026-09-19-giornata-aggiornamento-volontari:
     title: Giornata di aggiornamento per i volontari attivi
     url: /comunicazioni/2026-09-19-giornata-aggiornamento-volontari/
@@ -7613,14 +7761,14 @@ pagine:
     - anchored:
       - vulcano
       canale: geopop
-      id: XAHnSyWIeOU
+      id: _6QHp5XkI0Q
       is_lis: false
       overlap:
-      - vesuvio
+      - stromboli
       - vulcano
       score: 7.0
-      titolo: SAI CHE IN QUESTA IMMAGINE DEL VESUVIO CI SONO DUE VULCANI?
-      url: https://youtu.be/XAHnSyWIeOU
+      titolo: 'La storia vulcanica di Stromboli: come e quando si è formato il vulcano delle Eolie?'
+      url: https://youtu.be/_6QHp5XkI0Q
   comunicazioni/2026-09-26-marche-umbria-1997-basilica-assisi:
     title: 'Marche-Umbria, 26 settembre 1997: il terremoto che fece crollare la volta della Basilica di Assisi'
     url: /comunicazioni/2026-09-26-marche-umbria-1997-basilica-assisi/
@@ -7746,7 +7894,7 @@ pagine:
       overlap:
       - area
       - messina
-      score: 6.2
+      score: 6.6
       titolo: Hunters killed in Messina area, sole survivor arrested for murder
       url: https://youtu.be/NSgEFMyBC4c
     - anchored:
@@ -7812,6 +7960,16 @@ pagine:
       score: 6.6
       titolo: 'Codice rosso - Salvataggi in mare: Genova. Pericolo in fondo al mare'
       url: https://youtu.be/0D9l-vhRadU
+    - anchored:
+      - genova
+      canale: rai-news
+      id: H-IP992uZwc
+      is_lis: false
+      overlap:
+      - genova
+      score: 6.0
+      titolo: 'Genova si ferma: 8 anni fa la tragedia del Ponte Morandi'
+      url: https://youtu.be/H-IP992uZwc
     - anchored:
       - genova
       canale: solarino-sismologo
@@ -7930,6 +8088,20 @@ pagine:
       score: 13.0
       titolo: 'Il disastro del Vajont: l’analisi geologica e la ricostruzione della tragedia del 9 ottobre 1963'
       url: https://youtu.be/xUtCwhN8-pQ
+  comunicazioni/2026-10-10-blackout-nazionale-come-si-prepara-un-paese:
+    title: 'Blackout nazionale: come si prepara un Paese a restare senza corrente'
+    url: /comunicazioni/2026-10-10-blackout-nazionale-come-si-prepara-un-paese/
+    video:
+    - anchored:
+      - blackout
+      canale: rai-news
+      id: aG-JNELt430
+      is_lis: false
+      overlap:
+      - blackout
+      score: 6.0
+      titolo: 'Blackout a Mosca: la città senza internet'
+      url: https://youtu.be/aG-JNELt430
   comunicazioni/2026-10-10-nobel-radio-defibrillatore-kit-emergenza:
     title: 'Dalla radio di Marconi al defibrillatore: i Nobel dentro il soccorso'
     url: /comunicazioni/2026-10-10-nobel-radio-defibrillatore-kit-emergenza/
@@ -7968,14 +8140,14 @@ pagine:
       - lancio
       - satellite
       canale: link4universe
-      id: T-wp_8A2eRE
+      id: MXnPOoJ9y0c
       is_lis: false
       overlap:
       - lancio
       - satellite
       score: 4.0
-      titolo: LIVE - Lancio RocketLab - satellite MIKURA-I
-      url: https://youtu.be/T-wp_8A2eRE
+      titolo: Lancio SpaceX Falcon9  con Satellite militare Coreano.
+      url: https://youtu.be/MXnPOoJ9y0c
     - anchored:
       - satellite
       canale: ingv-vulcani
@@ -8036,6 +8208,16 @@ pagine:
       score: 7.2
       titolo: 'Codice rosso - Salvataggi in mare: Genova. Pericolo in fondo al mare'
       url: https://youtu.be/0D9l-vhRadU
+    - anchored:
+      - genova
+      canale: rai-news
+      id: H-IP992uZwc
+      is_lis: false
+      overlap:
+      - genova
+      score: 6.0
+      titolo: 'Genova si ferma: 8 anni fa la tragedia del Ponte Morandi'
+      url: https://youtu.be/H-IP992uZwc
     - anchored:
       - genova
       canale: solarino-sismologo
@@ -8190,6 +8372,42 @@ pagine:
     video:
     - anchored:
       - esercitazione
+      canale: dpc-gov
+      id: 6ImZj3WaeQY
+      is_lis: false
+      overlap:
+      - esercitazione
+      - rischio
+      - sismico
+      score: 3.2
+      titolo: 'MODEX SICILY 2019: esercitazione internazionale sul rischio sismico'
+      url: https://youtu.be/6ImZj3WaeQY
+    - anchored:
+      - esercitazione
+      canale: dpc-gov
+      id: UIpzlwhK2ik
+      is_lis: false
+      overlap:
+      - esercitazione
+      - rischio
+      - sismico
+      score: 3.2
+      titolo: 'CALABRIA 2011: esercitazione nazionale sul rischio sismico'
+      url: https://youtu.be/UIpzlwhK2ik
+    - anchored:
+      - esercitazione
+      canale: dpc-gov
+      id: p8j5whUGlhI
+      is_lis: false
+      overlap:
+      - esercitazione
+      - rischio
+      - sismico
+      score: 3.2
+      titolo: 'TEREX 2010: esercitazione internazionale sul rischio sismico'
+      url: https://youtu.be/p8j5whUGlhI
+    - anchored:
+      - esercitazione
       canale: abili-a-proteggere
       id: Ia_Uf9i6BTk
       is_lis: false
@@ -8210,40 +8428,6 @@ pagine:
       score: 3.0
       titolo: Esercitazione TWIST 2013 - Evacuazione di un disabile uditivo dagli uffici comunali
       url: https://youtu.be/jy4kGt-eFWg
-    - anchored:
-      - esercitazione
-      canale: cima-foundation
-      id: UsSW6k87nXM
-      is_lis: false
-      overlap:
-      - droni
-      - esercitazione
-      score: 3.0
-      titolo: Esercitazione Droni Protezione Civile - Spotorno 2024
-      url: https://youtu.be/UsSW6k87nXM
-    - anchored:
-      - esercitazione
-      canale: dpc-gov
-      id: yPBNi9QoXa0
-      is_lis: false
-      overlap:
-      - esercitazione
-      - programma
-      score: 3.0
-      titolo: Le attività esercitative in programma – Esercitazione EXE PO 2026
-      url: https://youtu.be/yPBNi9QoXa0
-    - anchored:
-      - esercitazione
-      canale: dpc-gov
-      id: 6ImZj3WaeQY
-      is_lis: false
-      overlap:
-      - esercitazione
-      - rischio
-      - sismico
-      score: 2.8
-      titolo: 'MODEX SICILY 2019: esercitazione internazionale sul rischio sismico'
-      url: https://youtu.be/6ImZj3WaeQY
   comunicazioni/2026-10-16-chiusura-campagna-aib-2026-bilancio:
     title: 'Campagna antincendio 2026 chiusa: 86 interventi in quattro mesi'
     url: /comunicazioni/2026-10-16-chiusura-campagna-aib-2026-bilancio/
@@ -8292,6 +8476,18 @@ pagine:
       url: https://youtu.be/v2VFX_ZIWr8
     - anchored:
       - scossa
+      canale: rai-news
+      id: RmDN-R7NJNk
+      is_lis: false
+      overlap:
+      - magnitudo
+      - scossa
+      - terremoto
+      score: 3.6
+      titolo: Terremoto in Myanmar, ecco cosa è successo nelle prime ore dalla scossa di magnitudo 7.7
+      url: https://youtu.be/RmDN-R7NJNk
+    - anchored:
+      - scossa
       canale: dpc-gov
       id: 0--y1oKrz-4
       is_lis: false
@@ -8326,18 +8522,6 @@ pagine:
       score: 3.2
       titolo: Mirandola, i danni dopo la scossa del 29 maggio – Terremoto Emilia
       url: https://youtu.be/KjQSuaVrjlY
-    - anchored:
-      - scossa
-      canale: dpc-gov
-      id: beYhBfj9LoE
-      is_lis: false
-      overlap:
-      - danni
-      - scossa
-      - terremoto
-      score: 3.2
-      titolo: Sant'Agostino, i danni dopo la scossa del 20 maggio – Terremoto Emilia
-      url: https://youtu.be/beYhBfj9LoE
   comunicazioni/2026-10-17-ispra-incendi-boschivi-2026-dati:
     title: 'Incendi boschivi 2026: in Italia bruciati oltre 1.200 km². I dati ISPRA e il Lazio'
     url: /comunicazioni/2026-10-17-ispra-incendi-boschivi-2026-dati/
@@ -8415,18 +8599,6 @@ pagine:
       url: https://youtu.be/CyIq3dZGscc
     - anchored:
       - neve
-      canale: rai-news
-      id: L-1ZETTf224
-      is_lis: false
-      overlap:
-      - neve
-      - sotto
-      - tempo
-      score: 6.4
-      titolo: 'Terremoto in Cina: corsa contro il tempo sotto la neve per salvare i dispersi'
-      url: https://youtu.be/L-1ZETTf224
-    - anchored:
-      - neve
       canale: cnsas
       id: _eRFm4JSkYs
       is_lis: false
@@ -8450,17 +8622,6 @@ pagine:
       score: 7.0
       titolo: 'Covid-19: “Sì allo sport in montagna, ma quest’anno prima la prudenza”. Sicuri sulla Neve 2021'
       url: https://youtu.be/CyIq3dZGscc
-    - anchored:
-      - neve
-      canale: rai-news
-      id: L-1ZETTf224
-      is_lis: false
-      overlap:
-      - neve
-      - tempo
-      score: 6.2
-      titolo: 'Terremoto in Cina: corsa contro il tempo sotto la neve per salvare i dispersi'
-      url: https://youtu.be/L-1ZETTf224
     - anchored:
       - neve
       canale: cnsas
@@ -8560,14 +8721,14 @@ pagine:
     video:
     - anchored:
       - piena
-      canale: natgeo-italia
-      id: 87iroPg26Qk
+      canale: rai-news
+      id: 4G-UglcIAzA
       is_lis: false
       overlap:
       - piena
       score: 6.0
-      titolo: Nel crepuscolo artico, la luna piena sorge mentre un orso polare si muove tra le rocce
-      url: https://youtu.be/87iroPg26Qk
+      titolo: Da Torino a Roma, l'Italia nella morsa di un caldo da piena estate. E in Europa non va meglio
+      url: https://youtu.be/4G-UglcIAzA
   comunicazioni/2026-10-24-come-nasce-allerta-meteo-video-3d:
     title: 'Come nasce un''allerta meteo: un video in 3D'
     url: /comunicazioni/2026-10-24-come-nasce-allerta-meteo-video-3d/
@@ -8734,6 +8895,18 @@ pagine:
       url: https://youtu.be/v2VFX_ZIWr8
     - anchored:
       - scossa
+      canale: rai-news
+      id: RmDN-R7NJNk
+      is_lis: false
+      overlap:
+      - magnitudo
+      - scossa
+      - terremoto
+      score: 3.2
+      titolo: Terremoto in Myanmar, ecco cosa è successo nelle prime ore dalla scossa di magnitudo 7.7
+      url: https://youtu.be/RmDN-R7NJNk
+    - anchored:
+      - scossa
       canale: dpc-gov
       id: 0--y1oKrz-4
       is_lis: false
@@ -8765,22 +8938,37 @@ pagine:
       score: 2.2
       titolo: Mirandola, i danni dopo la scossa del 29 maggio – Terremoto Emilia
       url: https://youtu.be/KjQSuaVrjlY
-    - anchored:
-      - scossa
-      canale: dpc-gov
-      id: beYhBfj9LoE
-      is_lis: false
-      overlap:
-      - scossa
-      - terremoto
-      score: 2.2
-      titolo: Sant'Agostino, i danni dopo la scossa del 20 maggio – Terremoto Emilia
-      url: https://youtu.be/beYhBfj9LoE
   comunicazioni/2026-10-26-terremoto-marche-2016-visso-camerino:
     title: 'Terremoto delle Marche, 26 ottobre 2016: la scossa di Visso che riportò il sisma del Centro Italia su nuove regioni'
     url: /comunicazioni/2026-10-26-terremoto-marche-2016-visso-camerino/
     video:
     - anchored:
+      - magnitudo
+      - scossa
+      canale: rai-news
+      id: RmDN-R7NJNk
+      is_lis: false
+      overlap:
+      - magnitudo
+      - scossa
+      - successo
+      - terremoto
+      score: 9.6
+      titolo: Terremoto in Myanmar, ecco cosa è successo nelle prime ore dalla scossa di magnitudo 7.7
+      url: https://youtu.be/RmDN-R7NJNk
+    - anchored:
+      - scossa
+      canale: geopop
+      id: ssHdkhrAvz0
+      is_lis: false
+      overlap:
+      - scossa
+      - successo
+      - terremoto
+      score: 7.6
+      titolo: Terremoti in Adriatico - 100 scosse in 3 giorni. Cosa è successo? La spiegazione geologica completa
+      url: https://youtu.be/ssHdkhrAvz0
+    - anchored:
       - scossa
       canale: dpc-gov
       id: 0--y1oKrz-4
@@ -8816,30 +9004,6 @@ pagine:
       score: 7.2
       titolo: Mirandola, i danni dopo la scossa del 29 maggio – Terremoto Emilia
       url: https://youtu.be/KjQSuaVrjlY
-    - anchored:
-      - scossa
-      canale: dpc-gov
-      id: beYhBfj9LoE
-      is_lis: false
-      overlap:
-      - danni
-      - scossa
-      - terremoto
-      score: 7.2
-      titolo: Sant'Agostino, i danni dopo la scossa del 20 maggio – Terremoto Emilia
-      url: https://youtu.be/beYhBfj9LoE
-    - anchored:
-      - scossa
-      canale: dpc-gov
-      id: cRTmbi7MFSo
-      is_lis: false
-      overlap:
-      - danni
-      - scossa
-      - terremoto
-      score: 7.2
-      titolo: Concordia, i danni dopo la scossa del 29 maggio – Terremoto Emilia
-      url: https://youtu.be/cRTmbi7MFSo
   comunicazioni/2026-10-27-sos-satellite-telefono-senza-campo:
     title: 'SOS via satellite dal telefono: come chiedere aiuto quando non c''è campo'
     url: /comunicazioni/2026-10-27-sos-satellite-telefono-senza-campo/
@@ -8977,7 +9141,7 @@ pagine:
       - centro
       - dell
       - terremoto
-      score: 4.2
+      score: 4.6
       titolo: Allestimento dell'area di accoglienza ad Amatrice – Terremoto Centro Italia
       url: https://youtu.be/7LfXwR1HO7Y
     - anchored:
@@ -9060,6 +9224,16 @@ pagine:
       score: 6.0
       titolo: Una Super-Tempesta di Meteore in Arrivo?
       url: https://youtu.be/Z51K4zh0APg
+    - anchored:
+      - tempesta
+      canale: link4universe
+      id: dbtYw22YtLU
+      is_lis: false
+      overlap:
+      - tempesta
+      score: 6.0
+      titolo: Il Titanic "affondato" da una tempesta solare ?
+      url: https://youtu.be/dbtYw22YtLU
   comunicazioni/2026-10-29-terremoto-dalla-a-alla-z-video-3d:
     title: 'Il terremoto dalla A alla Z: un video in 3D, da Messina 1908 a oggi'
     url: /comunicazioni/2026-10-29-terremoto-dalla-a-alla-z-video-3d/
@@ -9096,9 +9270,20 @@ pagine:
       overlap:
       - area
       - messina
-      score: 6.2
+      score: 6.6
       titolo: Hunters killed in Messina area, sole survivor arrested for murder
       url: https://youtu.be/NSgEFMyBC4c
+    - anchored:
+      - faglie
+      canale: geopop
+      id: M-dt6lqpm6s
+      is_lis: false
+      overlap:
+      - faglie
+      - sismico
+      score: 3.0
+      titolo: Faglie en echelon su cubo sismico
+      url: https://youtu.be/M-dt6lqpm6s
     - anchored:
       - faglie
       canale: ingv-terremoti
@@ -9110,21 +9295,23 @@ pagine:
       score: 3.0
       titolo: 'Sequenza sismica in Pianura Padana 2012: Le Faglie Sepolte'
       url: https://youtu.be/vqcZOSupPMg
-    - anchored:
-      - faglie
-      canale: geopop
-      id: M-dt6lqpm6s
-      is_lis: false
-      overlap:
-      - faglie
-      - sismico
-      score: 2.6
-      titolo: Faglie en echelon su cubo sismico
-      url: https://youtu.be/M-dt6lqpm6s
   comunicazioni/2026-10-30-norcia-2016-decimo-anniversario-sequenza-centro-italia:
     title: 'Norcia, 30 ottobre 2016: la scossa più forte d''Italia degli ultimi 30 anni'
     url: /comunicazioni/2026-10-30-norcia-2016-decimo-anniversario-sequenza-centro-italia/
     video:
+    - anchored:
+      - magnitudo
+      - scossa
+      canale: rai-news
+      id: RmDN-R7NJNk
+      is_lis: false
+      overlap:
+      - magnitudo
+      - scossa
+      - terremoto
+      score: 8.2
+      titolo: Terremoto in Myanmar, ecco cosa è successo nelle prime ore dalla scossa di magnitudo 7.7
+      url: https://youtu.be/RmDN-R7NJNk
     - anchored:
       - scossa
       canale: dpc-gov
@@ -9161,18 +9348,6 @@ pagine:
       score: 6.8
       titolo: Mirandola, i danni dopo la scossa del 29 maggio – Terremoto Emilia
       url: https://youtu.be/KjQSuaVrjlY
-    - anchored:
-      - scossa
-      canale: dpc-gov
-      id: beYhBfj9LoE
-      is_lis: false
-      overlap:
-      - danni
-      - scossa
-      - terremoto
-      score: 6.8
-      titolo: Sant'Agostino, i danni dopo la scossa del 20 maggio – Terremoto Emilia
-      url: https://youtu.be/beYhBfj9LoE
   comunicazioni/2026-10-31-san-giuliano-puglia-2002-scuole-sicure:
     title: 'San Giuliano di Puglia, 31 ottobre 2002: il terremoto che cambiò la sicurezza sismica delle scuole italiane'
     url: /comunicazioni/2026-10-31-san-giuliano-puglia-2002-scuole-sicure/
@@ -9205,6 +9380,19 @@ pagine:
       url: https://youtu.be/RiIOiejhOHc
     - anchored:
       - magnitudo
+      canale: rai-news
+      id: RmDN-R7NJNk
+      is_lis: false
+      overlap:
+      - magnitudo
+      - scossa
+      - successo
+      - terremoto
+      score: 4.6
+      titolo: Terremoto in Myanmar, ecco cosa è successo nelle prime ore dalla scossa di magnitudo 7.7
+      url: https://youtu.be/RmDN-R7NJNk
+    - anchored:
+      - magnitudo
       canale: solarino-sismologo
       id: DCI9q2IzFtM
       is_lis: false
@@ -9227,18 +9415,6 @@ pagine:
       score: 3.6
       titolo: Terremoti in pillole 28. Chi ha cambiato la magnitudo?
       url: https://youtu.be/TCALB5mhddU
-    - anchored:
-      - magnitudo
-      canale: solarino-sismologo
-      id: nNyb1ch50Ms
-      is_lis: false
-      overlap:
-      - magnitudo
-      - sola
-      - terremoto
-      score: 3.6
-      titolo: Terremoti in pillole 16. Una sola magnitudo non basta!
-      url: https://youtu.be/nNyb1ch50Ms
   comunicazioni/2026-11-03-terremoto-casa-interno-video-3d:
     title: 'Terremoto: una casa vista dall''interno, un video in 3D'
     url: /comunicazioni/2026-11-03-terremoto-casa-interno-video-3d/
@@ -9306,6 +9482,17 @@ pagine:
     video:
     - anchored:
       - genova
+      canale: rai-news
+      id: H-IP992uZwc
+      is_lis: false
+      overlap:
+      - genova
+      - tragedia
+      score: 7.0
+      titolo: 'Genova si ferma: 8 anni fa la tragedia del Ponte Morandi'
+      url: https://youtu.be/H-IP992uZwc
+    - anchored:
+      - genova
       canale: natgeo-italia
       id: 0D9l-vhRadU
       is_lis: false
@@ -9340,17 +9527,6 @@ pagine:
     title: 'Neve e catene: la mossa giusta si fa a casa'
     url: /comunicazioni/2026-11-04-neve-catene-video/
     video:
-    - anchored:
-      - neve
-      canale: rai-news
-      id: L-1ZETTf224
-      is_lis: false
-      overlap:
-      - neve
-      - tempo
-      score: 6.2
-      titolo: 'Terremoto in Cina: corsa contro il tempo sotto la neve per salvare i dispersi'
-      url: https://youtu.be/L-1ZETTf224
     - anchored:
       - neve
       canale: cnsas
@@ -9395,16 +9571,6 @@ pagine:
       score: 6.0
       titolo: 'Sicuri in Montagna - Racchette da neve: istruzioni per l''uso'
       url: https://youtu.be/_eRFm4JSkYs
-    - anchored:
-      - neve
-      canale: rai-news
-      id: L-1ZETTf224
-      is_lis: false
-      overlap:
-      - neve
-      score: 6.0
-      titolo: 'Terremoto in Cina: corsa contro il tempo sotto la neve per salvare i dispersi'
-      url: https://youtu.be/L-1ZETTf224
   comunicazioni/2026-11-05-giornata-mondiale-consapevolezza-maremoti:
     title: '5 novembre, Giornata mondiale per la consapevolezza sui maremoti: cosa deve sapere chi va al mare'
     url: /comunicazioni/2026-11-05-giornata-mondiale-consapevolezza-maremoti/
@@ -9744,6 +9910,16 @@ pagine:
       titolo: Chi ha paura dei temporali?
       url: https://youtu.be/kT-m1l4haIQ
     - anchored:
+      - temporali
+      canale: rai-news
+      id: EDmg9jgqA6E
+      is_lis: false
+      overlap:
+      - temporali
+      score: 6.0
+      titolo: Temporali e burrasche dopo il grande caldo. Rimandato il Palio di Siena
+      url: https://youtu.be/EDmg9jgqA6E
+    - anchored:
       - temporale
       canale: ingv-terremoti
       id: bIM2mW9y_Ik
@@ -9767,6 +9943,16 @@ pagine:
       score: 6.0
       titolo: Chi ha paura dei temporali?
       url: https://youtu.be/kT-m1l4haIQ
+    - anchored:
+      - temporali
+      canale: rai-news
+      id: EDmg9jgqA6E
+      is_lis: false
+      overlap:
+      - temporali
+      score: 6.0
+      titolo: Temporali e burrasche dopo il grande caldo. Rimandato il Palio di Siena
+      url: https://youtu.be/EDmg9jgqA6E
   comunicazioni/2026-11-14-polesine-1951-alluvione-del-po:
     title: 'Polesine, 14 novembre 1951: la grande alluvione del Po'
     url: /comunicazioni/2026-11-14-polesine-1951-alluvione-del-po/
@@ -9799,19 +9985,6 @@ pagine:
     title: Prevenire o riparare? La protezione civile vista da un economista
     url: /comunicazioni/2026-11-18-quanto-costa-prevenire/
     video:
-    - anchored:
-      - alluvione
-      - vista
-      canale: geopop
-      id: KZyAISKzqVc
-      is_lis: false
-      overlap:
-      - alluvione
-      - dell
-      - vista
-      score: 7.4
-      titolo: Cosa è successo realmente in Emilia-Romagna? Le cause dell'alluvione dal punto di vista scientifico
-      url: https://youtu.be/KZyAISKzqVc
     - anchored:
       - alluvione
       canale: io-non-rischio
@@ -9885,6 +10058,18 @@ pagine:
     video:
     - anchored:
       - scossa
+      canale: rai-news
+      id: RmDN-R7NJNk
+      is_lis: false
+      overlap:
+      - magnitudo
+      - scossa
+      - terremoto
+      score: 3.6
+      titolo: Terremoto in Myanmar, ecco cosa è successo nelle prime ore dalla scossa di magnitudo 7.7
+      url: https://youtu.be/RmDN-R7NJNk
+    - anchored:
+      - scossa
       canale: geopop
       id: ROlhXYtdP_w
       is_lis: false
@@ -9928,17 +10113,6 @@ pagine:
       score: 2.6
       titolo: Mirandola, i danni dopo la scossa del 29 maggio – Terremoto Emilia
       url: https://youtu.be/KjQSuaVrjlY
-    - anchored:
-      - scossa
-      canale: dpc-gov
-      id: beYhBfj9LoE
-      is_lis: false
-      overlap:
-      - scossa
-      - terremoto
-      score: 2.6
-      titolo: Sant'Agostino, i danni dopo la scossa del 20 maggio – Terremoto Emilia
-      url: https://youtu.be/beYhBfj9LoE
   comunicazioni/2026-11-19-animali-domestici-emergenze:
     title: 'Animali domestici in emergenza: piani, kit, responsabilità'
     url: /comunicazioni/2026-11-19-animali-domestici-emergenze/
@@ -10135,7 +10309,7 @@ pagine:
       - irpinia
       - sismico
       - terremoto
-      score: 8.2
+      score: 8.6
       titolo: 'SHAKEMOVIE: propagazione onde sismiche del terremoto Mw 6.9 del 23/11/1980 in Irpinia e Basilicata'
       url: https://youtu.be/NfgA9KZ3IWo
     - anchored:
@@ -10473,17 +10647,6 @@ pagine:
     video:
     - anchored:
       - neve
-      canale: rai-news
-      id: L-1ZETTf224
-      is_lis: false
-      overlap:
-      - neve
-      - sotto
-      score: 6.2
-      titolo: 'Terremoto in Cina: corsa contro il tempo sotto la neve per salvare i dispersi'
-      url: https://youtu.be/L-1ZETTf224
-    - anchored:
-      - neve
       canale: cnsas
       id: CyIq3dZGscc
       is_lis: false
@@ -10526,16 +10689,6 @@ pagine:
       score: 6.0
       titolo: 'Sicuri in Montagna - Racchette da neve: istruzioni per l''uso'
       url: https://youtu.be/_eRFm4JSkYs
-    - anchored:
-      - neve
-      canale: rai-news
-      id: L-1ZETTf224
-      is_lis: false
-      overlap:
-      - neve
-      score: 6.0
-      titolo: 'Terremoto in Cina: corsa contro il tempo sotto la neve per salvare i dispersi'
-      url: https://youtu.be/L-1ZETTf224
   comunicazioni/2026-12-02-spazzaneve-spargisale-mezzo-polivalente-video-3d-facile:
     title: Lo spazzaneve e lo spargisale del Gruppo
     url: /comunicazioni/2026-12-02-spazzaneve-spargisale-mezzo-polivalente-video-3d-facile/
@@ -10560,16 +10713,6 @@ pagine:
       score: 2.0
       titolo: 'Sicuri in Montagna - Racchette da neve: istruzioni per l''uso'
       url: https://youtu.be/_eRFm4JSkYs
-    - anchored:
-      - neve
-      canale: rai-news
-      id: L-1ZETTf224
-      is_lis: false
-      overlap:
-      - neve
-      score: 2.0
-      titolo: 'Terremoto in Cina: corsa contro il tempo sotto la neve per salvare i dispersi'
-      url: https://youtu.be/L-1ZETTf224
   comunicazioni/2026-12-03-giornata-persone-disabilita:
     title: '3 dicembre: Giornata internazionale delle persone con disabilità'
     url: /comunicazioni/2026-12-03-giornata-persone-disabilita/
@@ -10661,14 +10804,14 @@ pagine:
     - anchored:
       - faglie
       canale: geopop
-      id: gUOcDWN47Ws
+      id: qjEWh5UzI40
       is_lis: false
       overlap:
       - dell
       - faglie
       score: 6.2
-      titolo: '#2 FREE WEBINAR - Le faglie inverse, una visione dal mondo dell''industria dell''esplorazione'
-      url: https://youtu.be/gUOcDWN47Ws
+      titolo: '#3 FREE WEBINAR: LE FAGLIE TRASCORRENTI, UNA VISIONE DAL MONDO DELL''INDUSTRA DELL''ESPLORAZIONE'
+      url: https://youtu.be/qjEWh5UzI40
     - anchored:
       - faglie
       canale: geopop
@@ -10761,17 +10904,32 @@ pagine:
     - anchored:
       - evacuate
       canale: rai-news
-      id: qxqDOFDc7h0
+      id: bjtUXPVj3xU
       is_lis: false
       overlap:
+      - almeno
       - evacuate
-      score: 2.0
-      titolo: 'L''uragano Melissa fa paura: già 600mila persone evacuate a Cuba'
-      url: https://youtu.be/qxqDOFDc7h0
+      score: 2.6
+      titolo: 'Scontri al confine tra Thailandia e Cambogia: almeno 12 morti, evacuate 40mila persone'
+      url: https://youtu.be/bjtUXPVj3xU
   comunicazioni/2026-12-13-santa-lucia-1990-terremoto-sicilia-orientale:
     title: 'Sicilia orientale, 13 dicembre 1990: il terremoto di Santa Lucia'
     url: /comunicazioni/2026-12-13-santa-lucia-1990-terremoto-sicilia-orientale/
     video:
+    - anchored:
+      - magnitudo
+      - scossa
+      canale: rai-news
+      id: RmDN-R7NJNk
+      is_lis: false
+      overlap:
+      - magnitudo
+      - prime
+      - scossa
+      - terremoto
+      score: 5.6
+      titolo: Terremoto in Myanmar, ecco cosa è successo nelle prime ore dalla scossa di magnitudo 7.7
+      url: https://youtu.be/RmDN-R7NJNk
     - anchored:
       - magnitudo
       canale: ingv-terremoti
@@ -10820,22 +10978,20 @@ pagine:
       score: 3.2
       titolo: San Carlo, i danni dopo la scossa del 20 maggio – Terremoto Emilia
       url: https://youtu.be/0--y1oKrz-4
-    - anchored:
-      - scossa
-      canale: dpc-gov
-      id: 4-r2rPCOEPM
-      is_lis: false
-      overlap:
-      - danni
-      - scossa
-      - terremoto
-      score: 3.2
-      titolo: Finale Emilia, i danni dopo la scossa del 20 maggio – Terremoto Emilia
-      url: https://youtu.be/4-r2rPCOEPM
   comunicazioni/2026-12-15-serbia-baric-esplosioni-team-italiano-rischio-industriale:
     title: 'Esplosioni a Barič, in Serbia: parte una squadra italiana, e cosa ci insegna il rischio industriale'
     url: /comunicazioni/2026-12-15-serbia-baric-esplosioni-team-italiano-rischio-industriale/
     video:
+    - anchored:
+      - esplosioni
+      canale: link4universe
+      id: F4ziGmnpx2c
+      is_lis: false
+      overlap:
+      - esplosioni
+      score: 6.0
+      titolo: Esplosioni di stelle, asteroidi, morte e distruzione
+      url: https://youtu.be/F4ziGmnpx2c
     - anchored:
       - esplosioni
       canale: rai-news
@@ -11021,16 +11177,17 @@ pagine:
       url: https://youtu.be/lwtr8hdoQoU
     - anchored:
       - tsunami
-      canale: abili-a-proteggere
-      id: yhCLcmFNZaI
+      canale: ingv-terremoti
+      id: qKfP_mrgJdc
       is_lis: false
       overlap:
-      - allerta
+      - area
       - ingv
+      - rischio
       - tsunami
-      score: 7.6
-      titolo: Il Centro Allerta Tsunami - Alessandro Amato (responsabile del Centro Allerta Tsunami - Ingv)
-      url: https://youtu.be/yhCLcmFNZaI
+      score: 7.8
+      titolo: NEAMWave 2023 - Esercitazione per rischio tsunami nell'area Euro-Mediterranea. INGV-Alessandro Amato
+      url: https://youtu.be/qKfP_mrgJdc
   comunicazioni/2026-12-28-messina-reggio-calabria-1908-soccorso-moderno:
     title: 'Messina e Reggio Calabria, 28 dicembre 1908: il terremoto che fece circa 80.000 vittime e fondò l''idea moderna
       di soccorso'
@@ -11074,28 +11231,18 @@ pagine:
       url: https://youtu.be/NSgEFMyBC4c
     - anchored:
       - magnitudo
-      canale: ingv-terremoti
-      id: 2ZVvY4ufdYM
+      - scossa
+      canale: rai-news
+      id: RmDN-R7NJNk
       is_lis: false
       overlap:
       - magnitudo
-      - sismica
+      - scossa
+      - successo
       - terremoto
-      score: 3.6
-      titolo: 'Sequenza sismica in Pianura Padana 2012: il terremoto di magnitudo 5.8 del 29 maggio'
-      url: https://youtu.be/2ZVvY4ufdYM
-    - anchored:
-      - magnitudo
-      canale: ingv-terremoti
-      id: RiIOiejhOHc
-      is_lis: false
-      overlap:
-      - magnitudo
-      - sismica
-      - terremoto
-      score: 3.6
-      titolo: 'Sequenza sismica in Pianura Padana 2012: il terremoto di magnitudo 5.1 del 3 giugno'
-      url: https://youtu.be/RiIOiejhOHc
+      score: 5.6
+      titolo: Terremoto in Myanmar, ecco cosa è successo nelle prime ore dalla scossa di magnitudo 7.7
+      url: https://youtu.be/RmDN-R7NJNk
   comunicazioni/2026-12-29-vacanze-in-montagna-valanghe-sicurezza:
     title: 'Vacanze sulla neve: il bollettino valanghe e le regole per chi va in montagna'
     url: /comunicazioni/2026-12-29-vacanze-in-montagna-valanghe-sicurezza/
@@ -11292,6 +11439,66 @@ pagine:
       score: 7.2
       titolo: Nuova telecamera termica dell'INGV sul Pizzo dello Stromboli, giugno 2020
       url: https://youtu.be/P-VBKUNlGO4
+  comunicazioni/2027-01-03-flavio-terra-trema-video:
+    title: 'Flavio e la terra che trema: ripararsi durante il terremoto'
+    url: /comunicazioni/2027-01-03-flavio-terra-trema-video/
+    video:
+    - anchored:
+      - scossa
+      canale: geopop
+      id: ROlhXYtdP_w
+      is_lis: false
+      overlap:
+      - forte
+      - scossa
+      - terremoto
+      score: 3.2
+      titolo: Tanti terremoti ai Campi Flegrei, cosa succede e perché la scossa di M3.9 si è sentita così forte
+      url: https://youtu.be/ROlhXYtdP_w
+    - anchored:
+      - scossa
+      canale: dpc-gov
+      id: 0--y1oKrz-4
+      is_lis: false
+      overlap:
+      - scossa
+      - terremoto
+      score: 2.6
+      titolo: San Carlo, i danni dopo la scossa del 20 maggio – Terremoto Emilia
+      url: https://youtu.be/0--y1oKrz-4
+    - anchored:
+      - scossa
+      canale: dpc-gov
+      id: 4-r2rPCOEPM
+      is_lis: false
+      overlap:
+      - scossa
+      - terremoto
+      score: 2.6
+      titolo: Finale Emilia, i danni dopo la scossa del 20 maggio – Terremoto Emilia
+      url: https://youtu.be/4-r2rPCOEPM
+    - anchored:
+      - scossa
+      canale: dpc-gov
+      id: KjQSuaVrjlY
+      is_lis: false
+      overlap:
+      - scossa
+      - terremoto
+      score: 2.6
+      titolo: Mirandola, i danni dopo la scossa del 29 maggio – Terremoto Emilia
+      url: https://youtu.be/KjQSuaVrjlY
+    - anchored:
+      - scossa
+      canale: dpc-gov
+      id: beYhBfj9LoE
+      is_lis: false
+      overlap:
+      - scossa
+      - terremoto
+      score: 2.6
+      titolo: Sant'Agostino, i danni dopo la scossa del 20 maggio – Terremoto Emilia
+      url: https://youtu.be/beYhBfj9LoE
   comunicazioni/2027-01-07-piano-emergenza-scuola-genitori:
     title: Il piano di emergenza della scuola spiegato ai genitori
     url: /comunicazioni/2027-01-07-piano-emergenza-scuola-genitori/
@@ -11385,10 +11592,37 @@ pagine:
       score: 3.8
       titolo: 'Campagna antincendio boschivo: lo spot del progetto OFIDIA2'
       url: https://youtu.be/qhaxcNNmi-E
+  comunicazioni/2027-01-10-flavio-via-la-luce-video:
+    title: 'Flavio e via la luce: che cosa fare durante un blackout'
+    url: /comunicazioni/2027-01-10-flavio-via-la-luce-video/
+    video:
+    - anchored:
+      - blackout
+      canale: rai-news
+      id: aG-JNELt430
+      is_lis: false
+      overlap:
+      - blackout
+      score: 6.0
+      titolo: 'Blackout a Mosca: la città senza internet'
+      url: https://youtu.be/aG-JNELt430
   comunicazioni/2027-01-11-val-di-noto-1693-terremoto-sicilia:
     title: 'Val di Noto, 11 gennaio 1693: il terremoto che cambiò la Sicilia orientale'
     url: /comunicazioni/2027-01-11-val-di-noto-1693-terremoto-sicilia/
     video:
+    - anchored:
+      - scossa
+      canale: rai-news
+      id: RmDN-R7NJNk
+      is_lis: false
+      overlap:
+      - magnitudo
+      - prime
+      - scossa
+      - terremoto
+      score: 4.6
+      titolo: Terremoto in Myanmar, ecco cosa è successo nelle prime ore dalla scossa di magnitudo 7.7
+      url: https://youtu.be/RmDN-R7NJNk
     - anchored:
       - scossa
       canale: dpc-gov
@@ -11437,36 +11671,24 @@ pagine:
       score: 3.2
       titolo: Sant'Agostino, i danni dopo la scossa del 20 maggio – Terremoto Emilia
       url: https://youtu.be/beYhBfj9LoE
-    - anchored:
-      - scossa
-      canale: dpc-gov
-      id: cRTmbi7MFSo
-      is_lis: false
-      overlap:
-      - danni
-      - scossa
-      - terremoto
-      score: 3.2
-      titolo: Concordia, i danni dopo la scossa del 29 maggio – Terremoto Emilia
-      url: https://youtu.be/cRTmbi7MFSo
-  comunicazioni/2027-01-12-haiti-2010-cooperazione-internazionale-emergenza:
-    title: 'Haiti, 12 gennaio 2010: la più grande operazione internazionale di cui pochi parlano ancora'
-    url: /comunicazioni/2027-01-12-haiti-2010-cooperazione-internazionale-emergenza/
-    video:
-    - anchored:
-      - haiti
-      canale: rai-news
-      id: uiuPqe5wcm8
-      is_lis: false
-      overlap:
-      - haiti
-      score: 6.0
-      titolo: Viaggio nella notte di Haiti, la lotta alle gang tra macerie e fuochi
-      url: https://youtu.be/uiuPqe5wcm8
   comunicazioni/2027-01-13-avezzano-1915-terremoto-marsica:
     title: 'Avezzano, 13 gennaio 1915: il terremoto della Marsica e la sua eredità'
     url: /comunicazioni/2027-01-13-avezzano-1915-terremoto-marsica/
     video:
+    - anchored:
+      - magnitudo
+      - scossa
+      canale: rai-news
+      id: RmDN-R7NJNk
+      is_lis: false
+      overlap:
+      - magnitudo
+      - prime
+      - scossa
+      - terremoto
+      score: 5.6
+      titolo: Terremoto in Myanmar, ecco cosa è successo nelle prime ore dalla scossa di magnitudo 7.7
+      url: https://youtu.be/RmDN-R7NJNk
     - anchored:
       - magnitudo
       canale: ingv-terremoti
@@ -11515,17 +11737,6 @@ pagine:
       score: 2.6
       titolo: Finale Emilia, i danni dopo la scossa del 20 maggio – Terremoto Emilia
       url: https://youtu.be/4-r2rPCOEPM
-    - anchored:
-      - scossa
-      canale: dpc-gov
-      id: KjQSuaVrjlY
-      is_lis: false
-      overlap:
-      - scossa
-      - terremoto
-      score: 2.6
-      titolo: Mirandola, i danni dopo la scossa del 29 maggio – Terremoto Emilia
-      url: https://youtu.be/KjQSuaVrjlY
   comunicazioni/2027-01-18-rigopiano-2017-allerta-neve-valanga:
     title: 'Rigopiano, 18 gennaio 2017: la valanga sull''hotel e il limite dell''allerta meteo'
     url: /comunicazioni/2027-01-18-rigopiano-2017-allerta-neve-valanga/
@@ -11554,6 +11765,19 @@ pagine:
     title: Le scosse dei Colli Albani spiegate semplice
     url: /comunicazioni/2027-01-21-colli-albani-scosse-spiegate-semplice/
     video:
+    - anchored:
+      - magnitudo
+      - scossa
+      canale: rai-news
+      id: RmDN-R7NJNk
+      is_lis: false
+      overlap:
+      - magnitudo
+      - scossa
+      - terremoto
+      score: 8.4
+      titolo: Terremoto in Myanmar, ecco cosa è successo nelle prime ore dalla scossa di magnitudo 7.7
+      url: https://youtu.be/RmDN-R7NJNk
     - anchored:
       - scossa
       canale: geopop
@@ -11602,18 +11826,31 @@ pagine:
       score: 7.0
       titolo: Finale Emilia, i danni dopo la scossa del 20 maggio – Terremoto Emilia
       url: https://youtu.be/4-r2rPCOEPM
+  comunicazioni/2027-01-26-limiti-soccorso-valanghe-video:
+    title: 'Soccorso in valanga: contano i compagni di gita'
+    url: /comunicazioni/2027-01-26-limiti-soccorso-valanghe-video/
+    video:
     - anchored:
-      - scossa
-      canale: dpc-gov
-      id: KjQSuaVrjlY
+      - valanga
+      canale: cnsas
+      id: R-vQln2Gxq0
       is_lis: false
       overlap:
-      - danni
-      - scossa
-      - terremoto
+      - cnsas
+      - valanga
       score: 7.0
-      titolo: Mirandola, i danni dopo la scossa del 29 maggio – Terremoto Emilia
-      url: https://youtu.be/KjQSuaVrjlY
+      titolo: CNSAS - Le unità cinofile da valanga, la scuola
+      url: https://youtu.be/R-vQln2Gxq0
+    - anchored:
+      - valanga
+      canale: natgeo-italia
+      id: 2iTZkDUzhZo
+      is_lis: false
+      overlap:
+      - valanga
+      score: 6.0
+      titolo: L'incredibile filmato di una valanga
+      url: https://youtu.be/2iTZkDUzhZo
   comunicazioni/2027-01-31-covid-2020-stato-di-emergenza:
     title: 'Italia, 31 gennaio 2020: lo stato di emergenza nazionale per il COVID-19'
     url: /comunicazioni/2027-01-31-covid-2020-stato-di-emergenza/
@@ -11740,17 +11977,6 @@ pagine:
       titolo: Perché il terremoto in Turchia e Siria è stato così devastante? L'analisi geologica e ingegneristica
       url: https://youtu.be/pjoN6F-nchA
     - anchored:
-      - haiti
-      canale: rai-news
-      id: uiuPqe5wcm8
-      is_lis: false
-      overlap:
-      - haiti
-      - macerie
-      score: 7.0
-      titolo: Viaggio nella notte di Haiti, la lotta alle gang tra macerie e fuochi
-      url: https://youtu.be/uiuPqe5wcm8
-    - anchored:
       - magnitudo
       canale: ingv-terremoti
       id: 2ZVvY4ufdYM
@@ -11777,6 +12003,19 @@ pagine:
       titolo: 'Sequenza sismica in Pianura Padana 2012: il terremoto di magnitudo 5.1 del 3 giugno'
       url: https://youtu.be/RiIOiejhOHc
     - anchored:
+      - magnitudo
+      - scossa
+      canale: rai-news
+      id: RmDN-R7NJNk
+      is_lis: false
+      overlap:
+      - magnitudo
+      - scossa
+      - terremoto
+      score: 4.2
+      titolo: Terremoto in Myanmar, ecco cosa è successo nelle prime ore dalla scossa di magnitudo 7.7
+      url: https://youtu.be/RmDN-R7NJNk
+    - anchored:
       - scossa
       canale: dpc-gov
       id: 4-r2rPCOEPM
@@ -11788,21 +12027,49 @@ pagine:
       score: 3.2
       titolo: Finale Emilia, i danni dopo la scossa del 20 maggio – Terremoto Emilia
       url: https://youtu.be/4-r2rPCOEPM
+  comunicazioni/2027-02-10-limiti-soccorso-concatenati-video:
+    title: 'Più emergenze insieme: perché serve una scorta per tre giorni'
+    url: /comunicazioni/2027-02-10-limiti-soccorso-concatenati-video/
+    video:
+    - anchored:
+      - neve
+      canale: cnsas
+      id: CyIq3dZGscc
+      is_lis: false
+      overlap:
+      - neve
+      score: 2.0
+      titolo: 'Covid-19: “Sì allo sport in montagna, ma quest’anno prima la prudenza”. Sicuri sulla Neve 2021'
+      url: https://youtu.be/CyIq3dZGscc
+    - anchored:
+      - neve
+      canale: cnsas
+      id: _eRFm4JSkYs
+      is_lis: false
+      overlap:
+      - neve
+      score: 2.0
+      titolo: 'Sicuri in Montagna - Racchette da neve: istruzioni per l''uso'
+      url: https://youtu.be/_eRFm4JSkYs
+  comunicazioni/2027-02-13-giornata-mondiale-radio-ecosistema-blackout:
+    title: 'Giornata mondiale della radio 2027: quando la rete tace, la radio parla ancora'
+    url: /comunicazioni/2027-02-13-giornata-mondiale-radio-ecosistema-blackout/
+    video:
+    - anchored:
+      - blackout
+      canale: rai-news
+      id: aG-JNELt430
+      is_lis: false
+      overlap:
+      - blackout
+      - internet
+      score: 3.0
+      titolo: 'Blackout a Mosca: la città senza internet'
+      url: https://youtu.be/aG-JNELt430
   comunicazioni/2027-02-13-tetto-dopo-vento-neve-controlli-sicurezza:
     title: 'Tegole, antenne e neve sul tetto: i controlli di fine inverno, restando a terra'
     url: /comunicazioni/2027-02-13-tetto-dopo-vento-neve-controlli-sicurezza/
     video:
-    - anchored:
-      - neve
-      canale: rai-news
-      id: L-1ZETTf224
-      is_lis: false
-      overlap:
-      - neve
-      - sotto
-      score: 6.2
-      titolo: 'Terremoto in Cina: corsa contro il tempo sotto la neve per salvare i dispersi'
-      url: https://youtu.be/L-1ZETTf224
     - anchored:
       - neve
       canale: cnsas
@@ -11847,31 +12114,10 @@ pagine:
       score: 6.0
       titolo: 'Sicuri in Montagna - Racchette da neve: istruzioni per l''uso'
       url: https://youtu.be/_eRFm4JSkYs
-    - anchored:
-      - neve
-      canale: rai-news
-      id: L-1ZETTf224
-      is_lis: false
-      overlap:
-      - neve
-      score: 6.0
-      titolo: 'Terremoto in Cina: corsa contro il tempo sotto la neve per salvare i dispersi'
-      url: https://youtu.be/L-1ZETTf224
   comunicazioni/2027-02-16-scuole-chiuse-maltempo-chi-decide:
     title: 'Scuole chiuse per neve o maltempo: chi lo decide e dove leggerlo'
     url: /comunicazioni/2027-02-16-scuole-chiuse-maltempo-chi-decide/
     video:
-    - anchored:
-      - neve
-      canale: rai-news
-      id: L-1ZETTf224
-      is_lis: false
-      overlap:
-      - neve
-      - tempo
-      score: 6.2
-      titolo: 'Terremoto in Cina: corsa contro il tempo sotto la neve per salvare i dispersi'
-      url: https://youtu.be/L-1ZETTf224
     - anchored:
       - neve
       canale: cnsas
@@ -11892,6 +12138,34 @@ pagine:
       score: 6.0
       titolo: 'Sicuri in Montagna - Racchette da neve: istruzioni per l''uso'
       url: https://youtu.be/_eRFm4JSkYs
+  comunicazioni/2027-02-17-limiti-soccorso-frane-video:
+    title: 'Frane e alluvioni: il fango arriva prima dei soccorsi'
+    url: /comunicazioni/2027-02-17-limiti-soccorso-frane-video/
+    video:
+    - anchored:
+      - alluvione
+      canale: io-non-rischio
+      id: DbGSeVbDLCg
+      is_lis: true
+      overlap:
+      - allerta
+      - alluvione
+      - rischio
+      score: 2.2
+      titolo: Io non rischio Alluvione – Cosa fare durante un’allerta, durante e dopo un’alluvione
+      url: https://youtu.be/DbGSeVbDLCg
+    - anchored:
+      - alluvione
+      canale: io-non-rischio
+      id: pRNdk6d1tWg
+      is_lis: true
+      overlap:
+      - alluvione
+      - rischio
+      - subito
+      score: 2.2
+      titolo: Io non rischio Alluvione – Cosa sapere e cosa fare fin da subito
+      url: https://youtu.be/pRNdk6d1tWg
   comunicazioni/2027-02-24-protezione-civile-fiction-tv-ambra-angiolini:
     title: '«Sempre al tuo fianco»: la fiction Rai sul rischio Vulcani con Ambra Angiolini'
     url: /comunicazioni/2027-02-24-protezione-civile-fiction-tv-ambra-angiolini/
@@ -12014,6 +12288,84 @@ pagine:
       score: 2.2
       titolo: Sant'Agostino, i danni dopo la scossa del 20 maggio – Terremoto Emilia
       url: https://youtu.be/beYhBfj9LoE
+  comunicazioni/2027-03-02-limiti-soccorso-macerie-video:
+    title: 'Terremoto e macerie: trovare una persona non basta'
+    url: /comunicazioni/2027-03-02-limiti-soccorso-macerie-video/
+    video:
+    - anchored:
+      - scossa
+      canale: rai-news
+      id: RmDN-R7NJNk
+      is_lis: false
+      overlap:
+      - magnitudo
+      - scossa
+      - terremoto
+      score: 3.6
+      titolo: Terremoto in Myanmar, ecco cosa è successo nelle prime ore dalla scossa di magnitudo 7.7
+      url: https://youtu.be/RmDN-R7NJNk
+    - anchored:
+      - scossa
+      canale: dpc-gov
+      id: 0--y1oKrz-4
+      is_lis: false
+      overlap:
+      - danni
+      - scossa
+      - terremoto
+      score: 3.2
+      titolo: San Carlo, i danni dopo la scossa del 20 maggio – Terremoto Emilia
+      url: https://youtu.be/0--y1oKrz-4
+    - anchored:
+      - scossa
+      canale: dpc-gov
+      id: 4-r2rPCOEPM
+      is_lis: false
+      overlap:
+      - danni
+      - scossa
+      - terremoto
+      score: 3.2
+      titolo: Finale Emilia, i danni dopo la scossa del 20 maggio – Terremoto Emilia
+      url: https://youtu.be/4-r2rPCOEPM
+    - anchored:
+      - scossa
+      canale: dpc-gov
+      id: KjQSuaVrjlY
+      is_lis: false
+      overlap:
+      - danni
+      - scossa
+      - terremoto
+      score: 3.2
+      titolo: Mirandola, i danni dopo la scossa del 29 maggio – Terremoto Emilia
+      url: https://youtu.be/KjQSuaVrjlY
+    - anchored:
+      - scossa
+      canale: dpc-gov
+      id: beYhBfj9LoE
+      is_lis: false
+      overlap:
+      - danni
+      - scossa
+      - terremoto
+      score: 3.2
+      titolo: Sant'Agostino, i danni dopo la scossa del 20 maggio – Terremoto Emilia
+      url: https://youtu.be/beYhBfj9LoE
+  comunicazioni/2027-03-09-limiti-soccorso-blackout-video:
+    title: 'Blackout: che cosa preparare prima che manchi la corrente'
+    url: /comunicazioni/2027-03-09-limiti-soccorso-blackout-video/
+    video:
+    - anchored:
+      - blackout
+      canale: rai-news
+      id: aG-JNELt430
+      is_lis: false
+      overlap:
+      - blackout
+      score: 6.0
+      titolo: 'Blackout a Mosca: la città senza internet'
+      url: https://youtu.be/aG-JNELt430
   comunicazioni/2027-03-11-tohoku-2011-maremoto-cosa-fare-al-mare:
     title: 'Tōhoku, 16 anni dopo: tre segnali di maremoto da riconoscere al mare'
     url: /comunicazioni/2027-03-11-tohoku-2011-maremoto-cosa-fare-al-mare/
@@ -12080,6 +12432,62 @@ pagine:
       score: 7.4
       titolo: Terremoto e maremoto in Giappone
       url: https://youtu.be/NeG7TE6IihU
+  comunicazioni/2027-03-16-limiti-soccorso-nucleare-video:
+    title: 'Emergenza nucleare: che cosa fare se bisogna stare in casa'
+    url: /comunicazioni/2027-03-16-limiti-soccorso-nucleare-video/
+    video:
+    - anchored:
+      - fukushima
+      - nucleare
+      canale: geopop
+      id: yoTTJ9BJYIM
+      is_lis: false
+      overlap:
+      - fukushima
+      - nucleare
+      score: 8.0
+      titolo: Il disastro nucleare di Fukushima - molto diverso da Chernobyl
+      url: https://youtu.be/yoTTJ9BJYIM
+    - anchored:
+      - nucleare
+      canale: geopop
+      id: VNWX06NkitE
+      is_lis: false
+      overlap:
+      - nucleare
+      score: 6.0
+      titolo: 'Come sopravvivere a un''esplosione nucleare: guida tecnica per salvarsi da un attacco (ipotetico)'
+      url: https://youtu.be/VNWX06NkitE
+    - anchored:
+      - nucleare
+      canale: geopop
+      id: edb77-kJMYY
+      is_lis: false
+      overlap:
+      - nucleare
+      score: 6.0
+      titolo: Il supercomputer industriale più potente al mondo studia (anche) la fusione nucleare ed è italiano
+      url: https://youtu.be/edb77-kJMYY
+    - anchored:
+      - nucleare
+      canale: geopop
+      id: gMJqtGZ9MmU
+      is_lis: false
+      overlap:
+      - nucleare
+      score: 6.0
+      titolo: 'Bunker antiatomici: come sono costruiti e come resistono a un''esplosione nucleare?'
+      url: https://youtu.be/gMJqtGZ9MmU
+    - anchored:
+      - nucleare
+      canale: geopop
+      id: ogsZv_kQVZ4
+      is_lis: false
+      overlap:
+      - nucleare
+      score: 6.0
+      titolo: 'Chernobyl 35 anni dopo: come il disastro nucleare ha cambiato oggi la nostra concezione del nucleare'
+      url: https://youtu.be/ogsZv_kQVZ4
   comunicazioni/2027-03-18-vesuvio-1944-ultima-eruzione:
     title: 'Vesuvio, 18 marzo 1944: l''ultima eruzione e la lezione della cenere'
     url: /comunicazioni/2027-03-18-vesuvio-1944-ultima-eruzione/
@@ -12147,6 +12555,71 @@ pagine:
       score: 12.0
       titolo: Simulazione di un'eruzione sub-Pliniana al Vesuvio
       url: https://youtu.be/8aQt7cv_93g
+  comunicazioni/2027-03-24-limiti-soccorso-maremoti-video:
+    title: 'Maremoti: pochi minuti per salire in alto'
+    url: /comunicazioni/2027-03-24-limiti-soccorso-maremoti-video/
+    video:
+    - anchored:
+      - maremoto
+      canale: ingv-terremoti
+      id: UgAcbTC4rbA
+      is_lis: false
+      overlap:
+      - calabria
+      - maremoto
+      - messina
+      - reggio
+      score: 9.0
+      titolo: 1908 Messina and Reggio Calabria Tsunami propagation- Simulazione propagazione del maremoto del 1908
+      url: https://youtu.be/UgAcbTC4rbA
+    - anchored:
+      - maremoto
+      - onda
+      canale: solarino-sismologo
+      id: 2w1JaOKE_2M
+      is_lis: false
+      overlap:
+      - maremoto
+      - onda
+      - terremoto
+      score: 8.2
+      titolo: 'Terremoti in pillole 23. L''onda inarrestabile: il maremoto'
+      url: https://youtu.be/2w1JaOKE_2M
+    - anchored:
+      - maremoto
+      canale: ingv-terremoti
+      id: k7R6ei2sGqQ
+      is_lis: false
+      overlap:
+      - ingv
+      - maremoto
+      - rischio
+      score: 7.2
+      titolo: Il rischio maremoto - Io Non Rischio 2023 | Tsunami risk (Italian Civil Protection and INGV)
+      url: https://youtu.be/k7R6ei2sGqQ
+    - anchored:
+      - maremoto
+      canale: ingv-terremoti
+      id: 1CnpbVOIQLA
+      is_lis: false
+      overlap:
+      - maremoto
+      - mediterraneo
+      score: 7.0
+      titolo: COMEN-Conferenza Mediterranea, presentazione sui maremoti nel mar Mediterraneo e in Italia 2022
+      url: https://youtu.be/1CnpbVOIQLA
+    - anchored:
+      - maremoto
+      canale: io-non-rischio
+      id: zEhSFKhma0Y
+      is_lis: true
+      overlap:
+      - maremoto
+      - rischio
+      - subito
+      score: 6.6
+      titolo: Io non rischio Maremoto – Cosa sapere e cosa fare fin da subito
+      url: https://youtu.be/zEhSFKhma0Y
   comunicazioni/2027-04-06-aquila-2009-fondo-prevenzione-sismica:
     title: 'L''Aquila 2009: che cosa è nato, per la prevenzione, dopo il terremoto'
     url: /comunicazioni/2027-04-06-aquila-2009-fondo-prevenzione-sismica/
@@ -12207,6 +12680,70 @@ pagine:
       score: 6.6
       titolo: 'Il terremoto de L''Aquila: la faglia di Paganica'
       url: https://youtu.be/r6wzWVZCMno
+  comunicazioni/2027-04-13-limiti-soccorso-vulcani-video:
+    title: 'Eruzioni vulcaniche: perché ci si allontana prima'
+    url: /comunicazioni/2027-04-13-limiti-soccorso-vulcani-video/
+    video:
+    - anchored:
+      - eruzioni
+      - vulcanico
+      canale: dpc-gov
+      id: f1yJjfoUsv4
+      is_lis: false
+      overlap:
+      - eruzioni
+      - vulcanico
+      score: 12.0
+      titolo: 'Eruzioni vulcaniche e bradisismo: la risposta di protezione civile – Bradisismo Campi Flegrei 2024'
+      url: https://youtu.be/f1yJjfoUsv4
+    - anchored:
+      - eruzione
+      - vulcanico
+      canale: io-non-rischio
+      id: esAjpZQ2C9E
+      is_lis: false
+      overlap:
+      - conoscere
+      - eruzione
+      - vulcanico
+      score: 8.6
+      titolo: Conoscere la caldera - Cosa fare in caso di terremoto, gas vulcanici ed eruzione vulcanica
+      url: https://youtu.be/esAjpZQ2C9E
+    - anchored:
+      - vulcanico
+      - vulcano
+      canale: dpc-gov
+      id: _AYUUv69F3U
+      is_lis: false
+      overlap:
+      - rischio
+      - vulcanico
+      - vulcano
+      score: 8.2
+      titolo: L'esercitazione nazionale di protezione civile sul rischio vulcanico – Esercitazione VULCANO 2022
+      url: https://youtu.be/_AYUUv69F3U
+    - anchored:
+      - vulcanico
+      canale: ingv-vulcani
+      id: DLHTHDKWgcI
+      is_lis: false
+      overlap:
+      - ceneri
+      - vulcanico
+      score: 7.0
+      titolo: Dispersione di gas e ceneri vulcaniche da Etna e Stromboli del 4-5 luglio 2024 da SEVIRI
+      url: https://youtu.be/DLHTHDKWgcI
+    - anchored:
+      - eruzioni
+      canale: ingv-vulcani
+      id: iepV5CmURYo
+      is_lis: false
+      overlap:
+      - eruzioni
+      - lava
+      score: 7.0
+      titolo: ETNA | La ‘musica’ delle fontane di lava per monitorare le eruzioni
+      url: https://youtu.be/iepV5CmURYo
   comunicazioni/2027-04-22-giornata-della-terra-consumo-di-suolo-rischio:
     title: 'Giornata della Terra: il suolo che perdiamo, anche dove c''è rischio di alluvione e di frana'
     url: /comunicazioni/2027-04-22-giornata-della-terra-consumo-di-suolo-rischio/
@@ -12260,6 +12797,20 @@ pagine:
     url: /comunicazioni/2027-04-25-nepal-2015-scossa-dopo-la-scossa/
     video:
     - anchored:
+      - magnitudo
+      - scossa
+      canale: rai-news
+      id: RmDN-R7NJNk
+      is_lis: false
+      overlap:
+      - magnitudo
+      - scossa
+      - successo
+      - terremoto
+      score: 9.4
+      titolo: Terremoto in Myanmar, ecco cosa è successo nelle prime ore dalla scossa di magnitudo 7.7
+      url: https://youtu.be/RmDN-R7NJNk
+    - anchored:
       - forte
       - scossa
       canale: geopop
@@ -12272,6 +12823,18 @@ pagine:
       score: 7.6
       titolo: Tanti terremoti ai Campi Flegrei, cosa succede e perché la scossa di M3.9 si è sentita così forte
       url: https://youtu.be/ROlhXYtdP_w
+    - anchored:
+      - scossa
+      canale: geopop
+      id: ssHdkhrAvz0
+      is_lis: false
+      overlap:
+      - scossa
+      - successo
+      - terremoto
+      score: 7.4
+      titolo: Terremoti in Adriatico - 100 scosse in 3 giorni. Cosa è successo? La spiegazione geologica completa
+      url: https://youtu.be/ssHdkhrAvz0
     - anchored:
       - scossa
       canale: dpc-gov
@@ -12294,28 +12857,6 @@ pagine:
       score: 6.4
       titolo: Finale Emilia, i danni dopo la scossa del 20 maggio – Terremoto Emilia
       url: https://youtu.be/4-r2rPCOEPM
-    - anchored:
-      - scossa
-      canale: dpc-gov
-      id: KjQSuaVrjlY
-      is_lis: false
-      overlap:
-      - scossa
-      - terremoto
-      score: 6.4
-      titolo: Mirandola, i danni dopo la scossa del 29 maggio – Terremoto Emilia
-      url: https://youtu.be/KjQSuaVrjlY
-    - anchored:
-      - scossa
-      canale: dpc-gov
-      id: beYhBfj9LoE
-      is_lis: false
-      overlap:
-      - scossa
-      - terremoto
-      score: 6.4
-      titolo: Sant'Agostino, i danni dopo la scossa del 20 maggio – Terremoto Emilia
-      url: https://youtu.be/beYhBfj9LoE
   comunicazioni/2027-04-26-chernobyl-nube-radioattiva-cosa-fare:
     title: 'Chernobyl, 41 anni dopo: se passasse una nube radioattiva, che cosa faresti?'
     url: /comunicazioni/2027-04-26-chernobyl-nube-radioattiva-cosa-fare/
@@ -12381,15 +12922,28 @@ pagine:
     url: /comunicazioni/2027-05-03-senigallia-2014-alluvione-misa/
     video:
     - anchored:
+      - esondazione
+      canale: rai-news
+      id: Zh_2N7Wulus
+      is_lis: false
+      overlap:
+      - acqua
+      - cantine
+      - case
+      - esondazione
+      score: 7.8
+      titolo: 'L''acqua invade le cantine e le case: l''esondazione del Seveso, ondata di maltempo'
+      url: https://youtu.be/Zh_2N7Wulus
+    - anchored:
       - evacuate
       canale: rai-news
-      id: qxqDOFDc7h0
+      id: bjtUXPVj3xU
       is_lis: false
       overlap:
       - evacuate
       score: 2.0
-      titolo: 'L''uragano Melissa fa paura: già 600mila persone evacuate a Cuba'
-      url: https://youtu.be/qxqDOFDc7h0
+      titolo: 'Scontri al confine tra Thailandia e Cambogia: almeno 12 morti, evacuate 40mila persone'
+      url: https://youtu.be/bjtUXPVj3xU
   comunicazioni/2027-05-05-sarno-1998-segnali-frana-cosa-fare:
     title: 'Sarno, 5 maggio 1998: i segnali che annunciano una frana'
     url: /comunicazioni/2027-05-05-sarno-1998-segnali-frana-cosa-fare/
@@ -12450,20 +13004,6 @@ pagine:
     video:
     - anchored:
       - alluvione
-      - romagna
-      canale: geopop
-      id: KZyAISKzqVc
-      is_lis: false
-      overlap:
-      - alluvione
-      - dell
-      - emilia
-      - romagna
-      score: 8.8
-      titolo: Cosa è successo realmente in Emilia-Romagna? Le cause dell'alluvione dal punto di vista scientifico
-      url: https://youtu.be/KZyAISKzqVc
-    - anchored:
-      - alluvione
       canale: dpc-gov
       id: KTRAcjsdxSg
       is_lis: false
@@ -12477,21 +13017,6 @@ pagine:
     title: 'Emilia-Romagna 2023, quattro anni dopo: l''alluvione che fece muovere le colline'
     url: /comunicazioni/2027-05-16-emilia-romagna-2023-frane-appennino/
     video:
-    - anchored:
-      - alluvione
-      - emilia
-      - romagna
-      canale: geopop
-      id: KZyAISKzqVc
-      is_lis: false
-      overlap:
-      - alluvione
-      - dell
-      - emilia
-      - romagna
-      score: 14.0
-      titolo: Cosa è successo realmente in Emilia-Romagna? Le cause dell'alluvione dal punto di vista scientifico
-      url: https://youtu.be/KZyAISKzqVc
     - anchored:
       - emilia
       - romagna
@@ -12534,6 +13059,16 @@ pagine:
       score: 6.0
       titolo: Mirandola, i danni dopo la scossa del 29 maggio – Terremoto Emilia
       url: https://youtu.be/KjQSuaVrjlY
+    - anchored:
+      - emilia
+      canale: dpc-gov
+      id: beYhBfj9LoE
+      is_lis: false
+      overlap:
+      - emilia
+      score: 6.0
+      titolo: Sant'Agostino, i danni dopo la scossa del 20 maggio – Terremoto Emilia
+      url: https://youtu.be/beYhBfj9LoE
   comunicazioni/2027-05-20-terremoto-emilia-2012-liquefazione-terreno:
     title: 'Terremoto dell''Emilia 2012: quando il terreno sotto le case diventò come acqua'
     url: /comunicazioni/2027-05-20-terremoto-emilia-2012-liquefazione-terreno/
@@ -12781,6 +13316,18 @@ pagine:
     url: /comunicazioni/2027-07-10-seveso-1976-rifugio-al-chiuso-cosa-fare/
     video:
     - anchored:
+      - seveso
+      canale: rai-news
+      id: Zh_2N7Wulus
+      is_lis: false
+      overlap:
+      - acqua
+      - case
+      - seveso
+      score: 6.8
+      titolo: 'L''acqua invade le cantine e le case: l''esondazione del Seveso, ondata di maltempo'
+      url: https://youtu.be/Zh_2N7Wulus
+    - anchored:
       - diossina
       canale: rai-news
       id: -FgVZn_VNIQ
@@ -12911,35 +13458,50 @@ pagine:
       titolo: Ponte Morandi, sette anni fa il crollo che spezzò 43 vite
       url: https://youtu.be/F_mzBvpkzl8
     - anchored:
+      - genova
       - morandi
       - ponte
-      canale: solarino-sismologo
-      id: D6L92HN1xYE
+      canale: rai-news
+      id: H-IP992uZwc
       is_lis: false
       overlap:
+      - genova
       - morandi
       - ponte
-      score: 12.0
-      titolo: Terremoto a seguito della demolizione del ponte Morandi
-      url: https://youtu.be/D6L92HN1xYE
+      score: 14.0
+      titolo: 'Genova si ferma: 8 anni fa la tragedia del Ponte Morandi'
+      url: https://youtu.be/H-IP992uZwc
   comunicazioni/2027-08-20-raganello-2018-piena-torrente:
     title: 'Gole del Raganello, 20 agosto 2018: la piena improvvisa nella forra di Civita'
     url: /comunicazioni/2027-08-20-raganello-2018-piena-torrente/
     video:
     - anchored:
       - piena
-      canale: natgeo-italia
-      id: 87iroPg26Qk
+      canale: rai-news
+      id: 4G-UglcIAzA
       is_lis: false
       overlap:
+      - estate
       - piena
-      score: 6.0
-      titolo: Nel crepuscolo artico, la luna piena sorge mentre un orso polare si muove tra le rocce
-      url: https://youtu.be/87iroPg26Qk
+      score: 6.6
+      titolo: Da Torino a Roma, l'Italia nella morsa di un caldo da piena estate. E in Europa non va meglio
+      url: https://youtu.be/4G-UglcIAzA
   comunicazioni/2027-08-21-ischia-2017-terremoto-in-vacanza-cosa-sapere:
     title: 'Ischia, dieci anni fa: se il terremoto ti trova in vacanza'
     url: /comunicazioni/2027-08-21-ischia-2017-terremoto-in-vacanza-cosa-sapere/
     video:
+    - anchored:
+      - scossa
+      canale: rai-news
+      id: RmDN-R7NJNk
+      is_lis: false
+      overlap:
+      - magnitudo
+      - scossa
+      - terremoto
+      score: 3.6
+      titolo: Terremoto in Myanmar, ecco cosa è successo nelle prime ore dalla scossa di magnitudo 7.7
+      url: https://youtu.be/RmDN-R7NJNk
     - anchored:
       - scossa
       canale: geopop
@@ -12985,17 +13547,6 @@ pagine:
       score: 2.6
       titolo: Mirandola, i danni dopo la scossa del 29 maggio – Terremoto Emilia
       url: https://youtu.be/KjQSuaVrjlY
-    - anchored:
-      - scossa
-      canale: dpc-gov
-      id: beYhBfj9LoE
-      is_lis: false
-      overlap:
-      - scossa
-      - terremoto
-      score: 2.6
-      titolo: Sant'Agostino, i danni dopo la scossa del 20 maggio – Terremoto Emilia
-      url: https://youtu.be/beYhBfj9LoE
   comunicazioni/2027-08-24-amatrice-2016-terremoto-di-notte-camera-da-letto:
     title: 'Amatrice, 24 agosto 2016: la scossa delle 3.36 e la camera da letto più sicura'
     url: /comunicazioni/2027-08-24-amatrice-2016-terremoto-di-notte-camera-da-letto/
@@ -13012,6 +13563,18 @@ pagine:
       score: 8.0
       titolo: 'Amatrice, Accumoli, and Arquata: a bell toll to remember every earthquake victim'
       url: https://youtu.be/6P6UuDy5_lY
+    - anchored:
+      - scossa
+      canale: rai-news
+      id: RmDN-R7NJNk
+      is_lis: false
+      overlap:
+      - magnitudo
+      - scossa
+      - terremoto
+      score: 7.4
+      titolo: Terremoto in Myanmar, ecco cosa è successo nelle prime ore dalla scossa di magnitudo 7.7
+      url: https://youtu.be/RmDN-R7NJNk
     - anchored:
       - scossa
       canale: dpc-gov
@@ -13049,22 +13612,23 @@ pagine:
       score: 7.0
       titolo: Le attività di ricerca e soccorso ad Amatrice – Terremoto Centro Italia
       url: https://youtu.be/6Hjhuui1tF8
-    - anchored:
-      - scossa
-      canale: dpc-gov
-      id: KjQSuaVrjlY
-      is_lis: false
-      overlap:
-      - danni
-      - scossa
-      - terremoto
-      score: 7.0
-      titolo: Mirandola, i danni dopo la scossa del 29 maggio – Terremoto Emilia
-      url: https://youtu.be/KjQSuaVrjlY
   comunicazioni/2027-08-26-colli-albani-1806-come-si-misura-terremoto-storico:
     title: 'Colli Albani, 26 agosto 1806: come si misura un terremoto senza sismografi'
     url: /comunicazioni/2027-08-26-colli-albani-1806-come-si-misura-terremoto-storico/
     video:
+    - anchored:
+      - magnitudo
+      - scossa
+      canale: rai-news
+      id: RmDN-R7NJNk
+      is_lis: false
+      overlap:
+      - magnitudo
+      - scossa
+      - terremoto
+      score: 4.6
+      titolo: Terremoto in Myanmar, ecco cosa è successo nelle prime ore dalla scossa di magnitudo 7.7
+      url: https://youtu.be/RmDN-R7NJNk
     - anchored:
       - magnitudo
       canale: solarino-sismologo
@@ -13115,32 +13679,20 @@ pagine:
       score: 3.6
       titolo: Tanti terremoti ai Campi Flegrei, cosa succede e perché la scossa di M3.9 si è sentita così forte
       url: https://youtu.be/ROlhXYtdP_w
-    - anchored:
-      - scossa
-      canale: geopop
-      id: kb3-B7bF6HM
-      is_lis: false
-      overlap:
-      - napoli
-      - scossa
-      - terremoto
-      score: 3.6
-      titolo: 'Scossa di terremoto a Napoli sul Vesuvio: sintesi della situazione'
-      url: https://youtu.be/kb3-B7bF6HM
   comunicazioni/2027-09-10-soverato-2000-campeggio-nel-letto-del-torrente:
     title: 'Soverato, 10 settembre 2000: un campeggio nel letto di una fiumara'
     url: /comunicazioni/2027-09-10-soverato-2000-campeggio-nel-letto-del-torrente/
     video:
     - anchored:
       - piena
-      canale: natgeo-italia
-      id: 87iroPg26Qk
+      canale: rai-news
+      id: 4G-UglcIAzA
       is_lis: false
       overlap:
       - piena
       score: 2.0
-      titolo: Nel crepuscolo artico, la luna piena sorge mentre un orso polare si muove tra le rocce
-      url: https://youtu.be/87iroPg26Qk
+      titolo: Da Torino a Roma, l'Italia nella morsa di un caldo da piena estate. E in Europa non va meglio
+      url: https://youtu.be/4G-UglcIAzA
   comunicazioni/2027-09-15-marche-2022-garage-piano-terra-auto-dove-si-rischia:
     title: 'Marche, 15 settembre 2022: garage, piano terra e auto, dove l''alluvione ha colpito'
     url: /comunicazioni/2027-09-15-marche-2022-garage-piano-terra-auto-dove-si-rischia/
@@ -13183,6 +13735,19 @@ pagine:
     title: 'Umbria e Marche, 26 settembre 1997: trent''anni fa la seconda scossa, nove ore dopo la prima'
     url: /comunicazioni/2027-09-26-marche-umbria-1997-trenta-anni-seconda-scossa/
     video:
+    - anchored:
+      - magnitudo
+      - scossa
+      canale: rai-news
+      id: RmDN-R7NJNk
+      is_lis: false
+      overlap:
+      - magnitudo
+      - scossa
+      - terremoto
+      score: 8.4
+      titolo: Terremoto in Myanmar, ecco cosa è successo nelle prime ore dalla scossa di magnitudo 7.7
+      url: https://youtu.be/RmDN-R7NJNk
     - anchored:
       - forte
       - scossa
@@ -13232,18 +13797,6 @@ pagine:
       score: 7.0
       titolo: Mirandola, i danni dopo la scossa del 29 maggio – Terremoto Emilia
       url: https://youtu.be/KjQSuaVrjlY
-    - anchored:
-      - scossa
-      canale: dpc-gov
-      id: beYhBfj9LoE
-      is_lis: false
-      overlap:
-      - danni
-      - scossa
-      - terremoto
-      score: 7.0
-      titolo: Sant'Agostino, i danni dopo la scossa del 20 maggio – Terremoto Emilia
-      url: https://youtu.be/beYhBfj9LoE
   comunicazioni/2027-10-01-giampilieri-2009-pronti-a-lasciare-casa:
     title: 'Giampilieri, 1° ottobre 2009: quando un''alluvione ti fa lasciare casa per settimane'
     url: /comunicazioni/2027-10-01-giampilieri-2009-pronti-a-lasciare-casa/
@@ -13276,6 +13829,16 @@ pagine:
       url: https://youtu.be/0D9l-vhRadU
     - anchored:
       - genova
+      canale: rai-news
+      id: H-IP992uZwc
+      is_lis: false
+      overlap:
+      - genova
+      score: 6.0
+      titolo: 'Genova si ferma: 8 anni fa la tragedia del Ponte Morandi'
+      url: https://youtu.be/H-IP992uZwc
+    - anchored:
+      - genova
       canale: solarino-sismologo
       id: quun4sD4YQw
       is_lis: false
@@ -13300,6 +13863,16 @@ pagine:
       url: https://youtu.be/0D9l-vhRadU
     - anchored:
       - genova
+      canale: rai-news
+      id: H-IP992uZwc
+      is_lis: false
+      overlap:
+      - genova
+      score: 6.0
+      titolo: 'Genova si ferma: 8 anni fa la tragedia del Ponte Morandi'
+      url: https://youtu.be/H-IP992uZwc
+    - anchored:
+      - genova
       canale: solarino-sismologo
       id: quun4sD4YQw
       is_lis: false
@@ -13308,6 +13881,16 @@ pagine:
       score: 6.0
       titolo: Terremoti a Fontanigorda (Genova) ottobre 2024
       url: https://youtu.be/quun4sD4YQw
+    - anchored:
+      - blackout
+      canale: rai-news
+      id: aG-JNELt430
+      is_lis: false
+      overlap:
+      - blackout
+      score: 2.0
+      titolo: 'Blackout a Mosca: la città senza internet'
+      url: https://youtu.be/aG-JNELt430
   comunicazioni/2027-10-09-vajont-1963-giornata-nazionale-memoria:
     title: '9 ottobre, Vajont: perché è la Giornata nazionale delle vittime dei disastri causati dall''incuria dell''uomo'
     url: /comunicazioni/2027-10-09-vajont-1963-giornata-nazionale-memoria/
@@ -13400,18 +13983,18 @@ pagine:
       titolo: 'Sequenza sismica in Pianura Padana 2012: il terremoto di magnitudo 5.1 del 3 giugno'
       url: https://youtu.be/RiIOiejhOHc
     - anchored:
-      - magnitudo
-      - sola
-      canale: solarino-sismologo
-      id: nNyb1ch50Ms
+      - emilia
+      canale: dpc-gov
+      id: 0--y1oKrz-4
       is_lis: false
       overlap:
-      - magnitudo
-      - sola
+      - danni
+      - emilia
+      - scossa
       - terremoto
-      score: 8.6
-      titolo: Terremoti in pillole 16. Una sola magnitudo non basta!
-      url: https://youtu.be/nNyb1ch50Ms
+      score: 8.2
+      titolo: San Carlo, i danni dopo la scossa del 20 maggio – Terremoto Emilia
+      url: https://youtu.be/0--y1oKrz-4
   comunicazioni/2027-10-15-sannio-2015-rientrare-in-casa-dopo-alluvione:
     title: 'Sannio, 15 ottobre 2015: tornare a casa dopo un''alluvione, senza correre rischi'
     url: /comunicazioni/2027-10-15-sannio-2015-rientrare-in-casa-dopo-alluvione/
@@ -13511,14 +14094,14 @@ pagine:
       url: https://youtu.be/l9BnKWLGgl4
     - anchored:
       - piena
-      canale: natgeo-italia
-      id: 87iroPg26Qk
+      canale: rai-news
+      id: 4G-UglcIAzA
       is_lis: false
       overlap:
       - piena
       score: 2.0
-      titolo: Nel crepuscolo artico, la luna piena sorge mentre un orso polare si muove tra le rocce
-      url: https://youtu.be/87iroPg26Qk
+      titolo: Da Torino a Roma, l'Italia nella morsa di un caldo da piena estate. E in Europa non va meglio
+      url: https://youtu.be/4G-UglcIAzA
   comunicazioni/2027-10-26-pollino-2012-marche-2016-visso-terremoti-non-si-prevedono:
     title: '26 ottobre: Mormanno 2012 e Visso 2016, due sequenze e la stessa domanda sulla previsione dei terremoti'
     url: /comunicazioni/2027-10-26-pollino-2012-marche-2016-visso-terremoti-non-si-prevedono/
@@ -13550,6 +14133,19 @@ pagine:
       titolo: 'Sequenza sismica in Pianura Padana 2012: il terremoto di magnitudo 5.1 del 3 giugno'
       url: https://youtu.be/RiIOiejhOHc
     - anchored:
+      - magnitudo
+      - scossa
+      canale: rai-news
+      id: RmDN-R7NJNk
+      is_lis: false
+      overlap:
+      - magnitudo
+      - scossa
+      - terremoto
+      score: 4.6
+      titolo: Terremoto in Myanmar, ecco cosa è successo nelle prime ore dalla scossa di magnitudo 7.7
+      url: https://youtu.be/RmDN-R7NJNk
+    - anchored:
       - forti
       - magnitudo
       canale: solarino-sismologo
@@ -13574,18 +14170,6 @@ pagine:
       score: 3.6
       titolo: Terremoti in pillole 28. Chi ha cambiato la magnitudo?
       url: https://youtu.be/TCALB5mhddU
-    - anchored:
-      - scossa
-      canale: geopop
-      id: ROlhXYtdP_w
-      is_lis: false
-      overlap:
-      - forte
-      - scossa
-      - terremoto
-      score: 3.2
-      titolo: Tanti terremoti ai Campi Flegrei, cosa succede e perché la scossa di M3.9 si è sentita così forte
-      url: https://youtu.be/ROlhXYtdP_w
   comunicazioni/2027-10-29-santa-venerina-2002-terremoto-etna:
     title: 'Santa Venerina, 29 ottobre 2002: il terremoto sul fianco dell''Etna in eruzione'
     url: /comunicazioni/2027-10-29-santa-venerina-2002-terremoto-etna/
@@ -13685,22 +14269,20 @@ pagine:
       score: 6.0
       titolo: Una Super-Tempesta di Meteore in Arrivo?
       url: https://youtu.be/Z51K4zh0APg
+    - anchored:
+      - tempesta
+      canale: link4universe
+      id: dbtYw22YtLU
+      is_lis: false
+      overlap:
+      - tempesta
+      score: 6.0
+      titolo: Il Titanic "affondato" da una tempesta solare ?
+      url: https://youtu.be/dbtYw22YtLU
   comunicazioni/2027-10-30-norcia-2016-faglia-in-superficie-vettore:
     title: 'Norcia, 30 ottobre 2016: la faglia che arrivò in superficie sul Monte Vettore'
     url: /comunicazioni/2027-10-30-norcia-2016-faglia-in-superficie-vettore/
     video:
-    - anchored:
-      - faglia
-      - monte
-      canale: ingv-terremoti
-      id: iFLxrLjJkl4
-      is_lis: false
-      overlap:
-      - faglia
-      - monte
-      score: 12.0
-      titolo: Giornate ONT 2026 | A caccia di microterremoti sulla faglia del monte Morrone
-      url: https://youtu.be/iFLxrLjJkl4
     - anchored:
       - faglia
       canale: ingv-terremoti
@@ -13735,6 +14317,20 @@ pagine:
       score: 6.2
       titolo: 'Il terremoto de L''Aquila: la faglia di Paganica'
       url: https://youtu.be/r6wzWVZCMno
+    - anchored:
+      - magnitudo
+      - scossa
+      canale: rai-news
+      id: RmDN-R7NJNk
+      is_lis: false
+      overlap:
+      - magnitudo
+      - scossa
+      - successo
+      - terremoto
+      score: 5.2
+      titolo: Terremoto in Myanmar, ecco cosa è successo nelle prime ore dalla scossa di magnitudo 7.7
+      url: https://youtu.be/RmDN-R7NJNk
     - anchored:
       - magnitudo
       canale: ingv-terremoti
@@ -13845,6 +14441,16 @@ pagine:
       score: 2.0
       titolo: Una Super-Tempesta di Meteore in Arrivo?
       url: https://youtu.be/Z51K4zh0APg
+    - anchored:
+      - tempesta
+      canale: link4universe
+      id: dbtYw22YtLU
+      is_lis: false
+      overlap:
+      - tempesta
+      score: 2.0
+      titolo: Il Titanic "affondato" da una tempesta solare ?
+      url: https://youtu.be/dbtYw22YtLU
   comunicazioni/2027-11-03-biellese-1968-alluvione:
     title: 'Biellese, 2-3 novembre 1968: l''alluvione della Valle Strona e di Valle Mosso'
     url: /comunicazioni/2027-11-03-biellese-1968-alluvione/
@@ -13892,14 +14498,14 @@ pagine:
       url: https://youtu.be/cijPrtMm8o0
     - anchored:
       - piena
-      canale: natgeo-italia
-      id: 87iroPg26Qk
+      canale: rai-news
+      id: 4G-UglcIAzA
       is_lis: false
       overlap:
       - piena
       score: 2.0
-      titolo: Nel crepuscolo artico, la luna piena sorge mentre un orso polare si muove tra le rocce
-      url: https://youtu.be/87iroPg26Qk
+      titolo: Da Torino a Roma, l'Italia nella morsa di un caldo da piena estate. E in Europa non va meglio
+      url: https://youtu.be/4G-UglcIAzA
   comunicazioni/2027-11-04-firenze-1966-genova-2011-due-alluvioni-stessa-data:
     title: '4 novembre: Firenze 1966 e Genova 2011, la stessa data e due alluvioni diverse'
     url: /comunicazioni/2027-11-04-firenze-1966-genova-2011-due-alluvioni-stessa-data/
@@ -13915,6 +14521,16 @@ pagine:
       score: 6.2
       titolo: 'Codice rosso - Salvataggi in mare: Genova. Pericolo in fondo al mare'
       url: https://youtu.be/0D9l-vhRadU
+    - anchored:
+      - genova
+      canale: rai-news
+      id: H-IP992uZwc
+      is_lis: false
+      overlap:
+      - genova
+      score: 6.0
+      titolo: 'Genova si ferma: 8 anni fa la tragedia del Ponte Morandi'
+      url: https://youtu.be/H-IP992uZwc
     - anchored:
       - genova
       canale: solarino-sismologo
@@ -14080,7 +14696,7 @@ pagine:
       - irpinia
       - sismico
       - terremoto
-      score: 8.0
+      score: 8.4
       titolo: 'SHAKEMOVIE: propagazione onde sismiche del terremoto Mw 6.9 del 23/11/1980 in Irpinia e Basilicata'
       url: https://youtu.be/NfgA9KZ3IWo
     - anchored:
@@ -14110,6 +14726,18 @@ pagine:
       url: https://youtu.be/ROlhXYtdP_w
     - anchored:
       - scossa
+      canale: rai-news
+      id: RmDN-R7NJNk
+      is_lis: false
+      overlap:
+      - magnitudo
+      - scossa
+      - terremoto
+      score: 3.4
+      titolo: Terremoto in Myanmar, ecco cosa è successo nelle prime ore dalla scossa di magnitudo 7.7
+      url: https://youtu.be/RmDN-R7NJNk
+    - anchored:
+      - scossa
       canale: dpc-gov
       id: 0--y1oKrz-4
       is_lis: false
@@ -14119,17 +14747,6 @@ pagine:
       score: 2.4
       titolo: San Carlo, i danni dopo la scossa del 20 maggio – Terremoto Emilia
       url: https://youtu.be/0--y1oKrz-4
-    - anchored:
-      - scossa
-      canale: dpc-gov
-      id: 4-r2rPCOEPM
-      is_lis: false
-      overlap:
-      - scossa
-      - terremoto
-      score: 2.4
-      titolo: Finale Emilia, i danni dopo la scossa del 20 maggio – Terremoto Emilia
-      url: https://youtu.be/4-r2rPCOEPM
   comunicazioni/2027-11-26-ischia-2022-frana-casamicciola-autonoma-sistemazione:
     title: 'Casamicciola, cinque anni dopo la frana: che cosa succede a chi deve lasciare casa'
     url: /comunicazioni/2027-11-26-ischia-2022-frana-casamicciola-autonoma-sistemazione/
@@ -14145,6 +14762,17 @@ pagine:
       score: 3.0
       titolo: Esercitazione TWIST 2013 - Evacuazione di una persona con disabilità motoria - Procedure SAF
       url: https://youtu.be/Ia_Uf9i6BTk
+    - anchored:
+      - evacuazione
+      canale: rai-news
+      id: _DbchVhWIzc
+      is_lis: false
+      overlap:
+      - anticipo
+      - evacuazione
+      score: 3.0
+      titolo: Astronauta malato rientra in anticipo sulla Terra nella prima evacuazione medica della NASA
+      url: https://youtu.be/_DbchVhWIzc
     - anchored:
       - frana
       canale: dpc-gov
@@ -14179,16 +14807,6 @@ pagine:
       score: 2.2
       titolo: PIANO DI EVACUAZIONE DEI CAMPI FLEGREI E VESUVIO - Intervista a chi li progetta
       url: https://youtu.be/HjhnA7sC1OU
-    - anchored:
-      - evacuazione
-      canale: abili-a-proteggere
-      id: jy4kGt-eFWg
-      is_lis: false
-      overlap:
-      - evacuazione
-      score: 2.0
-      titolo: Esercitazione TWIST 2013 - Evacuazione di un disabile uditivo dagli uffici comunali
-      url: https://youtu.be/jy4kGt-eFWg
   comunicazioni/2027-12-13-ancona-1982-frana-attenzione-preallarme-allarme:
     title: 'Ancona, frana del 1982: attenzione, preallarme e allarme, che cosa vogliono dire'
     url: /comunicazioni/2027-12-13-ancona-1982-frana-attenzione-preallarme-allarme/
@@ -14375,6 +14993,20 @@ pagine:
       score: 7.0
       titolo: Esplosione maggiore dello Stromboli, 10 novembre 2020
       url: https://youtu.be/4Xkt1bPaZvM
+  conoscere/catalogo-dei-rischi/rischio-chimico-industriale:
+    title: Il rischio chimico-industriale e la direttiva Seveso
+    url: /conoscere/catalogo-dei-rischi/rischio-chimico-industriale/
+    video:
+    - anchored:
+      - seveso
+      canale: rai-news
+      id: Zh_2N7Wulus
+      is_lis: false
+      overlap:
+      - seveso
+      score: 6.0
+      titolo: 'L''acqua invade le cantine e le case: l''esondazione del Seveso, ondata di maltempo'
+      url: https://youtu.be/Zh_2N7Wulus
   conoscere/catalogo-dei-rischi/rischio-idrogeologico:
     title: 'Il rischio idrogeologico: frane, alluvioni e dissesto'
     url: /conoscere/catalogo-dei-rischi/rischio-idrogeologico/
@@ -14550,18 +15182,6 @@ pagine:
       titolo: COMEN-Conferenza Mediterranea, presentazione sui maremoti nel mar Mediterraneo e in Italia 2022
       url: https://youtu.be/1CnpbVOIQLA
     - anchored:
-      - mediterraneo
-      - tsunami
-      canale: ingv-terremoti
-      id: 3HwRHV6Z3hY
-      is_lis: false
-      overlap:
-      - mediterraneo
-      - tsunami
-      score: 12.0
-      titolo: Giornate ONT 2026 | Deposizione delle boe per il monitoraggio degli tsunami nel Mar Mediterraneo
-      url: https://youtu.be/3HwRHV6Z3hY
-    - anchored:
       - maremoto
       - tsunami
       canale: ingv-terremoti
@@ -14573,22 +15193,22 @@ pagine:
       score: 12.0
       titolo: Comportamenti pericolosi in caso di Tsunami. Gli effetti del maremoto del mar Egeo del 30.10.2020
       url: https://youtu.be/IFlOYHy5hmQ
+    - anchored:
+      - maremoto
+      - tsunami
+      canale: ingv-terremoti
+      id: UgAcbTC4rbA
+      is_lis: false
+      overlap:
+      - maremoto
+      - tsunami
+      score: 12.0
+      titolo: 1908 Messina and Reggio Calabria Tsunami propagation- Simulazione propagazione del maremoto del 1908
+      url: https://youtu.be/UgAcbTC4rbA
   conoscere/catalogo-dei-rischi/rischio-neve-gelo:
     title: Il rischio da neve e gelo
     url: /conoscere/catalogo-dei-rischi/rischio-neve-gelo/
     video:
-    - anchored:
-      - neve
-      canale: rai-news
-      id: L-1ZETTf224
-      is_lis: false
-      overlap:
-      - neve
-      - tempo
-      - terremoto
-      score: 6.4
-      titolo: 'Terremoto in Cina: corsa contro il tempo sotto la neve per salvare i dispersi'
-      url: https://youtu.be/L-1ZETTf224
     - anchored:
       - neve
       canale: cnsas
@@ -14638,6 +15258,16 @@ pagine:
     - anchored:
       - nucleare
       canale: geopop
+      id: edb77-kJMYY
+      is_lis: false
+      overlap:
+      - nucleare
+      score: 6.0
+      titolo: Il supercomputer industriale più potente al mondo studia (anche) la fusione nucleare ed è italiano
+      url: https://youtu.be/edb77-kJMYY
+    - anchored:
+      - nucleare
+      canale: geopop
       id: gMJqtGZ9MmU
       is_lis: false
       overlap:
@@ -14655,16 +15285,6 @@ pagine:
       score: 6.0
       titolo: 'Chernobyl 35 anni dopo: come il disastro nucleare ha cambiato oggi la nostra concezione del nucleare'
       url: https://youtu.be/ogsZv_kQVZ4
-    - anchored:
-      - nucleare
-      canale: wired-italia
-      id: _rMxsOBvXVY
-      is_lis: false
-      overlap:
-      - nucleare
-      score: 6.0
-      titolo: Uno storico del nucleare risponde alle domande sulla guerra nucleare | Tech Support | Wired Italia
-      url: https://youtu.be/_rMxsOBvXVY
   conoscere/catalogo-dei-rischi/rischio-sanitario:
     title: 'Il rischio sanitario: emergenze, epidemie e pandemie'
     url: /conoscere/catalogo-dei-rischi/rischio-sanitario/
@@ -14819,7 +15439,7 @@ pagine:
       - esercitazione
       - nell
       - rischio
-      score: 2.6
+      score: 3.0
       titolo: NEAMWave 2023 - Esercitazione per rischio tsunami nell'area Euro-Mediterranea. INGV-Alessandro Amato
       url: https://youtu.be/qKfP_mrgJdc
     - anchored:
@@ -14886,17 +15506,6 @@ pagine:
     - anchored:
       - vulcano
       canale: geopop
-      id: XAHnSyWIeOU
-      is_lis: false
-      overlap:
-      - vesuvio
-      - vulcano
-      score: 7.0
-      titolo: SAI CHE IN QUESTA IMMAGINE DEL VESUVIO CI SONO DUE VULCANI?
-      url: https://youtu.be/XAHnSyWIeOU
-    - anchored:
-      - vulcano
-      canale: geopop
       id: _6QHp5XkI0Q
       is_lis: false
       overlap:
@@ -14905,6 +15514,17 @@ pagine:
       score: 7.0
       titolo: 'La storia vulcanica di Stromboli: come e quando si è formato il vulcano delle Eolie?'
       url: https://youtu.be/_6QHp5XkI0Q
+    - anchored:
+      - vulcano
+      canale: geopop
+      id: zMNdRzWw3jA
+      is_lis: false
+      overlap:
+      - eruzione
+      - vulcano
+      score: 7.0
+      titolo: 'Tonga: vi spiego l’eruzione del vulcano Hunga Tonga-Hunga Ha''apai nella cintura di fuoco'
+      url: https://youtu.be/zMNdRzWw3jA
   conoscere/storia-della-protezione-civile:
     title: Storia della protezione civile italiana
     url: /conoscere/storia-della-protezione-civile/
@@ -14962,6 +15582,17 @@ pagine:
       url: https://youtu.be/RiIOiejhOHc
     - anchored:
       - magnitudo
+      canale: rai-news
+      id: RmDN-R7NJNk
+      is_lis: false
+      overlap:
+      - magnitudo
+      - terremoto
+      score: 2.6
+      titolo: Terremoto in Myanmar, ecco cosa è successo nelle prime ore dalla scossa di magnitudo 7.7
+      url: https://youtu.be/RmDN-R7NJNk
+    - anchored:
+      - magnitudo
       canale: solarino-sismologo
       id: 0ZIMo5GmkTM
       is_lis: false
@@ -14982,17 +15613,6 @@ pagine:
       score: 2.6
       titolo: 5 terremoti di magnitudo superiore a 3 nello stesso giorno. Ci sono precedenti?
       url: https://youtu.be/DCI9q2IzFtM
-    - anchored:
-      - magnitudo
-      canale: solarino-sismologo
-      id: F6809gcJmXQ
-      is_lis: false
-      overlap:
-      - magnitudo
-      - terremoto
-      score: 2.6
-      titolo: Terremoti in pillole 14. Richter e la sua magnitudo
-      url: https://youtu.be/F6809gcJmXQ
   dossier/campi-flegrei-la-terra-che-respira:
     title: 'La terra che respira: i Campi Flegrei'
     url: /dossier/campi-flegrei-la-terra-che-respira/
@@ -15315,6 +15935,18 @@ pagine:
     url: /dossier/la-tempesta-solare/
     video:
     - anchored:
+      - solare
+      - tempesta
+      canale: link4universe
+      id: dbtYw22YtLU
+      is_lis: false
+      overlap:
+      - solare
+      - tempesta
+      score: 12.0
+      titolo: Il Titanic "affondato" da una tempesta solare ?
+      url: https://youtu.be/dbtYw22YtLU
+    - anchored:
       - tempesta
       canale: link4universe
       id: Z51K4zh0APg
@@ -15324,6 +15956,16 @@ pagine:
       score: 6.0
       titolo: Una Super-Tempesta di Meteore in Arrivo?
       url: https://youtu.be/Z51K4zh0APg
+    - anchored:
+      - blackout
+      canale: rai-news
+      id: aG-JNELt430
+      is_lis: false
+      overlap:
+      - blackout
+      score: 2.0
+      titolo: 'Blackout a Mosca: la città senza internet'
+      url: https://youtu.be/aG-JNELt430
   dossier/la-terra-che-scivola:
     title: La terra che scivola
     url: /dossier/la-terra-che-scivola/
@@ -15495,17 +16137,6 @@ pagine:
       score: 7.0
       titolo: 'Sicuri in Montagna - Racchette da neve: istruzioni per l''uso'
       url: https://youtu.be/_eRFm4JSkYs
-    - anchored:
-      - neve
-      canale: rai-news
-      id: L-1ZETTf224
-      is_lis: false
-      overlap:
-      - neve
-      - sotto
-      score: 6.2
-      titolo: 'Terremoto in Cina: corsa contro il tempo sotto la neve per salvare i dispersi'
-      url: https://youtu.be/L-1ZETTf224
   dossier/nucleare-l-allarme-che-speriamo:
     title: L'allarme che speriamo di non sentire mai
     url: /dossier/nucleare-l-allarme-che-speriamo/
@@ -15600,6 +16231,17 @@ pagine:
       url: https://youtu.be/OkEoPVutZr4
     - anchored:
       - esercitazione
+      canale: ingv-terremoti
+      id: qKfP_mrgJdc
+      is_lis: false
+      overlap:
+      - area
+      - esercitazione
+      score: 2.6
+      titolo: NEAMWave 2023 - Esercitazione per rischio tsunami nell'area Euro-Mediterranea. INGV-Alessandro Amato
+      url: https://youtu.be/qKfP_mrgJdc
+    - anchored:
+      - esercitazione
       canale: abili-a-proteggere
       id: jy4kGt-eFWg
       is_lis: false
@@ -15609,17 +16251,6 @@ pagine:
       score: 2.2
       titolo: Esercitazione TWIST 2013 - Evacuazione di un disabile uditivo dagli uffici comunali
       url: https://youtu.be/jy4kGt-eFWg
-    - anchored:
-      - esercitazione
-      canale: ingv-terremoti
-      id: qKfP_mrgJdc
-      is_lis: false
-      overlap:
-      - area
-      - esercitazione
-      score: 2.2
-      titolo: NEAMWave 2023 - Esercitazione per rischio tsunami nell'area Euro-Mediterranea. INGV-Alessandro Amato
-      url: https://youtu.be/qKfP_mrgJdc
     - anchored:
       - esercitazione
       canale: abili-a-proteggere
@@ -15774,22 +16405,24 @@ pagine:
       score: 7.2
       titolo: Come si forma un uragano? Il fenomeno visto dall'interno e la differenza con cicloni e tifoni
       url: https://youtu.be/Fio-Z7Urt7s
+  dossier/quando-l-industria-fa-paura:
+    title: Quando l'industria fa paura
+    url: /dossier/quando-l-industria-fa-paura/
+    video:
+    - anchored:
+      - seveso
+      canale: rai-news
+      id: Zh_2N7Wulus
+      is_lis: false
+      overlap:
+      - seveso
+      score: 2.0
+      titolo: 'L''acqua invade le cantine e le case: l''esondazione del Seveso, ondata di maltempo'
+      url: https://youtu.be/Zh_2N7Wulus
   dossier/quando-la-terra-trema:
     title: Quando la terra trema
     url: /dossier/quando-la-terra-trema/
     video:
-    - anchored:
-      - magnitudo
-      canale: solarino-sismologo
-      id: flNsUnquCis
-      is_lis: false
-      overlap:
-      - energia
-      - magnitudo
-      - meno
-      score: 3.6
-      titolo: Quanta energia in una magnitudo (bomba più, bomba meno...)
-      url: https://youtu.be/flNsUnquCis
     - anchored:
       - magnitudo
       canale: ingv-terremoti
@@ -15838,6 +16471,18 @@ pagine:
       score: 3.4
       titolo: Terremoti in pillole 28. Chi ha cambiato la magnitudo?
       url: https://youtu.be/TCALB5mhddU
+    - anchored:
+      - magnitudo
+      canale: solarino-sismologo
+      id: uOeqEtkG4Go
+      is_lis: false
+      overlap:
+      - intensità
+      - magnitudo
+      - terremoto
+      score: 3.4
+      titolo: La "forza" del terremoto. Intensità e magnitudo.
+      url: https://youtu.be/uOeqEtkG4Go
   dossier/quando-manca-l-acqua:
     title: Quando manca l'acqua
     url: /dossier/quando-manca-l-acqua/
@@ -15884,6 +16529,20 @@ pagine:
       score: 2.0
       titolo: 'Kit siccità: gestori di strutture turistiche IT'
       url: https://youtu.be/d3PnplO-uGI
+  dossier/quando-salta-la-corrente:
+    title: Quando salta la corrente
+    url: /dossier/quando-salta-la-corrente/
+    video:
+    - anchored:
+      - blackout
+      canale: rai-news
+      id: aG-JNELt430
+      is_lis: false
+      overlap:
+      - blackout
+      score: 2.0
+      titolo: 'Blackout a Mosca: la città senza internet'
+      url: https://youtu.be/aG-JNELt430
   dossier/quando-scoppia-il-temporale:
     title: Quando scoppia il temporale
     url: /dossier/quando-scoppia-il-temporale/
@@ -15919,6 +16578,16 @@ pagine:
       score: 2.0
       titolo: Chi ha paura dei temporali?
       url: https://youtu.be/kT-m1l4haIQ
+    - anchored:
+      - temporali
+      canale: rai-news
+      id: EDmg9jgqA6E
+      is_lis: false
+      overlap:
+      - temporali
+      score: 2.0
+      titolo: Temporali e burrasche dopo il grande caldo. Rimandato il Palio di Siena
+      url: https://youtu.be/EDmg9jgqA6E
   dossier/radon-il-nemico-invisibile:
     title: Il nemico invisibile che sale dal tufo
     url: /dossier/radon-il-nemico-invisibile/
@@ -16040,23 +16709,6 @@ pagine:
       score: 2.2
       titolo: Aquila 2009 - Terremoto Previsto?
       url: https://youtu.be/c7-9lNkA-y4
-  dossier/terra-dallo-spazio:
-    title: La Terra vista dallo spazio
-    url: /dossier/terra-dallo-spazio/
-    video:
-    - anchored:
-      - alluvione
-      - vista
-      canale: geopop
-      id: KZyAISKzqVc
-      is_lis: false
-      overlap:
-      - alluvione
-      - dell
-      - vista
-      score: 7.6
-      titolo: Cosa è successo realmente in Emilia-Romagna? Le cause dell'alluvione dal punto di vista scientifico
-      url: https://youtu.be/KZyAISKzqVc
   dossier/terremoto-visto-dallo-spazio:
     title: Il terremoto visto dallo spazio
     url: /dossier/terremoto-visto-dallo-spazio/
@@ -16130,15 +16782,15 @@ pagine:
     video:
     - anchored:
       - piena
-      canale: natgeo-italia
-      id: 87iroPg26Qk
+      canale: rai-news
+      id: 4G-UglcIAzA
       is_lis: false
       overlap:
       - piena
-      - sorge
-      score: 3.0
-      titolo: Nel crepuscolo artico, la luna piena sorge mentre un orso polare si muove tra le rocce
-      url: https://youtu.be/87iroPg26Qk
+      - roma
+      score: 2.4
+      titolo: Da Torino a Roma, l'Italia nella morsa di un caldo da piena estate. E in Europa non va meglio
+      url: https://youtu.be/4G-UglcIAzA
     - anchored:
       - tempesta
       canale: geopop
@@ -16159,6 +16811,16 @@ pagine:
       score: 2.0
       titolo: Una Super-Tempesta di Meteore in Arrivo?
       url: https://youtu.be/Z51K4zh0APg
+    - anchored:
+      - tempesta
+      canale: link4universe
+      id: dbtYw22YtLU
+      is_lis: false
+      overlap:
+      - tempesta
+      score: 2.0
+      titolo: Il Titanic "affondato" da una tempesta solare ?
+      url: https://youtu.be/dbtYw22YtLU
   dossier/vajont-la-diga-che-resse:
     title: La diga che resse, la montagna che cadde
     url: /dossier/vajont-la-diga-che-resse/
@@ -16247,18 +16909,6 @@ pagine:
       titolo: 'I vulcani lineari non hanno la forma a "cono": cosa sono, dove si trovano e le caratteristiche'
       url: https://youtu.be/SHl690TWTSo
     - anchored:
-      - vesuvio
-      - vulcano
-      canale: geopop
-      id: XAHnSyWIeOU
-      is_lis: false
-      overlap:
-      - vesuvio
-      - vulcano
-      score: 8.0
-      titolo: SAI CHE IN QUESTA IMMAGINE DEL VESUVIO CI SONO DUE VULCANI?
-      url: https://youtu.be/XAHnSyWIeOU
-    - anchored:
       - vulcano
       canale: dpc-gov
       id: _AYUUv69F3U
@@ -16269,6 +16919,17 @@ pagine:
       score: 7.0
       titolo: L'esercitazione nazionale di protezione civile sul rischio vulcanico – Esercitazione VULCANO 2022
       url: https://youtu.be/_AYUUv69F3U
+    - anchored:
+      - vulcano
+      canale: geopop
+      id: F33a_qlVLAQ
+      is_lis: false
+      overlap:
+      - forma
+      - vulcano
+      score: 7.0
+      titolo: Vulcani a scudo, perché si chiamano così e perché hanno quella forma "corta e chiatta"
+      url: https://youtu.be/F33a_qlVLAQ
   esercitazioni:
     title: Addestramento e buone pratiche
     url: /esercitazioni/
@@ -16306,7 +16967,7 @@ pagine:
       - area
       - esercitazione
       - rischio
-      score: 2.4
+      score: 2.8
       titolo: NEAMWave 2023 - Esercitazione per rischio tsunami nell'area Euro-Mediterranea. INGV-Alessandro Amato
       url: https://youtu.be/qKfP_mrgJdc
     - anchored:
@@ -16345,6 +17006,16 @@ pagine:
       score: 2.0
       titolo: Animazione spazio temporale sequenza sismica in Italia Centrale
       url: https://youtu.be/bIM2mW9y_Ik
+    - anchored:
+      - blackout
+      canale: rai-news
+      id: aG-JNELt430
+      is_lis: false
+      overlap:
+      - blackout
+      score: 2.0
+      titolo: 'Blackout a Mosca: la città senza internet'
+      url: https://youtu.be/aG-JNELt430
   facile-da-leggere/en:
     title: Easy to read — what to do in an emergency
     url: /facile-da-leggere/en/
@@ -16435,6 +17106,30 @@ pagine:
       url: https://youtu.be/Qobk6sTXalY
     - anchored:
       - evacuazione
+      canale: rai-news
+      id: _DbchVhWIzc
+      is_lis: false
+      overlap:
+      - anticipo
+      - evacuazione
+      - terra
+      score: 3.6
+      titolo: Astronauta malato rientra in anticipo sulla Terra nella prima evacuazione medica della NASA
+      url: https://youtu.be/_DbchVhWIzc
+    - anchored:
+      - caldo
+      - temporali
+      canale: rai-news
+      id: EDmg9jgqA6E
+      is_lis: false
+      overlap:
+      - caldo
+      - temporali
+      score: 3.2
+      titolo: Temporali e burrasche dopo il grande caldo. Rimandato il Palio di Siena
+      url: https://youtu.be/EDmg9jgqA6E
+    - anchored:
+      - evacuazione
       canale: abili-a-proteggere
       id: Ia_Uf9i6BTk
       is_lis: false
@@ -16455,29 +17150,6 @@ pagine:
       score: 3.0
       titolo: 'Covid-19: “Sì allo sport in montagna, ma quest’anno prima la prudenza”. Sicuri sulla Neve 2021'
       url: https://youtu.be/CyIq3dZGscc
-    - anchored:
-      - neve
-      canale: rai-news
-      id: L-1ZETTf224
-      is_lis: false
-      overlap:
-      - neve
-      - sotto
-      - terremoto
-      score: 2.6
-      titolo: 'Terremoto in Cina: corsa contro il tempo sotto la neve per salvare i dispersi'
-      url: https://youtu.be/L-1ZETTf224
-    - anchored:
-      - evacuazione
-      canale: abili-a-proteggere
-      id: jy4kGt-eFWg
-      is_lis: false
-      overlap:
-      - comunale
-      - evacuazione
-      score: 2.2
-      titolo: Esercitazione TWIST 2013 - Evacuazione di un disabile uditivo dagli uffici comunali
-      url: https://youtu.be/jy4kGt-eFWg
   formazione/easy-to-read-scuola:
     title: Easy-to-Read per le scuole
     url: /formazione/easy-to-read-scuola/
@@ -16661,6 +17333,17 @@ pagine:
     video:
     - anchored:
       - evacuazione
+      canale: rai-news
+      id: _DbchVhWIzc
+      is_lis: false
+      overlap:
+      - anticipo
+      - evacuazione
+      score: 7.0
+      titolo: Astronauta malato rientra in anticipo sulla Terra nella prima evacuazione medica della NASA
+      url: https://youtu.be/_DbchVhWIzc
+    - anchored:
+      - evacuazione
       canale: abili-a-proteggere
       id: Ia_Uf9i6BTk
       is_lis: false
@@ -16699,16 +17382,6 @@ pagine:
       score: 6.0
       titolo: Vesuvio - piano d'evacuazione pronto? Non è quello che dice la protezione civile. Facciamo chiarezza
       url: https://youtu.be/xwXlvUH1sa0
-    - anchored:
-      - evacuazione
-      canale: rai-news
-      id: Qobk6sTXalY
-      is_lis: false
-      overlap:
-      - evacuazione
-      score: 6.0
-      titolo: 'Grecia, Creta in fiamme: maxi incendio vicino a hotel, evacuazioni di massa'
-      url: https://youtu.be/Qobk6sTXalY
   formazione/kit-calamita-animali-domestici:
     title: Kit Calamità per animali domestici
     url: /formazione/kit-calamita-animali-domestici/
@@ -16857,6 +17530,17 @@ pagine:
     video:
     - anchored:
       - evacuazione
+      canale: rai-news
+      id: _DbchVhWIzc
+      is_lis: false
+      overlap:
+      - anticipo
+      - evacuazione
+      score: 3.0
+      titolo: Astronauta malato rientra in anticipo sulla Terra nella prima evacuazione medica della NASA
+      url: https://youtu.be/_DbchVhWIzc
+    - anchored:
+      - evacuazione
       canale: abili-a-proteggere
       id: Ia_Uf9i6BTk
       is_lis: false
@@ -16895,16 +17579,6 @@ pagine:
       score: 2.0
       titolo: Vesuvio - piano d'evacuazione pronto? Non è quello che dice la protezione civile. Facciamo chiarezza
       url: https://youtu.be/xwXlvUH1sa0
-    - anchored:
-      - evacuazione
-      canale: rai-news
-      id: Qobk6sTXalY
-      is_lis: false
-      overlap:
-      - evacuazione
-      score: 2.0
-      titolo: 'Grecia, Creta in fiamme: maxi incendio vicino a hotel, evacuazioni di massa'
-      url: https://youtu.be/Qobk6sTXalY
   formazione/kit-fragilita-vulnerabilita:
     title: Kit per persone fragili e bisogni specifici
     url: /formazione/kit-fragilita-vulnerabilita/
@@ -17129,6 +17803,17 @@ pagine:
     video:
     - anchored:
       - satellite
+      canale: link4universe
+      id: br3_vvHHpDY
+      is_lis: false
+      overlap:
+      - pericolo
+      - satellite
+      score: 2.2
+      titolo: 'Russia abbatte un satellite con un missile : pericolo per ISS e CSS'
+      url: https://youtu.be/br3_vvHHpDY
+    - anchored:
+      - satellite
       canale: ingv-vulcani
       id: -7lSBNfnToM
       is_lis: false
@@ -17167,16 +17852,6 @@ pagine:
       score: 2.0
       titolo: Etna, 18 febbraio 2021 – L’eruzione vista dal satellite (2)
       url: https://youtu.be/3oFaI9yE7nQ
-    - anchored:
-      - satellite
-      canale: ingv-vulcani
-      id: 5ReEp8UbRmU
-      is_lis: false
-      overlap:
-      - satellite
-      score: 2.0
-      titolo: Etna, 16 febbraio 2021 – L’eruzione vista dal satellite
-      url: https://youtu.be/5ReEp8UbRmU
   formazione/rischio-incendio/procedure-emergenza:
     title: Capitolo 5 — Procedure di emergenza
     url: /formazione/rischio-incendio/procedure-emergenza/
@@ -17384,6 +18059,34 @@ pagine:
       score: 2.0
       titolo: La Protezione Civile racconta il podcast DPC - Dove Parliamo di Clima con Filippo Thiery
       url: https://youtu.be/NukrIN8jnE4
+  kit-organizzazioni/attivita-commerciali:
+    title: Kit di emergenza per le attività commerciali
+    url: /kit-organizzazioni/attivita-commerciali/
+    video:
+    - anchored:
+      - blackout
+      canale: rai-news
+      id: aG-JNELt430
+      is_lis: false
+      overlap:
+      - blackout
+      score: 2.0
+      titolo: 'Blackout a Mosca: la città senza internet'
+      url: https://youtu.be/aG-JNELt430
+  kit-organizzazioni/condominio:
+    title: Kit di emergenza per il condominio
+    url: /kit-organizzazioni/condominio/
+    video:
+    - anchored:
+      - blackout
+      canale: rai-news
+      id: aG-JNELt430
+      is_lis: false
+      overlap:
+      - blackout
+      score: 2.0
+      titolo: 'Blackout a Mosca: la città senza internet'
+      url: https://youtu.be/aG-JNELt430
   laboratorio-meteo:
     title: 'Laboratorio meteo: gioca con i dati del clima'
     url: /laboratorio-meteo/
@@ -17557,14 +18260,14 @@ pagine:
     - anchored:
       - vulcano
       canale: geopop
-      id: XAHnSyWIeOU
+      id: pu4kSLGKGLA
       is_lis: false
       overlap:
-      - vesuvio
+      - fenomeno
       - vulcano
       score: 7.0
-      titolo: SAI CHE IN QUESTA IMMAGINE DEL VESUVIO CI SONO DUE VULCANI?
-      url: https://youtu.be/XAHnSyWIeOU
+      titolo: 'Il fenomeno del vulcano indonesiano di Kawah Ijen: perché la lava sembra blu?'
+      url: https://youtu.be/pu4kSLGKGLA
   manuale/41-modello-del-rischio:
     title: 'Il modello del rischio: pericolosità, vulnerabilità, esposizione'
     url: /manuale/41-modello-del-rischio/
@@ -17748,16 +18451,16 @@ pagine:
     url: /manuale/714-rischio-meteo-idrologico/
     video:
     - anchored:
-      - neve
+      - temporali
       canale: rai-news
-      id: L-1ZETTf224
+      id: EDmg9jgqA6E
       is_lis: false
       overlap:
-      - neve
-      - tempo
-      score: 6.2
-      titolo: 'Terremoto in Cina: corsa contro il tempo sotto la neve per salvare i dispersi'
-      url: https://youtu.be/L-1ZETTf224
+      - caldo
+      - temporali
+      score: 6.6
+      titolo: Temporali e burrasche dopo il grande caldo. Rimandato il Palio di Siena
+      url: https://youtu.be/EDmg9jgqA6E
     - anchored:
       - neve
       canale: cnsas
@@ -17924,7 +18627,7 @@ pagine:
       - ingv
       - rischio
       - tsunami
-      score: 9.8
+      score: 10.2
       titolo: NEAMWave 2023 - Esercitazione per rischio tsunami nell'area Euro-Mediterranea. INGV-Alessandro Amato
       url: https://youtu.be/qKfP_mrgJdc
     - anchored:
@@ -18002,6 +18705,20 @@ pagine:
       score: 2.2
       titolo: 'Covid-19: intervento in forra (prima parte), il protocollo del Soccorso Alpino e Speleologico'
       url: https://youtu.be/2_cShXyI5xE
+  manuale/718-rischio-industriale:
+    title: Il rischio chimico-industriale (Seveso)
+    url: /manuale/718-rischio-industriale/
+    video:
+    - anchored:
+      - seveso
+      canale: rai-news
+      id: Zh_2N7Wulus
+      is_lis: false
+      overlap:
+      - seveso
+      score: 6.0
+      titolo: 'L''acqua invade le cantine e le case: l''esondazione del Seveso, ondata di maltempo'
+      url: https://youtu.be/Zh_2N7Wulus
   manuale/719-rischio-nucleare-radiologico:
     title: Il rischio nucleare e radiologico
     url: /manuale/719-rischio-nucleare-radiologico/
@@ -18017,6 +18734,16 @@ pagine:
       score: 7.0
       titolo: 'Come sopravvivere a un''esplosione nucleare: guida tecnica per salvarsi da un attacco (ipotetico)'
       url: https://youtu.be/VNWX06NkitE
+    - anchored:
+      - nucleare
+      canale: geopop
+      id: edb77-kJMYY
+      is_lis: false
+      overlap:
+      - nucleare
+      score: 6.0
+      titolo: Il supercomputer industriale più potente al mondo studia (anche) la fusione nucleare ed è italiano
+      url: https://youtu.be/edb77-kJMYY
     - anchored:
       - nucleare
       canale: geopop
@@ -18047,16 +18774,6 @@ pagine:
       score: 6.0
       titolo: Il disastro nucleare di Fukushima - molto diverso da Chernobyl
       url: https://youtu.be/yoTTJ9BJYIM
-    - anchored:
-      - nucleare
-      canale: wired-italia
-      id: _rMxsOBvXVY
-      is_lis: false
-      overlap:
-      - nucleare
-      score: 6.0
-      titolo: Uno storico del nucleare risponde alle domande sulla guerra nucleare | Tech Support | Wired Italia
-      url: https://youtu.be/_rMxsOBvXVY
   manuale/720-rischio-idrico-siccita:
     title: 'Il rischio idrico: la siccità e la scarsità d''acqua'
     url: /manuale/720-rischio-idrico-siccita/
@@ -18118,18 +18835,6 @@ pagine:
     title: Mappe meteo professionali per l'Italia
     url: /mappe-meteo-professionali/
     video:
-    - anchored:
-      - corsa
-      - neve
-      canale: rai-news
-      id: L-1ZETTf224
-      is_lis: false
-      overlap:
-      - corsa
-      - neve
-      score: 4.0
-      titolo: 'Terremoto in Cina: corsa contro il tempo sotto la neve per salvare i dispersi'
-      url: https://youtu.be/L-1ZETTf224
     - anchored:
       - neve
       canale: cnsas
@@ -18198,13 +18903,13 @@ pagine:
     - anchored:
       - eruzioni
       canale: ingv-vulcani
-      id: iepV5CmURYo
+      id: KYI_yKWxsuU
       is_lis: false
       overlap:
       - eruzioni
       score: 2.0
-      titolo: ETNA | La ‘musica’ delle fontane di lava per monitorare le eruzioni
-      url: https://youtu.be/iepV5CmURYo
+      titolo: Eruzioni esplosive - L’impatto  (VolFilm)
+      url: https://youtu.be/KYI_yKWxsuU
   pittogrammi:
     title: Catalogo dei pittogrammi del sito
     url: /pittogrammi/
@@ -18259,6 +18964,20 @@ pagine:
       score: 2.0
       titolo: Giornata internazionale delle persone con disabilità
       url: https://youtu.be/b5W1-Cj7eu0
+  rischi-prevenzione/blackout:
+    title: Blackout e Interruzione Servizi
+    url: /rischi-prevenzione/blackout/
+    video:
+    - anchored:
+      - blackout
+      canale: rai-news
+      id: aG-JNELt430
+      is_lis: false
+      overlap:
+      - blackout
+      score: 6.0
+      titolo: 'Blackout a Mosca: la città senza internet'
+      url: https://youtu.be/aG-JNELt430
   rischi-prevenzione/dopo-emergenza:
     title: 'Dopo l''emergenza: cosa fare quando l''evento è passato'
     url: /rischi-prevenzione/dopo-emergenza/
@@ -18276,6 +18995,30 @@ pagine:
       score: 3.4
       titolo: 'Alluvione in Spagna: che cos’è il DANA, quando si verifica e perché è sempre più frequente'
       url: https://youtu.be/_CWX0_o09tY
+    - anchored:
+      - blackout
+      canale: rai-news
+      id: aG-JNELt430
+      is_lis: false
+      overlap:
+      - blackout
+      score: 2.0
+      titolo: 'Blackout a Mosca: la città senza internet'
+      url: https://youtu.be/aG-JNELt430
+  rischi-prevenzione/idee-sbagliate:
+    title: Biblioteca delle idee sbagliate
+    url: /rischi-prevenzione/idee-sbagliate/
+    video:
+    - anchored:
+      - blackout
+      canale: rai-news
+      id: aG-JNELt430
+      is_lis: false
+      overlap:
+      - blackout
+      score: 2.0
+      titolo: 'Blackout a Mosca: la città senza internet'
+      url: https://youtu.be/aG-JNELt430
   rischi-prevenzione/kit-emergenza:
     title: 'Kit di emergenza: casa, evacuazione e auto'
     url: /rischi-prevenzione/kit-emergenza/
@@ -18291,6 +19034,17 @@ pagine:
       score: 7.0
       titolo: Vesuvio - piano d'evacuazione pronto? Non è quello che dice la protezione civile. Facciamo chiarezza
       url: https://youtu.be/xwXlvUH1sa0
+    - anchored:
+      - evacuazione
+      canale: rai-news
+      id: _DbchVhWIzc
+      is_lis: false
+      overlap:
+      - evacuazione
+      - medica
+      score: 7.0
+      titolo: Astronauta malato rientra in anticipo sulla Terra nella prima evacuazione medica della NASA
+      url: https://youtu.be/_DbchVhWIzc
     - anchored:
       - evacuazione
       canale: rai-news
@@ -18323,16 +19077,6 @@ pagine:
       score: 6.0
       titolo: Esercitazione TWIST 2013 - Evacuazione di un disabile uditivo dagli uffici comunali
       url: https://youtu.be/jy4kGt-eFWg
-    - anchored:
-      - evacuazione
-      canale: geopop
-      id: HjhnA7sC1OU
-      is_lis: false
-      overlap:
-      - evacuazione
-      score: 6.0
-      titolo: PIANO DI EVACUAZIONE DEI CAMPI FLEGREI E VESUVIO - Intervista a chi li progetta
-      url: https://youtu.be/HjhnA7sC1OU
   rischi-prevenzione/maremoto:
     title: 'Maremoto: Cosa Fare al Mare'
     url: /rischi-prevenzione/maremoto/
@@ -18490,6 +19234,16 @@ pagine:
       score: 2.0
       titolo: Io non rischio Alluvione – Cosa sapere e cosa fare fin da subito
       url: https://youtu.be/pRNdk6d1tWg
+    - anchored:
+      - blackout
+      canale: rai-news
+      id: aG-JNELt430
+      is_lis: false
+      overlap:
+      - blackout
+      score: 2.0
+      titolo: 'Blackout a Mosca: la città senza internet'
+      url: https://youtu.be/aG-JNELt430
   rischi-prevenzione/rischio-idrogeologico:
     title: Rischio Idrogeologico
     url: /rischi-prevenzione/rischio-idrogeologico/
@@ -18516,6 +19270,16 @@ pagine:
       score: 2.0
       titolo: Chi ha paura dei temporali?
       url: https://youtu.be/kT-m1l4haIQ
+    - anchored:
+      - temporali
+      canale: rai-news
+      id: EDmg9jgqA6E
+      is_lis: false
+      overlap:
+      - temporali
+      score: 2.0
+      titolo: Temporali e burrasche dopo il grande caldo. Rimandato il Palio di Siena
+      url: https://youtu.be/EDmg9jgqA6E
   rischi-prevenzione/rischio-idrogeologico-facile:
     title: 'Alluvioni e frane: cosa fare (italiano semplice)'
     url: /rischi-prevenzione/rischio-idrogeologico-facile/
@@ -18597,6 +19361,20 @@ pagine:
       score: 3.0
       titolo: Io non rischio Incendi Boschivi – Domande e risposte
       url: https://youtu.be/pvk-P_5WBBw
+  rischi-prevenzione/rischio-industriale:
+    title: 'Rischio Chimico-Industriale: Cosa Fare'
+    url: /rischi-prevenzione/rischio-industriale/
+    video:
+    - anchored:
+      - seveso
+      canale: rai-news
+      id: Zh_2N7Wulus
+      is_lis: false
+      overlap:
+      - seveso
+      score: 2.0
+      titolo: 'L''acqua invade le cantine e le case: l''esondazione del Seveso, ondata di maltempo'
+      url: https://youtu.be/Zh_2N7Wulus
   rischi-prevenzione/rischio-nucleare-radiologico:
     title: 'Rischio Nucleare e Radiologico: Cosa Fare'
     url: /rischi-prevenzione/rischio-nucleare-radiologico/
@@ -18611,6 +19389,16 @@ pagine:
       score: 6.0
       titolo: 'Come sopravvivere a un''esplosione nucleare: guida tecnica per salvarsi da un attacco (ipotetico)'
       url: https://youtu.be/VNWX06NkitE
+    - anchored:
+      - nucleare
+      canale: geopop
+      id: edb77-kJMYY
+      is_lis: false
+      overlap:
+      - nucleare
+      score: 6.0
+      titolo: Il supercomputer industriale più potente al mondo studia (anche) la fusione nucleare ed è italiano
+      url: https://youtu.be/edb77-kJMYY
     - anchored:
       - nucleare
       canale: geopop
@@ -18641,20 +19429,22 @@ pagine:
       score: 6.0
       titolo: Il disastro nucleare di Fukushima - molto diverso da Chernobyl
       url: https://youtu.be/yoTTJ9BJYIM
-    - anchored:
-      - nucleare
-      canale: wired-italia
-      id: _rMxsOBvXVY
-      is_lis: false
-      overlap:
-      - nucleare
-      score: 6.0
-      titolo: Uno storico del nucleare risponde alle domande sulla guerra nucleare | Tech Support | Wired Italia
-      url: https://youtu.be/_rMxsOBvXVY
   rischi-prevenzione/rischio-sismico:
     title: 'Rischio Sismico: Cosa Fare'
     url: /rischi-prevenzione/rischio-sismico/
     video:
+    - anchored:
+      - scossa
+      canale: rai-news
+      id: RmDN-R7NJNk
+      is_lis: false
+      overlap:
+      - magnitudo
+      - scossa
+      - terremoto
+      score: 3.4
+      titolo: Terremoto in Myanmar, ecco cosa è successo nelle prime ore dalla scossa di magnitudo 7.7
+      url: https://youtu.be/RmDN-R7NJNk
     - anchored:
       - scossa
       canale: dpc-gov
@@ -18688,17 +19478,6 @@ pagine:
       score: 2.4
       titolo: Mirandola, i danni dopo la scossa del 29 maggio – Terremoto Emilia
       url: https://youtu.be/KjQSuaVrjlY
-    - anchored:
-      - scossa
-      canale: dpc-gov
-      id: beYhBfj9LoE
-      is_lis: false
-      overlap:
-      - scossa
-      - terremoto
-      score: 2.4
-      titolo: Sant'Agostino, i danni dopo la scossa del 20 maggio – Terremoto Emilia
-      url: https://youtu.be/beYhBfj9LoE
   rischi-prevenzione/rischio-vulcanico:
     title: 'Rischio Vulcanico (Colli Albani): Cosa Fare'
     url: /rischi-prevenzione/rischio-vulcanico/
@@ -18835,6 +19614,16 @@ pagine:
       titolo: Chi ha paura dei temporali?
       url: https://youtu.be/kT-m1l4haIQ
     - anchored:
+      - temporali
+      canale: rai-news
+      id: EDmg9jgqA6E
+      is_lis: false
+      overlap:
+      - temporali
+      score: 6.0
+      titolo: Temporali e burrasche dopo il grande caldo. Rimandato il Palio di Siena
+      url: https://youtu.be/EDmg9jgqA6E
+    - anchored:
       - grandine
       canale: geopop
       id: 9BeGPf1AX2Q
@@ -18858,6 +19647,16 @@ pagine:
       score: 6.0
       titolo: Chi ha paura dei temporali?
       url: https://youtu.be/kT-m1l4haIQ
+    - anchored:
+      - temporali
+      canale: rai-news
+      id: EDmg9jgqA6E
+      is_lis: false
+      overlap:
+      - temporali
+      score: 6.0
+      titolo: Temporali e burrasche dopo il grande caldo. Rimandato il Palio di Siena
+      url: https://youtu.be/EDmg9jgqA6E
     - anchored:
       - grandine
       canale: geopop
@@ -19231,7 +20030,7 @@ pagine:
       overlap:
       - earthquake
       - sismico
-      score: 3.2
+      score: 4.0
       titolo: Dove registriamo gli sciami sismici? Where do we record earthquake swarms?
       url: https://youtu.be/0GhmsBHH3XI
     - anchored:
