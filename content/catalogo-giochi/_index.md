@@ -136,6 +136,10 @@ Ogni segnale ISO 7010 di sicurezza si abbina al comportamento corretto. **[Apri 
 
 6 scene (scuola, cantiere, bosco, palestra, centro storico Genzano, palasport) + due modalità: Normale (la scritta del posto guida) o Esperto (deduci dal contesto). **[Apri la scheda →](/catalogo-giochi/posiziona-cartelli/)** · [Gioca subito →](/giochi/primaria/posiziona-cartelli/)
 
+### [Puzzle delle emergenze](/catalogo-giochi/puzzle-emergenze/)
+
+Otto scene illustrate da ricomporre con pezzi a incastro, da 4 a 64. Alla fine c'è un consiglio utile con la fonte ufficiale. **[Apri la scheda →](/catalogo-giochi/puzzle-emergenze/)** · [Gioca subito →](/giochi/primaria/puzzle-emergenze/)
+
 ### [Puzzle Scenari](/catalogo-giochi/puzzle-scenari/)
 
 Ricostruisci la scena per capire come si gestisce un'emergenza. **[Apri la scheda →](/catalogo-giochi/puzzle-scenari/)** · [Gioca subito →](/giochi/primaria/puzzle-scenari/)

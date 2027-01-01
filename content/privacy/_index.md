@@ -92,6 +92,7 @@ Alcune funzioni ricordano le tue scelte nella memoria locale del browser (*local
 - i numeri e le caselle spuntate nel [calcolatore della scorta per 72 ore](/calcolatore-scorta/);
 - l'ultimo dato ricevuto dalle schede del cruscotto, mostrato se la fonte non risponde;
 - il numero del nominativo scritto nelle pagine della [stampa 3D](/stampa-3d/), finché non scegli «Non ricordarlo più»;
+- un codice breve con l'ordine dell'ultima mescolata del [Puzzle delle emergenze](/giochi/primaria/puzzle-emergenze/), per non ripeterla nella partita dopo;
 - i capitoli del [libro che si esplora](/formazione/libro-che-si-esplora/) di cui hai già visto la risposta;
 - le lezioni segnate come lette e i corsi superati nell'[Accademia della prevenzione](/formazione/accademia/), con il punteggio e la data, finché non scegli «Azzera l'avanzamento di tutti i corsi».
 
