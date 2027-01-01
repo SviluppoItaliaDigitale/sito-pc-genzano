@@ -666,11 +666,11 @@ Quella notte hanno lavorato insieme ospedali, ambulanze, vigili del fuoco e volo
 
 Un palazzo si svuota dalle scale. Un ospedale no: molte persone non camminano e alcune non possono restare senza una macchina nemmeno pochi minuti. E dopo manca l'ospedale. A Tivoli i reparti sono tornati in funzione dopo circa sei mesi; il pronto soccorso ha richiesto ancora più tempo.
 
-> **Che cosa puoi fare tu.** Quando entri in un ospedale o in una casa di riposo, guarda dove sono le uscite. In caso di allarme segui il personale, non usare l'ascensore e non tornare indietro. Se hai un familiare ricoverato non correre lì: le strade servono alle ambulanze. Aspetta notizie dai canali ufficiali.
+> **Che cosa puoi fare tu.** Quando entri in un ospedale guarda dove sono le uscite. Se c'è un allarme mantieni la calma e segui le indicazioni del personale, che è addestrato per questo. Se sei un visitatore allontanati dall'uscita più vicina, senza ascensore e senza iniziative personali. Se sei ricoverato e non puoi lasciare il reparto, resta nella stanza, fatti vedere dalla finestra e aspetta la squadra che ti porterà fuori.
 
 ---
 
-Fonti del capitolo: [Regione Lazio, la riapertura dei reparti](https://www.regione.lazio.it/notizie/Sanita-riattivati-reparti-servizi-ospedale-San-Giovanni-Evangelista-Tivoli) · [Regione Lazio, l'incendio e i soccorsi](https://regione.lazio.it/notizie/incendio-ospedale-di-tivoli-il-presidente-rocca-grande-tragedia-ci-stringiamo-ai-familiari-delle-vittime-e-all-intera-comunita-colpita) · [ASL Roma 5](https://www.aslroma5.it/incendio-ha-colpito-il-po-di-tivoli/). I consigli sono del nostro Gruppo.
+Fonti del capitolo: [Regione Lazio, la riapertura dei reparti](https://www.regione.lazio.it/notizie/Sanita-riattivati-reparti-servizi-ospedale-San-Giovanni-Evangelista-Tivoli) · [Regione Lazio, l'incendio e i soccorsi](https://regione.lazio.it/notizie/incendio-ospedale-di-tivoli-il-presidente-rocca-grande-tragedia-ci-stringiamo-ai-familiari-delle-vittime-e-all-intera-comunita-colpita) · [ASL Roma 5](https://www.aslroma5.it/incendio-ha-colpito-il-po-di-tivoli/) · [ASL CN2 Alba-Bra, l'ABC delle emergenze per degenti e visitatori (PDF)](https://aslcn2.it/media/2014/06/ABC-delle-emergenze.pdf).
 {{< /dossier-tavola >}}
 
 {{< dossier-tavola id="pandemie" n="24" famiglia="Quando serve aiuto a tutti insieme" titolo="Pandemie: l’emergenza che non finisce dopo una notte" caso="COVID-19, Italia, 2020" tavola="22-pandemia" >}}
