@@ -26,9 +26,9 @@ social_punti:
 
 Con l'autunno tornano le piogge intense. Abbiamo preparato un **video di circa due minuti** su cosa fare prima, durante e dopo un'alluvione: in casa, all'aperto e in auto.
 
-Il video ha una voce che legge e i sottotitoli sempre visibili, così si capisce anche senza audio. Il testo di questa pagina è aggiornato: dove è diverso dal video, segui quello che leggi qui.
+Il video ha una voce che legge e i sottotitoli sempre visibili, così si capisce anche senza audio.
 
-**Aggiornamento del 31 dicembre 2026.** Su gas e corrente vale una precauzione in più rispetto al video. Chiudi il gas e stacca la corrente solo se puoi farlo senza rischi e con mani e piedi asciutti. Se c'è acqua vicino al contatore o al quadro, o lungo il percorso, lasciali stare e sali ai piani alti.
+**Aggiornamento del 1° gennaio 2027.** Il video è stato rifatto: ora dice di chiudere gas e corrente solo se il quadro è all'asciutto e lo raggiungi senza rischi, con mani e piedi asciutti. Vale anche per la valvola del gas. Altrimenti sali ai piani alti. Se hai scaricato la versione di settembre, sostituiscila con questa.
 
 {{< video src="/video/2026-09-25-alluvione-forti-piogge-video.mp4"
           poster="/video/2026-09-25-alluvione-forti-piogge-video-poster.webp"
@@ -57,7 +57,9 @@ Non dormire nei seminterrati. Se devi spostarti, scegli un percorso lontano dall
 
 **Non scendere in cantina o in garage per salvare le tue cose: rischi la vita.** Sali ai piani alti, senza usare l'ascensore.
 
-Chiudi il gas e stacca la corrente solo se puoi farlo senza rischi e con mani e piedi asciutti. Se c'è acqua vicino al contatore o al quadro, o lungo il percorso, lasciali stare e sali ai piani alti. Se sei in pericolo, chiama il 112.
+Chiudi il gas e stacca la corrente solo se puoi farlo senza rischi e con mani e piedi asciutti. Se c'è acqua vicino alla valvola del gas, al contatore o al quadro, o lungo il percorso, lasciali stare e sali ai piani alti. Se sei in pericolo, chiama il 112.
+
+Nel disegno la leva del gas **di traverso** rispetto al tubo vuol dire chiuso, come nelle comuni valvole a sfera: se la tua è diversa, impara prima come si chiude.
 
 Non bere l'acqua del rubinetto: potrebbe essere contaminata.
 
@@ -68,7 +70,7 @@ Non bere l'acqua del rubinetto: potrebbe essere contaminata.
 - Non usare l'auto: pochi centimetri d'acqua possono farti perdere il controllo o spegnere il motore.
 - Evita sottopassi, argini e ponti.
 
-Aiuta gli anziani e le persone con disabilità del tuo palazzo. Usa poco il cellulare: le linee libere servono ai soccorsi.
+Se puoi farlo senza rischi, aiuta gli anziani e le persone con disabilità del tuo palazzo. Usa poco il cellulare: le linee libere servono ai soccorsi.
 
 ## Dopo
 
@@ -80,7 +82,9 @@ Genzano di Roma è nella **Zona di allerta F**: quando leggi un'allerta, guarda 
 
 ## Dove trovi il video
 
-Il video è anche nella pagina [Rischio idrogeologico](/rischi-prevenzione/rischio-idrogeologico/). Per ora non si può scaricare dalle [Risorse pronte](/risorse-pronte/): va corretta un'indicazione, spiegata nell'aggiornamento in alto.
+Il video è anche nella pagina [Rischio idrogeologico](/rischi-prevenzione/rischio-idrogeologico/). Dalle [Risorse pronte](/risorse-pronte/) lo scarichi in due formati: verticale per il telefono, orizzontale per computer, televisione e incontri.
+
+Voce sintetica: modello distribuito con licenza Coqui Public Model License ([testo della licenza](https://huggingface.co/coqui/XTTS-v2/blob/main/LICENSE.txt)).
 
 Per i colori dell'allerta ci sono i due video dell'articolo [Allerta meteo in due video](/comunicazioni/2026-09-23-allerta-meteo-colori-cosa-fare-video/).
 

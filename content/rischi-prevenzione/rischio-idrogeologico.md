@@ -10,7 +10,7 @@ toc: true
 # Schema.org HowTo — 3 step PRIMA/DURANTE/DOPO per rich result Google.
 # Aggiunto 12 maggio 2026.
 howto_prima: "Informati sullo stato di allerta consultando la pagina Allerte Meteo. Verifica che tombini e caditoie vicino casa siano liberi da foglie e detriti. Metti in sicurezza auto e beni che si trovano in locali interrati o a rischio allagamento. Non lasciare oggetti di valore in cantine o garage a rischio. Tieni pronto il kit di emergenza. Individua le zone più sicure dell'abitazione (i piani alti)."
-howto_durante: "Se sei in casa, chiudi il gas e stacca la corrente solo se puoi farlo senza rischi, con mani e piedi asciutti; se l'acqua è già vicina al contatore o al quadro, non avvicinarti. Spostati ai piani alti della casa. NON scendere mai in cantine, garage o locali interrati. Tieni chiuse le porte che danno verso i locali più bassi per rallentare l'ingresso dell'acqua. Se sei all'aperto, allontanati dai corsi d'acqua, dai fossi, dai ponti e dalle zone depresse. Non attraversare mai strade allagate, né a piedi né in auto."
+howto_durante: "Se sei in casa, chiudi il gas e stacca la corrente solo se puoi farlo senza rischi, con mani e piedi asciutti; se l'acqua è già vicina alla valvola del gas, al contatore o al quadro, non avvicinarti. Spostati ai piani alti della casa. NON scendere mai in cantine, garage o locali interrati. Tieni chiuse le porte che danno verso i locali più bassi per rallentare l'ingresso dell'acqua. Se sei all'aperto, allontanati dai corsi d'acqua, dai fossi, dai ponti e dalle zone depresse. Non attraversare mai strade allagate, né a piedi né in auto."
 howto_dopo: "Non rientrare in casa finché le autorità non lo autorizzano. Non entrare in locali allagati dove sono presenti impianti elettrici. Bevi l'acqua del rubinetto solo se ordinanze o avvisi del Comune non lo vietano. Fai attenzione alle strade che potrebbero essere state danneggiate o rese scivolose dal fango. Segnala al 112 situazioni di pericolo (smottamenti, strade interrotte, persone in difficoltà). Fotografa i danni prima di pulire: le foto possono servire per la segnalazione dei danni al Comune. Non mangiare cibi che sono stati a contatto con l'acqua dell'alluvione. Prima di riattivare gas e impianto elettrico, se necessario chiedi il parere di un tecnico."
 versione_facile: "rischio-idrogeologico-facile"
 ---
@@ -18,7 +18,7 @@ Il rischio idrogeologico riguarda alluvioni, allagamenti, frane e smottamenti. P
 
 {{< emergenza-ora >}}
 
-**Aggiornamento del 31 dicembre 2026.** Chiudi il gas e stacca la corrente solo se puoi farlo senza rischi e con mani e piedi asciutti. Se c'è acqua vicino al contatore o al quadro, o lungo il percorso, lasciali stare e sali ai piani alti.
+**Gas e corrente.** Chiudi il gas e stacca la corrente solo se puoi farlo senza rischi e con mani e piedi asciutti. Se c'è acqua vicino alla valvola del gas, al contatore o al quadro, o lungo il percorso, lasciali stare e sali ai piani alti.
 
 {{< video src="/video/2026-09-25-alluvione-forti-piogge-video.mp4"
           poster="/video/2026-09-25-alluvione-forti-piogge-video-poster.webp"
@@ -41,17 +41,19 @@ Con l'allerta, non dormire nei seminterrati. Se devi spostarti, scegli un percor
 
 Se l'acqua arriva, non scendere in cantina o in garage per salvare le tue cose: rischi la vita. Sali ai piani alti, senza ascensore.
 
-Se l'acqua entra in casa e puoi farlo senza rischi, chiudi il gas e stacca la corrente, ma non toccare gli impianti con mani o piedi bagnati. Non bere l'acqua del rubinetto: potrebbe essere contaminata.
+Chiudi gas e corrente solo se il quadro è all'asciutto e lo raggiungi senza rischi, con mani e piedi asciutti. Altrimenti sali. Non bere l'acqua del rubinetto: potrebbe essere contaminata.
 
 Se sei all'aperto, allontanati dall'acqua: per la velocità con cui scorre, anche pochi centimetri possono farti cadere. Raggiungi un punto più alto, lontano da pendii e scarpate che possono franare.
 
 Non usare l'auto: pochi centimetri d'acqua possono farti perdere il controllo o spegnere il motore. Evita sottopassi, argini e ponti.
 
-Aiuta gli anziani e le persone con disabilità del tuo palazzo. Usa poco il cellulare: le linee libere servono ai soccorsi.
+Se puoi farlo senza rischi, aiuta gli anziani e le persone con disabilità del tuo palazzo. Usa poco il cellulare: le linee libere servono ai soccorsi.
 
 Dopo, segui le indicazioni delle autorità prima di rientrare o spalare il fango. Stai lontano dalle strade allagate: possono nascondere buche e tombini aperti. Bevi l'acqua del rubinetto solo se il Comune non lo vieta.
 
 Segui solo le fonti ufficiali. Genzano di Roma è nella zona di allerta F. In emergenza chiama il 112.
+
+Voce sintetica: modello distribuito con licenza Coqui Public Model License ([testo della licenza](https://huggingface.co/coqui/XTTS-v2/blob/main/LICENSE.txt)).
 
 </details>
 
@@ -148,7 +150,7 @@ Come riconoscere i segnali di una frana e che cosa fare se la terra si muove: lo
 ## <i class="bi bi-exclamation-triangle-fill text-primary me-2" aria-hidden="true"></i>Cosa fare DURANTE l'evento {#cosa-fare-durante}
 **Se sei in casa:**
 
-- Chiudi il gas e stacca la corrente solo se puoi farlo senza rischi, con mani e piedi asciutti; se l'acqua è già vicina al contatore o al quadro, non avvicinarti.
+- Chiudi il gas e stacca la corrente solo se puoi farlo senza rischi, con mani e piedi asciutti; se l'acqua è già vicina alla valvola del gas, al contatore o al quadro, non avvicinarti.
 - **Spostati ai piani alti** della casa.
 - **Non scendere mai** in cantine, garage o locali interrati.
 - Tieni chiuse le porte verso i locali più bassi per rallentare l'ingresso dell'acqua.
