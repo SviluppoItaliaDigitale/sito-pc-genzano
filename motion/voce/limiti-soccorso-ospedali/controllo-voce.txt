@@ -2,8 +2,10 @@
 DA RIASCOLTARE   0.25 parole 1.00 fonemi 0.96 | Un palazzo si svuota dalle
 scale. Un ospedale, no.
       fonemi: svuota: U→∅; svuota: ∅→l; no: ∅→h
-DA RIASCOLTARE   5.09 parole 1.00 fonemi 0.97 | La sera dell’8 dicembre
+DA RIASCOLTARE   5.09 parole 0.89 fonemi 0.97 | La sera dell’8 dicembre
 2023 un incendio colpisce
+      sentito: la sera del 8 dicembre 2023 un incendio colpisce
+      differenze: [(['dell'], ['del'])]
       fonemi: incendio: ʧ→ʃ
 DA RIASCOLTARE   9.13 parole 1.00 fonemi 0.95 | l’ospedale di Tivoli. Tre
 persone perdono la vita.
@@ -29,9 +31,8 @@ letto, con le cure giuste.
 DA RIASCOLTARE  39.78 parole 1.00 fonemi 0.98 | Quando entri in un ospedale, guarda
 dove sono le uscite di sicurezza.
       fonemi: sicurezza: a→E
-DA RIASCOLTARE  44.36 parole 1.00 fonemi 0.97 | Se vedi fumo o fiamme,
+OK   44.36 parole 1.00 fonemi 0.99 | Se vedi fumo o fiamme,
 avvisa subito il personale.
-      fonemi: il: I→E
 DA RIASCOLTARE  48.14 parole 0.97 fonemi 0.95 | Se viene dato l’ordine di uscire,
 raggiungi l’uscita di sicurezza che ti
       sentito: Se viene dato l 'ordine di uscire, raggiungi l 'uscita di sicurezza che ti indica.
@@ -41,7 +42,7 @@ Senza correre e senza usare gli ascensori.
       sentito: ti indica il personale, se è praticabile, senza correre e senza usare gli ascensori.
       differenze: [([], ['ti'])]
       fonemi: indica: ∅→d; Senza: ʦ→S; correre: RE→∅; usare: E→I
-OK   59.58 parole 1.00 fonemi 1.00 | Non attraversare il fumo: se la via
+OK   59.58 parole 1.00 fonemi 0.99 | Non attraversare il fumo: se la via
 è bloccata, avvisa il personale.
 DA RIASCOLTARE  64.47 parole 1.00 fonemi 0.95 | Se sei ricoverato e non
 riesci a muoverti da solo,
@@ -53,8 +54,8 @@ DA RIASCOLTARE  71.45 parole 0.89 fonemi 0.95 | Se l’incendio è nella tua sta
       sentito: Se l 'incendio è nella tua stanza, e poi...
       differenze: [(['puoi'], ['poi'])]
       fonemi: puoi: U→∅
-DA RIASCOLTARE  74.15 parole 0.94 fonemi 0.91 | farlo in sicurezza,
+DA RIASCOLTARE  74.15 parole 0.94 fonemi 0.88 | farlo in sicurezza,
 esci e chiudi la porta.
       sentito: Puoi farlo in sicurezza. Esci e chiudi la porta.
       differenze: [([], ['puoi'])]
-      fonemi: farlo: ∅→pO; sicurezza: ∅→It; esci: ∅→S
+      fonemi: farlo: ∅→pO; sicurezza: ∅→It; esci: ∅→S; porta: ∅→pa

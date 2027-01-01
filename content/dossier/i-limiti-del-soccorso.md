@@ -540,7 +540,7 @@ In Italia non ci sono più centrali nucleari in funzione. Entro 200 chilometri d
 
 Il rapporto dell'AIEA racconta squadre ostacolate da macerie, buio, nuove scosse e allarmi maremoto. E dalle radiazioni: per questo alcune azioni non si poterono fare in tempo. Il centro di emergenza, a 5 chilometri, dovette essere evacuato anch'esso.
 
-> **Che cosa puoi fare tu.** Se le autorità chiedono di restare al chiuso, chiudi porte e finestre e spegni i condizionatori che prendono aria da fuori. Non metterti in viaggio. Se eri fuori, togli i vestiti esterni e fai la doccia. Non andare a prendere i bambini a scuola, a meno che non te lo dicano: lì sono protetti. Non comprare pastiglie di iodio per conto tuo. Servono solo in alcuni casi e le distribuiscono le autorità.
+> **Che cosa puoi fare tu.** Se le autorità chiedono di restare al chiuso, chiudi porte e finestre e spegni condizionatori, ventilazione e prese d'aria esterne. Non metterti in viaggio. Se eri fuori, togli vestiti e scarpe e chiudili bene in un sacchetto di plastica, lontano da persone e animali. Poi fai la doccia con acqua e sapone. Non andare a prendere i bambini a scuola, a meno che non te lo dicano: lì sono protetti. Non comprare pastiglie di ioduro di potassio per conto tuo. Servono solo in alcuni casi e solo se lo dispongono le autorità sanitarie.
 
 ---
 

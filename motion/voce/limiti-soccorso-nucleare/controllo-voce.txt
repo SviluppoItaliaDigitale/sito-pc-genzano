@@ -1,0 +1,56 @@
+== 2027-03-16-limiti-soccorso-nucleare-video.mp4
+DA RIASCOLTARE   0.25 parole 1.00 fonemi 0.97 | In alcuni luoghi un soccorritore
+può restare solo pochi minuti.
+      fonemi: soccorritore: O→∅; può: U→∅
+DA RIASCOLTARE   4.35 parole 0.97 fonemi 0.95 | L’11 marzo 2011 un terremoto e un
+maremoto mettono fuori uso la centrale di
+      sentito: L '11 marzo 2011 un terremoto e un maremoto mettono fuori uso la centrale di fuoco.
+      differenze: [([], ['fuoco'])]
+      fonemi: 2011: ʧI→∅; maremoto: O→a; di: ∅→f
+DA RIASCOLTARE   9.97 parole 0.83 fonemi 0.93 | Fukushima, in Giappone. Più di centomila
+persone devono lasciare le case.
+      sentito: di Fukushima, in Giappone. Più di 100 .000 persone devono lasciare le case.
+      differenze: [([], ['di']), (['centomila'], ['cento', 'zero'])]
+      fonemi: Fukushima: ∅→lEdI; Fukushima: U→O; Più: p→k
+DA RIASCOLTARE  15.78 parole 1.00 fonemi 0.94 | Le squadre lavorano fra macerie,
+buio, allarmi e nuove scosse.
+      fonemi: lavorano: v→b; macerie: ʧ→ʃ; nuove: U→∅
+OK   21.06 parole 1.00 fonemi 0.98 | E le radiazioni, che non si vedono,
+impediscono di fare in tempo alcune azioni.
+DA RIASCOLTARE  26.90 parole 1.00 fonemi 0.97 | Contano la distanza, il tempo
+e i muri che fanno da schermo.
+      fonemi: distanza: ʦ→S
+DA RIASCOLTARE  31.14 parole 1.00 fonemi 0.98 | In Italia non ci sono più
+centrali nucleari in funzione.
+      fonemi: funzione: ʦ→S
+DA RIASCOLTARE  35.96 parole 1.00 fonemi 0.96 | Ma un piano nazionale prevede che cosa
+fare se succede qualcosa all’estero.
+      fonemi: prevede: E→I; se: E→I
+DA RIASCOLTARE  40.58 parole 0.94 fonemi 0.99 | Se le autorità chiedono
+di restare al chiuso,
+      sentito: Se le autorità chiedono di restare al chiuso, chiuso.
+      differenze: [([], ['chiuso'])]
+      fonemi: chiuso: ∅→k
+DA RIASCOLTARE  44.24 parole 1.00 fonemi 0.99 | chiudi porte e finestre, e spegni
+condizionatori e ventilazione.
+      fonemi: chiudi: I→∅
+DA RIASCOLTARE  48.93 parole 1.00 fonemi 0.96 | Non metterti in viaggio e non andare
+a prendere i bambini a scuola,
+      fonemi: prendere: E→ə
+OK   52.65 parole 1.00 fonemi 1.00 | a meno che non te lo
+dicano: lì sono protetti.
+DA RIASCOLTARE  56.01 parole 0.80 fonemi 0.89 | Se eri fuori, e le autorità lo indicano,
+      sentito: Seri fuori e le autorità lo indicano
+      differenze: [(['se', 'eri'], ['seri'])]
+      fonemi: Se: ∅→Eh; fuori: O→a; autorità: ∅→d
+DA RIASCOLTARE  58.69 parole 0.85 fonemi 0.92 | togli vestiti e scarpe, chiudili
+in un sacco e fai la doccia.
+      sentito: togli i vestiti e scarpe, chiudi lì in un sacco e fai la doccia.
+      differenze: [([], ['i']), (['chiudili'], ['chiudi', 'li'])]
+      fonemi: togli: ∅→kaNO; togli: ʎ→∅; vestiti: t→d
+DA RIASCOLTARE  62.66 parole 1.00 fonemi 0.97 | Non prendere pastiglie
+di iodio per conto tuo:
+      fonemi: tuo: ∅→SE
+DA RIASCOLTARE  65.86 parole 1.00 fonemi 0.95 | servono solo in alcuni casi, e solo
+se lo dicono le autorità sanitarie.
+      fonemi: sanitarie: E→aNINI
