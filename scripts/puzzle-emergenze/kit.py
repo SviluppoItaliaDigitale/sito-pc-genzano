@@ -169,6 +169,8 @@ def banda(p, q, t, w, lar, c):
 
 def mano(x, y, ang, tipo='aperta', c='#f2c6a0', sc=1, pollice=-1):
     """Mano con cinque dita distinte. L'asse x va verso la punta delle dita; «pollice» dice da che lato sta."""
+    if tipo == 'nessuna':
+        return ''
     om = scuro(c, .34)
     v = pollice
 
@@ -188,6 +190,17 @@ def mano(x, y, ang, tipo='aperta', c='#f2c6a0', sc=1, pollice=-1):
     # un dito alla volta, bordo e colore: così restano distinti anche quando sono accostati
     s += ''.join(linea(p, om, w + 1.5) + linea(p, c, w) for p, w in dita)
     return gr(s, x, y, sc, ang)
+
+
+def mani_rcp(x, y, c='#f2c6a0', sc=1):
+    """Le due mani della rianimazione: una sull'altra, dita intrecciate e rivolte verso chi guarda, pollici verso l'interno. (x, y) è il calcagno della mano sotto."""
+    def d(pt, w, k):
+        return linea(pt, scuro(k, .36), w + 1.5) + linea(pt, k, w)
+    sotto, om = scuro(c, .12), scuro(c, .36)
+    s = ''.join(d([(a, 8), (a * 1.12, 25 - abs(a) * .25)], 4.3, sotto) for a in (-9.6, -4.4, .8, 6)) + d([(-6, 1), (-13.5, 8)], 4.6, sotto)
+    s += rett(-9.6, -7, 19.2, 18, om, 6) + rett(-8.8, -6.2, 17.6, 16.4, c, 5.4)
+    s += ''.join(d([(a, 7), (a * 1.1, 18.5 - abs(a) * .2)], 4.3, c) for a in (-7, -1.8, 3.4, 8.6)) + d([(6, 0), (13.5, 6.5)], 4.6, c)
+    return gr(s, x, y, sc)
 
 
 CAPELLI = {'nero': '#2a2326', 'bruno': '#4a3226', 'castano': '#7a4f2f', 'biondo': '#d9a441', 'rosso': '#a8482a', 'grigio': '#b9bcc2', 'bianco': '#eceef1'}
@@ -887,7 +900,7 @@ def ambulanza(x, y, s=1, flip=False, c='#f7ee86', c2='#1f9fd8', c3='#003f85', ro
     return gr(b, x + (620 * s if flip else 0), y, s, flip=flip)
 
 
-def barella(x, y, s=1, telo='#1f7fc0', paziente='', flip=False):
+def barella(x, y, s=1, telo='#1f7fc0', paziente='', flip=False, cinture=(150, 236)):
     """Barella con ruote e schienale alzato; il paziente ha la testa a sinistra e le cinture allacciate."""
     f = ombra(150, 4, 190, 12, .4)
     f += linea([(60, -14), (196, -86)], '#8793a0', 9) + linea([(240, -14), (104, -86)], '#aab5c0', 9) + linea([(46, -18), (256, -18)], '#8793a0', 8)
@@ -895,7 +908,7 @@ def barella(x, y, s=1, telo='#1f7fc0', paziente='', flip=False):
     f += P('M92 -98L2 -168Q-8 -178 4 -184L18 -184L118 -112L312 -112Q320 -112 320 -104L320 -98Z', '#2b4a78') + P('M96 -110L12 -178Q24 -188 36 -180L126 -118L312 -118Q318 -116 316 -110Z', '#e9f1f7')
     f += paziente
     f += P('M110 -132C140 -158 180 -156 214 -148C260 -152 296 -146 312 -128L316 -108L112 -108Z', scuro(telo, .18)) + P('M110 -134C140 -158 180 -156 214 -150C254 -152 290 -148 306 -132C250 -124 170 -124 112 -116Z', telo)
-    f += ''.join(P(f'M{k} {-152 + j}Q{k + 9} -130 {k + 4} -104', 'none', s='#22262e', w=7) + rett(k + 1, -134, 13, 10, '#c8ced6', 2) for k, j in ((150, -2), (236, 2)))
+    f += ''.join(P(f'M{k} {-152 + j}Q{k + 9} -130 {k + 4} -104', 'none', s='#22262e', w=7) + rett(k + 1, -134, 13, 10, '#c8ced6', 2) for k, j in ((k, -2 if k < 200 else 2) for k in cinture))
     f += linea([(96, -128), (186, -128)], '#c8ced6', 5) + linea([(104, -128), (104, -98)], '#c8ced6', 4) + linea([(178, -128), (178, -98)], '#c8ced6', 4)
     return gr(f, x + (300 * s if flip else 0), y, s, flip=flip)
 

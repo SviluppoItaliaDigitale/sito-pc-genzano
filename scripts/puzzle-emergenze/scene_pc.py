@@ -14,6 +14,13 @@ CASCO = {'copri': 'casco', 'copri_c': '#f4f6f8'}
 CASCOR = {'copri': 'casco', 'copri_c': '#d3202a'}
 
 
+def ritaglio(x, y, w, h, dentro):
+    """Mostra solo la parte di disegno che cade nel rettangolo."""
+    i = f'c{len(kit_defs())}'
+    kit_defs().append(f'<clipPath id="{i}"><rect x="{x}" y="{y}" width="{w}" height="{h}"/></clipPath>')
+    return f'<g clip-path="url(#{i})">{dentro}</g>'
+
+
 def vol(x, y, s=1, t=None, extra=None, **k):
     return persona(x, y, s, abito={**DIV, **(extra or {})}, t={**(t or {})}, **k)
 
@@ -115,8 +122,8 @@ def terremoto():
         return persona(x, y, sc, flip, 'l', anca=(-10, -36), collo=(26, -112), gs=((38, -34), (4, -11), 0, 1), gd=((46, -30), (12, -10), 0, 1), **k)
     s += ombra(800, 1108, 470, 40, .45)
     s += rett(398, 800, 40, 268, '#5f3c22', 5) + rett(1162, 800, 40, 268, '#5f3c22', 5)
-    s += sotto(528, 1086, 1.32, False, abito={'maglia': '#3a78b0', 'pant': '#33476b', 'pelle': PELLI[1]}, t={'cap': 'nero', 'sg': .5, 'umore': 'attento', 'rot': 12}, bd=((66, -84), (98, -66), 'piatta', 8, -1), bs=((-20, -82), (-62, -98), 'presa', 190, 1))
-    s += sotto(1078, 1086, 1.3, True, abito={'maglia': '#e0ad3e', 'pant': '#7a4a5c', 'pelle': PELLI[0]}, t={'taglio': 'coda', 'cap': 'castano', 'sg': .5, 'umore': 'attento', 'rot': 12}, bs=((-20, -82), (-62, -96), 'presa', 190, 1), bd=((58, -74), (82, -50), 'piatta', 24, -1))
+    s += sotto(528, 1086, 1.32, False, abito={'maglia': '#3a78b0', 'pant': '#33476b', 'pelle': PELLI[1]}, t={'cap': 'nero', 'sg': .5, 'umore': 'attento', 'rot': 12}, bd=((88, -132), (64, -172), 'piatta', -152, -1), bs=((-36, -84), (-76, -92), 'presa', 190, 1))
+    s += sotto(1078, 1086, 1.3, True, abito={'maglia': '#e0ad3e', 'pant': '#7a4a5c', 'pelle': PELLI[0]}, t={'taglio': 'coda', 'cap': 'castano', 'sg': .5, 'umore': 'attento', 'rot': 12}, bs=((-36, -84), (-76, -92), 'presa', 190, 1), bd=((88, -132), (64, -172), 'piatta', -152, -1))
     s += persona(765, 1092, 1.02, False, 'f', anca=(0, -34), collo=(4, -108), larg=58, abito={'maglia': '#4e8f57', 'pant': '#3b4d77', 'pelle': PELLI[1]}, t={'taglio': 'ricci', 'cap': 'nero', 'umore': 'attento', 'pelle': PELLI[1], 'sc': 1.06}, gs=((-44, -42), (-18, -12), 0, -1), gd=((46, -42), (20, -12), 0, 1), bs=((-50, -128), (-24, -160), 'piatta', -50, 1), bd=((56, -128), (34, -160), 'piatta', -130, -1))
     s += persona(884, 1094, .92, False, 'f', anca=(0, -34), collo=(-4, -108), larg=56, abito={'maglia': '#d9607a', 'pant': '#f0e6d0', 'pelle': PELLI[0]}, t={'taglio': 'lungo', 'cap': 'biondo', 'umore': 'attento', 'sc': 1.08}, gs=((-44, -42), (-18, -12), 0, -1), gd=((46, -42), (20, -12), 0, 1), bs=((-50, -128), (-28, -158), 'piatta', -50, 1), bd=((50, -128), (26, -158), 'piatta', -130, -1))
     s += gatto(652, 1122, .85)
@@ -167,14 +174,14 @@ def incendio():
     # vasca pieghevole piena d'acqua
     s += ombra(860, 1044, 270, 26, .4) + P('M612 900C606 980 620 1020 640 1034C760 1066 960 1066 1080 1034C1100 1020 1114 980 1108 900Z', '#b82a22') + P('M612 900C606 980 620 1020 640 1034C700 1050 760 1056 830 1057L830 900Z', '#d9402f') + ''.join(P(f'M{x} 918L{x + (860 - x) * .05:.0f} 1040', 'none', s='#8c1d18', w=5) for x in (690, 770, 860, 950, 1030)) + ell(860, 900, 250, 48, '#8c1d18') + ell(860, 902, 236, 41, sfuma([(0, '#4f9ec9'), (1, '#a5dbf0')])) + P('M690 892q40 -12 80 0t80 0M800 920q50 -12 100 0t90 -4M960 890q30 -8 60 0', 'none', s='#e8f8ff', w=5, cap='round', o=.9) + ell(860, 900, 250, 48, 'none', s='#f4c6b8', w=6, o=.8)
     # manichetta
-    s += P('M592 900C630 846 690 850 720 884', 'none', s='#8c2a28', w=17, cap='round') + P('M592 900C630 846 690 850 720 884', 'none', s='#d9705f', w=7, cap='round') + P('M300 1000C340 1100 520 1120 700 1100C860 1084 930 1130 1010 1120', 'none', s='#8c2a28', w=16, cap='round') + P('M300 1000C340 1100 520 1120 700 1100C860 1084 930 1130 1010 1120', 'none', s='#e6e0cc', w=8, cap='round')
+    s += P('M592 900C630 846 690 850 720 884', 'none', s='#8c2a28', w=17, cap='round') + P('M592 900C630 846 690 850 720 884', 'none', s='#d9705f', w=7, cap='round') + P('M478 898C474 990 250 1060 330 1118C440 1180 760 1076 960 1136C1090 1176 1216 1170 1206 1080C1200 1024 1166 974 1104 986', 'none', s='#8c2a28', w=16, cap='round') + P('M478 898C474 990 250 1060 330 1118C440 1180 760 1076 960 1136C1090 1176 1216 1170 1206 1080C1200 1024 1166 974 1104 986', 'none', s='#e6e0cc', w=8, cap='round')
     occh = {'maschera': True}
     s += vol(420, 1172, 1.12, {**CASCOR, **occh, 'sg': .6, 'cap': 'nero', 'umore': 'attento'}, GU, bd=((52, -206), (96, -222), 'punta', -8, -1))
-    s += vol(1060, 1172, 1.14, {**CASCOR, **occh, 'sg': -.5, 'cap': 'castano', 'umore': 'attento', 'pelle': PELLI[2]}, {**GU, 'pelle': PELLI[2]}, bs=((-36, -176), (-16, -150), 'presa', 30, 1), bd=((38, -174), (10, -138), 'presa', 200, -1), tra=linea([(-64, -122), (34, -160)], '#39414d', 9) + linea([(-92, -112), (-60, -124)], '#e0ad3e', 13) + P('M32 -158C80 -170 92 -110 66 -70C50 -44 60 -10 110 -4', 'none', s='#8c2a28', w=12, cap='round') + P('M32 -158C80 -170 92 -110 66 -70C50 -44 60 -10 110 -4', 'none', s='#e6e0cc', w=6, cap='round'))
-    s += vol(1270, 1150, 1.06, {**CASCOR, **occh, 'sg': -.2, 'taglio': 'coda', 'cap': 'rosso'}, GU, bd=((50, -192), (34, -228), 'presa', -100, -1), tra=radio(33, -242, .95))
+    s += vol(1060, 1172, 1.14, {**CASCOR, **occh, 'sg': -.5, 'cap': 'castano', 'umore': 'attento', 'pelle': PELLI[2]}, {**GU, 'pelle': PELLI[2]}, bs=((-52, -174), (-40, -136), 'presa', 20, 1), bd=((48, -186), (22, -158), 'presa', 190, -1), tra=linea([(-64, -122), (44, -164)], '#39414d', 9) + linea([(-92, -112), (-60, -124)], '#e0ad3e', 13))
+    s += vol(1478, 1150, 1.06, {**CASCOR, **occh, 'sg': -.2, 'taglio': 'coda', 'cap': 'rosso'}, GU, bd=((50, -192), (34, -228), 'presa', -100, -1), tra=radio(33, -242, .95))
     # attrezzi: flabelli, pala, taniche
     s += gr(linea([(0, 0), (0, -170)], '#9a6a42', 9) + P('M-26 0h52v-58h-52Z', '#39414d') + P('M-26 -12h52M-26 -26h52M-26 -40h52', 'none', s='#5d6874', w=3), 200, 1170, 1, 0) + gr(linea([(0, -40), (0, -180)], '#b98354', 9) + P('M-22 -44C-22 0 -10 12 0 14C10 12 22 0 22 -44Z', '#8793a0') + P('M0 14C10 12 22 0 22 -44L4 -44Z', '#697581'), 290, 1158, 1, 9)
-    s += ''.join(ombra(x + 28, 1168, 40, 7, .35) + rett(x, 1100, 56, 66, c, 8) + rett(x + 30, 1100, 26, 66, scuro(c, .2), 8) + rett(x + 12, 1088, 30, 16, scuro(c, .3), 5) + P(f'M{x + 10} 1122l34 30M{x + 44} 1122l-34 30', 'none', s=scuro(c, .25), w=4) for x, c in ((1400, '#3a78b0'), (1470, '#3a78b0')))
+    s += ''.join(ombra(x + 28, 1168, 40, 7, .35) + rett(x, 1100, 56, 66, c, 8) + rett(x + 30, 1100, 26, 66, scuro(c, .2), 8) + rett(x + 12, 1088, 30, 16, scuro(c, .3), 5) + P(f'M{x + 10} 1122l34 30M{x + 44} 1122l-34 30', 'none', s=scuro(c, .25), w=4) for x, c in ((1250, '#3a78b0'), (1322, '#3a78b0')))
     return documento(s)
 
 
@@ -203,13 +210,16 @@ def temporali():
     interno = rett(0, 0, L, A, sfuma([(0, '#fff0bd'), (1, '#f6ce7c')]))
     interno += libreria(430, 800, 200, 290, 4, '#a4703f') + libreria(930, 800, 200, 290, 4, '#a4703f') + rett(400, 800, 760, 60, '#b97f4c')
     lum = ''.join(linea([(x, 470), (x, 520)], '#5d4630', 4) + P(f'M{x - 32} 548C{x - 30} 524 {x - 12} 518 {x} 518C{x + 12} 518 {x + 30} 524 {x + 32} 548Z', '#3f7a86') + ell(x, 549, 30, 5, '#fffbe6') for x in (530, 1030))
-    gente = persona(510, 846, .84, t={'taglio': 'lungo', 'cap': 'castano'}, abito={'maglia': '#c8443c', 'pant': '#4a5a7d'}, bs=((-40, -178), (-14, -158), 'presa', 10, 1), bd=((40, -178), (14, -158), 'presa', 170, -1), tra=rett(-24, -182, 48, 34, '#3a78b0', 2) + rett(-21, -185, 42, 33, '#fffaf0', 1) + linea([(0, -185), (0, -152)], '#cbbf9f', 2))
-    gente += persona(600, 848, .56, t={'taglio': 'ricci', 'cap': 'nero', 'sg': -.5, 'pelle': PELLI[2], 'sc': 1.25}, abito={'maglia': '#e0ad3e', 'pelle': PELLI[2]}, bs=((-46, -216), (-62, -250), 'punta', -100, 1))
-    gente += persona(985, 846, .86, t={'cap': 'bianco', 'occhiali': True, 'anziano': True, 'sg': -.4}, abito={'maglia': '#5b7f6a', 'pant': '#6a5a48'}) + persona(1078, 846, .84, t={'taglio': 'velo', 'cap': '#3f84a8', 'pelle': PELLI[1]}, abito={'maglia': '#8a4f6a', 'gonna': '#6b3c52', 'pelle': PELLI[1]}, bs=((-46, -190), (-34, -226), 'presa', -80, 1), tra=telefono(-32, -240, .72, -8))
+    gente = persona(480, 806, .64, t={'taglio': 'lungo', 'cap': 'castano', 'sg': .3}, abito={'maglia': '#c8443c', 'pant': '#4a5a7d'}, bs=((-42, -176), (-20, -142), 'presa', 20, 1), bd=((42, -176), (20, -142), 'presa', 160, -1), tra=rett(-28, -172, 56, 34, '#3a78b0', 2) + rett(-25, -175, 50, 33, '#fffaf0', 1) + linea([(0, -175), (0, -142)], '#cbbf9f', 2))
+    gente += persona(588, 800, .52, t={'taglio': 'ricci', 'cap': 'nero', 'sg': -.5, 'pelle': PELLI[2], 'sc': 1.25}, abito={'maglia': '#e0ad3e', 'pelle': PELLI[2]})
+    gente += persona(974, 806, .64, t={'cap': 'bianco', 'occhiali': True, 'anziano': True, 'sg': .4}, abito={'maglia': '#5b7f6a', 'pant': '#6a5a48'}) + persona(1082, 806, .63, t={'taglio': 'velo', 'cap': '#3f84a8', 'sg': -.3, 'pelle': PELLI[1]}, abito={'maglia': '#8a4f6a', 'gonna': '#6b3c52', 'pelle': PELLI[1]})
+    # tavoli davanti a loro: sono seduti in fondo alla sala, lontano dai vetri
+    gente += ''.join(rett(x + 8, 738, 180, 76, '#7a4a2c') + P(f'M{x + 53} 744v66M{x + 98} 744v66M{x + 143} 744v66', 'none', s='#5f3820', w=3) + rett(x, 722, 196, 18, '#8a5f3c', 4) + rett(x, 722, 196, 7, '#b98354', 3) for x in (435, 929))
+    gente += gr(rett(-9, -15, 18, 15, '#fff', 3) + P('M9 -12q8 0 6 6q-1 4 -7 3', 'none', s='#fff', w=3), 1000, 722) + gr(rett(-9, -15, 18, 15, '#e0ad3e', 3) + P('M9 -12q8 0 6 6q-1 4 -7 3', 'none', s='#e0ad3e', w=3), 1050, 722) + rett(560, 712, 44, 5, '#c8443c', 1) + rett(564, 707, 38, 5, '#3a78b0', 1)
     i = f'c{len(kit_defs())}'
     kit_defs().append(f'<clipPath id="{i}"><rect x="426" y="490" width="214" height="316"/><rect x="920" y="490" width="214" height="316"/></clipPath>')
-    s += ''.join(rett(x - 12, 478, 238, 342, '#f4ead2', 4) for x in (426, 920)) + f'<g clip-path="url(#{i})">{interno}{lum}{rett(400, 742, 760, 90, '#b97f4c')}{rett(400, 742, 760, 8, '#8f5f38')}{ell(533, 790, 92, 15, '#3f7a86')}{ell(1027, 790, 92, 15, '#a8443c')}{gr(gente, 140, 92, .8)}</g>'
-    s += ''.join(P(f'M{x + 107} 490V806M{x} 590H{x + 214}', 'none', s='#f4ead2', w=7) + rett(x - 20, 818, 254, 14, '#cbb58c', 3) + P(f'M{x + 20} 640l40 -110M{x + 46} 660l46 -126', 'none', s='#fff', w=8, cap='round', o=.35) for x in (426, 920))
+    s += ''.join(rett(x - 12, 478, 238, 342, '#f4ead2', 4) for x in (426, 920)) + f'<g clip-path="url(#{i})">{interno}{lum}{rett(400, 742, 760, 90, '#b97f4c')}{rett(400, 742, 760, 8, '#8f5f38')}{ell(533, 790, 92, 15, '#3f7a86')}{ell(1027, 790, 92, 15, '#a8443c')}{gente}</g>'
+    s += ''.join(P(f'M{x + 107} 490V806M{x} 548H{x + 214}', 'none', s='#f4ead2', w=7) + rett(x - 20, 818, 254, 14, '#cbb58c', 3) + P(f'M{x + 20} 640l40 -110M{x + 46} 660l46 -126', 'none', s='#fff', w=8, cap='round', o=.35) for x in (426, 920))
     # portone chiuso con luce
     s += rett(676, 500, 208, 380, '#f4ead2', 5) + rett(692, 516, 176, 364, '#7a4a2c') + ''.join(rett(704 + k * 84, 532, 68, 200, sfuma([(0, '#fff0bd'), (1, '#f0bf62')]), 3) + P(f'M{738 + k * 84} 532v200M{704 + k * 84} 630h68', 'none', s='#7a4a2c', w=5) + rett(704 + k * 84, 752, 68, 108, '#63391f', 4) for k in (0, 1)) + cer(772, 744, 7, '#f0c96a') + cer(788, 744, 7, '#f0c96a') + rett(660, 876, 240, 16, '#b9a888', 3) + rett(640, 890, 280, 16, '#a6957a', 3)
     s += P('M660 500L900 500L920 470L640 470Z', '#2b6283') + ''.join(P(f'M{640 + k * 40} 470h20l4 30h-18Z', '#e9eef2', o=.85) for k in range(7))
@@ -275,7 +285,7 @@ def ricerca():
     s += gr(rett(-16, -34, 32, 34, '#3a78b0', 5) + rett(-10, -44, 20, 12, '#22262e', 3), 150, 998) 
     s += vol(470, 1180, 1.02, {**CASCO, 'sg': -.6, 'cap': 'grigio', 'occhiali': True, 'umore': 'parla'}, None, bs=((-50, -184), (-92, -166), 'punta', 176, 1))
     s += gr(ombra(0, 2, 50, 9, .35) + rett(-36, -92, 72, 92, '#c8443c', 16) + rett(8, -92, 28, 92, '#9c2f2c', 14) + rett(-26, -44, 52, 36, '#dd6257', 8) + P('M-18 -92q18 -24 36 0', 'none', s='#7c1f22', w=6) + rett(-36, -60, 72, 7, '#eef1f4') + linea([(-26, -26), (26, -26)], '#7c1f22', 3), 860, 1172, 1.05)
-    s += farfalla(700, 800) + farfalla(1460, 980, '#e98fb0') + farfalla(540, 660, '#ffffff', .8)
+    s += farfalla(700, 800) + farfalla(1500, 860, '#e98fb0') + farfalla(540, 660, '#ffffff', .8)
     return documento(s)
 
 
@@ -306,7 +316,7 @@ def campo():
     s += erba(0, 760, 600, 1196, 70, '#6ba548', ('#ffffff', '#f2a9c0')) + erba(1030, 760, 1600, 1196, 70, '#6ba548', ('#ffffff', '#f0c02f'))
     s += ombra(190, 900, 190, 14, .4) + linea([(50, 898), (110, 836)], '#8793a0', 7) + linea([(110, 898), (50, 836)], '#8793a0', 7) + linea([(280, 898), (340, 836)], '#8793a0', 7) + linea([(340, 898), (280, 836)], '#8793a0', 7) + rett(24, 816, 340, 24, '#39617f', 8) + rett(24, 800, 340, 24, '#5f92b5', 8) + rett(30, 776, 84, 30, '#ffffff', 12) + P('M150 798Q150 778 170 778H352Q364 778 364 798V826H150Z', '#c8443c') + P('M150 798H364M196 778V826M250 778V826M304 778V826', 'none', s='#e9a49c', w=4)
     s += persona(420, 1000, .98, t={'taglio': 'caschetto', 'cap': 'bianco', 'occhiali': True, 'anziano': True, 'sg': .4}, abito={'maglia': '#b55a72', 'gonna': '#5a6b7c'}, bd=((44, -184), (26, -160), 'presa', 170, -1), tra=P('M-40 -222C-20 -238 20 -238 40 -222L46 -150Q0 -128 -46 -150Z', '#e0ad3e') + P('M-44 -168Q0 -146 44 -168M-42 -196Q0 -174 42 -196', 'none', s='#f6dc95', w=5))
-    s += vol(545, 1010, 1.0, {'sg': -.5, 'taglio': 'coda', 'cap': 'nero', 'copri': 'cappello', 'copri_c': BLU, 'pelle': PELLI[1]}, {'pelle': PELLI[1]}, bs=((-50, -196), (-78, -182), 'aperta', 170, 1))
+    s += vol(545, 1010, 1.0, {'sg': -.5, 'taglio': 'coda', 'cap': 'nero', 'copri': 'cappello', 'copri_c': BLU, 'pelle': PELLI[1]}, {'pelle': PELLI[1]}, bs=((-52, -206), (-66, -232), 'aperta', 176, 1))
     sc = rett(-46, -58, 92, 62, '#b98354', 3) + rett(-46, -58, 92, 14, '#d09a62', 3) + rett(-10, -58, 20, 62, '#e9d3a8') + P('M-36 -24h18M-36 -14h12', 'none', s='#7a4a2c', w=4)
     s += vol(1150, 1040, 1.06, {'sg': -.3, 'cap': 'castano', 'barba': 'castano', 'copri': 'cappello', 'copri_c': BLU}, GU, bs=((-50, -182), (-44, -138), 'presa', 30, -1), bd=((50, -182), (44, -138), 'presa', 150, 1), tra=gr(sc, 0, -128))
     s += vol(1340, 1076, 1.08, {'sg': -.5, 'taglio': 'ricci', 'cap': 'nero', 'pelle': PELLI[3]}, {'pelle': PELLI[3]}, bs=((-44, -180), (-26, -148), 'piatta', 10, -1), bd=((44, -180), (26, -148), 'piatta', 170, 1), tra=''.join(rett(-38, -170 - k * 17, 76, 16, c, 6) + rett(-38, -163 - k * 17, 76, 4, chiaro(c, .4)) for k, c in enumerate(('#3a78b0', '#c8443c', '#4e8f57'))))
@@ -320,7 +330,7 @@ def campo():
         x = 296 + k * 27
         s += rett(x, 1090, 23, 62, '#9fd3ee', 7) + rett(x + 6, 1078, 11, 14, '#3a78b0', 3) + rett(x, 1110, 23, 17, '#3a78b0') + P(f'M{x + 5} 1098v44', 'none', s='#fff', w=3, o=.7)
     s += ombra(376, 1154, 100, 7, .35) + gr(cane(0, 0, 1, pett=None, c='#e9e0cf'), 1500, 1130, 1.0, flip=True) + cespuglio(1560, 1010, 1, '#5c9a48', '#e04848') + cespuglio(40, 1010, .8, '#6aa650', '#ffffff')
-    s += farfalla(960, 840) + farfalla(480, 820, '#ffffff', .8)
+    s += farfalla(960, 840) + farfalla(1020, 1120, '#ffffff', .9)
     return documento(s)
 
 
@@ -372,7 +382,7 @@ def zaino():
     s += gr(ombra(0, 4, 90, 9, .3) + rett(-80, -52, 160, 54, '#4e8f57', 14) + rett(-80, -52, 160, 20, '#73b07b', 12) + P('M-80 -24h160M-30 -52v54M30 -52v54', 'none', s='#a9d0ae', w=5), 1090, 1062) + gr(ombra(0, 2, 40, 6, .3) + rett(-28, -62, 56, 62, '#c3ccd6', 4) + ell(0, -62, 28, 8, '#e9edf1') + rett(-28, -50, 56, 38, '#d3402f') + cer(-4, -31, 10, '#fff') + cer(6, -28, 8, '#f6c945') + ell(0, 0, 28, 6, '#9aa6b3'), 1216, 1040) + gr(ombra(0, 2, 40, 6, .3) + rett(-26, -50, 52, 50, '#c3ccd6', 4) + ell(0, -50, 26, 7, '#e9edf1') + rett(-26, -40, 52, 30, '#e0ad3e') + P('M-14 -26q14 -12 28 0', 'none', s='#8a5f3c', w=5), 1282, 1056)
     s += gr(poli([(-70, 0), (-52, -74), (62, -66), (78, 8)], '#fff') + poli([(-70, 0), (-52, -74), (62, -66), (78, 8)], 'none', s='#9fc1da', w=3) + scritta('DOCUMENTI', 4, -34, 19, '#003366') + P('M-44 -20h90M-48 -10h70', 'none', s='#8fa3b6', w=4), 1420, 1030, 1, -5)
     s += torcia(300, 1152, .9, 0) + gr(rett(-58, -21, 42, 42, '#39414d', 6) + P('M-16 -14h50q16 0 16 14t-16 14h-50Z', '#e0ad3e') + cer(34, 0, 7, '#8a5f12') + P('M-58 0q-40 0 -50 30q-6 24 20 20', 'none', s='#c8443c', w=6), 640, 1156) + ''.join(gr(rett(-15, -30, 30, 60, '#22262e', 5) + rett(-15, -30, 30, 20, '#d8a73f', 5) + rett(-6, -37, 12, 8, '#c3ccd6', 2), x, 1142, .82, a) for x, a in ((484, 12), (524, -8)))
-    s += gr(cer(0, 0, 21, 'none', s='#c3a23c', w=8) + rett(18, -5, 70, 10, '#d8b04a', 3) + rett(66, 2, 9, 18, '#d8b04a') + rett(80, 2, 8, 13, '#d8b04a'), 1010, 1150, 1, 8) + telefono(1180, 1136, 1.5, 82) + gr(rett(-44, -26, 88, 52, '#3a78b0', 9) + rett(-34, -16, 30, 8, '#8fc0dd', 3) + ''.join(cer(6 + k * 11, 12, 3.4, '#7fe08a') for k in range(3)) + P('M44 0q46 4 40 -34', 'none', s='#39414d', w=5), 1312, 1142) + gr(rett(-50, -32, 100, 64, '#fff', 6) + rett(-50, -32, 100, 18, '#14864f', 6) + ''.join(ell(-28 + k * 28, 8, 11, 7, c) for k, c in enumerate(('#f4c6b8', '#cfe4f2', '#ffe9a6'))), 1480, 1142, 1, 6)
+    s += gr(cer(0, 0, 21, 'none', s='#c3a23c', w=8) + rett(18, -5, 70, 10, '#d8b04a', 3) + rett(66, 2, 9, 18, '#d8b04a') + rett(80, 2, 8, 13, '#d8b04a'), 1010, 1150, 1, 8) + telefono(1180, 1136, 1.5, 82) + gr(rett(-44, -26, 88, 52, '#3a78b0', 9) + rett(-34, -16, 30, 8, '#8fc0dd', 3) + ''.join(cer(6 + k * 11, 12, 3.4, '#7fe08a') for k in range(3)) + P('M44 0q46 4 40 -34', 'none', s='#39414d', w=5), 1312, 1142) + gr(rett(-66, -36, 132, 70, '#fff', 6, s='#9aa6b3', sw=2) + rett(-66, -36, 132, 20, '#14864f', 6) + scritta('MEDICINE', 0, 12, 24, '#1c3a5e') + P('M-46 23h92', 'none', s='#c3ccd6', w=4, cap='round'), 1478, 1140, 1, 6)
     s += gr(gatto(0, 0, 1.6, '#d9a05a'), 1490, 846)
     return documento(s)
 
@@ -388,7 +398,7 @@ def addestramento():
         s += rett(x - 10, 352, 310, 348, '#8793a0') + rett(x, 362, 290, 338, '#39465a') + rett(x, 362, 290, 42, '#c8d0d9') + P(''.join(f'M{x} {370 + k * 9}h290' for k in range(4)), 'none', s='#98a5b3', w=2.4) + rett(x, 640, 290, 60, '#55637a') + ''.join(ell(x + 145 + q * 92, 412, 34, 6, '#fff6c4') for q in (-1, 1))
         s += ''.join(rett(x + 12, 430 + k * 54, 74, 7, '#8793a0') + ''.join(rett(x + 16 + j * 23, 408 + k * 54 + (j % 2) * 5, 18, 22 - (j % 2) * 5, R.choice(['#c8443c', '#e0ad3e', '#3a78b0', '#4e8f57']), 3) for j in range(3)) for k in range(2))
     s += gr(autobotte(0, 0, .48, acceso=False), 52, 694) + gr(pickup(0, 0, .62, False, '#245a45', '#ffffff', tetto_c='#f1f4f2', acceso=False), 406, 694)
-    s += rett(716, 362, 226, 180, '#f6efe0') + rett(726, 372, 206, 160, sfuma([(0, '#bfe0f2'), (1, '#6f9fc0')])) + P('M829 372V532M726 440H932', 'none', s='#f6efe0', w=8) + persona(780, 552, .6, t={'taglio': 'lungo', 'cap': 'nero', 'sg': .4}, abito=DIV, ombrina=False, bd=((40, -200), (30, -236), 'presa', -95, -1), tra=radio(30, -248, .9)) + rett(704, 532, 250, 34, '#e0cda6') + rett(704, 528, 250, 12, '#cbb58c', 2)
+    s += rett(716, 362, 226, 180, '#f6efe0') + rett(726, 372, 206, 160, sfuma([(0, '#bfe0f2'), (1, '#6f9fc0')])) + ritaglio(726, 372, 206, 160, persona(778, 620, .72, t={'taglio': 'lungo', 'cap': 'nero', 'sg': .4}, abito=DIV, ombrina=False, bd=((40, -200), (30, -236), 'presa', -95, -1), tra=radio(30, -248, .9))) + P('M829 372V532M726 412H932', 'none', s='#f6efe0', w=8) + rett(704, 532, 250, 34, '#e0cda6') + rett(704, 528, 250, 12, '#cbb58c', 2)
     s += porta(850, 700, 74, 120, '#1f4b66')
     s += lampione(985, 704, 1.15) + bandierina(1046, 690, 262) + ombra(1046, 692, 24, 5, .3)
     # torre di esercitazione con scala a pioli
@@ -400,13 +410,12 @@ def addestramento():
     # prova della lancia: getto verso i coni, nessuno davanti
     s += P('M440 926C520 850 620 850 700 972', 'none', s='#7fc4e8', w=24, cap='round', o=.55) + P('M440 926C520 850 620 850 700 972', 'none', s='#dff3fc', w=11, cap='round', o=.95) + ell(700, 1000, 150, 18, '#7f9db5') + ell(700, 998, 132, 13, '#a9cfe6')
     s += cono(640, 994, 1.3) + cono(720, 1004, 1.3) + cono(800, 1000, 1.3) + ''.join(cer(R.uniform(620, 770), R.uniform(890, 990), R.uniform(3, 9), R.choice(['#dff3fc', '#9fd6f0']), o=.9) for _ in range(40)) + ''.join(ell(x, 1000, 24, 5, 'none', s='#e9f8ff', w=2) for x in (600, 680, 770))
-    s += P('M0 1040C80 1080 160 1076 250 1010', 'none', s='#8c2a28', w=18, cap='round') + P('M0 1040C80 1080 160 1076 250 1010', 'none', s='#e6e0cc', w=8, cap='round')
-    s += vol(215, 1130, 1.16, {**CASCOR, 'maschera': True, 'sg': .5, 'cap': 'nero', 'umore': 'attento', 'pelle': PELLI[2]}, {**GU, 'pelle': PELLI[2]}, bs=((-50, -184), (-20, -152), 'presa', 20, -1), bd=((50, -184), (40, -146), 'presa', 190, 1), tra=P('M-120 -96C-90 -130 -60 -140 -30 -146', 'none', s='#8c2a28', w=14, cap='round') + P('M-120 -96C-90 -130 -60 -140 -30 -146', 'none', s='#e6e0cc', w=6, cap='round') + linea([(-32, -148), (60, -148)], '#39414d', 12))
+    s += vol(215, 1130, 1.16, {**CASCOR, 'maschera': True, 'sg': .5, 'cap': 'nero', 'umore': 'attento', 'pelle': PELLI[2]}, {**GU, 'pelle': PELLI[2]}, bs=((-50, -184), (-20, -152), 'presa', 20, -1), bd=((50, -184), (40, -146), 'presa', 190, 1), tra=P('M-205 20C-60 60 -190 -110 -40 -146C-8 -154 16 -140 46 -132', 'none', s='#8c2a28', w=16, cap='round') + P('M-205 20C-60 60 -190 -110 -40 -146C-8 -154 16 -140 46 -132', 'none', s='#e6e0cc', w=8, cap='round'))
     s += vol(348, 1146, 1.16, {**CASCOR, 'maschera': True, 'sg': .5, 'taglio': 'coda', 'cap': 'castano', 'umore': 'attento'}, GU, bs=((-50, -190), (-26, -158), 'presa', 20, -1), bd=((48, -190), (44, -160), 'presa', 200, 1), tra=linea([(-78, -146), (18, -162)], '#39414d', 11) + linea([(18, -162), (70, -190)], '#e0ad3e', 13) + linea([(70, -190), (84, -198)], '#39414d', 9))
     # attrezzi pronti: manichette arrotolate, zaino, scala
     s += ''.join(ombra(x, 886, 34, 5, .3) + cer(x, 858, 28, '#c8443c') + cer(x, 858, 18, '#e6e0cc') + cer(x, 858, 9, '#8c2a28') + P(f'M{x} 830a28 28 0 0 1 26 18', 'none', s='#fff', w=4, o=.7) for x in (60, 1180, 1250)) + gr(ombra(0, 2, 50, 8, .35) + rett(-36, -92, 72, 92, '#1c2b52', 16) + rett(-26, -44, 52, 36, '#33477e', 8) + P('M-18 -92q18 -24 36 0', 'none', s='#0f1a36', w=6) + rett(-36, -60, 72, 7, '#eef1f4'), 1096, 880, .9) + cassetta_ps(1010, 878, .8) + transenna(500, 800, .9) + transenna(660, 800, .9)
     # istruttore con la scheda e volontaria che prova i nodi
-    s += vol(1330, 1136, 1.14, {**CASCO, 'sg': -.5, 'cap': 'grigio', 'barba': 'grigio', 'umore': 'parla'}, None, bs=((-54, -206), (-88, -222), 'aperta', 190, 1), bd=((46, -184), (28, -152), 'presa', 170, -1), tra=rett(4, -186, 40, 52, '#a4703f', 3) + rett(8, -180, 32, 42, '#fff') + P('M13 -170h22M13 -162h18M13 -154h22M13 -146h14', 'none', s='#8793a0', w=2.6))
+    s += vol(1330, 1136, 1.14, {**CASCO, 'sg': -.5, 'cap': 'grigio', 'barba': 'grigio', 'umore': 'parla'}, None, bs=((-54, -190), (-58, -152), 'aperta', 118, 1), bd=((46, -184), (28, -152), 'presa', 170, -1), tra=rett(4, -186, 40, 52, '#a4703f', 3) + rett(8, -180, 32, 42, '#fff') + P('M13 -170h22M13 -162h18M13 -154h22M13 -146h14', 'none', s='#8793a0', w=2.6))
     s += tavolo(790, 1160, 300, 120, '#b98354', 14) + P('M810 1030C840 1000 890 1000 900 1026C906 1046 870 1054 862 1034C856 1014 910 1010 940 1024C980 1040 1010 1020 1080 1026', 'none', s='#c8443c', w=12, cap='round') + P('M810 1030C840 1000 890 1000 900 1026C906 1046 870 1054 862 1034C856 1014 910 1010 940 1024C980 1040 1010 1020 1080 1026', 'none', s='#f4c6b8', w=3, cap='round', tratto='6 9')
     s += vol(1176, 1170, 1.16, {**CASCO, 'sg': -.5, 'taglio': 'coda', 'cap': 'biondo'}, GU, bs=((-50, -186), (-78, -154), 'presa', 150, 1), bd=((48, -186), (40, -142), 'piatta', 92, -1), tra=P('M-90 -148C-84 -138 -82 -132 -84 -124', 'none', s='#c8443c', w=10, cap='round'))
     # motopompa

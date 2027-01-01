@@ -72,7 +72,7 @@ Le scene si collegano a queste pagine del sito, dove trovi spiegazioni più este
 
 ## Per i docenti
 
-Il gioco rientra nei materiali utilizzabili per **l'Educazione Civica** ai sensi del **D.M. 183/2024** (Linee guida). Sulla lavagna ogni alunno posa un pezzo. Poi la classe descrive la scena: chi sono le persone, che cosa fanno, perché sono al sicuro. Il consiglio finale apre la discussione.
+Il gioco rientra nei materiali utilizzabili per **l'Educazione Civica** ai sensi del **D.M. 183/2024** (Linee guida). Sulla lavagna ogni alunno posa un pezzo. Poi la classe descrive la scena: chi sono le persone, che cosa fanno per proteggersi o per aiutare. Il consiglio finale apre la discussione.
 
 Vedi anche:
 

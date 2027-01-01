@@ -1,6 +1,5 @@
 /* Pacchetto della Protezione Civile di Genzano di Roma per il «Puzzle delle emergenze»: scene, consigli, fonti, colori e firma.
-   Il motore (js/motore.js) è comune; questa cartella no: sul sito della Misericordia c'è la sua, e nessuna delle due passa all'altro sito
-   (scripts/gemello-pc/LEGGIMI.md di sito-misericordia-ariccia). Ogni consiglio è stato letto sulla fonte il 01/01/2027. */
+   Il motore (js/motore.js) è comune, questa cartella no: non passa mai ad altri siti. Ogni consiglio è stato letto sulla fonte il 01/01/2027. */
 window.PUZZLE_ENTE = {
   id: 'pc-genzano',
   nome: 'Protezione Civile Genzano di Roma',
@@ -13,35 +12,35 @@ window.PUZZLE_ENTE = {
   scene: [
     { id: 'alluvione', titolo: 'Alluvione',
       alt: 'L’acqua ha invaso le strade del paese. Le persone salutano dai balconi dei piani alti. Tre volontari con il casco lavorano sulla strada asciutta, accanto ai mezzi e ai sacchi di sabbia.',
-      consiglio: 'Se l’acqua sale, vai ai piani più alti e non usare l’ascensore. Non scendere in cantina o in garage e non prendere l’automobile.',
+      consiglio: 'Se sei in casa e l’acqua sale, vai ai piani più alti senza usare l’ascensore. Non scendere in cantina o in garage e non salire in automobile.',
       fonte: { nome: 'Io non rischio, Alluvione: cosa fare', url: 'https://iononrischio.protezionecivile.gov.it/it/preparati/alluvione/cosa-fare/' } },
     { id: 'terremoto', titolo: 'Terremoto',
-      alt: 'In una stanza il lampadario oscilla e alcuni libri cadono. Due adulti e due bambini sono riparati sotto un tavolo robusto.',
-      consiglio: 'Durante la scossa riparati sotto un tavolo resistente, oppure vicino a un muro portante o sotto una trave. Non correre fuori: aspetta che la scossa finisca.',
+      alt: 'In una stanza il lampadario oscilla e alcuni libri cadono. Due adulti e due bambini sono riparati sotto un tavolo robusto e si proteggono la testa.',
+      consiglio: 'Se sei in casa o a scuola, durante la scossa riparati sotto un tavolo o un banco resistente e proteggi la testa. Non correre fuori: aspetta che la scossa finisca.',
       fonte: { nome: 'Dipartimento della Protezione Civile, Rischio sismico: sei preparato?', url: 'https://rischi.protezionecivile.gov.it/it/sismico/sei-preparato/' } },
     { id: 'incendio', titolo: 'Incendio nel bosco',
       alt: 'Un bosco brucia su una collina lontana e un elicottero lancia acqua. In primo piano, su un piazzale di terra, tre volontari con il casco rosso stanno accanto a una vasca piena e ai mezzi. Una famiglia guarda da lontano, dietro una staccionata.',
-      consiglio: 'Se vedi fiamme nel bosco, o anche solo fumo, chiama subito il 112 e spiega dove si trova l’incendio. Non pensare che l’abbia già fatto qualcun altro.',
+      consiglio: 'Se vedi fiamme, o anche solo fumo, avvisa subito un adulto e chiamate il 112. Se sei solo, chiamalo tu e spiega dove si trova l’incendio. Non pensare che l’abbia già fatto qualcun altro.',
       fonte: { nome: 'Io non rischio, Incendi boschivi: cosa fare', url: 'https://iononrischio.protezionecivile.gov.it/it/preparati/incendi-boschivi/cosa-fare/' } },
     { id: 'temporali', titolo: 'Allerta temporali',
-      alt: 'Piove forte e ci sono i fulmini. La piazza è vuota. Quattro persone aspettano al riparo nella biblioteca illuminata.',
-      consiglio: 'Se senti i tuoni, entra subito in un edificio. Resta lontano da porte e finestre e aspetta almeno 30 minuti dopo l’ultimo tuono prima di tornare all’aperto.',
+      alt: 'Piove forte e ci sono i fulmini. La piazza è vuota. Quattro persone aspettano nella biblioteca illuminata, sedute ai tavoli in fondo alla sala, lontano dai vetri.',
+      consiglio: 'Se sei all’aperto e senti i tuoni, entra subito in un edificio. Dentro resta lontano da porte e finestre e aspetta almeno 30 minuti dopo l’ultimo tuono prima di tornare all’aperto.',
       fonte: { nome: 'Dipartimento della Protezione Civile, Rischio meteo-idro: sei preparato?', url: 'https://rischi.protezionecivile.gov.it/it/meteo-idro/sei-preparato/' } },
     { id: 'ricerca', titolo: 'Ricerca di una persona',
       alt: 'In campagna un volontario cerca con un cane in pettorina, un altro guida un drone e un terzo indica la carta. Più in là una volontaria ha trovato un uomo anziano, seduto al caldo sotto una coperta.',
-      consiglio: 'Prima di una passeggiata installa l’app gratuita «Where Are U»: quando chiami il 112 invia la tua posizione, così i soccorsi ti trovano prima.',
+      consiglio: 'Prima di una passeggiata chiedi a un adulto di installare l’app gratuita «Where Are U». Se chiami il 112 dall’app, l’operatore riceve la tua posizione.',
       fonte: { nome: 'Regione Lazio, Emergenza 112', url: 'https://comunicazione.regione.lazio.it/112/' } },
     { id: 'campo', titolo: 'Campo di accoglienza',
       alt: 'Un campo con le tende blu e la mensa. I volontari portano scatole e coperte e parlano con una signora anziana. Due bambini giocano a pallone.',
-      consiglio: 'Informati sul Piano di protezione civile del tuo Comune. Così sai dov’è l’area di attesa da raggiungere dopo un terremoto.',
+      consiglio: 'Chiedi ai grandi del Piano di protezione civile del Comune. Scoprite insieme dov’è l’area di attesa, il posto dove andare subito dopo il terremoto. Non è il campo con le tende.',
       fonte: { nome: 'Io non rischio, Terremoto: cosa fare', url: 'https://iononrischio.protezionecivile.gov.it/it/preparati/terremoto/cosa-fare/' } },
     { id: 'zaino', titolo: 'Zaino di emergenza',
-      alt: 'Una famiglia prepara uno zaino rosso sul tavolo. Intorno ci sono acqua, kit di primo soccorso, radio, torcia, pile, coperta, cibo, documenti, chiavi e telefono.',
-      consiglio: 'Prepara uno zaino con acqua, medicine, kit di primo soccorso, torcia, radio, pile, coperta e copia dei documenti. Tienilo in un posto che tutta la famiglia conosce.',
+      alt: 'Una famiglia prepara uno zaino rosso sul tavolo. Intorno ci sono acqua, kit di primo soccorso, radio, torcia, pile, medicine, coperta, cibo, documenti, chiavi e telefono.',
+      consiglio: 'Con un adulto prepara uno zaino con acqua, medicine, kit di primo soccorso, torcia, radio, pile, coperta e copia dei documenti. Tienilo in un posto che tutta la famiglia conosce.',
       fonte: { nome: 'Dipartimento della Protezione Civile, Sai come prepararti a un’emergenza?', url: 'https://www.protezionecivile.gov.it/it/approfondimento/sai-come-prepararti-unemergenza/' } },
     { id: 'addestramento', titolo: 'Addestramento in sede',
       alt: 'Nel piazzale della sede due volontari provano la lancia ad acqua su tre coni. Una volontaria si esercita con i nodi e l’istruttore spiega con una scheda in mano.',
-      consiglio: 'I volontari si allenano prima. Puoi farlo anche tu: parla in famiglia e a scuola di che cosa fare in un’emergenza.',
+      consiglio: 'I volontari si preparano prima che succeda un’emergenza. Puoi prepararti anche tu: racconta in famiglia e a scuola quello che sai sui rischi.',
       fonte: { nome: 'Io non rischio, Alluvione: cosa fare', url: 'https://iononrischio.protezionecivile.gov.it/it/preparati/alluvione/cosa-fare/' } }
   ]
 };
