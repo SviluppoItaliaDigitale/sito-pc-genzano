@@ -52,7 +52,7 @@ Le iscrizioni al [corso base](/comunicazioni/2026-09-07-corso-base-volontari-ape
 
 ## E il resto dell'anno
 
-Il resto lo decidono il territorio e il meteo: alberi caduti, incendi, allagamenti, eventi in piazza. Come nel 2026, che abbiamo raccontato nel [bilancio dell'anno](/comunicazioni/2027-01-08-2026-del-gruppo-bilancio-anno/), il Gruppo interviene quando lo attivano il Sindaco o la Sala Operativa regionale. Sul sito racconteremo ogni intervento e aggiorneremo gli [open data](/open-data/).
+Il resto lo decidono il territorio e il meteo: alberi caduti, incendi, allagamenti, eventi in piazza. Come nel 2026, che abbiamo raccontato nel [bilancio dell'anno](/comunicazioni/2027-01-01-interventi-2026-in-numeri/), il Gruppo interviene quando lo attivano il Sindaco o la Sala Operativa regionale. Sul sito racconteremo ogni intervento e aggiorneremo gli [open data](/open-data/).
 
 ## Per approfondire
 
