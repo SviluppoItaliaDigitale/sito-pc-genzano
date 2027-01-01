@@ -55,7 +55,7 @@ Il terremoto dell'Irpinia dimostra che l'Italia ha bisogno di un **sistema civil
 
 ## Vermicino del 1981: i limiti dell'improvvisazione
 
-A meno di un anno dall'Irpinia, il **10 giugno 1981**, un bambino di sei anni, **Alfredo Rampi** (detto **Alfredino**), cade in un pozzo artesiano scoperto nei pressi di Vermicino, nel territorio di Frascati. Il pozzo ha un diametro strettissimo e una profondità di oltre 60 metri. Alfredino è vivo, si sente la sua voce, e per tre giorni l'Italia resta sospesa davanti alla televisione nella prima grande diretta live di un'emergenza.
+A meno di un anno dall'Irpinia, il **10 giugno 1981**, un bambino di sei anni, **Alfredo Rampi** (detto **Alfredino**), cade in un pozzo artesiano nei pressi di Vermicino, nel territorio di Frascati. Gli agenti lo trovano intorno a mezzanotte: il pozzo è coperto con una lamiera. È largo 30 centimetri e profondo 80 metri, e il bambino è bloccato a 36 metri. Alfredino è vivo, si sente la sua voce, e per tre giorni l'Italia resta sospesa davanti alla televisione nella prima grande diretta live di un'emergenza.
 
 Purtroppo il bambino non viene salvato. Ma le operazioni di soccorso, seguite in diretta da milioni di italiani, rivelano problemi operativi gravissimi:
 
@@ -163,6 +163,7 @@ Sul nostro sito:
 Fonti istituzionali:
 
 - [Dipartimento della Protezione Civile](https://www.protezionecivile.gov.it/).
+- [Dipartimento della Protezione Civile, la tragedia di Vermicino](https://servizio-nazionale.protezionecivile.gov.it/it/pagina-base/la-tragedia-di-vermicino/).
 - [Codice della Protezione Civile — D.Lgs. 1/2018](https://www.protezionecivile.gov.it/it/normativa/decreto-legislativo-n-1-del-2-gennaio-2018--codice-della-protezione-civile/).
 - [Legge 225/1992 — Servizio Nazionale](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1992-02-24;225).
 
