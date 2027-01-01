@@ -1,0 +1,27 @@
+{{- /* Capitolo di un dossier con una tavola SVG originale in linea e i suoi
+       passi numerati. Parametri: id, n, famiglia, titolo, caso, tavola (nome
+       del file in partials/). I passi arrivano dagli shortcode dossier-passo
+       annidati: il testo è sempre visibile, i pulsanti evidenziano solo la
+       parte del disegno. @ANNO@ nella cornice = anno della pagina. */ -}}
+{{- $corpo := .Inner -}}
+{{- $passi := .Store.Get "passi" -}}
+<section class="dossier-tavola" id="{{ .Get "id" }}" aria-labelledby="{{ .Get "id" }}-t">
+  <div class="dossier-tavola__griglia">
+    <header class="dossier-tavola__testa">
+      <p class="dossier-tavola__famiglia"><span class="dossier-tavola__n">{{ .Get "n" }}</span>{{ .Get "famiglia" }}</p>
+      <h2 id="{{ .Get "id" }}-t">{{ .Get "titolo" | safeHTML }}</h2>
+      <p class="dossier-tavola__caso">{{ .Get "caso" | markdownify }}</p>
+    </header>
+    <figure class="dossier-tavola__fig">
+      {{ partial (printf "dossier-limiti/%s.html" (.Get "tavola")) . | replaceRE "@ANNO@" (string .Page.Date.Year) | safeHTML }}
+      <figcaption>Schema, non in scala. La linea gialla segna dove il soccorso si ferma.</figcaption>
+      <ol class="dossier-tavola__passi">
+        {{- range $i, $p := $passi }}
+        <li data-passo="{{ add $i 1 }}"><strong>{{ $p.titolo }}</strong> {{ $p.testo | $.Page.RenderString }}</li>
+        {{- end }}
+      </ol>
+    </figure>
+    <div class="dossier-tavola__testo">{{- /* i titoletti si ripetono nei capitoli: l'id prende il nome della sezione */ -}}
+    {{ $corpo | .Page.RenderString (dict "display" "block") | replaceRE "<h3 id=\"" (printf "<h3 id=\"%s-" (.Get "id")) | safeHTML }}</div>
+  </div>
+</section>

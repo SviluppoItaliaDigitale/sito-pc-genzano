@@ -220,4 +220,35 @@
     }, { threshold: 0.55 });
     ioN.observe(c);
   });
+
+  /* Tavole numerate: il pulsante del passo evidenzia la sua parte del disegno.
+     Il testo resta sempre visibile; senza JavaScript i titoli sono testo. */
+  root.querySelectorAll(".dossier-tavola__fig").forEach(function (fig) {
+    var voci = fig.querySelectorAll(".dossier-tavola__passi li");
+    voci.forEach(function (li) {
+      var t = li.querySelector("strong");
+      if (!t) return;
+      var b = document.createElement("button");
+      b.type = "button";
+      b.textContent = t.textContent;
+      b.setAttribute("aria-pressed", "false");
+      b.title = "Evidenzia nel disegno";
+      t.replaceWith(b);
+      b.addEventListener("click", function () {
+        var attivo = b.getAttribute("aria-pressed") !== "true";
+        voci.forEach(function (v) {
+          var qui = v === li && attivo;
+          v.classList.toggle("is-attivo", qui);
+          v.querySelector("button").setAttribute("aria-pressed", String(qui));
+        });
+        if (attivo) fig.setAttribute("data-attivo", li.getAttribute("data-passo"));
+        else fig.removeAttribute("data-attivo");
+      });
+    });
+    if ("IntersectionObserver" in window) {
+      new IntersectionObserver(function (es) {
+        es.forEach(function (e) { fig.classList.toggle("is-viva", e.isIntersecting); });
+      }, { threshold: 0.15 }).observe(fig);
+    }
+  });
 })();
