@@ -18,7 +18,7 @@ Il rischio idrogeologico riguarda alluvioni, allagamenti, frane e smottamenti. P
 
 {{< emergenza-ora >}}
 
-**Aggiornamento del 31 dicembre 2026.** Chiudi il gas e stacca la corrente solo se puoi farlo senza rischi e con mani e piedi asciutti. Se c'è acqua vicino al contatore o al quadro, o lungo il percorso, lasciali stare e sali ai piani alti.
+**Gas e corrente.** Chiudi il gas e stacca la corrente solo se puoi farlo senza rischi e con mani e piedi asciutti. Se c'è acqua vicino al contatore o al quadro, o lungo il percorso, lasciali stare e sali ai piani alti.
 
 {{< video src="/video/2026-09-25-alluvione-forti-piogge-video.mp4"
           poster="/video/2026-09-25-alluvione-forti-piogge-video-poster.webp"
@@ -41,17 +41,19 @@ Con l'allerta, non dormire nei seminterrati. Se devi spostarti, scegli un percor
 
 Se l'acqua arriva, non scendere in cantina o in garage per salvare le tue cose: rischi la vita. Sali ai piani alti, senza ascensore.
 
-Se l'acqua entra in casa e puoi farlo senza rischi, chiudi il gas e stacca la corrente, ma non toccare gli impianti con mani o piedi bagnati. Non bere l'acqua del rubinetto: potrebbe essere contaminata.
+Chiudi gas e corrente solo se il quadro è all'asciutto e lo raggiungi senza rischi, con mani e piedi asciutti. Altrimenti sali. Non bere l'acqua del rubinetto: potrebbe essere contaminata.
 
 Se sei all'aperto, allontanati dall'acqua: per la velocità con cui scorre, anche pochi centimetri possono farti cadere. Raggiungi un punto più alto, lontano da pendii e scarpate che possono franare.
 
 Non usare l'auto: pochi centimetri d'acqua possono farti perdere il controllo o spegnere il motore. Evita sottopassi, argini e ponti.
 
-Aiuta gli anziani e le persone con disabilità del tuo palazzo. Usa poco il cellulare: le linee libere servono ai soccorsi.
+Se puoi farlo senza rischi, aiuta gli anziani e le persone con disabilità del tuo palazzo. Usa poco il cellulare: le linee libere servono ai soccorsi.
 
 Dopo, segui le indicazioni delle autorità prima di rientrare o spalare il fango. Stai lontano dalle strade allagate: possono nascondere buche e tombini aperti. Bevi l'acqua del rubinetto solo se il Comune non lo vieta.
 
 Segui solo le fonti ufficiali. Genzano di Roma è nella zona di allerta F. In emergenza chiama il 112.
+
+Voce sintetica: modello distribuito con licenza Coqui Public Model License ([testo della licenza](https://huggingface.co/coqui/XTTS-v2/blob/main/LICENSE.txt)).
 
 </details>
 

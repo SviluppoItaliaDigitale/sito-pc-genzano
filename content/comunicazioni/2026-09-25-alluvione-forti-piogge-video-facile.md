@@ -23,7 +23,7 @@ In autunno piove di più. Abbiamo fatto un video breve. Il video dura circa 2 mi
 
 Nel video c'è una voce che legge. Ci sono anche le scritte. Le vedi sempre, anche senza audio. Qui sotto trovi tutto scritto.
 
-**Attenzione. Aggiornamento del 31 dicembre 2026.** Il video dice di chiudere il gas e staccare la corrente. Fallo **solo se non è pericoloso**. Le tue mani e i tuoi piedi devono essere asciutti. C'è acqua vicino al contatore o al quadro della luce? Non andare lì. Sali ai piani alti.
+**Aggiornamento del 1° gennaio 2027.** Il video è nuovo. Spiega meglio quando chiudere il gas e la corrente. Hai il video vecchio sul telefono? Cancellalo e usa questo.
 
 {{< video src="/video/2026-09-25-alluvione-forti-piogge-video.mp4"
           poster="/video/2026-09-25-alluvione-forti-piogge-video-poster.webp"
@@ -54,6 +54,8 @@ Non dormire nei seminterrati. Se devi andare in un altro posto, scegli una strad
 
 Chiudi il gas e stacca la corrente solo se non corri rischi. Devi avere mani e piedi asciutti. Se c'è acqua vicino al contatore o per arrivarci, non andare. Sali ai piani alti. Non bere l'acqua del rubinetto: può essere sporca.
 
+Nel video la leva del gas è **di traverso** sul tubo: vuol dire chiuso. La tua leva è diversa? Chiedi prima come si chiude.
+
 ## Se sei fuori o in auto
 
 - Allontanati dall'acqua. L'acqua scorre veloce. Anche pochi centimetri possono farti cadere.
@@ -61,7 +63,7 @@ Chiudi il gas e stacca la corrente solo se non corri rischi. Devi avere mani e p
 - Non usare l'auto. Pochi centimetri d'acqua possono farti perdere il controllo. Possono anche spegnere il motore.
 - Evita sottopassi, argini e ponti.
 
-Aiuta gli anziani e le persone con disabilità del tuo palazzo. Usa poco il telefono. Le linee libere servono ai soccorsi.
+Se non è pericoloso, aiuta gli anziani e le persone con disabilità del tuo palazzo. Usa poco il telefono. Le linee libere servono ai soccorsi.
 
 ## Dopo
 
@@ -73,4 +75,6 @@ Genzano di Roma è nella **Zona di allerta F**. Quando c'è un'allerta, guarda i
 
 ## Dove trovi il video
 
-Il video è anche nella pagina [Rischio idrogeologico](/rischi-prevenzione/rischio-idrogeologico/).
+Il video è anche nella pagina [Rischio idrogeologico](/rischi-prevenzione/rischio-idrogeologico/). Puoi scaricarlo dalle [Risorse pronte](/risorse-pronte/).
+
+Voce sintetica: modello distribuito con licenza Coqui Public Model License ([testo della licenza](https://huggingface.co/coqui/XTTS-v2/blob/main/LICENSE.txt)).

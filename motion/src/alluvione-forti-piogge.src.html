@@ -33,6 +33,9 @@ h1 .a{color:var(--ar)}
 .m>.i{display:block;will-change:transform}
 .sotto{font-weight:600;font-size:calc(46px*var(--k));line-height:1.22;color:var(--dim);margin:0}
 .sotto b{color:var(--tx)}
+.poi{font-weight:600;font-size:calc(46px*var(--k));line-height:1.22;color:var(--tx);margin:0;padding-left:calc(24px*var(--k));border-left:10px solid var(--ar)}
+.poi b{color:var(--ar)}
+#sub,.sotto,.poi,.lista span{text-wrap:balance}
 .lista{display:flex;flex-direction:column;gap:calc(16px*var(--k));margin:0;padding:0;list-style:none}
 .lista li{display:flex;align-items:center;gap:calc(22px*var(--k));font-weight:600;font-size:calc(42px*var(--k));line-height:1.18}
 .lista .ico{flex:none;width:calc(76px*var(--k));height:calc(76px*var(--k));border-radius:50%;background:rgba(79,176,255,.14);
@@ -68,10 +71,21 @@ h1 .a{color:var(--ar)}
 #avvio{position:fixed;inset:0;display:none;align-items:center;justify-content:center;background:rgba(0,0,0,.6);
   color:#fff;font:700 28px system-ui;border:0;width:100%;cursor:pointer}
 body.render #ui,body.render #avvio{display:none!important}
+/* marchio */
+#marchio{position:absolute;right:96px;top:212px;height:72px;z-index:12;display:flex;flex-direction:column;justify-content:center;align-items:flex-end;padding:0 24px;border-radius:999px;
+  background:rgba(10,18,32,.94);border:2px solid rgba(143,184,224,.45);font:700 23px/1.15 'Titillium Web',sans-serif;letter-spacing:.06em;color:#eef2f7}
+#marchio small{font:600 19px/1.15 'Titillium Web',sans-serif;letter-spacing:.06em}
+#piede{position:absolute;left:96px;right:96px;bottom:238px;z-index:12;text-align:center;font:600 23px/1.35 'Titillium Web',sans-serif;color:#eef2f7;background:rgba(10,18,32,.92);border-radius:16px;padding:10px 16px}
+html[data-fmt="16x9"] #marchio{right:120px;top:56px}
+html[data-fmt="16x9"] #piede{left:160px;right:160px;bottom:20px;padding:6px 16px;font-size:22px}
+#piede .pt{display:none;font-style:normal}
+html[data-fmt="16x9"] #piede .pt{display:inline}
+html[data-fmt="16x9"] #piede br{display:none}
+html[data-fmt="16x9"] #sub{bottom:78px!important}
 </style>
 </head>
 <body>
-<div id="stage" role="img" aria-label="">
+<div id="stage" role="img" aria-label=""><div id="marchio" aria-hidden="true">PROTEZIONE CIVILE<small>GENZANO DI ROMA</small></div><div id="piede" aria-hidden="true">Gruppo Comunale Volontari di Protezione Civile · Genzano di Roma<i class="pt"> · </i><br><span>protezionecivilegenzano.it · © 2027</span></div>
   <div id="scene"></div>
   <div id="wipe"></div>
   <div id="bande"></div>
@@ -94,10 +108,10 @@ const CONFIG = {
       righe: ["Alluvione e", "<span class='a'>forti piogge</span>"], sotto: "<b>Come comportarsi.</b>",
       sottotitolo: "Alluvione e forti piogge: come comportarsi." },
     { ill: "livello", illh: 480, dur: 6, chip: "Cosa sapere",
-      righe: ["L'acqua sale", "in <span class='a'>pochi minuti</span>"], sotto: "Anche di <b>uno o due metri</b>.",
-      sottotitolo: "In un'alluvione l'acqua può salire all'improvviso, anche di uno o due metri in pochi minuti." },
-    { ill: "pericolo", illh: 420, dur: 7, chip: "Dove è più pericoloso",
-      righe: ["I punti", "più <span class='a'>bassi</span>"], nota: "In casa e <b>all'aperto</b>",
+      righe: ["L’acqua sale", "in <span class='a'>pochi minuti</span>"], sotto: "Anche di <b>uno o due metri</b>.",
+      sottotitolo: "In un’alluvione l’acqua può salire all’improvviso, anche di uno o due metri in pochi minuti." },
+    { ill: "pericolo", illh: 420, illv: 440, dur: 7, chip: "Dove è più pericoloso",
+      righe: ["I punti", "più <span class='a'>bassi</span>"], nota: "In casa e <b>all’aperto</b>",
       sottotitolo: "I punti più pericolosi: in casa, cantine, seminterrati e piani terra. Fuori, sottopassi, argini, ponti e le zone più basse." },
     { ill: "prima", illh: 220, dur: 8, chip: "Prima",
       righe: ["Preparati"], lista: [
@@ -106,40 +120,45 @@ const CONFIG = {
         ["zaino", "Tieni pronto il kit di emergenza"],
         ["scatola", "Niente oggetti di valore in cantina"] ],
       sottotitolo: "Prima: informati sul piano di protezione civile del tuo Comune e segui le allerte. Prepara il kit di emergenza, e non tenere oggetti di valore in cantina." },
-    { ill: "allerta", illh: 240, dur: 7, chip: "Con l'allerta",
+    { ill: "allerta", illh: 240, dur: 7, chip: "Con l’allerta",
       righe: ["Limita i", "<span class='a'>rischi</span>"], lista: [
         ["letto", "Non dormire nei seminterrati"],
-        ["strada", "Scegli un percorso lontano dalle zone che si allagano"] ],
-      sottotitolo: "Con l'allerta, non dormire nei seminterrati. Se devi spostarti, scegli un percorso lontano dalle zone che si allagano." },
-    { ill: "casa", illh: 520, dur: 8, chip: "Se sei in casa",
-      righe: ["Sali ai", "piani <span class='a'>alti</span>"], sotto: "Mai in cantina o in garage a salvare le cose: <b>rischi la vita</b>. Niente ascensore.",
-      sottotitolo: "Se l'acqua arriva, non scendere in cantina o in garage per salvare le tue cose: rischi la vita. Sali ai piani alti, senza ascensore." },
-    { ill: "impianti", illh: 380, dur: 8, chip: "In casa",
-      righe: ["Gas chiuso,", "corrente <span class='a'>staccata</span>"], sotto: "Mai toccare impianti con <b>mani o piedi bagnati</b>.",
+        ["strada", "Se devi spostarti, evita le zone che si allagano"] ],
+      sottotitolo: "Con l’allerta, non dormire nei seminterrati. Se devi spostarti, scegli un percorso lontano dalle zone che si allagano." },
+    { ill: "casa", illh: 520, illv: 420, dur: 8, chip: "Se l’acqua arriva",
+      righe: ["Mai in", "<span class='a'>cantina</span>"], sotto: "E nemmeno in garage per salvare le tue cose: <b>rischi la vita</b>.",
+      poi: "<b>Sali ai piani alti</b>, senza ascensore.",
+      sottotitolo: "Se l’acqua arriva, non scendere in cantina o in garage per salvare le tue cose: rischi la vita. Sali ai piani alti, senza ascensore." },
+    { ill: "impianti", illh: 380, illv: 300, dur: 8, chip: "In casa",
+      righe: ["Chiudi gas", "e corrente", "<span class='a'>solo all’asciutto</span>"], sotto: "Solo se arrivi al quadro <b>senza rischi</b>, con mani e piedi asciutti.",
+      poi: "<b>Altrimenti sali.</b>",
       nota: "Acqua del rubinetto: <b>non berla</b>",
-      sottotitolo: "Chiudi il gas e stacca la corrente, ma non toccare gli impianti con mani o piedi bagnati. Non bere l'acqua del rubinetto: potrebbe essere contaminata." },
-    { ill: "collina", illh: 420, dur: 9, chip: "Se sei all'aperto",
-      righe: ["Allontanati", "dall'<span class='a'>acqua</span>"], sotto: "Anche <b>pochi centimetri</b> possono farti cadere. Sali in un punto più alto.",
-      sottotitolo: "Se sei all'aperto, allontanati dall'acqua: per la velocità con cui scorre, anche pochi centimetri possono farti cadere. Raggiungi un punto più alto, lontano da pendii e scarpate che possono franare." },
+      sottotitolo: "Chiudi gas e corrente solo se il quadro è all’asciutto e lo raggiungi senza rischi, con mani e piedi asciutti. Altrimenti sali. Non bere l’acqua del rubinetto: potrebbe essere contaminata." },
+    { ill: "collina", illh: 420, illv: 370, dur: 9, chip: "Se sei all’aperto",
+      righe: ["Allontanati", "dall’<span class='a'>acqua</span>"], sotto: "Anche <b>pochi centimetri</b> possono farti cadere.",
+      poi: "Sali in un punto più alto, <b>lontano da pendii e scarpate</b>.",
+      sottotitolo: "Se sei all’aperto, allontanati dall’acqua: per la velocità con cui scorre, anche pochi centimetri possono farti cadere. Raggiungi un punto più alto, lontano da pendii e scarpate che possono franare." },
     { ill: "sottopasso", illh: 440, dur: 8, chip: "In auto",
-      righe: ["Lascia", "l'auto <span class='a'>ferma</span>"], sotto: "Pochi centimetri d'acqua e <b>perdi il controllo</b>.",
+      righe: ["Non usare", "<span class='a'>l’auto</span>"], sotto: "Con pochi centimetri d’acqua puoi <b>perdere il controllo</b>.",
       nota: "Mai sottopassi, <b>argini e ponti</b>",
-      sottotitolo: "Non usare l'auto: pochi centimetri d'acqua possono farti perdere il controllo o spegnere il motore. Evita sottopassi, argini e ponti." },
+      sottotitolo: "Non usare l’auto: pochi centimetri d’acqua possono farti perdere il controllo o spegnere il motore. Evita sottopassi, argini e ponti." },
     { ill: "aiuto", illh: 300, dur: 7, chip: "Pensa agli altri",
-      righe: ["Aiuta chi", "è più <span class='a'>fragile</span>"], sotto: "Usa poco il cellulare: <b>le linee libere servono ai soccorsi</b>.",
-      sottotitolo: "Aiuta gli anziani e le persone con disabilità del tuo palazzo. Usa poco il cellulare: le linee libere servono ai soccorsi." },
+      righe: ["Aiuta,", "<span class='a'>senza rischi</span>"], sotto: "Anziani e persone con disabilità del tuo palazzo.",
+      poi: "Usa poco il cellulare: <b>le linee libere servono ai soccorsi</b>.",
+      sottotitolo: "Se puoi farlo senza rischi, aiuta gli anziani e le persone con disabilità del tuo palazzo. Usa poco il cellulare: le linee libere servono ai soccorsi." },
     { ill: "dopo", illh: 220, dur: 9, chip: "Dopo",
       righe: ["Aspetta le", "<span class='a'>indicazioni</span>"], lista: [
-        ["persone", "Rientra solo quando lo dicono le autorità"],
+        ["persone", "Rientra e spala il fango solo quando lo dicono le autorità"],
         ["tombino", "Stai lontano dalle strade allagate"],
         ["rubinetto", "Acqua del rubinetto solo se il Comune non la vieta"] ],
-      sottotitolo: "Dopo, segui le indicazioni delle autorità prima di rientrare o spalare il fango. Stai lontano dalle strade allagate: possono nascondere buche e tombini aperti. Bevi l'acqua del rubinetto solo se il Comune non lo vieta." },
+      sottotitolo: "Dopo, segui le indicazioni delle autorità prima di rientrare o spalare il fango. Stai lontano dalle strade allagate: possono nascondere buche e tombini aperti. Bevi l’acqua del rubinetto solo se il Comune non lo vieta." },
     { ill: "sereno", illh: 200, dur: 7, chip: "Genzano di Roma · Zona di allerta F", finale: true,
       righe: ["Segui solo", "le fonti <span class='a'>ufficiali</span>"], sotto: "<b>protezionecivilegenzano.it</b>",
       grande: "112", fonte: "Fonte: Dipartimento della Protezione Civile,<br>campagna «Io non rischio»",
       sottotitolo: "Segui solo le fonti ufficiali. Genzano di Roma è nella zona di allerta F. In emergenza chiama il 112." }
   ]
 };
+const PARTI = [[{"da": 0, "a": 3.53, "testo": "Alluvione e forti piogge: come comportarsi."}], [{"da": 0, "a": 5.33, "testo": "In un’alluvione l’acqua può salire all’improvviso, anche di uno o due metri in pochi minuti."}], [{"da": 0, "a": 6.63, "testo": "I punti più pericolosi: in casa, cantine, seminterrati e piani terra."}, {"da": 6.65, "a": 11.36, "testo": "Fuori, sottopassi, argini, ponti e le zone più basse."}], [{"da": 0, "a": 6.21, "testo": "Prima: informati sul piano di protezione civile del tuo Comune e segui le allerte."}, {"da": 6.23, "a": 10.9, "testo": "Prepara il kit di emergenza, e non tenere oggetti di valore in cantina."}], [{"da": 0, "a": 4.39, "testo": "Con l’allerta, non dormire nei seminterrati."}, {"da": 4.41, "a": 8.7, "testo": "Se devi spostarti, scegli un percorso lontano dalle zone che si allagano."}], [{"da": 0, "a": 7.71, "testo": "Se l’acqua arriva, non scendere in cantina o in garage per salvare le tue cose: rischi la vita."}, {"da": 7.73, "a": 10.77, "testo": "Sali ai piani alti, senza ascensore."}], [{"da": 0, "a": 9.37, "testo": "Chiudi gas e corrente solo se il quadro è all’asciutto e lo raggiungi senza rischi, con mani e piedi asciutti."}, {"da": 9.39, "a": 15.09, "testo": "Altrimenti sali. Non bere l’acqua del rubinetto: potrebbe essere contaminata."}], [{"da": 0, "a": 3.49, "testo": "Se sei all’aperto, allontanati dall’acqua:"}, {"da": 3.51, "a": 9.23, "testo": "per la velocità con cui scorre, anche pochi centimetri possono farti cadere."}, {"da": 9.25, "a": 13.64, "testo": "Raggiungi un punto più alto, lontano da pendii e scarpate che possono franare."}], [{"da": 0, "a": 1.71, "testo": "Non usare l’auto:"}, {"da": 1.73, "a": 6.99, "testo": "pochi centimetri d’acqua possono farti perdere il controllo o spegnere il motore."}, {"da": 7.01, "a": 9.61, "testo": "Evita sottopassi, argini e ponti."}], [{"da": 0, "a": 5.77, "testo": "Se puoi farlo senza rischi, aiuta gli anziani e le persone con disabilità del tuo palazzo."}, {"da": 5.79, "a": 9.8, "testo": "Usa poco il cellulare: le linee libere servono ai soccorsi."}], [{"da": 0, "a": 5.51, "testo": "Dopo, segui le indicazioni delle autorità prima di rientrare o spalare il fango."}, {"da": 5.53, "a": 11.23, "testo": "Stai lontano dalle strade allagate: possono nascondere buche e tombini aperti."}, {"da": 11.25, "a": 15.15, "testo": "Bevi l’acqua del rubinetto solo se il Comune non lo vieta."}], [{"da": 0, "a": 6.41, "testo": "Segui solo le fonti ufficiali. Genzano di Roma è nella zona di allerta F."}, {"da": 6.43, "a": 9.58, "testo": "In emergenza chiama il 112."}]];
 const DUR = /*DUR*/[];
 const AUDIO = /*AUDIO*/"";
 
@@ -185,6 +204,8 @@ const X = (x, y, r = 34) => `<g transform="translate(${x} ${y})" stroke="#ef4136
 const AUTO = (x, y, s = 1, c = "#eef2f7") => `<g transform="translate(${x} ${y}) scale(${s})"><path d="M-80 20 L-64 -18 Q-58 -32 -40 -32 H40 Q58 -32 64 -18 L80 20Z" fill="${c}"/>
   <path d="M-56 -14 L-46 -26 H-6 V-14Z M6 -26 H44 L54 -14 H6Z" fill="#8fb8e0"/><rect x="-86" y="14" width="172" height="36" rx="10" fill="${c}"/>
   <circle cx="-48" cy="52" r="16" fill="#0a1220"/><circle cx="48" cy="52" r="16" fill="#0a1220"/></g>`;
+const V = FMT === "9x16"; // nel verticale i disegni sono più piccoli: etichette più grandi
+const ET = (x, y, t) => { const fs = V ? 30 : 22, w = t.length * fs * .605 + 24; return `<g transform="translate(${x} ${y})"><rect x="0" y="${-fs - 3}" width="${w.toFixed(0)}" height="${fs + 13}" rx="8" fill="#0a1220"/><text x="${(w / 2).toFixed(0)}" y="0" text-anchor="middle" font-family="Roboto Mono" font-weight="700" font-size="${fs}" fill="#eef2f7">${t}</text></g>`; };
 const ICONE = {
   pin: `<svg viewBox="0 0 100 100"><path d="M50 92 C30 64 22 52 22 38 a28 28 0 0 1 56 0 C78 52 70 64 50 92Z" fill="#ef4136"/><circle cx="50" cy="38" r="11" fill="#0a1220"/></svg>`,
   campana: `<svg viewBox="0 0 100 100"><path d="M50 12 C30 12 26 30 26 46 C26 60 20 66 14 72 H86 C80 66 74 60 74 46 C74 30 70 12 50 12Z" fill="#ffcc00"/><circle cx="50" cy="82" r="9" fill="#ffcc00"/><rect x="46" y="4" width="8" height="10" rx="3" fill="#ffcc00"/></svg>`,
@@ -214,12 +235,12 @@ const ILL = {
     <g font-family="Roboto Mono" font-weight="700" font-size="30" fill="#93a1b5">
       <text x="150" y="420" text-anchor="end">0 m</text><text x="150" y="245" text-anchor="end">1 m</text><text x="150" y="70" text-anchor="end">2 m</text></g>
     <g stroke="#5d6b80" stroke-width="6"><path d="M170 60 V410"/><path d="M162 410 H190 M162 235 H190 M162 60 H190"/></g>
-    <rect x="230" y="220" width="96" height="190" rx="6" fill="#8a6a44"/><circle cx="310" cy="320" r="7" fill="#ffcc00"/>
-    <text x="278" y="206" text-anchor="middle" font-family="Roboto Mono" font-weight="700" font-size="22" fill="#93a1b5">PORTA</text>
-    ${AUTO(440, 360, .95)}
+    <rect x="206" y="51" width="149" height="359" rx="6" fill="#8a6a44"/><g fill="none" stroke="#6d5233" stroke-width="5"><rect x="226" y="72" width="109" height="140" rx="4"/><rect x="226" y="236" width="109" height="150" rx="4"/></g><circle cx="340" cy="226" r="8" fill="#ffcc00"/>
+    <g fill="#c49a6c"><rect x="376" y="279" width="160" height="14" rx="4"/><rect x="388" y="293" width="12" height="117"/><rect x="512" y="293" width="12" height="117"/></g>
+    <g transform="translate(456 279)"><path d="M-16 0 L-20 -34 H20 L16 0Z" fill="#8fb8e0"/><g stroke="#2f8f5b" stroke-width="6" stroke-linecap="round"><path d="M0 -34 V-70 M-6 -34 L-18 -62 M6 -34 L18 -62"/></g><circle cx="0" cy="-76" r="9" fill="#ffcc00"/><circle cx="-20" cy="-67" r="8" fill="#ff8a00"/><circle cx="20" cy="-67" r="8" fill="#ff8a00"/></g>
     <clipPath id="lv"><rect x="200" y="0" width="340" height="410"/></clipPath>
     <g clip-path="url(#lv)"><path class="liv" fill="#2e90fa" opacity=".72" d=""/></g>
-    <path d="M200 410 H540" stroke="#34435c" stroke-width="8"/></svg>`,
+    <path d="M200 410 H540" stroke="#34435c" stroke-width="8"/>${ET(235, 158, "PORTA")}${ET(410, 322, "TAVOLO")}</svg>`,
   pericolo: () => `<div class="tiles">${tile("cantina", "Cantine e seminterrati")}${tile("pianoterra", "Piani terra")}${tile("sottopasso", "Sottopassi")}${tile("ponte", "Argini e ponti")}</div>`,
   prima: () => `<svg viewBox="0 0 600 260" preserveAspectRatio="xMidYMid meet">
     <defs><clipPath id="pr"><rect x="40" y="10" width="520" height="240" rx="26"/></clipPath></defs>
@@ -240,27 +261,30 @@ const ILL = {
     <path d="M40 370 H90 M510 370 H560" stroke="#34435c" stroke-width="10"/>
     <g stroke="#93a1b5" stroke-width="7" fill="none" stroke-linejoin="round"><path d="M360 370 H390 V340 H420 V310 H450 V280 H480 V240"/></g>
     <g clip-path="url(#hc)"><path class="acquacasa" fill="#2e90fa" opacity=".85" d=""/></g>
-    <text x="110" y="228" font-family="Roboto Mono" font-weight="700" font-size="22" fill="#eef2f7">PRIMO PIANO</text>
-    <text x="110" y="358" font-family="Roboto Mono" font-weight="700" font-size="22" fill="#eef2f7">PIANO TERRA</text>
-    <text x="110" y="488" font-family="Roboto Mono" font-weight="700" font-size="22" fill="#eef2f7">CANTINA</text>
+    ${ET(104, 228, "PRIMO PIANO")}
+    ${ET(104, 358, "PIANO TERRA")}
+    ${ET(104, 488, "CANTINA")}
     <g class="sale">${PERSONA(0, 0, .62, "#f59e0b")}</g>
-    ${X(220, 440, 30)}</svg>`,
+    ${X(330, 440, 30)}</svg>`,
   impianti: () => `<svg viewBox="0 0 600 400" preserveAspectRatio="xMidYMid meet">
     <rect x="40" y="10" width="520" height="380" rx="30" fill="#101c2e"/>
-    <g transform="translate(170 210)"><rect x="-60" y="-120" width="18" height="260" fill="#93a1b5"/>
+    <g class="chiudi"><g transform="translate(170 210)"><rect x="-60" y="-120" width="18" height="260" fill="#93a1b5"/>
       <rect x="-80" y="-10" width="120" height="20" rx="6" fill="#ffcc00" class="leva-gas"/><circle cx="-51" cy="0" r="16" fill="#5d6b80"/>
-      <text x="-51" y="170" text-anchor="middle" font-family="Roboto Mono" font-weight="700" font-size="26" fill="#93a1b5">GAS</text></g>
+      <text x="-51" y="170" text-anchor="middle" font-family="Roboto Mono" font-weight="700" font-size="${V ? 36 : 28}" fill="#c9d4e2">GAS</text></g>
     <g transform="translate(410 200)"><rect x="-100" y="-130" width="200" height="260" rx="18" fill="#c9d4e2"/>
       <path d="M-24 -96 L-4 -60 H-18 L0 -24 L-8 -52 H6 L-8 -96Z" fill="#ffcc00" stroke="#0a1220" stroke-width="4"/>
       <rect x="-60" y="0" width="120" height="96" rx="10" fill="#34435c"/><rect class="leva-el" x="-16" y="10" width="32" height="40" rx="6" fill="#ef4136"/>
-      <text x="0" y="180" text-anchor="middle" font-family="Roboto Mono" font-weight="700" font-size="26" fill="#93a1b5">CORRENTE</text></g></svg>`,
+      <text x="0" y="180" text-anchor="middle" font-family="Roboto Mono" font-weight="700" font-size="${V ? 36 : 28}" fill="#c9d4e2">CORRENTE</text></g>
+      <rect class="anello" x="296" y="56" width="228" height="288" rx="26" fill="none" stroke="#f59e0b" stroke-width="7"/></g>
+    <g class="scale" opacity="0"><path d="M60 350 H170 V320 H220 V290 H270 V260 H320 V230 H370 V200 H420 V170 H540 V372 H60Z" fill="#5d6b80"/><path d="M60 350 H170 V320 H220 V290 H270 V260 H320 V230 H370 V200 H420 V170 H540" fill="none" stroke="#93a1b5" stroke-width="6"/>
+      <g class="chisale">${PERSONA(0, 0, .95, "#f59e0b")}</g></g></svg>`,
   collina: () => `<svg viewBox="0 0 600 440" preserveAspectRatio="xMidYMid meet">
     <defs><clipPath id="cl"><rect x="0" y="0" width="600" height="440" rx="30"/></clipPath></defs>
     <g clip-path="url(#cl)"><rect width="600" height="440" fill="#101c2e"/>${PIOGGIA(40, 600, 440)}
-    <path d="M250 440 Q400 160 600 150 V440Z" fill="#2f8f5b"/>
+    <path d="M0 350 H220 V325 H244 V300 H268 V275 H292 V250 H316 V225 H340 V200 H600 V440 H0Z" fill="#5d6b80"/><path d="M0 350 H220 V325 H244 V300 H268 V275 H292 V250 H316 V225 H340 V200 H600" fill="none" stroke="#93a1b5" stroke-width="6"/>
+    <rect x="452" y="62" width="120" height="138" fill="#c9d4e2"/><rect x="440" y="52" width="144" height="14" rx="4" fill="#93a1b5"/><g fill="#ffcc00"><rect x="468" y="82" width="28" height="28"/><rect x="528" y="82" width="28" height="28"/><rect x="528" y="130" width="28" height="28"/></g><rect x="468" y="142" width="34" height="58" fill="#34435c"/>
     <g class="sale">${PERSONA(0, 0, .8, "#f59e0b")}</g>
-    ${ONDA(340, 600)}${ONDA(356, 600, "onda o2", "#1b5fa8")}
-    <path class="trat" d="M300 330 Q400 230 520 190" stroke="#eef2f7" stroke-width="6" stroke-dasharray="14 12" fill="none"/></g></svg>`,
+    ${ONDA(340, 600)}${ONDA(356, 600, "onda o2", "#1b5fa8")}<g class="ramo"><path d="M-34 0 H34 M-8 0 L-22 -16 M12 0 L24 -14" stroke="#8a6a44" stroke-width="9" stroke-linecap="round"/></g></g></svg>`,
   sottopasso: () => `<svg viewBox="0 0 600 460" preserveAspectRatio="xMidYMid meet">
     <defs><clipPath id="sp"><rect x="0" y="0" width="600" height="460" rx="30"/></clipPath></defs>
     <g clip-path="url(#sp)"><rect width="600" height="460" fill="#101c2e"/>${PIOGGIA(40, 600, 200)}
@@ -273,12 +297,12 @@ const ILL = {
     <g transform="translate(470 70)"><g class="divieto"><circle r="50" fill="#ef4136"/><rect x="-32" y="-9" width="64" height="18" rx="4" fill="#eef2f7"/></g></g></svg>`,
   aiuto: () => `<svg viewBox="0 0 600 320" preserveAspectRatio="xMidYMid meet">
     <rect x="40" y="10" width="520" height="300" rx="30" fill="#101c2e"/>
-    ${PERSONA(210, 280, 1.2, "#2e90fa")}
+    <g class="coppia">${PERSONA(210, 280, 1.2, "#2e90fa")}
     <g transform="translate(320 280)"><circle cx="0" cy="-104" r="20" fill="#e8d5c0"/><rect x="-20" y="-80" width="40" height="52" rx="16" fill="#8f7ad6"/>
       <path d="M26 -60 L40 0" stroke="#c9d4e2" stroke-width="7" stroke-linecap="round"/><rect x="-18" y="-30" width="14" height="32" rx="6" fill="#34435c"/><rect x="4" y="-30" width="14" height="32" rx="6" fill="#34435c"/></g>
-    <path class="mano" d="M236 190 Q270 176 300 196" stroke="#f2c49b" stroke-width="14" fill="none" stroke-linecap="round"/>
-    <g transform="translate(470 170)"><rect x="-40" y="-72" width="80" height="144" rx="14" fill="#1d2a40" stroke="#5d6b80" stroke-width="5"/>
-      <rect x="-30" y="-56" width="60" height="100" rx="6" fill="#0a1220"/><path d="M-16 -24 L16 8 M16 -24 L-16 8" stroke="#93a1b5" stroke-width="6" stroke-linecap="round"/></g></svg>`,
+    <path class="mano" d="M236 190 Q270 176 300 196" stroke="#f2c49b" stroke-width="14" fill="none" stroke-linecap="round"/></g>
+    <g transform="translate(470 170)"><g class="cell"><rect x="-40" y="-72" width="80" height="144" rx="14" fill="#1d2a40" stroke="#5d6b80" stroke-width="5"/>
+      <rect x="-30" y="-56" width="60" height="100" rx="6" fill="#0a1220"/><path d="M-16 -24 L16 8 M16 -24 L-16 8" stroke="#93a1b5" stroke-width="6" stroke-linecap="round"/><g fill="none" stroke="#f59e0b" stroke-width="6" stroke-linecap="round"><path class="sq" d="M52 -40 Q62 -20 52 0"/><path class="sq" d="M66 -52 Q82 -20 66 12"/></g></g></g></svg>`,
   dopo: () => `<svg viewBox="0 0 600 260" preserveAspectRatio="xMidYMid meet">
     <defs><clipPath id="dp"><rect x="40" y="10" width="520" height="240" rx="26"/></clipPath></defs>
     <g clip-path="url(#dp)"><rect x="40" y="10" width="520" height="240" fill="#101c2e"/><rect x="40" y="170" width="520" height="80" fill="#4a3f33"/>
@@ -298,18 +322,17 @@ const START = []; let acc = 0;
 CONFIG.scene.forEach((s, k) => { START[k] = acc; acc += durScena(s, k); });
 const TOTAL = acc;
 const VOICE_AT = CONFIG.scene.map((s, k) => (DUR.length && DUR[k] != null) ? START[k] + 0.45 : null);
-const SUBS = CONFIG.scene.map((s, k) => VOICE_AT[k] == null ? null :
-  { da: +VOICE_AT[k].toFixed(3), a: +(VOICE_AT[k] + DUR[k] + 0.2).toFixed(3), testo: s.sottotitolo }).filter(Boolean);
+const SUBS = PARTI.flatMap((P, k) => P.map(p => ({ da: +(VOICE_AT[k] + p.da).toFixed(3), a: +(VOICE_AT[k] + p.a).toFixed(3), testo: p.testo })));
 
 const box = $("#scene"), NODI = [];
 const righe = arr => `<h1>${arr.map(r => `<span class="m"><span class="i">${r}</span></span>`).join("")}</h1>`;
 CONFIG.scene.forEach((s, k) => {
   const el = document.createElement("section");
   el.className = "scena"; el.style.opacity = 0;
-  el.style.setProperty("--illh", Math.round((s.illh || 400) * L.illk));
+  el.style.setProperty("--illh", Math.round(((FMT === "9x16" && s.illv) || s.illh || 400) * L.illk));
   const lista = s.lista ? `<ul class="lista">${s.lista.map(([i, t]) => `<li><span class="ico">${ICONE[i]}</span><span>${t}</span></li>`).join("")}</ul>` : "";
   el.innerHTML = `<div class="ill">${ILL[s.ill]()}</div><div class="txt"><span class="chip">${s.chip}</span>${righe(s.righe)}
-    ${s.sotto ? `<p class="sotto">${s.sotto}</p>` : ""}${lista}${s.nota ? `<p class="nota">${s.nota}</p>` : ""}
+    ${s.sotto ? `<p class="sotto">${s.sotto}</p>` : ""}${s.poi ? `<p class="poi">${s.poi}</p>` : ""}${lista}${s.nota ? `<p class="nota">${s.nota}</p>` : ""}
     ${s.grande ? `<div class="grande">${s.grande}</div>` : ""}${s.fonte ? `<p class="fonte">${s.fonte}</p>` : ""}</div>`;
   if (L.illk < .5 && s.lista) el.querySelector(".ill").style.display = "none";
   box.appendChild(el); NODI.push(el);
@@ -342,6 +365,8 @@ const livello = (y0, w, t, x0 = 0) => {
   for (let x = x0; x <= x0 + w; x += 20) d += ` L${x} ${(y0 + Math.sin(x / 40 + t * 2) * 5).toFixed(1)}`;
   return d + ` L${x0 + w} 700 L${x0} 700Z`;
 };
+// istanti in cui la voce dice ogni consiglio, dall'inizio della frase
+const TV = { pericolo: { tile: [2.8, 4.4, 7.4, 8.4], nota: 6.7 }, prima: { lista: [1.0, 4.1, 6.3, 8.5] }, allerta: { lista: [1.4, 5.7] }, casa: { poi: 7.73 }, collina: { poi: 9.25 }, aiuto: { poi: 5.79 }, impianti: { poi: 9.39, nota: 11.2 }, sottopasso: { nota: 7.1 }, dopo: { lista: [.9, 5.6, 11.3] }, sereno: { grande: 6.5 } };
 const ANIM = {
   citta: (el, u, t) => { pioggia(el, t); onde(el, t, 14 * Math.sin(t * .8) + 10); },
   livello: (el, u, t) => {
@@ -350,29 +375,42 @@ const ANIM = {
   },
   prima: (el, u, t) => pioggia(el, t),
   allerta: (el, u, t) => {
-    el.querySelectorAll(".led").forEach((c, i) => { const on = Math.floor(u * 1.4) % 4 === i; c.setAttribute("opacity", on ? 1 : .25); c.setAttribute("r", on ? 44 : 34); });
+    el.querySelectorAll(".led").forEach((c, i) => { const on = 1 + Math.floor(u * .8) % 3 === i; c.setAttribute("opacity", on ? 1 : .25); c.setAttribute("r", on ? 44 : 34); });
   },
   casa: (el, u, t) => {
     pioggia(el, t);
-    const p = inOutCubic(prog(u, .3, 3.8));
-    el.querySelector(".acquacasa").setAttribute("d", livello(lerp(500, 330, p), 420, t, 90));
-    const q = inOutCubic(prog(u, 1.2, 3.2));
+    const p = inOutCubic(prog(u, .3, 6));
+    el.querySelector(".acquacasa").setAttribute("d", livello(lerp(lerp(500, 392, p), 330, inOutCubic(prog(u, 9.4, 1.8))), 420, t, 90));
+    const q = inOutCubic(prog(u, 7.9, 2.2));
     // dal piano terra su per la scala fino al primo piano
-    const pts = [[330, 370], [390, 340], [450, 280], [480, 240], [420, 240]];
+    const pts = [[352, 370], [366, 370], [390, 340], [450, 280], [480, 240], [420, 240]];
     const s = q * (pts.length - 1), i = Math.min(pts.length - 2, Math.floor(s)), f = s - i;
     const x = lerp(pts[i][0], pts[i + 1][0], f), y = lerp(pts[i][1], pts[i + 1][1], f);
     el.querySelector(".sale").setAttribute("transform", `translate(${x.toFixed(1)} ${y.toFixed(1)})`);
   },
   impianti: (el, u, t) => {
-    const g = el.querySelector(".leva-gas"), a = 90 * outCubic(prog(u, .8, .7));
+    const g = el.querySelector(".leva-gas"), a = 90 * (1 - outCubic(prog(u, .9, .9)));
     g.setAttribute("transform", `rotate(${a.toFixed(1)} -51 0)`);
-    el.querySelector(".leva-el").setAttribute("y", (10 + 36 * outCubic(prog(u, 1.8, .6))).toFixed(1));
+    el.querySelector(".leva-el").setAttribute("y", (10 + 36 * outCubic(prog(u, 2.1, .7))).toFixed(1));
+    const an = el.querySelector(".anello"); an.setAttribute("opacity", (clamp(prog(u, 3.2, .6)) * (.35 + .35 * Math.sin((u - 3.2) * 2.6))).toFixed(2));
+    const via = outCubic(prog(u, 9.55, .45)); el.querySelector(".chiudi").setAttribute("opacity", (1 - via).toFixed(2)); el.querySelector(".scale").setAttribute("opacity", outCubic(prog(u, 9.8, .4)).toFixed(2));
+    const sc = prog(u, 10.1, 3.6) * 6, n = Math.min(5, Math.floor(sc)), f = inOutCubic(sc - n), fine = inOutCubic(prog(u, 13.7, 1.2));
+    el.querySelector(".chisale").setAttribute("transform", `translate(${(145 + (n + f) * 50 + fine * 40).toFixed(1)} ${(350 - (n + f) * 30).toFixed(1)})`);
   },
   collina: (el, u, t) => {
-    pioggia(el, t); onde(el, t, 20 * prog(u, 0, 5));
-    const p = inOutCubic(prog(u, 1, 3));
-    el.querySelector(".sale").setAttribute("transform", `translate(${lerp(300, 510, p).toFixed(1)} ${lerp(330, 190, p).toFixed(1)})`);
-    el.querySelector(".trat").style.strokeDashoffset = (-t * 30).toFixed(1);
+    pioggia(el, t); onde(el, t, -4 + 5 * prog(u, 0, 5));
+    // si allontana dall’acqua, poi sale la scalinata quando la voce dice «un punto più alto»
+    const p = inOutCubic(prog(u, .8, 4.4)), sc = prog(u, 9.9, 2.2) * 6, n = Math.min(5, Math.floor(sc)), f = inOutCubic(sc - n), g = inOutCubic(prog(u, 12.1, 1.2));
+    const x = lerp(70, 204, p) + (n + f) * 24 + g * 44, y = 350 - (n + f) * 25;
+    el.querySelector(".sale").setAttribute("transform", `translate(${x.toFixed(1)} ${y.toFixed(1)})`);
+    const rx = (u * 95) % 300 - 50;
+    el.querySelector(".ramo").setAttribute("transform", `translate(${(190 - rx).toFixed(1)} ${(372 + Math.sin(t * 3) * 4).toFixed(1)}) rotate(${(Math.sin(t * 2) * 6).toFixed(1)})`);
+  },
+  aiuto: (el, u, t) => {
+    const d = lerp(-46, 0, inOutCubic(prog(u, .5, 5)));
+    el.querySelector(".coppia").setAttribute("transform", `translate(${d.toFixed(1)} ${(-3 * Math.abs(Math.sin(u * 3)) * (1 - prog(u, 5, .6))).toFixed(1)})`);
+    const c = el.querySelector(".cell"); c.style.transformBox = "fill-box"; c.style.transformOrigin = "50% 50%"; pop(c, prog(u, 6.1, .5));
+    c.querySelectorAll(".sq").forEach((o, i) => o.setAttribute("opacity", (.25 + .75 * Math.max(0, Math.sin(u * 2.4 - i * .7))).toFixed(2)));
   },
   sottopasso: (el, u, t) => {
     pioggia(el, t); onde(el, t, 22 * prog(u, 0, 4));
@@ -418,11 +456,12 @@ function render(t) {
   el.querySelectorAll("h1 .i").forEach((i, j) => reveal(i, q(prog(u, .15 + j * .1, .55))));
   const chip = el.querySelector(".chip"); fadeUp(chip, q(prog(u, .1, .4)), 16);
   el.querySelectorAll(".sotto").forEach((p, j) => fadeUp(p, primo ? 1 : prog(u, .7 + j * .3, .5)));
-  el.querySelectorAll(".lista li").forEach((li, j) => fadeUp(li, prog(u, .9 + j * .9, .5), 30));
-  el.querySelectorAll(".tile").forEach((ti, j) => pop(ti, prog(u, .5 + j * .45, .5)));
+  el.querySelectorAll(".lista li").forEach((li, j) => fadeUp(li, prog(u, ((TV[s.ill] || {}).lista || [])[j] + .35, .5), 30));
+  el.querySelectorAll(".tile").forEach((ti, j) => pop(ti, prog(u, TV.pericolo.tile[j] + .35, .5)));
   el.querySelectorAll(".mese").forEach((m, j) => pop(m, prog(u, .4 + j * .08, .4)));
-  const nota = el.querySelector(".nota"); if (nota) fadeUp(nota, prog(u, D * .55, .5), 20);
-  const g = el.querySelector(".grande"); if (g) pop(g, prog(u, 1.4, .5));
+  const poi = el.querySelector(".poi"); if (poi) fadeUp(poi, prog(u, TV[s.ill].poi + .35, .5), 20);
+  const nota = el.querySelector(".nota"); if (nota) fadeUp(nota, prog(u, TV[s.ill].nota + .35, .5), 20);
+  const g = el.querySelector(".grande"); if (g) pop(g, prog(u, TV.sereno.grande + .35, .5));
   const fo = el.querySelector(".fonte"); if (fo) fadeUp(fo, prog(u, 1.9, .5), 16);
   const ill = el.querySelector(".ill"); if (!primo && !s.lista) fadeUp(ill, prog(u, .2, .6), 30); else ill.style.opacity = 1;
   if (ANIM[s.ill]) ANIM[s.ill](el, u, t);
