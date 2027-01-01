@@ -53,6 +53,11 @@ def carica():
             riga = [r for r in d[elenco] if d['simboli'][m][1] in r]
             if len(riga) != 1 or atteso not in riga[0] or (mossa['sbagliata'] and '−%d' % -mossa['sbagliata'] not in riga[0]):
                 err.append(f'{elenco}: la riga su {m} non corrisponde alle mosse ({mossa})')
+    # La risposta giusta non si deve riconoscere dalla lunghezza: fino all'1/1/2027 era la più lunga in 22 carte su 24.
+    carte = [c for m in ('imprevisti', 'probabilita') for c in d[m]]
+    lunghe = sum(len(c['risposte'][c['giusta']]) >= max(map(len, c['risposte'])) for c in carte)
+    if lunghe > 10:
+        err.append(f'la risposta giusta è la più lunga in {lunghe} carte su {len(carte)} (al massimo 10): allunga le sbagliate')
     # Sulla carta e sullo schermo cambia solo il gesto: passare il turno, vincere e rimescolare sono le stesse regole.
     if d['regole'][3] not in d['regole_schermo'] or d['regole_schermo'][-2:] != d['regole'][-2:]:
         err.append('regole e regole_schermo non dicono la stessa cosa')

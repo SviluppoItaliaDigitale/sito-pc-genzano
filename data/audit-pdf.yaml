@@ -679,29 +679,29 @@ documenti:
   verdict: ACCESSIBILE
 - path: /giochi/primaria/giro-dell-emergenza/stampa/giro-dell-emergenza-kit-a4.pdf
   file: giro-dell-emergenza-kit-a4.pdf
-  size_kb: 686.7
-  sha256: 82a529b248b33bf658fe01ac329e8368b6213ca9b8a26ec6eee2af64712fe4e1
+  size_kb: 667.1
+  sha256: a2192a7f06208914b62a4a6688431495fb7277dddd5de45d5ef23d4fdcd6706a
   searchable: true
   tagged: true
   language: it
   title: Il giro dell’emergenza – kit A4 – Protezione Civile Genzano di Roma
   pages: 9
   errors: []
-  text_chars_sample: 9320
+  text_chars_sample: 10202
   origine: GRUPPO
   origine_descrizione: Classificazione di default (assumiamo nostro produzione)
   verdict: ACCESSIBILE
 - path: /giochi/primaria/giro-dell-emergenza/stampa/giro-dell-emergenza-tabellone-a3.pdf
   file: giro-dell-emergenza-tabellone-a3.pdf
-  size_kb: 648.6
-  sha256: bb6c16aa1acd62c36799ff43f592599e1a62f5b5dd3db62c33ef082abe9980b7
+  size_kb: 646.5
+  sha256: b57ec099e12d0f53d9693441cf45cc75f460b48f1683c763af1cf643e64393b3
   searchable: true
   tagged: true
   language: it
   title: Il giro dell’emergenza – tabellone A3 – Protezione Civile Genzano di Roma
   pages: 1
   errors: []
-  text_chars_sample: 3592
+  text_chars_sample: 3868
   origine: GRUPPO
   origine_descrizione: Classificazione di default (assumiamo nostro produzione)
   verdict: ACCESSIBILE

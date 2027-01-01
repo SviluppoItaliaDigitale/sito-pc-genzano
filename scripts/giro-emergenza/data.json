@@ -141,9 +141,9 @@
    "titolo": "Scossa in classe",
    "domanda": "Il pavimento trema mentre sei in aula. Che cosa fai?",
    "risposte": [
-    "Corro per le scale",
+    "Corro fuori per le scale insieme ai compagni",
     "Mi riparo sotto un tavolo resistente",
-    "Mi avvicino al vetro"
+    "Vado alla finestra per vedere"
    ],
    "giusta": 1,
    "spiegazione": "Durante la scossa riparati da ciò che può cadere; non precipitarti fuori.",
@@ -154,8 +154,8 @@
    "domanda": "La strada davanti a te è piena d’acqua. Come prosegui?",
    "risposte": [
     "Mi fermo e torno indietro con l’adulto",
-    "Attraverso correndo",
-    "Chiedo di passare lo stesso con l’auto"
+    "Attraverso di corsa, tanto sembra poco profonda",
+    "Chiedo all’adulto di passare con l’auto"
    ],
    "giusta": 0,
    "spiegazione": "Non attraversare strade e sottopassi allagati: la profondità e la corrente possono ingannare.",
@@ -165,8 +165,8 @@
    "titolo": "Fumo sulle scale",
    "domanda": "Le scale sono invase dal fumo e non hai un’altra uscita sicura.",
    "risposte": [
-    "Scendo nello stesso fumo",
-    "Mi nascondo senza avvisare",
+    "Scendo lo stesso di corsa per le scale, per uscire prima che il fumo diventi più fitto",
+    "Mi nascondo nell’armadio senza avvisare",
     "Resto in una stanza, chiudo la porta, chiamo il 112 e mi faccio vedere dalla finestra"
    ],
    "giusta": 2,
@@ -189,7 +189,7 @@
    "titolo": "Acqua al piano terra",
    "domanda": "L’acqua entra nella casa. Cosa fai?",
    "risposte": [
-    "Scendo in cantina",
+    "Scendo in cantina a salvare le cose che si stanno bagnando",
     "Salgo ai piani più alti se posso farlo in sicurezza",
     "Uso l’ascensore"
    ],
@@ -201,8 +201,8 @@
    "titolo": "Una persona in difficoltà",
    "domanda": "Una persona è a terra e non risponde. Sei con un adulto.",
    "risposte": [
-    "La filmo",
-    "La lascio sola",
+    "Prima la filmo con il telefono, così si vede bene, e poi avviso l’adulto",
+    "Aspetto qualche minuto per vedere se si rialza da sola",
     "Avviso subito l’adulto: si chiama il 112 e si ascolta l’operatore"
    ],
    "giusta": 2,
@@ -225,7 +225,7 @@
    "titolo": "Segnale di riparo",
    "domanda": "Le autorità danno il segnale di rifugio al chiuso per una nube pericolosa.",
    "risposte": [
-    "Attraverso la nube per vederla",
+    "Vado verso la nube per capire di che cosa si tratta",
     "Entro, chiudo porte e finestre, ascolto gli avvisi",
     "Apro le finestre"
    ],
@@ -237,8 +237,8 @@
    "titolo": "Scossa finita",
    "domanda": "La scossa è terminata e puoi uscire in sicurezza.",
    "risposte": [
-    "Uso l’ascensore",
-    "Torno a prendere il telefono",
+    "Uso l’ascensore per uscire prima",
+    "Prima di uscire raccolgo i libri e preparo con calma lo zaino",
     "Seguo le indicazioni e raggiungo l’area di attesa"
    ],
    "giusta": 2,
@@ -274,7 +274,7 @@
    "domanda": "Per un incidente industriale le autorità ordinano di evacuare.",
    "risposte": [
     "Resto comunque a casa",
-    "Vado a vedere lo stabilimento",
+    "Vado a vedere che cosa succede allo stabilimento",
     "Mi allontano seguendo il percorso indicato"
    ],
    "giusta": 2,
@@ -288,7 +288,7 @@
    "domanda": "Quale oggetto è utile nello zaino di emergenza?",
    "risposte": [
     "Torcia e batterie",
-    "Un soprammobile",
+    "Un soprammobile di vetro",
     "Solo una console"
    ],
    "giusta": 0,
@@ -299,7 +299,7 @@
    "titolo": "Piano di famiglia",
    "domanda": "Come prepari un punto di ritrovo?",
    "risposte": [
-    "Lo scelgo dopo un’emergenza",
+    "Lo scelgo dopo l’emergenza, quando so che cosa è successo",
     "Lo concordo prima e conosco il piano comunale",
     "Lo tengo segreto"
    ],
@@ -311,7 +311,7 @@
    "titolo": "Notizia affidabile",
    "domanda": "Ricevi un messaggio di allerta senza fonte. Cosa fai?",
    "risposte": [
-    "Lo inoltro subito",
+    "Lo inoltro subito a tutti, così si preparano in tempo",
     "Lo giro agli amici dicendo che è vero",
     "Chiedo a un adulto di controllare i canali ufficiali"
    ],
@@ -324,7 +324,7 @@
    "domanda": "Come sistemi gli oggetti pesanti in casa?",
    "risposte": [
     "In basso; i mobili alti li fissano gli adulti",
-    "Sul bordo dei ripiani alti",
+    "Sul bordo dei ripiani più alti",
     "Sopra la porta"
    ],
    "giusta": 0,
@@ -335,7 +335,7 @@
    "titolo": "Prova di evacuazione",
    "domanda": "Durante una prova a scuola, cosa fai?",
    "risposte": [
-    "Corro e supero tutti",
+    "Corro per arrivare primo al punto di raccolta",
     "Seguo l’insegnante e partecipo all’appello",
     "Torno in aula per lo zaino"
    ],
@@ -347,7 +347,7 @@
    "titolo": "Aiuto per tutti",
    "domanda": "Un familiare ha bisogno di aiuto per muoversi o per le sue cure. Che cosa serve?",
    "risposte": [
-    "Nessun piano",
+    "Nessun piano: ci pensano i soccorritori",
     "Aspetto la prossima emergenza",
     "Un piano fatto in famiglia, avvisando anche il Comune"
    ],
@@ -361,7 +361,7 @@
    "risposte": [
     "Può ricevere notizie ufficiali anche se manca corrente",
     "Sostituisce sempre il telefono",
-    "Serve a inviare chiamate al 112"
+    "Permette di chiamare il 112 quando il telefono è scarico"
    ],
    "giusta": 0,
    "spiegazione": "La radio è uno dei mezzi per ascoltare informazioni se altri canali non funzionano.",
@@ -373,7 +373,7 @@
    "risposte": [
     "Ignoro le previsioni",
     "Controllo bollettini e allerte ufficiali",
-    "Mi fido solo delle nuvole"
+    "Mi fido solo delle nuvole che vedo"
    ],
    "giusta": 1,
    "spiegazione": "Informarsi prima aiuta a pianificare e a rimandare attività esposte al rischio.",
@@ -397,7 +397,7 @@
    "risposte": [
     "Mi sposto di lato con l’adulto e lascio libero il passaggio",
     "Mi metto davanti al mezzo",
-    "Lo seguo per curiosità"
+    "Lo seguo in bici per curiosità"
    ],
    "giusta": 0,
    "spiegazione": "Quando senti la sirena si lascia libera la strada: i soccorsi arrivano prima.",
@@ -407,7 +407,7 @@
    "titolo": "Kit personale",
    "domanda": "Cosa aggiungi allo zaino se hai esigenze specifiche?",
    "risposte": [
-    "Niente: sono tutti uguali",
+    "Niente: lo zaino è uguale per tutti",
     "Il necessario concordato con famiglia e medico",
     "Materiale scelto a caso"
    ],
@@ -419,7 +419,7 @@
    "titolo": "Conoscere il territorio",
    "domanda": "Dove trovi informazioni sulle aree di attesa e sui rischi locali?",
    "risposte": [
-    "In una catena di messaggi",
+    "In una catena di messaggi inoltrata dagli amici",
     "In un videogioco qualunque",
     "Nel piano di protezione civile del Comune"
    ],
