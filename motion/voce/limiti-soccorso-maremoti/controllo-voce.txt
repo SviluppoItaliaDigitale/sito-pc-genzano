@@ -1,0 +1,47 @@
+== 2027-03-24-limiti-soccorso-maremoti-video.mp4
+DA RIASCOLTARE   0.25 parole 0.93 fonemi 0.94 | Un maremoto può attraversare il mare prima
+      sentito: Un maremoto può attraversare il mare prima di...
+      differenze: [([], ['di'])]
+      fonemi: può: U→∅; prima: R→l
+DA RIASCOLTARE   2.23 parole 0.93 fonemi 0.93 | che una notifica raggiunga
+tutti i telefoni.
+      sentito: prima che una notifica raggiunga tutti i telefoni.
+      differenze: [([], ['prima'])]
+      fonemi: che: ∅→pRINa
+DA RIASCOLTARE   5.16 parole 1.00 fonemi 0.96 | Il sistema nazionale di
+allertamento per i maremoti generati
+      fonemi: di: d→ð; generati: tI→∅
+DA RIASCOLTARE   7.96 parole 0.91 fonemi 0.91 | da terremoti è attivo dal 2017:
+valuta il rischio e avverte
+      sentito: da terremoti e attivo dal 2017. Valuta il rischio e avver -
+      differenze: [(['avverte'], ['avver'])]
+      fonemi: da: ∅→ERatI; attivo: ∅→k; e: E→I; avverte: tE→∅
+DA RIASCOLTARE  12.34 parole 0.83 fonemi 0.93 | le autorità, per informare
+rapidamente la popolazione.
+      sentito: per informare rapidamente la popolazione.
+      differenze: [(['le', 'autorita'], [])]
+      fonemi: le: ∅→vERtE; popolazione: O→U
+DA RIASCOLTARE  16.37 parole 1.00 fonemi 0.92 | Ma nel Mediterraneo il tempo
+utile può essere molto breve.
+      fonemi: Mediterraneo: E→I; il: l→S; può: U→∅; essere: E→a
+DA RIASCOLTARE  20.43 parole 1.00 fonemi 0.95 | Non esiste un sistema
+capace di fermare l’onda.
+      fonemi: Non: O→U
+DA RIASCOLTARE  23.55 parole 1.00 fonemi 0.89 | Per questo, se sei sulla costa
+e avverti una scossa forte
+      fonemi: questo: E→I; sei: E→a; e: Ea→b; forte: tE→∅
+DA RIASCOLTARE  26.77 parole 1.00 fonemi 0.96 | o noti un ritiro insolito del mare,
+non devi aspettare una notifica:
+      fonemi: o: ∅→ORtE; notifica: ∅→R
+OK   32.01 parole 1.00 fonemi 0.99 | raggiungi subito un
+punto elevato e sicuro.
+DA RIASCOLTARE  35.17 parole 1.00 fonemi 0.97 | Non tornare verso la
+spiaggia dopo la prima onda.
+      fonemi: onda: O→U
+OK   38.46 parole 1.00 fonemi 0.99 | Informarsi prima sulle
+vie di fuga è più efficace
+DA RIASCOLTARE  41.18 parole 1.00 fonemi 0.92 | che cercarle mentre
+l’emergenza è già in corso.
+      fonemi: che: ∅→ʧE; è: E→I; corso: O→U
+OK   44.30 parole 1.00 fonemi 0.98 | L’allerta è preziosa, ma la preparazione
+personale resta indispensabile.
