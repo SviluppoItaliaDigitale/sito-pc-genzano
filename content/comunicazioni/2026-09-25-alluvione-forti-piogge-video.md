@@ -28,7 +28,7 @@ Con l'autunno tornano le piogge intense. Abbiamo preparato un **video di circa d
 
 Il video ha una voce che legge e i sottotitoli sempre visibili, così si capisce anche senza audio.
 
-**Aggiornamento del 1° gennaio 2027.** Il video è stato rifatto: ora dice di chiudere gas e corrente solo se valvola e quadro sono raggiungibili all’asciutto e senza rischi, con mani e piedi asciutti. Altrimenti sali ai piani alti. Se hai scaricato la versione di settembre, sostituiscila con questa.
+**Aggiornamento del 1° gennaio 2027.** Il video è stato rifatto: ora dice di chiudere gas e corrente solo se il quadro è all'asciutto e lo raggiungi senza rischi, con mani e piedi asciutti. Vale anche per la valvola del gas. Altrimenti sali ai piani alti. Se hai scaricato la versione di settembre, sostituiscila con questa.
 
 {{< video src="/video/2026-09-25-alluvione-forti-piogge-video.mp4"
           poster="/video/2026-09-25-alluvione-forti-piogge-video-poster.webp"
