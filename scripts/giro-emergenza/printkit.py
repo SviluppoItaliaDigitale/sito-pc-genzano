@@ -6,6 +6,7 @@ import mimetypes
 from pathlib import Path
 
 from pedine import pedina
+from risposte import sulla_carta
 from tabellone import VISTA, tabellone
 
 e = html.escape
@@ -139,7 +140,7 @@ class Stampa:
         p = mazzo[0].upper()
         blocchi = []
         for i, c in list(enumerate(self.d[mazzo], 1))[parte * 6:parte * 6 + 6]:
-            risposte = ''.join(f'<li><b>{"ABC"[k]}.</b> <span>{e(r)}</span></li>' for k, r in enumerate(c['risposte']))
+            risposte = ''.join(f'<li><b>{"ABC"[k]}.</b> <span>{e(r)}</span></li>' for k, r in enumerate(sulla_carta(self.d, mazzo, i - 1)[0]))
             blocchi.append(f'<div class="carta"><p class="fascia"><span>{self.d["simboli"][mazzo][0]} {NOMI[mazzo]}</span><span>{p}{i:02d}</span></p>'
                            f'<h3>{e(c["titolo"])}</h3><p class="domanda">{e(c["domanda"])}</p><ol>{risposte}</ol>'
                            '<p class="fondo">La soluzione è nella pagina per chi conduce.</p></div>')
@@ -153,7 +154,7 @@ class Stampa:
             mossa = f'Risposta giusta: avanti di {m["giusta"]}. Risposta sbagliata: indietro di {-m["sbagliata"]}.'
         else:
             mossa = f'Risposta giusta: avanti di {m["giusta"]}. Risposta sbagliata: resti dove sei.'
-        voci = ''.join(f'<li><span class="sigla">{p}{i:02d}</span><div><span class="ok">{e(c["titolo"])}: {"ABC"[c["giusta"]]}. {e(c["risposte"][c["giusta"]])}</span><br>'
+        voci = ''.join(f'<li><span class="sigla">{p}{i:02d}</span><div><span class="ok">{e(c["titolo"])}: {"ABC"[sulla_carta(self.d, mazzo, i - 1)[1]]}. {e(c["risposte"][c["giusta"]])}</span><br>'
                        f'{e(c["spiegazione"])} <span class="f">Fonte {c["fonte"]}</span></div></li>' for i, c in enumerate(self.d[mazzo], 1))
         return self.foglio('a4v', 'Kit A4 · per chi conduce', f'<h2>Soluzioni {NOMI[mazzo]}</h2><p class="taglio">{mossa}</p><ol class="chiavi">{voci}</ol>')
 
