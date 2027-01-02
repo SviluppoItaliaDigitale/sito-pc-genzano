@@ -96,6 +96,10 @@ Aiuta Tina a mettere nello zaino le cose giuste per l'emergenza. **[Apri la sche
 
 ## Scuola primaria (6-11 anni) {#primaria}
 
+### [Oasi della calma](/catalogo-giochi/oasi-calma/)
+
+Tre attività libere: bolle gentili, mosaico e giardino. Per bambini e adulti, senza punteggi o limiti di tempo. **[Apri la scheda →](/catalogo-giochi/oasi-calma/)** · [Gioca subito →](/giochi/primaria/oasi-calma/)
+
 **Durata media:** circa 10 minuti a gioco. **Lingua:** italiano standard.
 
 ### [Abbina e Impara](/catalogo-giochi/abbina-impara/)
