@@ -135,9 +135,13 @@ if(process.env.CHROMIUM_PATH)opt.executablePath=process.env.CHROMIUM_PATH;
    assert.match(await p.locator('#feedback').innerText(),/Resta lontano dal fumo/);
    assert.match(await p.locator('.cell.npc-aiutato').getAttribute('aria-label'),/persona già segnalata$/);
   }
-  await conMappa(0,['#######','#S..M.#','#######','#....E#','#######'],'alunno');
-  assert.match(await p.locator('#feedback').innerText(),/^Non c’è una via sicura: non entrare nel fumo\. Resta in aula, chiudi la porta.*112.*senza sporgervi\.$/);
-  assert(await p.locator('.comandi .b-right').isDisabled());
+  // Nessuna via: chiusa dal fumo, oppure aperta solo accanto a una fiamma (da lì non si passa).
+  for(const [righe,ruolo,testo] of [[['#######','#S..M.#','#######','#....E#','#######'],'alunno',/Se sei in aula restaci.*segui l’adulto.*112.*senza sporgervi\.$/],
+   [['########','###F####','#S....E#','########'],'maestra',/Se siete in aula restateci.*porta il gruppo.*112.*senza sporgervi\.$/]]){
+   await conMappa(0,righe,ruolo);
+   const t=await p.locator('#feedback').innerText();assert.match(t,/^Non c’è una via sicura: non attraversare il fumo e non passare accanto alle fiamme\./);assert.match(t,testo);
+   assert(await p.locator('.comandi .b-right').isDisabled());
+  }
   assert.deepEqual(errori,[]);
   console.log('Compagno vicino al fumo, persona segnalata, nessuna via sicura: PASS');
   await c.close();
