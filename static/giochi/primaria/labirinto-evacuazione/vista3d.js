@@ -188,7 +188,7 @@ function crea(contenitore) {
       // Persone sulla via percorribile: non bloccano né obbligano a soccorrerle.
       const persona=creaAlunno(ch==='H'?'assistenza':'compagno');persona.scale.setScalar(.85);
       persona.position.set(ch==='H'?-.23:.14,0,0);g.add(persona);
-      if(ch==='H'){const adulto=creaAlunno('maestra');adulto.scale.setScalar(.85);adulto.position.set(.23,0,0);g.add(adulto);}
+      if(ch==='H'){const adulto=creaAlunno(((r+c)>>1)%2?'maestro':'maestra');adulto.scale.setScalar(.85);adulto.position.set(.23,0,0);g.add(adulto);}
       persone.push({r,c,ch,g,persona});
     } else if (ch === 'F') {
       g.add(pezzo(cilindro(0.2, 0.15, 0.28), mat('#4c565c', 0.55, 0.5), 0, 0.14, 0)); g.add(pezzo(cilindro(0.215, 0.215, 0.025), mat('#2f373b', 0.6, 0.4), 0, 0.28, 0));

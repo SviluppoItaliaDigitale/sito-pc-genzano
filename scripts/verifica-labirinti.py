@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
-"""Verifica i labirinti di «Labirinto di Evacuazione»: strada sempre possibile, budget sufficiente,
-nessuna casella da cui non si possa più uscire. Legge le mappe dal gioco; esce con 1 se qualcosa non va."""
+"""Verifica i labirinti di «Labirinto di Evacuazione»: strada sempre possibile, budget sufficiente, una via
+che non passa mai accanto alle fiamme (anche con il fumo in movimento), nessuna casella da cui
+non si possa più uscire. Legge le mappe dal gioco; esce con 1 se qualcosa non va."""
 
 import re
 import sys
@@ -51,6 +52,26 @@ def shortest_path(maze):
             visited.add((nr, nc))
             queue.append(((nr, nc), d + 1))
     return -1, 'nessun percorso'
+
+
+def via_lontana_dal_fuoco(maze):
+    """Lunghezza della via più breve che non passa mai accanto a una fiamma (None se non c'è).
+
+    Vale anche quando il fumo si muove: nel gioco il fumo nasce solo nelle caselle accanto a una F
+    (`propagaFumo`), e qui quelle caselle sono tutte trattate come già chiuse, che è il caso peggiore."""
+    chiusa = [list(riga) for riga in maze]
+    for r, riga in enumerate(maze):
+        for c, ch in enumerate(riga):
+            if ch != 'F':
+                continue
+            for _, dr, dc in DELTAS:
+                vicina = maze[r + dr][c + dc]
+                if vicina in 'SE':
+                    return None
+                if vicina != WALL:
+                    chiusa[r + dr][c + dc] = 'M'
+    d, err = shortest_path([''.join(riga) for riga in chiusa])
+    return None if err else d
 
 
 def senza_uscita(maze):
@@ -104,6 +125,11 @@ def verifica(label, maze, max_budget):
         return err
     if d > max_budget:
         return f'servono {d} mosse ma il budget è {max_budget}'
+    lontana = via_lontana_dal_fuoco(maze)
+    if lontana is None:
+        return 'ogni via passa accanto alle fiamme: ne serve una che non le sfiori mai'
+    if lontana > max_budget:
+        return f'la via lontana dalle fiamme chiede {lontana} mosse ma il budget è {max_budget}'
     if any('N' in r or 'H' in r for r in maze):
         for r, row in enumerate(maze):
             for c, ch in enumerate(row):
@@ -123,7 +149,7 @@ def verifica(label, maze, max_budget):
     ferme = senza_uscita(maze)
     if ferme:
         return f'caselle da cui non si esce più: {ferme}'
-    print(f'  ok  {label}: {len(maze)}x{len(maze[0])}, strada più breve {d}, budget {max_budget}')
+    print(f'  ok  {label}: {len(maze)}x{len(maze[0])}, strada più breve {d}, lontana dal fuoco {lontana}, budget {max_budget}')
     return None
 
 
