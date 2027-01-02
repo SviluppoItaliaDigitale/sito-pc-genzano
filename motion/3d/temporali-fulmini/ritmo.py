@@ -8,8 +8,8 @@ from pathlib import Path
 qui = Path(__file__).resolve().parent
 PRIMA = [2.6, 1.3, 1.0, 1.1, 1.1, 2.2, 1.9]      # secondi di immagine prima della frase
 DOPO = [1.4, 1.2, 2.6, 1.5, 1.5, 2.3, 3.6]       # secondi dopo la frase
-VOCE = '../../voce/temporali-fulmini/'
-SUONI = '../../.cache/suoni/'
+VOCE = '/root/.cache/sospesi/T1/voce/'
+SUONI = '/dev/shm/serie/suoni/'
 frasi = json.loads((qui / 'parole.json').read_text(encoding='utf-8'))
 t, scene, sott, voce = 0.0, [], [], []
 for k, f in enumerate(frasi):
@@ -49,25 +49,32 @@ ev = {
 }
 json.dump({'scene': scene, 'totale': totale, 'eventi': ev}, open(qui / 'tempi.json', 'w'), indent=1)
 json.dump(sott, open(qui / 'sottotitoli.json', 'w'), ensure_ascii=False, indent=1)
-tuono = lambda t0, vol: {'file': SUONI + 'tuono.wav', 'inizio': r(t0), 'fine': r(t0 + 4.5), 'tipo': 'ambiente', 'entrata': 0.02, 'uscita': 1.2, 'volume': vol}
+tuono = lambda t0, vol: {'file': '/root/.cache/sospesi/T1/tuono.wav', 'inizio': r(t0), 'fine': r(t0 + 4.5), 'tipo': 'ambiente', 'entrata': 0.02, 'uscita': 1.2, 'volume': vol}
 passaggio = lambda t0, vol=-3: {'file': SUONI + 'passaggio.wav', 'evento': r(t0), 'tipo': 'colpo', 'volume': vol}
-pop = lambda t0, vol=-4: {'file': SUONI + 'pop.wav', 'evento': r(t0), 'tipo': 'colpo', 'volume': vol}
+pop = lambda t0, vol=-4: {'file': SUONI + 'tocco.wav', 'evento': r(t0), 'tipo': 'colpo', 'volume': vol}
+def amb(n, a, b, l):
+    o = []
+    while b - a > 1:
+        p = min(b - a, l - 0.5)
+        o.append({'file': SUONI + n + '.wav', 'inizio': r(a), 'fine': r(a + p), 'tipo': 'ambiente', 'entrata': 0.5, 'uscita': 0.5})
+        a += p - 0.5
+    return o
 effetti = [
-    {'file': SUONI + 'vento-lungo.wav', 'inizio': 0.0, 'fine': r(ev['lampo0'] + 0.5), 'tipo': 'ambiente', 'entrata': 0.6, 'uscita': 1.5},
+    *amb('vento', 0.0, r(ev['lampo0'] + 0.5), 14),
     passaggio(ev['tuffo']),
-    tuono(ev['lampo0'], 0),
-    {'file': SUONI + 'pioggia-lunga.wav', 'inizio': r(ev['lampo0'] + 0.2), 'fine': r(S(3) + 16), 'tipo': 'ambiente', 'entrata': 1.5, 'uscita': 1.0},
+    tuono(ev['lampo0'], -4),
+    *amb('pioggia', ev['lampo0'] + 0.2, S(5) + 0.6, 12),
     pop(parola(1, 'previsioni') + 0.15),
     pop(parola(1, 'scuro') + 0.3),
-    tuono(ev['tuono2'], 0),
+    tuono(ev['tuono2'], -4),
     pop(parola(2, 'pericolo') + 0.1),
     passaggio(ev['entra']),
     pop(parola(3, 'edificio') + 0.2),
-    pop(parola(3, "l'automobile") + 0.5),
+    pop(parola(3, 'entra') + 0.5),
     pop(parola(3, 'riparano') + 0.2),
-    {'file': SUONI + 'pioggia-lunga.wav', 'inizio': r(S(3) + 15), 'fine': r(ev['esce'] + 3.2), 'tipo': 'ambiente', 'entrata': 1.0, 'uscita': 3.0},
+    *amb('pioggia', parola(5, 'arrivi') + 1.0, ev['esce'] + 3.2, 12),
     passaggio(S(4) + 0.5, -5),
-    tuono(ev['lampo4'], 0),
+    tuono(ev['lampo4'], -4),
     pop(parola(4, 'pali') + 0.1, -6),
     pop(parola(4, 'tralicci') + 0.1, -6),
     pop(parola(4, 'recinzioni') + 0.1, -6),
@@ -78,13 +85,13 @@ effetti = [
     pop(parola(5, 'fisso') + 0.3),
     pop(parola(5, 'piatti') + 0.5),
     passaggio(ev['esce']),
-    tuono(ev['lampo6'], -6),
+    tuono(ev['lampo6'], -8),
     pop(parola(6, '30') + 0.05),
     pop(parola(6, '112') + 0.05, -2),
 ]
 effetti.sort(key=lambda e: e.get('evento', e.get('inizio')))
 colonna = {'durata': totale, 'voce': voce, 'scene': [{'inizio': s['inizio'], 'durata': s['durata']} for s in scene],
-           'musica': [{'file': SUONI + 'light-thought-var-1.mp3', 'inizio': 0, 'fine': totale, 'da': 0, 'entrata': 1.2, 'uscita': 3.0}],
+           'musica': [{'file': '/root/.cache/sospesi/T1/musica.wav', 'inizio': 0, 'fine': totale, 'da': 0, 'entrata': 1.2, 'uscita': 3.0}],
            'effetti': effetti}
 json.dump(colonna, open(qui / 'colonna.json', 'w'), ensure_ascii=False, indent=1)
 # sottotitoli per il sito (WebVTT): una battuta per frase intera

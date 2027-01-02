@@ -1,70 +1,70 @@
 {
- "durata": 84.65,
+ "durata": 94.59,
  "voce": [
   {
-   "file": "../../voce/temporali-fulmini/line_0.wav",
+   "file": "voce/line_0.wav",
    "inizio": 2.6
   },
   {
-   "file": "../../voce/temporali-fulmini/line_1.wav",
-   "inizio": 12.76
+   "file": "voce/line_1.wav",
+   "inizio": 13.32
   },
   {
-   "file": "../../voce/temporali-fulmini/line_2.wav",
-   "inizio": 22.7
+   "file": "voce/line_2.wav",
+   "inizio": 23.58
   },
   {
-   "file": "../../voce/temporali-fulmini/line_3.wav",
-   "inizio": 34.34
+   "file": "voce/line_3.wav",
+   "inizio": 35.73
   },
   {
-   "file": "../../voce/temporali-fulmini/line_4.wav",
-   "inizio": 46.78
+   "file": "voce/line_4.wav",
+   "inizio": 49.88
   },
   {
-   "file": "../../voce/temporali-fulmini/line_5.wav",
-   "inizio": 60.3
+   "file": "voce/line_5.wav",
+   "inizio": 62.97
   },
   {
-   "file": "../../voce/temporali-fulmini/line_6.wav",
-   "inizio": 74.71
+   "file": "voce/line_6.wav",
+   "inizio": 83.18
   }
  ],
  "scene": [
   {
    "inizio": 0.0,
-   "durata": 11.46
+   "durata": 12.02
   },
   {
-   "inizio": 11.46,
-   "durata": 10.24
+   "inizio": 12.02,
+   "durata": 10.56
   },
   {
-   "inizio": 21.7,
-   "durata": 11.54
+   "inizio": 22.58,
+   "durata": 12.05
   },
   {
-   "inizio": 33.24,
-   "durata": 12.44
+   "inizio": 34.63,
+   "durata": 14.15
   },
   {
-   "inizio": 45.68,
-   "durata": 12.42
+   "inizio": 48.78,
+   "durata": 11.99
   },
   {
-   "inizio": 58.1,
-   "durata": 14.71
+   "inizio": 60.77,
+   "durata": 20.51
   },
   {
-   "inizio": 72.81,
-   "durata": 11.84
+   "inizio": 81.28,
+   "durata": 13.31
   }
  ],
  "musica": [
   {
-   "file": "../../.cache/suoni/light-thought-var-1.mp3",
+   "file": "musica.wav",
    "inizio": 0,
-   "fine": 84.65,
+   "fine": 94.59,
    "da": 0,
    "entrata": 1.2,
    "uscita": 3.0
@@ -72,188 +72,228 @@
  ],
  "effetti": [
   {
-   "file": "../../.cache/suoni/vento-lungo.wav",
+   "file": "suoni/vento.wav",
    "inizio": 0.0,
-   "fine": 8.77,
+   "fine": 9.33,
    "tipo": "ambiente",
-   "entrata": 0.6,
-   "uscita": 1.5
+   "entrata": 0.5,
+   "uscita": 0.5
   },
   {
-   "file": "../../.cache/suoni/passaggio.wav",
+   "file": "suoni/passaggio.wav",
    "evento": 1.5,
    "tipo": "colpo",
    "volume": -3
   },
   {
-   "file": "../../.cache/suoni/tuono.wav",
-   "inizio": 8.27,
-   "fine": 12.77,
+   "file": "tuono.wav",
+   "inizio": 8.83,
+   "fine": 13.33,
    "tipo": "ambiente",
    "entrata": 0.02,
    "uscita": 1.2,
-   "volume": 0
+   "volume": -4
   },
   {
-   "file": "../../.cache/suoni/pioggia-lunga.wav",
-   "inizio": 8.47,
-   "fine": 49.24,
+   "file": "suoni/pioggia.wav",
+   "inizio": 9.03,
+   "fine": 20.53,
    "tipo": "ambiente",
-   "entrata": 1.5,
-   "uscita": 1.0
+   "entrata": 0.5,
+   "uscita": 0.5
   },
   {
-   "file": "../../.cache/suoni/pop.wav",
-   "evento": 15.91,
+   "file": "suoni/tocco.wav",
+   "evento": 16.17,
    "tipo": "colpo",
    "volume": -4
   },
   {
-   "file": "../../.cache/suoni/pop.wav",
-   "evento": 19.14,
+   "file": "suoni/tocco.wav",
+   "evento": 19.68,
    "tipo": "colpo",
    "volume": -4
   },
   {
-   "file": "../../.cache/suoni/tuono.wav",
-   "inizio": 22.81,
-   "fine": 27.31,
+   "file": "suoni/pioggia.wav",
+   "inizio": 20.03,
+   "fine": 31.53,
+   "tipo": "ambiente",
+   "entrata": 0.5,
+   "uscita": 0.5
+  },
+  {
+   "file": "tuono.wav",
+   "inizio": 23.77,
+   "fine": 28.27,
    "tipo": "ambiente",
    "entrata": 0.02,
    "uscita": 1.2,
-   "volume": 0
+   "volume": -4
   },
   {
-   "file": "../../.cache/suoni/pop.wav",
-   "evento": 27.98,
+   "file": "suoni/tocco.wav",
+   "evento": 28.64,
    "tipo": "colpo",
    "volume": -4
   },
   {
-   "file": "../../.cache/suoni/passaggio.wav",
-   "evento": 31.99,
+   "file": "suoni/pioggia.wav",
+   "inizio": 31.03,
+   "fine": 42.53,
+   "tipo": "ambiente",
+   "entrata": 0.5,
+   "uscita": 0.5
+  },
+  {
+   "file": "suoni/passaggio.wav",
+   "evento": 33.38,
    "tipo": "colpo",
    "volume": -3
   },
   {
-   "file": "../../.cache/suoni/pop.wav",
-   "evento": 35.88,
+   "file": "suoni/tocco.wav",
+   "evento": 37.33,
    "tipo": "colpo",
    "volume": -4
   },
   {
-   "file": "../../.cache/suoni/pop.wav",
-   "evento": 38.32,
+   "file": "suoni/tocco.wav",
+   "evento": 40.49,
    "tipo": "colpo",
    "volume": -4
   },
   {
-   "file": "../../.cache/suoni/pop.wav",
-   "evento": 43.54,
+   "file": "suoni/pioggia.wav",
+   "inizio": 42.03,
+   "fine": 53.53,
+   "tipo": "ambiente",
+   "entrata": 0.5,
+   "uscita": 0.5
+  },
+  {
+   "file": "suoni/tocco.wav",
+   "evento": 46.81,
    "tipo": "colpo",
    "volume": -4
   },
   {
-   "file": "../../.cache/suoni/passaggio.wav",
-   "evento": 46.18,
+   "file": "suoni/passaggio.wav",
+   "evento": 49.28,
    "tipo": "colpo",
    "volume": -5
   },
   {
-   "file": "../../.cache/suoni/pioggia-lunga.wav",
-   "inizio": 48.24,
-   "fine": 76.76,
-   "tipo": "ambiente",
-   "entrata": 1.0,
-   "uscita": 3.0
-  },
-  {
-   "file": "../../.cache/suoni/tuono.wav",
-   "inizio": 49.69,
-   "fine": 54.19,
+   "file": "tuono.wav",
+   "inizio": 52.71,
+   "fine": 57.21,
    "tipo": "ambiente",
    "entrata": 0.02,
    "uscita": 1.2,
-   "volume": 0
+   "volume": -4
   },
   {
-   "file": "../../.cache/suoni/pop.wav",
-   "evento": 53.16,
+   "file": "suoni/pioggia.wav",
+   "inizio": 53.03,
+   "fine": 61.37,
+   "tipo": "ambiente",
+   "entrata": 0.5,
+   "uscita": 0.5
+  },
+  {
+   "file": "suoni/tocco.wav",
+   "evento": 56.33,
    "tipo": "colpo",
    "volume": -6
   },
   {
-   "file": "../../.cache/suoni/pop.wav",
-   "evento": 53.76,
+   "file": "suoni/tocco.wav",
+   "evento": 56.89,
    "tipo": "colpo",
    "volume": -6
   },
   {
-   "file": "../../.cache/suoni/pop.wav",
-   "evento": 54.43,
+   "file": "suoni/tocco.wav",
+   "evento": 57.57,
    "tipo": "colpo",
    "volume": -6
   },
   {
-   "file": "../../.cache/suoni/pop.wav",
-   "evento": 55.98,
+   "file": "suoni/tocco.wav",
+   "evento": 58.79,
    "tipo": "colpo",
    "volume": -6
   },
   {
-   "file": "../../.cache/suoni/passaggio.wav",
-   "evento": 58.85,
+   "file": "suoni/passaggio.wav",
+   "evento": 61.52,
    "tipo": "colpo",
    "volume": -3
   },
   {
-   "file": "../../.cache/suoni/pop.wav",
-   "evento": 61.81,
+   "file": "suoni/tocco.wav",
+   "evento": 64.42,
    "tipo": "colpo",
    "volume": -4
   },
   {
-   "file": "../../.cache/suoni/pop.wav",
-   "evento": 63.76,
+   "file": "suoni/tocco.wav",
+   "evento": 67.21,
    "tipo": "colpo",
    "volume": -4
   },
   {
-   "file": "../../.cache/suoni/pop.wav",
-   "evento": 66.36,
+   "file": "suoni/pioggia.wav",
+   "inizio": 67.91,
+   "fine": 79.41,
+   "tipo": "ambiente",
+   "entrata": 0.5,
+   "uscita": 0.5
+  },
+  {
+   "file": "suoni/tocco.wav",
+   "evento": 73.62,
    "tipo": "colpo",
    "volume": -4
   },
   {
-   "file": "../../.cache/suoni/pop.wav",
-   "evento": 69.18,
+   "file": "suoni/tocco.wav",
+   "evento": 77.42,
    "tipo": "colpo",
    "volume": -4
   },
   {
-   "file": "../../.cache/suoni/passaggio.wav",
-   "evento": 73.56,
+   "file": "suoni/pioggia.wav",
+   "inizio": 78.91,
+   "fine": 85.23,
+   "tipo": "ambiente",
+   "entrata": 0.5,
+   "uscita": 0.5
+  },
+  {
+   "file": "suoni/passaggio.wav",
+   "evento": 82.03,
    "tipo": "colpo",
    "volume": -3
   },
   {
-   "file": "../../.cache/suoni/tuono.wav",
-   "inizio": 74.56,
-   "fine": 79.06,
+   "file": "tuono.wav",
+   "inizio": 83.03,
+   "fine": 87.53,
    "tipo": "ambiente",
    "entrata": 0.02,
    "uscita": 1.2,
-   "volume": -6
+   "volume": -8
   },
   {
-   "file": "../../.cache/suoni/pop.wav",
-   "evento": 75.26,
+   "file": "suoni/tocco.wav",
+   "evento": 83.93,
    "tipo": "colpo",
    "volume": -4
   },
   {
-   "file": "../../.cache/suoni/pop.wav",
-   "evento": 80.2,
+   "file": "suoni/tocco.wav",
+   "evento": 90.15,
    "tipo": "colpo",
    "volume": -2
   }
