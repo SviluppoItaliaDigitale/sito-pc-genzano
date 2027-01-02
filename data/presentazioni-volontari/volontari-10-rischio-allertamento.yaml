@@ -12,7 +12,7 @@ titolo: "Rischio, previsione e allertamento"
 sottotitolo: "Riferimenti per la formazione regionale"
 fascia: "Volontari del Gruppo (corso base e aggiornamento)"
 durata: "60-75 minuti"
-aggiornato: "2026-11-20"
+aggiornato: "2027-01-02"
 slide:
   - titolo: "Pericolosità, vulnerabilità, esposizione"
     punti:
@@ -80,7 +80,7 @@ slide:
       - "Oggi per dighe, vulcani campani e Vulcano, nucleare, incidenti industriali."
       - "Non si usa per i terremoti né per le allerte meteo."
     pittogramma: "arasaac/telefono"
-    nota: "Sono i rischi in esercizio dal 13 febbraio 2024. Per maremoto e Stromboli la sperimentazione è prorogata al 31 dicembre 2026; per le piogge intense la direttiva del 12 febbraio 2026 sceglie un'applicazione dedicata. Lo spiega l'articolo del sito del 12 febbraio 2026."
+    nota: "Sono i rischi in esercizio dal 13 febbraio 2024. Per maremoto e Stromboli ci sono stati solo messaggi di test: l'ultima proroga pubblicata della sperimentazione arrivava al 31 dicembre 2026 (verifica del 2 gennaio 2027); per le piogge intense la direttiva del 12 febbraio 2026 sceglie un'applicazione dedicata. Lo spiega l'articolo del sito del 12 febbraio 2026."
     fonte: "/comunicazioni/2026-02-12-it-alert-proroga-sperimentazione/"
   - titolo: "Comunicare il rischio"
     punti:

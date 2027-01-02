@@ -24,6 +24,7 @@ In the Lazio region, since {{< valore "nue112_lazio_anno" >}}, **the only number
 |---|---|---|
 | **112** | Single Emergency Number (NUE) | Any emergency: medical, public order, fires, technical rescue |
 | **803&nbsp;555** | Lazio Civil Protection Operations Room | Non-urgent reports and information on regional emergencies |
+| **1530** | Coast Guard | Emergencies at sea: free, 24 hours a day. You can also call 112 |
 
 ## 116117 — non-urgent medical care
 

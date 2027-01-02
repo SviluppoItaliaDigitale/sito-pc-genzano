@@ -834,7 +834,7 @@ jobs:
           fi
           echo "✅ Nessun errore di italiano bloccante sui file modificati."
 
-  # Città dell'emergenza (dal 30/12/2026): in tutti i 31 luoghi, a passi di 0,05 secondi, nessun mezzo esce di strada, tocca un oggetto
+  # Città dell'emergenza (dal 30/12/2026): in tutti i 37 luoghi, a passi di 0,05 secondi, nessun mezzo esce di strada, tocca un oggetto
   # o un altro mezzo, compare o sparisce in vista. Prima si guasta la scena apposta: se un guasto non viene trovato la prova fallisce.
   # Due prove in parallelo, ognuna sulla sua macchina (31/12/2026: in coda agli altri giochi prova-citta superava i tempi).
   mezzi-citta:
@@ -845,8 +845,8 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        # I 31 luoghi divisi in quattro turni, più gli errori messi apposta: insieme sono la prova intera, in un quarto del tempo.
-        prova: ['prova-citta.cjs', 'prova-mezzi.cjs guasti', 'prova-mezzi.cjs 1/4', 'prova-mezzi.cjs 2/4', 'prova-mezzi.cjs 3/4', 'prova-mezzi.cjs 4/4']
+        # I 37 luoghi divisi in cinque turni, più gli errori messi apposta: insieme sono la prova intera, in un quinto del tempo.
+        prova: ['prova-citta.cjs', 'prova-mezzi.cjs guasti', 'prova-mezzi.cjs 1/5', 'prova-mezzi.cjs 2/5', 'prova-mezzi.cjs 3/5', 'prova-mezzi.cjs 4/5', 'prova-mezzi.cjs 5/5']
     steps:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7

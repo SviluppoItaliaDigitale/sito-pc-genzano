@@ -127,18 +127,18 @@ Per approfondire: [Allerte meteo](/allerte-meteo/).
 
 ## Temporali e fulmini: come stare al sicuro
 
-**Durata:** 1 min 08 s · **Nel programma dell'anno:** Infanzia e primaria 1ª-2ª, gennaio-febbraio: «Pioggia, vento e temporale», «Il tempo che cambia»
+**Durata:** 1 min 18 s · **Nel programma dell'anno:** Infanzia e primaria 1ª-2ª, gennaio-febbraio: «Pioggia, vento e temporale», «Il tempo che cambia»
 
 {{< video src="/video/2026-11-12-temporali-fulmini-video-16x9.mp4" poster="/video/2026-11-12-temporali-fulmini-video-16x9-poster.webp" titolo="Video con voce e sottotitoli: Temporali e fulmini: come stare al sicuro" >}}
-
-**Aggiornamento del 31 dicembre 2026.** Il video dice di staccare le spine: si fa solo prima del temporale. Se è previsto un temporale, stacca in anticipo le spine di televisore, computer ed elettrodomestici. Se già tuona, non usare apparecchi collegati alla corrente e non toccare spine e cavi.
 
 <details class="faq-item">
 <summary><strong>Trascrizione del video</strong></summary>
 
-Temporali e fulmini: come stare al sicuro. Un temporale si forma in fretta e lascia poco tempo per ripararsi. Prima di una gita o di una partita all'aperto, guarda le previsioni e l'allerta del giorno. Se il cielo si fa scuro, cambia programma. Se senti il tuono, anche lontano, il temporale è a pochi chilometri: sei già in pericolo. Raggiungi subito un luogo chiuso. Il riparo giusto è un edificio. Se non c'è, va bene l'automobile, con porte e finestrini chiusi. Tettoie, gazebo e balconi non riparano. Non ripararti sotto un albero: i fulmini colpiscono le cose alte e appuntite. Stai lontano da pali, tralicci, recinzioni di metallo e dall'acqua. In casa chiudi le finestre e stacca le spine di televisore e computer. Non usare il telefono fisso: il cellulare sì. Doccia e piatti, dopo il temporale. Aspetta 30 minuti dopo l'ultimo tuono, prima di tornare fuori. In emergenza chiama il 112.
+Temporali e fulmini: come stare al sicuro. Un temporale si forma in fretta e lascia poco tempo per ripararsi. Prima di una gita o di una partita all'aperto, guarda le previsioni e l'allerta del giorno. Se il cielo si fa scuro, cambia programma. Se senti il tuono, anche lontano, il temporale è a pochi chilometri: sei già in pericolo. Raggiungi subito un luogo chiuso. Il riparo giusto è un edificio. Se non c'è, entra in auto, con porte e finestrini chiusi. Coperture aperte, gazebo e balconi non riparano. Non ripararti sotto un albero: i fulmini colpiscono le cose alte e appuntite. Stai lontano da pali, tralicci, recinzioni di metallo e dall'acqua. In casa chiudi le finestre. Un adulto stacca le spine prima che arrivi il temporale. Quando è in corso, non toccarle. Non usare il telefono fisso: il cellulare sì, ma non mentre è in carica. Doccia e piatti, dopo il temporale. Aspetta almeno 30 minuti dopo l'ultimo tuono, prima di tornare fuori. In emergenza chiama il 112.
 
 </details>
+
+Voce sintetica: modello distribuito con licenza Coqui Public Model License ([testo della licenza](https://huggingface.co/coqui/XTTS-v2/blob/main/LICENSE.txt)).
 
 Per approfondire: [Temporali intensi](/rischi-prevenzione/temporali-intensi/).
 

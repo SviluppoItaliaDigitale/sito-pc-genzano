@@ -5,7 +5,7 @@ tts: true
 layout: "single"
 aliases:
   - /numeri-utili/
-dataUltimaRevisione: "2026-11-12"
+dataUltimaRevisione: "2027-01-02"
 glossario_inline: false
 ---
 
@@ -39,6 +39,15 @@ Nel Lazio il numero da chiamare in caso di emergenza è il **112**. La centrale 
 <p class="fs-2 fw-bold text-warning mb-1">803&nbsp;555</p>
 <h3 class="h5">Sala Operativa Regionale Lazio</h3>
 <p class="mb-0">Numero verde regionale di Protezione Civile. Per pericolo immediato resta sempre prioritario il 112.</p>
+</div>
+</div>
+</div>
+<div class="col-md-4">
+<div class="card h-100 border-primary">
+<div class="card-body">
+<p class="fs-2 fw-bold text-primary mb-1">1530</p>
+<h3 class="h5">Guardia Costiera</h3>
+<p class="mb-0">Emergenze in mare. È gratuito e risponde 24 ore su 24. Puoi sempre chiamare anche il 112.</p>
 </div>
 </div>
 </div>

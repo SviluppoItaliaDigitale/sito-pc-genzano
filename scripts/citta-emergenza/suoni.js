@@ -29,7 +29,10 @@ const passi=(n=6)=>{for(let i=0;i<n;i++)soffio(c.currentTime+.05+i*.3,.34,.006,.
 const scatto=()=>soffio(c.currentTime+.01,.3,.001,.05,'bandpass',1900,{q:2});
 const vento=(v=.1)=>b=>fondo(b,v,'bandpass',420,{q:.9,l:.13,lf:190});
 /* luoghi: [suono continuo, ogni quanto un suono sparso e quale, che cosa si sente quando si preme il pulsante (v 1 avvia, 0 ferma)] */
+/* mare: risacca lenta; con la mareggiata più forte */const risacca=(v,w=0)=>b=>{const x=fondo(b,v,'lowpass',620,{l:.13,lv:.55});if(w)fondo(b,w,'bandpass',420,{q:.9,l:.13,lf:190}).n.forEach(n=>x.n.push(n));return x};
 const LUOGHI={
+ annegamento:[risacca(.07),6,uccello],avaria:[risacca(.08),0,0,v=>{if(v)for(let i=0;i<2;i++)nota(1020,c.currentTime+.1+i*.5,.04,.01,.22,{tipo:'triangle'})}],'incendio-barca':[risacca(.07),.12,crepita],mareggiata:[risacca(.2,.1)],'mare-inquinato':[risacca(.07),7,uccello],
+ maremoto:[risacca(.08),0,0,v=>{if(!v)return;const t=c.currentTime;soffio(t+1.5,.5,.6,4.5,'lowpass',120);soffio(t+9,.35,8,20,'lowpass',150,{a:90})}],
  casa:[null,0,0,()=>{for(let i=0;i<14;i++)soffio(c.currentTime+i*.028,.32,.002,.02,'bandpass',1500+i*130,{q:3})}],
  allerta:[vento(.05),4,uccello],
  temporale:[b=>fondo(b,.045,'highpass',1300,{l:.2,lv:.25}),0,0,v=>v?tuono():uccello()],

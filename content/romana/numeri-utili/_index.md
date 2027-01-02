@@ -24,6 +24,7 @@ tts: false
 |---|---|---|
 | **112** | Numărul Unic de Urgență (NUE) | Orice urgență: sanitară, ordine publică, incendii, salvare tehnică |
 | **803&nbsp;555** | Sala Operativă Protecția Civilă Lazio | Sesizări non-urgente și informații despre urgențe regionale |
+| **1530** | Garda de Coastă | Urgențe pe mare: gratuit, 24 de ore din 24. Puteți suna și la 112 |
 
 ## 116117 — asistență medicală neurgentă
 

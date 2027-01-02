@@ -8,7 +8,7 @@ titolo: "Temporali e fulmini: come stare al sicuro"
 sottotitolo: "Un'ora di Educazione Civica per la classe"
 fascia: "Primaria (4ª e 5ª) e secondaria"
 durata: "50-60 minuti"
-aggiornato: "2026-11-20"
+aggiornato: "2027-01-02"
 slide:
   - titolo: "Che cos'è un temporale intenso"
     punti:
@@ -67,8 +67,8 @@ slide:
   - titolo: "Se sei in casa"
     punti:
       - "Chiudi le finestre e stai lontano da porte e finestre."
-      - "Prima del temporale stacca le spine di TV e computer; se già tuona non toccarle."
-      - "Non usare il telefono fisso: il cellulare sì."
+      - "Un adulto stacca le spine prima del temporale; se già tuona non toccarle."
+      - "Non usare il telefono fisso: il cellulare sì, ma non mentre è in carica."
     pittogramma: "arasaac/chiudere-finestra"
     nota: "Aggiungi che doccia e piatti si rimandano a dopo il temporale. Chiedi alla classe quali apparecchi ci sono in casa da staccare."
     fonte: "/comunicazioni/2026-11-12-temporali-fulmini-video-3d/"
@@ -90,7 +90,7 @@ slide:
     fonte: "/comunicazioni/2026-11-12-temporali-fulmini-video-3d/"
   - titolo: "Dopo il temporale"
     punti:
-      - "Aspetta 30 minuti dopo l'ultimo tuono prima di uscire."
+      - "Aspetta almeno 30 minuti dopo l'ultimo tuono prima di uscire."
       - "Stai lontano dai cavi elettrici caduti."
       - "Segnala le situazioni di pericolo al 112."
     pittogramma: "arasaac/aspettare"
@@ -99,7 +99,7 @@ slide:
 ricorda:
   - "In emergenza chiama il 112: uno, uno, due."
   - "Se senti il tuono, raggiungi subito un edificio o un'auto chiusa."
-  - "Aspetta 30 minuti dopo l'ultimo tuono prima di uscire."
+  - "Aspetta almeno 30 minuti dopo l'ultimo tuono prima di uscire."
 fonti:
   - nome: "Temporali intensi"
     url: "/rischi-prevenzione/temporali-intensi/"
