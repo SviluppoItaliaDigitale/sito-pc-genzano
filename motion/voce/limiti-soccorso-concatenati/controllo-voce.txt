@@ -13,16 +13,14 @@ una nevicata eccezionale.
 DA RIASCOLTARE  16.44 parole 1.00 fonemi 0.99 | I soccorsi erano già impegnati dall’agosto
 prima, dopo il terremoto di Amatrice.
       fonemi: impegnati: ∅→N
-DA RIASCOLTARE  22.17 parole 0.96 fonemi 0.98 | Quando le risorse regionali non bastano,
+DA RIASCOLTARE  22.17 parole 1.00 fonemi 0.98 | Quando le risorse regionali non bastano,
 interviene anche il livello nazionale:
-      sentito: Quando le risorse regionali non bastano interviene anche il livello nazionale con
-      differenze: [([], ['con'])]
       fonemi: nazionale: ∅→kO
 OK   27.95 parole 1.00 fonemi 1.00 | colonne mobili, volontari,
 Vigili del fuoco e Forze armate.
-DA RIASCOLTARE  33.10 parole 1.00 fonemi 0.95 | Ma ogni emergenza prende mezzi,
+DA RIASCOLTARE  33.10 parole 1.00 fonemi 0.97 | Ma ogni emergenza prende mezzi,
 persone e strade all’altra.
-      fonemi: emergenza: ʦ→S; altra: ∅→N
+      fonemi: altra: ∅→N
 DA RIASCOLTARE  38.84 parole 1.00 fonemi 0.94 | Nelle prime ore nessuno
 può essere ovunque.
       fonemi: Nelle: ∅→N; può: U→∅; essere: E→I
@@ -46,8 +44,8 @@ DA RIASCOLTARE  53.13 parole 0.83 fonemi 0.96 | a male e acqua, indicativamente
       fonemi: a: ∅→v; giorno: O→U
 DA RIASCOLTARE  58.79 parole 0.94 fonemi 0.94 | Prepara uno zaino con
 farmaci, copia dei documenti,
-      sentito: Prepara uno zaino con farmaci, copia dei documenti, tolto...
-      differenze: [([], ['tolto'])]
+      sentito: Prepara uno zaino con farmaci, copia dei documenti, tol...
+      differenze: [([], ['tol'])]
       fonemi: zaino: ʣ→S; documenti: ∅→tO
 DA RIASCOLTARE  62.13 parole 0.82 fonemi 1.00 | torcia, radio a pile
 e una batteria carica.

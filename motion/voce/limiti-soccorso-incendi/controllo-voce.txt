@@ -1,12 +1,12 @@
 == 2027-05-25-limiti-soccorso-incendi-video.mp4
-DA RIASCOLTARE   0.25 parole 1.00 fonemi 0.90 | Perché a volte nemmeno molti mezzi
+DA RIASCOLTARE   0.25 parole 1.00 fonemi 0.92 | Perché a volte nemmeno molti mezzi
 riescono a fermare un incendio boschivo?
-      fonemi: nemmeno: ∅→h; nemmeno: E→I; molti: O→U; mezzi: Eʣ→aS; fermare: E→I; incendio: N→∅
+      fonemi: nemmeno: EN→∅; mezzi: ʣ→S; riescono: E→a; fermare: E→I
 OK    4.77 parole 1.00 fonemi 0.98 | Il vento, la vegetazione secca e il calore
 OK    7.71 parole 1.00 fonemi 1.00 | possono far avanzare il fuoco rapidamente.
-DA RIASCOLTARE  10.77 parole 1.00 fonemi 0.89 | Negli incendi estremi, il
+DA RIASCOLTARE  10.77 parole 1.00 fonemi 0.94 | Negli incendi estremi, il
 comportamento delle fiamme
-      fonemi: Negli: ʎ→l; incendi: E→a; estremi: E→aI; comportamento: O→∅
+      fonemi: Negli: ʎ→l; estremi: E→∅; comportamento: O→∅
 DA RIASCOLTARE  13.85 parole 1.00 fonemi 0.97 | può superare la capacità
 di controllo delle squadre.
       fonemi: può: ∅→aNE
@@ -29,10 +29,8 @@ persone, compresi i soccorritori.
 DA RIASCOLTARE  38.17 parole 1.00 fonemi 0.96 | Preparare il territorio, ridurre
 il rischio, accorgersi presto
       fonemi: ridurre: R→h
-DA RIASCOLTARE  42.07 parole 0.91 fonemi 0.95 | dell’incendio e rispettare le
+DA RIASCOLTARE  42.07 parole 1.00 fonemi 0.95 | dell’incendio e rispettare le
 evacuazioni possono fare la differenza.
-      sentito: il testo dell 'incendio e rispettare le evacuazioni possono fare la differenza
-      differenze: [([], ['il', 'testo'])]
       fonemi: dell: ∅→StO; incendio: ʧ→ʃ
 DA RIASCOLTARE  46.42 parole 0.82 fonemi 0.90 | Se avvisti fiamme o fumo, segnalali da un
       sentito: Se avvisti fiamme o fumo, segnala lì da un...
