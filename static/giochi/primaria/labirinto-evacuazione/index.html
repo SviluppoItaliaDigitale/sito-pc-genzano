@@ -331,6 +331,10 @@
       .lab-in-3d #feedback { min-height: 3.2rem; padding: .35rem .5rem; font-size: .92rem; }
     }
     @media (orientation: landscape) and (max-height: 520px) {
+      /* La navigazione ha un contenitore fisso più alto dei suoi 64px visibili.
+         Solo la parte trasparente non deve intercettare i tasti del gioco. */
+      body[data-coach-game="labirinto-evacuazione"] .bottom-nav { pointer-events: none; }
+      body[data-coach-game="labirinto-evacuazione"] .bottom-nav ul { pointer-events: auto; }
       #game.lab-in-3d {
         --h: clamp(130px, calc(100vh - 210px), 310px);
         --h: clamp(130px, calc(100dvh - 210px), 310px);
