@@ -242,7 +242,7 @@ function dialogo(sim, id, ui, chiudi) {
 }
 
 export function avviaPronto(radice) {
-  return avvia(radice, { propri: ['mezzi', 'regole', 'testi'], generatore: generaTurno, nuovoSeme, inizio, dopoCreazione, dialogo, titolo: 'pronto' });
+  return avvia(radice, { propri: ['mezzi', 'regole', 'testi', 'comandi'], generatore: generaTurno, nuovoSeme, inizio, dopoCreazione, dialogo, titolo: 'pronto' });
 }
 if (typeof document !== 'undefined') { const r = document.getElementById('gioco'); if (r) avviaPronto(r).catch((e) => { r.textContent = 'Il gioco non si è avviato: ' + e.message; if (window.console) console.error(e); }); }
 void idoneo;
