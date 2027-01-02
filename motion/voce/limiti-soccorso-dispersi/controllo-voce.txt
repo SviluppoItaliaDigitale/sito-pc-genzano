@@ -1,0 +1,46 @@
+== 2027-04-20-limiti-soccorso-dispersi-video.mp4
+OK    0.25 parole 1.00 fonemi 0.98 | Per cercare una persona, la prima
+domanda è: dove era l’ultima volta?
+DA RIASCOLTARE   6.05 parole 1.00 fonemi 0.98 | Sul Gran Sasso cinque escursionisti
+vengono sorpresi da un temporale.
+      fonemi: vengono: N→∅
+DA RIASCOLTARE  10.83 parole 1.00 fonemi 0.94 | Chiamano il 112, poi si spostano
+in un punto senza copertura.
+      fonemi: senza: ʦ→S; copertura: a→E
+DA RIASCOLTARE  15.58 parole 0.88 fonemi 0.91 | Da quel momento nessuno
+riesce più a contattarli.
+      sentito: Da quel momento, nessuno riesce più a contattarle.
+      differenze: [(['contattarli'], ['contattarle'])]
+      fonemi: riesce: E→aS; più: U→O; contattarli: I→E
+DA RIASCOLTARE  19.78 parole 1.00 fonemi 0.99 | I soccorritori li raggiungono a
+piedi: sono nelle tende, illesi.
+      fonemi: tende: ∅→a
+DA RIASCOLTARE  24.76 parole 0.92 fonemi 0.97 | Oggi le ricerche usano cani, elicotteri,
+      sentito: Oggi le ricerche usano cani, elicotteri, droghe.
+      differenze: [([], ['droghe'])]
+      fonemi: elicotteri: ∅→dR
+DA RIASCOLTARE  27.52 parole 1.00 fonemi 0.93 | droni e apparecchi che cercano
+il segnale di un telefono.
+      fonemi: apparecchi: E→I; cercano: E→I; segnale: ∅→I
+DA RIASCOLTARE  30.91 parole 1.00 fonemi 0.92 | Restringono l’area. Non la cancellano.
+      fonemi: Restringono: ∅→E; Non: O→U
+OK   34.88 parole 1.00 fonemi 0.99 | Bosco fitto, nebbia, buio,
+o un’informazione sbagliata
+DA RIASCOLTARE  38.00 parole 1.00 fonemi 0.96 | sul punto di partenza possono
+allungare molto una ricerca.
+      fonemi: sul: ∅→ʎata
+OK   41.57 parole 1.00 fonemi 1.00 | Se temi per la vita di
+una persona che non torna,
+OK   44.61 parole 1.00 fonemi 0.98 | non aspettare: chiama subito il 112.
+DA RIASCOLTARE  48.45 parole 0.93 fonemi 0.97 | Di’ dove è stata vista l’ultima volta,
+com’era vestita e se prende farmaci.
+      sentito: Di dove è stata vista l 'ultima volta, come era vestita e se prende farmaci.
+      differenze: [(['com'], ['come'])]
+      fonemi: vestita: E→I
+OK   53.81 parole 1.00 fonemi 0.99 | Se ti perdi tu e hai campo,
+chiama e comunica la posizione.
+OK   59.05 parole 1.00 fonemi 1.00 | Se il posto è sicuro resta lì, a meno
+che non ti chiedano di spostarti.
+DA RIASCOLTARE  63.65 parole 1.00 fonemi 0.96 | Se il telefono non prende non vagare:
+cerca un riparo sicuro e fatti vedere.
+      fonemi: vagare: v→b; cerca: E→I
