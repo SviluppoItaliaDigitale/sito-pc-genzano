@@ -21,6 +21,8 @@ build:
 
 Questo è un **video di 1 minuto e mezzo**. Parla dei temporali e dei fulmini. Il video ha una voce e le scritte. Lo capisci anche senza audio.
 
+**Aggiornamento del 2 gennaio 2027.** Il video è nuovo. Dice di staccare le spine **prima** del temporale. Hai il video vecchio sul telefono? Cancellalo e usa questo.
+
 {{< video src="/video/2026-11-12-temporali-fulmini-video-3d.mp4"
           poster="/video/2026-11-12-temporali-fulmini-video-3d-poster.webp"
           verticale="true"
@@ -56,14 +58,16 @@ Vai subito in un luogo chiuso.
 
 - Chiudi le finestre.
 - Stacca la spina del televisore e del computer prima del temporale. Se già tuona, non toccare spine e fili.
-- Non usare il telefono fisso. Puoi usare il cellulare.
+- Non usare il telefono fisso. Puoi usare il cellulare, ma non attaccato alla presa.
 - Fai la doccia e lava i piatti dopo il temporale.
 
 ## Dopo il temporale
 
-Aspetta 30 minuti dopo l'ultimo tuono. Poi puoi tornare fuori.
+Aspetta almeno 30 minuti dopo l'ultimo tuono. Poi puoi tornare fuori.
 
 Se c'è un'emergenza chiama il **112**.
+
+Voce sintetica: modello distribuito con licenza Coqui Public Model License ([testo della licenza](https://huggingface.co/coqui/XTTS-v2/blob/main/LICENSE.txt)).
 
 ## Per saperne di più
 

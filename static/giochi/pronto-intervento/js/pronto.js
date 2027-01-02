@@ -3,7 +3,7 @@
 // Regole dei passi dai pareri degli esperti (agronomo forestale, geologo, meteorologo, RSPP, tecnico radio: cartella simulatori-esperti
 // del progetto). Il volontario fa solo ciò che fa davvero: niente lavoro di Vigili del Fuoco, 118 o polizia, niente traffico.
 
-import { avvia } from '../../motore-castelli/js/main.js';
+import { avvia } from '../../motore-castelli/js/main.js?v=20270102e';
 import { generaTurno, firma, idoneo, TIPI } from './generatore.js';
 import { creaRng } from '../../motore-castelli/js/util.js';
 
@@ -242,7 +242,7 @@ function dialogo(sim, id, ui, chiudi) {
 }
 
 export function avviaPronto(radice) {
-  return avvia(radice, { propri: ['mezzi', 'regole', 'testi'], generatore: generaTurno, nuovoSeme, inizio, dopoCreazione, dialogo, titolo: 'pronto' });
+  return avvia(radice, { propri: ['mezzi', 'regole', 'testi', 'comandi'], generatore: generaTurno, nuovoSeme, inizio, dopoCreazione, dialogo, titolo: 'pronto' });
 }
 if (typeof document !== 'undefined') { const r = document.getElementById('gioco'); if (r) avviaPronto(r).catch((e) => { r.textContent = 'Il gioco non si è avviato: ' + e.message; if (window.console) console.error(e); }); }
 void idoneo;

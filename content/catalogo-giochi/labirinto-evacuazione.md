@@ -26,7 +26,7 @@ sitemap:
 ## A chi è rivolto
 
 - **Fascia d'età:** 6-11 anni
-- **Durata stimata:** da 10 a 25 minuti, 12 scenari di difficoltà crescente (si può partire da quello che si preferisce)
+- **Durata stimata:** da 10 a 25 minuti, 18 scenari di difficoltà crescente (si può partire da quello che si preferisce)
 - **Modalità:** interattiva, da computer, tablet o smartphone
 - **Lingua:** italiano standard
 
@@ -38,7 +38,7 @@ sitemap:
 
 1. NON usare l'ascensore: in emergenza può fermarsi senza corrente.
 2. Segui le frecce VERDI: indicano la via di fuga sicura.
-3. Evita fuoco e fumo: cerca un'altra strada.
+3. Evita fuoco e fumo: cerca un'altra strada. Se non ce n'è, non attraversare il fumo: chiudi la porta, chiama il 112 e fatti vedere dalla finestra senza sporgerti.
 4. Non tornare indietro a prendere oggetti o amici.
 5. Raggiungi il punto di raccolta e resta in fila.
 
@@ -57,7 +57,7 @@ I contenuti del gioco si collegano a queste pagine del sito, dove trovi spiegazi
 
 ## Accessibilità
 
-- **Tastiera:** il gioco è navigabile con Tab e Invio.
+- **Tastiera:** ci si muove con le frecce della tastiera o con i pulsanti sullo schermo; con Tab e Invio si scelgono scenario, personaggio e azioni.
 - **Lettura ad alta voce:** i consigli per giocare sono leggibili dal bottone «Ascolta i consigli» integrato (Web Speech API del browser).
 - **Pittogrammi:** dove presenti, sono standard **ISO 7010** (segnaletica internazionale) o **ARASAAC** (simboli per l'accessibilità cognitiva).
 - **Contrasto e focus visibile:** conforme **WCAG 2.2 livello AA**.

@@ -1,0 +1,14 @@
+{
+ "_nota": "Comandi propri della modalità Pronto intervento, fusi sopra quelli comuni: il cruscotto.",
+ "azioni": {
+  "cruscotto": {
+   "etichetta": "Cruscotto: spento, compatto, completo",
+   "tasti": [
+    "KeyT"
+   ]
+  }
+ },
+ "gamepad": {
+  "cruscotto": 11
+ }
+}

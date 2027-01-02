@@ -141,7 +141,7 @@
     scarpe: 'Hai messo le scarpe: prima di uscire servono, fuori ci sono vetri e calcinacci.',
     gas: 'Gas chiuso. Prima di uscire si chiudono gas, acqua e luce.',
     luce: 'Luce staccata dall\'interruttore generale.',
-    gasOdore: 'Senti odore di gas: chiudi il rubinetto, non accendere fiamme né interruttori, apri le finestre e allontanati.',
+    gasOdore: 'Senti odore di gas: niente fiamme, interruttori o telefoni; apri le finestre, chiudi il rubinetto solo se lo raggiungi subito e senza rischi, poi esci.',
     gasTroppo: 'Sei rimasto a lungo vicino alla perdita di gas.',
     rientro: 'Sei tornato dentro. Le indicazioni ufficiali dicono di raggiungere uno spazio aperto, lontano da edifici e da strutture pericolanti, e poi l\'area di attesa. Dentro, una replica ti può sorprendere.',
     feritoSpostato: 'Spostarla può peggiorare le cose: ti fermi e chiami il 112.',
@@ -184,7 +184,7 @@
     scalaLesa: { descr: function () { return 'Un gradino della scala danneggiata ha ceduto.'; }, fare: 'Se una scala è danneggiata e ce n\'è un\'altra, si scende da quella, con attenzione.' },
     scalzo: { descr: function () { return 'L\'uscita è avvenuta senza scarpe, tra vetri e calcinacci.'; }, fare: 'Prima di uscire si mettono le scarpe.' },
     segmento: { descr: function () { return 'Durante la replica, all\'aperto, è caduto qualcosa vicino a edifici, alberi o lampioni.'; }, fare: 'Durante una replica, all\'aperto, ci si sposta in uno spazio aperto, lontano da edifici, alberi, lampioni e fili elettrici.' },
-    gas: { descr: function () { return 'Molto tempo è passato vicino alla perdita di gas.'; }, fare: 'Se si sente odore di gas si chiude il rubinetto, non si accendono fiamme né interruttori, si aprono le finestre e ci si allontana.', perche: 'Vicino a una perdita di gas non si resta. Gli 8 secondi sono una regola di gioco.' },
+    gas: { descr: function () { return 'Molto tempo è passato vicino alla perdita di gas.'; }, fare: 'Se si sente odore di gas: niente fiamme, interruttori o telefoni; si aprono le finestre, si chiude il rubinetto solo se si raggiunge subito e senza rischi, si esce e si chiama il 112 da fuori.', perche: 'Vicino a una perdita di gas non si resta. Gli 8 secondi sono una regola di gioco.' },
     prova: { descr: function () { return 'Pericolo di prova.'; }, fare: 'Prova automatica.' }
   };
 

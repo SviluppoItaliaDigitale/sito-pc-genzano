@@ -113,5 +113,54 @@
   "comfort": false,
   "pedone": true,
   "urti_forti_max": 3
+ },
+ "cruscotto": {
+  "_nota": "Cruscotto facoltativo del mezzo (spento, compatto, completo). «razze» e «volante_gradi» sono il disegno e il giro del volante a tutto sterzo: plancia stilizzata, non la copia di un modello. Il fondo scala del tachimetro si calcola dalla velocità massima del mezzo.",
+  "iniziale": {
+   "telefono": "spento",
+   "computer": "compatto"
+  },
+  "predefinito": {
+   "plancia": "auto",
+   "razze": 3,
+   "volante_gradi": 120
+  },
+  "famiglie": {
+   "defender": {
+    "plancia": "fuoristrada",
+    "razze": 4,
+    "volante_gradi": 150
+   },
+   "evo": {
+    "plancia": "fuoristrada",
+    "razze": 3,
+    "volante_gradi": 130
+   },
+   "vm90": {
+    "plancia": "camion",
+    "razze": 2,
+    "volante_gradi": 160
+   },
+   "atego": {
+    "plancia": "camion",
+    "razze": 4,
+    "volante_gradi": 165
+   },
+   "actros": {
+    "plancia": "camion",
+    "razze": 4,
+    "volante_gradi": 165
+   },
+   "doblo": {
+    "plancia": "auto",
+    "razze": 3,
+    "volante_gradi": 120
+   },
+   "cabstar": {
+    "plancia": "camion",
+    "razze": 2,
+    "volante_gradi": 150
+   }
+  }
  }
 }

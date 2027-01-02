@@ -1221,7 +1221,7 @@ dati:
 
   - id: it-alert-rischi
     dato: "Per quali rischi si usa IT-alert"
-    valore: "operativo dal 13 febbraio 2024 per collasso di grandi dighe, attività vulcanica di Campi Flegrei, Vesuvio e isola di Vulcano, incidenti nucleari o emergenze radiologiche, incidenti rilevanti negli stabilimenti del d.lgs. 105/2015; maremoto e Stromboli in sperimentazione fino al 31 dicembre 2026 (solo messaggi di test); non si usa per terremoti, allerte meteo e precipitazioni intense (per queste la Direttiva del 12 febbraio 2026 prevede un'applicazione dedicata)"
+    valore: "operativo dal 13 febbraio 2024 per collasso di grandi dighe, attività vulcanica di Campi Flegrei, Vesuvio e isola di Vulcano, incidenti nucleari o emergenze radiologiche, incidenti rilevanti negli stabilimenti del d.lgs. 105/2015; maremoto e Stromboli solo messaggi di test, con sperimentazione prorogata fino al 31 dicembre 2026 (al 2 gennaio 2027 nessuna nuova decisione pubblicata: ricontrollare); non si usa per terremoti, allerte meteo e precipitazioni intense (per queste la Direttiva del 12 febbraio 2026 prevede un'applicazione dedicata)"
     fonti:
       - nome: "IT-alert, «Quando si usa»"
         url: "https://www.it-alert.gov.it/it/quando-si-usa/"
@@ -1235,7 +1235,7 @@ dati:
       - regex: '(?i)\bIT[- ]?alert\b(?:(?!\bnon\b|\bné\b)[^.!?\n]){0,60}?\b(?:avvis|avvert|allert|segnal)\w*\b(?:(?!\bnon\b|\bné\b)[^.!?\n]){0,30}?\b(?:per|di|dei|in\s+caso\s+di)\s+(?:un\s+|i\s+|il\s+)?(?:terremot|sism)'
         perche: "IT-alert non si usa per i terremoti."
       - regex: '(?i)\bIT[- ]?alert\b(?:(?!\bnon\b|\bné\b)[^.!?\n]){0,60}?\b(?:attiv[oa]|operativ[oa]|si\s+usa|arriva|avvis\w*|serve)\b(?:(?!\bnon\b|\bné\b)[^.!?\n]){0,40}?\b(?:maremot\w*|tsunami|Stromboli)'
-        perche: "Per maremoto e Stromboli IT-alert è ancora in sperimentazione: solo messaggi di test, fino al 31 dicembre 2026."
+        perche: "Per maremoto e Stromboli IT-alert ha mandato solo messaggi di test (sperimentazione prorogata fino al 31 dicembre 2026)."
         salvo_se_frase: '(?i)sperimenta|in\s+prova|ancora\s+una\s+prova|\btest\b|non\s+(?:è\s+)?(?:ancora\s+)?operativ'
       - regex: '(?i)\b(?:sperimentazion\w*|test\w*|in\s+prova)\b[^.!?\n]{0,60}?\bprecipitazioni\s+intense'
         perche: "Dal 12 febbraio 2026 le precipitazioni intense non sono più fra i rischi di IT-alert: è prevista un'applicazione dedicata."

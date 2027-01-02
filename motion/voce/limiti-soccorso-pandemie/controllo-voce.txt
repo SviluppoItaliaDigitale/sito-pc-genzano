@@ -1,0 +1,47 @@
+== 2027-05-11-limiti-soccorso-pandemie-video.mp4
+OK    0.25 parole 1.00 fonemi 0.99 | In un terremoto gli aiuti arrivano
+da dove non è successo niente.
+DA RIASCOLTARE   5.51 parole 1.00 fonemi 0.99 | In una pandemia, quel
+posto può non esistere.
+      fonemi: può: U→∅
+DA RIASCOLTARE   8.43 parole 1.00 fonemi 0.92 | Il 3 aprile 2020, nelle terapie
+intensive italiane, ci sono 4.068
+      fonemi: terapie: E→a; intensive: E→a; 068: ʣERO→NIla
+DA RIASCOLTARE  13.41 parole 1.00 fonemi 0.95 | persone con il COVID-19. È il numero
+più alto di tutta la pandemia.
+      fonemi: persone: ∅→OtO; COVID: ∅→Ed; 19: ∅→a
+DA RIASCOLTARE  18.78 parole 0.80 fonemi 0.99 | In quelle settimane 116
+pazienti lasciano gli
+      sentito: In quelle settimane 116 pazienti lasciano l 'uomo.
+      differenze: [(['gli'], ['l', 'uomo'])]
+DA RIASCOLTARE  21.38 parole 0.95 fonemi 0.96 | ospedali lombardi per altre
+regioni e per la Germania.
+      sentito: gli ospedali lombardi, per altre regioni e per la Germania.
+      differenze: [([], ['gli'])]
+      fonemi: ospedali: ∅→NOʎI
+DA RIASCOLTARE  25.37 parole 1.00 fonemi 0.94 | Oggi l’Italia ha un
+nuovo piano, con scorte,
+      fonemi: l: E→Il
+OK   28.95 parole 1.00 fonemi 0.99 | sorveglianza dei virus,
+laboratori e formazione.
+DA RIASCOLTARE  32.58 parole 1.00 fonemi 0.92 | Ma i letti e il personale
+non sono infiniti.
+      fonemi: letti: E→a; non: NO→∅
+DA RIASCOLTARE  35.86 parole 1.00 fonemi 0.96 | E si ammalano anche medici,
+infermieri, autisti e volontari.
+      fonemi: medici: ∅→Ih; volontari: O→U
+DA RIASCOLTARE  40.94 parole 1.00 fonemi 0.96 | Quando si supera quella linea,
+      fonemi: linea: ∅→NO
+DA RIASCOLTARE  43.32 parole 1.00 fonemi 0.95 | non basta aggiungere ambulanze:
+bisogna ridurre i contagi.
+      fonemi: ambulanze: ʦ→S; ridurre: ∅→l
+DA RIASCOLTARE  47.37 parole 1.00 fonemi 0.98 | Lavati spesso le mani e copri
+naso e bocca quando starnutisci.
+      fonemi: spesso: E→I
+DA RIASCOLTARE  51.70 parole 1.00 fonemi 0.94 | Se hai la febbre, resta a
+casa e chiama il medico.
+      fonemi: Se: E→I
+OK   55.64 parole 1.00 fonemi 0.98 | Se respiri a fatica, chiama il 112.
+DA RIASCOLTARE  59.61 parole 1.00 fonemi 0.97 | Per vaccini e regole del momento, segui
+la ASL e il Ministero della Salute.
+      fonemi: ASL: ∅→E; il: l→d; Salute: ∅→p

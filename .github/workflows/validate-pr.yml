@@ -192,6 +192,9 @@ jobs:
       - name: "🚒 Pronto intervento: turni sempre fattibili e testi degli errori completi"
         run: node static/giochi/pronto-intervento/prove/prova-semi.mjs 300 2
 
+      - name: "🚒 Cruscotto dei simulatori: volante, tachimetro, dati e testi di ogni mezzo"
+        run: node static/giochi/motore-castelli/prove/prova-cruscotto.mjs
+
       - name: "⛺ Campo di accoglienza: area buona e disposizione giusta sempre possibili, testi degli errori completi"
         run: node static/giochi/campo-accoglienza/prove/prova-semi.mjs 200
 
@@ -880,6 +883,7 @@ jobs:
         run: |
           mkdir -p /tmp/pw && (cd /tmp/pw && npm init -y >/dev/null && npm install --silent playwright@1.56.0 axe-core@4.14.1 && npx playwright install --with-deps chromium)
           pip3 install --quiet --break-system-packages playwright==1.56.0 pillow numpy fonttools brotli
+          bash scripts/apt-installa.sh poppler-utils
       - name: Il gioco nel browser, come online
         run: |
           mkdir /tmp/come-online && cp -rs "$PWD/themes/flavour-pcgenzano/static/." /tmp/come-online/ && cp -rsf "$PWD/static/." /tmp/come-online/
@@ -887,6 +891,8 @@ jobs:
           G=http://127.0.0.1:8883/giochi/primaria/puzzle-emergenze/
           for i in $(seq 20); do curl -sf -o /dev/null "$G" && break; sleep .5; done
           PLAYWRIGHT=/tmp/pw/node_modules/playwright AXE=/tmp/pw/node_modules/axe-core node static/giochi/primaria/puzzle-emergenze/prove/prova-puzzle.cjs "$G"
+          PLAYWRIGHT=/tmp/pw/node_modules/playwright node static/giochi/primaria/puzzle-emergenze/prove/prova-stampa.cjs "$G"
+          PLAYWRIGHT=/tmp/pw/node_modules/playwright node scripts/prova-giochi-sicurezza.cjs http://127.0.0.1:8883
       - name: Scene uguali ai disegni e tessere riconoscibili
         run: |
           python3 scripts/puzzle-emergenze/genera.py --controlla
