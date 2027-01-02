@@ -5,14 +5,14 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>La città dell’emergenza: modello 3D e gioco | Protezione Civile Genzano di Roma</title>
 <link rel="canonical" href="https://www.protezionecivilegenzano.it/giochi/citta-dell-emergenza/">
-<meta name="description" content="Una città in miniatura da girare in 3D, con 31 luoghi che si aprono: terremoto, alluvione, frana, incendi, neve, caldo, gas, 112, defibrillatore, aree di attesa. Per ognuno che cosa fare, che cosa evitare e i casi particolari. Si gioca da soli o a squadre, anche sulla LIM.">
+<meta name="description" content="Una città in miniatura da girare in 3D, con 37 luoghi che si aprono: terremoto, alluvione, frana, incendi, neve, caldo, gas, 112, defibrillatore, aree di attesa. Per ognuno che cosa fare, che cosa evitare e i casi particolari. Si gioca da soli o a squadre, anche sulla LIM.">
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#0b3a75">
 <link rel="icon" type="image/x-icon" href="/images/favicon.ico">
 <meta property="og:title" content="La città dell’emergenza"><meta property="og:type" content="website"><meta property="og:locale" content="it_IT">
 <meta property="og:url" content="https://www.protezionecivilegenzano.it/giochi/citta-dell-emergenza/">
 <meta property="og:image" content="https://www.protezionecivilegenzano.it/giochi/citta-dell-emergenza/img/copertina.jpg">
-<meta property="og:description" content="Una città in 3D da girare col dito: 31 luoghi, che cosa fare in ogni emergenza e un gioco da fare anche a squadre.">
+<meta property="og:description" content="Una città in 3D da girare col dito: 37 luoghi, che cosa fare in ogni emergenza e un gioco da fare anche a squadre.">
 <style>
 @font-face{font-family:"Titillium Web";font-weight:400;font-display:swap;src:url(/vendor/bootstrap-italia/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-regular.woff2) format("woff2")}
 @font-face{font-family:"Titillium Web";font-weight:600;font-display:swap;src:url(/vendor/bootstrap-italia/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-600.woff2) format("woff2")}
@@ -45,10 +45,11 @@ body.aperta header{clip-path:inset(50%)}
 #filtri button{border:0;border-radius:12px;min-height:44px;padding:0 14px;background:#fff;color:var(--blu);font-weight:600;font-size:15px;box-shadow:0 2px 8px #08264d33}
 #filtri button[aria-pressed=true]{background:var(--blu);color:#fff}
 @media(max-width:760px){#filtri{top:82px;gap:5px;flex-wrap:nowrap}#filtri button{padding:0 11px;font-size:14px;white-space:nowrap}}
+@media(max-width:430px){#filtri{flex-wrap:wrap}}
 body.aperta #filtri{display:none}
 #spilli button{position:fixed;left:0;top:0;width:44px;height:44px;margin:-22px 0 0 -22px;border:0;background:none;padding:0;display:grid;place-items:center;will-change:transform}
 #spilli i{display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--blu);color:#fff;border:2px solid #fff;font:700 15px/1 "Titillium Web",sans-serif;box-shadow:0 2px 8px #0006}
-#spilli i.g1{background:#7a2e8c}#spilli i.g2{background:#b3361b}
+#spilli i.g1{background:#7a2e8c}#spilli i.g2{background:#b3361b}#spilli i.g3{background:#0a6476}
 #spilli span{position:absolute;left:41px;top:9px;white-space:nowrap;background:#fff;color:var(--blu);font-weight:600;font-size:14px;line-height:26px;padding:0 9px;border-radius:7px;box-shadow:0 2px 6px #0003}
 #spilli button:hover i,#spilli button:focus-visible i{background:#111}
 #spilli button:hover,#spilli button:focus-visible{z-index:3}
@@ -190,7 +191,7 @@ body.gioca #barra,body.gioca #filtri,body.gioca #spilli{display:none}body.gioca 
 @media(max-width:760px) and (min-height:521px),(max-width:599px){#gioco{left:0;right:0;bottom:0;top:auto;width:auto;max-height:66%;border-radius:18px 18px 0 0}#gTab b{font-size:22px}.sit{font-size:18px}#gPiede{padding-bottom:12px}#bCasa span{display:none}#bCasa::first-letter{text-transform:uppercase}}
 </style>
 <section id="gioco" hidden aria-labelledby="gTit"><div class="testa"><h2 id="gTit" tabindex="-1"></h2><span id="gPunti"></span><button id="gChiudi" type="button" aria-label="Esci dal gioco">×</button></div><div id="gCorpo"></div><div id="gPiede"></div></section>
-<dialog id="elenco" aria-labelledby="eTit"><div class="in"><h2 id="eTit">I 31 luoghi</h2><p style="margin:0">Scegli dove andare, oppure leggi tutte le indicazioni in versione testuale.</p>
+<dialog id="elenco" aria-labelledby="eTit"><div class="in"><h2 id="eTit">I 37 luoghi</h2><p style="margin:0">Scegli dove andare, oppure leggi tutte le indicazioni in versione testuale.</p>
 <div id="gruppi"></div><details id="dett"><summary>Versione testuale completa</summary><div id="tutto">@@TESTI@@</div></details>
 <p style="font-size:15px">In caso di pericolo chiama il 112. Le indicazioni riprendono quelle della campagna «Io non rischio», del Dipartimento della Protezione civile e del sito del Gruppo comunale di Genzano di Roma.<br>Indicazioni ricontrollate il 28 dicembre 2026: le fonti sono in fondo a ogni scheda.<br>Grafica 3D: three.js (licenza MIT). Musica ed effetti sono generati dalla pagina. Testi e scene: licenza CC BY-NC-SA 4.0.</p>
 <p><a class="tasto" href="@@BASE@@giochi/">Torna ai giochi</a> <a class="tasto" href="@@BASE@@lim/">Pronto per la LIM</a> <a class="tasto" href="@@BASE@@catalogo-giochi/citta-dell-emergenza/">Scheda per i docenti</a></p>
