@@ -226,7 +226,7 @@ class Stampa:
                  '<p>Per i bambini, usa le forbici con l’aiuto di un adulto.</p></div></div>'
                  '<div style="margin-top:5mm"><svg role="img" aria-label="Riferimento di misura di 30 millimetri" width="40mm" height="9mm" viewBox="0 0 40 9">'
                  '<path d="M5 2V6H35V2" fill="none" stroke="#243445" stroke-width=".35"/>'
-                 '<text x="20" y="8.5" text-anchor="middle" font-size="3">30 mm</text></svg><p class="taglio">Controlla con un righello: la distanza fra le tacche deve essere di 30 mm.</p></div>')
+                 '<text x="20" y="5" text-anchor="middle" font-size="3">30 mm</text></svg><p class="taglio">Controlla con un righello: la distanza fra le tacche deve essere di 30 mm.</p></div>')
         return self.foglio('a4v', 'Kit A4 · dado da costruire', corpo, primo)
 
     def fonti(self):

@@ -680,7 +680,7 @@ documenti:
 - path: /giochi/primaria/giro-dell-emergenza/stampa/giro-dell-emergenza-dado-a4.pdf
   file: giro-dell-emergenza-dado-a4.pdf
   size_kb: 212.1
-  sha256: 3aa95f89a42814f3d7a4bc072959c9c43b2fe08112e9227d68dc66bc34f7d826
+  sha256: ba1640c9a137c040d2a4fb2dcc8458014f1ca9983c17c38e0d8f404526cbc8b9
   searchable: true
   tagged: true
   language: it
@@ -693,8 +693,8 @@ documenti:
   verdict: ACCESSIBILE
 - path: /giochi/primaria/giro-dell-emergenza/stampa/giro-dell-emergenza-kit-a4.pdf
   file: giro-dell-emergenza-kit-a4.pdf
-  size_kb: 683.4
-  sha256: 8ad7ab898426d404452fcd1372a8f26dd831901fb1b59eba89613b1ca22b57bc
+  size_kb: 683.6
+  sha256: fde1b3b5a94647218b4e1e4aa53feafb2a66f7aaedd6d3fcdabc79ee171484ad
   searchable: true
   tagged: true
   language: it
@@ -708,7 +708,7 @@ documenti:
 - path: /giochi/primaria/giro-dell-emergenza/stampa/giro-dell-emergenza-tabellone-a3.pdf
   file: giro-dell-emergenza-tabellone-a3.pdf
   size_kb: 646.5
-  sha256: 421540fa2f2d954889f8c877cf4aa8f81b50ffe08ffd22676cdbac0a2e1ec636
+  sha256: 42b92759703b7c18dae549629c8fc38a7ef17ac295febf930d7359a3ae52d29b
   searchable: true
   tagged: true
   language: it
