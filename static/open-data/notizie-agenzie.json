@@ -5,11 +5,53 @@
    "https://www.ansa.it/sito/notizie/cronaca/cronaca_rss.xml",
    "https://www.adnkronos.com/RSS_PrimaPagina.xml"
   ],
-  "generato": "2027-01-02T00:31:51+00:00",
+  "generato": "2027-01-02T07:00:00+00:00",
   "nota": "Titoli e link dai feed RSS pubblici delle agenzie, con attribuzione. Copia locale per lettura same-origin dalla Sala situazioni."
  },
  "count": 30,
  "notizie": [
+  {
+   "data": "2027-01-02T06:41:29+00:00",
+   "fonte": "ANSA",
+   "titolo": "In 12 mesi 9mila attacchi hacker a infrastrutture in Italia, 50mila alert",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2027/01/02/in-12-mesi-9mila-attacchi-hacker-a-infrastrutture-in-italia-50mila-alert_0ee9fbf7-1fa8-44aa-ab95-072e4bd74980.html"
+  },
+  {
+   "data": "2027-01-02T06:37:07+00:00",
+   "fonte": "ANSA",
+   "titolo": "Italiani a caccia di saldi, giro d'affari da 6 miliardi",
+   "url": "https://www.ansa.it/sito/notizie/economia/2027/01/01/italiani-a-caccia-di-saldi-giro-daffari-da-6-miliardi_bb21a234-afe9-4a6c-a348-1debf521fd0c.html"
+  },
+  {
+   "data": "2027-01-02T05:51:00+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Cuba e droni militari: l'allarme dell'intelligence Usa nella lettera al Congresso",
+   "url": "https://www.adnkronos.com/internazionale/esteri/cuba-droni-militari-allarme-intelligence_4R9E0xFmrvgicQG3CNO0Uv"
+  },
+  {
+   "data": "2027-01-02T05:25:50+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Chi è Mojtaba Khamenei, la Guida suprema dell'Iran nel mirino del nuovo attacco Usa-Israele",
+   "url": "https://www.adnkronos.com/internazionale/esteri/chi-e-mojtaba-khamenei-iran-raid-usa-israele_6MzIJunXhHTJjbt4Zk2OiQ"
+  },
+  {
+   "data": "2027-01-02T05:07:00+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Iran, Trump: \"Nuovi attacchi potrebbero aver colpito la Guida Suprema\". Casa Bianca: \"Complotti Pasdaran per uccidere Trump e Vance\". Pezeshkian: \"Risposta sarà schiacciante - Diretta",
+   "url": "https://www.adnkronos.com/internazionale/esteri/iran-attacco-usa-israele-news-oggi-2-gennaio_6pNlF2fpPhoxWk2QumMDa7"
+  },
+  {
+   "data": "2027-01-02T01:49:08+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Usa e Israele attaccano l'Iran, scatta operazione 'Vera Alleanza': nel mirino i leader e gli impianti nucleari",
+   "url": "https://www.adnkronos.com/internazionale/esteri/iran-usa-israele-trump-guerra-news-2-gennaio_3VQjQeMrZLvalk1RHf2hZu"
+  },
+  {
+   "data": "2027-01-02T01:47:55+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "La 'madre di tutte le bombe' contro l'Iran, gli Usa lanciano la Gbu-43",
+   "url": "https://www.adnkronos.com/internazionale/esteri/iran-attacco-usa-madre-di-tutte-le-bombe_5wuS2yS5se7ziSs8v9ucac"
+  },
   {
    "data": "2027-01-02T00:17:00+00:00",
    "fonte": "ADNKRONOS",
@@ -27,12 +69,6 @@
    "fonte": "ADNKRONOS",
    "titolo": "Ucraina-Russia, tregua finita: sirene anti-missile suonano a Kiev",
    "url": "https://www.adnkronos.com/internazionale/esteri/guerra-ucraina-russia-tregua-finita_23o6F207ZZ8jB4YFA65u35"
-  },
-  {
-   "data": "2027-01-01T23:30:16+00:00",
-   "fonte": "ANSA",
-   "titolo": "Trump: 'Abbiamo attaccato l'Iran'. Nel mirino la guida suprema Mojtaba Khamenei",
-   "url": "https://www.ansa.it/sito/notizie/mondo/2027/01/02/trump-abbiamo-attaccato-liran.-nel-mirino-la-guida-suprema-mojtaba-khamenei_2b47a11f-84c8-426a-a446-0a3c81645f10.html"
   },
   {
    "data": "2027-01-01T22:15:00+00:00",
@@ -95,12 +131,6 @@
    "url": "https://www.ansa.it/sito/notizie/politica/2027/01/01/floris-debutta-da-direttore-del-tg-la7-raffronteremo-le-parole-ai-fatti_e1614e26-a518-4588-9dd7-9e96ceda9a7f.html"
   },
   {
-   "data": "2027-01-01T19:35:35+00:00",
-   "fonte": "ANSA",
-   "titolo": "Allarme di Mattarella: 'Tornano cannoniere e minacce nucleari. L'Ia aiuta gli attacchi'",
-   "url": "https://www.ansa.it/sito/notizie/politica/2027/01/01/mattarella-conflitti-di-inusitata-drammaticita-e-minacce-nucleari_f1a5ef3a-8fca-4823-9d61-75e37a9dc1b9.html"
-  },
-  {
    "data": "2027-01-01T19:34:39+00:00",
    "fonte": "ANSA",
    "titolo": "Un petardo gli esplode tra le mani, muore 28enne. A Capodanno 300 feriti",
@@ -111,12 +141,6 @@
    "fonte": "ANSA",
    "titolo": "Morto Andrea Messuti, uno dei registi del day time di Amici",
    "url": "https://www.ansa.it/sito/notizie/cultura/2026/12/31/morto-andrea-messuti-uno-dei-registi-del-day-time-di-amici_74d16920-d32c-48fc-bcd4-920ef9d60ede.html"
-  },
-  {
-   "data": "2027-01-01T19:15:59+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "\"Ho 37.2 di febbre, sto malissimo\": l'uomo con l'influenza dice la verità, uno studio lo assolve",
-   "url": "https://www.adnkronos.com/salute/influenza-sintomi-uomo-studio-febbre_658JpY6EC9NiZT5wUuN520"
   },
   {
    "data": "2027-01-01T19:10:16+00:00",
@@ -131,12 +155,6 @@
    "url": "https://www.ansa.it/sito/notizie/cronaca/2027/01/01/rave-con-scontri-e-polemiche-lepore-attacca-il-viminale_7c5964aa-f2d9-406f-9ed6-7a04db3afcc4.html"
   },
   {
-   "data": "2027-01-01T19:07:39+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Senigallia, cade dal balcone dopo i festeggiamenti di Capodanno: morto 49enne",
-   "url": "https://www.adnkronos.com/cronaca/senigallia-morto-cade-balcone-festeggiamenti-capodanno_1VlwPoV3hUkt159R0GNhu8"
-  },
-  {
    "data": "2027-01-01T18:54:15+00:00",
    "fonte": "ANSA",
    "titolo": "Muore il padre di Salvini, il cordoglio della politica",
@@ -144,7 +162,7 @@
   },
   {
    "data": "2027-01-01T18:49:42+00:00",
-   "fonte": "ANSA",
+   "fonte": "ANSA CRONACA",
    "titolo": "'Vite calpestate da piedi stolti', Milano ricorda le vittime di Crans",
    "url": "https://www.ansa.it/sito/notizie/cronaca/2027/01/01/vite-calpestate-da-piedi-stolti-milano-ricorda-le-vittime-di-crans_4ef95038-d6dc-4784-9704-5cd4bf8b750d.html"
   },
@@ -161,12 +179,6 @@
    "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2027/01/01/media-salgono-a-17-i-morti-nei-raid-israeliani-a-gaza_425b4970-450d-4d8d-9a56-2fc716c52ed6.html"
   },
   {
-   "data": "2027-01-01T18:40:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Usa e Israele attaccano l'Iran, raid per uccidere Khamenei. Teheran lancia missili, esplosioni a Tel Aviv",
-   "url": "https://www.adnkronos.com/internazionale/esteri/usa-iran-oggi-guerra-attacco-teheran-ultime-notizie_1KAepqKdNAP3by3p8dEkIw"
-  },
-  {
    "data": "2027-01-01T18:39:30+00:00",
    "fonte": "ANSA",
    "titolo": "La fragile la tregua di Capodanno, sei morti tra le accuse incrociate",
@@ -177,18 +189,6 @@
    "fonte": "ANSA",
    "titolo": "Nuovo affondo di Trump, blocca le auto cinesi e porta al 35% i dazi al Canada",
    "url": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2027/01/01/nuovo-affondo-di-trump-blocca-le-auto-cinesi-e-porta-al-35-i-dazi-al-canada_26df1950-6102-4c2f-a684-e5ad494797e0.html"
-  },
-  {
-   "data": "2027-01-01T18:32:49+00:00",
-   "fonte": "ANSA",
-   "titolo": "Raul Castro: 'Supereremo gli ostacoli. I droni colpiti dagli Usa erano solo difensivi'",
-   "url": "https://www.ansa.it/sito/notizie/mondo/2027/01/01/raul-castro-supereremo-gli-ostacoli.-i-droni-colpiti-dagli-usa-erano_92f8f330-7641-4aa9-ad71-838449ef4c40.html"
-  },
-  {
-   "data": "2027-01-01T18:31:31+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "L'omicidio di Lethicia, trovata con un cuscino sul volto",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2027/01/01/lomicidio-di-lethicia-trovata-con-un-cuscino-sul-volto_5a01ddce-2178-4637-8ade-f6272fa59776.html"
   }
  ]
 }

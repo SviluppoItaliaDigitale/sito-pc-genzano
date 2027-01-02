@@ -1,11 +1,11 @@
 {
  "_snapshot": {
-  "generato": "2027-01-02T00:32:00+00:00",
+  "generato": "2027-01-02T07:00:35+00:00",
   "fonte": "MeteoAlarm — EUMETNET, feed ufficiale per l'Italia",
   "fonte_url": "https://meteoalarm.org/",
-  "avvisi": 64,
-  "scaduti_scartati": 5,
-  "in_corso": 25,
+  "avvisi": 59,
+  "scaduti_scartati": 10,
+  "in_corso": 23,
   "avvertenza": "Quadro nazionale, non sostituisce il bollettino di criticità del Dipartimento della Protezione Civile: per Genzano di Roma fa fede la Zona F del bollettino DPC."
  },
  "avvisi": [
@@ -75,7 +75,7 @@
    "identificativo": "2.49.0.0.380.3.IT.270101115521.123"
   },
   {
-   "in_corso": false,
+   "in_corso": true,
    "regione": "Campania",
    "fenomeno": "Vento",
    "livello": "arancione",
@@ -258,32 +258,6 @@
   },
   {
    "in_corso": true,
-   "regione": "Piemonte",
-   "fenomeno": "Vento",
-   "livello": "arancione",
-   "evento_originale": "Orange Wind Warning",
-   "severita": "Severe",
-   "certezza": "Likely",
-   "inizio": "2027-01-01T18:00:00+00:00",
-   "fine": "2027-01-02T05:59:00+00:00",
-   "emesso": "2027-01-01T10:55:21+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.270101115521.061"
-  },
-  {
-   "in_corso": true,
-   "regione": "Piemonte",
-   "fenomeno": "Neve e ghiaccio",
-   "livello": "arancione",
-   "evento_originale": "Orange Snow-ice Warning",
-   "severita": "Severe",
-   "certezza": "Likely",
-   "inizio": "2027-01-01T09:00:00+00:00",
-   "fine": "2027-01-02T05:59:00+00:00",
-   "emesso": "2027-01-01T10:55:21+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.270101115521.060"
-  },
-  {
-   "in_corso": true,
    "regione": "Puglia",
    "fenomeno": "Vento",
    "livello": "arancione",
@@ -333,19 +307,6 @@
    "fine": "2027-01-02T23:59:00+00:00",
    "emesso": "2027-01-01T10:55:21+00:00",
    "identificativo": "2.49.0.0.380.3.IT.270101115521.071"
-  },
-  {
-   "in_corso": true,
-   "regione": "Valle d'Aosta",
-   "fenomeno": "Neve e ghiaccio",
-   "livello": "arancione",
-   "evento_originale": "Orange Snow-ice Warning",
-   "severita": "Severe",
-   "certezza": "Likely",
-   "inizio": "2027-01-01T12:00:00+00:00",
-   "fine": "2027-01-02T05:59:00+00:00",
-   "emesso": "2027-01-01T10:55:21+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.270101115521.058"
   },
   {
    "in_corso": false,
@@ -531,19 +492,6 @@
   },
   {
    "in_corso": true,
-   "regione": "Friuli Venezia Giulia",
-   "fenomeno": "Vento",
-   "livello": "gialla",
-   "evento_originale": "Yellow Wind Warning",
-   "severita": "Moderate",
-   "certezza": "Likely",
-   "inizio": "2027-01-01T12:00:00+00:00",
-   "fine": "2027-01-02T05:59:00+00:00",
-   "emesso": "2027-01-01T10:55:21+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.270101115521.063"
-  },
-  {
-   "in_corso": true,
    "regione": "Lazio",
    "fenomeno": "Vento",
    "livello": "gialla",
@@ -660,7 +608,7 @@
    "identificativo": "2.49.0.0.380.3.IT.270101115521.083"
   },
   {
-   "in_corso": false,
+   "in_corso": true,
    "regione": "Piemonte",
    "fenomeno": "Neve e ghiaccio",
    "livello": "gialla",
@@ -816,7 +764,7 @@
    "identificativo": "2.49.0.0.380.3.IT.270101115521.073"
   },
   {
-   "in_corso": false,
+   "in_corso": true,
    "regione": "Valle d'Aosta",
    "fenomeno": "Neve e ghiaccio",
    "livello": "gialla",
@@ -827,19 +775,6 @@
    "fine": "2027-01-02T18:59:00+00:00",
    "emesso": "2027-01-01T10:55:21+00:00",
    "identificativo": "2.49.0.0.380.3.IT.270101115521.059"
-  },
-  {
-   "in_corso": true,
-   "regione": "Veneto",
-   "fenomeno": "Vento",
-   "livello": "gialla",
-   "evento_originale": "Yellow Wind Warning",
-   "severita": "Moderate",
-   "certezza": "Likely",
-   "inizio": "2027-01-01T12:00:00+00:00",
-   "fine": "2027-01-02T05:59:00+00:00",
-   "emesso": "2027-01-01T10:55:21+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.270101115521.064"
   }
  ]
 }
