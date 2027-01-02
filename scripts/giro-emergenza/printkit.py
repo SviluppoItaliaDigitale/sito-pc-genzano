@@ -212,7 +212,7 @@ class Stampa:
                  f'<div class="pezzi">{pezzi}</div><div class="dadi">{dadi}</div>')
         return self.foglio('a4v', 'Kit A4 · regole e pedine', corpo)
 
-    def costruisci_dado(self):
+    def costruisci_dado(self, primo=False):
         corpo = ('<h2>Costruisci il tuo dado</h2>'
                  '<p>Un dado a sei facce, lato 30 mm. Stampa questa pagina al 100% (dimensioni effettive), su cartoncino leggero. '
                  'Puoi ristamparla per ottenere più dadi.</p>'
@@ -227,7 +227,7 @@ class Stampa:
                  '<div style="margin-top:5mm"><svg role="img" aria-label="Riferimento di misura di 30 millimetri" width="40mm" height="9mm" viewBox="0 0 40 9">'
                  '<path d="M5 2V6H35V2" fill="none" stroke="#243445" stroke-width=".35"/>'
                  '<text x="20" y="8.5" text-anchor="middle" font-size="3">30 mm</text></svg><p class="taglio">Controlla con un righello: la distanza fra le tacche deve essere di 30 mm.</p></div>')
-        return self.foglio('a4v', 'Kit A4 · dado da costruire', corpo)
+        return self.foglio('a4v', 'Kit A4 · dado da costruire', corpo, primo)
 
     def fonti(self):
         voci = ''
@@ -250,4 +250,4 @@ class Stampa:
         kit += [self.chiavi('imprevisti'), self.chiavi('probabilita'), self.fonti(), self.costruisci_dado()]
         return [('giro-dell-emergenza-tabellone-a3.pdf', t.format('tabellone A3'), self.documento(t.format('tabellone A3'), [self.tabellone_a3()]), 1),
                 ('giro-dell-emergenza-kit-a4.pdf', t.format('kit A4'), self.documento(t.format('kit A4'), kit), len(kit)),
-                ('giro-dell-emergenza-dado-a4.pdf', t.format('dado A4'), self.documento(t.format('dado A4'), [self.costruisci_dado()]), 1)]
+                ('giro-dell-emergenza-dado-a4.pdf', t.format('dado A4'), self.documento(t.format('dado A4'), [self.costruisci_dado(True)]), 1)]

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Genera tutto «Il giro dell'emergenza» da data.json: i dati della pagina (js/dati.js) e i due PDF da stampare.
+"""Genera tutto «Il giro dell'emergenza» da data.json: i dati della pagina (js/dati.js) e i tre PDF da stampare.
 
   python3 scripts/giro-emergenza/genera.py                     rigenera dati e PDF
   python3 scripts/giro-emergenza/genera.py --solo-dati         solo js/dati.js (basta Python)
@@ -170,6 +170,14 @@ def controlla(d, uscita, ente=None):
         numeri = [int(x) for x in re.findall(r'\b\d{1,2}\b', pagine[0].split(d['simboli']['arrivo'][1])[0])]
         if [n for n in numeri if n <= 36][-36:] != list(range(1, 37)):
             err.append(f'{nome}: sul tabellone non ci sono le 36 caselle in ordine')
+    dado = uscita / "giro-dell-emergenza-dado-a4.pdf"
+    if not dado.exists():
+        err.append("manca il modello dado A4")
+    else:
+        testo_dado = _pulito(subprocess.run(["pdftotext", "-raw", str(dado), "-"], capture_output=True, text=True, check=True).stdout)
+        for frase in ("costruisci il tuo dado", "30 mm", "sette linguette", "le facce opposte sommano sempre 7"):
+            if _pulito(frase) not in testo_dado:
+                err.append(f"modello dado: manca «{frase}»")
     kit = testi.get('giro-dell-emergenza-kit-a4.pdf')
     if kit:
         t = _pulito(' '.join(kit))

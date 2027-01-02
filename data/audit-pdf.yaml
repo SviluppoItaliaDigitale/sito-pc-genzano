@@ -679,8 +679,8 @@ documenti:
   verdict: ACCESSIBILE
 - path: /giochi/primaria/giro-dell-emergenza/stampa/giro-dell-emergenza-dado-a4.pdf
   file: giro-dell-emergenza-dado-a4.pdf
-  size_kb: 211.9
-  sha256: a336958ea331a394d1589dffad6d4308bd1744184c4148db2828ec62de69827b
+  size_kb: 212.1
+  sha256: 3aa95f89a42814f3d7a4bc072959c9c43b2fe08112e9227d68dc66bc34f7d826
   searchable: true
   tagged: true
   language: it
@@ -694,21 +694,21 @@ documenti:
 - path: /giochi/primaria/giro-dell-emergenza/stampa/giro-dell-emergenza-kit-a4.pdf
   file: giro-dell-emergenza-kit-a4.pdf
   size_kb: 683.4
-  sha256: 609cad45dd774074c4b6503fd4213ca4f56793e213d4eaae1531a3749415cab9
+  sha256: 8ad7ab898426d404452fcd1372a8f26dd831901fb1b59eba89613b1ca22b57bc
   searchable: true
   tagged: true
   language: it
   title: Il giro dell’emergenza – kit A4 – Protezione Civile Genzano di Roma
   pages: 10
   errors: []
-  text_chars_sample: 10318
+  text_chars_sample: 10335
   origine: GRUPPO
   origine_descrizione: Classificazione di default (assumiamo nostro produzione)
   verdict: ACCESSIBILE
 - path: /giochi/primaria/giro-dell-emergenza/stampa/giro-dell-emergenza-tabellone-a3.pdf
   file: giro-dell-emergenza-tabellone-a3.pdf
   size_kb: 646.5
-  sha256: d7cf4540b8617fc0f54a571ab61e1dcdc48d0335714c6f8db4ccd2016c5a929f
+  sha256: 421540fa2f2d954889f8c877cf4aa8f81b50ffe08ffd22676cdbac0a2e1ec636
   searchable: true
   tagged: true
   language: it
