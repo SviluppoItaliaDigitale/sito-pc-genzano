@@ -59,6 +59,7 @@
     }
     .mappa {
       --mappa-cols: 10;
+      --mappa-rows: 10;
       --mappa-gap: 3px;
       --mappa-pad: 3px;
       --mappa-max-cell: 44px;
@@ -239,6 +240,37 @@
     /* Sizing su mobile gestito direttamente da clamp() su .cell e .comandi */
     /* Vista 3D (vista3d.js): il riquadro contiene solo la scena. Comandi, consegna, minimappa, contatori e messaggi stanno fuori. */
     .scelta-scenario { margin: 0 0 1.4rem; }
+    .scelta-personaggio { border: 0; padding: 0; margin: 1.1rem 0; }
+    .scelta-personaggio legend { font-size: 1.15rem; color: #003366; font-weight: 700; }
+    .ruoli-griglia { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:.55rem; }
+    .ruolo-scelta { display:flex; align-items:center; gap:.4rem; min-height:56px; padding:.45rem; border:2px solid #003366; border-radius:10px; background:#fff; color:#003366; cursor:pointer; font-weight:700; font-size:.92rem; }
+    .ruolo-scelta input { flex:none; margin:0; accent-color:#003366; }
+    .ruolo-scelta input:focus-visible { outline:3px solid #b45309; outline-offset:3px; }
+    .ruolo-icona { width:2rem; height:2.5rem; flex:none; } .ruolo-icona svg{display:block;width:100%;height:100%;} .cell.player::after{display:none;} .cell.player .avatar-ruolo{position:absolute;inset:2%;width:96%;height:96%;} .lab-in-3d .mappa .cell.player .avatar-ruolo{inset:0;width:100%;height:100%;}
+    #ruolo-guida { margin:.6rem 0 0; color:#334b5c; }
+    .difficolta-filtri { display:flex; gap:.4rem; flex-wrap:wrap; justify-content:center; margin:0 0 1rem; }
+    .difficolta-filtri button { min-height:44px; padding:.4rem .8rem; border:2px solid #003366; border-radius:10px; background:#fff; color:#003366; font-weight:700; }
+    .difficolta-filtri [aria-pressed="true"] { background:#003366; color:#fff; }
+    .difficolta-filtri button:focus-visible { outline:3px solid #b45309; outline-offset:3px; }
+    .scelta-gruppo h3 { font-size:1.08rem; margin:.8rem 0 .45rem; color:#003366; }
+    .scelta-gruppo { margin-bottom:1.3rem; }
+    #game [hidden] { display:none !important; }
+    .hud-pill[hidden] { display:none; }
+    .aiuto-wrap { background:#e8f4ec; border:2px solid #198754; border-radius:10px; padding:.6rem .8rem; margin:.7rem 0; color:#154a32; }
+    .aiuto-wrap p { margin:0 0 .35rem; font-size:.92rem; }
+    .aiuto-wrap button { min-height:48px; }
+    .lab-in-3d .aiuto-wrap { grid-area: aiuto; margin:0; }
+    .cell.compagno { background:#f7d8ac; color:#74400b; }
+    .cell.assistenza { background:#e6d9fc; color:#43207b; }
+    .cell.npc-aiutato { background:#d1e7dd; color:#0f5132; }
+    #game[data-personaggio="maestro"] .cell.player::after { background:#0b6380; }
+    #game[data-personaggio="maestra"] .cell.player::after { background:#7047a1; }
+    #game[data-personaggio="alunno"] .cell.player::after { background:#9a5c00; }
+    #game[data-personaggio="alunna"] .cell.player::after { background:#14775d; }
+    @media (max-width:768px) {
+      .ruoli-griglia { grid-template-columns:repeat(2,minmax(0,1fr)); }
+      .mappa { --mappa-min-cell: 12px; --mappa-gap:2px; --mappa-max-w:min(560px,calc(100vw - 2rem)); }
+    }
     .scelta-scenario h2 { font-size: 1.15rem; color: #003366; text-align: center; margin: 1.2rem 0 .8rem; }
     .scelta-griglia { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: .7rem; }
     .scelta-btn { display: flex; flex-direction: column; align-items: center; justify-content: space-between; min-height: 150px; padding: .8rem .6rem; border: 2px solid #003366; border-radius: 12px; background: #fff; color: #003366; font-weight: 600; font-size: .92rem; line-height: 1.3; text-align: center; }
@@ -254,7 +286,7 @@
       --h: clamp(240px, calc(100dvh - 300px), 900px);
       position: relative; display: grid; min-width: 0; overflow-anchor: none;
       grid-template-columns: minmax(0, 1fr) max-content max-content;
-      grid-template-areas: "vista vista vista" "scenario comandi mini" "feedback feedback feedback" "hud hud hud" "reset reset reset";
+      grid-template-areas: "vista vista vista" "scenario comandi mini" "aiuto aiuto aiuto" "feedback feedback feedback" "hud hud hud" "reset reset reset";
       gap: .7rem; align-items: start; scroll-margin-top: 72px;
     }
     .lab-in-3d .lab-scena {
@@ -289,7 +321,7 @@
     }
     .lab-in-3d .lab-minititolo { display: block; margin: 0 0 .25rem; font-size: .82rem; font-weight: 700; color: #003366; }
     .lab-in-3d .mappa {
-      position: static; --mappa-cell: 10px; --mappa-gap: 1px; --mappa-pad: 2px;
+      position: static; --mappa-cell: 10px; --mappa-cell: min(10px, max(4px, calc((180px - (var(--mappa-rows) - 1) * 1px - 4px) / var(--mappa-rows)))); --mappa-gap: 1px; --mappa-pad: 2px;
       background: #001f42; box-shadow: none; opacity: 1;
     }
     .lab-in-3d .mappa .cell { border-radius: 2px; }
@@ -309,7 +341,7 @@
         --h: clamp(220px, calc(100vh - 470px), 420px);
         --h: clamp(220px, calc(100dvh - 470px), 420px);
         grid-template-columns: minmax(0, 1fr) max-content;
-        grid-template-areas: "vista vista" "comandi comandi" "feedback feedback" "scenario scenario" "hud mini" "reset reset";
+        grid-template-areas: "vista vista" "comandi comandi" "aiuto aiuto" "feedback feedback" "scenario scenario" "hud mini" "reset reset";
         gap: .5rem;
       }
       .lab-in-3d .lab-scena { border-radius: 14px; }
@@ -326,7 +358,7 @@
       .lab-in-3d .scenario-head { padding: .65rem .7rem; }
       .lab-in-3d .scenario-head h2 { font-size: 1rem; }
       .lab-in-3d .scenario-head p { font-size: .87rem; line-height: 1.4; }
-      .lab-in-3d .mappa { --mappa-cell: 8px; }
+      .lab-in-3d .mappa { --mappa-cell: 8px; --mappa-cell: min(8px, max(4px, calc((160px - (var(--mappa-rows) - 1) * 1px - 4px) / var(--mappa-rows)))); }
       .lab-in-3d .hud-pill { font-size: .82rem; padding: .25rem .55rem; }
       .lab-in-3d #feedback { min-height: 3.2rem; padding: .35rem .5rem; font-size: .92rem; }
     }
@@ -339,7 +371,7 @@
         --h: clamp(130px, calc(100vh - 210px), 310px);
         --h: clamp(130px, calc(100dvh - 210px), 310px);
         grid-template-columns: max-content minmax(0, 1fr);
-        grid-template-areas: "vista vista" "comandi feedback" "scenario scenario" "hud mini" "reset reset";
+        grid-template-areas: "vista vista" "comandi feedback" "aiuto aiuto" "scenario scenario" "hud mini" "reset reset";
       }
     }
   </style>
@@ -387,7 +419,8 @@
                 <li><strong>Segui le frecce verdi</strong> di emergenza: indicano la via di fuga più sicura.</li>
                 <li><strong>Non tornare indietro</strong> a prendere oggetti: prosegui fino al punto di raccolta. Se manca un compagno, dillo subito all'insegnante.</li>
                 <li><strong>Evita fuoco e fumo</strong>: se vedi fiamme o fumo, cerca una strada alternativa. <em>Negli ultimi scenari il fumo si sposta da solo.</em></li>
-                <li><strong>Cerca la via più breve</strong>: ogni scenario ha un budget di mosse. Si può finire anche oltre, ma più si va lunghi più punti si perdono.</li>
+                <li><strong>Scegli una via sicura, senza correre</strong>: il budget è un riferimento per orientarti, non è un tempo. Non passare mai da fumo o fiamme per risparmiare mosse.</li>
+                <li><strong>Aiuta senza esporti</strong>: rassicura chi è accanto a te sulla via libera, segui il piano scolastico e avvisa un adulto per chi ha bisogno di assistenza. Non tornare indietro né trasportare persone.</li>
                 <li><strong>Raggiungi il punto di raccolta</strong> e resta lì in fila con l'insegnante.</li>
               </ul>
             </div>
@@ -402,18 +435,31 @@
               <span class="legenda-item"><i class="bi bi-box-seam-fill" aria-hidden="true"></i> Ostacolo (no)</span>
               <span class="legenda-item"><i class="bi bi-cloud-haze2-fill" aria-hidden="true"></i> Fumo (no)</span>
               <span class="legenda-item"><i class="bi bi-arrow-right text-success" aria-hidden="true"></i> Freccia verde di emergenza</span>
+              <span class="legenda-item"><i class="bi bi-people-fill" aria-hidden="true"></i> Compagno da rassicurare</span>
+              <span class="legenda-item"><i class="bi bi-person-badge-fill" aria-hidden="true"></i> Persona con necessità di assistenza e adulto incaricato</span>
             </div>
             <p class="lab-attribuzione">Punto di raccolta: cartello di sicurezza ISO 7010. Ascensore e scale: pittogrammi di Sergio Palao, <a href="/attribuzioni-pittogrammi/">ARASAAC (CC BY-NC-SA 4.0)</a>.</p>
 
             <p class="text-center">
-              Affronterai <strong>12 scenari</strong> di difficoltà crescente: dall'aula al primo piano fino a una scuola di due piani con incendi che propagano fumo.
+              Affronterai <strong>18 scenari</strong> di difficoltà crescente: dall'aula al primo piano fino a una grande scuola con tre piani schematizzati, più corridoi e fumo dinamico.
               Puoi giocarli in ordine oppure partire da quello che preferisci.
               Muoviti con i pulsanti (un tocco, un passo; tieni premuto per camminare) o con le <strong>frecce della tastiera</strong>.
             </p>
 
+            <fieldset class="scelta-personaggio">
+              <legend>Scegli chi vuoi essere</legend>
+              <div class="ruoli-griglia">
+                <label class="ruolo-scelta"><input type="radio" name="personaggio" value="maestro"><span class="ruolo-icona" data-ruolo-icona="maestro" aria-hidden="true"></span> Maestro</label>
+                <label class="ruolo-scelta"><input type="radio" name="personaggio" value="maestra"><span class="ruolo-icona" data-ruolo-icona="maestra" aria-hidden="true"></span> Maestra</label>
+                <label class="ruolo-scelta"><input type="radio" name="personaggio" value="alunno" checked><span class="ruolo-icona" data-ruolo-icona="alunno" aria-hidden="true"></span> Alunno</label>
+                <label class="ruolo-scelta"><input type="radio" name="personaggio" value="alunna"><span class="ruolo-icona" data-ruolo-icona="alunna" aria-hidden="true"></span> Alunna</label>
+              </div>
+              <p id="ruolo-guida" aria-live="polite"></p>
+            </fieldset>
             <div class="scelta-scenario" role="group" aria-labelledby="scelta-titolo">
               <h2 id="scelta-titolo">Scegli da quale scenario partire</h2>
-              <div id="scelta-scenari" class="scelta-griglia"></div>
+              <div id="difficolta-scenari" class="difficolta-filtri" role="group" aria-label="Difficoltà"></div>
+              <div id="scelta-scenari"></div>
             </div>
 
             <div class="text-center">
@@ -432,7 +478,10 @@
             </div>
 
             <div class="hud">
-              <span class="hud-pill"><i class="bi bi-flag-fill" aria-hidden="true"></i> Scenario <span id="scenario-num">1</span>/<span id="scenario-tot">12</span></span>
+              <span class="hud-pill"><i class="bi bi-flag-fill" aria-hidden="true"></i> Scenario <span id="scenario-num">1</span>/<span id="scenario-tot">18</span></span>
+              <span id="ruolo-pill" class="hud-pill">Personaggio: <span id="ruolo-nome">Alunno</span></span>
+              <span id="piano-pill" class="hud-pill" hidden>Piano: <span id="piano-nome"></span></span>
+              <span id="aiuti-pill" class="hud-pill" hidden>Aiuti sicuri: <span id="aiuti-num">0</span></span>
               <span class="hud-pill mosse"><i class="bi bi-arrows-move" aria-hidden="true"></i> Mosse: <span id="mosse">0</span></span>
               <span id="budget-pill" class="hud-pill budget" aria-live="polite"><i class="bi bi-stopwatch" aria-hidden="true"></i> Budget: <span id="budget-rest">0</span></span>
               <span class="hud-pill errori"><i class="bi bi-exclamation-triangle" aria-hidden="true"></i> Errori: <span id="errori">0</span></span>
@@ -446,6 +495,10 @@
               <div id="mappa" class="mappa" role="grid" aria-label="Mappa evacuazione"></div>
             </div>
 
+            <div id="aiuto-wrap" class="aiuto-wrap" hidden>
+              <p id="aiuto-desc"></p>
+              <button type="button" class="btn btn-success" id="btn-aiuta">Aiuta senza esporti</button>
+            </div>
             <div id="feedback" class="alert-msg hide" aria-live="polite"></div>
 
             <div class="comandi" aria-label="Comandi di movimento">
@@ -469,7 +522,7 @@
               <div class="app-result-emoji" aria-hidden="true"><i class="bi bi-trophy-fill" style="color:#b8860b"></i></div>
               <h2>Evacuazione completata!</h2>
               <p>Hai raggiunto il punto di raccolta in sicurezza.</p>
-              <p class="mb-0">Scenari completati: <strong id="end-scenari">12</strong> su 12 &middot; Errori totali: <strong id="end-errori">0</strong></p>
+              <p class="mb-0">Scenari completati: <strong id="end-scenari">18</strong> su 18 &middot; Errori totali: <strong id="end-errori">0</strong></p>
             </div>
             <div class="text-center mt-4">
               <button type="button" id="btn-rigioca" class="btn btn-outline-primary">
@@ -751,8 +804,294 @@
           '#############'
         ],
         max: 68
+      },
+      {
+        titolo: 'Scenario 13 — Ala nuova e due scale',
+        desc: 'Piano superiore e piano terra: individua le scale libere, indica la via ai compagni in zona sicura e raggiungi il cortile.',
+        fumo: true,
+        passiFumo: 7,
+        piani: [10],
+        righe: [
+          '###############',
+          '#S#.....#...#.#',
+          '#N#N###.#.#.#.#',
+          '#.#...#...#...#',
+          '#.###.#######.#',
+          '#.....#.....#.#',
+          '#######B#.#F#.#',
+          '#.#...#.#.....#',
+          '#.#.#.#.###.#H#',
+          '#..B#.........#',
+          '#####X##X######',
+          '#.............#',
+          '#.###########.#',
+          '#.........#A#.#',
+          '#.###.#.#.#.#.#',
+          '#...#...#...#F#',
+          '###.###.##.##.#',
+          '#.#N..#....B..#',
+          '#.###.#########',
+          '#.A..........E#',
+          '###############'
+        ],
+        max: 93
+      },
+      {
+        titolo: 'Scenario 14 — Laboratori e corridoi alternativi',
+        desc: 'Dai laboratori al piano terra: scegli tra i percorsi liberi, evita gli ostacoli e avvisa il personale per chi ha bisogno di assistenza.',
+        fumo: true,
+        passiFumo: 6,
+        piani: [10],
+        righe: [
+          '#################',
+          '#S#N....#.......#',
+          '#N#.###.##.##.#.#',
+          '#.#...#.#.....#.#',
+          '#.###.#.#.#####.#',
+          '#.....#...#...#.#',
+          '###########.#.#.#',
+          '#.B...F.....#.#H#',
+          '#.#.###.###.#.#.#',
+          '#.#.........#...#',
+          '#####X###X#######',
+          '#.F...........#.#',
+          '###...###.###.#.#',
+          '#.#.#.#...#A#.#.#',
+          '#...###.###.#.#.#',
+          '#.#...#.#.#..N#.#',
+          '#.###.#A#.#.###.#',
+          '#...#...#.#.#...#',
+          '#.#.#####.#.#.#.#',
+          '#B#...B.......#E#',
+          '#################'
+        ],
+        max: 106
+      },
+      {
+        titolo: 'Scenario 15 — Il corridoio interrotto',
+        desc: 'Due piani con fumo in evoluzione e vie alternative. Segui le indicazioni, rassicura chi è accanto a te soltanto se la via è sicura.',
+        fumo: true,
+        passiFumo: 6,
+        piani: [12],
+        righe: [
+          '#################',
+          '#S#..........N..#',
+          '#N#######.#.###.#',
+          '#...........#B..#',
+          '#########.#.#.#.#',
+          '#...#..H#.....#.#',
+          '#.###.#.#######.#',
+          '#.....#.....#...#',
+          '#.#######.###.###',
+          '#.......#...#...#',
+          '#######.###.###.#',
+          '#.........#.....#',
+          '#X#######X#######',
+          '#.#..B....#...#.#',
+          '#.###.###.#.#.#.#',
+          '#.....#...#.#...#',
+          '####.##.###.###.#',
+          '#....N....#...#.#',
+          '#.#.#.###.#.#.###',
+          '#.#A#.....#F#...#',
+          '#.###.#######.#.#',
+          '#A..#.......#.#.#',
+          '#.#F#######.###.#',
+          '#.#..B.........E#',
+          '#################'
+        ],
+        max: 122
+      },
+      {
+        titolo: 'Scenario 16 — Tre piani, più vie di fuga',
+        desc: 'Tre piani schematizzati e due collegamenti per passaggio. Scegli le scale libere, evita l’ascensore e mantieni il gruppo sulla via percorribile.',
+        fumo: true,
+        passiFumo: 6,
+        piani: [12, 24],
+        righe: [
+          '#################',
+          '#S#.....#.N.....#',
+          '#N#.###.#.#####.#',
+          '#...#.#...#.....#',
+          '#####.#.#.#.#####',
+          '#.....#.#.#.....#',
+          '#.#.###.#######.#',
+          '#.......#.......#',
+          '#B#######.#.###.#',
+          '#...#.....#...#.#',
+          '###.#.#####.###.#',
+          '#.B...#.........#',
+          '#######X#####X###',
+          '#F...B..........#',
+          '###########.###.#',
+          '#...#......H#.#.#',
+          '#.###.#.###.#.#.#',
+          '#B...A#...#...#.#',
+          '#########.#####.#',
+          '#...........B.#.#',
+          '#.####.####.#.#.#',
+          '#.......F...#...#',
+          '#.###############',
+          '#.............A.#',
+          '#######X###X#####',
+          '#.#...#.N.......#',
+          '#.###.#.#####.###',
+          '#...#.......#...#',
+          '###.###########.#',
+          '#.#.F.....#...#.#',
+          '#.#.##.##.#.#.#.#',
+          '#...#...#...#...#',
+          '#.###.#.###.###.#',
+          '#.#...#.......#.#',
+          '#.#.#########.#.#',
+          '#...........#..E#',
+          '#################'
+        ],
+        max: 128
+      },
+      {
+        titolo: 'Scenario 17 — Evacuazione con squadra e assistenza',
+        desc: 'Tre piani e più incendi: individua le vie alternative. Chi necessita di assistenza resta con il personale incaricato: avvisa, non improvvisare manovre.',
+        fumo: true,
+        passiFumo: 5,
+        piani: [14, 28],
+        righe: [
+          '#################',
+          '#S#.....#.....#.#',
+          '#N#.#.#.###.#.#.#',
+          '#.#.#.#..N..#.#.#',
+          '#.#.#.#######.A.#',
+          '#...#.#.....#.#.#',
+          '#.###.###.#.#.#.#',
+          '#..F..#..F#.#.#.#',
+          '#######.###.#.#B#',
+          '#.......#...#.#.#',
+          '#.#####.##.##.#.#',
+          '#...#...#...#.#.#',
+          '###.#.###.#.#.#.#',
+          '#...#.....#.....#',
+          '#X#############X#',
+          '#.#B..H.....#...#',
+          '#.###.###.#.###.#',
+          '#...#.#.#B#.....#',
+          '###.#.#.#.#####.#',
+          '#.#.#.#.#.F.#...#',
+          '#.#...#.###.###.#',
+          '#.#.......#...#.#',
+          '#B#.#########.#.#',
+          '#.#.........#.#.#',
+          '#.###.#.###.#.###',
+          '#.....#.#...#...#',
+          '#.#####.#.#####.#',
+          '#.......#.......#',
+          '#X###########X###',
+          '#...#B..........#',
+          '#.#.###########.#',
+          '#.#.............#',
+          '#.#############.#',
+          '#.#.............#',
+          '#.#.#############',
+          '#...#...#.......#',
+          '#.#.#.#.#.#.###.#',
+          '#..N#.#...#.#.#.#',
+          '###.###.###.#.#.#',
+          '#.#...#..A#.#...#',
+          '#.###.#####...###',
+          '#...........#..E#',
+          '#################'
+        ],
+        max: 138
+      },
+      {
+        titolo: 'Scenario 18 — Grande scuola, percorso esperto',
+        desc: 'Tre piani con corridoi lunghi, ostacoli e fumo dinamico: mantieni la calma, scegli solo vie percorribili e raggiungi il punto di raccolta con il gruppo.',
+        fumo: true,
+        passiFumo: 4,
+        piani: [14, 28],
+        righe: [
+          '#################',
+          '#S..#.....#...#.#',
+          '#N#.#.###.#.#.#.#',
+          '#..A#.#.#.#.#...#',
+          '#.###.#.#.#.###.#',
+          '#.....#.#N..#.#.#',
+          '#######.#####.#.#',
+          '#.....#.......#.#',
+          '#.#A###.#####.#.#',
+          '#.#.#.....B.#...#',
+          '#.#.#.#####.#####',
+          '#.#.#..H..#.....#',
+          '#.#.#####.###.#.#',
+          '#.#.............#',
+          '#####X#####X#####',
+          '#.............#.#',
+          '##.##.#####.#.#.#',
+          '#.B.#.......#.#.#',
+          '#.###########.#.#',
+          '#.#........B..#.#',
+          '#.#.#######.#.#.#',
+          '#..B..#...#.#...#',
+          '#######.#.#.###.#',
+          '#B......#...#...#',
+          '#.#####.#####.###',
+          '#.....#.#.....#.#',
+          '#.###.###.#####.#',
+          '#...#.F.........#',
+          '#######X###X#####',
+          '#.#..F........#.#',
+          '#.##.##.#####.#.#',
+          '#.....#.#...#...#',
+          '#####.#.#.#.###.#',
+          '#...#.#.N.#.#...#',
+          '#.#.#.#.###.#.###',
+          '#.#.#.....#.#...#',
+          '#.#.#.###.#.#####',
+          '#...#.#...#.....#',
+          '#.###F#########.#',
+          '#...#...#.....#.#',
+          '#.#.###.#.###.#.#',
+          '#.#.......#....E#',
+          '#################'
+        ],
+        max: 152
       }
     ];
+
+    var RUOLI = {
+      maestro: { nome: 'Maestro', adulto: true, guida: 'Segui il piano scolastico, guida il gruppo con calma, avvisa gli adulti incaricati dell’assistenza e verifica le presenze al punto di raccolta.' },
+      maestra: { nome: 'Maestra', adulto: true, guida: 'Segui il piano scolastico, guida il gruppo con calma, avvisa gli adulti incaricati dell’assistenza e verifica le presenze al punto di raccolta.' },
+      alunno: { nome: 'Alunno', adulto: false, guida: 'Segui l’insegnante e rassicura chi è vicino sulla via libera. Se qualcuno ha bisogno di assistenza, avvisa un adulto; non esporti.' },
+      alunna: { nome: 'Alunna', adulto: false, guida: 'Segui l’insegnante e rassicura chi è vicino sulla via libera. Se qualcuno ha bisogno di assistenza, avvisa un adulto; non esporti.' }
+    };
+    var PALETTE_RUOLI = {
+      maestro:['#0b6380','#b97b52','#302824',true,1], maestra:['#7047a1','#e2b48a','#4a3326',true,2],
+      alunno:['#f2b61f','#e8b48c','#4a2c1a',false,0], alunna:['#14775d','#bd855a','#302824',false,3]
+    };
+    function iconaRuolo(ruolo) {
+      var p=PALETTE_RUOLI[ruolo]||PALETTE_RUOLI.alunno, adulto=p[3], testa=adulto?8.2:9.6, y=adulto?13:15;
+      return '<svg class="avatar-ruolo" viewBox="0 0 42 48" aria-hidden="true" focusable="false">'
+        +'<path d="M7 43V32Q7 24 21 24T35 32V43Z" fill="'+p[0]+'" stroke="#203142" stroke-width="1.8"/>'
+        +(p[4]>=2?'<path d="M13 8Q6 10 8 25H34Q36 10 29 8Z" fill="'+p[2]+'"/>':'')
+        +'<circle cx="21" cy="'+y+'" r="'+testa+'" fill="'+p[1]+'" stroke="#70482d" stroke-width="1"/>'
+        +'<path d="M11 '+(y-2)+' Q10 2 21 3Q33 4 31 '+(y+1)+'L25 '+(y-5)+'L15 '+(y-4)+'Z" fill="'+p[2]+'"/>'
+        +'<circle cx="17.5" cy="'+y+'" r="1.05" fill="#26313d"/><circle cx="24.5" cy="'+y+'" r="1.05" fill="#26313d"/>'
+        +'<path d="M18 '+(y+4)+'Q21 '+(y+6)+' 24 '+(y+4)+'" fill="none" stroke="#674338" stroke-width="1.1"/>'
+        +(adulto?'<path d="M16 26L21 33 26 26" stroke="#fff" stroke-width="1.4" fill="none"/><rect x="18" y="33" width="6" height="7" rx="1" fill="#fff" stroke="#203142"/>':'')
+        +'</svg>';
+    }
+    document.querySelectorAll('[data-ruolo-icona]').forEach(function(e){e.innerHTML=iconaRuolo(e.getAttribute('data-ruolo-icona'));});
+    var personaggio = 'alunno', aiutati = {}, aiuti = 0, scorta = 0, attesaProtetta = false;
+    var preferenzaRuolo = 'labirinto-personaggio-v1';
+    try { var salvato = localStorage.getItem(preferenzaRuolo); if (Object.prototype.hasOwnProperty.call(RUOLI,salvato)) personaggio = salvato; } catch (e) {}
+    function scegliRuolo(ruolo) {
+      if (!Object.prototype.hasOwnProperty.call(RUOLI,ruolo)) return;
+      personaggio = ruolo;
+      document.querySelectorAll('input[name="personaggio"]').forEach(function(e){e.checked=e.value===ruolo;});
+      document.getElementById('ruolo-guida').textContent=RUOLI[ruolo].guida;
+      try { localStorage.setItem(preferenzaRuolo,ruolo); } catch (e) {}
+    }
+    document.querySelectorAll('input[name="personaggio"]').forEach(function(e){e.addEventListener('change',function(){scegliRuolo(e.value);});});
+    scegliRuolo(personaggio);
 
     // Stato corrente
     var scenarioIdx = 0;
@@ -794,22 +1133,43 @@
     var endErr = document.getElementById('end-errori');
 
     // Scelta dello scenario: un pulsante per ciascuno, con la sua piccola pianta.
-    var sceltaEl = document.getElementById('scelta-scenari');
+    var sceltaEl = document.getElementById('scelta-scenari'), filtriEl = document.getElementById('difficolta-scenari');
+    var gruppi = [
+      { nome: 'Base', da: 0, a: 2 }, { nome: 'Intermedio', da: 3, a: 7 },
+      { nome: 'Avanzato', da: 8, a: 14 }, { nome: 'Esperto', da: 15, a: 17 }
+    ];
+    function filtraDifficolta(i) {
+      gruppi.forEach(function(g,k){g.contenitore.hidden=i!==-1&&i!==k;});
+      Array.prototype.forEach.call(filtriEl.children,function(b,k){b.setAttribute('aria-pressed',String(k===i+1));});
+    }
+    function creaFiltro(nome,i){
+      var b=document.createElement('button');b.type='button';b.textContent=nome;b.addEventListener('click',function(){filtraDifficolta(i);});filtriEl.appendChild(b);
+    }
+    creaFiltro('Tutti',-1);
+    gruppi.forEach(function(g,i){
+      var sezione=document.createElement('section'),tit=document.createElement('h3'),griglia=document.createElement('div');
+      sezione.className='scelta-gruppo';tit.textContent=g.nome;griglia.className='scelta-griglia';
+      sezione.appendChild(tit);sezione.appendChild(griglia);sceltaEl.appendChild(sezione);g.contenitore=sezione;g.griglia=griglia;
+      creaFiltro(g.nome,i);
+    });
+    filtraDifficolta(-1);
     SCENARI.forEach(function(s, i){
       var b = document.createElement('button'), pianta = document.createElement('canvas'), nome = document.createElement('span');
       b.type = 'button'; b.className = 'scelta-btn';
       pianta.width = s.righe[0].length * 6; pianta.height = s.righe.length * 6; pianta.setAttribute('aria-hidden', 'true');
-      var g = pianta.getContext('2d'), colori = { '#': '#3a86a1', S: '#003366', E: '#0a8f4f', A: '#6b7780', F: '#d3202a', B: '#c8683f', X: '#f6c90e' };
+      var g = pianta.getContext('2d'), colori = { '#': '#3a86a1', S: '#003366', E: '#0a8f4f', A: '#6b7780', F: '#d3202a', B: '#c8683f', X: '#f6c90e', N: '#e8a84c', H: '#7047a1' };
       s.righe.forEach(function(riga, r){ riga.split('').forEach(function(ch, c){ g.fillStyle = colori[ch] || '#f4efe4'; g.fillRect(c * 6, r * 6, 6, 6); }); });
       nome.textContent = s.titolo.replace('Scenario ', '').replace(' — ', '. ');
       b.appendChild(pianta); b.appendChild(nome);
       b.addEventListener('click', function(){ inizia(i); });
-      sceltaEl.appendChild(b);
+      gruppi.find(function(g){return i>=g.da&&i<=g.a;}).griglia.appendChild(b);
     });
     document.getElementById('btn-start').addEventListener('click', function(){ inizia(0); });
 
     function inizia(da){
       if (window.AudioSintetico) window.AudioSintetico.init();
+      game.setAttribute('data-personaggio',personaggio);
+      document.getElementById('ruolo-nome').textContent=RUOLI[personaggio].nome;
       scenarioIdx = da; erroriTotali = 0; overTotali = 0; scenariOk = 0;
       intro.classList.add('hide'); game.classList.remove('hide');
       caricaScenario();
@@ -839,7 +1199,12 @@
       titoloEl.textContent = s.titolo;
       descEl.textContent = s.desc;
       numEl.textContent = (scenarioIdx + 1);
-      mosse = 0; erroriScenario = 0; traccia = []; bloccato = false;
+      mosse = 0; erroriScenario = 0; traccia = []; bloccato = false; attesaProtetta = false;
+      aiutati = {}; aiuti = 0; scorta = 0;
+      document.getElementById('aiuti-num').textContent='0';
+      document.getElementById('aiuti-pill').hidden=!s.righe.some(function(r){return /[NH]/.test(r);});
+      document.getElementById('piano-pill').hidden=!s.piani;
+      document.querySelectorAll('.comandi button').forEach(function(b){b.disabled=false;});
       passiDaFumo = 0; spreadFuoco = {}; budgetBonus = 0;
       mosseEl.textContent = '0'; erroriEl.textContent = '0';
       fbEl.className = 'alert-msg hide'; fbEl.textContent = '';
@@ -854,7 +1219,7 @@
       aggiornaBudget();
       partita++;
       game.classList.remove('lab-partito');
-      disegna();
+      disegna(); verificaUscitaProtetta();
     }
 
     function aggiornaBudget(){
@@ -873,7 +1238,7 @@
     // anche sotto il 3D, per i lettori di schermo.
     var partita = 0, lab3d = null, in3d = false;
     var telaEl = document.getElementById('tela-lab'), scenaEl = document.getElementById('scena-lab'), btnVista = document.getElementById('btn-vista');
-    function manda3d(){ if (in3d && mappa) lab3d.sync({ id: partita, mappa: mappa, r: playerR, c: playerC, traccia: traccia }); }
+    function manda3d(){ if (in3d && mappa) lab3d.sync({ id: partita, mappa: mappa, r: playerR, c: playerC, traccia: traccia, personaggio: personaggio, aiutati: aiutati, scorta: scorta }); }
     function usa3d(si){
       in3d = !!(si && lab3d);
       telaEl.hidden = !in3d; scenaEl.hidden = !in3d;
@@ -897,19 +1262,22 @@
       manda3d();
       var cols = mappa[0].length;
       mappaEl.style.setProperty('--mappa-cols', cols);
+      mappaEl.style.setProperty('--mappa-rows', mappa.length);
       mappaEl.innerHTML = '';
       var playerCell = null;
       for (var r = 0; r < mappa.length; r++){
         for (var c = 0; c < mappa[r].length; c++){
-          var ch = mappa[r][c];
+          var ch = mappa[r][c], statoAiuto = aiutati[r+','+c];
           var cell = document.createElement('div');
           cell.className = 'cell ' + classeDa(ch);
           cell.setAttribute('role', 'gridcell');
           cell.innerHTML = simboloDa(ch);
+          if (statoAiuto && (ch==='N'||ch==='H')) { cell.classList.add('npc-aiutato'); cell.innerHTML=ico('check-circle-fill'); }
           if (NOMI[ch]) cell.setAttribute('aria-label', NOMI[ch]);
           if (r === playerR && c === playerC){
             cell.classList.add('player');
-            cell.setAttribute('aria-label', 'Posizione attuale dell\'alunno');
+            cell.innerHTML=iconaRuolo(personaggio);
+            cell.setAttribute('aria-label', 'Posizione attuale: '+RUOLI[personaggio].nome);
             playerCell = cell;
           }
           if (traccia.some(function(t){ return t[0] === r && t[1] === c; }) && !(r === playerR && c === playerC)){
@@ -918,6 +1286,7 @@
           mappaEl.appendChild(cell);
         }
       }
+      aggiornaPiano(); aggiornaAiuto();
       // Mantieni il giocatore visibile: su mobile la mappa lunga (S6: 17 righe)
       // puo uscire dal viewport e la barra comandi sticky copre il fondo, quindi
       // su schermi <=768px scorriamo per centrare il giocatore. Su desktop
@@ -946,6 +1315,8 @@
         case 'M': return 'smoke';
         case 'B': return 'obstacle';
         case 'X': return 'stair';
+        case 'N': return 'compagno';
+        case 'H': return 'assistenza';
         case 'U': return 'arrow-up';
         case 'D': return 'arrow-down';
         case 'L': return 'arrow-left';
@@ -963,7 +1334,7 @@
     function picto(src){ return '<img class="lab-picto" src="' + src + '" alt="" draggable="false">'; }
     // Nome leggibile della casella per i lettori di schermo.
     var NOMI = { S: 'partenza', E: 'punto di raccolta', A: 'ascensore', F: 'fuoco', M: 'fumo', B: 'ostacolo', X: 'scale',
-                 U: 'freccia verso l\'alto', D: 'freccia verso il basso', L: 'freccia a sinistra', R: 'freccia a destra' };
+                 U: 'freccia verso l\'alto', D: 'freccia verso il basso', L: 'freccia a sinistra', R: 'freccia a destra', N: 'compagno da rassicurare', H: 'compagno con necessità di assistenza e adulto incaricato' };
     function suonoTono(freq, durata, gain){
       if (window.AudioSintetico) window.AudioSintetico.tono({ freq: freq, durata: durata, gain: gain });
     }
@@ -978,6 +1349,8 @@
         case 'M': return ico('cloud-haze2-fill');
         case 'B': return ico('box-seam-fill');
         case 'X': return picto('/pittogrammi/arasaac/scendere-scale.png');
+        case 'N': return ico('people-fill');
+        case 'H': return ico('person-badge-fill');
         case 'U': return ico('arrow-up');
         case 'D': return ico('arrow-down');
         case 'L': return ico('arrow-left');
@@ -986,36 +1359,86 @@
       }
     }
 
+    function aggiornaPiano(){
+      var sc=SCENARI[scenarioIdx], el=document.getElementById('piano-nome');
+      if(!sc.piani)return;
+      if(sc.piani.indexOf(playerR)>=0){el.textContent='Scale';return;}
+      var sopra=sc.piani.filter(function(r){return r>playerR;}).length;
+      el.textContent=sopra===0?'Terra':String(sopra);
+    }
+    function zonaSicura(r,c){
+      if(!mappa[r]||!mappa[r][c]||'#AFMB'.indexOf(mappa[r][c])>=0)return false;
+      return [[-1,0],[1,0],[0,-1],[0,1]].every(function(d){
+        var a=mappa[r+d[0]],v=a&&a[c+d[1]];return v!=='F'&&v!=='M';
+      });
+    }
+    function personaVicino(){
+      if(bloccato||attesaProtetta||!zonaSicura(playerR,playerC))return null;
+      var d=[[0,0],[-1,0],[1,0],[0,-1],[0,1]];
+      for(var i=0;i<d.length;i++){
+        var r=playerR+d[i][0],c=playerC+d[i][1],ch=mappa[r]&&mappa[r][c],k=r+','+c;
+        if((ch==='N'||ch==='H')&&!aiutati[k])return {r:r,c:c,k:k,ch:ch,accompagna:ch==='N'&&zonaSicura(r,c)};
+      }
+      return null;
+    }
+    function aggiornaAiuto(){
+      var p=personaVicino(),wrap=document.getElementById('aiuto-wrap'),btn=document.getElementById('btn-aiuta'),desc=document.getElementById('aiuto-desc');
+      wrap.hidden=!p;if(!p)return;
+      if(p.accompagna){
+        btn.textContent=RUOLI[personaggio].adulto?'Rassicura e guida il gruppo':'Rassicura il compagno';
+        desc.textContent='Un compagno è accanto a te, su una via libera. Aiutalo a seguire le indicazioni, senza fermarti in un punto pericoloso.';
+      }else{
+        btn.textContent=RUOLI[personaggio].adulto?'Avvisa il personale incaricato':'Avvisa l’insegnante';
+        desc.textContent='C’è una persona che ha bisogno di assistenza: non avvicinarti al pericolo e non trasportarla. Avvisa il personale incaricato secondo il piano.';
+      }
+    }
+    document.getElementById('btn-aiuta').addEventListener('click',function(){
+      var p=personaVicino();if(!p)return;
+      var daTastiera=document.activeElement===document.getElementById('btn-aiuta');
+      aiutati[p.k]=p.accompagna?'accompagna':'segnala';
+      aiuti++;document.getElementById('aiuti-num').textContent=aiuti;
+      if(p.accompagna){scorta++;mappa[p.r][p.c]='.';}
+      disegna();
+      if(daTastiera){var b=document.querySelector('.comandi .b-up');try{b.focus({preventScroll:true});}catch(e){b.focus();}}
+      mostraMessaggio(p.accompagna?'Hai rassicurato il compagno: proseguite insieme sulla via libera, seguendo il piano.':'Hai avvisato il personale incaricato. Non improvvisare manovre; continua a seguire le indicazioni.','ok');
+    });
+
     // BFS dal giocatore a E rispettando muri, trappole (A/F/B/M) e direzione
     // delle frecce U/D/L/R in uscita. Usata come safeguard: prima di posare
     // fumo verifichiamo che il giocatore possa ancora raggiungere l'uscita.
-    function esistePercorso(){
-      var righe = mappa.length;
-      var cols = mappa[0].length;
-      var visited = new Array(righe);
-      for (var i = 0; i < righe; i++) visited[i] = new Array(cols).fill(false);
-      var arrows = {U:'up', D:'down', L:'left', R:'right'};
-      var ddir = [['up',-1,0], ['down',1,0], ['left',0,-1], ['right',0,1]];
-      var queue = [[playerR, playerC]];
-      visited[playerR][playerC] = true;
-      while (queue.length){
-        var head = queue.shift();
-        var r = head[0], c = head[1];
-        if (mappa[r][c] === 'E') return true;
-        var here = mappa[r][c];
-        for (var k = 0; k < 4; k++){
-          var dname = ddir[k][0];
-          if (arrows[here] && arrows[here] !== dname) continue;
-          var nr = r + ddir[k][1], nc = c + ddir[k][2];
-          if (nr < 0 || nr >= righe || nc < 0 || nc >= cols) continue;
-          if (visited[nr][nc]) continue;
-          var ch = mappa[nr][nc];
-          if (ch === '#' || ch === 'A' || ch === 'F' || ch === 'B' || ch === 'M') continue;
-          visited[nr][nc] = true;
-          queue.push([nr, nc]);
-        }
+    function analizzaPercorsi(){
+      var righe=mappa.length,cols=mappa[0].length,freccia={U:'up',D:'down',L:'left',R:'right'};
+      var ddir=[['up',-1,0],['down',1,0],['left',0,-1],['right',0,1]],uscita=null;
+      function libera(r,c){return r>=0&&r<righe&&c>=0&&c<cols&&'#AFBM'.indexOf(mappa[r][c])<0;}
+      function matrice(){return Array.from({length:righe},function(){return new Array(cols).fill(false);});}
+      for(var r=0;r<righe;r++)for(var c=0;c<cols;c++)if(mappa[r][c]==='E')uscita=[r,c];
+      if(!uscita||!libera(playerR,playerC))return {uscita:false,tutte:false};
+      var raggiunte=matrice(),coda=[[playerR,playerC]];raggiunte[playerR][playerC]=true;
+      for(var i=0;i<coda.length;i++){
+        var p=coda[i],qui=mappa[p[0]][p[1]];
+        ddir.forEach(function(d){
+          if(freccia[qui]&&freccia[qui]!==d[0])return;
+          var r=p[0]+d[1],c=p[1]+d[2];
+          if(libera(r,c)&&!raggiunte[r][c]){raggiunte[r][c]=true;coda.push([r,c]);}
+        });
       }
-      return false;
+      var ritorno=matrice(),indietro=[uscita];ritorno[uscita[0]][uscita[1]]=true;
+      for(var j=0;j<indietro.length;j++){
+        var p=indietro[j];
+        ddir.forEach(function(d){
+          var r=p[0]-d[1],c=p[1]-d[2];
+          if(!libera(r,c)||ritorno[r][c]||(freccia[mappa[r][c]]&&freccia[mappa[r][c]]!==d[0]))return;
+          ritorno[r][c]=true;indietro.push([r,c]);
+        });
+      }
+      return {uscita:ritorno[playerR][playerC],tutte:coda.every(function(p){return ritorno[p[0]][p[1]];})};
+    }
+    function esistePercorso(){var a=analizzaPercorsi();return a.uscita&&a.tutte;}
+    function verificaUscitaProtetta(){
+      if(analizzaPercorsi().uscita)return true;
+      attesaProtetta=true;document.querySelectorAll('.comandi button').forEach(function(b){b.disabled=true;});
+      mostraMessaggio('Non c’è una via percorribile: non entrare nel fumo. Avvisa l’insegnante o il personale, resta in un luogo protetto e chiedi soccorso al 112 in una vera emergenza. Puoi ricominciare lo scenario.','danger');
+      aggiornaAiuto();return false;
     }
 
     // Propaga fumo dalle celle F: ogni fuoco prova a riempire una cella corridoio
@@ -1072,7 +1495,7 @@
     }
 
     function muovi(dir){
-      if (bloccato) return;
+      if (bloccato || attesaProtetta) return;
       var dr = 0, dc = 0;
       if (dir === 'up') dr = -1;
       else if (dir === 'down') dr = 1;
@@ -1176,18 +1599,20 @@
         }
       }
 
+      if(target!=='E'&&!verificaUscitaProtetta()){disegna();return;}
       // arrivo a destinazione
       if (target === 'E') {
+        if (RUOLI[personaggio].adulto) mostraMessaggio('Raggiunto il punto di raccolta: controlla le presenze secondo il piano scolastico.','ok');
         disegna();
         if (in3d) lab3d.arrivo();
-        bloccato = true;
+        bloccato = true; aggiornaAiuto();
         scenariOk++;
         var budgetEff = sc.max + budgetBonus;
         var over = Math.max(0, mosse - budgetEff);
         if (over > 0) overTotali += over;
         var msg = 'Punto di raccolta raggiunto! Mosse: ' + mosse + ' · Errori: ' + erroriScenario;
         if (over > 0) msg += ' · Oltre il budget: +' + over + ' mosse';
-        msg += '.';
+        msg += RUOLI[personaggio].adulto ? '. Verifica le presenze e avvisa i responsabili se manca qualcuno.' : '. Resta con l’insegnante al punto di raccolta.';
         mostraMessaggio(msg, 'ok');
         if (window.AudioSintetico) window.AudioSintetico.dingPositivo();
         timerPassaggio = setTimeout(function(){
@@ -1248,7 +1673,7 @@
       function ferma(){ clearTimeout(attesa); clearInterval(attesa); attesa = null; }
       function ancora(){
         var r = playerR, c = playerC, davanti = passoLibero(b.dataset.dir);
-        if (!davanti || bloccato) { ferma(); return; }
+        if (!davanti || bloccato || attesaProtetta) { ferma(); return; }
         ripete = true; muovi(b.dataset.dir);
         if (r === playerR && c === playerC) ferma();
       }

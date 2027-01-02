@@ -10,7 +10,7 @@ from pathlib import Path
 GIOCO = Path(__file__).resolve().parent.parent / 'static/giochi/primaria/labirinto-evacuazione/index.html'
 
 WALL = '#'
-TRAPS = set('AFB')
+TRAPS = set('AFBM')
 ARROW_DIRS = {'U': 'up', 'D': 'down', 'L': 'left', 'R': 'right'}
 DELTAS = [('up', -1, 0), ('down', 1, 0), ('left', 0, -1), ('right', 0, 1)]
 
@@ -104,6 +104,22 @@ def verifica(label, maze, max_budget):
         return err
     if d > max_budget:
         return f'servono {d} mosse ma il budget è {max_budget}'
+    if any('N' in r or 'H' in r for r in maze):
+        for r, row in enumerate(maze):
+            for c, ch in enumerate(row):
+                if ch in 'NH':
+                    if any(maze[r+dr][c+dc] in 'FM' for _,dr,dc in DELTAS):
+                        return f'persona da assistere inizialmente vicina al pericolo {(r,c)}'
+                    # Deve esserci una via da ogni persona fino al punto di raccolta.
+                    prova = [linea.replace('S','.') for linea in maze]
+                    prova[r] = prova[r][:c] + 'S' + prova[r][c+1:]
+                    if shortest_path(prova)[1]:
+                        return f'persona isolata {(r,c)}'
+                if ch == 'X':
+                    prova = list(maze)
+                    prova[r] = row[:c] + 'B' + row[c+1:]
+                    if shortest_path(prova)[1]:
+                        return f'nessuna via alternativa se la scala {(r,c)} non è percorribile'
     ferme = senza_uscita(maze)
     if ferme:
         return f'caselle da cui non si esce più: {ferme}'
@@ -116,10 +132,14 @@ if __name__ == '__main__':
     errori = [] if scenari and len(scenari) == attesi else [f'letti {len(scenari)} scenari su {attesi}']
     if f'<strong>{attesi} scenari</strong>' not in GIOCO.read_text(encoding='utf-8'):
         errori.append(f'il testo del gioco non dice «{attesi} scenari»')
+    distanze_nuove=[]
     for label, maze, budget in scenari:
+        if any('N' in r or 'H' in r for r in maze): distanze_nuove.append(shortest_path(maze)[0])
         e = verifica(label, maze, budget)
         if e:
             errori.append(f'{label}: {e}')
+    if any(a>=b for a,b in zip(distanze_nuove,distanze_nuove[1:])):
+        errori.append('i nuovi scenari non hanno distanza minima crescente')
     for e in errori:
         print(f'::error::Labirinto di evacuazione: {e}')
     sys.exit(1 if errori else 0)
