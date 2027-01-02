@@ -21,8 +21,8 @@ if(process.env.CHROMIUM_PATH)opt.executablePath=process.env.CHROMIUM_PATH;
    await c.addInitScript(()=>{window.labResta3d=true;});
    const p=await c.newPage(),errori=[];p.on('pageerror',e=>errori.push(e.message));
    await p.goto(URL_BASE);await p.waitForSelector('#scelta-scenari button');
-   assert.equal(await p.locator('#scelta-scenari button').count(),12);
-   await p.locator('#scelta-scenari button').last().click();
+   assert.equal(await p.locator('#scelta-scenari button').count(),18);
+   await p.locator('#scelta-scenari button').nth(11).click();
    await p.waitForFunction(()=>document.querySelector('#game').classList.contains('lab-in-3d')&&document.querySelector('.lab-tela'));
    await p.waitForTimeout(600);
    const guarda=async fase=>{
