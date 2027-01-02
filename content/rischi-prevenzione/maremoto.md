@@ -1,6 +1,6 @@
 ---
 title: "Maremoto: Cosa Fare al Mare"
-dataUltimaRevisione: "2026-12-27"
+dataUltimaRevisione: "2027-01-02"
 description: "Genzano non è sul mare, ma il litorale laziale sì: i segnali di un maremoto, le regole di autoprotezione e il sistema di allertamento SiAM."
 tts: true
 lis_section: "maremoto"
@@ -40,7 +40,7 @@ L'allerta più rapida è quella **naturale**, che percepisci tu stesso:
 
 **Ne basta uno solo** per allontanarsi subito. Il mare può anche non ritirarsi prima dell'arrivo dell'onda: non aspettare di vederlo.
 
-A questi si aggiunge l'allerta **ufficiale**: il **SiAM** (Sistema di Allertamento nazionale per i Maremoti, gestito da INGV, ISPRA e Dipartimento della Protezione Civile) dirama i messaggi di allerta alle strutture del Servizio nazionale di protezione civile, che avvisano la popolazione. Per il maremoto [IT-alert](/comunicazioni/2026-05-15-iso-22322-public-warning-it-alert/), il sistema di allarme pubblico sui telefoni, è ancora in sperimentazione fino al 31 dicembre 2026: per ora arrivano solo messaggi di prova.
+A questi si aggiunge l'allerta **ufficiale**: il **SiAM** (Sistema di Allertamento nazionale per i Maremoti, gestito da INGV, ISPRA e Dipartimento della Protezione Civile) dirama i messaggi di allerta alle strutture del Servizio nazionale di protezione civile, che avvisano la popolazione. Per il maremoto [IT-alert](/comunicazioni/2026-05-15-iso-22322-public-warning-it-alert/), il sistema di allarme pubblico sui telefoni, non è ancora in uso: ha mandato solo messaggi di prova. L'ultima proroga della sperimentazione arrivava al 31 dicembre 2026 e al 2 gennaio 2027 non risultano nuove decisioni pubblicate.
 
 ## <i class="bi bi-clipboard-check-fill text-primary me-2" aria-hidden="true"></i>Cosa fare PRIMA {#cosa-fare-prima}
 

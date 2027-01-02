@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
-"""Verifica i labirinti di «Labirinto di Evacuazione»: strada sempre possibile, budget sufficiente,
-nessuna casella da cui non si possa più uscire. Legge le mappe dal gioco; esce con 1 se qualcosa non va."""
+"""Verifica i labirinti di «Labirinto di Evacuazione»: strada sempre possibile, budget sufficiente, una via
+che non passa mai accanto alle fiamme (anche con il fumo in movimento), nessuna casella da cui
+non si possa più uscire. Legge le mappe dal gioco; esce con 1 se qualcosa non va."""
 
 import re
 import sys
@@ -10,7 +11,7 @@ from pathlib import Path
 GIOCO = Path(__file__).resolve().parent.parent / 'static/giochi/primaria/labirinto-evacuazione/index.html'
 
 WALL = '#'
-TRAPS = set('AFB')
+TRAPS = set('AFBM')
 ARROW_DIRS = {'U': 'up', 'D': 'down', 'L': 'left', 'R': 'right'}
 DELTAS = [('up', -1, 0), ('down', 1, 0), ('left', 0, -1), ('right', 0, 1)]
 
@@ -51,6 +52,26 @@ def shortest_path(maze):
             visited.add((nr, nc))
             queue.append(((nr, nc), d + 1))
     return -1, 'nessun percorso'
+
+
+def via_lontana_dal_fuoco(maze):
+    """Lunghezza della via più breve che non passa mai accanto a una fiamma (None se non c'è).
+
+    Vale anche quando il fumo si muove: nel gioco il fumo nasce solo nelle caselle accanto a una F
+    (`propagaFumo`), e qui quelle caselle sono tutte trattate come già chiuse, che è il caso peggiore."""
+    chiusa = [list(riga) for riga in maze]
+    for r, riga in enumerate(maze):
+        for c, ch in enumerate(riga):
+            if ch != 'F':
+                continue
+            for _, dr, dc in DELTAS:
+                vicina = maze[r + dr][c + dc]
+                if vicina in 'SE':
+                    return None
+                if vicina != WALL:
+                    chiusa[r + dr][c + dc] = 'M'
+    d, err = shortest_path([''.join(riga) for riga in chiusa])
+    return None if err else d
 
 
 def senza_uscita(maze):
@@ -104,10 +125,31 @@ def verifica(label, maze, max_budget):
         return err
     if d > max_budget:
         return f'servono {d} mosse ma il budget è {max_budget}'
+    lontana = via_lontana_dal_fuoco(maze)
+    if lontana is None:
+        return 'ogni via passa accanto alle fiamme: ne serve una che non le sfiori mai'
+    if lontana > max_budget:
+        return f'la via lontana dalle fiamme chiede {lontana} mosse ma il budget è {max_budget}'
+    if any('N' in r or 'H' in r for r in maze):
+        for r, row in enumerate(maze):
+            for c, ch in enumerate(row):
+                if ch in 'NH':
+                    if any(maze[r+dr][c+dc] in 'FM' for _,dr,dc in DELTAS):
+                        return f'persona da assistere inizialmente vicina al pericolo {(r,c)}'
+                    # Deve esserci una via da ogni persona fino al punto di raccolta.
+                    prova = [linea.replace('S','.') for linea in maze]
+                    prova[r] = prova[r][:c] + 'S' + prova[r][c+1:]
+                    if shortest_path(prova)[1]:
+                        return f'persona isolata {(r,c)}'
+                if ch == 'X':
+                    prova = list(maze)
+                    prova[r] = row[:c] + 'B' + row[c+1:]
+                    if shortest_path(prova)[1]:
+                        return f'nessuna via alternativa se la scala {(r,c)} non è percorribile'
     ferme = senza_uscita(maze)
     if ferme:
         return f'caselle da cui non si esce più: {ferme}'
-    print(f'  ok  {label}: {len(maze)}x{len(maze[0])}, strada più breve {d}, budget {max_budget}')
+    print(f'  ok  {label}: {len(maze)}x{len(maze[0])}, strada più breve {d}, lontana dal fuoco {lontana}, budget {max_budget}')
     return None
 
 
@@ -116,10 +158,14 @@ if __name__ == '__main__':
     errori = [] if scenari and len(scenari) == attesi else [f'letti {len(scenari)} scenari su {attesi}']
     if f'<strong>{attesi} scenari</strong>' not in GIOCO.read_text(encoding='utf-8'):
         errori.append(f'il testo del gioco non dice «{attesi} scenari»')
+    distanze_nuove=[]
     for label, maze, budget in scenari:
+        if any('N' in r or 'H' in r for r in maze): distanze_nuove.append(shortest_path(maze)[0])
         e = verifica(label, maze, budget)
         if e:
             errori.append(f'{label}: {e}')
+    if any(a>=b for a,b in zip(distanze_nuove,distanze_nuove[1:])):
+        errori.append('i nuovi scenari non hanno distanza minima crescente')
     for e in errori:
         print(f'::error::Labirinto di evacuazione: {e}')
     sys.exit(1 if errori else 0)

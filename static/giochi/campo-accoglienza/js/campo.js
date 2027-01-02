@@ -3,7 +3,7 @@
 // le parti del campo su una griglia, poi allestimento, segreteria ed eventi. Regole e fonti: pareri degli esperti del 17/12/2026.
 // Il volontario fa solo ciò che fa davvero: niente atti sanitari, niente giudizi di agibilità, niente traffico.
 
-import { avvia } from '../../motore-castelli/js/main.js';
+import { avvia } from '../../motore-castelli/js/main.js?v=20270102e';
 import { creaRng } from '../../motore-castelli/js/util.js';
 import { generaCampo, firma, mezzoAdatto, DIFETTI, ELEMENTI, COLONNE, RIGHE } from './generatore.js';
 import { controlla, perTipo, libera } from './costruttore.js';
