@@ -356,7 +356,7 @@ Porte tagliafuoco, scale protette e impianti servono a tenere il fuoco chiuso do
 
 L'inchiesta pubblica su Grenfell lo ha misurato: le piattaforme dei pompieri di Londra raggiungevano 32 metri, cioè **non oltre il decimo piano**. Una da 42 metri, mandata dalla contea vicina del Surrey, entrò in azione solo la mattina, dopo l'ultimo salvataggio. Per raggiungere chi era più in alto si poteva solo salire dalle scale. Per questo in un palazzo alto la sicurezza si decide quando lo si costruisce e quando lo si mantiene.
 
-> **Che cosa puoi fare tu.** Impara dove sono le scale e tienile libere da biciclette e mobili. In caso di incendio non prendere l'ascensore. Se esci, chiudi la porta alle tue spalle e non tornare indietro. Se le scale sono piene di fumo resta in casa: chiudi bene la porta, chiama subito il **112** e di' a che piano sei. Poi tappa le fessure con panni bagnati e fatti vedere dalla finestra. Se c'è fumo nella stanza stai in basso, con un fazzoletto su naso e bocca.
+> **Che cosa puoi fare tu.** Impara dove sono le scale e tienile libere da biciclette e mobili. In caso di incendio non prendere l'ascensore. Se il fuoco è nel tuo appartamento esci, chiudi la porta alle tue spalle e non tornare indietro. Se invece è fuori e le scale sono piene di fumo, non attraversarlo: resta in una stanza sicura, chiudi bene la porta, chiama subito il **112** e di' a che piano sei. Segui le indicazioni dell'operatore. Poi tappa le fessure con panni bagnati e fatti vedere dalla finestra. Se c'è fumo nella stanza stai in basso, con un panno bagnato su naso e bocca: aiuta con la fuliggine, ma non protegge dai gas.
 
 ---
 

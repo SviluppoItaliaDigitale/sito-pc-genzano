@@ -1,0 +1,123 @@
+== V1-Veicoli.mp4
+DA RIASCOLTARE   0.45 parole 0.59 fonemi 0.93 | Auto a benzina o diesel, a GPL, a
+metano o elettrica, camion, scuolabus,
+      sentito: Auto a benzina o diesel a gpl a metano o elettrica, camion, scuola bus. Auto a benzina o diesel a gpl a metano o elettrica, camion, scuola bus.
+      differenze: [(['scuolabus'], ['scuola', 'bus', 'auto', 'a', 'benzina', 'o', 'diesel', 'a', 'gpl', 'a', 'metano', 'o', 'elettrica', 'camion', 'scuola', 'bus'])]
+      fonemi: benzina: ʣ→S; diesel: E→∅; GPL: p→b; scuolabus: ∅→əa
+DA RIASCOLTARE   6.53 parole 1.00 fonemi 0.95 | autobus: se a bordo vedi fumo o fiamme,
+la prima cosa è fermarsi e scendere.
+      fonemi: autobus: ∅→SE; vedi: E→I; fermarsi: E→I
+DA RIASCOLTARE  13.26 parole 1.00 fonemi 0.97 | Accosta appena puoi, spegni il
+motore, accendi le quattro frecce
+      fonemi: puoi: U→∅
+DA RIASCOLTARE  17.00 parole 0.88 fonemi 0.98 | e fai scendere tutti, lontano
+dal traffico. Poi chiama il 112.
+      sentito: fa scendere tutti, lontano dal traffico. Poi chiama l '1 1 2
+      differenze: [(['e', 'fai'], ['fa'])]
+      fonemi: e: ∅→ʧ
+DA RIASCOLTARE  25.74 parole 1.00 fonemi 0.96 | Non aprire il cofano:
+l’aria ravviva le fiamme.
+      fonemi: fiamme: ∅→a
+DA RIASCOLTARE  30.24 parole 1.00 fonemi 0.97 | Allontanati dall’auto e dal
+traffico, e chiama il 112.
+      fonemi: auto: U→∅
+DA RIASCOLTARE  35.82 parole 1.00 fonemi 0.97 | L’estintore lo usa solo chi è
+formato, su fiamme piccole e visibili.
+      fonemi: visibili: I→E
+DA RIASCOLTARE  42.70 parole 1.00 fonemi 0.92 | Benzina e diesel: se senti
+odore di carburante o vedi una
+      fonemi: Benzina: ʣ→S; e: E→I; diesel: E→∅; una: U→O
+DA RIASCOLTARE  47.52 parole 0.90 fonemi 0.96 | perdita sotto il veicolo, non
+accendere niente e allontanati.
+      sentito: di una perdita sotto il veicolo, non accendere niente e allontanati
+      differenze: [([], ['di', 'una'])]
+      fonemi: perdita: ∅→UNa; niente: I→∅
+DA RIASCOLTARE  52.56 parole 1.00 fonemi 0.97 | I vapori della benzina prendono
+fuoco con una scintilla.
+      fonemi: benzina: ʣ→S; fuoco: U→∅
+DA RIASCOLTARE  57.55 parole 0.86 fonemi 0.99 | In auto tieni un estintore piccolo
+e fissalo bene: in una frenata,
+      sentito: In auto tieni un estintore piccolo e fissalo bene, in una frenata un po' più forte.
+      differenze: [([], ['un', 'po', 'piu', 'forte'])]
+      fonemi: frenata: ∅→U
+OK   61.79 parole 1.00 fonemi 1.00 | un oggetto libero nell’abitacolo
+diventa pericoloso.
+DA RIASCOLTARE  66.57 parole 0.82 fonemi 0.90 | Su scuolabus e autobus
+l’estintore c’è. Quando sali,
+      sentito: Su scuola, bus e autobus l 'estintore c 'è. Quando sali, guarda.
+      differenze: [(['scuolabus'], ['scuola', 'bus']), ([], ['guarda'])]
+      fonemi: scuolabus: O→a; autobus: U→∅; l: E→I; sali: ∅→GUa
+DA RIASCOLTARE  71.11 parole 0.91 fonemi 0.97 | guarda dove si trova, e dove
+sono le uscite di emergenza.
+      sentito: riguarda dove si trova e dove sono le uscite di emergenza.
+      differenze: [(['guarda'], ['riguarda'])]
+      fonemi: le: E→I
+DA RIASCOLTARE  77.62 parole 1.00 fonemi 0.96 | Se l’autista non può intervenire, aiuta
+a far scendere tutti, solo se puoi farlo
+      fonemi: tutti: I→E; puoi: U→∅
+DA RIASCOLTARE  82.96 parole 1.00 fonemi 0.95 | senza rischi: dalle porte o dalle uscite
+di emergenza, rompendo il vetro con
+      fonemi: senza: ∅→aRlO; senza: ʦ→S
+DA RIASCOLTARE  87.68 parole 0.97 fonemi 0.90 | il martelletto se serve. Vai lontano
+dal mezzo, chiama il 112 e non risalire.
+      sentito: con il martelletto se serve. Vai lontano dal mezzo, chiama l '1 -1 -2 e non risalire.
+      differenze: [([], ['con'])]
+      fonemi: il: ∅→ROkON; Vai: v→b; dal: a→E
+DA RIASCOLTARE  96.07 parole 1.00 fonemi 0.94 | Chi sa usare l’estintore lo fa da
+fuori, su un fuoco piccolo e visibile:
+      fonemi: fuori: U→∅; fuoco: O→a; e: E→I; visibile: ∅→t
+DA RIASCOLTARE 101.61 parole 1.00 fonemi 0.96 | toglie la spina, punta alla base delle
+fiamme e preme la leva, a getti brevi.
+      fonemi: toglie: ∅→l; leva: v→∅; getti: E→a
+DA RIASCOLTARE 107.75 parole 1.00 fonemi 0.99 | Se il fuoco non cala in pochi secondi,
+lascia perdere e si allontana.
+      fonemi: fuoco: ∅→R
+OK  114.11 parole 1.00 fonemi 1.00 | Sui camion che trasportano merci
+pericolose, con il pannello arancione,
+DA RIASCOLTARE 118.91 parole 0.82 fonemi 0.95 | gli estintori sono obbligatori.
+Ma se il fuoco arriva al carico,
+      sentito: Gli istintori sono obbligatori, ma se il fuoco arriva al caricon...
+      differenze: [(['estintori'], ['istintori']), (['carico'], ['caricon'])]
+      fonemi: gli: ʎ→l; carico: ∅→RN
+DA RIASCOLTARE 123.15 parole 1.00 fonemi 0.91 | non avvicinarti:
+allontanati e chiama il 112.
+      fonemi: non: ∅→OR; avvicinarti: v→b; avvicinarti: I→E
+DA RIASCOLTARE 129.66 parole 0.87 fonemi 0.97 | Le auto elettriche e ibride hanno
+una grande batteria al litio.
+      sentito: Le auto elettriche e i bride hanno una grande batteria al litio.
+      differenze: [(['ibride'], ['i', 'bride'])]
+      fonemi: elettriche: E→a
+DA RIASCOLTARE 134.66 parole 0.88 fonemi 0.98 | Se prende fuoco, un estintore
+portatile non basta,
+      sentito: Se prende fuoco, un istintore portatile non basta.
+      differenze: [(['estintore'], ['istintore'])]
+      fonemi: estintore: E→I
+DA RIASCOLTARE 138.06 parole 1.00 fonemi 0.91 | e la batteria può
+riaccendersi anche ore dopo.
+      fonemi: e: ∅→N; può: U→∅; dopo: ∅→alONt
+DA RIASCOLTARE 143.52 parole 0.86 fonemi 0.93 | Allontanati, mettiti con
+il vento alle spalle e
+      sentito: Mettiti con il vento alle spalle
+      differenze: [(['allontanati'], []), (['e'], [])]
+      fonemi: mettiti: t→d; spalle: ∅→k
+DA RIASCOLTARE 145.84 parole 0.88 fonemi 0.94 | chiama il 112: di’ subito
+che è un’auto elettrica.
+      sentito: le chiama all '1 -1 -2 di subito che è un 'auto elettrica
+      differenze: [([], ['le']), (['l'], ['all'])]
+      fonemi: chiama: ∅→lE; il: I→N; auto: U→∅
+DA RIASCOLTARE 151.08 parole 1.00 fonemi 0.97 | Le auto a GPL e a metano
+hanno serbatoi robusti,
+      fonemi: GPL: p→b
+DA RIASCOLTARE 154.36 parole 1.00 fonemi 0.93 | con valvole di sicurezza. Se le
+fiamme si avvicinano al serbatoio,
+      fonemi: con: ∅→StI; serbatoio: b→v; serbatoio: ∅→N
+OK  159.42 parole 1.00 fonemi 0.98 | non provare a spegnerle:
+allontanati e chiama il 112.
+DA RIASCOLTARE 167.10 parole 1.00 fonemi 0.94 | Qualunque mezzo guidi, prima
+vieni tu, poi il veicolo.
+      fonemi: Qualunque: U→∅; guidi: UI→∅; veicolo: l→R
+DA RIASCOLTARE 172.50 parole 0.88 fonemi 0.97 | Protezione Civile, Gruppo
+comunale di Genzano di Roma.
+      sentito: Protezione Civile. Gruppo comunale di Gensano di Romà.
+      differenze: [(['genzano'], ['gensano'])]
+      fonemi: Protezione: ∅→k; Genzano: ʦ→S

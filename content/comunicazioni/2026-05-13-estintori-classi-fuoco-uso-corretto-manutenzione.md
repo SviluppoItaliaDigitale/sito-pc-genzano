@@ -178,7 +178,7 @@ L'estintore è un primo presidio, non uno strumento risolutivo. La priorità è 
 
 In auto, sul camion o sullo scuolabus le regole cambiano: prima si scende, poi si valuta se usare l'estintore. In alcuni casi, come le auto elettriche o le fiamme vicino al serbatoio del gas, non si prova a spegnere. Lo spiega il nostro secondo video in 3D.
 
-**Aggiornamento del 31 dicembre 2026.** Nel video «Fuoco a bordo di un veicolo» si sente ancora il consiglio di sollevare appena il cofano: **non farlo**. Non aprire il cofano né il bagagliaio. Allontanatevi di almeno 30 metri, al riparo dal traffico, e chiama il 112. Usa l'estintore solo se le persone sono al sicuro, il fuoco è piccolo e visibile, sai usarlo e puoi scappare. Se l'auto è elettrica o ibrida, non provarci. Non tornare a bordo. Sugli autobus, dopo aver fatto scendere tutti, non risalire a prendere l'estintore e non aprire il vano motore.
+Non aprire il cofano né il bagagliaio. Allontanatevi di almeno 30 metri, al riparo dal traffico, e chiama il 112. L'estintore lo usa solo chi è formato, se le persone sono al sicuro, il fuoco è piccolo e visibile e c'è una via di fuga libera. Se l'auto è elettrica o ibrida, non provarci. Non tornare a bordo.
 
 {{< video src="/video/2026-10-28-estintori-veicoli-video-3d.mp4"
           poster="/video/2026-10-28-estintori-veicoli-video-3d-poster.webp"
@@ -193,7 +193,7 @@ Auto a benzina o diesel, a GPL, a metano o elettrica, camion, scuolabus, autobus
 
 Accosta appena puoi, spegni il motore, accendi le quattro frecce e fai scendere tutti, lontano dal traffico. Poi chiama il 112.
 
-Se il fuoco è piccolo e hai un estintore, non spalancare il cofano: l'aria ravviva le fiamme. Sollevalo appena, stando di lato, e spruzza nella fessura con getti brevi.
+Non aprire il cofano: l'aria ravviva le fiamme. Allontanati dall'auto e dal traffico, e chiama il 112. L'estintore lo usa solo chi è formato, su fiamme piccole e visibili.
 
 Benzina e diesel: se senti odore di carburante o vedi una perdita sotto il veicolo, non accendere niente e allontanati. I vapori della benzina prendono fuoco con una scintilla.
 
@@ -201,9 +201,9 @@ In auto tieni un estintore piccolo e fissalo bene: in una frenata, un oggetto li
 
 Su scuolabus e autobus l'estintore c'è. Quando sali, guarda dove si trova, e dove sono le uscite di emergenza.
 
-Se l'autista non può intervenire, devi saperlo fare anche tu. Prima di tutto, fate scendere tutti: dalle porte, o dalle uscite di emergenza, rompendo il vetro con il martelletto se serve.
+Se l'autista non può intervenire, aiuta a far scendere tutti, solo se puoi farlo senza rischi: dalle porte o dalle uscite di emergenza, rompendo il vetro con il martelletto se serve. Vai lontano dal mezzo, chiama il 112 e non risalire.
 
-Poi sgancia l'estintore dal supporto, togli la spina, punta alla base delle fiamme e premi la leva, a getti brevi. Se il fuoco non cala in pochi secondi, lascia perdere e allontanati con gli altri.
+Chi sa usare l'estintore lo fa da fuori, su un fuoco piccolo e visibile: toglie la spina, punta alla base delle fiamme e preme la leva, a getti brevi. Se il fuoco non cala in pochi secondi, lascia perdere e si allontana.
 
 Sui camion che trasportano merci pericolose, con il pannello arancione, gli estintori sono obbligatori. Ma se il fuoco arriva al carico, non avvicinarti: allontanati e chiama il 112.
 
@@ -214,6 +214,8 @@ Allontanati, mettiti con il vento alle spalle e chiama il 112: di' subito che è
 Le auto a GPL e a metano hanno serbatoi robusti, con valvole di sicurezza. Se le fiamme si avvicinano al serbatoio, non provare a spegnerle: allontanati e chiama il 112.
 
 Qualunque mezzo guidi, prima vieni tu, poi il veicolo. Protezione Civile, Gruppo comunale di Genzano di Roma.
+
+Voce sintetica: modello distribuito con licenza Coqui Public Model License ([testo della licenza](https://huggingface.co/coqui/XTTS-v2/blob/main/LICENSE.txt)).
 
 </details>
 

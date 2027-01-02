@@ -25,9 +25,9 @@ social_punti:
 
 Abbiamo preparato un **video di meno di tre minuti** su che cosa fare se prende fuoco un veicolo: un'auto a benzina, diesel, GPL, metano o elettrica, un camion, uno scuolabus o un autobus. Spiega anche come usare l'estintore e quando invece è meglio lasciar perdere.
 
-Il video ha una voce che legge e i sottotitoli sempre visibili, così si capisce anche senza audio. Il testo di questa pagina è aggiornato: dove è diverso dal video, segui quello che leggi qui.
+Il video ha una voce che legge e i sottotitoli sempre visibili, così si capisce anche senza audio.
 
-**Aggiornamento del 31 dicembre 2026.** Nel video si sente ancora il consiglio di sollevare appena il cofano: **non farlo**. Non aprire il cofano né il bagagliaio. Allontanatevi di almeno 30 metri, al riparo dal traffico, e chiama il 112. Usa l'estintore solo se le persone sono al sicuro, il fuoco è piccolo e visibile, sai usarlo e puoi scappare. Se l'auto è elettrica o ibrida, non provarci. Non tornare a bordo.
+**Aggiornamento del 2 gennaio 2027.** Abbiamo rifatto il video: ora dice di **non aprire il cofano**, di allontanarsi e di chiamare il 112. L'estintore lo usa solo chi è formato. Se hai scaricato la versione di ottobre, sostituiscila con questa.
 
 {{< video src="/video/2026-10-28-estintori-veicoli-video-3d.mp4"
           poster="/video/2026-10-28-estintori-veicoli-video-3d-poster.webp"
@@ -43,7 +43,7 @@ Se a bordo vedi fumo o fiamme, la prima cosa è fermarsi e scendere. Accosta app
 
 **Non aprire il cofano né il bagagliaio**: l'aria può far crescere il fuoco. Allontanatevi di almeno 30 metri, al riparo dal traffico, e chiama il 112.
 
-Usa l'estintore solo se le persone sono al sicuro, il fuoco è piccolo e visibile senza aprire nulla, sai usarlo e puoi scappare. Se l'auto è elettrica o ibrida, non provarci. Non tornare a bordo.
+L'estintore lo usa solo chi è formato, e solo se le persone sono al sicuro, il fuoco è piccolo e visibile senza aprire nulla e c'è una via di fuga libera. Se non sai usarlo, resta lontano. Se l'auto è elettrica o ibrida, non provarci. Non tornare a bordo.
 
 Se senti odore di carburante o vedi una perdita sotto il veicolo, non accendere niente e allontanati. I vapori della benzina prendono fuoco con una scintilla.
 
@@ -53,12 +53,12 @@ In auto tieni un estintore piccolo e fissalo bene: in una frenata un oggetto lib
 
 Su scuolabus e autobus l'estintore c'è. Quando sali, guarda dove si trova e dove sono le uscite di emergenza.
 
-Se l'autista non può intervenire, devi saperlo fare anche tu.
+Se l'autista non può intervenire, aiuta a far scendere tutti, ma solo se puoi farlo senza rischi.
 
-1. Fate scendere tutti, dalle porte o dalle uscite di emergenza, rompendo il vetro con il martelletto se serve, e chiama il 112.
-2. Prova con l'estintore solo se lo sai usare, lo hai preso uscendo senza rischi e il fuoco è piccolo e visibile: brevi getti alla base delle fiamme.
-3. Non aprire il vano motore e non risalire.
-4. Se il fuoco non si spegne subito, lascia perdere e allontanati con gli altri.
+1. Si scende dalle porte o dalle uscite di emergenza, rompendo il vetro con il martelletto se serve.
+2. Vai lontano dal mezzo, chiama il 112 e non risalire.
+3. Chi sa usare l'estintore lo fa da fuori, se lo ha preso uscendo senza rischi e il fuoco è piccolo e visibile: toglie la spina, punta alla base delle fiamme e preme la leva, a getti brevi. Non apre il vano motore.
+4. Se il fuoco non cala in pochi secondi, lascia perdere e si allontana.
 
 Per i bambini sullo scuolabus le indicazioni sono diverse: restano con l'autista e lo seguono. Le trovi nella pagina [Sicurezza sullo scuolabus](/rischi-prevenzione/sicurezza-scuolabus/).
 
@@ -74,9 +74,11 @@ Qualunque mezzo guidi, prima vieni tu, poi il veicolo.
 
 Il video è un'animazione in 3D. Veicoli, fiamme e persone sono schematici e non in scala: servono a mostrare che cosa fare, non raccontano un incidente realmente avvenuto.
 
+Voce sintetica: modello distribuito con licenza Coqui Public Model License ([testo della licenza](https://huggingface.co/coqui/XTTS-v2/blob/main/LICENSE.txt)).
+
 ## Dove trovi il video
 
-Il video è anche nella guida [Estintori: classi di fuoco, uso corretto e manutenzione](/comunicazioni/2026-05-13-estintori-classi-fuoco-uso-corretto-manutenzione/). Per ora non si può scaricare dalle [Risorse pronte](/risorse-pronte/): va corretta un'indicazione, spiegata nell'aggiornamento in alto.
+Il video è anche nella guida [Estintori: classi di fuoco, uso corretto e manutenzione](/comunicazioni/2026-05-13-estintori-classi-fuoco-uso-corretto-manutenzione/). Puoi scaricarlo dalle [Risorse pronte](/risorse-pronte/).
 
 Come funziona l'estintore, dentro, lo spieghiamo nell'altro video: [Dentro l'estintore](/comunicazioni/2026-10-28-estintori-video-3d/).
 

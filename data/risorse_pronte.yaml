@@ -177,16 +177,15 @@ materiali:
   data_pubblicazione: '2026-10-28'
   licenza: CC BY-NC-SA 4.0
 - id: rischio-incendio-video-3d-veicoli-2026-10-28
-  sospeso: 'Istruzioni da correggere nell''audio: file sospeso dal 31/12/2026 finché non esce la versione corretta'
   tema: rischio-incendio
   tema_titolo: Rischio incendi boschivi
   tipo: video
   titolo: "Video in 3D: fuoco a bordo di un veicolo"
-  descrizione: Video verticale con voce e sottotitoli (2 minuti e 40 secondi) su cosa
-    fare se prende fuoco un'auto, un camion, uno scuolabus o un autobus, e quando
-    usare l'estintore. Pronto da condividere su WhatsApp e social.
+  descrizione: Video verticale con voce e sottotitoli (3 minuti) su cosa fare
+    se prende fuoco un'auto, un camion, uno scuolabus o un autobus, e quando l'estintore
+    non basta. Pronto da condividere su WhatsApp e social.
   file_url: /video/2026-10-28-estintori-veicoli-video-3d.mp4
-  dimensione: 7.7 MB
+  dimensione: 36.7 MB
   data_pubblicazione: '2026-10-28'
   licenza: CC BY-NC-SA 4.0
 - id: rischio-incendio-video-3d-2026-10-24
