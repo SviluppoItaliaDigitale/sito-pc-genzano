@@ -9,7 +9,7 @@ if(process.env.CHROMIUM_PATH)opt.executablePath=process.env.CHROMIUM_PATH;
 (async()=>{
  const b=await chromium.launch(opt);
  try{
-  for(const [w,h] of [[360,844],[390,844],[1366,768],[1920,1080],[3840,2160],[844,390]]){
+  for(const [w,h] of process.env.LAB_LANDSCAPE_ONLY?[[844,390]]:[[360,844],[390,844],[1366,768],[1920,1080],[3840,2160],[844,390]]){
    const c=await b.newContext({viewport:{width:w,height:h},deviceScaleFactor:1,reducedMotion:'reduce',hasTouch:w<992});
    await c.route('**/*',r=>{
     const u=new URL(r.request().url()),base=new URL(URL_BASE);
@@ -26,6 +26,8 @@ if(process.env.CHROMIUM_PATH)opt.executablePath=process.env.CHROMIUM_PATH;
    await p.waitForFunction(()=>document.querySelector('#game').classList.contains('lab-in-3d')&&document.querySelector('.lab-tela'));
    await p.waitForTimeout(600);
    const guarda=async fase=>{
+    // ResizeObserver aggiorna il buffer del renderer dopo il cambio di orientamento.
+    await p.waitForFunction(()=>{const e=document.querySelector('.lab-tela'),r=e.getBoundingClientRect();return e.width>=r.width-1&&e.height>=r.height-1},{},{timeout:10000});
     await p.waitForTimeout(80);
     const d=await p.evaluate(()=>{
      const a=s=>document.querySelector(s),r=s=>{const v=a(s).getBoundingClientRect();return {x:v.x,y:v.y,w:v.width,h:v.height,b:v.bottom,r:v.right};};
@@ -35,19 +37,19 @@ if(process.env.CHROMIUM_PATH)opt.executablePath=process.env.CHROMIUM_PATH;
      });
      const panel=['.scenario-head','.comandi','.hud','.mappa-wrap','#feedback'].map(x=>[x,r(x),getComputedStyle(a(x)).position]);
      return {stage,buttons,panel,doc:document.documentElement.scrollWidth,w:innerWidth,h:innerHeight,
-      bar:a('#gioco-barra')?.getBoundingClientRect().bottom||0,bottomnav:document.body.classList.contains('has-bottomnav'),
+      bar:a('#gioco-barra')?.getBoundingClientRect().bottom||0,bottomnav:document.body.classList.contains('has-bottomnav'),navTop:a('.bottom-nav ul')?.getBoundingClientRect().top||innerHeight,
       title:a('#scenario-titolo').textContent,canvas:r('.lab-tela'),buffer:[a('.lab-tela').width,a('.lab-tela').height],feedback:a('#feedback').textContent};
     });
-    const contesto=w+'×'+h+' '+fase;
+    const contesto=d.w+'×'+d.h+' '+fase;
     assert.equal(d.title,'Scenario 12 — Tutta la scuola',contesto);
-    assert(d.doc<=w+1,contesto+' debordo');
+    assert(d.doc<=d.w+1,contesto+' debordo');
     assert(d.stage.y>=d.bar-1,contesto+' scena sotto la barra');
     assert(d.buttons.every(q=>q.w>=48&&q.h>=48&&q.y>=d.stage.b-.5&&q.reachable),contesto+' frecce non raggiungibili');
     assert(d.panel.every(([_,q,pos])=>q.h===0||(q.y>=d.stage.b-.5&&pos==='static')),contesto+' sovrapposizione');
     assert(d.canvas.w===d.stage.w&&d.canvas.h===d.stage.h,contesto+' canvas ridimensionato male');
     assert(d.buffer[0]>=d.canvas.w-.5&&d.buffer[1]>=d.canvas.h-.5,contesto+' buffer minore del canvas');
-    const reserve=d.bottomnav&&w<992?64:0;
-    assert(Math.max(...d.buttons.map(q=>q.b))<=h-reserve+2,contesto+' frecce oltre la finestra');
+    const limite=d.bottomnav&&d.w<992?d.navTop:d.h;
+    assert(Math.max(...d.buttons.map(q=>q.b))<=limite+2,contesto+' frecce oltre la finestra');
     if(process.env.LAB_FOTO_DIR&&(fase==='prima'||fase==='feedback'))await p.screenshot({path:path.join(process.env.LAB_FOTO_DIR,w+'x'+h+'-'+fase+'.png')});
     return d;
    };
@@ -66,6 +68,17 @@ if(process.env.CHROMIUM_PATH)opt.executablePath=process.env.CHROMIUM_PATH;
    assert.equal(await p.locator('#mosse').innerText(),'1');
    await p.locator('#btn-reset').click();await p.waitForFunction(()=>document.getElementById('mosse').textContent==='0');
    await guarda('reset');
+   if(w===844){
+    // Verifica che il vero link della barra resti cliccabile e il dock no.
+    assert(await p.locator('.bottom-nav a').first().evaluate(e=>{const r=e.getBoundingClientRect(),at=document.elementFromPoint(r.left+r.width/2,r.top+r.height/2);return !!at&&e.contains(at)}));
+    // Rotazione senza ricominciare: la vista e lo stato restano.
+    await p.setViewportSize({width:390,height:844});await p.waitForTimeout(300);await guarda('rotazione verticale');
+    await p.setViewportSize({width:844,height:390});await p.waitForTimeout(300);await guarda('rotazione orizzontale');
+    const q=await p.locator('[data-dir=right]').boundingBox(), cdp=await c.newCDPSession(p);
+    await cdp.send('Input.dispatchTouchEvent',{type:'touchStart',touchPoints:[{x:q.x+q.width/2,y:q.y+q.height/2}]});
+    await p.waitForTimeout(1000);await cdp.send('Input.dispatchTouchEvent',{type:'touchEnd',touchPoints:[]});
+    assert(Number(await p.locator('#mosse').innerText())>=2,'pressione touch prolungata');
+   }
    if(w===1366){
     const q=await p.locator('[data-dir="right"]').boundingBox();
     await p.mouse.move(q.x+q.width/2,q.y+q.height/2);await p.mouse.down();await p.waitForTimeout(1000);await p.mouse.up();
