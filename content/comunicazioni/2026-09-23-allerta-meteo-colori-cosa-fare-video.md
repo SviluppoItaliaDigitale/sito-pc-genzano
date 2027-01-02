@@ -24,7 +24,7 @@ social_punti:
   - "Genzano di Roma è nella Zona di allerta F, Bacini Costieri Sud. In emergenza chiama il 112."
 ---
 
-L'autunno è la stagione delle piogge intense, e con loro tornano i bollettini con i codici colore. Per spiegarli in meno di un minuto abbiamo preparato **due brevi video verticali**, pensati per essere guardati dal telefono e girati a parenti e amici.
+L'autunno è la stagione delle piogge intense, e con loro tornano i bollettini con i codici colore. Per spiegarli abbiamo preparato **due brevi video verticali**, uno di 45 secondi e uno di 85, pensati per essere guardati dal telefono e girati a parenti e amici.
 
 Il primo spiega che cosa significa ogni colore. Il secondo dice che cosa fare con un'allerta per rischio alluvione, prima e durante. Entrambi hanno una voce che legge i testi e i sottotitoli sempre visibili, così si capiscono anche senza audio. Tutto quello che dicono è scritto anche in questa pagina.
 
