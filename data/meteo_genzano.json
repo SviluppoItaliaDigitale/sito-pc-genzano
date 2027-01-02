@@ -1,17 +1,17 @@
 {
-  "aggiornato": "2027-01-02T09:09",
+  "aggiornato": "2027-01-02T10:06",
   "data_lunga": "sabato 2 gennaio 2027",
-  "aggiornato_label": "sabato 2 gennaio 2027, ore 09:09",
+  "aggiornato_label": "sabato 2 gennaio 2027, ore 10:06",
   "alba": "07:36",
   "tramonto": "16:49",
   "corrente": {
-    "temp": 9.7,
-    "percepita": 7.5,
+    "temp": 10.3,
+    "percepita": 7.7,
     "cielo": "Coperto",
     "icona": "<g><g><ellipse cx=\"28.0\" cy=\"33.6\" rx=\"25.8\" ry=\"12.5\" fill=\"#cfd8e0\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><circle cx=\"16.8\" cy=\"28.0\" r=\"11.5\" fill=\"#cfd8e0\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><circle cx=\"36.8\" cy=\"25.6\" r=\"9.9\" fill=\"#cfd8e0\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><circle cx=\"28.0\" cy=\"20.8\" r=\"11.5\" fill=\"#cfd8e0\" stroke=\"#9aa7b4\" stroke-width=\"1\"/></g></g>",
-    "umidita": 90,
-    "vento": 12,
-    "raffiche": 49
+    "umidita": 91,
+    "vento": 16,
+    "raffiche": 54
   },
   "giorni": [
     {
