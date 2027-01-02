@@ -38,3 +38,19 @@ node static/giochi/primaria/puzzle-emergenze/prove/prova-puzzle.cjs http://127.0
 La prova accetta un secondo argomento con i soli gruppi da eseguire: `partite`, `trascina`, `cambi`, `tastiera`, `tocco`, `ridotto`, `archivio`, `larghezze`, `gira`, `mescola`, `ricariche`, `axe`, `guasti`, `temi`. Con tante scene le partite si dividono: `SCENE=1-6 node … partite` gioca solo le scene dalla prima alla sesta. Sulle pull request la esegue il job `puzzle-emergenze` di `validate-pr.yml`.
 
 Un consiglio si cambia solo dopo aver riaperto la sua fonte; la data dell'ultima lettura è in testa a `ente/pacchetto.js`.
+
+## Puzzle da stampare
+
+La pagina `static/giochi/primaria/puzzle-emergenze/stampa.html?id=alluvione&livello=tutti`
+usa le scene SVG del pacchetto dell'ente, senza esportare di nuovo i disegni
+o duplicare PDF nel repository. L'utente sceglie un'immagine e i pezzi (4, 9,
+16, 36 o 64, oppure tutti): ottiene il modello intero e una tavola A4
+orizzontale per livello (220 × 165 mm), con linee dritte a doppio contrasto.
+Il pulsante richiama la stampa nativa del browser: da lì si stampa oppure si
+salva come PDF. Nessuna modifica alle partite online.
+
+Per collaudare ogni scenario, ogni livello, la pagina A4 e il collegamento
+dal gioco, servire il tema e static come per le altre prove, quindi eseguire
+`node static/giochi/primaria/puzzle-emergenze/prove/prova-stampa.cjs URL_GIOCO`
+(con Playwright e pdfinfo/Poppler). La prova confronta anche le difficoltà
+del gioco con quelle di stampa, così eventuali nuovi livelli non passano inosservati.
