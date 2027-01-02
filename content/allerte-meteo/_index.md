@@ -61,6 +61,8 @@ Due video brevi, con voce e sottotitoli, riassumono questa sezione: il primo spi
 {{< video src="/video/2026-09-23-allerta-meteo-cosa-fare.mp4" poster="/video/2026-09-23-allerta-meteo-cosa-fare-poster.webp" verticale="true" titolo="Video con voce e sottotitoli: allerta per rischio alluvione, cosa fare prima e durante" caption="Rischio alluvione: cosa fare prima e durante." >}}
 </div>
 
+Voce sintetica del video sul rischio alluvione: modello distribuito con licenza Coqui Public Model License ([testo della licenza](https://huggingface.co/coqui/XTTS-v2/blob/main/LICENSE.txt)).
+
 Cosa fare se l'acqua arriva davvero, in casa, all'aperto e in auto, lo spiega un terzo video nella pagina [Rischio idrogeologico](/rischi-prevenzione/rischio-idrogeologico/).
 
 ### <span class="badge badge-allerta-verde">VERDE</span> — Nessuna allerta

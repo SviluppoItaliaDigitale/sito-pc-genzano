@@ -23,6 +23,8 @@ Tutti i materiali di questa pagina, video compresi, sono distribuiti con licenza
 
 Le condizioni sono spiegate nelle [note legali](/note-legali/#licenza-dei-contenuti).
 
+In alcuni video la voce è sintetica: il modello è distribuito con licenza Coqui Public Model License ([testo della licenza](https://huggingface.co/coqui/XTTS-v2/blob/main/LICENSE.txt)), che ammette solo usi non commerciali e senza compensi.
+
 Per un uso commerciale, per esempio da parte di un editore, o in un contesto istituzionale diverso dalla protezione civile, scrivi a [segreteria@protezionecivilegenzano.it](mailto:segreteria@protezionecivilegenzano.it).
 
 ## Stiamo costruendo questa biblioteca
