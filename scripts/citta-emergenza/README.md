@@ -19,8 +19,6 @@ Sicurezza (30/12/2026): dopo «Ferma la perdita» le persone restano al chiuso f
 
 Nelle scene del mare il soccorso in acqua lo fanno Guardia Costiera, Vigili del fuoco e bagnino; Protezione Civile comunale e Misericordia lavorano solo a terra, e nessun volontario regola il traffico. La costa è inventata e la scheda lo dice.
 
-Le voci dei sei luoghi del mare sono da registrare (02/01/2027): finché il file manca, «Ascolta» resta muto e la scheda si legge.
-
 La voce di ogni luogo è in `static/giochi/citta-dell-emergenza/voci/` e legge il campo `v`: se cambia il testo, si registra di nuovo il file (voce Serena, gratuita; «112» si scrive «uno uno due»). Prova: `static/giochi/citta-dell-emergenza/prove/prova-citta.cjs`.
 
 Mezzi (30/12/2026): ogni strada, piazzola e rampa disegnata finisce nel registro `SUPERF` di `scena.js`; i mezzi si fermano e passano solo lì. `static/giochi/citta-dell-emergenza/prove/prova-mezzi.cjs` (misure in `mezzi.js`) percorre i 37 luoghi a passi di 0,05 secondi e si ferma se un mezzo esce di strada, tocca un oggetto o un altro mezzo, entra in acqua, compare, sparisce, si gira di scatto o non arriva. Dal 31/12/2026 guarda anche aiuole, persone e barelle (chi compare o sparisce in vista, passa dentro un'altra persona o sta sotto il suolo) e conclude e richiama ogni luogo a metà, dopo 1, 2 e 4 secondi. I casi rimandati sono in `RIMANDATI`, `ATTORI` e `FILE` di `mezzi.js`, per scena. Nei luoghi del mare `barche()` controlla che ogni barca stia in acqua e a galla, non tocchi moli, banchina, scogli o altre barche, non salti, e che nessuno a bordo passi dentro la cabina. Si può provare un solo luogo: `prova-mezzi.cjs http://127.0.0.1:8882 frana`. Dopo ogni spostamento di mezzi, case, alberi o persone va rilanciata.

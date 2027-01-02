@@ -4,8 +4,6 @@
 const fs = require('fs'), path = require('path');
 const { chromium } = require(process.env.PLAYWRIGHT || 'playwright');
 const URL = (process.argv[2] || 'http://127.0.0.1:8882') + '/giochi/citta-dell-emergenza/';
-/* voci ancora da registrare: la scheda resta muta e si legge. Registrato il file, il nome si toglie da qui */
-const SENZA_VOCE = ['bagnante-in-difficolta', 'barca-in-avaria', 'incendio-a-bordo', 'mareggiata', 'maremoto', 'inquinamento-marino'];
 let falliti = 0; const ok = (c, m) => { if (!c) { console.log('NO  ' + m); falliti++; } };
 const GL = ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'];
 (async () => {
@@ -30,7 +28,7 @@ const GL = ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swifts
     ok(luoghi.length === 37, n + 'luoghi ' + luoghi.length);
     // three.js nasconde un oggetto solo con visible === false: un valore come 0 lo lascia visibile in tutta la città (29/12/2026)
     ok(await p.evaluate(() => { P.vai(null); P.avanza(.2); return P.visibiliStrani().length === 0; }), n + 'oggetti con visible non booleano: lasciati visibili fuori dal loro luogo');
-    for (const l of luoghi) { ok(l.slice(1, 5).every((x) => x > 0), n + 'scheda incompleta: ' + l); ok(SENZA_VOCE.includes(l[5]) || fs.existsSync(path.join(__dirname, '..', 'voci', l[5] + '.mp3')), 'manca la voce ' + l[5]); }
+    for (const l of luoghi) { ok(l.slice(1, 5).every((x) => x > 0), n + 'scheda incompleta: ' + l); ok(fs.existsSync(path.join(__dirname, '..', 'voci', l[5] + '.mp3')), 'manca la voce ' + l[5]); }
     await p.evaluate(() => document.getElementById('chiudi').click());
     for (const modo of ['gSolo', 'gSquadre']) {
       await p.evaluate(() => document.getElementById('bGioca').click());
