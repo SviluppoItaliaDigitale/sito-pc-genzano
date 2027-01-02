@@ -24,6 +24,7 @@ In der Region Latium ist seit {{< valore "nue112_lazio_anno" >}} **die einzige N
 |---|---|---|
 | **112** | Einheitliche Notrufnummer (NUE) | Jeder Notfall: Gesundheit, öffentliche Ordnung, Brände, technische Hilfe |
 | **803&nbsp;555** | Einsatzzentrale Zivilschutz Latium | Nicht dringende Meldungen und Informationen zu regionalen Notfällen |
+| **1530** | Küstenwache | Notfälle auf See: kostenlos, rund um die Uhr. Auch die 112 ist möglich |
 
 ## 116117 — ärztlicher Bereitschaftsdienst (nicht dringend)
 

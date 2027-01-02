@@ -24,6 +24,7 @@ En la regiono Lazio, ekde {{< valore "nue112_lazio_anno" >}}, **la sola numero p
 |---|---|---|
 | **112** | Unika Urĝa Numero (NUE) | Iu ajn urĝa kazo: sanitara, publika ordo, fajroj, teknika savado |
 | **803&nbsp;555** | Operacia Centro Civila Protekto Lazio | Ne urĝaj raportoj kaj informoj pri regionaj urĝaj kazoj |
+| **1530** | Marborda Gardo | Urĝaj kazoj sur la maro: senpaga, la tutan tagon. Vi povas telefoni ankaŭ al 112 |
 
 ## 116117 — ne-urĝa kuraca helpo
 

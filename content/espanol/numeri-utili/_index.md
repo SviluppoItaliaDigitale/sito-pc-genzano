@@ -24,6 +24,7 @@ En la región del Lacio, desde {{< valore "nue112_lazio_anno" >}}, **el único n
 |---|---|---|
 | **112** | Número Único de Emergencia (NUE) | Cualquier emergencia: sanitaria, orden público, incendios, rescate técnico |
 | **803&nbsp;555** | Sala Operativa Protección Civil Lacio | Avisos no urgentes e información sobre emergencias regionales |
+| **1530** | Guardia Costera | Emergencias en el mar: gratuito, 24 horas al día. También puede llamar al 112 |
 
 ## 116117 — atención médica no urgente
 

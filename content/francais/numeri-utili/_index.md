@@ -24,6 +24,7 @@ Dans la région du Latium, depuis {{< valore "nue112_lazio_anno" >}}, **le seul 
 |---|---|---|
 | **112** | Numéro Unique d'Urgence (NUE) | Toute urgence : sanitaire, ordre public, incendies, secours technique |
 | **803&nbsp;555** | Salle Opérationnelle Protection Civile Latium | Signalements non urgents et informations sur les urgences régionales |
+| **1530** | Garde-côtes | Urgences en mer : gratuit, 24 heures sur 24. Vous pouvez aussi appeler le 112 |
 
 ## 116117 — soins médicaux non urgents
 
