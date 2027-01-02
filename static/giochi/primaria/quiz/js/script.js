@@ -675,7 +675,7 @@ document.addEventListener('DOMContentLoaded', () => {
             answers: [
                 { text: 'Bisogna stare a casa', correct: false },
                 { text: 'Non è prevista allerta meteo-idro, ma possono esserci pericoli locali', correct: true },
-                { text: 'C\'è un pericolo legato alla natura', correct: false },
+                { text: 'C\'è un\'allerta in corso', correct: false },
                 { text: 'Si deve andare al punto di raccolta', correct: false }
             ],
             explanation: 'Verde significa nessuna allerta meteo-idro prevista. Non vuol dire rischio zero: un fenomeno locale, anche improvviso, può essere pericoloso. Resta prudente.'
@@ -744,11 +744,11 @@ document.addEventListener('DOMContentLoaded', () => {
             question: 'Se senti odore di gas in casa, cosa fai?',
             answers: [
                 { text: 'Accendo la luce per vedere meglio', correct: false },
-                { text: 'Esco senza toccare interruttori e avviso un adulto da fuori', correct: true },
+                { text: 'Avviso a voce un adulto ed esco con lui, senza toccare interruttori', correct: true },
                 { text: 'Cerco da dove viene con un accendino', correct: false },
                 { text: 'Non faccio niente, è normale', correct: false }
             ],
-            explanation: 'Non usare fiamme, interruttori o telefoni dentro casa. Esci senza fermarti, avvisa un adulto e chiama il 112 da un posto sicuro fuori. Non cercare di riparare o chiudere gli impianti.'
+            explanation: 'Non usare fiamme, interruttori o telefoni dentro casa. Avvisa a voce gli adulti ed esci subito con loro; se sei solo, esci e cerca un adulto fuori. Il 112 si chiama da un posto sicuro, all’esterno. Non toccare gli impianti.'
         },
         {
             category: 'sicurezza',
@@ -879,7 +879,7 @@ document.addEventListener('DOMContentLoaded', () => {
             question: 'Se l’olio in una pentola prende fuoco, quale gesto è pericoloso?',
             answers: [
                 { text: 'Allontanarmi dal fornello', correct: false },
-                { text: 'Non spostare la pentola', correct: false },
+                { text: 'Dare l’allarme ad alta voce', correct: false },
                 { text: 'Gettare acqua sull’olio in fiamme', correct: true },
                 { text: 'Chiamare un adulto', correct: false }
             ],
@@ -1063,14 +1063,14 @@ document.addEventListener('DOMContentLoaded', () => {
         },
         {
             category: 'sicurezza',
-            question: 'In casa, qual è il posto più sicuro se senti odore di gas?',
+            question: 'Se in casa senti odore di gas, qual è il posto più sicuro?',
             answers: [
                 { text: 'In cucina a controllare il fornello', correct: false },
                 { text: 'Fuori casa, in un luogo sicuro, senza fermarmi a toccare impianti', correct: true },
                 { text: 'Accendendo la luce per vedere meglio', correct: false },
                 { text: 'Chiudendo tutte le finestre', correct: false }
             ],
-            explanation: 'Se senti odore di gas, non azionare interruttori né usare il telefono dentro casa. Esci subito, avvisa un adulto dall’esterno e chiama il 112 da un posto sicuro.'
+            explanation: 'Se senti odore di gas, non azionare interruttori e non usare il telefono dentro casa. Avvisa a voce gli adulti ed esci subito con loro; se sei solo, esci e cerca un adulto fuori. Il 112 si chiama da un posto sicuro, all’esterno.'
         },
         {
             category: 'sicurezza',

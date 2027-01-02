@@ -27,6 +27,13 @@ assert.equal(passi.length,7);
 assert.ok(passi.every(x => x.passi.length === 5));
 assert.ok(passi.find(x=>x.id==='alluvione').passi[1].includes('subito i piani alti'));
 assert.ok(passi.find(x=>x.id==='incendio-uscita-bloccata').passi[2].includes('subito il 112'));
+// Le stesse indicazioni sbagliate non devono tornare in nessun gioco per i piccoli e per la primaria
+// («tutto tranquillo» resta ammesso come risposta errata del quiz e per una giornata di sole nel semaforo).
+const VIETATE=[/panno bagnato/i,/apri (?:subito )?le finestre/i,/puoi farlo, è sicuro/i,/allerta, tutto tranquillo/i,/nessun rischio previsto/i,/chiudi il rubinetto del gas/i];
+const scendi=d=>fs.readdirSync(d,{withFileTypes:true}).flatMap(x=>{const q=path.join(d,x.name);return x.isDirectory()?scendi(q):/\.(js|html)$/.test(x.name)?[q]:[];});
+const file=['infanzia','primaria'].flatMap(x=>scendi(path.join(root,'static/giochi',x)));
+const tornate=file.flatMap(f=>{const t=fs.readFileSync(f,'utf8');return VIETATE.filter(r=>r.test(t)).map(r=>path.relative(root,f)+': '+r);});
+assert.deepEqual(tornate,[],'Indicazioni di sicurezza già corrette che non devono tornare');
 console.log('PASS sintassi e controlli istruzioni di sicurezza');
 if (process.argv.includes('--solo-sorgente')) process.exit(0);
 const {chromium} = require(process.env.PLAYWRIGHT || 'playwright');

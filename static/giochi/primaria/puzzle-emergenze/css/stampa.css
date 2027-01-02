@@ -51,9 +51,9 @@ h1{font-size:clamp(1.7rem,5vw,2.4rem);line-height:1.15;margin:0;color:var(--scur
  .foglio-testa p{font-size:10pt;line-height:1.1}
  .foglio-testa h2{font-size:17pt;line-height:1.1}
  .foglio-tipo{font-size:12pt;line-height:1.15;margin-left:auto;width:auto;text-align:right;max-width:72mm}
- .tavola{width:220mm;height:165mm;aspect-ratio:auto;margin:2mm auto 0;flex:none}
+ .tavola{width:220mm;height:165mm;aspect-ratio:auto;margin:1mm auto 0;flex:none}
  .tavola>img{width:220mm;height:165mm;object-fit:contain}
  .foglio-piede{font-size:9pt;line-height:1.15;margin:auto 0 0}
- .foglio-piede .micro{font-size:6pt;line-height:1.1}
+ .foglio-piede .micro{font-size:6pt;line-height:1.6}
  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
 }

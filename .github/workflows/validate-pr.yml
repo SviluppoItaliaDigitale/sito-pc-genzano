@@ -889,6 +889,7 @@ jobs:
           for i in $(seq 20); do curl -sf -o /dev/null "$G" && break; sleep .5; done
           PLAYWRIGHT=/tmp/pw/node_modules/playwright AXE=/tmp/pw/node_modules/axe-core node static/giochi/primaria/puzzle-emergenze/prove/prova-puzzle.cjs "$G"
           PLAYWRIGHT=/tmp/pw/node_modules/playwright node static/giochi/primaria/puzzle-emergenze/prove/prova-stampa.cjs "$G"
+          PLAYWRIGHT=/tmp/pw/node_modules/playwright node scripts/prova-giochi-sicurezza.cjs http://127.0.0.1:8883
       - name: Scene uguali ai disegni e tessere riconoscibili
         run: |
           python3 scripts/puzzle-emergenze/genera.py --controlla

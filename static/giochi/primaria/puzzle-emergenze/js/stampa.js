@@ -51,7 +51,7 @@
     img.alt=scena.alt||scena.titolo;img.width=1600;img.height=1200;
     tav.appendChild(img);if(n)tav.appendChild(svgGriglia(n));f.appendChild(tav);
     var piede=crea('footer','foglio-piede');
-    piede.appendChild(crea('p','',n?'Ritaglia il bordo e tutte le linee scure. Mescola i pezzi e ricomponi il disegno. Chiedi aiuto a un adulto.':'Tieni questo foglio intero: è il modello da guardare mentre ricomponi il puzzle.'));
+    piede.appendChild(crea('p','',n?'Con un adulto e forbici a punta arrotondata, ritaglia bordo e linee scure. Poi mescola i pezzi e ricomponi il disegno.':'Tieni questo foglio intero: è il modello da guardare mentre ricomponi il puzzle.'));
     piede.appendChild(crea('p','micro',String(E.micro||E.nome+' · © {anno}').replace(/\{anno\}/g,String(new Date().getFullYear()))));
     f.appendChild(piede);return f;
   }
