@@ -17,9 +17,10 @@
            background: radial-gradient(ellipse at 50% 42%, #1d2d4f 0%, #111c33 48%, #0a1220 100%); }
   #stage canvas { position: absolute; left: 0; top: 0; display: block; }
   #livello-scena { z-index: 2; }
-  #fonte { position: absolute; z-index: 30; font-family: 'Titillium Web', sans-serif; font-weight: 400; font-size: 17px;
+  #fonte { position: absolute; z-index: 30; font-family: 'Titillium Web', sans-serif; font-weight: 400; font-size: 26px;
            line-height: 1.3; color: rgba(238, 242, 247, .86); white-space: pre; padding: 5px 12px; border-radius: 10px;
            background: rgba(10, 18, 32, .62); text-shadow: 0 1px 3px rgba(0, 0, 0, .8); }
+#stage div{text-wrap:balance}
 </style>
 </head>
 <body>
@@ -40,12 +41,12 @@ const CONFIG = {
   formato: 'verticale',
   capitoli: ['VEICOLI', 'IN AUTO', 'BUS E SCUOLABUS', 'CAMION', 'ELETTRICHE', 'GPL E METANO'],
   capitoloDi: [0, 1, 1, 1, 1, 2, 2, 2, 3, 4, 4, 5, 5],
-  hud: ['ESTINTORI E VEICOLI', 'FERMATI E SCENDI', 'IL COFANO', 'BENZINA E DIESEL', 'IN AUTO', 'BUS E SCUOLABUS',
-        'TUTTI FUORI', "USARE L'ESTINTORE", 'MERCI PERICOLOSE', 'AUTO ELETTRICHE', 'STAI LONTANO', 'GPL E METANO',
-        'PROTEZIONE CIVILE'],
+  hud: ['ESTINTORI E VEICOLI', 'FERMATI E SCENDI', 'COFANO CHIUSO', 'BENZINA E DIESEL', 'IN AUTO', 'BUS E SCUOLABUS',
+        'TUTTI FUORI', "L'ESTINTORE", 'MERCI PERICOLOSE', 'AUTO ELETTRICHE', 'STAI LONTANO', 'GPL E METANO',
+        'PRIMA TU'],
   nota: 'SCHEMA · NON IN SCALA',
-  fonte: 'Fonti: Vigili del Fuoco · accordo ADR sulle merci pericolose',
-  chiave: ['112', 'frecce', 'cofano', 'fessura', 'scintilla', 'fissalo', 'uscite', 'emergenza', 'martelletto', 'spina',
+  fonte: 'Fonti elencate nella pagina del video sul sito',
+  chiave: ['112', 'frecce', 'cofano', 'formato', 'scintilla', 'fissalo', 'uscite', 'emergenza', 'martelletto', 'spina',
            'base', 'leva', 'arancione', 'litio', 'vento', 'elettrica', 'valvole', 'serbatoio', 'scendere'],
   modo: 'parole'
 };
@@ -142,8 +143,8 @@ SOTT.forEach(f => {
   const base = (c, o = {}) => new THREE.MeshBasicMaterial(Object.assign({ color: c }, o));
 
   /* ---------------------------------------------------------------- pavimento e pedane */
-  const pav = new THREE.Mesh(new THREE.PlaneGeometry(80, 30), tinta(0x0d1729, { roughness: 1 }));
-  pav.rotation.x = -Math.PI / 2; pav.position.set(10, 0, 0); scena.add(pav);
+  const pav = new THREE.Mesh(new THREE.PlaneGeometry(320, 200), tinta(0x0d1729, { roughness: 1 }));
+  pav.material.depthWrite = false; pav.renderOrder = -100; pav.rotation.x = -Math.PI / 2; pav.position.set(10, 0, 0); scena.add(pav);
   const texAlone = tela(256, 256, (g, w) => {
     const gr = g.createRadialGradient(w / 2, w / 2, 0, w / 2, w / 2, w / 2);
     gr.addColorStop(0, 'rgba(70,140,255,.55)'); gr.addColorStop(.55, 'rgba(46,144,250,.16)'); gr.addColorStop(1, 'rgba(46,144,250,0)');
@@ -155,11 +156,11 @@ SOTT.forEach(f => {
   });
   function alone(x, z, r) {
     const m = new THREE.Mesh(new THREE.CircleGeometry(r, 48), base(0xffffff, { map: texAlone, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending }));
-    m.rotation.x = -Math.PI / 2; m.position.set(x, 0.002, z); scena.add(m); return m;
+    m.rotation.x = -Math.PI / 2; m.position.set(x, 0.008, z); m.renderOrder = -48; scena.add(m); return m;
   }
   function ombra(gruppo, r) {
     const m = new THREE.Mesh(new THREE.CircleGeometry(r, 32), base(0xffffff, { map: texOmbra, transparent: true, depthWrite: false }));
-    m.rotation.x = -Math.PI / 2; m.position.y = 0.004; gruppo.add(m); return m;
+    m.rotation.x = -Math.PI / 2; m.position.y = 0.01; m.renderOrder = -47; gruppo.add(m); return m;
   }
   const anelloPedana = (x, z, r) => {
     const m = new THREE.Mesh(new THREE.RingGeometry(r - 0.012, r, 96), base(0x2e90fa, { transparent: true, opacity: 0.55 }));
@@ -252,7 +253,7 @@ SOTT.forEach(f => {
       : new THREE.CatmullRomCurve3([p0, new THREE.Vector3(.09, Hh + .06, .015), new THREE.Vector3(R + .03, Hh - .1, .04), new THREE.Vector3(R + .04, Hh * .42, .06), new THREE.Vector3(R + .025, Hh * .2, .075)]);
     const tubo = new THREE.Mesh(new THREE.TubeGeometry(curva, 40, c.uscita === 'cono' ? .014 : .011, 10), nero()); g.add(tubo);
     const fine = curva.getPoint(1), tang = curva.getTangent(1).normalize();
-    let punta = fine.clone(), dirLocale = tang.clone();
+    let punta = fine.clone(), dirLocale = tang.clone(), ugello = null;
     if (c.uscita === 'cono') {
       const cono = new THREE.Mesh(new THREE.CylinderGeometry(.055, .014, .17, 24, 1, true), new THREE.MeshStandardMaterial({ color: 0x23262b, roughness: .5, side: THREE.DoubleSide }));
       const q = new THREE.Quaternion().setFromUnitVectors(new THREE.Vector3(0, -1, 0), tang);
@@ -266,7 +267,7 @@ SOTT.forEach(f => {
       punta = fine.clone().addScaledVector(dl, lung); dirLocale = dl;
     } else {
       const ug = new THREE.Mesh(new THREE.CylinderGeometry(.009, .014, .04, 12), nero());
-      ug.quaternion.setFromUnitVectors(new THREE.Vector3(0, -1, 0), tang); ug.position.copy(fine).addScaledVector(tang, .02); g.add(ug);
+      ug.quaternion.setFromUnitVectors(new THREE.Vector3(0, -1, 0), tang); ug.position.copy(fine).addScaledVector(tang, .02); g.add(ug); ugello = ug;
       punta = fine.clone().addScaledVector(tang, .04);
     }
     ombra(g, R * 2.4);
@@ -340,7 +341,7 @@ SOTT.forEach(f => {
       if (interno.visible) interno.rotation.y = 0;
     }
     return {
-      gruppo: g, corpo, interno, leva, spina, ago, faccia, cart, R, H: Hh, tipo,
+      tubo, ugello, attacco: () => g.localToWorld(p0.clone()), gruppo: g, corpo, interno, leva, spina, ago, faccia, cart, R, H: Hh, tipo,
       punta: () => g.localToWorld(punta.clone()),
       dir: () => dirLocale.clone().transformDirection(g.matrixWorld),
       testa: () => g.localToWorld(new THREE.Vector3(0, Hh + .1, 0)),
@@ -378,8 +379,8 @@ SOTT.forEach(f => {
         lingue.forEach((s, i) => {
           const n = rumore1(t * 2.6 + i * 3.1, i), m = rumore1(t * 4.1 + i * 1.7, i + 9);
           const sc = k * (0.55 + .6 * n) * (i < 3 ? 1.15 : .8);
-          s.scale.set(larg * .9 * sc, alt * sc * (0.85 + .3 * m), 1);
-          s.position.set((hash(i * 2.3) - .5) * larg * 1.1 + .02 * Math.sin(t * 5 + i), alt * sc * .45, (hash(i * 4.1) - .5) * larg * .6);
+          s.scale.set((op.lingua || larg * .9) * sc, alt * sc * (0.85 + .3 * m), 1);
+          s.position.set((hash(i * 2.3) - .5) * larg * 1.1 + .02 * Math.sin(t * 5 + i), alt * sc * .45, (hash(i * 4.1) - .5) * (op.prof || larg * .6));
           s.material.opacity = clamp(k * 1.4) * (.75 + .25 * m); s.visible = k > .01;
         });
         luce.intensity = 2.2 * k * (.8 + .2 * rumore1(t * 6, 3));
@@ -464,7 +465,8 @@ SOTT.forEach(f => {
     const g = new THREE.Group(), carro = new THREE.Group(); g.add(carro);
     const vern = tinta(colore, { metalness: .15, roughness: .55 });
     const vetro = tinta(0x24364f, { metalness: .3, roughness: .2 });
-    const telaio = new THREE.Mesh(new THREE.BoxGeometry(4.6, .5, 1.9), vern); telaio.position.y = .55; carro.add(telaio);
+    // telaio con un vero vano nel bagagliaio: davanti pieno, dietro fondo e sponde
+    [[3.79, .5, 1.9, .405, .55, 0], [.81, .2, 1.9, -1.895, .4, 0], [.81, .5, .12, -1.895, .55, .89], [.81, .5, .12, -1.895, .55, -.89], [.06, .5, 1.9, -2.27, .55, 0]].forEach(([a, b, c, x, y, z]) => { const m = new THREE.Mesh(new THREE.BoxGeometry(a, b, c), vern); m.position.set(x, y, z); carro.add(m); });
     const cabina = new THREE.Mesh(new THREE.BoxGeometry(2.3, .62, 1.72), vetro); cabina.position.set(-.3, 1.11, 0); carro.add(cabina);
     const tetto = new THREE.Mesh(new THREE.BoxGeometry(2.0, .06, 1.74), vern); tetto.position.set(-.35, 1.44, 0); carro.add(tetto);
     // cofano incernierato verso il parabrezza
@@ -473,6 +475,7 @@ SOTT.forEach(f => {
     // bagagliaio
     const baule = new THREE.Group(); baule.position.set(-1.45, .81, 0); carro.add(baule);
     const bau = new THREE.Mesh(new THREE.BoxGeometry(.85, .05, 1.86), vern); bau.position.x = -.42; baule.add(bau);
+    const vano = new THREE.Mesh(new THREE.BoxGeometry(.75, .012, 1.66), base(0x0b111c)); vano.position.set(-1.87, .508, 0); carro.add(vano);
     // vano motore (si vede dalla fessura)
     const motore = new THREE.Mesh(new THREE.BoxGeometry(.9, .28, 1.1), tinta(0x2b3038, { metalness: .5 })); motore.position.set(1.55, .66, 0); carro.add(motore);
     // ruote
@@ -488,7 +491,7 @@ SOTT.forEach(f => {
     const posteriori = [.6, -.6].map(z => { const f = new THREE.Mesh(new THREE.BoxGeometry(.04, .12, .3), base(0x7a1010)); f.position.set(-2.31, .72, z); carro.add(f); return f; });
     ombra(g, 2.6);
     return {
-      gruppo: g, carro, cofano, baule, motore,
+      gruppo: g, carro, cofano, baule, motore, vano,
       frecce(t, on) { frecce.forEach(f => f.material.color.setHex(on && lampeggio(t) ? 0xffb020 : 0x5c3a06)); },
       punto: (x, y, z) => g.localToWorld(new THREE.Vector3(x, y, z))
     };
@@ -521,12 +524,16 @@ SOTT.forEach(f => {
     const guida = new THREE.Mesh(new THREE.BoxGeometry(.5, .55, .6), tinta(0x334155)); guida.position.set(L2 - .9, .72, -.55); g.add(guida);
     const volante = new THREE.Mesh(new THREE.TorusGeometry(.2, .03, 8, 24), nero()); volante.position.set(L2 - .45, 1.25, -.55); volante.rotation.y = Math.PI / 2; volante.rotation.x = .5; g.add(volante);
     const supporto = new THREE.Mesh(new THREE.BoxGeometry(.04, .3, .12), metallo()); supporto.position.set(L2 - .55, .85, .95); g.add(supporto);
-    const martelli = [L2 - 2.7, L2 - 4.6].map(x => {
+    const martelli = [.26, L2 - 4.6].map(x => {
       const m = new THREE.Group(); m.position.set(x, 1.95, Wb / 2 - .12); g.add(m);
       const man = new THREE.Mesh(new THREE.BoxGeometry(.04, .18, .04), tinta(0xdc2626)); m.add(man);
       const tes = new THREE.Mesh(new THREE.BoxGeometry(.12, .05, .05), tinta(0xdc2626)); tes.position.y = .1; m.add(tes);
       return m;
     });
+    const cartello = new THREE.Mesh(new THREE.BoxGeometry(1.16, .2, .03), new THREE.MeshBasicMaterial({ map: tela(696, 120, (c, w, h) => { c.fillStyle = '#15803d'; c.fillRect(0, 0, w, h); c.fillStyle = '#fff'; c.font = '700 54px ' + FT; c.textAlign = 'center'; c.fillText('USCITA DI EMERGENZA', w / 2, 79); }) }));
+    cartello.position.set(.75, 2.6, Wb / 2 + .05); g.add(cartello);
+    const cornice = new THREE.Group(); cornice.position.set(.75, 2.07, Wb / 2 + .05); g.add(cornice);
+    [[0, .44, .92, .05], [0, -.44, .92, .05], [.44, 0, .05, .88], [-.44, 0, .05, .88]].forEach(([x, y, a, b]) => { const m = new THREE.Mesh(new THREE.BoxGeometry(a, b, .03), base(0x22c55e)); m.position.set(x, y, 0); cornice.add(m); });
     scena.add(g);
     return { gruppo: g, vicino, L2, Wb, Hb, martelli, punto: (x, y, z) => g.localToWorld(new THREE.Vector3(x, y, z)) };
   }
@@ -537,7 +544,6 @@ SOTT.forEach(f => {
       for (let i = 0; i < 6; i++) { tondoRett(g, 180 + i * 195, 40, 170, 170, 14); g.fill(); }
       tondoRett(g, 1220, 40, 150, 380, 10); g.fill();                       // porta anteriore
       g.fillStyle = '#0a1220'; g.font = '900 64px ' + FT; g.textAlign = 'center'; g.fillText('SCUOLABUS', 620, 320);
-      g.fillStyle = '#15803d'; g.fillRect(560, 40, 140, 30); g.fillStyle = '#fff'; g.font = '700 18px ' + FM; g.fillText('USCITA DI EMERGENZA', 630, 62);
       g.fillStyle = '#0a1220'; g.fillRect(0, h - 40, w, 40);
     });
   }
@@ -555,7 +561,7 @@ SOTT.forEach(f => {
     const cab = new THREE.Mesh(new THREE.BoxGeometry(1.6, 2.0, 2.2), tinta(0xe5e7eb, { metalness: .2, roughness: .4 })); cab.position.set(2.8, 1.5, 0); g.add(cab);
     const vetroC = new THREE.Mesh(new THREE.BoxGeometry(.05, .8, 1.9), tinta(0x1b2a3d, { roughness: .15 })); vetroC.position.set(3.62, 1.95, 0); g.add(vetroC);
     const telaioC = new THREE.Mesh(new THREE.BoxGeometry(7, .3, 1.8), tinta(0x22262c)); telaioC.position.y = .65; g.add(telaioC);
-    const cisterna = new THREE.Mesh(new THREE.CylinderGeometry(1.0, 1.0, 4.9, 40), tinta(0xcfd5dc, { metalness: .7, roughness: .25 })); cisterna.rotation.z = Math.PI / 2; cisterna.position.set(-.75, 1.85, 0); g.add(cisterna);
+    const cisterna = new THREE.Mesh(new THREE.CylinderGeometry(1.0, 1.0, 4.9, 40), tinta(0xcfd5dc, { metalness: .35, roughness: .7 })); cisterna.rotation.z = Math.PI / 2; cisterna.position.set(-.75, 1.85, 0); g.add(cisterna);
     [3, 0, -2.4].forEach(x => [1, -1].forEach(z => { const r = new THREE.Mesh(new THREE.CylinderGeometry(.5, .5, .32, 24), tinta(0x15171b, { roughness: .9 })); r.rotation.x = Math.PI / 2; r.position.set(x, .5, z * .95); g.add(r); }));
     const pAnt = new THREE.Mesh(new THREE.PlaneGeometry(.5, .37), base(0xffffff, { map: pannelloArancione('33', '1203') })); pAnt.position.set(3.61, .95, 0); pAnt.rotation.y = Math.PI / 2; g.add(pAnt);
     const pLat = new THREE.Mesh(new THREE.PlaneGeometry(.6, .44), base(0xffffff, { map: pannelloArancione('33', '1203') })); pLat.position.set(-.75, 1.85, 1.01); g.add(pLat);
@@ -574,6 +580,9 @@ SOTT.forEach(f => {
   const autoE = auto(0xf1f5f9); autoE.gruppo.position.set(XE, 0, 0); scena.add(autoE.gruppo); alone(XE, 0, 3.4);
   const autoG = auto(0xb91c1c); autoG.gruppo.position.set(XG, 0, 0); scena.add(autoG.gruppo); alone(XG, 0, 3.4);
   scena.updateMatrixWorld(true);                             // le posizioni calcolate qui sotto usano le matrici dei mezzi
+  { const nastro = (z, h, y, c, o) => { const m = new THREE.Mesh(new THREE.PlaneGeometry(320, h), base(c, { transparent: true, opacity: o, depthWrite: false })); m.rotation.x = -Math.PI / 2; m.position.set(20, y, z); m.renderOrder = h > 1 ? -50 : -49; scena.add(m); };
+    nastro(-1.9, 7.6, .003, 0x2b3a55, .55); nastro(1.75, .12, .006, 0xe5e7eb, .8); nastro(-5.55, .12, .006, 0xe5e7eb, .8);
+    for (let x = -80; x < 120; x += 4) { const m = new THREE.Mesh(new THREE.PlaneGeometry(2, .12), base(0xe5e7eb, { transparent: true, opacity: .7, depthWrite: false })); m.renderOrder = -49; m.rotation.x = -Math.PI / 2; m.position.set(x, .006, -1.9); scena.add(m); } }
   // spina di ricarica dell'elettrica e scritta GPL sul baule
   const presa = new THREE.Mesh(new THREE.BoxGeometry(.18, .14, .03), base(0x22c55e)); presa.position.set(-1.6, .75, .96); autoE.carro.add(presa);
   // pacco batteria dell'elettrica: celle in griglia sotto il pianale
@@ -585,25 +594,29 @@ SOTT.forEach(f => {
     c.position.set(-1.3 + i * .37, .14, -.56 + j * .37); pacco.add(c); celle.push({ m: c, ordine: hash(i * 3.7 + j * 1.3) * .5 + (Math.abs(i - 5) + Math.abs(j - 1)) * .22 });
   }
   // serbatoio toroidale del GPL nel vano ruota di scorta, con valvola
-  const serb = new THREE.Group(); serb.position.set(-1.85, .9, 0); autoG.carro.add(serb);
+  const serb = new THREE.Group(); serb.position.set(-1.87, .645, 0); autoG.carro.add(serb);
   const toro = new THREE.Mesh(new THREE.TorusGeometry(.26, .13, 16, 40), tinta(0xd1d5db, { metalness: .7, roughness: .25 })); toro.rotation.x = Math.PI / 2; serb.add(toro);
   const valvola = new THREE.Mesh(new THREE.BoxGeometry(.16, .1, .12), tinta(0xf59e0b, { metalness: .6 })); valvola.position.set(.2, .1, 0); serb.add(valvola);
   const sfiato = M3.particelle({ tipo: 'fumo', centro: [XG - 1.65, .9, 0], dimensioni: [.12, .5, .12], numero: 10, dimensione: .08, velocita: .5, colore: '#e2e8f0', opacita: .35, seme: 77 });
   scena.add(sfiato.oggetto);
   // estintori: piccolo in auto (baule), quello dello scuolabus, quello dell'uso in auto
-  const estAuto = estintore('polvere'); estAuto.gruppo.scale.setScalar(.55); estAuto.gruppo.rotation.z = Math.PI / 2; estAuto.gruppo.position.set(XA - 1.75, .95, .1); scena.add(estAuto.gruppo);
-  const fascia = new THREE.Mesh(new THREE.TorusGeometry(.1, .012, 8, 24), tinta(0x0a1220)); fascia.rotation.y = Math.PI / 2; fascia.position.set(XA - 1.95, .95, .1); scena.add(fascia);
-  const estCofano = estintore('polvere'); estCofano.gruppo.scale.setScalar(.75); estCofano.gruppo.position.set(XA + 3.0, 0, 1.25); estCofano.gruppo.rotation.y = 2.3; scena.add(estCofano.gruppo);
+  const estAuto = estintore('polvere'); estAuto.gruppo.scale.setScalar(.55); estAuto.gruppo.rotation.z = Math.PI / 2; estAuto.gruppo.position.set(XA - 1.72, .635, .1); scena.add(estAuto.gruppo);
+  const fascia = new THREE.Mesh(new THREE.TorusGeometry(.1, .012, 8, 24), tinta(0x0a1220)); fascia.rotation.y = Math.PI / 2; fascia.position.set(XA - 1.84, .635, .1); scena.add(fascia);
+  const fascia2 = fascia.clone(); fascia2.position.x = XA - 2.02; scena.add(fascia2);
+  const staffa = new THREE.Mesh(new THREE.BoxGeometry(.4, .02, .3), metallo()); staffa.position.set(XA - 1.93, .53, .1); scena.add(staffa);
   const estBus = estintore('polvere'); estBus.gruppo.scale.setScalar(.75); scena.add(estBus.gruppo);
   const posBus0 = bus.punto(bus.L2 - .55, .5, .87), posBus1 = bus.punto(-bus.L2 - .2, 0, 2.6);
   // persone
   const autista = persona(0x334155);
   const PASS = [0xf97316, 0x22c55e, 0xa855f7, 0x0ea5e9, 0xeab308, 0x14b8a6].map(c => persona(c));
-  // braccia del passeggero che usa l'estintore: una mano sulla leva, l'altra sulla manichetta
+  // braccia del passeggero che usa l'estintore: uno verso la leva, l'altro con la manichetta
   const braccia = [0, 1].map(() => {
-    const m = new THREE.Mesh(new THREE.CapsuleGeometry(.045, 1, 4, 10), tinta(0x14b8a6, { roughness: .7 }));
+    const m = new THREE.Mesh(new THREE.CapsuleGeometry(.045, 1, 4, 10), tinta(0xf8fafc, { roughness: .7 }));
     m.visible = false; scena.add(m); return m;
   });
+  const manichetta = new THREE.Mesh(new THREE.BufferGeometry(), nero()), lancia = new THREE.Mesh(new THREE.CylinderGeometry(.03, .018, .22, 14), nero()), puntaL = new THREE.Vector3();
+  manichetta.frustumCulled = false; manichetta.visible = lancia.visible = false; scena.add(manichetta, lancia);
+  estBus.spina.traverse(o => { if (o.isMesh) o.material = new THREE.MeshBasicMaterial({ color: 0xffe27a }); });   // chiara: deve vedersi mentre esce
   const _sp = new THREE.Vector3(), _mn = new THREE.Vector3(), _ax = new THREE.Vector3(0, 1, 0);
   function braccio(m, spalla, mano) {          // capsula dalla spalla alla mano
     const d = spalla.distanceTo(mano);
@@ -611,24 +624,24 @@ SOTT.forEach(f => {
     m.scale.set(1, Math.max(d - .09, .01), 1);
     m.quaternion.setFromUnitVectors(_ax, _mn.copy(mano).sub(spalla).normalize());
   }
-  const SEDILI = [[.6, 0], [-.6, 0], [.6, 1], [-.6, 2], [.6, 3], [-.6, 4]].map(([z, i]) => bus.punto(bus.L2 - 2.2 - i * .95, .1, z));
+  const SEDILI = [[.6, 0], [-.6, 0], [.6, 1], [-.6, 2], [.6, 3], [-.6, 4]].map(([z, i]) => bus.punto(bus.L2 - 2.2 - i * .95, .45, z));
   const guidatoreA = persona(0x475569), passeggeroA = persona(0xf97316);
   const camionista = persona(0x475569), guidatoreE = persona(0x0ea5e9);
+  const adulto = persona(0xf8fafc);                          // chi è formato e usa l'estintore: un adulto, mai uno dei passeggeri
   // fuochi
   const fuocoCofano = fuoco(autoA.punto(1.5, .82, 0), { larghezza: .45, altezza: .5, numero: 10 });
   const fuocoBus = fuoco(bus.punto(-bus.L2 - .25, .7, 0), { larghezza: .7, altezza: .8, numero: 12 });
-  const fuocoTir = fuoco(tir.punto(-2.4, .6, .9), { larghezza: .8, altezza: 1.0, numero: 12 });
-  const fuocoE = fuoco(autoE.punto(0, .3, 0), { larghezza: 2.4, altezza: 1.1, numero: 14, scintille: 90 });
-  const fuocoG = fuoco(autoG.punto(-1.0, .9, 0), { larghezza: .9, altezza: .9, numero: 12 });
+  const fuocoTir = fuoco(tir.punto(-2.4, .35, 1.35), { larghezza: .8, altezza: 1.0, numero: 12 });
+  const fuocoE = fuoco(autoE.punto(0, .3, 0), { larghezza: 2.4, lingua: .8, altezza: 1.1, numero: 24, scintille: 90 });
+  const fuocoE2 = fuoco(autoE.punto(0, .12, 1.22), { larghezza: 2.6, lingua: .75, prof: .12, altezza: 1.15, numero: 24 });
+  const fuocoG = fuoco(autoG.punto(-1.9, .6, .62), { larghezza: .42, altezza: .8, numero: 14 });
   // pozza di carburante e vapori
-  const pozza = new THREE.Mesh(new THREE.CircleGeometry(.9, 40), tinta(0x2a1f0a, { roughness: .05, metalness: .3, transparent: true, opacity: .85 }));
+  const pozza = new THREE.Mesh(new THREE.CircleGeometry(.9, 40), tinta(0x2a1f0a, { roughness: .05, metalness: .3, transparent: true, opacity: .85, depthWrite: false })); pozza.renderOrder = -46;
   pozza.rotation.x = -Math.PI / 2; pozza.position.set(XA + .8, .012, 1.2); scena.add(pozza);
   const vapori = M3.particelle({ tipo: 'fumo', centro: [XA + .8, .3, 1.2], dimensioni: [1.4, .5, 1.0], numero: 22, dimensione: .35, velocita: .08, colore: '#c8d4e4', opacita: .4, seme: 31 });
   scena.add(vapori.oggetto);
   // getti
-  const gettoCofano = getto({ colore: 0xf1e7c6, dimensione: .05, velocita: 1.4, opacita: .8 });
   const gettoBus = getto({ colore: 0xf1e7c6, dimensione: .06, velocita: 1.4, opacita: .8 });
-  const gettoE = getto({ colore: 0xf1e7c6, dimensione: .06, velocita: 1.4, opacita: .8 });
   const nubeBus = nube({ colore: 0xe9e1c8, opacita: .5, numero: 22 });
   // frecce sul terreno: via dal camion, vento alle spalle
   const viaTir = freccia(0x22c55e); viaTir.position.set(XC + .6, .01, 2.5); viaTir.rotation.y = -.5;
@@ -647,23 +660,27 @@ SOTT.forEach(f => {
   chiave(S(0) + 9.4, [XB, 1.4, 0], 18, 12, ORIZ ? 4.4 : 4.0, { passa: true });
   chiave(E(0) - .2, [XA, .9, 0], 32, 16, RA);
   // 1 fermati e scendi: giro attorno all'auto
-  chiave(S(1) + 3.2, [XA - .5, .7, 1.8], 22, 20, ORIZ ? 3.8 : 3.6);
-  chiave(E(1) - .1, [XA - .5, .7, 1.8], 22, 20, ORIZ ? 3.8 : 3.6);
-  // 2 il cofano: zoom sulla fessura
-  chiave(S(2) + MV + .4, [XA + 2.1, .65, .7], -38, 20, ORIZ ? 2.0 : 1.9);
-  chiave(E(2) - .1, [XA + 2.1, .65, .7], -38, 20, ORIZ ? 2.0 : 1.9);
+  chiave(S(1) + 3.2, [XA - .8, .7, 3.0], 24, 20, ORIZ ? 4.9 : 4.6);
+  chiave(E(1) - .1, [XA - .8, .7, 3.0], 24, 20, ORIZ ? 4.9 : 4.6);
+  // 2 il cofano resta chiuso: prima il muso dell'auto, poi le persone che si allontanano
+  chiave(S(2) + MV, [XA + 1.2, .75, .6], -24, 18, ORIZ ? 2.6 : 2.4);
+  chiave(parola(2, 'allontanati') - .2, [XA + 1.2, .75, .6], -24, 18, ORIZ ? 2.6 : 2.4);
+  chiave(parola(2, 'allontanati') + 1.0, [XA - 1.6, .7, 5.8], 52, 22, ORIZ ? 7.6 : 7.0);
+  chiave(E(2) - .1, [XA - 1.6, .7, 5.8], 52, 22, ORIZ ? 7.6 : 7.0);
   // 3 benzina e diesel: la pozza sotto il veicolo, dall'alto
   chiave(S(3) + MV + .4, [XA + .8, .3, 1.4], -14, 34, ORIZ ? 2.0 : 1.9);
   chiave(E(3) - .1, [XA + .8, .3, 1.4], -14, 34, ORIZ ? 2.0 : 1.9);
   // 4 l'estintore fissato nel baule
-  chiave(S(4) + MV + .4, [XA - 1.8, 1.0, .1], 70, 32, ORIZ ? .85 : .8);
-  chiave(E(4) - .1, [XA - 1.8, 1.0, .1], 70, 32, ORIZ ? .85 : .8);
+  chiave(S(4) + MV + .4, [XA - 1.85, .8, .1], 70, 46, ORIZ ? .85 : .8);
+  chiave(E(4) - .1, [XA - 1.85, .8, .1], 70, 46, ORIZ ? .85 : .8);
   // 5 scuolabus: arrivo con giro, poi l'interno a parete aperta
   chiave(S(5) + 2.4, [XB + 1.0, 1.3, .3], -28, 16, ORIZ ? 3.6 : 3.3);
   chiave(E(5) - .1, [XB + 1.0, 1.3, .3], -28, 16, ORIZ ? 3.6 : 3.3);
   // 6 evacuazione: più largo, si vede la porta e il lato
-  chiave(S(6) + 1.4, [XB + 1.5, 1.2, 1.4], -12, 20, ORIZ ? 4.4 : 4.1);
-  chiave(E(6) - .1, [XB + 1.5, 1.2, 1.4], -12, 20, ORIZ ? 4.4 : 4.1);
+  chiave(S(6) + 1.4, [XB + 2.6, 1.0, 4.4], -24, 24, ORIZ ? 7.0 : 6.6);
+  chiave(parola(6, 'vai') - .2, [XB + 2.6, 1.0, 4.4], -24, 24, ORIZ ? 7.0 : 6.6);
+  chiave(parola(6, 'vai') + 1.2, [XB + 3.6, .9, 6.4], -24, 24, ORIZ ? 9.0 : 8.6);
+  chiave(E(6) - .1, [XB + 3.6, .9, 6.4], -24, 24, ORIZ ? 9.0 : 8.6);
   // 7 l'estintore sul fuoco in coda
   chiave(S(7) + MV, [XB - bus.L2 + .4, .9, 1.6], 38, 16, ORIZ ? 3.3 : 3.1);
   // poi vicino a chi usa l'estintore: spina, base delle fiamme, leva
@@ -677,14 +694,14 @@ SOTT.forEach(f => {
   chiave(S(9) + 2.4, [XE, .9, 0], 24, 26, ORIZ ? 3.0 : 2.8);
   chiave(E(9) - .1, [XE, .9, 0], 24, 26, ORIZ ? 3.0 : 2.8);
   // 10 vento alle spalle: dall'alto
-  chiave(S(10) + MV, [XE + 1.0, .5, 2.0], 0, 48, ORIZ ? 3.8 : 3.6);
-  chiave(E(10) - .1, [XE + 1.0, .5, 2.0], 0, 48, ORIZ ? 3.8 : 3.6);
+  chiave(S(10) + MV, [XE + 1.2, .5, 5.0], 0, 46, ORIZ ? 6.6 : 6.2);
+  chiave(E(10) - .1, [XE + 1.2, .5, 5.0], 0, 46, ORIZ ? 6.6 : 6.2);
   // 11 GPL e metano: zoom sul serbatoio dal baule aperto
   chiave(S(11) + 2.2, [XG - 1.7, .8, 0], 70, 48, ORIZ ? 1.9 : 1.8);
   chiave(E(11) - .1, [XG - 1.7, .8, 0], 70, 48, ORIZ ? 1.9 : 1.8);
   // 12 chiusura: tutta la fila dall'alto
-  chiave(S(12) + 2.2, [XC - 1, .8, 0], 0, 34, ORIZ ? 11 : 13);
-  chiave(TOTAL, [XC - 1, .8, 0], 0, 34, ORIZ ? 11 : 13);
+  chiave(S(12) + 2.2, [XC - 1, .8, 0], 0, 34, ORIZ ? 11 : 20.5);
+  chiave(TOTAL, [XC - 1, .8, 0], 0, 34, ORIZ ? 11 : 20.5);
   const cam = M3.telecamera(camera, K, {});
 
   /* ================================================================ SCHEDE */
@@ -692,22 +709,26 @@ SOTT.forEach(f => {
   const scheda = (id, titolo, sotto, punto, verso, inizio, fine, colore) => SCH.push({ id, titolo, sotto, punto, verso, inizio, fine, colore });
   const vs = (dx, dy) => ORIZ ? { dx: dx * 1.4, dy: dy * .7 } : { dx, dy };
   scheda('frecce', 'Quattro frecce', 'E MOTORE SPENTO', () => autoA.punto(-2.3, .62, .86), vs(-160, -230), parola(1, 'frecce') - .2, parola(1, 'lontano') - .1, '#f59e0b');
-  scheda('lontano', 'Tutti fuori', 'LONTANO DAL TRAFFICO', () => passeggeroA.position.clone().add(new THREE.Vector3(0, 1.5, 0)), vs(150, -200), parola(1, 'lontano'), parola(1, 'chiama') - .25);
+  scheda('lontano', 'Tutti fuori', 'LONTANO DAL TRAFFICO', () => passeggeroA.position.clone().add(new THREE.Vector3(0, .85, 0)), vs(150, -200), parola(1, 'lontano'), parola(1, 'chiama') - .25);
   scheda('112a', 'Chiama il 112', 'NUMERO UNICO DI EMERGENZA', null, null, parola(1, 'chiama') - .1, E(1) - .2, '#ef4136');
-  scheda('fessura', 'Cofano appena sollevato', "L'ARIA RAVVIVA LE FIAMME", () => autoA.punto(2.2, .9, 0), vs(-160, -240), parola(2, 'sollevalo') - .2, E(2) - .4);
+  scheda('cofano', 'Non aprire il cofano', "L'ARIA RAVVIVA LE FIAMME", () => autoA.punto(1.6, .9, 0), vs(-160, -240), parola(2, 'cofano') + .15, parola(2, 'allontanati') - .5, '#ef4136');
+  scheda('viaA', "Lontano dall'auto", 'E DAL TRAFFICO, POI 112', () => guidatoreA.position.clone().add(new THREE.Vector3(0, .85, 0)), vs(150, -230), parola(2, 'allontanati') + 1.05, parola(2, 'estintore') - .2);
+  scheda('formato', "L'estintore solo a chi è formato", 'FIAMME PICCOLE, VIA DI FUGA LIBERA', null, null, parola(2, 'estintore') + .1, E(2) - .3, '#f59e0b');
   scheda('scintilla', 'Non accendere niente', 'I VAPORI PRENDONO FUOCO', () => new THREE.Vector3(XA + .8, .05, 1.2), vs(170, -260), parola(3, 'accendere') - .2, E(3) - .4, '#ef4136');
-  scheda('fissato', 'Estintore fissato', 'NIENTE OGGETTI LIBERI', () => new THREE.Vector3(XA - 1.75, 1.0, .1), vs(-140, -250), parola(4, 'fissalo') - .2, E(4) - .4);
+  scheda('fissato', 'Estintore fissato', 'NIENTE OGGETTI LIBERI', () => new THREE.Vector3(XA - 1.93, .73, .1), vs(-140, -250), parola(4, 'fissalo') - .2, E(4) - .4);
   scheda('dovebus', "Dov'è l'estintore", 'GUARDALO QUANDO SALI', () => posBus0.clone().add(new THREE.Vector3(0, .35, 0)), vs(150, -260), parola(5, 'guarda') - .1, parola(5, 'uscite') - .1);
-  scheda('uscite', 'Uscite di emergenza', 'E MARTELLETTO PER IL VETRO', () => bus.punto(bus.L2 - 2.7, 1.95, bus.Wb / 2 - .1), vs(-150, -250), parola(5, 'uscite'), E(5) - .4, '#15803d');
-  scheda('fuori', 'Prima fate scendere tutti', 'POI SI PENSA AL FUOCO', null, null, parola(6, 'scendere') - .1, E(6) - .3, '#15803d');
+  scheda('uscite', 'Uscite di emergenza', 'E MARTELLETTO PER IL VETRO', () => bus.punto(1.19, 2.3, bus.Wb / 2 + .06), vs(-150, -250), parola(5, 'uscite'), E(5) - .4, '#15803d');
+  scheda('fuori', 'Aiuta a far scendere tutti', 'SOLO SE PUOI FARLO SENZA RISCHI', null, null, parola(6, 'scendere') - .1, parola(6, 'vai') - .25, '#15803d');
+  scheda('112b', 'Lontano dal mezzo', 'CHIAMA IL 112 E NON RISALIRE', null, null, parola(6, 'vai') + 1.25, E(6) - .2, '#ef4136');
   scheda('passi', 'Spina, base, leva', 'GETTI BREVI', () => estBus.testa(), vs(-160, -240), parola(7, 'spina') - .1, parola(7, 'cala') - .2);
-  scheda('scendi', 'Non si spegne? Lascia perdere', 'ALLONTANATI CON GLI ALTRI', () => estBus.testa(), vs(-160, -240), parola(7, 'cala') - .1, E(7) - .3, '#ef4136');
-  scheda('panno', 'Pannello arancione', 'MERCI PERICOLOSE', () => tir.punto(-.75, 1.85, 1.02), vs(140, -240), parola(8, 'arancione') - .3, parola(8, 'fuoco') - .2, '#f59e0b');
+  scheda('scendi', 'Non si spegne? Lascia perdere', 'ALLONTANATI', () => bus.punto(-bus.L2 - .25, 1.15, 0), vs(150, -230), parola(7, 'cala') - .1, E(7) - .3, '#ef4136');
+  scheda('panno', 'Pannello arancione', 'MERCI PERICOLOSE', () => tir.punto(-.47, 2.06, 1.02), vs(140, -240), parola(8, 'arancione') - .3, parola(8, 'fuoco') - .2, '#f59e0b');
   scheda('viatir', 'Non avvicinarti', 'ALLONTANATI E CHIAMA IL 112', () => tir.punto(-2.4, 1.2, .9), vs(160, -260), parola(8, 'avvicinarti') - .2, E(8) - .3, '#ef4136');
-  scheda('litio', 'Batteria al litio', 'PUÒ RIACCENDERSI ORE DOPO', () => autoE.punto(0, .45, .8), vs(-160, -260), parola(9, 'litio') - .2, E(9) - .4, '#ef4136');
-  scheda('ventosp', 'Vento alle spalle', "DI' CHE È UN'AUTO ELETTRICA", () => guidatoreE.position.clone().add(new THREE.Vector3(0, 1.5, 0)), vs(150, -230), parola(10, 'vento') - .1, E(10) - .3);
-  scheda('valvola', 'Valvola di sicurezza', 'SERBATOIO GPL O METANO', () => autoG.punto(-1.65, .72, 0), vs(-150, -250), parola(11, 'valvole') - .2, parola(11, 'fiamme') - .1);
-  scheda('viag', 'Non provare a spegnere', 'ALLONTANATI E CHIAMA IL 112', () => autoG.punto(-1.3, 1.2, 0), vs(-150, -250), parola(11, 'fiamme'), E(11) - .3, '#ef4136');
+  scheda('litio', 'Batteria al litio', "SOTTO IL PIANALE DELL'AUTO", () => autoE.punto(0, .45, .8), vs(-160, -260), parola(9, 'litio') - .2, parola(9, 'estintore') - .2, '#ef4136');
+  scheda('nonspegnere', 'Non provare a spegnerla', "L'ESTINTORE NON BASTA", () => autoE.punto(0, .45, .8), vs(-160, -260), parola(9, 'estintore') - .1, E(9) - .4, '#ef4136');
+  scheda('ventosp', 'Vento alle spalle', "DI' CHE È UN'AUTO ELETTRICA", () => guidatoreE.position.clone().add(new THREE.Vector3(0, .85, 0)), vs(150, -230), parola(10, 'vento') - .1, E(10) - .3);
+  scheda('valvola', 'Valvola di sicurezza', 'SERBATOIO GPL O METANO', () => valvola.getWorldPosition(new THREE.Vector3()), vs(-150, -250), parola(11, 'valvole') - .2, parola(11, 'fiamme') - .1);
+  scheda('viag', 'Non provare a spegnere', 'ALLONTANATI E CHIAMA IL 112', () => autoG.punto(-1.9, .98, .62), vs(-190, -270), parola(11, 'provare') - .2, E(11) - .3, '#ef4136');
   scheda('fine', 'Protezione Civile', 'GRUPPO COMUNALE · GENZANO DI ROMA', null, null, S(12) + 2.4, TOTAL + 1);
   const PROBLEMI_TEMPI = M3.controllaTempi(cam, SCH.map(s => ({ id: s.id, inizio: s.inizio, fine: s.fine })), []);
   PROBLEMI_TEMPI.forEach(p => console.warn('Controllo tempi:', p.chi.join(', '), '·', p.dettagli));
@@ -726,25 +747,17 @@ SOTT.forEach(f => {
     // --- auto a benzina: frecce, persone che scendono, cofano, getto
     autoA.frecce(t, t > parola(1, 'frecce') - .2 && t < E(4));
     const fumoCof = fin(t, S(0) + 9, E(3), .8, 1.0);
-    const accesoA = fin(t, S(1) + .6, E(2) + .5, .8, 1.0) * mix(1, .25, ease.morbida(prog(t, parola(2, 'spruzza'), 2.2)));
+    const accesoA = fin(t, S(1) + .6, E(2) + .5, .8, 1.0) ;
     fuocoCofano.aggiorna(t, k <= 3 ? accesoA * .8 : 0, k <= 3 ? .5 * fumoCof : 0);
-    const apre = ease.morbida(prog(t, parola(2, 'sollevalo') - .1, .8)) * (1 - ease.morbida(prog(t, E(2) + .3, .6)));
-    autoA.cofano.rotation.z = .12 * apre;
     // persone: dal posto in auto a 3 m dalla strada (lato +z, lontano dal traffico)
     const scesi = ease.morbida(prog(t, parola(1, 'scendere') - .2, 2.2));
-    const pDa1 = autoA.punto(.0, 0, 1.2), pA1 = autoA.punto(-1.8, 0, 4.2), pDa2 = autoA.punto(-.9, 0, 1.2), pA2 = autoA.punto(-2.7, 0, 4.0);
+    const pDa1 = autoA.punto(.0, 0, 1.2), pA1 = autoA.punto(-1.8, 0, 8.0), pDa2 = autoA.punto(-.9, 0, 1.2), pA2 = autoA.punto(-2.9, 0, 7.7);
     segui(guidatoreA, pDa1, pA1, scesi); segui(passeggeroA, pDa2, pA2, scesi);
+    // poi ancora più lontano, mentre il cofano resta chiuso
+    const oltre = ease.morbida(prog(t, parola(2, 'allontanati') - .1, 2.4));
+    guidatoreA.position.lerp(autoA.punto(-3.2, 0, 12.4), oltre); passeggeroA.position.lerp(autoA.punto(-4.5, 0, 12.0), oltre);
+    [guidatoreA, passeggeroA].forEach(q => { q.rotation.y = oltre > .02 && oltre < .98 ? 0 : Math.PI * (oltre >= .98 ? 1 : 0); });
     guidatoreA.visible = passeggeroA.visible = t > parola(1, 'scendere') - .3 && t < E(4);
-    // l'estintore accanto all'auto: il guidatore lo porta al cofano
-    const vaCof = ease.morbida(prog(t, S(2) + .2, 1.2));
-    estCofano.gruppo.position.copy(autoA.punto(mix(-1.8, 2.75, vaCof), 0, mix(4.0, 1.35, vaCof)));
-    estCofano.gruppo.visible = t > S(2) && t < E(2) + .5;
-    if (t > S(2) && t < E(2) + .5) { guidatoreA.position.copy(estCofano.gruppo.position).add(_v.set(.1, 0, .45)); guarda(guidatoreA, guidatoreA.position, autoA.punto(1.7, 0, 0)); }
-    else guidatoreA.rotation.y = 0;
-    const tSpruzzo = parola(2, 'spruzza') - .1;
-    const gC = fin(t, tSpruzzo, tSpruzzo + 2.6, .2, .3) * (t < E(2) + .5 ? 1 : 0);
-    estCofano.leva.rotation.z = mix(-0.22, 0.03, gC);
-    gettoCofano.aggiorna(t, gC, estCofano.punta(), autoA.punto(1.7, .84, .2).add(_v.set(0, 0, .12 * Math.sin(t * 3))), .2, 0);
     // pozza e vapori
     const pz = ease.morbida(prog(t, S(3) + .3, 1.6)) * (1 - prog(t, E(3) + .2, .6));
     pozza.scale.setScalar(Math.max(pz, .001)); pozza.visible = pz > .01;
@@ -752,67 +765,72 @@ SOTT.forEach(f => {
     // baule aperto con l'estintore fissato
     const bauleU = ease.morbida(prog(t, S(4) + .4, 1.2)) * (1 - ease.morbida(prog(t, E(4) + .2, .6)));
     autoA.baule.rotation.z = -1.25 * bauleU;
-    estAuto.gruppo.visible = fascia.visible = t > S(4) - .2 && t < E(4) + 1;
+    estAuto.gruppo.visible = fascia.visible = fascia2.visible = staffa.visible = t < E(4) + 3;
     // --- scuolabus: parete aperta, persone sedute, evacuazione, estintore usato
     const ghost = ease.morbida(prog(t, S(5) + 2.2, 1.2));
     bus.vicino.material.opacity = 1 - .9 * ghost; bus.vicino.material.depthWrite = ghost < .5;
     const busFuoco = fin(t, S(6) + .4, E(7) + .5, 1.0, .8);
     const tEsci = parola(6, 'scendere') - .2;
-    const porta = bus.punto(bus.L2 - .45, 0, bus.Wb / 2 + .4), fuori = bus.punto(bus.L2 + 1.2, 0, 4.2);
+    const porta = bus.punto(bus.L2 - .45, 0, bus.Wb / 2 + .4), fuori = bus.punto(bus.L2 + 3.2, 0, 9.6), uV = ease.morbida(prog(t, parola(6, 'vai') - .1, 3.4)), attesa = bus.punto(bus.L2 + .9, 0, 6.2).lerp(bus.punto(bus.L2 + 3.4, 0, 10.6), uV);
+    const tratti = (o, u, P) => { const n = P.length - 1, d = []; let L0 = 0; for (let q = 0; q < n; q++) { d.push(P[q].distanceTo(P[q + 1])); L0 += d[q]; } let x = clamp(u) * L0, q = 0; while (q < n - 1 && x > d[q]) { x -= d[q]; q++; } o.position.lerpVectors(P[q], P[q + 1], clamp(x / d[q])); };
     PASS.forEach((p, i) => {
-      const u = prog(t, tEsci + i * .55, 2.4);
-      const seduto = SEDILI[i];
-      if (u <= 0) { p.position.copy(seduto); p.scale.setScalar(.8); }
-      else if (u < .55) { segui(p, seduto, porta, ease.morbida(u / .55)); p.scale.setScalar(.8); }
-      else { segui(p, porta, fuori.clone().add(_v.set(-i * .55, 0, (i % 2) * .45)), ease.morbida((u - .55) / .45)); p.scale.setScalar(.8); }
+      const u = prog(t, tEsci + i * .5, 3.4);
+      const seduto = SEDILI[i], corr = bus.punto(0, .45, 0);
+      tratti(p, ease.morbida(u), [seduto, corr.clone().setX(seduto.x), bus.punto(bus.L2 - .45, .45, 0), porta, fuori.clone().add(_v.set(-i * .55, 0, (i % 2) * .45))]); p.scale.setScalar(.8);
+      if (uV > 0) p.position.add(_v.set(2.6 * uV, 0, 4.2 * uV));
       p.visible = t > S(5) - .3 && t < E(7) + .3;
     });
-    // l'autista resta al posto (non può intervenire)
-    autista.position.copy(bus.punto(bus.L2 - .9, .2, -.55)); autista.scale.setScalar(.8); autista.visible = PASS[0].visible;
+    // l'autista non può intervenire: esce per ultimo, accompagnato dall'adulto
+    const uAut = prog(t, tEsci + 3.0, 3.6), postoAut = bus.punto(bus.L2 - .9, .45, -.55); autista.scale.setScalar(.95); autista.visible = PASS[0].visible;
+    tratti(autista, ease.morbida(uAut), [postoAut, bus.punto(bus.L2 - .45, .45, 0), porta, fuori.clone().add(_v.set(-.4, 0, 1.3))]); if (uV > 0) autista.position.add(_v.set(2.6 * uV, 0, 4.2 * uV));
     // martelletto che si stacca e il vetro che si incrina (segnale)
     const tMart = parola(6, 'martelletto') - .2;
     const mU = fin(t, tMart, tMart + 2.2, .3, .6);
     bus.martelli[0].position.z = bus.Wb / 2 - .12 + .25 * mU; bus.martelli[0].rotation.x = .6 * mU;
     // estintore dal supporto alla coda del bus, poi il getto
-    const tSgancia = parola(7, 'sgancia') - .1;
-    const sp = ease.morbida(prog(t, tSgancia, 1.6));
-    estBus.gruppo.position.lerpVectors(posBus0, posBus1, sp); estBus.gruppo.rotation.y = mix(0, 2.6, sp);
+    const tSgancia = S(7) + .2;
+    const sp = ease.morbida(prog(t, tSgancia, 2.0)), tPrende = tEsci + 2.2, pr = ease.morbida(prog(t, tPrende, 1.0)), po = ease.morbida(prog(t, tPrende + 1.0, 1.6));
+    const sosp = .38, soccorre = adulto;
+    // l'adulto aspetta alla porta, riceve l'estintore e si allontana; poi si avvicina alla coda restando fuori
+    const aPorta = bus.punto(bus.L2 - .2, 0, bus.Wb / 2 + 1.1), posUso = posBus1.clone().add(_v.set(.25, 0, .35)); posUso.y = 0;
+    soccorre.scale.setScalar(1); soccorre.visible = t > S(6) + .1 && t < E(7) + .3;
+    soccorre.position.lerpVectors(aPorta, attesa, po); if (t < tPrende) soccorre.position.lerpVectors(bus.punto(bus.L2 + 11, 0, 5.5), aPorta, ease.morbida(prog(t, S(6) + .1, tPrende - S(6) - .2))); if (sp > 0) soccorre.position.lerpVectors(attesa, posUso, sp);
+    const inMano = () => soccorre.position.clone().add(new THREE.Vector3(-.25, sosp, -.35));
+    if (pr <= 0) estBus.gruppo.position.copy(posBus0); else estBus.gruppo.position.lerpVectors(posBus0, inMano(), pr);
+    estBus.gruppo.rotation.y = mix(0, 2.6, Math.max(pr * .4, sp));
     estBus.gruppo.visible = t > S(5) - .5 && t < E(7) + .5;
-    estBus.spina.visible = t < parola(7, 'spina') + .6;
-    const soccorre = PASS[5];
-    // il passeggero tiene l'estintore: sollevato da terra, una mano sulla leva e una sulla manichetta
-    estBus.gruppo.position.y += .1 * sp;
-    // se il fuoco non cala: posa l'estintore e raggiunge gli altri
-    const tVia = parola(7, 'perdere') + .1, uVia = ease.morbida(prog(t, tVia, 2.2));
-    if (t > tSgancia) {
-      const posEst = estBus.gruppo.position.clone().add(_v.set(.2, 0, .3)); posEst.y = 0;
-      const posGr = fuori.clone().add(_v.set(-5 * .55, 0, .45)); posGr.y = 0;
-      soccorre.position.lerpVectors(posEst, posGr, uVia); soccorre.scale.setScalar(.85);
-      if (uVia > .02 && uVia < .98) guarda(soccorre, posEst, posGr); else guarda(soccorre, soccorre.position, bus.punto(-bus.L2, 0, 0));
-    }
-    if (uVia > 0) estBus.gruppo.position.y -= .1 * Math.min(1, uVia * 3);
-    const tiene = t > tSgancia + .2 && t < tVia && soccorre.visible && estBus.gruppo.visible;
-    braccia.forEach(m => { m.visible = tiene; });
+    const tVia = parola(7, 'perdere') + .1, giu = ease.morbida(prog(t, tVia, .9)), uVia = ease.morbida(prog(t, tVia + 1.3, 1.8)), rit = ease.morbida(prog(t, tVia + .9, .75));
+    if (giu > 0) { estBus.gruppo.position.copy(posUso).add(_v.set(-.25, mix(sosp, 0, giu), -.35)); soccorre.position.lerpVectors(posUso, attesa, uVia); }
+    // la spina è figlia dell'estintore: la quota di terra si calcola dopo averlo mosso, così resta ferma quando lui si abbassa
+    { const t0 = parola(7, 'spina') - .1, uS = prog(t, t0, .66), cad = Math.max(0, t - t0 - .62), alta = estBus.H + .1, terra = (.05 - estBus.gruppo.position.y) / estBus.gruppo.scale.y;
+      estBus.spina.position.set(-.035, Math.max(terra, alta - 4.9 * cad * cad), .42 * ease.morbida(uS) + .3 * clamp(cad / .45)); estBus.spina.scale.setScalar(1 + 2 * clamp((t - t0) * 4.5)); estBus.spina.visible = true; }
+    if (uVia > .02) guarda(soccorre, posUso, attesa); else if (sp > 0 && sp < .98) guarda(soccorre, attesa, posUso); else guarda(soccorre, soccorre.position, sp > 0 ? bus.punto(-bus.L2, 0, 0) : t < tPrende ? aPorta.clone().add(_v.set(0, 0, -2)) : bus.punto(bus.L2, 0, 30));
+    const bersB = bus.punto(-bus.L2 - .25, .5, 0).add(new THREE.Vector3(0, 0, .3 * Math.sin(t * 3)));
+    const tiene = pr >= 1 && t < tVia + 1.65 && soccorre.visible && estBus.gruppo.visible;
+    braccia.forEach(m => { m.visible = tiene; }); manichetta.visible = lancia.visible = tiene; estBus.tubo.visible = estBus.ugello.visible = !tiene;
     if (tiene) {
       soccorre.updateMatrixWorld(); estBus.gruppo.updateMatrixWorld();
-      braccio(braccia[0], soccorre.localToWorld(_sp.set(-.17, 1.02, .05)), estBus.mano());
-      const pn = estBus.punta(); braccio(braccia[1], soccorre.localToWorld(_sp.set(.17, 1.02, .05)), estBus.gruppo.localToWorld(new THREE.Vector3(0, 0, 0)).lerp(pn, .85));
+      { const ds = soccorre.localToWorld(new THREE.Vector3(-.19, .56, .03)); braccio(braccia[0], soccorre.localToWorld(_sp.set(-.17, 1.02, .05)), estBus.mano().lerp(ds, rit)); }
+      const sal = ease.morbida(prog(t, parola(7, 'punta') + .1, .7));   // il braccio della lancia sale dopo che la spina è uscita
+      const manoL = soccorre.localToWorld(_sp.set(mix(.22, .16, sal), mix(.58, .97, sal), mix(.2, .74, sal))).clone(); braccio(braccia[1], soccorre.localToWorld(_sp.set(.17, 1.02, .05)), manoL.clone().lerp(soccorre.localToWorld(new THREE.Vector3(.19, .56, .03)), rit)); manoL.lerp(estBus.punta(), rit);
+      const versoF = new THREE.Vector3(0, -1, 0).lerp(bersB.clone().sub(manoL).normalize(), sal).normalize(), att = estBus.attacco();
+      const c = new THREE.CatmullRomCurve3([att, att.clone().lerp(manoL, .35).add(new THREE.Vector3(0, -.22, 0)), manoL.clone().addScaledVector(versoF, -.16), manoL]);
+      manichetta.geometry.dispose(); manichetta.geometry = new THREE.TubeGeometry(c, 30, .016, 8);
+      lancia.position.copy(manoL).addScaledVector(versoF, .1); lancia.quaternion.setFromUnitVectors(_ax, versoF); puntaL.copy(manoL).addScaledVector(versoF, .22);
     }
     const tLevaB = parola(7, 'leva') - .1;
     const gB = fin(t, tLevaB, parola(7, 'cala') + .2, .2, .3);
     estBus.leva.rotation.z = mix(-0.22, 0.03, gB);
-    const bersB = bus.punto(-bus.L2 - .25, .45, 0).add(_v.set(0, 0, .3 * Math.sin(t * 3)));
-    gettoBus.aggiorna(t, gB, estBus.punta(), bersB, .28, 0);
+    gettoBus.aggiorna(t, gB, puntaL, bersB, .28, 0);
     nubeBus.aggiorna(t, gB * .8, bus.punto(-bus.L2 - .5, .6, .6), .7);
     const kBus = busFuoco * mix(1, .45, ease.morbida(prog(t, tLevaB + .3, 2.5)));
-    fuocoBus.aggiorna(t, k >= 6 && k <= 7 ? kBus : 0, k >= 6 && k <= 7 ? .5 : 0);
+    fuocoBus.aggiorna(t, kBus, .5 * busFuoco);
     // --- camion: fuoco alle ruote posteriori, il camionista si allontana
     const kT = fin(t, S(8) + 1.0, E(8) + .8, 1.0, .8) * (1 + .4 * ease.morbida(prog(t, parola(8, 'carico') - .2, 2)));
-    fuocoTir.aggiorna(t, k === 8 ? kT : 0, k === 8 ? .7 : 0);
-    const via = ease.morbida(prog(t, parola(8, 'allontanati') - .3, 2.6));
-    camionista.position.copy(tir.punto(mix(3.0, 6.5, via), 0, mix(1.6, 4.4, via))); guarda(camionista, tir.punto(3, 0, 1.6), tir.punto(6.5, 0, 4.4));
-    camionista.visible = k === 8;
-    viaTir.visible = k === 8 && t > parola(8, 'avvicinarti') - .2;
+    fuocoTir.aggiorna(t, kT, .7 * Math.min(1, kT));
+    { const U = prog(t, S(8) + .3, 4.6); tratti(camionista, ease.morbida(U), [tir.punto(2.9, .5, .2), tir.punto(3.0, .2, 1.5), tir.punto(4.0, 0, 2.6), (ORIZ ? tir.punto(10.5, 0, 7.0) : tir.punto(3.0, 0, 8.6))]); guarda(camionista, tir.punto(4, 0, 2.6), (ORIZ ? tir.punto(10.5, 0, 7.0) : tir.punto(3.0, 0, 8.6))); }
+    camionista.visible = t > S(8) && t < E(8) + .6;
+    viaTir.visible = false;
     viaTir.children[0].material.opacity = .45 + .45 * Math.abs(Math.sin(t * 3));
     // --- elettrica: carrozzeria che sale (vista esplosa), celle che si scaldano una dopo l'altra
     const su = ease.morbida(prog(t, parola(9, 'batteria') - .3, 1.2)) * (1 - ease.morbida(prog(t, E(9) - .4, .8)));
@@ -823,32 +841,35 @@ SOTT.forEach(f => {
       c.m.material.color.setHex(caldo > .5 ? 0xef4444 : 0x3b82f6);
       c.m.material.emissive.setRGB(caldo * .9, caldo * .25, 0);
     });
-    const tGettoE = parola(9, 'estintore') - .3;
-    const gE = fin(t, tGettoE, tGettoE + 1.8, .2, .3) * (k === 9 ? 1 : 0);
-    gettoE.aggiorna(t, gE, autoE.punto(1.6, .7, 2.4), autoE.punto(.3, .35, .6), .3, 0);
-    const kE = clamp(prog(t, parola(9, 'riaccendersi') - .6, .8)) * (k >= 9 && k <= 10 ? 1 : 0) * (1 - .6 * gE);
-    fuocoE.aggiorna(t, kE * .9, k >= 9 && k <= 10 ? .6 * kE : 0);
+    const kE = clamp(prog(t, parola(9, 'riaccendersi') - .6, .8)) * (1 - prog(t, E(10) + .1, .6));
+    { const q = kE * prog(t, E(9) - .6, .8); fuocoE.aggiorna(t, (kE - q) * .9, .6 * kE); fuocoE2.aggiorna(t, q, .5 * q); }
     // vento e persona che si allontana sopravento
     const vU = ease.morbida(prog(t, S(10) + .3, 2.8));
-    guidatoreE.position.copy(autoE.punto(mix(1.6, 2.6, vU), 0, mix(2.4, 5.2, vU))); guidatoreE.visible = k >= 9 && k <= 10;
+    guidatoreE.position.copy(autoE.punto(mix(2.0, 2.8, vU), 0, mix(5.5, 10.4, vU))); { const q = prog(t, S(10) + .1, .6) * (1 - prog(t, E(10) - .1, .4)); guidatoreE.visible = q > 0; guidatoreE.traverse(o => { if (o.material) { o.material.transparent = true; o.material.opacity = q; } }); }
     vento.forEach((f, i) => {
       const s = (t * .35 + i / 3) % 1;
-      f.position.copy(autoE.punto(1.0 + (i - 1) * 1.1, .02, 6.4 - s * 2.4)); f.rotation.y = Math.PI / 2;
-      f.children[0].material.opacity = (k === 10 ? 1 : 0) * Math.sin(Math.PI * s) * .9; f.visible = k === 10;
+      f.position.copy(autoE.punto(-1.5 + (i - 1) * 1.1, .02, 9.4 - s * 5.0)); f.rotation.y = Math.PI / 2;
+      f.children[0].material.opacity = prog(t, S(10) + .1, .6) * (1 - prog(t, E(10) - .1, .4)) * Math.sin(Math.PI * s) * .9; f.visible = t > S(10) && t < E(10) + .4;
     });
     // --- GPL: baule aperto, sfiato della valvola, fiamme che si avvicinano
     const bG = ease.morbida(prog(t, S(11) + .2, 1.2));
     autoG.baule.rotation.z = -1.3 * bG;
     const kG = fin(t, parola(11, 'fiamme') - .2, E(11) + .5, .8, .6);
-    fuocoG.aggiorna(t, k === 11 ? kG * .8 : 0, k === 11 ? .4 : 0);
+    fuocoG.aggiorna(t, kG, .3 * kG);
     sfiato.aggiorna(t, k === 11 ? clamp(prog(t, parola(11, 'valvole'), .6)) * .9 : 0);
-    serb.visible = bG > .4;
+    serb.visible = true;
   }
 
   function render(t) {
     t = clamp(t, 0, TOTAL); tAttuale = t;
     cam.applica(t);
-    camera.near = .05; camera.far = 120; camera.updateProjectionMatrix();
+    { // respiro lento della telecamera attorno al punto guardato: nessuna inquadratura resta immobile
+      const dir = camera.getWorldDirection(new THREE.Vector3()), d = clamp((camera.position.y - .7) / Math.max(.12, -dir.y), 2, 60);
+      const c = camera.position.clone().addScaledVector(dir, d), a = .045 * Math.sin(t * .42), z = 1 + .012 * Math.sin(t * .31);
+      const q = camera.position.clone().sub(c).multiplyScalar(z).applyAxisAngle(new THREE.Vector3(0, 1, 0), a);
+      camera.position.copy(c).add(q); camera.lookAt(c); camera.updateMatrixWorld(true);
+    }
+    camera.near = .4; camera.far = 400; camera.updateProjectionMatrix();
     anima(t);
     vicino.disegna(scena, camera);
     const k = sceneA(t), c = CONFIG.capitoloDi[k], sc = SC[k];
@@ -862,7 +883,7 @@ SOTT.forEach(f => {
       proiezioni[s.id] = p;
       IMP.scheda(stato, t, { id: s.id, titolo: s.titolo, sotto: s.sotto, colore: s.colore, punto, verso: s.verso,
         inizio: s.inizio, fine: s.fine, visibile: vis,
-        centro: s.punto ? null : { x: W / 2, y: s.id === 'fine' ? (L.zona.alto + L.zona.basso) / 2 - (ORIZ ? 230 : 300) : (L.zona.alto + L.zona.basso) / 2 - (ORIZ ? 200 : 260) } });
+        centro: s.punto ? null : { x: s.id === 'formato' && ORIZ ? W * .76 : W / 2, y: s.id === 'formato' && ORIZ ? (L.zona.alto + L.zona.basso) / 2 + 60 : s.id === 'fine' ? (L.zona.alto + L.zona.basso) / 2 - (ORIZ ? 230 : 300) : (L.zona.alto + L.zona.basso) / 2 - (ORIZ ? 200 : 260) } });
     }
     const testo = k === SC.length - 1 ? CONFIG.fonte : '';
     if (fonte.textContent !== testo) fonte.textContent = testo;
