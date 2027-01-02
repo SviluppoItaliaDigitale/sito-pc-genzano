@@ -3,7 +3,7 @@
 // Regole dei passi dai pareri degli esperti (agronomo forestale, geologo, meteorologo, RSPP, tecnico radio: cartella simulatori-esperti
 // del progetto). Il volontario fa solo ciò che fa davvero: niente lavoro di Vigili del Fuoco, 118 o polizia, niente traffico.
 
-import { avvia } from '../../motore-castelli/js/main.js?v=20270102c';
+import { avvia } from '../../motore-castelli/js/main.js?v=20270102d';
 import { generaTurno, firma, idoneo, TIPI } from './generatore.js';
 import { creaRng } from '../../motore-castelli/js/util.js';
 
