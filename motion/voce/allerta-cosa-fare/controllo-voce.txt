@@ -1,0 +1,38 @@
+== 2026-09-23-allerta-meteo-cosa-fare.mp4
+DA RIASCOLTARE   0.45 parole 1.00 fonemi 0.96 | Allerta per rischio alluvione: cosa fare, prima e durante.
+      fonemi: e: E→I
+DA RIASCOLTARE   6.15 parole 1.00 fonemi 0.96 | Codice verde: preparati prima.
+      fonemi: Codice: ∅→l; verde: E→∅
+DA RIASCOLTARE   9.48 parole 1.00 fonemi 0.95 | Conosci il piano del tuo Comune, scopri se abiti in zona a rischio e tieni pronto il kit di emergenza.
+      fonemi: piano: NO→∅; se: E→I; abiti: I→∅; zona: ʣ→S; kit: ∅→E
+OK   17.03 parole 1.00 fonemi 1.00 | Allerta gialla: informati spesso.
+DA RIASCOLTARE  20.90 parole 1.00 fonemi 0.98 | Anche con la gialla sono possibili fenomeni localmente pericolosi.
+      fonemi: fenomeni: E→I
+DA RIASCOLTARE  25.40 parole 1.00 fonemi 0.98 | Evita le zone che si allagano e stai lontano da fossi e torrenti.
+      fonemi: zone: ʣ→ʦ
+DA RIASCOLTARE  30.21 parole 0.86 fonemi 0.99 | Con ogni allerta, non dormire nei seminterrati.
+      sentito: Con ogni allerta, non dormire nei cementerrati.
+      differenze: [(['seminterrati'], ['cementerrati'])]
+DA RIASCOLTARE  35.16 parole 1.00 fonemi 0.97 | Allerta arancione o rossa: limita gli spostamenti.
+      fonemi: gli: ∅→E
+DA RIASCOLTARE  39.62 parole 0.80 fonemi 0.92 | Niente sottopassi, argini e ponti.
+      sentito: Niente sottopassi, argini e punti.
+      differenze: [(['ponti'], ['punti'])]
+      fonemi: Niente: NI→ɲ; sottopassi: ∅→h
+DA RIASCOLTARE  42.88 parole 0.91 fonemi 0.95 | Proteggi i locali al piano strada solo se puoi farlo senza rischi, e prima che arrivi l’acqua.
+      sentito: proteggi i locali al pianostrada solo se puoi farlo senza rischi e prima che arrivi l 'acqua
+      differenze: [(['piano', 'strada'], ['pianostrada'])]
+      fonemi: puoi: U→∅; arrivi: ∅→l; arrivi: IE→∅
+DA RIASCOLTARE  49.68 parole 1.00 fonemi 0.96 | Se arriva l’acqua, qualunque sia il colore dell’allerta, sali ai piani alti, senza ascensore.
+      fonemi: Se: E→I
+DA RIASCOLTARE  56.93 parole 1.00 fonemi 0.95 | Mai in cantina o in garage.
+      fonemi: o: O→U
+DA RIASCOLTARE  60.17 parole 1.00 fonemi 0.98 | Chiudi gas e corrente solo se valvola e quadro sono raggiungibili all’asciutto e senza rischi, con mani e piedi asciutti.
+      fonemi: e: E→I
+OK   67.99 parole 1.00 fonemi 1.00 | Altrimenti sali, non perdere tempo.
+DA RIASCOLTARE  71.37 parole 1.00 fonemi 0.95 | Non usare l’auto e segui le indicazioni delle autorità.
+      fonemi: Non: ∅→l; l: EaU→∅
+DA RIASCOLTARE  75.99 parole 1.00 fonemi 0.94 | In emergenza chiama il 112.
+      fonemi: emergenza: E→a
+DA RIASCOLTARE  79.57 parole 1.00 fonemi 0.95 | E, se puoi farlo senza rischi, aiuta gli anziani e le persone con disabilità.
+      fonemi: puoi: U→∅; senza: ʦ→S; gli: ʎ→l

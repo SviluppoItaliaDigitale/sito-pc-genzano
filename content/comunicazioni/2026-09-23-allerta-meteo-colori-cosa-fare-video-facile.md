@@ -1,7 +1,7 @@
 ---
 title: "Allerta meteo in due video: i colori e cosa fare"
 date: 2026-09-23T00:03:00+02:00
-description: "Due video brevi spiegano i 4 colori dell'allerta meteo e cosa fare con ogni colore."
+description: "Due video brevi spiegano i 4 colori dell'allerta meteo e cosa fare se c'è rischio di alluvione."
 badge: "Prevenzione"
 priorita: "normale"
 autore: "Gruppo Comunale Volontari PC Genzano"
@@ -40,13 +40,13 @@ La Regione Lazio decide il colore ogni giorno. Il Lazio è diviso in zone. Genza
 
 ## Secondo video: cosa fare
 
-**Attenzione. Aggiornamento del 31 dicembre 2026.** Il video dice di chiudere il gas e staccare la corrente. Fallo **solo se non è pericoloso**. Le tue mani e i tuoi piedi devono essere asciutti. C'è acqua vicino al contatore o al quadro della luce? Non andare lì. Sali ai piani alti.
+**Aggiornamento del 2 gennaio 2027.** Il video è nuovo. Parla dell'allerta per rischio alluvione. L'alluvione è quando l'acqua copre strade e case.
 
 {{< video src="/video/2026-09-23-allerta-meteo-cosa-fare.mp4"
           poster="/video/2026-09-23-allerta-meteo-cosa-fare-poster.webp"
           verticale="true"
-          titolo="Video con voce e scritte: cosa fare con ogni colore dell'allerta"
-          caption="Cosa fare con ogni colore. Video: Gruppo Comunale Volontari di Protezione Civile di Genzano di Roma." >}}
+          titolo="Video con voce e scritte: allerta per rischio alluvione, cosa fare"
+          caption="Cosa fare prima e cosa fare se arriva l'acqua. Video: Gruppo Comunale Volontari di Protezione Civile di Genzano di Roma." >}}
 
 **Verde: preparati.**
 
@@ -56,26 +56,29 @@ La Regione Lazio decide il colore ogni giorno. Il Lazio è diviso in zone. Genza
 
 **Gialla: informati spesso.**
 
+- Anche con il giallo in alcuni posti può esserci pericolo.
 - Leggi gli avvisi della Regione e del Comune.
 - Non andare nelle strade che si allagano.
 - Stai lontano da fossi e torrenti.
+- Non dormire nei seminterrati. Questo vale con ogni allerta.
 
-**Arancione: esci meno.**
+**Arancione o rossa: esci meno.**
 
 - Non passare nei sottopassi, sugli argini e sui ponti.
-- Non dormire nei seminterrati.
-- Proteggi le stanze al piano strada. Fallo solo se non è pericoloso.
+- Proteggi le stanze al piano strada prima che arrivi l'acqua. Fallo solo se non è pericoloso.
 
-**Rossa: mettiti al sicuro.**
+**Arriva l'acqua? Il colore non conta. Fai così:**
 
-- Sali ai piani alti. Non scendere in cantina.
-- Chiudi il gas e stacca la corrente solo se non corri rischi. Devi avere mani e piedi asciutti. Se c'è acqua vicino al contatore, non andare.
+- Sali ai piani alti. Non usare l'ascensore.
+- Non scendere in cantina o in garage.
+- Chiudi il gas e stacca la corrente solo se non corri rischi. La valvola del gas e il quadro della luce devono essere all'asciutto. Anche le tue mani e i tuoi piedi devono essere asciutti.
+- Non puoi farlo senza rischi? Sali subito.
 - Non usare l'auto.
 - Fai quello che dicono le autorità.
 
 ## Numero di emergenza
 
-In emergenza chiama il **112**. Il 112 è il numero unico europeo per le emergenze. Aiuta anche le persone anziane e fragili vicino a te.
+In emergenza chiama il **112**. Il 112 è il numero unico europeo per le emergenze. Aiuta anche le persone anziane e le persone con disabilità vicino a te, se non corri rischi.
 
 ## Dove trovi i video
 
