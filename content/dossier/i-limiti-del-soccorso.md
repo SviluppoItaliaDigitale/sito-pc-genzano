@@ -339,7 +339,7 @@ Fonti del capitolo: [PIARC, l'incendio e il rinnovo del traforo (PDF), in ingles
 
 {{< dossier-tavola id="edifici-alti" n="11" famiglia="Fuoco e fumo" titolo="Incendi negli edifici alti: dove la scala non arriva" caso="Grenfell Tower, Londra, 14 giugno 2017" tavola="15-torre" >}}
 {{< dossier-passo titolo="La facciata" >}}Se il rivestimento esterno brucia, il fuoco sale da fuori e salta da un piano all'altro.{{< /dossier-passo >}}
-{{< dossier-passo titolo="L'autoscala" >}}Raggiunge solo una parte del palazzo. A Londra si fermava al decimo piano.{{< /dossier-passo >}}
+{{< dossier-passo titolo="L'autoscala" >}}Raggiunge solo una parte del palazzo. Quelle dei pompieri di Londra si fermavano al decimo piano.{{< /dossier-passo >}}
 {{< dossier-passo titolo="Le scale" >}}Più su si sale a piedi, con l'attrezzatura addosso, incontro a chi scende.{{< /dossier-passo >}}
 
 ### Che cosa è successo
@@ -354,13 +354,13 @@ Porte tagliafuoco, scale protette e impianti servono a tenere il fuoco chiuso do
 
 ### Dove si ferma il soccorso
 
-L'inchiesta pubblica su Grenfell lo ha misurato: le piattaforme arrivate sul posto raggiungevano 32 metri, cioè **non oltre il decimo piano**. Sopra, l'acqua e le persone dovevano passare dalle scale. Per questo in un palazzo alto la sicurezza si decide quando lo si costruisce e quando lo si mantiene.
+L'inchiesta pubblica su Grenfell lo ha misurato: le piattaforme dei pompieri di Londra raggiungevano 32 metri, cioè **non oltre il decimo piano**. Una da 42 metri, mandata dalla contea vicina del Surrey, entrò in azione solo la mattina, dopo l'ultimo salvataggio. Per raggiungere chi era più in alto si poteva solo salire dalle scale. Per questo in un palazzo alto la sicurezza si decide quando lo si costruisce e quando lo si mantiene.
 
-> **Che cosa puoi fare tu.** Impara dove sono le scale e tienile libere da biciclette e mobili. In caso di incendio non prendere l'ascensore. Se esci, chiudi la porta alle tue spalle e non tornare indietro. Se le scale sono piene di fumo resta in casa: chiudi bene la porta, tappa le fessure con panni bagnati, fatti vedere dalla finestra e chiama il **112**. Se c'è fumo nella stanza stai in basso, con un fazzoletto su naso e bocca.
+> **Che cosa puoi fare tu.** Impara dove sono le scale e tienile libere da biciclette e mobili. In caso di incendio non prendere l'ascensore. Se esci, chiudi la porta alle tue spalle e non tornare indietro. Se le scale sono piene di fumo resta in casa: chiudi bene la porta, chiama subito il **112** e di' a che piano sei. Poi tappa le fessure con panni bagnati e fatti vedere dalla finestra. Se c'è fumo nella stanza stai in basso, con un fazzoletto su naso e bocca.
 
 ---
 
-Fonti del capitolo: [Governo britannico, inchiesta su Grenfell, in inglese](https://www.gov.uk/government/publications/grenfell-tower-inquiry-phase-2-report-government-response/grenfell-tower-inquiry-phase-2-report-government-response-html) · [rapporto della prima fase, volume 4 (PDF), in inglese](https://assets.publishing.service.gov.uk/media/66d822e07a73423428aa2ee9/Grenfell_Tower_Inquiry_-_Phase_1_report_-_volume_4.pdf) · [AGI, l'incendio di Milano](https://www.agi.it/cronaca/news/2021-08-29/palazzo-milano-incendio-13707870/) · [Ministero dell'Interno, che cosa fare in caso di incendio (PDF)](https://www1.interno.gov.it/mininterno/export/sites/default/it/assets/files/20/0766_pieghevole_iosonosicuro.pdf). Sul nostro sito: [il kit per il condominio](/kit-organizzazioni/condominio/).
+Fonti del capitolo: [Governo britannico, inchiesta su Grenfell, in inglese](https://www.gov.uk/government/publications/grenfell-tower-inquiry-phase-2-report-government-response/grenfell-tower-inquiry-phase-2-report-government-response-html) · [rapporto della prima fase, volume 4 (PDF), in inglese](https://assets.publishing.service.gov.uk/media/66d822e07a73423428aa2ee9/Grenfell_Tower_Inquiry_-_Phase_1_report_-_volume_4.pdf) · [rapporto della seconda fase, volume 5 (PDF), in inglese](https://assets.publishing.service.gov.uk/media/66d817e7701781e1b341dbd5/CCS0923434692-004_GTI_Phase_2_Volume_5_BOOKMARKED.pdf) · [AGI, l'incendio di Milano](https://www.agi.it/cronaca/news/2021-08-29/palazzo-milano-incendio-13707870/) · [Ministero dell'Interno, che cosa fare in caso di incendio (PDF)](https://www1.interno.gov.it/mininterno/export/sites/default/it/assets/files/20/0766_pieghevole_iosonosicuro.pdf). Sul nostro sito: [il kit per il condominio](/kit-organizzazioni/condominio/).
 {{< /dossier-tavola >}}
 
 {{< dossier-tavola id="batterie" n="12" famiglia="Fuoco e fumo" titolo="Batterie al litio: spente, ma non finite" caso="Surprise, Arizona, 19 aprile 2019" tavola="10-batteria" >}}
