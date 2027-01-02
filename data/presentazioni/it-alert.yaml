@@ -8,7 +8,7 @@ titolo: "IT-alert, il messaggio di allarme sul telefono"
 sottotitolo: "Un'ora di Educazione Civica per la classe"
 fascia: "Primaria (5ª) e secondaria"
 durata: "50-60 minuti"
-aggiornato: "2026-11-20"
+aggiornato: "2027-01-02"
 slide:
   - titolo: "Che cos'è IT-alert"
     punti:
@@ -32,7 +32,7 @@ slide:
       - "Incidenti rilevanti in stabilimenti industriali; collasso di grandi dighe."
       - "Attività vulcanica ai Campi Flegrei, al Vesuvio e a Vulcano."
     pittogramma: "arasaac/pericolo"
-    nota: "Sono i quattro rischi per cui il sistema è operativo dal 13 febbraio 2024. Per il maremoto e per lo Stromboli la sperimentazione, con soli messaggi di test, continua fino al 31 dicembre 2026."
+    nota: "Sono i quattro rischi per cui il sistema è operativo dal 13 febbraio 2024. Per il maremoto e per lo Stromboli ci sono stati solo messaggi di test: l'ultima proroga pubblicata della sperimentazione arrivava al 31 dicembre 2026 (verifica del 2 gennaio 2027)."
     fonte: "/comunicazioni/2026-06-11-it-alert-come-funziona-reagire/"
   - titolo: "Non serve per le allerte meteo"
     punti:

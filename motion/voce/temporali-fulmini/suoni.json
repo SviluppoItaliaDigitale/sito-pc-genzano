@@ -1,107 +1,230 @@
 {
  "musica": {
-  "file": ".cache/suoni/light-thought-var-1.mp3",
-  "da": 0,
-  "credito": "Musica: «Light Thought var 1» di Kevin MacLeod (incompetech.com), licenza CC BY 4.0 (creativecommons.org/licenses/by/4.0)",
-  "origine": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Light%20Thought%20var%201.mp3"
+  "file": "/root/.cache/sospesi/repo/motion/voce/temporali-fulmini/musica.wav",
+  "da": 0
  },
  "effetti": [
   {
-   "file": ".cache/suoni/tuono.wav",
+   "file": "/dev/shm/serie/suoni/tuono.wav",
    "scena": 0,
-   "dopo": 0.0,
+   "dopo": 0.3,
    "tipo": "ambiente",
-   "durata": 4.5
+   "durata": 4.9
   },
   {
-   "file": ".cache/suoni/pioggia-lunga.wav",
+   "file": "/dev/shm/serie/suoni/pioggia.wav",
    "scena": 0,
-   "dopo": 0.0,
+   "dopo": 0.2,
    "tipo": "ambiente",
-   "durata": 8.4,
-   "entrata": 0.5,
-   "uscita": 1.5
+   "durata": 8.8
   },
   {
-   "file": ".cache/suoni/tuono.wav",
+   "file": "/dev/shm/serie/suoni/giardino.wav",
+   "scena": 1,
+   "dopo": 0.3,
+   "tipo": "ambiente",
+   "durata": 8.8
+  },
+  {
+   "file": "/dev/shm/serie/suoni/tuono.wav",
+   "scena": 2,
+   "dopo": 0.3,
+   "tipo": "ambiente",
+   "durata": 4.9
+  },
+  {
+   "file": "/dev/shm/serie/suoni/pioggia.wav",
    "scena": 2,
    "dopo": 0.2,
    "tipo": "ambiente",
-   "durata": 4.5
+   "durata": 11.5
   },
   {
-   "file": ".cache/suoni/pioggia-lunga.wav",
+   "file": "/dev/shm/serie/suoni/pioggia.wav",
    "scena": 2,
-   "dopo": 0.0,
+   "dopo": 11.4,
    "tipo": "ambiente",
-   "durata": 31.0,
-   "entrata": 1.5,
-   "uscita": 2.5
+   "durata": 11.5
   },
   {
-   "file": ".cache/suoni/tuono.wav",
+   "file": "/dev/shm/serie/suoni/pioggia.wav",
+   "scena": 2,
+   "dopo": 22.6,
+   "tipo": "ambiente",
+   "durata": 8.5
+  },
+  {
+   "file": "/dev/shm/serie/suoni/tuono.wav",
    "scena": 4,
    "dopo": 4.5,
    "tipo": "ambiente",
-   "durata": 4.5
+   "durata": 4.9
   },
   {
-   "file": ".cache/suoni/pop.wav",
-   "scena": 3,
-   "dopo": 2.0,
-   "tipo": "colpo"
-  },
-  {
-   "file": ".cache/suoni/pop.wav",
+   "file": "/dev/shm/serie/suoni/pioggia.wav",
    "scena": 5,
-   "dopo": 2.0,
-   "tipo": "colpo"
+   "dopo": 5.7,
+   "tipo": "ambiente",
+   "durata": 11.5
   },
   {
-   "file": ".cache/suoni/pop.wav",
-   "scena": 6,
-   "dopo": 0.9,
-   "tipo": "colpo"
-  },
-  {
-   "file": ".cache/suoni/passaggio.wav",
+   "file": "/dev/shm/serie/suoni/passaggio.wav",
    "scena": 1,
-   "dopo": 0,
+   "dopo": 0.3,
    "tipo": "colpo",
    "evento": true
   },
   {
-   "file": ".cache/suoni/passaggio.wav",
+   "file": "/dev/shm/serie/suoni/tocco.wav",
+   "scena": 1,
+   "dopo": 3.2,
+   "tipo": "colpo",
+   "evento": true
+  },
+  {
+   "file": "/dev/shm/serie/suoni/tocco.wav",
+   "scena": 1,
+   "dopo": 6.5,
+   "tipo": "colpo",
+   "evento": true
+  },
+  {
+   "file": "/dev/shm/serie/suoni/passaggio.wav",
    "scena": 2,
-   "dopo": 0,
+   "dopo": 0.3,
    "tipo": "colpo",
    "evento": true
   },
   {
-   "file": ".cache/suoni/passaggio.wav",
+   "file": "/dev/shm/serie/suoni/tocco.wav",
+   "scena": 2,
+   "dopo": 3.5,
+   "tipo": "colpo",
+   "evento": true
+  },
+  {
+   "file": "/dev/shm/serie/suoni/passaggio.wav",
    "scena": 3,
-   "dopo": 0,
+   "dopo": 0.3,
    "tipo": "colpo",
    "evento": true
   },
   {
-   "file": ".cache/suoni/passaggio.wav",
+   "file": "/dev/shm/serie/suoni/tocco.wav",
+   "scena": 3,
+   "dopo": 2.0,
+   "tipo": "colpo",
+   "evento": true
+  },
+  {
+   "file": "/dev/shm/serie/suoni/tocco.wav",
+   "scena": 3,
+   "dopo": 6.75,
+   "tipo": "colpo",
+   "evento": true
+  },
+  {
+   "file": "/dev/shm/serie/suoni/tocco.wav",
+   "scena": 3,
+   "dopo": 8.8,
+   "tipo": "colpo",
+   "evento": true
+  },
+  {
+   "file": "/dev/shm/serie/suoni/passaggio.wav",
    "scena": 4,
-   "dopo": 0,
+   "dopo": 0.3,
    "tipo": "colpo",
    "evento": true
   },
   {
-   "file": ".cache/suoni/passaggio.wav",
+   "file": "/dev/shm/serie/suoni/tocco.wav",
+   "scena": 4,
+   "dopo": 6.9,
+   "tipo": "colpo",
+   "evento": true
+  },
+  {
+   "file": "/dev/shm/serie/suoni/tocco.wav",
+   "scena": 4,
+   "dopo": 8.1,
+   "tipo": "colpo",
+   "evento": true
+  },
+  {
+   "file": "/dev/shm/serie/suoni/tocco.wav",
+   "scena": 4,
+   "dopo": 9.4,
+   "tipo": "colpo",
+   "evento": true
+  },
+  {
+   "file": "/dev/shm/serie/suoni/passaggio.wav",
    "scena": 5,
-   "dopo": 0,
+   "dopo": 0.3,
    "tipo": "colpo",
    "evento": true
   },
   {
-   "file": ".cache/suoni/passaggio.wav",
+   "file": "/dev/shm/serie/suoni/tocco.wav",
+   "scena": 5,
+   "dopo": 2.1,
+   "tipo": "colpo",
+   "evento": true
+  },
+  {
+   "file": "/dev/shm/serie/suoni/tocco.wav",
+   "scena": 5,
+   "dopo": 4.0,
+   "tipo": "colpo",
+   "evento": true
+  },
+  {
+   "file": "/dev/shm/serie/suoni/tocco.wav",
+   "scena": 5,
+   "dopo": 7.95,
+   "tipo": "colpo",
+   "evento": true
+  },
+  {
+   "file": "/dev/shm/serie/suoni/tocco.wav",
+   "scena": 5,
+   "dopo": 10.15,
+   "tipo": "colpo",
+   "evento": true
+  },
+  {
+   "file": "/dev/shm/serie/suoni/tocco.wav",
+   "scena": 5,
+   "dopo": 12.05,
+   "tipo": "colpo",
+   "evento": true
+  },
+  {
+   "file": "/dev/shm/serie/suoni/tocco.wav",
+   "scena": 5,
+   "dopo": 14.9,
+   "tipo": "colpo",
+   "evento": true
+  },
+  {
+   "file": "/dev/shm/serie/suoni/passaggio.wav",
    "scena": 6,
-   "dopo": 0,
+   "dopo": 0.3,
+   "tipo": "colpo",
+   "evento": true
+  },
+  {
+   "file": "/dev/shm/serie/suoni/nota.wav",
+   "scena": 6,
+   "dopo": 1.2,
+   "tipo": "colpo",
+   "evento": true
+  },
+  {
+   "file": "/dev/shm/serie/suoni/tocco.wav",
+   "scena": 6,
+   "dopo": 7.0,
    "tipo": "colpo",
    "evento": true
   }
