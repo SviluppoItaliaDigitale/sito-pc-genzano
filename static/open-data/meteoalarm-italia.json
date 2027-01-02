@@ -1,11 +1,11 @@
 {
  "_snapshot": {
-  "generato": "2027-01-02T07:00:35+00:00",
+  "generato": "2027-01-02T14:19:54+00:00",
   "fonte": "MeteoAlarm — EUMETNET, feed ufficiale per l'Italia",
   "fonte_url": "https://meteoalarm.org/",
-  "avvisi": 59,
-  "scaduti_scartati": 10,
-  "in_corso": 23,
+  "avvisi": 70,
+  "scaduti_scartati": 1,
+  "in_corso": 34,
   "avvertenza": "Quadro nazionale, non sostituisce il bollettino di criticità del Dipartimento della Protezione Civile: per Genzano di Roma fa fede la Zona F del bollettino DPC."
  },
  "avvisi": [
@@ -17,49 +17,36 @@
    "evento_originale": "Orange Wind Warning",
    "severita": "Severe",
    "certezza": "Likely",
-   "inizio": "2027-01-02T00:00:00+00:00",
+   "inizio": "2027-01-02T09:00:00+00:00",
    "fine": "2027-01-02T23:59:00+00:00",
-   "emesso": "2027-01-01T10:55:22+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.270101115521.090"
+   "emesso": "2027-01-02T10:18:57+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.270102111856.105"
   },
   {
-   "in_corso": false,
+   "in_corso": true,
    "regione": "Abruzzo",
    "fenomeno": "Pioggia",
    "livello": "arancione",
    "evento_originale": "Orange Rain Warning",
    "severita": "Severe",
    "certezza": "Likely",
-   "inizio": "2027-01-02T18:00:00+00:00",
+   "inizio": "2027-01-02T09:00:00+00:00",
    "fine": "2027-01-02T23:59:00+00:00",
-   "emesso": "2027-01-01T10:55:22+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.270101115521.089"
+   "emesso": "2027-01-02T10:18:57+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.270102111856.100"
   },
   {
-   "in_corso": false,
+   "in_corso": true,
    "regione": "Basilicata",
    "fenomeno": "Pioggia",
    "livello": "arancione",
    "evento_originale": "Orange Rain Warning",
    "severita": "Severe",
    "certezza": "Likely",
-   "inizio": "2027-01-03T00:00:00+00:00",
-   "fine": "2027-01-03T22:59:00+00:00",
-   "emesso": "2027-01-01T10:55:22+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.270101115521.122"
-  },
-  {
-   "in_corso": false,
-   "regione": "Basilicata",
-   "fenomeno": "Pioggia",
-   "livello": "arancione",
-   "evento_originale": "Orange Rain Warning",
-   "severita": "Severe",
-   "certezza": "Likely",
-   "inizio": "2027-01-02T18:00:00+00:00",
-   "fine": "2027-01-02T23:59:00+00:00",
-   "emesso": "2027-01-01T10:55:22+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.270101115521.096"
+   "inizio": "2027-01-02T09:00:00+00:00",
+   "fine": "2027-01-03T11:59:00+00:00",
+   "emesso": "2027-01-02T10:18:57+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.270102111856.124"
   },
   {
    "in_corso": false,
@@ -70,22 +57,9 @@
    "severita": "Severe",
    "certezza": "Likely",
    "inizio": "2027-01-03T00:00:00+00:00",
-   "fine": "2027-01-03T22:59:00+00:00",
-   "emesso": "2027-01-01T10:55:22+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.270101115521.123"
-  },
-  {
-   "in_corso": true,
-   "regione": "Campania",
-   "fenomeno": "Vento",
-   "livello": "arancione",
-   "evento_originale": "Orange Wind Warning",
-   "severita": "Severe",
-   "certezza": "Likely",
-   "inizio": "2027-01-02T06:00:00+00:00",
-   "fine": "2027-01-02T23:59:00+00:00",
-   "emesso": "2027-01-01T10:55:22+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.270101115521.094"
+   "fine": "2027-01-03T23:59:00+00:00",
+   "emesso": "2027-01-02T10:18:58+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.270102111856.154"
   },
   {
    "in_corso": false,
@@ -95,23 +69,36 @@
    "evento_originale": "Orange Rain Warning",
    "severita": "Severe",
    "certezza": "Likely",
-   "inizio": "2027-01-02T18:00:00+00:00",
+   "inizio": "2027-01-03T00:00:00+00:00",
    "fine": "2027-01-03T05:59:00+00:00",
-   "emesso": "2027-01-01T10:55:22+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.270101115521.093"
+   "emesso": "2027-01-02T10:18:57+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.270102111856.149"
   },
   {
-   "in_corso": false,
-   "regione": "Emilia e Romagna",
+   "in_corso": true,
+   "regione": "Campania",
+   "fenomeno": "Pioggia",
+   "livello": "arancione",
+   "evento_originale": "Orange Rain Warning",
+   "severita": "Severe",
+   "certezza": "Likely",
+   "inizio": "2027-01-02T09:00:00+00:00",
+   "fine": "2027-01-02T23:59:00+00:00",
+   "emesso": "2027-01-02T10:18:57+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.270102111856.122"
+  },
+  {
+   "in_corso": true,
+   "regione": "Campania",
    "fenomeno": "Vento",
    "livello": "arancione",
    "evento_originale": "Orange Wind Warning",
    "severita": "Severe",
    "certezza": "Likely",
-   "inizio": "2027-01-03T00:00:00+00:00",
-   "fine": "2027-01-03T22:59:00+00:00",
-   "emesso": "2027-01-01T10:55:22+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.270101115521.104"
+   "inizio": "2027-01-02T09:00:00+00:00",
+   "fine": "2027-01-02T23:59:00+00:00",
+   "emesso": "2027-01-02T10:18:57+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.270102111856.119"
   },
   {
    "in_corso": false,
@@ -122,22 +109,22 @@
    "severita": "Severe",
    "certezza": "Likely",
    "inizio": "2027-01-03T00:00:00+00:00",
-   "fine": "2027-01-03T22:59:00+00:00",
-   "emesso": "2027-01-01T10:55:22+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.270101115521.105"
+   "fine": "2027-01-03T23:59:00+00:00",
+   "emesso": "2027-01-02T10:18:57+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.270102111856.134"
   },
   {
-   "in_corso": true,
+   "in_corso": false,
    "regione": "Emilia e Romagna",
-   "fenomeno": "Pioggia",
+   "fenomeno": "Vento",
    "livello": "arancione",
-   "evento_originale": "Orange Rain Warning",
+   "evento_originale": "Orange Wind Warning",
    "severita": "Severe",
    "certezza": "Likely",
-   "inizio": "2027-01-02T00:00:00+00:00",
-   "fine": "2027-01-02T23:59:00+00:00",
-   "emesso": "2027-01-01T10:55:22+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.270101115521.079"
+   "inizio": "2027-01-03T00:00:00+00:00",
+   "fine": "2027-01-03T23:59:00+00:00",
+   "emesso": "2027-01-02T10:18:57+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.270102111856.132"
   },
   {
    "in_corso": true,
@@ -147,10 +134,23 @@
    "evento_originale": "Orange Wind Warning",
    "severita": "Severe",
    "certezza": "Likely",
-   "inizio": "2027-01-01T12:00:00+00:00",
+   "inizio": "2027-01-02T09:00:00+00:00",
    "fine": "2027-01-02T23:59:00+00:00",
-   "emesso": "2027-01-01T10:55:21+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.270101115521.066"
+   "emesso": "2027-01-02T10:18:57+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.270102111856.103"
+  },
+  {
+   "in_corso": true,
+   "regione": "Emilia e Romagna",
+   "fenomeno": "Pioggia",
+   "livello": "arancione",
+   "evento_originale": "Orange Rain Warning",
+   "severita": "Severe",
+   "certezza": "Likely",
+   "inizio": "2027-01-02T09:00:00+00:00",
+   "fine": "2027-01-02T23:59:00+00:00",
+   "emesso": "2027-01-02T10:18:56+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.270102111856.099"
   },
   {
    "in_corso": false,
@@ -161,35 +161,22 @@
    "severita": "Severe",
    "certezza": "Likely",
    "inizio": "2027-01-03T00:00:00+00:00",
-   "fine": "2027-01-03T22:59:00+00:00",
-   "emesso": "2027-01-01T10:55:22+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.270101115521.102"
+   "fine": "2027-01-03T23:59:00+00:00",
+   "emesso": "2027-01-02T10:18:57+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.270102111856.129"
   },
   {
-   "in_corso": false,
+   "in_corso": true,
    "regione": "Lazio",
    "fenomeno": "Pioggia",
    "livello": "arancione",
    "evento_originale": "Orange Rain Warning",
    "severita": "Severe",
    "certezza": "Likely",
-   "inizio": "2027-01-02T18:00:00+00:00",
+   "inizio": "2027-01-02T09:00:00+00:00",
    "fine": "2027-01-02T23:59:00+00:00",
-   "emesso": "2027-01-01T10:55:22+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.270101115521.087"
-  },
-  {
-   "in_corso": true,
-   "regione": "Liguria",
-   "fenomeno": "Vento",
-   "livello": "arancione",
-   "evento_originale": "Orange Wind Warning",
-   "severita": "Severe",
-   "certezza": "Likely",
-   "inizio": "2027-01-01T18:00:00+00:00",
-   "fine": "2027-01-02T17:59:00+00:00",
-   "emesso": "2027-01-01T10:55:21+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.270101115521.069"
+   "emesso": "2027-01-02T10:18:57+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.270102111856.121"
   },
   {
    "in_corso": false,
@@ -200,9 +187,9 @@
    "severita": "Severe",
    "certezza": "Likely",
    "inizio": "2027-01-03T00:00:00+00:00",
-   "fine": "2027-01-03T22:59:00+00:00",
-   "emesso": "2027-01-01T10:55:22+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.270101115521.111"
+   "fine": "2027-01-03T23:59:00+00:00",
+   "emesso": "2027-01-02T10:18:57+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.270102111856.143"
   },
   {
    "in_corso": false,
@@ -213,9 +200,9 @@
    "severita": "Severe",
    "certezza": "Likely",
    "inizio": "2027-01-03T00:00:00+00:00",
-   "fine": "2027-01-03T22:59:00+00:00",
-   "emesso": "2027-01-01T10:55:22+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.270101115521.112"
+   "fine": "2027-01-03T23:59:00+00:00",
+   "emesso": "2027-01-02T10:18:57+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.270102111856.131"
   },
   {
    "in_corso": true,
@@ -225,23 +212,10 @@
    "evento_originale": "Orange Wind Warning",
    "severita": "Severe",
    "certezza": "Likely",
-   "inizio": "2027-01-01T18:00:00+00:00",
+   "inizio": "2027-01-02T09:00:00+00:00",
    "fine": "2027-01-02T23:59:00+00:00",
-   "emesso": "2027-01-01T10:55:21+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.270101115521.072"
-  },
-  {
-   "in_corso": false,
-   "regione": "Molise",
-   "fenomeno": "Pioggia",
-   "livello": "arancione",
-   "evento_originale": "Orange Rain Warning",
-   "severita": "Severe",
-   "certezza": "Likely",
-   "inizio": "2027-01-02T18:00:00+00:00",
-   "fine": "2027-01-02T23:59:00+00:00",
-   "emesso": "2027-01-01T10:55:22+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.270101115521.091"
+   "emesso": "2027-01-02T10:18:57+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.270102111856.104"
   },
   {
    "in_corso": true,
@@ -251,10 +225,23 @@
    "evento_originale": "Orange Wind Warning",
    "severita": "Severe",
    "certezza": "Likely",
-   "inizio": "2027-01-02T00:00:00+00:00",
+   "inizio": "2027-01-02T09:00:00+00:00",
    "fine": "2027-01-02T23:59:00+00:00",
-   "emesso": "2027-01-01T10:55:22+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.270101115521.092"
+   "emesso": "2027-01-02T10:18:57+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.270102111856.106"
+  },
+  {
+   "in_corso": true,
+   "regione": "Molise",
+   "fenomeno": "Pioggia",
+   "livello": "arancione",
+   "evento_originale": "Orange Rain Warning",
+   "severita": "Severe",
+   "certezza": "Likely",
+   "inizio": "2027-01-02T09:00:00+00:00",
+   "fine": "2027-01-02T23:59:00+00:00",
+   "emesso": "2027-01-02T10:18:57+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.270102111856.101"
   },
   {
    "in_corso": true,
@@ -264,10 +251,23 @@
    "evento_originale": "Orange Wind Warning",
    "severita": "Severe",
    "certezza": "Likely",
-   "inizio": "2027-01-02T00:00:00+00:00",
+   "inizio": "2027-01-02T09:00:00+00:00",
    "fine": "2027-01-02T23:59:00+00:00",
-   "emesso": "2027-01-01T10:55:22+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.270101115521.095"
+   "emesso": "2027-01-02T10:18:57+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.270102111856.107"
+  },
+  {
+   "in_corso": false,
+   "regione": "Sardegna",
+   "fenomeno": "Vento",
+   "livello": "arancione",
+   "evento_originale": "Orange Wind Warning",
+   "severita": "Severe",
+   "certezza": "Likely",
+   "inizio": "2027-01-03T00:00:00+00:00",
+   "fine": "2027-01-03T17:59:00+00:00",
+   "emesso": "2027-01-02T10:18:58+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.270102111856.157"
   },
   {
    "in_corso": true,
@@ -277,23 +277,10 @@
    "evento_originale": "Orange Wind Warning",
    "severita": "Severe",
    "certezza": "Likely",
-   "inizio": "2027-01-01T18:00:00+00:00",
-   "fine": "2027-01-03T22:59:00+00:00",
-   "emesso": "2027-01-01T10:55:22+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.270101115521.077"
-  },
-  {
-   "in_corso": true,
-   "regione": "Toscana",
-   "fenomeno": "Pioggia",
-   "livello": "arancione",
-   "evento_originale": "Orange Rain Warning",
-   "severita": "Severe",
-   "certezza": "Likely",
-   "inizio": "2027-01-02T00:00:00+00:00",
+   "inizio": "2027-01-02T09:00:00+00:00",
    "fine": "2027-01-02T23:59:00+00:00",
-   "emesso": "2027-01-01T10:55:22+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.270101115521.080"
+   "emesso": "2027-01-02T10:18:57+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.270102111856.120"
   },
   {
    "in_corso": true,
@@ -303,10 +290,36 @@
    "evento_originale": "Orange Wind Warning",
    "severita": "Severe",
    "certezza": "Likely",
-   "inizio": "2027-01-01T18:00:00+00:00",
+   "inizio": "2027-01-02T09:00:00+00:00",
    "fine": "2027-01-02T23:59:00+00:00",
-   "emesso": "2027-01-01T10:55:21+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.270101115521.071"
+   "emesso": "2027-01-02T10:18:57+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.270102111856.111"
+  },
+  {
+   "in_corso": true,
+   "regione": "Toscana",
+   "fenomeno": "Pioggia",
+   "livello": "arancione",
+   "evento_originale": "Orange Rain Warning",
+   "severita": "Severe",
+   "certezza": "Likely",
+   "inizio": "2027-01-02T09:00:00+00:00",
+   "fine": "2027-01-02T23:59:00+00:00",
+   "emesso": "2027-01-02T10:18:57+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.270102111856.110"
+  },
+  {
+   "in_corso": true,
+   "regione": "Umbria",
+   "fenomeno": "Vento",
+   "livello": "arancione",
+   "evento_originale": "Orange Wind Warning",
+   "severita": "Severe",
+   "certezza": "Likely",
+   "inizio": "2027-01-02T09:00:00+00:00",
+   "fine": "2027-01-02T23:59:00+00:00",
+   "emesso": "2027-01-02T10:18:57+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.270102111856.118"
   },
   {
    "in_corso": false,
@@ -317,9 +330,22 @@
    "severita": "Severe",
    "certezza": "Likely",
    "inizio": "2027-01-03T00:00:00+00:00",
-   "fine": "2027-01-03T22:59:00+00:00",
-   "emesso": "2027-01-01T10:55:22+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.270101115521.103"
+   "fine": "2027-01-03T23:59:00+00:00",
+   "emesso": "2027-01-02T10:18:57+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.270102111856.130"
+  },
+  {
+   "in_corso": false,
+   "regione": "Abruzzo",
+   "fenomeno": "Vento",
+   "livello": "gialla",
+   "evento_originale": "Yellow Wind Warning",
+   "severita": "Moderate",
+   "certezza": "Likely",
+   "inizio": "2027-01-03T00:00:00+00:00",
+   "fine": "2027-01-03T23:59:00+00:00",
+   "emesso": "2027-01-02T10:18:57+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.270102111856.147"
   },
   {
    "in_corso": false,
@@ -329,10 +355,10 @@
    "evento_originale": "Yellow Rain Warning",
    "severita": "Moderate",
    "certezza": "Likely",
-   "inizio": "2027-01-03T12:00:00+00:00",
-   "fine": "2027-01-03T22:59:00+00:00",
-   "emesso": "2027-01-01T10:55:22+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.270101115521.113"
+   "inizio": "2027-01-03T00:00:00+00:00",
+   "fine": "2027-01-03T23:59:00+00:00",
+   "emesso": "2027-01-02T10:18:57+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.270102111856.140"
   },
   {
    "in_corso": true,
@@ -342,23 +368,10 @@
    "evento_originale": "Yellow Wind Warning",
    "severita": "Moderate",
    "certezza": "Likely",
-   "inizio": "2027-01-02T00:00:00+00:00",
+   "inizio": "2027-01-02T09:00:00+00:00",
    "fine": "2027-01-02T23:59:00+00:00",
-   "emesso": "2027-01-01T10:55:22+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.270101115521.082"
-  },
-  {
-   "in_corso": false,
-   "regione": "Basilicata",
-   "fenomeno": "Vento",
-   "livello": "gialla",
-   "evento_originale": "Yellow Wind Warning",
-   "severita": "Moderate",
-   "certezza": "Likely",
-   "inizio": "2027-01-03T06:00:00+00:00",
-   "fine": "2027-01-03T11:59:00+00:00",
-   "emesso": "2027-01-01T10:55:22+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.270101115521.121"
+   "emesso": "2027-01-02T10:18:57+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.270102111856.116"
   },
   {
    "in_corso": false,
@@ -369,9 +382,22 @@
    "severita": "Moderate",
    "certezza": "Likely",
    "inizio": "2027-01-03T00:00:00+00:00",
-   "fine": "2027-01-03T22:59:00+00:00",
-   "emesso": "2027-01-01T10:55:22+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.270101115521.124"
+   "fine": "2027-01-03T23:59:00+00:00",
+   "emesso": "2027-01-02T10:18:57+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.270102111856.151"
+  },
+  {
+   "in_corso": false,
+   "regione": "Basilicata",
+   "fenomeno": "Vento",
+   "livello": "gialla",
+   "evento_originale": "Yellow Wind Warning",
+   "severita": "Moderate",
+   "certezza": "Likely",
+   "inizio": "2027-01-03T00:00:00+00:00",
+   "fine": "2027-01-03T23:59:00+00:00",
+   "emesso": "2027-01-02T10:18:58+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.270102111856.153"
   },
   {
    "in_corso": true,
@@ -381,10 +407,10 @@
    "evento_originale": "Yellow Wind Warning",
    "severita": "Moderate",
    "certezza": "Likely",
-   "inizio": "2027-01-02T00:00:00+00:00",
+   "inizio": "2027-01-02T09:00:00+00:00",
    "fine": "2027-01-02T23:59:00+00:00",
-   "emesso": "2027-01-01T10:55:22+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.270101115521.097"
+   "emesso": "2027-01-02T10:18:57+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.270102111856.102"
   },
   {
    "in_corso": false,
@@ -395,9 +421,35 @@
    "severita": "Moderate",
    "certezza": "Likely",
    "inizio": "2027-01-03T00:00:00+00:00",
-   "fine": "2027-01-03T22:59:00+00:00",
-   "emesso": "2027-01-01T10:55:22+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.270101115521.125"
+   "fine": "2027-01-03T23:59:00+00:00",
+   "emesso": "2027-01-02T10:18:58+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.270102111856.155"
+  },
+  {
+   "in_corso": true,
+   "regione": "Calabria",
+   "fenomeno": "Pioggia",
+   "livello": "gialla",
+   "evento_originale": "Yellow Rain Warning",
+   "severita": "Moderate",
+   "certezza": "Likely",
+   "inizio": "2027-01-02T09:00:00+00:00",
+   "fine": "2027-01-02T23:59:00+00:00",
+   "emesso": "2027-01-02T10:18:57+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.270102111856.125"
+  },
+  {
+   "in_corso": false,
+   "regione": "Calabria",
+   "fenomeno": "Vento",
+   "livello": "gialla",
+   "evento_originale": "Yellow Wind Warning",
+   "severita": "Moderate",
+   "certezza": "Likely",
+   "inizio": "2027-01-02T18:00:00+00:00",
+   "fine": "2027-01-02T23:59:00+00:00",
+   "emesso": "2027-01-02T10:18:56+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.270102111856.098"
   },
   {
    "in_corso": false,
@@ -408,9 +460,9 @@
    "severita": "Moderate",
    "certezza": "Likely",
    "inizio": "2027-01-03T00:00:00+00:00",
-   "fine": "2027-01-03T22:59:00+00:00",
-   "emesso": "2027-01-01T10:55:22+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.270101115521.118"
+   "fine": "2027-01-03T23:59:00+00:00",
+   "emesso": "2027-01-02T10:18:57+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.270102111856.150"
   },
   {
    "in_corso": false,
@@ -420,10 +472,23 @@
    "evento_originale": "Yellow Wind Warning",
    "severita": "Moderate",
    "certezza": "Likely",
-   "inizio": "2027-01-03T12:00:00+00:00",
-   "fine": "2027-01-03T22:59:00+00:00",
-   "emesso": "2027-01-01T10:55:22+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.270101115521.116"
+   "inizio": "2027-01-03T18:00:00+00:00",
+   "fine": "2027-01-03T23:59:00+00:00",
+   "emesso": "2027-01-02T10:18:57+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.270102111856.145"
+  },
+  {
+   "in_corso": false,
+   "regione": "Emilia e Romagna",
+   "fenomeno": "Temporali",
+   "livello": "gialla",
+   "evento_originale": "Yellow Thunderstorm Warning",
+   "severita": "Moderate",
+   "certezza": "Likely",
+   "inizio": "2027-01-03T00:00:00+00:00",
+   "fine": "2027-01-03T23:59:00+00:00",
+   "emesso": "2027-01-02T10:18:57+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.270102111856.136"
   },
   {
    "in_corso": false,
@@ -435,47 +500,21 @@
    "certezza": "Likely",
    "inizio": "2027-01-03T00:00:00+00:00",
    "fine": "2027-01-03T17:59:00+00:00",
-   "emesso": "2027-01-01T10:55:22+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.270101115521.106"
+   "emesso": "2027-01-02T10:18:57+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.270102111856.135"
   },
   {
    "in_corso": false,
-   "regione": "Emilia e Romagna",
-   "fenomeno": "Temporali",
-   "livello": "gialla",
-   "evento_originale": "Yellow Thunderstorm Warning",
-   "severita": "Moderate",
-   "certezza": "Likely",
-   "inizio": "2027-01-03T00:00:00+00:00",
-   "fine": "2027-01-03T22:59:00+00:00",
-   "emesso": "2027-01-01T10:55:22+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.270101115521.107"
-  },
-  {
-   "in_corso": true,
    "regione": "Emilia e Romagna",
    "fenomeno": "Vento",
    "livello": "gialla",
    "evento_originale": "Yellow Wind Warning",
    "severita": "Moderate",
    "certezza": "Likely",
-   "inizio": "2027-01-01T12:00:00+00:00",
+   "inizio": "2027-01-02T18:00:00+00:00",
    "fine": "2027-01-02T23:59:00+00:00",
-   "emesso": "2027-01-01T10:55:21+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.270101115521.067"
-  },
-  {
-   "in_corso": true,
-   "regione": "Emilia e Romagna",
-   "fenomeno": "Pioggia",
-   "livello": "gialla",
-   "evento_originale": "Yellow Rain Warning",
-   "severita": "Moderate",
-   "certezza": "Likely",
-   "inizio": "2027-01-01T18:00:00+00:00",
-   "fine": "2027-01-02T23:59:00+00:00",
-   "emesso": "2027-01-01T10:55:21+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.270101115521.065"
+   "emesso": "2027-01-02T10:18:56+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.270102111856.097"
   },
   {
    "in_corso": false,
@@ -485,10 +524,36 @@
    "evento_originale": "Yellow Rain Warning",
    "severita": "Moderate",
    "certezza": "Likely",
+   "inizio": "2027-01-03T00:00:00+00:00",
+   "fine": "2027-01-03T05:59:00+00:00",
+   "emesso": "2027-01-02T10:18:57+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.270102111856.128"
+  },
+  {
+   "in_corso": false,
+   "regione": "Friuli Venezia Giulia",
+   "fenomeno": "Vento",
+   "livello": "gialla",
+   "evento_originale": "Yellow Wind Warning",
+   "severita": "Moderate",
+   "certezza": "Likely",
    "inizio": "2027-01-02T18:00:00+00:00",
    "fine": "2027-01-02T23:59:00+00:00",
-   "emesso": "2027-01-01T10:55:22+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.270101115521.078"
+   "emesso": "2027-01-02T10:18:56+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.270102111856.095"
+  },
+  {
+   "in_corso": true,
+   "regione": "Friuli Venezia Giulia",
+   "fenomeno": "Pioggia",
+   "livello": "gialla",
+   "evento_originale": "Yellow Rain Warning",
+   "severita": "Moderate",
+   "certezza": "Likely",
+   "inizio": "2027-01-02T09:00:00+00:00",
+   "fine": "2027-01-02T23:59:00+00:00",
+   "emesso": "2027-01-02T10:18:56+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.270102111856.091"
   },
   {
    "in_corso": true,
@@ -498,10 +563,10 @@
    "evento_originale": "Yellow Wind Warning",
    "severita": "Moderate",
    "certezza": "Likely",
-   "inizio": "2027-01-02T00:00:00+00:00",
+   "inizio": "2027-01-02T09:00:00+00:00",
    "fine": "2027-01-02T23:59:00+00:00",
-   "emesso": "2027-01-01T10:55:22+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.270101115521.088"
+   "emesso": "2027-01-02T10:18:57+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.270102111856.123"
   },
   {
    "in_corso": true,
@@ -511,49 +576,49 @@
    "evento_originale": "Yellow Rain Warning",
    "severita": "Moderate",
    "certezza": "Likely",
-   "inizio": "2027-01-01T18:00:00+00:00",
+   "inizio": "2027-01-02T09:00:00+00:00",
    "fine": "2027-01-02T17:59:00+00:00",
-   "emesso": "2027-01-01T10:55:21+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.270101115521.068"
+   "emesso": "2027-01-02T10:18:57+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.270102111856.108"
+  },
+  {
+   "in_corso": true,
+   "regione": "Liguria",
+   "fenomeno": "Vento",
+   "livello": "gialla",
+   "evento_originale": "Yellow Wind Warning",
+   "severita": "Moderate",
+   "certezza": "Likely",
+   "inizio": "2027-01-02T09:00:00+00:00",
+   "fine": "2027-01-02T17:59:00+00:00",
+   "emesso": "2027-01-02T10:18:57+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.270102111856.109"
   },
   {
    "in_corso": false,
-   "regione": "Lombardia",
+   "regione": "Marche",
    "fenomeno": "Pioggia",
    "livello": "gialla",
    "evento_originale": "Yellow Rain Warning",
    "severita": "Moderate",
    "certezza": "Likely",
    "inizio": "2027-01-03T00:00:00+00:00",
-   "fine": "2027-01-03T22:59:00+00:00",
-   "emesso": "2027-01-01T10:55:22+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.270101115521.101"
+   "fine": "2027-01-03T23:59:00+00:00",
+   "emesso": "2027-01-02T10:18:57+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.270102111856.138"
   },
   {
-   "in_corso": false,
-   "regione": "Lombardia",
-   "fenomeno": "Pioggia",
-   "livello": "gialla",
-   "evento_originale": "Yellow Rain Warning",
-   "severita": "Moderate",
-   "certezza": "Likely",
-   "inizio": "2027-01-02T18:00:00+00:00",
-   "fine": "2027-01-02T23:59:00+00:00",
-   "emesso": "2027-01-01T10:55:22+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.270101115521.100"
-  },
-  {
-   "in_corso": false,
+   "in_corso": true,
    "regione": "Marche",
    "fenomeno": "Pioggia",
    "livello": "gialla",
    "evento_originale": "Yellow Rain Warning",
    "severita": "Moderate",
    "certezza": "Likely",
-   "inizio": "2027-01-03T10:00:00+00:00",
-   "fine": "2027-01-03T22:59:00+00:00",
-   "emesso": "2027-01-01T10:55:22+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.270101115521.109"
+   "inizio": "2027-01-02T09:00:00+00:00",
+   "fine": "2027-01-02T23:59:00+00:00",
+   "emesso": "2027-01-02T10:18:57+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.270102111856.117"
   },
   {
    "in_corso": true,
@@ -563,23 +628,23 @@
    "evento_originale": "Yellow Wind Warning",
    "severita": "Moderate",
    "certezza": "Likely",
-   "inizio": "2027-01-02T00:00:00+00:00",
+   "inizio": "2027-01-02T09:00:00+00:00",
    "fine": "2027-01-02T23:59:00+00:00",
-   "emesso": "2027-01-01T10:55:22+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.270101115521.081"
+   "emesso": "2027-01-02T10:18:57+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.270102111856.113"
   },
   {
-   "in_corso": false,
+   "in_corso": true,
    "regione": "Marche",
    "fenomeno": "Pioggia",
    "livello": "gialla",
    "evento_originale": "Yellow Rain Warning",
    "severita": "Moderate",
    "certezza": "Likely",
-   "inizio": "2027-01-02T12:00:00+00:00",
+   "inizio": "2027-01-02T09:00:00+00:00",
    "fine": "2027-01-02T23:59:00+00:00",
-   "emesso": "2027-01-01T10:55:22+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.270101115521.085"
+   "emesso": "2027-01-02T10:18:57+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.270102111856.112"
   },
   {
    "in_corso": false,
@@ -589,10 +654,10 @@
    "evento_originale": "Yellow Wind Warning",
    "severita": "Moderate",
    "certezza": "Likely",
-   "inizio": "2027-01-03T12:00:00+00:00",
-   "fine": "2027-01-03T22:59:00+00:00",
-   "emesso": "2027-01-01T10:55:22+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.270101115521.115"
+   "inizio": "2027-01-03T00:00:00+00:00",
+   "fine": "2027-01-03T23:59:00+00:00",
+   "emesso": "2027-01-02T10:18:57+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.270102111856.148"
   },
   {
    "in_corso": true,
@@ -602,10 +667,23 @@
    "evento_originale": "Yellow Wind Warning",
    "severita": "Moderate",
    "certezza": "Likely",
-   "inizio": "2027-01-02T00:00:00+00:00",
+   "inizio": "2027-01-02T09:00:00+00:00",
    "fine": "2027-01-02T23:59:00+00:00",
-   "emesso": "2027-01-01T10:55:22+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.270101115521.083"
+   "emesso": "2027-01-02T10:18:57+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.270102111856.114"
+  },
+  {
+   "in_corso": true,
+   "regione": "Piemonte",
+   "fenomeno": "Vento",
+   "livello": "gialla",
+   "evento_originale": "Yellow Wind Warning",
+   "severita": "Moderate",
+   "certezza": "Likely",
+   "inizio": "2027-01-02T09:00:00+00:00",
+   "fine": "2027-01-02T23:59:00+00:00",
+   "emesso": "2027-01-02T10:18:56+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.270102111856.090"
   },
   {
    "in_corso": true,
@@ -615,10 +693,10 @@
    "evento_originale": "Yellow Snow-ice Warning",
    "severita": "Moderate",
    "certezza": "Likely",
-   "inizio": "2027-01-02T06:00:00+00:00",
+   "inizio": "2027-01-02T08:00:00+00:00",
    "fine": "2027-01-02T17:59:00+00:00",
-   "emesso": "2027-01-01T10:55:21+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.270101115521.062"
+   "emesso": "2027-01-02T10:18:56+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.270102111856.089"
   },
   {
    "in_corso": false,
@@ -630,8 +708,8 @@
    "certezza": "Likely",
    "inizio": "2027-01-03T06:00:00+00:00",
    "fine": "2027-01-03T11:59:00+00:00",
-   "emesso": "2027-01-01T10:55:22+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.270101115521.120"
+   "emesso": "2027-01-02T10:18:57+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.270102111856.152"
   },
   {
    "in_corso": false,
@@ -641,10 +719,10 @@
    "evento_originale": "Yellow Rain Warning",
    "severita": "Moderate",
    "certezza": "Likely",
-   "inizio": "2027-01-03T12:00:00+00:00",
-   "fine": "2027-01-03T22:59:00+00:00",
-   "emesso": "2027-01-01T10:55:22+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.270101115521.114"
+   "inizio": "2027-01-03T00:00:00+00:00",
+   "fine": "2027-01-03T23:59:00+00:00",
+   "emesso": "2027-01-02T10:18:57+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.270102111856.141"
   },
   {
    "in_corso": true,
@@ -654,23 +732,23 @@
    "evento_originale": "Yellow Wind Warning",
    "severita": "Moderate",
    "certezza": "Likely",
-   "inizio": "2027-01-02T00:00:00+00:00",
+   "inizio": "2027-01-02T09:00:00+00:00",
    "fine": "2027-01-02T23:59:00+00:00",
-   "emesso": "2027-01-01T10:55:22+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.270101115521.084"
+   "emesso": "2027-01-02T10:18:57+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.270102111856.115"
   },
   {
-   "in_corso": false,
+   "in_corso": true,
    "regione": "Sardegna",
    "fenomeno": "Pioggia",
    "livello": "gialla",
    "evento_originale": "Yellow Rain Warning",
    "severita": "Moderate",
    "certezza": "Likely",
-   "inizio": "2027-01-02T18:00:00+00:00",
+   "inizio": "2027-01-02T09:00:00+00:00",
    "fine": "2027-01-02T23:59:00+00:00",
-   "emesso": "2027-01-01T10:55:22+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.270101115521.099"
+   "emesso": "2027-01-02T10:18:56+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.270102111856.094"
   },
   {
    "in_corso": false,
@@ -681,9 +759,9 @@
    "severita": "Moderate",
    "certezza": "Likely",
    "inizio": "2027-01-03T00:00:00+00:00",
-   "fine": "2027-01-03T22:59:00+00:00",
-   "emesso": "2027-01-01T10:55:22+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.270101115521.119"
+   "fine": "2027-01-03T23:59:00+00:00",
+   "emesso": "2027-01-02T10:18:58+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.270102111856.156"
   },
   {
    "in_corso": false,
@@ -693,10 +771,10 @@
    "evento_originale": "Yellow Wind Warning",
    "severita": "Moderate",
    "certezza": "Likely",
-   "inizio": "2027-01-03T12:00:00+00:00",
-   "fine": "2027-01-03T22:59:00+00:00",
-   "emesso": "2027-01-01T10:55:22+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.270101115521.117"
+   "inizio": "2027-01-03T18:00:00+00:00",
+   "fine": "2027-01-03T23:59:00+00:00",
+   "emesso": "2027-01-02T10:18:57+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.270102111856.146"
   },
   {
    "in_corso": false,
@@ -706,10 +784,23 @@
    "evento_originale": "Yellow Rain Warning",
    "severita": "Moderate",
    "certezza": "Likely",
-   "inizio": "2027-01-03T10:00:00+00:00",
-   "fine": "2027-01-03T22:59:00+00:00",
-   "emesso": "2027-01-01T10:55:22+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.270101115521.110"
+   "inizio": "2027-01-03T00:00:00+00:00",
+   "fine": "2027-01-03T23:59:00+00:00",
+   "emesso": "2027-01-02T10:18:57+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.270102111856.142"
+  },
+  {
+   "in_corso": false,
+   "regione": "Sicilia",
+   "fenomeno": "Pioggia",
+   "livello": "gialla",
+   "evento_originale": "Yellow Rain Warning",
+   "severita": "Moderate",
+   "certezza": "Likely",
+   "inizio": "2027-01-02T18:00:00+00:00",
+   "fine": "2027-01-02T23:59:00+00:00",
+   "emesso": "2027-01-02T10:18:57+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.270102111856.126"
   },
   {
    "in_corso": false,
@@ -720,9 +811,9 @@
    "severita": "Moderate",
    "certezza": "Likely",
    "inizio": "2027-01-02T18:00:00+00:00",
-   "fine": "2027-01-02T23:59:00+00:00",
-   "emesso": "2027-01-01T10:55:22+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.270101115521.098"
+   "fine": "2027-01-03T22:59:00+00:00",
+   "emesso": "2027-01-02T10:18:57+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.270102111856.127"
   },
   {
    "in_corso": false,
@@ -734,8 +825,21 @@
    "certezza": "Likely",
    "inizio": "2027-01-03T00:00:00+00:00",
    "fine": "2027-01-03T05:59:00+00:00",
-   "emesso": "2027-01-01T10:55:22+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.270101115521.108"
+   "emesso": "2027-01-02T10:18:57+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.270102111856.137"
+  },
+  {
+   "in_corso": false,
+   "regione": "Umbria",
+   "fenomeno": "Vento",
+   "livello": "gialla",
+   "evento_originale": "Yellow Wind Warning",
+   "severita": "Moderate",
+   "certezza": "Likely",
+   "inizio": "2027-01-03T18:00:00+00:00",
+   "fine": "2027-01-03T23:59:00+00:00",
+   "emesso": "2027-01-02T10:18:57+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.270102111856.144"
   },
   {
    "in_corso": false,
@@ -745,23 +849,23 @@
    "evento_originale": "Yellow Rain Warning",
    "severita": "Moderate",
    "certezza": "Likely",
-   "inizio": "2027-01-02T12:00:00+00:00",
-   "fine": "2027-01-02T23:59:00+00:00",
-   "emesso": "2027-01-01T10:55:22+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.270101115521.086"
+   "inizio": "2027-01-03T00:00:00+00:00",
+   "fine": "2027-01-03T23:59:00+00:00",
+   "emesso": "2027-01-02T10:18:57+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.270102111856.139"
   },
   {
    "in_corso": true,
    "regione": "Umbria",
-   "fenomeno": "Vento",
+   "fenomeno": "Pioggia",
    "livello": "gialla",
-   "evento_originale": "Yellow Wind Warning",
+   "evento_originale": "Yellow Rain Warning",
    "severita": "Moderate",
    "certezza": "Likely",
-   "inizio": "2027-01-01T18:00:00+00:00",
+   "inizio": "2027-01-02T09:00:00+00:00",
    "fine": "2027-01-02T23:59:00+00:00",
-   "emesso": "2027-01-01T10:55:22+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.270101115521.073"
+   "emesso": "2027-01-02T10:18:56+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.270102111856.093"
   },
   {
    "in_corso": true,
@@ -771,10 +875,49 @@
    "evento_originale": "Yellow Snow-ice Warning",
    "severita": "Moderate",
    "certezza": "Likely",
-   "inizio": "2027-01-02T06:00:00+00:00",
-   "fine": "2027-01-02T18:59:00+00:00",
-   "emesso": "2027-01-01T10:55:21+00:00",
-   "identificativo": "2.49.0.0.380.3.IT.270101115521.059"
+   "inizio": "2027-01-02T08:00:00+00:00",
+   "fine": "2027-01-02T17:59:00+00:00",
+   "emesso": "2027-01-02T10:18:56+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.270102111856.088"
+  },
+  {
+   "in_corso": false,
+   "regione": "Veneto",
+   "fenomeno": "Pioggia",
+   "livello": "gialla",
+   "evento_originale": "Yellow Rain Warning",
+   "severita": "Moderate",
+   "certezza": "Likely",
+   "inizio": "2027-01-03T00:00:00+00:00",
+   "fine": "2027-01-03T11:59:00+00:00",
+   "emesso": "2027-01-02T10:18:57+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.270102111856.133"
+  },
+  {
+   "in_corso": false,
+   "regione": "Veneto",
+   "fenomeno": "Vento",
+   "livello": "gialla",
+   "evento_originale": "Yellow Wind Warning",
+   "severita": "Moderate",
+   "certezza": "Likely",
+   "inizio": "2027-01-02T18:00:00+00:00",
+   "fine": "2027-01-02T23:59:00+00:00",
+   "emesso": "2027-01-02T10:18:56+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.270102111856.096"
+  },
+  {
+   "in_corso": true,
+   "regione": "Veneto",
+   "fenomeno": "Pioggia",
+   "livello": "gialla",
+   "evento_originale": "Yellow Rain Warning",
+   "severita": "Moderate",
+   "certezza": "Likely",
+   "inizio": "2027-01-02T09:00:00+00:00",
+   "fine": "2027-01-02T23:59:00+00:00",
+   "emesso": "2027-01-02T10:18:56+00:00",
+   "identificativo": "2.49.0.0.380.3.IT.270102111856.092"
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "_snapshot": {
-  "generato": "2027-01-02T07:00:39+00:00",
+  "generato": "2027-01-02T14:19:58+00:00",
   "fonte": "NASA FIRMS — VIIRS (Suomi-NPP, NOAA-20 e NOAA-21), dati near real-time",
   "fonte_url": "https://firms.modaps.eosdis.nasa.gov/",
   "sensori": [
@@ -9,7 +9,7 @@
    "VIIRS_NOAA21_NRT"
   ],
   "finestra_ore": 24,
-  "punti": 25,
+  "punti": 26,
   "avvertenza": "Un punto caldo non è un incendio confermato: è un'anomalia termica vista dal satellite, che può essere anche una fiaccola industriale, una bruciatura agricola o un falso positivo. La segnalazione al 112 vale su ciò che si vede a terra, non su questa mappa."
  },
  "punti": [
@@ -287,6 +287,17 @@
    "affidabilita": "n",
    "potenza_radiativa_mw": 1.32,
    "giorno_notte": "N"
+  },
+  {
+   "lat": 38.9523,
+   "lon": 17.1272,
+   "data": "2027-01-02",
+   "ora_utc": "1136",
+   "sensore": "VIIRS",
+   "satellite": "N20",
+   "affidabilita": "n",
+   "potenza_radiativa_mw": 2.6,
+   "giorno_notte": "D"
   }
  ]
 }

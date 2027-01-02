@@ -5,190 +5,190 @@
    "https://www.ansa.it/sito/notizie/cronaca/cronaca_rss.xml",
    "https://www.adnkronos.com/RSS_PrimaPagina.xml"
   ],
-  "generato": "2027-01-02T07:00:00+00:00",
+  "generato": "2027-01-02T14:19:45+00:00",
   "nota": "Titoli e link dai feed RSS pubblici delle agenzie, con attribuzione. Copia locale per lettura same-origin dalla Sala situazioni."
  },
  "count": 30,
  "notizie": [
   {
-   "data": "2027-01-02T06:41:29+00:00",
+   "data": "2027-01-02T14:16:31+00:00",
    "fonte": "ANSA",
-   "titolo": "In 12 mesi 9mila attacchi hacker a infrastrutture in Italia, 50mila alert",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2027/01/02/in-12-mesi-9mila-attacchi-hacker-a-infrastrutture-in-italia-50mila-alert_0ee9fbf7-1fa8-44aa-ab95-072e4bd74980.html"
+   "titolo": "La conferenza stampa di Trump dopo l'attacco congiunto con Israele contro l'Iran",
+   "url": "https://www.ansa.it/sito/notizie/dirette_live/2027/01/02/la-conferenza-stampa-di-trump-dopo-lattacco-congiunto-con-israele-contro-liran_bd307f56-097c-42ac-83e1-6715518cf5ff.html"
   },
   {
-   "data": "2027-01-02T06:37:07+00:00",
+   "data": "2027-01-02T14:12:41+00:00",
    "fonte": "ANSA",
-   "titolo": "Italiani a caccia di saldi, giro d'affari da 6 miliardi",
-   "url": "https://www.ansa.it/sito/notizie/economia/2027/01/01/italiani-a-caccia-di-saldi-giro-daffari-da-6-miliardi_bb21a234-afe9-4a6c-a348-1debf521fd0c.html"
+   "titolo": "Il contrattacco di Teheran: 'Colpiti molti obiettivi strategici Usa'. Morti e feriti nel Golfo",
+   "url": "https://www.ansa.it/sito/notizie/mondo/2027/01/02/iran-i-pasdaran-gli-attacchi-di-usa-e-israele-non-hanno-raggiunto-i-loro_1ebf6eab-1ec7-4dc4-a52e-d8890d9548bf.html"
   },
   {
-   "data": "2027-01-02T05:51:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Cuba e droni militari: l'allarme dell'intelligence Usa nella lettera al Congresso",
-   "url": "https://www.adnkronos.com/internazionale/esteri/cuba-droni-militari-allarme-intelligence_4R9E0xFmrvgicQG3CNO0Uv"
+   "data": "2027-01-02T14:06:04+00:00",
+   "fonte": "ANSA",
+   "titolo": "Caos voli in molti scali nel Golfo, ritardi e cancellazioni",
+   "url": "https://www.ansa.it/sito/notizie/mondo/2027/01/02/caos-voli-in-molti-scali-nel-golfo-ritardi-e-cancellazioni_3697124a-a02e-49c4-912d-b9041cdde590.html"
   },
   {
-   "data": "2027-01-02T05:25:50+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Chi è Mojtaba Khamenei, la Guida suprema dell'Iran nel mirino del nuovo attacco Usa-Israele",
-   "url": "https://www.adnkronos.com/internazionale/esteri/chi-e-mojtaba-khamenei-iran-raid-usa-israele_6MzIJunXhHTJjbt4Zk2OiQ"
-  },
-  {
-   "data": "2027-01-02T05:07:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Iran, Trump: \"Nuovi attacchi potrebbero aver colpito la Guida Suprema\". Casa Bianca: \"Complotti Pasdaran per uccidere Trump e Vance\". Pezeshkian: \"Risposta sarà schiacciante - Diretta",
-   "url": "https://www.adnkronos.com/internazionale/esteri/iran-attacco-usa-israele-news-oggi-2-gennaio_6pNlF2fpPhoxWk2QumMDa7"
-  },
-  {
-   "data": "2027-01-02T01:49:08+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Usa e Israele attaccano l'Iran, scatta operazione 'Vera Alleanza': nel mirino i leader e gli impianti nucleari",
-   "url": "https://www.adnkronos.com/internazionale/esteri/iran-usa-israele-trump-guerra-news-2-gennaio_3VQjQeMrZLvalk1RHf2hZu"
-  },
-  {
-   "data": "2027-01-02T01:47:55+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "La 'madre di tutte le bombe' contro l'Iran, gli Usa lanciano la Gbu-43",
-   "url": "https://www.adnkronos.com/internazionale/esteri/iran-attacco-usa-madre-di-tutte-le-bombe_5wuS2yS5se7ziSs8v9ucac"
-  },
-  {
-   "data": "2027-01-02T00:17:00+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Iran, Tajani sente Meloni: sabato riunione alla Farnesina con gli ambasciatori",
-   "url": "https://www.adnkronos.com/internazionale/esteri/tajani-meloni-attacco-iran_2iFd6SvBlVq4Rt5BthKmFF"
-  },
-  {
-   "data": "2027-01-02T00:03:16+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Iran, l'attacco di Stati Uniti e Israele. Tutte le news in diretta",
-   "url": "https://www.adnkronos.com/internazionale/esteri/iran-usa-israele-guerra-news-oggi-diretta_6xwILCwQQ372aUOiPRzhby"
-  },
-  {
-   "data": "2027-01-01T23:48:33+00:00",
-   "fonte": "ADNKRONOS",
-   "titolo": "Ucraina-Russia, tregua finita: sirene anti-missile suonano a Kiev",
-   "url": "https://www.adnkronos.com/internazionale/esteri/guerra-ucraina-russia-tregua-finita_23o6F207ZZ8jB4YFA65u35"
-  },
-  {
-   "data": "2027-01-01T22:15:00+00:00",
+   "data": "2027-01-02T13:55:31+00:00",
    "fonte": "ANSA CRONACA",
-   "titolo": "Uomo chiama il 112 e confessa di aver ucciso la moglie a Cagliari",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2027/01/01/uomo-chiama-il-112-e-confessa-di-aver-ucciso-la-moglie-a-cagliari_5c1e1f13-3337-4b2c-9746-ad8ca76480f6.html"
+   "titolo": "Lethicia Williams uccisa a Bologna, la Procura indaga per femminicidio",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2027/01/02/lethicia-williams-uccisa-a-bologna-la-procura-indaga-per-femminicidio_4f195254-eaca-41cc-a7d1-a18391eb385a.html"
   },
   {
-   "data": "2027-01-01T22:11:00+00:00",
+   "data": "2027-01-02T13:52:30+00:00",
+   "fonte": "ANSA",
+   "titolo": "Domani riunione degli ambasciatori Ue. l'Onu: 'Escalation spaventosa per i civili'",
+   "url": "https://www.ansa.it/sito/notizie/mondo/2027/01/02/von-der-leyen-lescalation-in-medio-oriente-minaccia-la-pace-mondiale_b3f51646-d201-43b4-bad9-971947687fd1.html"
+  },
+  {
+   "data": "2027-01-02T13:49:08+00:00",
    "fonte": "ADNKRONOS",
-   "titolo": "Femminicidio a Cagliari, uccide la moglie e chiama il 112: \"Sono stato io\"",
-   "url": "https://www.adnkronos.com/cronaca/femminicidio-cagliari-oggi-marito-moglie_A5CAtlzWrv2wMOilRa0Gz"
+   "titolo": "Lethicia Aline Willians trovata morta carbonizzata a Bologna, la procura: \"È stato un femminicidio\"",
+   "url": "https://www.adnkronos.com/cronaca/giovane-carbonizzata-bologna-per-procura-e-femminicidio_73Dp9LCzNgQ9gp7EMtXQgJ"
   },
   {
-   "data": "2027-01-01T20:58:00+00:00",
+   "data": "2027-01-02T13:48:41+00:00",
+   "fonte": "ANSA",
+   "titolo": "Gli Usa sganciano la 'madre di tutte le bombe' contro un'isola iraniana",
+   "url": "https://www.ansa.it/sito/notizie/mondo/2027/01/02/gli-usa-sganciano-la-madre-di-tutte-le-bombe-contro-unisola-iraniana_101b576d-e643-41c4-b9c9-4851681de563.html"
+  },
+  {
+   "data": "2027-01-02T13:47:37+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "Sequestro dipendenti in un ristorante per sospetto furto, quattro denunciati",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2027/01/02/sequestro-dipendenti-in-un-ristorante-per-sospetto-furto-quattro-denunciati_af0c8fb9-413f-4b85-bba8-111e8e1bf3ed.html"
+  },
+  {
+   "data": "2027-01-02T13:47:30+00:00",
+   "fonte": "ANSA",
+   "titolo": "Teheran: 'Colpiremo interessi Usa-Israele, una lezione storica e indimenticabile'",
+   "url": "https://www.ansa.it/sito/notizie/mondo/2027/01/02/teheran-colpiremo-interessi-usa-israele-una-lezione-storica-e-indimenticabile_00d9004a-9f9a-4305-925b-adcceba0c082.html"
+  },
+  {
+   "data": "2027-01-02T13:47:06+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "'Ndrangheta, sepolto all'alba di Capodanno il boss Pino Piromalli",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2027/01/02/ndrangheta-sepolto-allalba-di-capodanno-il-boss-pino-piromalli_578b9544-2bf0-4e5e-b95a-28de029a54d6.html"
+  },
+  {
+   "data": "2027-01-02T13:46:48+00:00",
    "fonte": "ADNKRONOS",
-   "titolo": "Harry e Meghan tornano a Londra dopo Natale: i figli a scuola, l'assenza di Camilla",
-   "url": "https://www.adnkronos.com/internazionale/royalfamilynews/harry-meghan-londra-festivita-natale_5t6n0S8fokZ1bFWjigRc4L"
+   "titolo": "Morto Attilio Fini, il più longevo ct di scherma italiana: aveva 96 anni",
+   "url": "https://www.adnkronos.com/sport/morto-attilio-fini-scherma-italiana-96-anni_3lzzGwE91rKTneqhMnjnvV"
   },
   {
-   "data": "2027-01-01T20:44:52+00:00",
-   "fonte": "ANSA CRONACA",
-   "titolo": "Primi danni nel Tigullio per la forte mareggiata",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2027/01/01/primi-danni-nel-tigullio-per-la-forte-mareggiata_671f172d-3cdb-4e2e-ac28-e9c364374ddb.html"
+   "data": "2027-01-02T13:46:22+00:00",
+   "fonte": "ANSA",
+   "titolo": "Non solo Mentana-Floris, l'informazione tv cambia e si prepara al voto",
+   "url": "https://www.ansa.it/sito/notizie/cultura/2027/01/02/non-solo-mentana-floris-linformazione-tv-cambia-e-si-prepara-al-voto_8fbc5a80-342b-467b-80d0-ec93e7c5a9a2.html"
   },
   {
-   "data": "2027-01-01T20:21:32+00:00",
+   "data": "2027-01-02T13:46:02+00:00",
+   "fonte": "ANSA",
+   "titolo": "Serie A: Fiorentina-Lazio - DIRETTA",
+   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2027/01/02/serie-a-fiorentina-lazio-diretta_ed461db2-a7ca-40cc-a74e-e4567fd5e46d.html"
+  },
+  {
+   "data": "2027-01-02T13:44:43+00:00",
+   "fonte": "ANSA",
+   "titolo": "Serie A: Torino-Venezia DIRETTA",
+   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2027/01/02/serie-a-torino-venezia-diretta-_d7444bbe-b0a2-4bb0-8374-969673134083.html"
+  },
+  {
+   "data": "2027-01-02T13:44:26+00:00",
    "fonte": "ADNKRONOS",
-   "titolo": "Floris debutta come direttore del Tg La7: \"Raffronteremo le parole ai fatti\"",
-   "url": "https://www.adnkronos.com/politica/floris-direttore-tg-la7-mentana_5rikMz2s3CjVe2lcJdhJaw"
+   "titolo": "Iran, perché la guerra conviene ai Pasdaran. Pedde: \"Vi spiego la nuova dottrina militare di Teheran\"",
+   "url": "https://www.adnkronos.com/internazionale/esteri/iran-perche-la-guerra-conviene-ai-pasdaran-pedde-vi-spiego-la-nuova-dottrina-militare-di-teheran_oRJ58a8l5UT6CAHhpiWDR"
   },
   {
-   "data": "2027-01-01T20:07:27+00:00",
-   "fonte": "ANSA",
-   "titolo": "La tragedia di Capodanno, almeno 25 migranti morti al largo della Tunisia",
-   "url": "https://www.ansa.it/sito/notizie/mondo/2027/01/01/la-tragedia-di-capodanno-almeno-25-migranti-morti-al-largo-della-tunisia_699e3732-5cd6-4122-89e7-369e49f1fe41.html"
-  },
-  {
-   "data": "2027-01-01T20:04:51+00:00",
-   "fonte": "ANSA",
-   "titolo": "Successo per i festeggiamenti di Capodanno in piazza, in migliaia da Milano a Palermo",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2027/01/01/successo-per-i-festeggiamenti-di-capodanno-in-piazza-in-migliaia-da-milano-a-palermo_ec5e8bad-f6c7-4c04-a26c-cffd86427f79.html"
-  },
-  {
-   "data": "2027-01-01T20:02:05+00:00",
-   "fonte": "ANSA",
-   "titolo": "Il mondo festeggia il nuovo anno",
-   "url": "https://www.ansa.it/sito/photogallery/primopiano/2026/12/31/il-mondo-festeggia-il-nuovo-anno_d610dac7-d1d0-4b4e-8036-60a34a177cd7.html"
-  },
-  {
-   "data": "2027-01-01T20:00:00+00:00",
+   "data": "2027-01-02T13:23:00+00:00",
    "fonte": "ADNKRONOS",
-   "titolo": "\"Ho scoperto il tumore grazie agli amici, gli devo la vita\": il racconto del deputato Deidda",
-   "url": "https://www.adnkronos.com/politica/tumore-scoperto-da-foto-deputato-deidda_z3wS0JrBJIptLywJhsBFt"
+   "titolo": "Serie A, Fiorentina-Lazio 2-0 - Diretta",
+   "url": "https://www.adnkronos.com/sport/diretta-fiorentina-lazio-oggi-serie-a-risultato-live_3K71aXiI4QkIKRNBs9P9bF"
   },
   {
-   "data": "2027-01-01T19:48:56+00:00",
+   "data": "2027-01-02T13:18:48+00:00",
    "fonte": "ANSA",
-   "titolo": "Al TgLa7 inizia l'era Floris, 'raffronteremo le parole ai fatti'",
-   "url": "https://www.ansa.it/sito/notizie/politica/2027/01/01/floris-debutta-da-direttore-del-tg-la7-raffronteremo-le-parole-ai-fatti_e1614e26-a518-4588-9dd7-9e96ceda9a7f.html"
+   "titolo": "Iran, si scava tra le macerie dopo l'attacco Usa-Israele. Una donna estratta viva",
+   "url": "https://www.ansa.it/sito/notizie/mondo/2027/01/02/iran-si-scava-tra-le-macerie-dopo-lattacco-usa-israele.-una-donna_911a4b56-a5c2-42e9-bf69-e8be8f7622cd.html"
   },
   {
-   "data": "2027-01-01T19:34:39+00:00",
-   "fonte": "ANSA",
-   "titolo": "Un petardo gli esplode tra le mani, muore 28enne. A Capodanno 300 feriti",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2027/01/01/trecento-i-feriti-nella-notte-di-capodanno.-boom-di-armi-da-sparo-sequestrate_04db9ebf-42a9-42cb-9514-2fbe500033f4.html"
-  },
-  {
-   "data": "2027-01-01T19:24:55+00:00",
-   "fonte": "ANSA",
-   "titolo": "Morto Andrea Messuti, uno dei registi del day time di Amici",
-   "url": "https://www.ansa.it/sito/notizie/cultura/2026/12/31/morto-andrea-messuti-uno-dei-registi-del-day-time-di-amici_74d16920-d32c-48fc-bcd4-920ef9d60ede.html"
-  },
-  {
-   "data": "2027-01-01T19:10:16+00:00",
+   "data": "2027-01-02T13:18:10+00:00",
    "fonte": "ANSA CRONACA",
-   "titolo": "Petardo gli esplode tra le mani, muore 28enne",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2027/01/01/petardo-gli-esplode-tra-le-mani-muore-28enne_b2a23f01-2ced-47fc-8a85-294c4377e0f7.html"
+   "titolo": "In Piemonte pericolo valanghe forte oltre il limite del bosco",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2027/01/02/in-piemonte-pericolo-valanghe-forte-oltre-il-limite-del-bosco_81b490ce-5e25-45fd-9e45-d091d3bfeebc.html"
   },
   {
-   "data": "2027-01-01T19:09:40+00:00",
+   "data": "2027-01-02T13:15:46+00:00",
+   "fonte": "ANSA",
+   "titolo": "Meloni rientra in anticipo in Italia, Tajani sente gli ambasciatori. 'Moderazione contro l'escalation. Priorità alla sicurezza degli italiani'",
+   "url": "https://www.ansa.it/sito/notizie/politica/2027/01/02/tajani-sente-meloni-invitiamo-tutte-le-parti-a-evitare-ulteriori-escalation-nella_1ad42cee-da82-46e9-905b-1e8973677b6d.html"
+  },
+  {
+   "data": "2027-01-02T13:05:00+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Sinner, come ha festeggiato il Capodanno? Jannik 'paparazzato' a Montecarlo",
+   "url": "https://www.adnkronos.com/sport/sinner-come-festeggiato-capodanno-montecarlo_4Yfy2DmRbw0bsjcRLKAICH"
+  },
+  {
+   "data": "2027-01-02T13:04:39+00:00",
    "fonte": "ANSA CRONACA",
-   "titolo": "Rave con scontri e polemiche, Lepore attacca il Viminale",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2027/01/01/rave-con-scontri-e-polemiche-lepore-attacca-il-viminale_7c5964aa-f2d9-406f-9ed6-7a04db3afcc4.html"
+   "titolo": "Truffa ad associazione bimbi malati, benefattrice pronta a donare intera somma",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2027/01/02/truffa-ad-associazione-bimbi-malati-benefattrice-pronta-a-donare-intera-somma_03455144-bd04-4e47-8e05-001e8e45161a.html"
   },
   {
-   "data": "2027-01-01T18:54:15+00:00",
-   "fonte": "ANSA",
-   "titolo": "Muore il padre di Salvini, il cordoglio della politica",
-   "url": "https://www.ansa.it/sito/notizie/politica/2027/01/01/e-morto-ettore-salvini-il-padre-del-leader-della-lega-_28e5b102-a154-4cf5-bb64-6eef19ce0a53.html"
-  },
-  {
-   "data": "2027-01-01T18:49:42+00:00",
+   "data": "2027-01-02T13:03:19+00:00",
    "fonte": "ANSA CRONACA",
-   "titolo": "'Vite calpestate da piedi stolti', Milano ricorda le vittime di Crans",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2027/01/01/vite-calpestate-da-piedi-stolti-milano-ricorda-le-vittime-di-crans_4ef95038-d6dc-4784-9704-5cd4bf8b750d.html"
+   "titolo": "Arcidiocesi Vercelli, l'arcivescovo è in Terra Santa con pellegrini",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2027/01/02/arcidiocesi-vercelli-larcivescovo-e-in-terra-santa-con-pellegrini_5dc55121-3b86-48a4-acf4-60acda49078a.html"
   },
   {
-   "data": "2027-01-01T18:49:00+00:00",
+   "data": "2027-01-02T12:58:54+00:00",
    "fonte": "ANSA CRONACA",
-   "titolo": "'Sentenza entro il 2028', l'indagine su Crans è a metà strada",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2027/01/01/sentenza-entro-il-2028-lindagine-su-crans-e-a-meta-strada_c697ece4-4376-43cc-89d5-dc599ff7a21f.html"
+   "titolo": "Rubate derrate alimentari da Banco solidarietà a Gela",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2027/01/02/rubate-derrate-alimentari-da-banco-solidarieta-a-gela_58083dce-fbb2-4fc6-a519-4b55dc04ef3d.html"
   },
   {
-   "data": "2027-01-01T18:41:37+00:00",
+   "data": "2027-01-02T12:58:38+00:00",
    "fonte": "ANSA",
-   "titolo": "Capodanno di sangue a Gaza, 18 uccisi dai raid israeliani",
-   "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2027/01/01/media-salgono-a-17-i-morti-nei-raid-israeliani-a-gaza_425b4970-450d-4d8d-9a56-2fc716c52ed6.html"
+   "titolo": "Maltempo: allerta vento a Roma, chiusi i parchi",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2027/01/02/maltempo-alberi-caduti-nel-fiorentino-statale-chiusa-a-ventimiglia_c6bd0f27-1392-4454-8dd1-0bab9e321a85.html"
   },
   {
-   "data": "2027-01-01T18:39:30+00:00",
-   "fonte": "ANSA",
-   "titolo": "La fragile la tregua di Capodanno, sei morti tra le accuse incrociate",
-   "url": "https://www.ansa.it/sito/notizie/mondo/europa/2027/01/01/la-fragile-la-tregua-di-capodanno-sei-morti-tra-le-accuse-incrociate_d4e0aba8-b397-4c3b-8458-adf5208d585a.html"
+   "data": "2027-01-02T12:53:28+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Alessandro Sugamele, chi è l'attaccante del Cagliari che ha firmato una doppietta con il Genoa",
+   "url": "https://www.adnkronos.com/sport/alessandro-sugamele-chi-e-cagliari-genoa-doppietta_25qAtmzJWQTZC3BMUVtiIn"
   },
   {
-   "data": "2027-01-01T18:35:57+00:00",
+   "data": "2027-01-02T12:43:04+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "Maltempo, a Firenze scatta l'allerta anche per neve e ghiaccio",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2027/01/02/maltempo-a-firenze-scatta-lallerta-anche-per-neve-e-ghiaccio_4850dc73-71f4-4691-bd56-011dc3719518.html"
+  },
+  {
+   "data": "2027-01-02T12:41:28+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "Perde la mano dopo aver raccolto un petardo inesploso, contuso il padre",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2027/01/02/perde-la-mano-dopo-aver-raccolto-un-petardo-inesploso-contuso-il-padre_0981ce98-c83e-4822-8cca-5d23abb04345.html"
+  },
+  {
+   "data": "2027-01-02T12:32:00+00:00",
+   "fonte": "ADNKRONOS",
+   "titolo": "Iran, il nuovo Congresso può davvero fermare la guerra di Trump? Tutte le risposte",
+   "url": "https://www.adnkronos.com/internazionale/esteri/iran-il-nuovo-congresso-puo-davvero-fermare-la-guerra-di-trump-tutte-le-risposte_3qaBM6OgRlXZpwrJ1JSzN5"
+  },
+  {
+   "data": "2027-01-02T12:26:46+00:00",
+   "fonte": "ANSA CRONACA",
+   "titolo": "Vagavano in strada durante notte Capodanno, due cani salvati dai Carabinieri",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2027/01/02/vagavano-in-strada-durante-notte-capodanno-due-cani-salvati-dai-carabinieri_44a6edb0-1a60-4504-b812-90a50ca2f4ec.html"
+  },
+  {
+   "data": "2027-01-02T12:20:30+00:00",
    "fonte": "ANSA",
-   "titolo": "Nuovo affondo di Trump, blocca le auto cinesi e porta al 35% i dazi al Canada",
-   "url": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2027/01/01/nuovo-affondo-di-trump-blocca-le-auto-cinesi-e-porta-al-35-i-dazi-al-canada_26df1950-6102-4c2f-a684-e5ad494797e0.html"
+   "titolo": "Il bunker di Khamenei, rifugio segreto all'ombra del santuario di Mashhad",
+   "url": "https://www.ansa.it/sito/notizie/mondo/2027/01/02/il-bunker-di-khamenei-rifugio-segreto-allombra-del-santuario-di-mashhad_9321a337-048f-4db7-80a6-1f1741f1dc15.html"
   }
  ]
 }
