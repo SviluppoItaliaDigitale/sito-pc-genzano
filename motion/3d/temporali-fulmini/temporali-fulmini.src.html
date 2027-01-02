@@ -77,7 +77,7 @@ const CONFIG = {
   notaRilievo: 'SIMULAZIONE · RILIEVO ×2 · NON IN SCALA',
   notaPlastico: 'SCHEMA · NON IN SCALA',
   fonte: 'Fonte: Dipartimento della Protezione Civile, «In caso di temporali e fulmini»',
-  chiave: ['temporale', 'previsioni', "l'allerta", 'scuro', 'tuono', 'chilometri', 'pericolo', 'chiuso', 'edificio', "l'automobile",
+  chiave: ['temporale', 'previsioni', "l'allerta", 'scuro', 'tuono', 'chilometri', 'pericolo', 'chiuso', 'edificio', 'auto',
            'chiusi', 'albero', 'alte', 'appuntite', 'pali', 'tralicci', 'recinzioni', "dall'acqua", 'finestre', 'spine', 'fisso',
            'cellulare', 'dopo', '30', 'minuti', '112'],
   modo: 'parole',
@@ -101,7 +101,7 @@ const FRASI = [];
 SOTT.forEach(f => {
   const chiave = (f.chiave || []).concat(CONFIG.chiave), P = f.parole || [];
   const parti = String(f.testo).trim().split(/\s+/);
-  if (f.testo.length <= 96 || P.length !== parti.length) { FRASI.push(Object.assign({}, f, { chiave })); return; }
+  if (f.testo.length <= 84 || P.length !== parti.length) { FRASI.push(Object.assign({}, f, { chiave })); return; }
   let da = 0, n = 0;
   const chiudi = a => {
     FRASI.push({ inizio: da === 0 ? f.inizio : P[da].t0, fine: a === parti.length ? f.fine : P[a].t0 - .02,
@@ -393,7 +393,7 @@ SOTT.forEach(f => {
   metti(box(2.3, .12, 1.62, matAuto), -.15, 1.56, 0, auto);
   metti(box(2.26, .5, 1.5, tinta(0x8fa0b4, { roughness: .8 })), -.15, 1.24, 0, auto);          // abitacolo (si vede a finestrino aperto)
   [-1.27, -.15, .97].forEach(x => metti(box(.1, .56, 1.64, matAuto), x, 1.24, 0, auto));
-  const matVetroAuto = tinta(0x1b2a3e, { metalness: .5, roughness: .15 });
+  const matVetroAuto = tinta(0x8fb7d8, { metalness: .25, roughness: .12 });
   metti(box(1.02, .5, .03, matVetroAuto), -.71, 1.24, .81, auto);                              // finestrino dietro, già chiuso
   [-.71, .41].forEach(x => metti(box(1.02, .5, .03, matVetroAuto), x, 1.24, -.81, auto));
   metti(box(.03, .46, 1.46, matVetroAuto), -1.3, 1.24, 0, auto); metti(box(.03, .46, 1.46, matVetroAuto), 1.0, 1.24, 0, auto);
@@ -511,7 +511,7 @@ SOTT.forEach(f => {
   const schermoPC = metti(new THREE.Mesh(new THREE.PlaneGeometry(.6, .36), matAcceso()), .5, 1.1, -2.078, casaC);
   const schermoPCoff = metti(new THREE.Mesh(new THREE.PlaneGeometry(.6, .36), matSpento), .5, 1.1, -2.08, casaC);
   metti(box(.44, .02, .15, tinta(0xd9dee6)), .5, .775, -1.8, casaC);
-  metti(box(.2, .44, .44, matScuro), 1.32, .22, -2.0, casaC); metti(box(.02, .02, .02, base(0x5cff8a)), 1.26, .38, -1.775, casaC);
+  metti(box(.2, .44, .44, matScuro), 1.32, .22, -2.0, casaC); const spiaPC = metti(box(.02, .02, .02, base(0x5cff8a)), 1.26, .38, -1.775, casaC);
   const CIAB = V(-.45, .03, -1.15);
   metti(box(.66, .06, .14, matBianco), CIAB.x, CIAB.y, CIAB.z, casaC);
   [-.24, -.08, .08, .24].forEach(dx => metti(box(.07, .012, .07, tinta(0xcfd5dd)), CIAB.x + dx, .063, CIAB.z, casaC));
@@ -561,11 +561,11 @@ SOTT.forEach(f => {
     titolo: SC[0].voce - .1, come: parola(0, 'come') - .1, un: parola(0, 'un') - .15,
     guarda: parola(1, 'guarda'), se1: parola(1, 'se'), scuro: parola(1, 'scuro'),
     pochi: parola(2, 'pochi'), sei: parola(2, 'sei'),
-    riparo: parola(3, 'riparo'), se3: parola(3, 'se'), va: parola(3, 'va'), porte: parola(3, 'porte'), chiusi: parola(3, 'chiusi'),
-    tettoie: parola(3, 'tettoie'), gazebo: parola(3, 'gazebo'), balconi: parola(3, 'balconi'), non3: parola(3, 'non', 1),
+    riparo: parola(3, 'riparo'), se3: parola(3, 'se'), va: parola(3, 'entra'), porte: parola(3, 'porte'), chiusi: parola(3, 'chiusi'),
+    tettoie: parola(3, 'coperture'), gazebo: parola(3, 'gazebo'), balconi: parola(3, 'balconi'), non3: parola(3, 'non', 1),
     albero: parola(4, 'albero'), fulmini: parola(4, 'fulmini'), alte: parola(4, 'alte'), stai: parola(4, 'stai'),
     pali: parola(4, 'pali'), tralicci: parola(4, 'tralicci'), recinzioni: parola(4, 'recinzioni'), acqua: parola(4, "dall'acqua"),
-    chiudi: parola(5, 'chiudi'), finestre: parola(5, 'finestre'), stacca: parola(5, 'stacca'), spine: parola(5, 'spine'),
+    chiudi: parola(5, 'chiudi'), finestre: parola(5, 'finestre'), stacca: parola(5, 'stacca'), arrivi: parola(5, 'arrivi'), corso: parola(5, 'corso'), toccarle: parola(5, 'toccarle'), spine: parola(5, 'spine'),
     telefono: parola(5, 'telefono'), fisso: parola(5, 'fisso'), cellulare: parola(5, 'cellulare'), doccia: parola(5, 'doccia'),
     piatti: parola(5, 'piatti'), dopo5: parola(5, 'dopo'),
     trenta: parola(6, '30'), emergenza: parola(6, 'emergenza'), n112: parola(6, '112')
@@ -649,12 +649,12 @@ SOTT.forEach(f => {
   scheda('R', 'pochi', 'A pochi chilometri', 'SE SENTI IL TUONO, È VICINO', () => pMezzo, vs(-190, -150), T.pochi - .1, T.sei - .1, AMBRA);
   scheda('R', 'pericolo', 'Sei già in pericolo', 'RAGGIUNGI UN LUOGO CHIUSO', () => pGen(60), vs(190, -200), T.sei + .15, EV.zoom - .1, ROSSO);
   scheda('P', 'edificio', 'Un edificio', 'È IL RIPARO GIUSTO', () => mondo(casaA, V(-3.2, 5.5, 3.0)), ORIZ ? { dx: -340, dy: -30 } : vs(-60, -200), T.riparo + .05, T.se3 - .15, VERDE);
-  scheda('P', 'auto', "L'automobile", 'PORTE E FINESTRINI CHIUSI', () => mondo(auto, V(-.4, 1.66, .8)), ORIZ ? { dx: -360, dy: -70 } : vs(-90, -240), T.va + .3, T.chiusi + .1, VERDE);
+  scheda('P', 'auto', 'In auto', 'PORTE E FINESTRINI CHIUSI', () => mondo(auto, V(-.4, 1.66, .8)), ORIZ ? { dx: -360, dy: -70 } : vs(-90, -240), T.va + .45, T.chiusi + .1, VERDE);
   scheda('P', 'no', 'Non riparano', 'TETTOIE · GAZEBO · BALCONI', null, null, T.non3 - .1, E(3) - .15, ROSSO);
   scheda('P', 'albero', 'Mai sotto un albero', 'NON È UN RIPARO', () => V(XB + ALB.x + .9, 2.0, ALB.z + 1.2), vs(250, 60), S(4) + 1.2, T.fulmini + .35, ROSSO);
-  const ET = [];
+  const ET = [], RAGGIO = { finestre: .21, fisso: .13, cellulare: .13, dopo: .25 };   // raggio del distintivo da cui parte il filo
   const etichetta = (cam, id, testo, punto, verso, inizio, fine, colore, nuda) => ET.push({ cam, id, testo, punto, verso, inizio, fine, colore, nuda });
-  etichetta('R', 'genzano', 'Genzano di Roma', () => pGen(40), vs(0, -46), S(1) + 1.3, T.guarda - .45, null, true);
+  etichetta('R', 'genzano', 'Genzano di Roma', () => pGen(40), ORIZ ? { dx: -250, dy: -70 } : vs(0, -46), S(1) + 1.3, T.guarda - .45, null, true);
   etichetta('R', 'nemi', 'Lago di Nemi', () => ril.sopra(41.7135, 12.7035, 30), vs(96, -36), S(1) + 1.7, T.guarda - .45, null, true);
   etichetta('R', 'albano', 'Lago Albano', () => ril.sopra(41.7475, 12.667, 30), vs(-40, -44), S(1) + 2.1, T.guarda - .45, null, true);
   etichetta('R', 'genzano2', 'Genzano di Roma', () => pGen(40), ORIZ ? { dx: 210, dy: 0 } : vs(-185, 0), EV.lampo2 + .5, T.sei - .2, null, true);
@@ -666,20 +666,20 @@ SOTT.forEach(f => {
   etichetta('P', 'tralicci', 'Tralicci', () => V(XB + TRA.x, 8.2, TRA.z), vs(150, 26), T.tralicci - .15, E(4) - .15, AMBRA);
   etichetta('P', 'recinzioni', 'Recinzioni di metallo', () => V(XB + 4, 1.3, ZR), vs(-60, 74), T.recinzioni - .15, E(4) - .15, AMBRA);
   etichetta('P', 'acqua', 'Acqua', () => V(XB + ACQ.x, .1, ACQ.z), vs(120, -52), T.acqua - .15, E(4) - .15, AMBRA);
-  etichetta('P', 'finestre', 'Finestre chiuse', () => mondoC(-3.1, 2.5, -LZ), vs(210, 40), T.finestre - .1, C5.tv0 + .35, VERDE);
-  etichetta('P', 'spine', 'Spine staccate', () => mondoC(CIAB.x, .3, CIAB.z + .1), vs(140, 120), T.spine + 1.1, C5.tel0 + .35, VERDE);
-  etichetta('P', 'fisso', 'Telefono fisso: no', () => mondoC(FISSO.x - .05, 1.22, FISSO.z), vs(-190, -70), T.fisso - .1, C5.acq0 + .3, ROSSO);
-  etichetta('P', 'cellulare', 'Cellulare: sì', () => mondoC(CELL.x + .03, 1.22, CELL.z), vs(170, -70), T.cellulare - .1, C5.acq0 + .3, VERDE);
+  etichetta('P', 'finestre', 'Finestre chiuse', () => mondoC(-3.1, 2.5, -LZ), vs(210, 40), T.chiudi + .95, C5.tv0 + .35, VERDE);
+  etichetta('P', 'spine', 'Spine staccate: prima del temporale', () => mondoC(CIAB.x + .36, .05, CIAB.z), ORIZ ? { dx: 430, dy: 40 } : { dx: -10, dy: 122 }, T.spine + 1.1, C5.tel0 - .2, VERDE);
+  etichetta('P', 'fisso', 'Telefono fisso: no', () => mondoC(FISSO.x - .05, 1.22, FISSO.z), vs(-190, -150), T.fisso - .1, C5.acq0 + .3, ROSSO);
+  etichetta('P', 'cellulare', 'Cellulare: sì', () => mondoC(CELL.x + .03, 1.22, CELL.z), vs(150, -150), T.cellulare - .1, C5.acq0 + .3, VERDE);
   etichetta('P', 'dopo', 'Doccia e piatti: dopo il temporale', () => mondoC(PIATTI.x - .15, 1.4, PIATTI.z), vs(-260, 200), T.dopo5 - .25, C5.fine0 + .3, AMBRA);
   // distintivi: spunte, croci e orologi accanto agli oggetti
   distintivo('ok', V(-3.2, 6.6, -2.6), 1.5, T.riparo + .25, T.se3 + .3, areaA);
-  distintivo('ok', V(.2, 2.35, 9.2), .8, T.va + .45, T.chiusi + .5, areaA);
+  distintivo('ok', V(.2, 2.35, 9.2), .8, T.va + .75, T.chiusi + .5, areaA);
   distintivo('no', V(-6.3, 3.5, 2.6), 1.25, T.tettoie, null, areaA);
   distintivo('no', V(6.3, 4.4, 2.6), 1.25, T.gazebo, null, areaA);
   distintivo('no', V(2.1, 4.9, -1.9), 1.25, T.balconi, null, areaA);
   distintivo('no', V(ALB.x + .9, 1.5, ALB.z + 1.2), 1.1, S(4) + 1.25, T.fulmini + .6, areaB);
-  distintivo('ok', V(-3.1, 2.5, -LZ + .1), .42, T.finestre - .1, null, casaC);
-  distintivo('ok', V(CIAB.x, .3, CIAB.z + .1), .3, T.spine + 1.1, null, casaC);
+  distintivo('ok', V(-3.1, 2.5, -LZ + .1), .42, T.chiudi + .95, C5.tv0 - .05, casaC); distintivo('ok', V(-3.1, 2.5, -LZ + .1), .42, C5.fine1 - .3, null, casaC);
+  distintivo('ok', V(CIAB.x, .66, CIAB.z), .3, T.spine + 1.1, C5.acq0 - .05, casaC); distintivo('ok', V(CIAB.x, .66, CIAB.z), .3, C5.fine1 - .3, null, casaC);
   distintivo('no', V(FISSO.x - .05, 1.22, FISSO.z), .26, T.fisso - .1, null, casaC);
   distintivo('ok', V(CELL.x + .03, 1.22, CELL.z), .26, T.cellulare - .1, null, casaC);
   distintivo('dopo', V(DOC.x - .1, 2.5, DOC.z + .35), .5, T.doccia + .35, null, casaC);
@@ -755,9 +755,9 @@ SOTT.forEach(f => {
     pioggiaA.oggetto.visible = inA; pioggiaB.oggetto.visible = inB; pioggiaC.oggetto.visible = inC;
     if (inA) pioggiaA.aggiorna(t, 1);
     if (inB) pioggiaB.aggiorna(t, 1);
-    if (inC) pioggiaC.aggiorna(t, 1);
-    // A: il finestrino dell'auto si chiude con «finestrini chiusi»
-    const su = esplodi(prog(t, T.porte + .35, .9)); finestrino.position.y = mix(.86, 1.24, su); finestrino.scale.y = mix(.25, 1, su);
+    if (inC) pioggiaC.aggiorna(t, liscia(prog(t, T.arrivi + .9, 1.4)));   // le spine si staccano prima: la pioggia comincia dopo
+    // A: il finestrino dell'auto si chiude prima che compaiano la scheda e la spunta
+    const su = esplodi(prog(t, T.va - .15, .8)); finestrino.position.y = mix(.86, 1.24, su); finestrino.scale.y = mix(.25, 1, su);
     // B: il fulmine cade sulla punta dell'albero, che resta annerita e fuma
     const kb = lampo(t, EV.lampo4); fulmineB.forza(kb);
     soleP.intensity = 1.2 * (1 + .3 * kb);
@@ -776,7 +776,7 @@ SOTT.forEach(f => {
       orientaAsta(s.cavo, s.s.position.clone().add(V(0, .02, 0)), s.capo);
     });
     const tvSpenta = t > T.spine + .7, pcSpento = t > T.spine + 1.15;
-    schermoTV.visible = !tvSpenta; schermoTVoff.visible = tvSpenta; schermoPC.visible = !pcSpento; schermoPCoff.visible = pcSpento;
+    schermoTV.visible = !tvSpenta; schermoTVoff.visible = tvSpenta; schermoPC.visible = !pcSpento; spiaPC.visible = !pcSpento; schermoPCoff.visible = pcSpento;
     for (const d of DISTINTIVI) {
       const v = esplodi(prog(t, d.inizio, .32)) * (d.fine == null ? 1 : 1 - liscia(prog(t, d.fine, .25)));
       d.s.visible = v > .01; d.s.scale.setScalar(d.lato * (v + .1 * Math.sin(Math.PI * clamp(prog(t, d.inizio, .45)))));
@@ -794,8 +794,8 @@ SOTT.forEach(f => {
       lancetta.setAttribute('x2', (Math.sin(a) * 70).toFixed(2)); lancetta.setAttribute('y2', (-Math.cos(a) * 70).toFixed(2));
     }
     const ve = fin(t, T.emergenza - .05, TOTAL + 1, .3, .3); blocco(elEmergenza, ve);
-    el112.style.opacity = clamp(prog(t, T.n112 - .12, .25)).toFixed(3);
-    elSito.style.opacity = clamp(prog(t, T.n112 + .9, .35)).toFixed(3);
+    el112.style.opacity = clamp(prog(t, (T.emergenza + .25) - .12, .25)).toFixed(3);
+    elSito.style.opacity = clamp(prog(t, (T.emergenza + .25) + .9, .35)).toFixed(3);
     // etichette
     for (const e of ET) {
       const plast = e.cam === 'P', cam = plast ? camP : camR;
@@ -807,11 +807,13 @@ SOTT.forEach(f => {
       const x = clamp(p.x + e.verso.dx - w / 2, L.margine, W - L.margine - w), y = clamp(p.y + e.verso.dy - h / 2, L.zona.alto, L.zona.basso - h);
       e.el.style.transform = 'translate(' + x.toFixed(1) + 'px,' + (y + (1 - esplodi(v)) * 10).toFixed(1) + 'px)'; e.el.style.opacity = v.toFixed(3);
       const qx = clamp(p.x, x, x + w), qy = clamp(p.y, y, y + h), dist = Math.hypot(qx - p.x, qy - p.y);
-      const mostra = dist > 10 && p.x > 0 && p.x < W && p.y > L.zona.alto - 40 && p.y < L.zona.basso + 10;
+      // dove il richiamo parte da un distintivo, il filo comincia dal suo bordo e non lo attraversa
+      const rp = RAGGIO[e.id] && dist > 1 ? Math.abs(M3.proietta(e.punto().add(V(0, RAGGIO[e.id], 0)), cam, {}).y - p.y) + 5 : 0, ix = p.x + (qx - p.x) * rp / (dist || 1), iy = p.y + (qy - p.y) * rp / (dist || 1);
+      const mostra = dist > rp + 10 && p.x > 0 && p.x < W && p.y > L.zona.alto - 40 && p.y < L.zona.basso + 10;
       e.g.style.display = mostra ? '' : 'none'; e.g.style.opacity = v.toFixed(3);
       if (mostra) {
-        for (const l of [e.ombra, e.riga]) { l.setAttribute('x1', p.x.toFixed(1)); l.setAttribute('y1', p.y.toFixed(1)); l.setAttribute('x2', qx.toFixed(1)); l.setAttribute('y2', qy.toFixed(1)); }
-        e.pallino.setAttribute('cx', p.x.toFixed(1)); e.pallino.setAttribute('cy', p.y.toFixed(1));
+        for (const l of [e.ombra, e.riga]) { l.setAttribute('x1', ix.toFixed(1)); l.setAttribute('y1', iy.toFixed(1)); l.setAttribute('x2', qx.toFixed(1)); l.setAttribute('y2', qy.toFixed(1)); }
+        e.pallino.style.display = rp ? 'none' : ''; e.pallino.setAttribute('cx', p.x.toFixed(1)); e.pallino.setAttribute('cy', p.y.toFixed(1));
       }
     }
   }

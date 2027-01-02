@@ -1,0 +1,41 @@
+== 2026-11-12-temporali-fulmini-video-3d.mp4
+OK    2.60 parole 1.00 fonemi 1.00 | Temporali e fulmini:
+DA RIASCOLTARE   4.12 parole 1.00 fonemi 0.94 | come stare al sicuro.
+      fonemi: stare: E→I
+OK    6.10 parole 1.00 fonemi 1.00 | Un temporale si forma in fretta e lascia poco tempo per ripararsi.
+DA RIASCOLTARE  13.32 parole 1.00 fonemi 0.95 | Prima di una gita o di una partita all’aperto, guarda le previsioni e l’allerta del giorno.
+      fonemi: partita: t→d; aperto: p→b; e: ∅→N
+OK   18.30 parole 1.00 fonemi 1.00 | Se il cielo si fa scuro, cambia programma.
+DA RIASCOLTARE  23.58 parole 0.92 fonemi 0.96 | Se senti il tuono, anche lontano, il temporale è a pochi chilometri:
+      sentito: Se senti il Duono, anche lontano, il temporale è a pochi chilometri.
+      differenze: [(['tuono'], ['duono'])]
+      fonemi: tuono: ∅→h; il: l→f
+OK   27.98 parole 1.00 fonemi 0.97 | sei già in pericolo.
+DA RIASCOLTARE  30.08 parole 1.00 fonemi 0.96 | Raggiungi subito un luogo chiuso.
+      fonemi: Raggiungi: ∅→d
+DA RIASCOLTARE  35.73 parole 1.00 fonemi 0.96 | Il riparo giusto è un edificio.
+      fonemi: Il: ∅→E
+OK   38.73 parole 1.00 fonemi 0.99 | Se non c’è, entra in auto, con porte e finestrini chiusi.
+DA RIASCOLTARE  43.69 parole 1.00 fonemi 0.96 | Coperture aperte, gazebo e balconi non riparano.
+      fonemi: gazebo: ʦ→S
+OK   49.88 parole 1.00 fonemi 0.98 | Non ripararti sotto un albero:
+DA RIASCOLTARE  52.04 parole 1.00 fonemi 0.99 | i fulmini colpiscono le cose alte e appuntite.
+      fonemi: alte: ∅→h
+DA RIASCOLTARE  55.31 parole 0.91 fonemi 0.98 | Stai lontano da pali, tralicci, recinzioni di metallo e dall’acqua.
+      sentito: Stai lontano da pali, tralicci, recensioni di metallo e dall 'acqua.
+      differenze: [(['recinzioni'], ['recensioni'])]
+      fonemi: recinzioni: ʦ→S
+DA RIASCOLTARE  62.97 parole 1.00 fonemi 0.91 | In casa chiudi le finestre.
+      fonemi: chiudi: U→∅; finestre: ∅→a; finestre: ∅→St
+DA RIASCOLTARE  65.75 parole 1.00 fonemi 0.97 | Stacca le spine prima che arrivi il temporale.
+      fonemi: arrivi: ∅→l
+OK   68.91 parole 1.00 fonemi 1.00 | Quando è in corso, non toccarle.
+DA RIASCOLTARE  72.04 parole 1.00 fonemi 0.95 | Non usare il telefono fisso:
+      fonemi: fisso: ∅→I
+DA RIASCOLTARE  74.46 parole 1.00 fonemi 0.96 | il cellulare sì.
+      fonemi: sì: ∅→b
+DA RIASCOLTARE  76.40 parole 1.00 fonemi 0.94 | Doccia e piatti, dopo il temporale.
+      fonemi: e: E→I
+DA RIASCOLTARE  83.18 parole 1.00 fonemi 0.95 | Aspetta 30 minuti dopo l’ultimo tuono, prima di tornare fuori.
+      fonemi: Aspetta: ∅→k; fuori: O→a
+OK   88.15 parole 1.00 fonemi 0.98 | In emergenza chiama il 112.

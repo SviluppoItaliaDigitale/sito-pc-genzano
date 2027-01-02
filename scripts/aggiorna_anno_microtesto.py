@@ -34,6 +34,7 @@ PAGINE = {
     "giochi/campo-accoglienza/index.html": MICROTESTO,
     "giochi/pronto-intervento/index.html": MICROTESTO,
     "giochi/citta-dell-emergenza/index.html": MICROTESTO,
+    "giochi/primaria/oasi-calma/index.html": re.compile(r"(© )(20\d\d)( · Protezione Civile Genzano di Roma)"),
 }
 
 # Un anno accanto al nome, al sito del Gruppo o al ©: così si riconosce una pagina nuova da mettere in PAGINE.
