@@ -31,12 +31,12 @@
     },
     'cielo-oggi': {
       fascia: 'infanzia',
-      titolo: 'Consigli per Che Tempo Fa',
-      regola: 'Guarda il cielo dal disegno e scegli il tempo giusto.',
+      titolo: 'Consigli per Il Cielo di Oggi',
+      regola: 'Leggi o ascolta il bollettino, poi tocca il suo colore.',
       come: [
-        'Sole giallo = bel tempo.',
-        'Nuvole grigie + pioggia = brutto tempo.',
-        'Fulmini = temporale, meglio stare in casa.'
+        'Il disegno mostra il cielo, ma non dice quale allerta c\'è.',
+        'Il colore lo dice il bollettino: verde, giallo, arancione o rosso.',
+        'Verde non vuol dire che ogni posto è sicuro: chiedi a un adulto.'
       ],
       teoria: [
         { titolo: 'Allerte meteo', url: '/allerte-meteo/' },

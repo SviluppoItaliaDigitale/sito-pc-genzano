@@ -26,7 +26,7 @@ h1{font-size:clamp(1.7rem,5vw,2.4rem);line-height:1.15;margin:0;color:var(--scur
 .foglio-tipo{margin-left:auto;text-align:right;font-size:.95rem;font-weight:bold;color:var(--scuro);flex:none}
 .tavola{position:relative;width:100%;max-width:220mm;margin:.65rem auto 0;aspect-ratio:4/3;line-height:0}
 .tavola>img{display:block;width:100%;height:auto}
-.griglia{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}
+.griglia{position:absolute;top:0;left:0;width:100%;height:100%;overflow:visible;pointer-events:none}
 .foglio-piede{margin:.5rem 0 0;text-align:center;font-size:.83rem;color:#243648}
 .foglio-piede p{margin:0}
 .foglio-piede .micro{font-size:.62rem;color:#435368}
