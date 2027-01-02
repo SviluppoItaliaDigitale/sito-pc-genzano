@@ -83,3 +83,5 @@ In emergenza chiama il **112**. Il 112 è il numero unico europeo per le emergen
 ## Dove trovi i video
 
 I video sono anche nella pagina [Allerte meteo](/allerte-meteo/). Qui vedi anche il colore di oggi per Genzano.
+
+La voce del secondo video è sintetica. Qui leggi la [licenza della voce](https://huggingface.co/coqui/XTTS-v2/blob/main/LICENSE.txt).
