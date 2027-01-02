@@ -1,0 +1,45 @@
+== 2027-05-18-limiti-soccorso-batterie-video.mp4
+DA RIASCOLTARE   0.25 parole 1.00 fonemi 0.99 | Una batteria può smettere
+di mostrare fiamme
+      fonemi: può: U→∅
+DA RIASCOLTARE   2.99 parole 1.00 fonemi 0.97 | e continuare a rappresentare un pericolo.
+      fonemi: rappresentare: a→E
+DA RIASCOLTARE   6.04 parole 0.75 fonemi 0.99 | Quando una cella al litio si
+surriscalda in modo incontrollato,
+      sentito: Quando una cella a litio si surriscalda in modo incontrollato, il risultato è semplice.
+      differenze: [(['al'], ['a']), ([], ['il', 'risultato', 'e', 'semplice'])]
+      fonemi: incontrollato: ∅→I
+DA RIASCOLTARE  10.44 parole 1.00 fonemi 0.96 | il calore può propagarsi
+alle celle vicine.
+      fonemi: il: l→v; può: U→∅
+DA RIASCOLTARE  13.30 parole 1.00 fonemi 0.95 | Nel 2019, un incidente in
+un sistema di accumulo di
+      fonemi: Nel: ∅→I; incidente: ʧ→ʃ; di: ∅→E
+DA RIASCOLTARE  17.02 parole 0.93 fonemi 0.94 | energia in Arizona ha
+ferito alcuni soccorritori.
+      sentito: di energia in Arizona ha ferito alcuni soccorritori.
+      differenze: [([], ['di'])]
+      fonemi: energia: ∅→OdI; Arizona: ʦ→ʣ
+OK   20.43 parole 1.00 fonemi 1.00 | Le ricerche successive hanno mostrato
+quanto siano importanti la formazione,
+DA RIASCOLTARE  24.47 parole 1.00 fonemi 0.92 | le informazioni sugli impianti
+e le verifiche di sicurezza.
+      fonemi: le: ∅→ONE; sugli: ʎ→l; sugli: ∅→E; verifiche: E→a
+DA RIASCOLTARE  28.06 parole 1.00 fonemi 0.96 | Non tutti gli incendi di batterie
+sono impossibili da spegnere,
+      fonemi: Non: NO→∅; gli: ʎ→l
+OK   32.44 parole 1.00 fonemi 0.99 | ma non c’è una soluzione identica
+per qualunque dispositivo o impianto.
+DA RIASCOLTARE  36.95 parole 1.00 fonemi 0.92 | Anche dopo lo spegnimento può
+esserci rischio di riaccensione.
+      fonemi: spegnimento: I→E; può: U→∅; riaccensione: R→l
+DA RIASCOLTARE  40.69 parole 0.84 fonemi 1.00 | Usa caricabatterie compatibili e fai
+controllare le batterie danneggiate.
+      sentito: Usa Carica batterie compatibili e fai controllare le batterie danneggiate.
+      differenze: [(['caricabatterie'], ['carica', 'batterie'])]
+DA RIASCOLTARE  45.53 parole 1.00 fonemi 0.96 | Se c’è fumo o fuoco, allontanati.
+      fonemi: fuoco: O→∅
+DA RIASCOLTARE  48.92 parole 1.00 fonemi 0.93 | Chiama il 112.
+      fonemi: due: U→∅
+DA RIASCOLTARE  51.81 parole 1.00 fonemi 0.65 | Non improvvisare.
+      fonemi: improvvisare: ∅→paSNISNISNINSIN
