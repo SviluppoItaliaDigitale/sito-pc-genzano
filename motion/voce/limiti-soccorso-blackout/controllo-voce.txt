@@ -8,17 +8,18 @@ settembre 2003, in Svizzera,
 OK    9.02 parole 1.00 fonemi 1.00 | una linea elettrica tocca un albero e
 si stacca. Poco dopo ne cade un’altra.
 OK   14.75 parole 1.00 fonemi 0.96 | L’Italia resta isolata dalla rete europea.
-DA RIASCOLTARE  18.35 parole 1.00 fonemi 0.94 | Due minuti e mezzo dopo,
+OK   18.35 parole 1.00 fonemi 1.00 | Due minuti e mezzo dopo,
 il Paese è al buio.
-      fonemi: mezzo: ʣ→ʦ; buio: U→O
-DA RIASCOLTARE  21.73 parole 1.00 fonemi 0.96 | Il Nord si riaccende al mattino,
+DA RIASCOLTARE  21.73 parole 1.00 fonemi 0.97 | Il Nord si riaccende al mattino,
 il Centro verso mezzogiorno,
-      fonemi: Nord: ∅→E; mezzogiorno: ʣ→S; mezzogiorno: ∅→l
-DA RIASCOLTARE  26.15 parole 1.00 fonemi 0.96 | la Sicilia solo in serata. Si fermano
+      fonemi: Nord: ∅→E; mezzogiorno: O→U
+DA RIASCOLTARE  26.15 parole 1.00 fonemi 0.98 | la Sicilia solo in serata. Si fermano
 anche alcune reti telefoniche.
-      fonemi: Sicilia: l→d; fermano: E→I
-DA RIASCOLTARE  31.49 parole 1.00 fonemi 0.97 | Per le emergenze esistono reti radio
+      fonemi: fermano: E→I
+DA RIASCOLTARE  31.49 parole 0.80 fonemi 0.97 | Per le emergenze esistono reti radio
 separate, usate da istituzioni,
+      sentito: Per l 'emergenza esistono reti radio separate usate da istituzioni.
+      differenze: [(['le', 'emergenze'], ['l', 'emergenza'])]
       fonemi: separate: ∅→h; istituzioni: ∅→N; istituzioni: ∅→b
 DA RIASCOLTARE  36.03 parole 1.00 fonemi 0.96 | volontari e radioamatori. Ma non
 sostituiscono i telefoni di tutti.
@@ -33,7 +34,7 @@ OK   50.70 parole 1.00 fonemi 0.97 | Se in casa c’è un apparecchio
 salvavita, chiedi oggi al medico e al
 DA RIASCOLTARE  55.56 parole 0.92 fonemi 0.98 | fornitore quanto dura la batteria
 e che cosa fare quando finisce.
-      sentito: e al fornitore quanto dura la batteria e che cosa fare quando finisce.
+      sentito: e al fornitore quanto dura la batteria e che cosa fare quando finisce
       differenze: [([], ['e', 'al'])]
       fonemi: fornitore: ∅→al
 DA RIASCOLTARE  61.81 parole 1.00 fonemi 0.97 | Non accendere in casa o in garage
