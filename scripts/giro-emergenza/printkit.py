@@ -5,7 +5,7 @@ import io
 import mimetypes
 from pathlib import Path
 
-from pedine import pedina
+from pedine import pedina, nomi_pedine
 from risposte import sulla_carta
 from tabellone import VISTA, tabellone
 
@@ -98,6 +98,45 @@ svg { font-family: 'Carattere' }
 """
 
 
+def net_dado():
+    """Sviluppo cubico in mm: 1/6, 2/5, 3/4 opposti; sette linguette, una per ogni giunta."""
+    celle = {(1, 0): 2, (0, 1): 3, (1, 1): 1, (2, 1): 4, (1, 2): 5, (1, 3): 6}
+    tabs = {((1, 0), 'N'), ((1, 0), 'W'), ((1, 0), 'E'),
+            ((0, 1), 'S'), ((0, 1), 'W'), ((2, 1), 'S'), ((2, 1), 'E')}
+    punti = {1: [(0, 0)], 2: [(-1, -1), (1, 1)], 3: [(-1, -1), (0, 0), (1, 1)],
+             4: [(-1, -1), (1, -1), (-1, 1), (1, 1)],
+             5: [(-1, -1), (1, -1), (0, 0), (-1, 1), (1, 1)],
+             6: [(-1, -1), (1, -1), (-1, 0), (1, 0), (-1, 1), (1, 1)]}
+    pezzi = []
+    def linea(a, b, piega=False):
+        dash = ' stroke-dasharray="2 1.4"' if piega else ''
+        return f'<path d="M{a[0]} {a[1]}L{b[0]} {b[1]}" stroke="#243445" stroke-width=".34" fill="none"{dash}/>'
+    for (col, row), num in celle.items():
+        x, y = 6 + 30 * col, 6 + 30 * row
+        pezzi.append(f'<rect x="{x}" y="{y}" width="30" height="30" fill="#fff"/>')
+        for dx, dy in punti[num]:
+            pezzi.append(f'<circle cx="{x+15+7*dx}" cy="{y+15+7*dy}" r="2.35" fill="#203044"/>')
+        lati = [('N', (0,-1), (x,y), (x+30,y)), ('E',(1,0),(x+30,y),(x+30,y+30)),
+                ('S',(0,1),(x+30,y+30),(x,y+30)), ('W',(-1,0),(x,y+30),(x,y))]
+        for lato, (nx,ny), a,b in lati:
+            vicino = (col+nx,row+ny)
+            if vicino in celle:
+                if lato in ('N','W'):
+                    pezzi.append(linea(a,b,True))
+            elif ((col,row),lato) in tabs:
+                ux,uy=(b[0]-a[0])/30,(b[1]-a[1])/30
+                c=(a[0]+4*ux+5*nx,a[1]+4*uy+5*ny)
+                d=(b[0]-4*ux+5*nx,b[1]-4*uy+5*ny)
+                pezzi.append(f'<polygon points="{a[0]},{a[1]} {c[0]},{c[1]} {d[0]},{d[1]} {b[0]},{b[1]}" fill="#e1e9ed"/>')
+                pezzi.extend([linea(a,c),linea(c,d),linea(d,b),linea(a,b,True)])
+            else:
+                pezzi.append(linea(a,b))
+    # Disegna fondi prima delle linee, per non cancellare la piega comune.
+    fondi = [p for p in pezzi if p.startswith('<rect')]
+    resto = [p for p in pezzi if not p.startswith('<rect')]
+    return '<svg role="img" aria-label="Sviluppo di un dado a sei facce con sette linguette" viewBox="0 0 102 132" width="102mm" height="132mm">' + ''.join(fondi+resto) + '</svg>'
+
+
 class Stampa:
     def __init__(self, dati, ente, radice, anno):
         self.d, self.ente, self.anno = dati, ente, anno
@@ -162,8 +201,8 @@ class Stampa:
     def istruzioni(self):
         d = self.d
         pezzi = ''
-        for i, nome in enumerate(d['mezzi']):
-            v = f'<svg role="presentation" viewBox="0 0 96 60">{pedina(i)}</svg>'
+        for i, nome in enumerate(nomi_pedine(d, self.ente)):
+            v = f'<svg role="presentation" viewBox="0 0 96 60">{pedina(i, ente=self.ente)}</svg>'
             pezzi += (f'<div class="tenda"><div class="st"><div class="base">incolla</div><div class="faccia"><div class="gira">{v}</div></div>'
                       f'<div class="faccia">{v}</div><div class="base">base</div></div><b>{i + 1}. {e(nome)}</b></div>')
         dadi = ''.join(f'<div>{k}</div>' for k in range(1, 7))
@@ -172,6 +211,23 @@ class Stampa:
                  + f'<h2 style="margin-top:2mm">Pedine e biglietti al posto del dado</h2><p class="taglio">{e(d["ritaglio"])}</p>'
                  f'<div class="pezzi">{pezzi}</div><div class="dadi">{dadi}</div>')
         return self.foglio('a4v', 'Kit A4 · regole e pedine', corpo)
+
+    def costruisci_dado(self):
+        corpo = ('<h2>Costruisci il tuo dado</h2>'
+                 '<p>Un dado a sei facce, lato 30 mm. Stampa questa pagina al 100% (dimensioni effettive), su cartoncino leggero. '
+                 'Puoi ristamparla per ottenere più dadi.</p>'
+                 '<div style="display:flex;align-items:flex-start;margin-top:5mm;gap:7mm">'
+                 + net_dado() +
+                 '<div style="flex:1;font-size:12pt"><h2>Taglia e piega</h2>'
+                 '<ol class="regole"><li>Ritaglia il contorno a linea continua; non tagliare le linee tratteggiate.</li>'
+                 '<li>Piega all’interno lungo le tratteggiate, comprese le linguette grigie.</li>'
+                 '<li>Incolla le sette linguette all’interno e chiudi il cubo; lascia asciugare.</li>'
+                 '<li>Controlla: le facce opposte sommano sempre 7 (1 e 6, 2 e 5, 3 e 4).</li></ol>'
+                 '<p>Per i bambini, usa le forbici con l’aiuto di un adulto.</p></div></div>'
+                 '<div style="margin-top:5mm"><svg role="img" aria-label="Riferimento di misura di 30 millimetri" width="40mm" height="9mm" viewBox="0 0 40 9">'
+                 '<path d="M5 2V6H35V2" fill="none" stroke="#243445" stroke-width=".35"/>'
+                 '<text x="20" y="8.5" text-anchor="middle" font-size="3">30 mm</text></svg><p class="taglio">Controlla con un righello: la distanza fra le tacche deve essere di 30 mm.</p></div>')
+        return self.foglio('a4v', 'Kit A4 · dado da costruire', corpo)
 
     def fonti(self):
         voci = ''
@@ -191,6 +247,7 @@ class Stampa:
         kit = [self.foglio('a4o', 'Kit A4 · tabellone', f'<div class="gioco" style="justify-content:center">{self.disegno_tabellone(206)}</div>', True), self.istruzioni()]
         for m in ('imprevisti', 'probabilita'):
             kit += [self.carte(m, 0), self.carte(m, 1)]
-        kit += [self.chiavi('imprevisti'), self.chiavi('probabilita'), self.fonti()]
+        kit += [self.chiavi('imprevisti'), self.chiavi('probabilita'), self.fonti(), self.costruisci_dado()]
         return [('giro-dell-emergenza-tabellone-a3.pdf', t.format('tabellone A3'), self.documento(t.format('tabellone A3'), [self.tabellone_a3()]), 1),
-                ('giro-dell-emergenza-kit-a4.pdf', t.format('kit A4'), self.documento(t.format('kit A4'), kit), len(kit))]
+                ('giro-dell-emergenza-kit-a4.pdf', t.format('kit A4'), self.documento(t.format('kit A4'), kit), len(kit)),
+                ('giro-dell-emergenza-dado-a4.pdf', t.format('dado A4'), self.documento(t.format('dado A4'), [self.costruisci_dado()]), 1)]

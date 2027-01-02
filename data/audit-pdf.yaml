@@ -1,7 +1,7 @@
-ultimo_audit: '2027-01-01'
-totale: 164
+ultimo_audit: '2027-01-02'
+totale: 165
 riepilogo:
-  ACCESSIBILE: 102
+  ACCESSIBILE: 103
   PARZIALE: 1
   NON_ACCESSIBILE: 0
   TERZO: 61
@@ -677,24 +677,38 @@ documenti:
   origine: GRUPPO
   origine_descrizione: Comunicato stampa del Gruppo (scripts/genera-comunicati-pdf.py)
   verdict: ACCESSIBILE
+- path: /giochi/primaria/giro-dell-emergenza/stampa/giro-dell-emergenza-dado-a4.pdf
+  file: giro-dell-emergenza-dado-a4.pdf
+  size_kb: 211.9
+  sha256: a336958ea331a394d1589dffad6d4308bd1744184c4148db2828ec62de69827b
+  searchable: true
+  tagged: true
+  language: it
+  title: Il giro dell’emergenza – dado A4 – Protezione Civile Genzano di Roma
+  pages: 1
+  errors: []
+  text_chars_sample: 2826
+  origine: GRUPPO
+  origine_descrizione: Classificazione di default (assumiamo nostro produzione)
+  verdict: ACCESSIBILE
 - path: /giochi/primaria/giro-dell-emergenza/stampa/giro-dell-emergenza-kit-a4.pdf
   file: giro-dell-emergenza-kit-a4.pdf
-  size_kb: 667.1
-  sha256: a2192a7f06208914b62a4a6688431495fb7277dddd5de45d5ef23d4fdcd6706a
+  size_kb: 683.4
+  sha256: 609cad45dd774074c4b6503fd4213ca4f56793e213d4eaae1531a3749415cab9
   searchable: true
   tagged: true
   language: it
   title: Il giro dell’emergenza – kit A4 – Protezione Civile Genzano di Roma
-  pages: 9
+  pages: 10
   errors: []
-  text_chars_sample: 10202
+  text_chars_sample: 10318
   origine: GRUPPO
   origine_descrizione: Classificazione di default (assumiamo nostro produzione)
   verdict: ACCESSIBILE
 - path: /giochi/primaria/giro-dell-emergenza/stampa/giro-dell-emergenza-tabellone-a3.pdf
   file: giro-dell-emergenza-tabellone-a3.pdf
   size_kb: 646.5
-  sha256: b57ec099e12d0f53d9693441cf45cc75f460b48f1683c763af1cf643e64393b3
+  sha256: d7cf4540b8617fc0f54a571ab61e1dcdc48d0335714c6f8db4ccd2016c5a929f
   searchable: true
   tagged: true
   language: it

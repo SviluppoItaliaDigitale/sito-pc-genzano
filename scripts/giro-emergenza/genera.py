@@ -24,7 +24,7 @@ RADICE = QUI.parents[1]
 GIOCO = RADICE / 'static/giochi/primaria/giro-dell-emergenza'
 sys.path[:0] = [str(QUI), str(QUI.parent)]
 from anno_grafica import anno  # noqa: E402
-from pedine import COLORI, pedina  # noqa: E402
+from pedine import COLORI, pedina, nomi_pedine  # noqa: E402
 from printkit import Stampa  # noqa: E402
 from risposte import difetti, sulla_carta  # noqa: E402
 from spiral import ALTEZZA, CENTRI, LARGHEZZA  # noqa: E402
@@ -74,9 +74,10 @@ def carica():
     return d
 
 
-def dati_js(d):
+def dati_js(d, ente=None):
     fuori = {k: d[k] for k in ('regole_schermo', 'solitario', 'sicurezza', 'caselle', 'mosse', 'simboli', 'mezzi', 'fonti', 'imprevisti', 'probabilita')}
-    fuori.update(larghezza=LARGHEZZA, altezza=ALTEZZA, centri=CENTRI, colori=COLORI, pedine=[pedina(i) for i in range(4)], tabellone=tabellone(d))
+    fuori['mezzi'] = nomi_pedine(d, ente)
+    fuori.update(larghezza=LARGHEZZA, altezza=ALTEZZA, centri=CENTRI, colori=COLORI, pedine=[pedina(i, ente=ente) for i in range(4)], tabellone=tabellone(d))
     return ('/* Generato da scripts/giro-emergenza/genera.py: si modifica scripts/giro-emergenza/data.json, non questo file. */\n'
             'window.GIRO = ' + json.dumps(fuori, ensure_ascii=False, separators=(',', ':')) + ';\n')
 
@@ -148,10 +149,10 @@ def lettere_stampate(t, mazzo, i, c):
     return ''.join(sulla), ''.join(sol).upper()
 
 
-def controlla(d, uscita):
+def controlla(d, uscita, ente=None):
     err = []
     js = GIOCO / 'js/dati.js'
-    if not js.exists() or js.read_text(encoding='utf-8') != dati_js(d):
+    if not js.exists() or js.read_text(encoding='utf-8') != dati_js(d, ente):
         err.append('js/dati.js non corrisponde a data.json')
     testi = {}
     for nome in ('giro-dell-emergenza-tabellone-a3.pdf', 'giro-dell-emergenza-kit-a4.pdf'):
@@ -212,15 +213,18 @@ def main():
     a.add_argument('--uscita', type=Path, default=GIOCO / 'stampa')
     o = a.parse_args()
     d = carica()
+    ente = json.loads(o.ente.read_text(encoding="utf-8"))
+    # Il JS locale è quello PC: i gemelli usano la propria configurazione per i PDF.
+    ente_locale = json.loads((QUI / "ente.json").read_text(encoding="utf-8"))
     if o.check:
-        return controlla(d, o.uscita)
+        return controlla(d, o.uscita, ente_locale)
     if o.uscita == GIOCO / 'stampa':
         (GIOCO / 'js').mkdir(parents=True, exist_ok=True)
-        (GIOCO / 'js/dati.js').write_text(dati_js(d), encoding='utf-8')
+        (GIOCO / 'js/dati.js').write_text(dati_js(d, ente_locale), encoding='utf-8')
         print('[ok] js/dati.js')
     if not o.solo_dati:
-        scrivi_pdf(d, json.loads(o.ente.read_text(encoding='utf-8')), o.radice, o.uscita, o.data_uscita)
-        controlla(d, o.uscita)
+        scrivi_pdf(d, ente, o.radice, o.uscita, o.data_uscita)
+        controlla(d, o.uscita, ente_locale)
 
 
 if __name__ == '__main__':

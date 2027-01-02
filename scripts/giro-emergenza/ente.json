@@ -15,5 +15,23 @@
   "400": "scripts/mappe_meteo_pro/fonts/TitilliumWeb-Regular.ttf",
   "600": "scripts/mappe_meteo_pro/fonts/TitilliumWeb-SemiBold.ttf",
   "700": "scripts/mappe_meteo_pro/fonts/TitilliumWeb-Bold.ttf"
- }
+ },
+ "pedine": [
+  {
+   "nome": "Defender M02",
+   "svg": "<g stroke=\"#152c42\" stroke-width=\"1.7\" stroke-linejoin=\"round\"><path fill=\"#2c3a2e\" d=\"M8 43V26L13 14H52L62 26H84L91 34V44Z\"/><path fill=\"#f2f2ef\" d=\"M12 14H52L54 19H11Z\"/><path fill=\"#bfe3ff\" d=\"M43 20H51L58 29H43Z\"/><rect x=\"17\" y=\"21\" width=\"23\" height=\"10\" rx=\"2\" fill=\"#f5f4ed\"/><rect x=\"11\" y=\"32\" width=\"15\" height=\"8\" rx=\"1\" fill=\"#e58a31\"/><path d=\"M10 31V17H42V35\" fill=\"none\" stroke=\"#334155\"/><rect x=\"47\" y=\"9\" width=\"12\" height=\"5\" rx=\"1\" fill=\"#215fa5\"/><path fill=\"#f4f4ed\" d=\"M9 35H89V39H9Z\"/></g><text x=\"45\" y=\"38.4\" text-anchor=\"middle\" font-size=\"5\" font-weight=\"700\" fill=\"#203528\">PC GENZANO</text><g fill=\"#152c42\" stroke=\"#111827\"><circle cx=\"23\" cy=\"48\" r=\"9\"/><circle cx=\"74\" cy=\"48\" r=\"9\"/></g><g fill=\"#dbe5ed\"><circle cx=\"23\" cy=\"48\" r=\"4\"/><circle cx=\"74\" cy=\"48\" r=\"4\"/></g>"
+  },
+  {
+   "nome": "Autobotte AB01",
+   "svg": "<g stroke=\"#152c42\" stroke-width=\"1.7\" stroke-linejoin=\"round\"><rect x=\"6\" y=\"14\" width=\"56\" height=\"30\" rx=\"3\" fill=\"#b8202e\"/><rect x=\"12\" y=\"20\" width=\"31\" height=\"20\" rx=\"2\" fill=\"#bcc5ca\"/><path d=\"M14 24H41M14 28H41M14 32H41M14 36H41\" stroke=\"#6b7280\" fill=\"none\"/><path fill=\"#b8202e\" d=\"M62 15H80L90 27V44H62Z\"/><path fill=\"#bfe3ff\" d=\"M66 19H79L85 28H66Z\"/><path fill=\"#f6f7f8\" d=\"M46 34H89V38H46Z\"/><rect x=\"67\" y=\"9\" width=\"13\" height=\"5\" rx=\"1\" fill=\"#1e5cad\"/></g><text x=\"36\" y=\"18.2\" text-anchor=\"middle\" font-size=\"4.3\" font-weight=\"700\" fill=\"#fff\">PROTEZIONE CIVILE</text><text x=\"68\" y=\"42\" text-anchor=\"middle\" font-size=\"5\" font-weight=\"700\" fill=\"#fff\">GENZANO</text><g fill=\"#152c42\" stroke=\"#111827\"><circle cx=\"23\" cy=\"48\" r=\"9\"/><circle cx=\"74\" cy=\"48\" r=\"9\"/></g><g fill=\"#dbe5ed\"><circle cx=\"23\" cy=\"48\" r=\"4\"/><circle cx=\"74\" cy=\"48\" r=\"4\"/></g>"
+  },
+  {
+   "nome": "Doblò M05",
+   "svg": "<g stroke=\"#152c42\" stroke-width=\"1.7\" stroke-linejoin=\"round\"><path fill=\"#f5f6f5\" d=\"M7 43V18Q7 14 12 14H56Q65 15 73 23L89 33V43Z\"/><rect x=\"15\" y=\"19\" width=\"35\" height=\"14\" rx=\"2\" fill=\"#bfe3ff\"/><path fill=\"#bfe3ff\" d=\"M59 19Q66 20 74 28H59Z\"/><path fill=\"#f0a800\" d=\"M9 35H89V39H9Z\"/><path fill=\"#1e3a8a\" d=\"M9 39H89V41H9Z\"/><rect x=\"53\" y=\"9\" width=\"12\" height=\"5\" rx=\"1\" fill=\"#1e5cad\"/></g><text x=\"38\" y=\"34\" text-anchor=\"middle\" font-size=\"5\" font-weight=\"700\" fill=\"#1e3a8a\">PC GENZANO</text><g fill=\"#152c42\" stroke=\"#111827\"><circle cx=\"23\" cy=\"48\" r=\"9\"/><circle cx=\"74\" cy=\"48\" r=\"9\"/></g><g fill=\"#dbe5ed\"><circle cx=\"23\" cy=\"48\" r=\"4\"/><circle cx=\"74\" cy=\"48\" r=\"4\"/></g>"
+  },
+  {
+   "nome": "Piattaforma PA01",
+   "svg": "<g stroke=\"#152c42\" stroke-width=\"1.7\" stroke-linejoin=\"round\"><path fill=\"#f7f7f4\" d=\"M6 38H59V22H79L90 34V43H6Z\"/><rect x=\"10\" y=\"33\" width=\"48\" height=\"7\" fill=\"#c6cdd0\"/><path fill=\"#aebbc4\" d=\"M16 31L22 23H63L57 29H29L25 33Z\"/><path fill=\"none\" d=\"M26 23L47 10H76L69 16H49L31 28\" stroke=\"#526372\" stroke-width=\"4\"/><path fill=\"#dce4e8\" d=\"M75 5H91V17H75Z\"/><path d=\"M79 5V17M86 5V17\" stroke=\"#526372\"/><path fill=\"#bfe3ff\" d=\"M65 26H77L84 34H65Z\"/><path d=\"M64 39H87\" stroke=\"#e0a421\" stroke-width=\"3\"/><rect x=\"65\" y=\"17\" width=\"12\" height=\"5\" rx=\"1\" fill=\"#1e5cad\"/></g><text x=\"39\" y=\"38\" text-anchor=\"middle\" font-size=\"5\" font-weight=\"700\" fill=\"#1e3a8a\">PC GENZANO</text><g fill=\"#152c42\" stroke=\"#111827\"><circle cx=\"23\" cy=\"48\" r=\"9\"/><circle cx=\"74\" cy=\"48\" r=\"9\"/></g><g fill=\"#dbe5ed\"><circle cx=\"23\" cy=\"48\" r=\"4\"/><circle cx=\"74\" cy=\"48\" r=\"4\"/></g>"
+  }
+ ]
 }

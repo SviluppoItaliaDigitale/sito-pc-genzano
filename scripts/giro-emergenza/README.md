@@ -26,3 +26,5 @@ L'anno della cornice viene da `scripts/anno_grafica.py`: è quello di oggi, oppu
 Sulle carte stampate la lettera della risposta giusta viene da `chiavi_stampa` in `data.json` (12 lettere per mazzo); sullo schermo le risposte si rimescolano da sole a ogni pescata. Il generatore e `--check` si fermano se una chiave non ha quattro A, quattro B e quattro C, ha tre lettere uguali di fila o segue un ciclo, e se la lettera della soluzione stampata non è quella della risposta giusta sulla carta.
 
 PDF per un altro ente, con gli stessi testi: `genera.py --ente FILE.json --radice CARTELLA --uscita CARTELLA`. Il file della Misericordia di Ariccia è `scripts/gemello-pc/giro-ente.json` nel suo repository.
+
+Configurazione pedine: ogni ente può dichiarare in ente.json quattro oggetti distinti con nome e svg (contenuto SVG interno, viewBox 0 0 96 60). I numeri colorati dei giocatori sono sovrapposti senza cambiare la livrea. Il kit comprende anche il dado da costruire di 30 mm (PDF A4 separato).

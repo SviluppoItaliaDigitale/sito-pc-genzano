@@ -5,7 +5,26 @@ COLORI = ['#1465b0', '#b4333e', '#6c3e99', '#14775d']
 SCURO = '#152c42'
 
 
-def pedina(i, numero=True):
+def nomi_pedine(dati, ente=None):
+    spec = (ente or {}).get('pedine')
+    if spec is None:
+        return dati['mezzi']
+    if len(spec) != 4 or len({v['nome'] for v in spec}) != 4 or not all(v.get('nome') and v.get('svg') for v in spec):
+        raise ValueError('ente.json: servono quattro pedine diverse, ciascuna con nome e svg')
+    return [v['nome'] for v in spec]
+
+
+def pedina(i, numero=True, ente=None):
+    spec = (ente or {}).get('pedine')
+    if spec:
+        # Nome/colori appartengono all'emblema del giocatore, non alla livrea del mezzo.
+        badge = (f'<g><circle cx="12" cy="12" r="10" fill="{COLORI[i]}" stroke="#fff" stroke-width="1.8"/>'
+                 f'<text x="12" y="16.5" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">{i + 1}</text></g>') if numero else ''
+        return spec[i]['svg'] + badge
+    return _generica(i, numero)
+
+
+def _generica(i, numero=True):
     c, d = COLORI[i], Foglio(96, 60)
     d.rett(9, 8, 79, 8, SCURO, SCURO, r=3)
     vetro = '#bfe3ff'
