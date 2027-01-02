@@ -1,17 +1,17 @@
 {
-  "aggiornato": "2027-01-02T11:09",
+  "aggiornato": "2027-01-02T12:06",
   "data_lunga": "sabato 2 gennaio 2027",
-  "aggiornato_label": "sabato 2 gennaio 2027, ore 11:09",
+  "aggiornato_label": "sabato 2 gennaio 2027, ore 12:06",
   "alba": "07:36",
   "tramonto": "16:49",
   "corrente": {
-    "temp": 10.2,
-    "percepita": 7.7,
-    "cielo": "Pioggia debole",
+    "temp": 10.1,
+    "percepita": 6.9,
+    "cielo": "Pioggia",
     "icona": "<g><g><ellipse cx=\"28.0\" cy=\"30.1\" rx=\"24.5\" ry=\"11.9\" fill=\"#cfd8e0\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><circle cx=\"17.4\" cy=\"24.8\" r=\"10.9\" fill=\"#cfd8e0\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><circle cx=\"36.4\" cy=\"22.5\" r=\"9.4\" fill=\"#cfd8e0\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><circle cx=\"28.0\" cy=\"18.0\" r=\"10.9\" fill=\"#cfd8e0\" stroke=\"#9aa7b4\" stroke-width=\"1\"/></g><line x1=\"19.0\" y1=\"46.2\" x2=\"16.7\" y2=\"55.2\" stroke=\"#3a78c2\" stroke-width=\"4.4\" stroke-linecap=\"round\"/><line x1=\"28.0\" y1=\"46.2\" x2=\"25.7\" y2=\"55.2\" stroke=\"#3a78c2\" stroke-width=\"4.4\" stroke-linecap=\"round\"/><line x1=\"37.0\" y1=\"46.2\" x2=\"34.7\" y2=\"55.2\" stroke=\"#3a78c2\" stroke-width=\"4.4\" stroke-linecap=\"round\"/></g>",
-    "umidita": 95,
-    "vento": 16,
-    "raffiche": 60
+    "umidita": 97,
+    "vento": 22,
+    "raffiche": 75
   },
   "giorni": [
     {
